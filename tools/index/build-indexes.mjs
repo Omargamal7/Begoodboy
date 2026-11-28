@@ -31,12 +31,18 @@ function write(p,text){
 for(const grade of ['grade-5','grade-6']){
   const feedPath=grade+'/updates.json', raw=read(feedPath), feed=JSON.parse(raw);
   const latestFeed=feed.syncedAt || git('log','-1','--format=%cI','--',feedPath).trim();
-  const candidates=[];
-  for(const note of feed.announcements){
-    if(!/exam|test|quiz|assessment|revision|اختبار|امتحان|مراجعة/i.test(note.title+' '+note.description)) continue;
-    candidates.push({title:note.title,date:note.publishedAt,dateSource:'publishedAt',subject:/ICT/i.test(note.title)?'computer':'general',fullText:note.description,docTextPath:feedPath,docTextLine:raw.slice(0,raw.indexOf('"description":',raw.indexOf('"'+note.id+'"'))).split('\n').length});
-  }
-  const newestAnnouncement=candidates.sort((a,b)=>Date.parse(b.date)-Date.parse(a.date))[0];
+  const toNote = note => ({
+    title: note.title,
+    date: note.publishedAt,
+    dateSource: 'publishedAt',
+    subject: /ICT/i.test(note.title) ? 'computer' : /A-Level|English/i.test(note.description || '') ? 'english' : 'general',
+    fullText: note.description,
+    docTextPath: feedPath,
+    docTextLine: raw.slice(0, raw.indexOf('"description":', raw.indexOf('"' + note.id + '"'))).split('\n').length
+  });
+  const newestDatedAnnouncement = [...feed.announcements].filter(n => n.publishedAt).sort((a,b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt)).map(toNote)[0] || null;
+  const candidates = feed.announcements.filter(note => /exam|test|quiz|assessment|revision|اختبار|امتحان|مراجعة/i.test(note.title + ' ' + note.description)).map(toNote);
+  const newestAnnouncement = candidates.sort((a,b) => Date.parse(b.date) - Date.parse(a.date))[0] || null;
   const observed = new Map();
   let epoch;
   for(const line of git('blame','--line-porcelain','HEAD','--',feedPath).split('\n')){
@@ -77,16 +83,23 @@ for(const grade of ['grade-5','grade-6']){
     return {...a,assessmentId,relatedPageCount:relatedPages.length,relatedPages:relatedPages.length<=8?relatedPages:'See docs/indexes/catalog.json',
       sourceCatalog:'docs/indexes/sources.json',
       existingAssessmentPages:pages.filter(p=>p.startsWith(folder+'/assessments/'+a.date)),
-      missingDeliverables:['Complete scope revision after original notice verification'],recommendedRecipe:'docs/authoring/pipeline.md',
+      missingDeliverables:[pages.some(p=>p.startsWith(folder+'/assessments/'+a.date))
+        ? 'Partial coverage exists ('+pages.filter(p=>p.startsWith(folder+'/assessments/'+a.date)).join(', ')+'); complete scope revision still missing after original notice verification'
+        : 'Complete scope revision after original notice verification'],recommendedRecipe:'docs/authoring/pipeline.md',
       recommendedInitCmd:'node tools/build/study-pack.mjs --init '+grade+' '+a.subject+' '+a.date+' monthly-review',
       recommendedBuilderCmd:'node tools/build/study-pack.mjs tools/source/revision/'+grade+'-'+a.subject+'-'+a.date+'-monthly-review.json',
       recommendedCheckCmd:'node tools/check/pack.mjs '+folder+'/assessments/'+a.date+'-monthly-review.html',recommendedTemplate:'scope-revision'};
   });
   now.grades[grade]={lastFeedChange:latestFeed,staleWarning:Date.parse(asOf+'T10:00:00Z')-Date.parse(latestFeed)>48*3600000,
     newestNote:newestAnnouncement?.subject!=='general' && newestAnnouncement ? newestAnnouncement : courseNotes[0]||newestAnnouncement,
-    selectionRule:'Newest subject-specific dated academic announcement, otherwise newest observed course batch. Tied course items are listed together.',
-    newestDatedAcademicAnnouncement:newestAnnouncement,newestObservedCourseNotes:courseNotes.filter(n=>n.date===courseNotes[0]?.date),recentCourseNotes:recent,
-    pendingAssessmentNotices:pendingNotices,datingLimitation:'Legacy course items lack publication times. Digest order does not establish publication order.',upcomingAssessments:upcoming};
+    selectionRule:'Newest subject-specific dated academic announcement, otherwise newest observed course batch. Tied course items are listed together. Literal newest feed announcement is in newestDatedAnnouncement.',
+    newestDatedAnnouncement,
+    newestDatedAcademicAnnouncement:newestAnnouncement,
+    pendingAssessmentNotices:pendingNotices,
+    datingLimitation:'Legacy course items lack publication times. Digest order does not establish publication order.',
+    upcomingAssessments:upcoming,
+    newestObservedCourseNotes:courseNotes.filter(n=>n.date===courseNotes[0]?.date),
+    recentCourseNotes:recent};
 }
 write('docs/indexes/catalog.json',json(catalog));
 const manifestPath='docs/text/manifest.json';

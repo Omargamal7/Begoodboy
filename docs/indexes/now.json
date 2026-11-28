@@ -14,7 +14,16 @@
         "docTextPath": "grade-5/updates.json",
         "docTextLine": 8
       },
-      "selectionRule": "Newest subject-specific dated academic announcement, otherwise newest observed course batch. Tied course items are listed together.",
+      "selectionRule": "Newest subject-specific dated academic announcement, otherwise newest observed course batch. Tied course items are listed together. Literal newest feed announcement is in newestDatedAnnouncement.",
+      "newestDatedAnnouncement": {
+        "title": "ICT November prim 5",
+        "date": "2026-11-26T10:51:04.372Z",
+        "dateSource": "publishedAt",
+        "subject": "computer",
+        "fullText": "Please be informed that the Primary 5 ICT exam has been postponed. The assessment will now take place during the regular class session Sunday, 6 December 2026 Please make sure to review the covered material and come prepared with all required materials.",
+        "docTextPath": "grade-5/updates.json",
+        "docTextLine": 8
+      },
       "newestDatedAcademicAnnouncement": {
         "title": "ICT November prim 5",
         "date": "2026-11-26T10:51:04.372Z",
@@ -24,53 +33,6 @@
         "docTextPath": "grade-5/updates.json",
         "docTextLine": 8
       },
-      "newestObservedCourseNotes": [
-        {
-          "title": "شيت الصف الخامس",
-          "subject": "prim5 A Arabic",
-          "date": "2026-11-26T19:38:15.000Z",
-          "dateSource": "first observed in Git",
-          "docTextPath": "grade-5/docs/452683228399051596.md",
-          "docTextLine": 1,
-          "needsManualSourceUpload": false,
-          "needsVerification": true,
-          "hasExtraction": true
-        },
-        {
-          "title": "ماتم تدريسه من 22/11إلي 26/11 تم الانتهاء من الوحة الثانية ونص الاستماع في الوحدة الثالثة",
-          "subject": "prim5 A Arabic",
-          "date": "2026-11-26T19:38:15.000Z",
-          "dateSource": "first observed in Git",
-          "docTextPath": "grade-5/updates.json",
-          "docTextLine": 592,
-          "needsManualSourceUpload": false,
-          "needsVerification": true,
-          "hasExtraction": false
-        },
-        {
-          "title": "Gr. 5 Weekly Outline Term 1 Week 10",
-          "subject": "Prim5 A English AL",
-          "date": "2026-11-26T19:38:15.000Z",
-          "dateSource": "first observed in Git",
-          "docTextPath": "grade-5/updates.json",
-          "docTextLine": 937,
-          "needsManualSourceUpload": true,
-          "needsVerification": true,
-          "hasExtraction": false
-        },
-        {
-          "title": "Classes 5 A , B , E , F started the lesson of farm animals S 57 HW study for the exam",
-          "subject": "prim5 A German",
-          "date": "2026-11-26T19:38:15.000Z",
-          "dateSource": "first observed in Git",
-          "docTextPath": "grade-5/updates.json",
-          "docTextLine": 1472,
-          "needsManualSourceUpload": false,
-          "needsVerification": true,
-          "hasExtraction": false
-        }
-      ],
-      "recentCourseNotes": [],
       "pendingAssessmentNotices": [],
       "datingLimitation": "Legacy course items lack publication times. Digest order does not establish publication order.",
       "upcomingAssessments": [
@@ -315,241 +277,86 @@
           "recommendedCheckCmd": "node tools/check/pack.mjs grade-5/computer/assessments/2026-12-06-monthly-review.html",
           "recommendedTemplate": "scope-revision"
         }
-      ]
+      ],
+      "newestObservedCourseNotes": [
+        {
+          "title": "شيت الصف الخامس",
+          "subject": "prim5 A Arabic",
+          "date": "2026-11-26T19:38:15.000Z",
+          "dateSource": "first observed in Git",
+          "docTextPath": "grade-5/docs/452683228399051596.md",
+          "docTextLine": 1,
+          "needsManualSourceUpload": false,
+          "needsVerification": true,
+          "hasExtraction": true
+        },
+        {
+          "title": "ماتم تدريسه من 22/11إلي 26/11 تم الانتهاء من الوحة الثانية ونص الاستماع في الوحدة الثالثة",
+          "subject": "prim5 A Arabic",
+          "date": "2026-11-26T19:38:15.000Z",
+          "dateSource": "first observed in Git",
+          "docTextPath": "grade-5/updates.json",
+          "docTextLine": 592,
+          "needsManualSourceUpload": false,
+          "needsVerification": true,
+          "hasExtraction": false
+        },
+        {
+          "title": "Gr. 5 Weekly Outline Term 1 Week 10",
+          "subject": "Prim5 A English AL",
+          "date": "2026-11-26T19:38:15.000Z",
+          "dateSource": "first observed in Git",
+          "docTextPath": "grade-5/updates.json",
+          "docTextLine": 937,
+          "needsManualSourceUpload": true,
+          "needsVerification": true,
+          "hasExtraction": false
+        },
+        {
+          "title": "Classes 5 A , B , E , F started the lesson of farm animals S 57 HW study for the exam",
+          "subject": "prim5 A German",
+          "date": "2026-11-26T19:38:15.000Z",
+          "dateSource": "first observed in Git",
+          "docTextPath": "grade-5/updates.json",
+          "docTextLine": 1472,
+          "needsManualSourceUpload": false,
+          "needsVerification": true,
+          "hasExtraction": false
+        }
+      ],
+      "recentCourseNotes": []
     },
     "grade-6": {
       "lastFeedChange": "2026-11-26T21:38:15+02:00",
       "staleWarning": false,
       "newestNote": {
-        "title": "تدريبات على كان وأخواتها",
-        "subject": "prim6 G Arabic",
-        "date": "2026-11-26T19:38:15.000Z",
-        "dateSource": "first observed in Git",
-        "docTextPath": "grade-6/docs/452681691639619597.md",
-        "docTextLine": 1,
-        "needsManualSourceUpload": false,
-        "needsVerification": true,
-        "hasExtraction": true
-      },
-      "selectionRule": "Newest subject-specific dated academic announcement, otherwise newest observed course batch. Tied course items are listed together.",
-      "newestDatedAcademicAnnouncement": {
         "title": "Important Announcement",
         "date": "2026-11-25T13:57:10.309Z",
         "dateSource": "publishedAt",
-        "subject": "general",
+        "subject": "english",
         "fullText": "Dear Parents of Primary 4–6 Students, Kindly be informed that tomorrow’s A-Level monthly test will be conducted over three consecutive sessions: the 2nd, 3rd, and 4th sessions. Your cooperation and understanding are greatly appreciated. Best regards, English Language Arts Department Primary School Administration",
         "docTextPath": "grade-6/updates.json",
         "docTextLine": 17
       },
-      "newestObservedCourseNotes": [
-        {
-          "title": "تدريبات على كان وأخواتها",
-          "subject": "prim6 G Arabic",
-          "date": "2026-11-26T19:38:15.000Z",
-          "dateSource": "first observed in Git",
-          "docTextPath": "grade-6/docs/452681691639619597.md",
-          "docTextLine": 1,
-          "needsManualSourceUpload": false,
-          "needsVerification": true,
-          "hasExtraction": true
-        },
-        {
-          "title": "إجابة تدريبات كان وأخواتها",
-          "subject": "prim6 G Arabic",
-          "date": "2026-11-26T19:38:15.000Z",
-          "dateSource": "first observed in Git",
-          "docTextPath": "grade-6/docs/452681190822944486.md",
-          "docTextLine": 1,
-          "needsManualSourceUpload": false,
-          "needsVerification": true,
-          "hasExtraction": true
-        },
-        {
-          "title": "تدريبات كان وأخواتها",
-          "subject": "prim6 G Arabic",
-          "date": "2026-11-26T19:38:15.000Z",
-          "dateSource": "first observed in Git",
-          "docTextPath": "grade-6/docs/452681190822944485.md",
-          "docTextLine": 1,
-          "needsManualSourceUpload": false,
-          "needsVerification": true,
-          "hasExtraction": true
-        },
-        {
-          "title": "ماتم تدريسه من 22/11إلي 26/11 تم الانتهاء من الوحة الثانية ونص الاستماع في الوحدة الثالثة درس كان وأخواتها درس ما وراء الكاميرا",
-          "subject": "prim6 G Arabic",
-          "date": "2026-11-26T19:38:15.000Z",
-          "dateSource": "first observed in Git",
-          "docTextPath": "grade-6/updates.json",
-          "docTextLine": 635,
-          "needsManualSourceUpload": false,
-          "needsVerification": true,
-          "hasExtraction": false
-        },
-        {
-          "title": "weekly assessment 2",
-          "subject": "prim6 G Computer",
-          "date": "2026-11-26T19:38:15.000Z",
-          "dateSource": "first observed in Git",
-          "docTextPath": "grade-6/updates.json",
-          "docTextLine": 776,
-          "needsManualSourceUpload": false,
-          "needsVerification": true,
-          "hasExtraction": false
-        },
-        {
-          "title": "weekly assessment 3",
-          "subject": "prim6 G Computer",
-          "date": "2026-11-26T19:38:15.000Z",
-          "dateSource": "first observed in Git",
-          "docTextPath": "grade-6/updates.json",
-          "docTextLine": 783,
-          "needsManualSourceUpload": false,
-          "needsVerification": true,
-          "hasExtraction": false
-        },
-        {
-          "title": "weekly assessment 4",
-          "subject": "prim6 G Computer",
-          "date": "2026-11-26T19:38:15.000Z",
-          "dateSource": "first observed in Git",
-          "docTextPath": "grade-6/updates.json",
-          "docTextLine": 790,
-          "needsManualSourceUpload": false,
-          "needsVerification": true,
-          "hasExtraction": false
-        },
-        {
-          "title": "weekly assessment 5",
-          "subject": "prim6 G Computer",
-          "date": "2026-11-26T19:38:15.000Z",
-          "dateSource": "first observed in Git",
-          "docTextPath": "grade-6/updates.json",
-          "docTextLine": 797,
-          "needsManualSourceUpload": false,
-          "needsVerification": true,
-          "hasExtraction": false
-        },
-        {
-          "title": "Gr. 6 Weekly Outline Term 1 Week 10",
-          "subject": "Prim6 G English AL",
-          "date": "2026-11-26T19:38:15.000Z",
-          "dateSource": "first observed in Git",
-          "docTextPath": "grade-6/updates.json",
-          "docTextLine": 1018,
-          "needsManualSourceUpload": true,
-          "needsVerification": true,
-          "hasExtraction": false
-        },
-        {
-          "title": "Monthly_Practice_Test_2_Model_Answers",
-          "subject": "Prim6 G Science",
-          "date": "2026-11-26T19:38:15.000Z",
-          "dateSource": "first observed in Git",
-          "docTextPath": "grade-6/updates.json",
-          "docTextLine": 1988,
-          "needsManualSourceUpload": true,
-          "needsVerification": true,
-          "hasExtraction": false
-        },
-        {
-          "title": "Assessment book model answers p.39 ,40, 41, 42",
-          "subject": "Prim6 G Science",
-          "date": "2026-11-26T19:38:15.000Z",
-          "dateSource": "first observed in Git",
-          "docTextPath": "grade-6/updates.json",
-          "docTextLine": 1998,
-          "needsManualSourceUpload": true,
-          "needsVerification": true,
-          "hasExtraction": false
-        }
-      ],
-      "recentCourseNotes": [
-        {
-          "title": "تدريبات على كان وأخواتها",
-          "course": "prim6 G Arabic",
-          "docTextPath": "grade-6/docs/452681691639619597.md",
-          "docTextLine": 1,
-          "needsVerification": true
-        },
-        {
-          "title": "إجابة تدريبات كان وأخواتها",
-          "course": "prim6 G Arabic",
-          "docTextPath": "grade-6/docs/452681190822944486.md",
-          "docTextLine": 1,
-          "needsVerification": true
-        },
-        {
-          "title": "تدريبات كان وأخواتها",
-          "course": "prim6 G Arabic",
-          "docTextPath": "grade-6/docs/452681190822944485.md",
-          "docTextLine": 1,
-          "needsVerification": true
-        },
-        {
-          "title": "ماتم تدريسه من 22/11إلي 26/11 تم الانتهاء من الوحة الثانية ونص الاستماع في الوحدة الثالثة درس كان وأخواتها درس ما وراء الكاميرا",
-          "course": "prim6 G Arabic",
-          "docTextPath": "latest-summary.md",
-          "docTextLine": 10,
-          "needsVerification": true
-        },
-        {
-          "title": "weekly assessment 2",
-          "course": "prim6 G Computer",
-          "docTextPath": "latest-summary.md",
-          "docTextLine": 11,
-          "needsVerification": true
-        },
-        {
-          "title": "weekly assessment 3",
-          "course": "prim6 G Computer",
-          "docTextPath": "latest-summary.md",
-          "docTextLine": 12,
-          "needsVerification": true
-        },
-        {
-          "title": "weekly assessment 4",
-          "course": "prim6 G Computer",
-          "docTextPath": "latest-summary.md",
-          "docTextLine": 13,
-          "needsVerification": true
-        },
-        {
-          "title": "weekly assessment 5",
-          "course": "prim6 G Computer",
-          "docTextPath": "latest-summary.md",
-          "docTextLine": 14,
-          "needsVerification": true
-        },
-        {
-          "title": "Week 10",
-          "course": "Prim6 G English AL",
-          "docTextPath": "latest-summary.md",
-          "docTextLine": 15,
-          "needsVerification": true
-        },
-        {
-          "title": "Gr. 6 Weekly Outline Term 1 Week 10",
-          "course": "Prim6 G English AL",
-          "docTextPath": "latest-summary.md",
-          "docTextLine": 16,
-          "needsVerification": true
-        },
-        {
-          "title": "Monthly_Practice_Test_2_Model_Answers",
-          "course": "Prim6 G Science",
-          "docTextPath": "latest-summary.md",
-          "docTextLine": 17,
-          "needsVerification": true
-        },
-        {
-          "title": "Assessment book model answers p.39 ,40, 41, 42",
-          "course": "Prim6 G Science",
-          "docTextPath": "latest-summary.md",
-          "docTextLine": 18,
-          "needsVerification": true
-        }
-      ],
+      "selectionRule": "Newest subject-specific dated academic announcement, otherwise newest observed course batch. Tied course items are listed together. Literal newest feed announcement is in newestDatedAnnouncement.",
+      "newestDatedAnnouncement": {
+        "title": "Important Announcement",
+        "date": "2026-11-26T07:30:33.972Z",
+        "dateSource": "publishedAt",
+        "subject": "general",
+        "fullText": "السادة اولياء الامور الافاضل برجاء العلم انه قد تم توزيع كارنيهات التأمين الصحى على الطلاب بجميع المراحل (الذين قاموا بإرسال صورة لعمل الكارنية )",
+        "docTextPath": "grade-6/updates.json",
+        "docTextLine": 8
+      },
+      "newestDatedAcademicAnnouncement": {
+        "title": "Important Announcement",
+        "date": "2026-11-25T13:57:10.309Z",
+        "dateSource": "publishedAt",
+        "subject": "english",
+        "fullText": "Dear Parents of Primary 4–6 Students, Kindly be informed that tomorrow’s A-Level monthly test will be conducted over three consecutive sessions: the 2nd, 3rd, and 4th sessions. Your cooperation and understanding are greatly appreciated. Best regards, English Language Arts Department Primary School Administration",
+        "docTextPath": "grade-6/updates.json",
+        "docTextLine": 17
+      },
       "pendingAssessmentNotices": [],
       "datingLimitation": "Legacy course items lack publication times. Digest order does not establish publication order.",
       "upcomingAssessments": [
@@ -604,7 +411,7 @@
             "grade-6/arabic/assessments/2026-11-29-kana.html"
           ],
           "missingDeliverables": [
-            "Complete scope revision after original notice verification"
+            "Partial coverage exists (grade-6/arabic/assessments/2026-11-29-kana.html); complete scope revision still missing after original notice verification"
           ],
           "recommendedRecipe": "docs/authoring/pipeline.md",
           "recommendedInitCmd": "node tools/build/study-pack.mjs --init grade-6 arabic 2026-11-29 monthly-review",
@@ -822,6 +629,215 @@
           "recommendedBuilderCmd": "node tools/build/study-pack.mjs tools/source/revision/grade-6-computer-2026-12-06-monthly-review.json",
           "recommendedCheckCmd": "node tools/check/pack.mjs grade-6/computer/assessments/2026-12-06-monthly-review.html",
           "recommendedTemplate": "scope-revision"
+        }
+      ],
+      "newestObservedCourseNotes": [
+        {
+          "title": "تدريبات على كان وأخواتها",
+          "subject": "prim6 G Arabic",
+          "date": "2026-11-26T19:38:15.000Z",
+          "dateSource": "first observed in Git",
+          "docTextPath": "grade-6/docs/452681691639619597.md",
+          "docTextLine": 1,
+          "needsManualSourceUpload": false,
+          "needsVerification": true,
+          "hasExtraction": true
+        },
+        {
+          "title": "إجابة تدريبات كان وأخواتها",
+          "subject": "prim6 G Arabic",
+          "date": "2026-11-26T19:38:15.000Z",
+          "dateSource": "first observed in Git",
+          "docTextPath": "grade-6/docs/452681190822944486.md",
+          "docTextLine": 1,
+          "needsManualSourceUpload": false,
+          "needsVerification": true,
+          "hasExtraction": true
+        },
+        {
+          "title": "تدريبات كان وأخواتها",
+          "subject": "prim6 G Arabic",
+          "date": "2026-11-26T19:38:15.000Z",
+          "dateSource": "first observed in Git",
+          "docTextPath": "grade-6/docs/452681190822944485.md",
+          "docTextLine": 1,
+          "needsManualSourceUpload": false,
+          "needsVerification": true,
+          "hasExtraction": true
+        },
+        {
+          "title": "ماتم تدريسه من 22/11إلي 26/11 تم الانتهاء من الوحة الثانية ونص الاستماع في الوحدة الثالثة درس كان وأخواتها درس ما وراء الكاميرا",
+          "subject": "prim6 G Arabic",
+          "date": "2026-11-26T19:38:15.000Z",
+          "dateSource": "first observed in Git",
+          "docTextPath": "grade-6/updates.json",
+          "docTextLine": 635,
+          "needsManualSourceUpload": false,
+          "needsVerification": true,
+          "hasExtraction": false
+        },
+        {
+          "title": "weekly assessment 2",
+          "subject": "prim6 G Computer",
+          "date": "2026-11-26T19:38:15.000Z",
+          "dateSource": "first observed in Git",
+          "docTextPath": "grade-6/updates.json",
+          "docTextLine": 776,
+          "needsManualSourceUpload": false,
+          "needsVerification": true,
+          "hasExtraction": false
+        },
+        {
+          "title": "weekly assessment 3",
+          "subject": "prim6 G Computer",
+          "date": "2026-11-26T19:38:15.000Z",
+          "dateSource": "first observed in Git",
+          "docTextPath": "grade-6/updates.json",
+          "docTextLine": 783,
+          "needsManualSourceUpload": false,
+          "needsVerification": true,
+          "hasExtraction": false
+        },
+        {
+          "title": "weekly assessment 4",
+          "subject": "prim6 G Computer",
+          "date": "2026-11-26T19:38:15.000Z",
+          "dateSource": "first observed in Git",
+          "docTextPath": "grade-6/updates.json",
+          "docTextLine": 790,
+          "needsManualSourceUpload": false,
+          "needsVerification": true,
+          "hasExtraction": false
+        },
+        {
+          "title": "weekly assessment 5",
+          "subject": "prim6 G Computer",
+          "date": "2026-11-26T19:38:15.000Z",
+          "dateSource": "first observed in Git",
+          "docTextPath": "grade-6/updates.json",
+          "docTextLine": 797,
+          "needsManualSourceUpload": false,
+          "needsVerification": true,
+          "hasExtraction": false
+        },
+        {
+          "title": "Gr. 6 Weekly Outline Term 1 Week 10",
+          "subject": "Prim6 G English AL",
+          "date": "2026-11-26T19:38:15.000Z",
+          "dateSource": "first observed in Git",
+          "docTextPath": "grade-6/updates.json",
+          "docTextLine": 1018,
+          "needsManualSourceUpload": true,
+          "needsVerification": true,
+          "hasExtraction": false
+        },
+        {
+          "title": "Monthly_Practice_Test_2_Model_Answers",
+          "subject": "Prim6 G Science",
+          "date": "2026-11-26T19:38:15.000Z",
+          "dateSource": "first observed in Git",
+          "docTextPath": "grade-6/updates.json",
+          "docTextLine": 1988,
+          "needsManualSourceUpload": true,
+          "needsVerification": true,
+          "hasExtraction": false
+        },
+        {
+          "title": "Assessment book model answers p.39 ,40, 41, 42",
+          "subject": "Prim6 G Science",
+          "date": "2026-11-26T19:38:15.000Z",
+          "dateSource": "first observed in Git",
+          "docTextPath": "grade-6/updates.json",
+          "docTextLine": 1998,
+          "needsManualSourceUpload": true,
+          "needsVerification": true,
+          "hasExtraction": false
+        }
+      ],
+      "recentCourseNotes": [
+        {
+          "title": "تدريبات على كان وأخواتها",
+          "course": "prim6 G Arabic",
+          "docTextPath": "grade-6/docs/452681691639619597.md",
+          "docTextLine": 1,
+          "needsVerification": true
+        },
+        {
+          "title": "إجابة تدريبات كان وأخواتها",
+          "course": "prim6 G Arabic",
+          "docTextPath": "grade-6/docs/452681190822944486.md",
+          "docTextLine": 1,
+          "needsVerification": true
+        },
+        {
+          "title": "تدريبات كان وأخواتها",
+          "course": "prim6 G Arabic",
+          "docTextPath": "grade-6/docs/452681190822944485.md",
+          "docTextLine": 1,
+          "needsVerification": true
+        },
+        {
+          "title": "ماتم تدريسه من 22/11إلي 26/11 تم الانتهاء من الوحة الثانية ونص الاستماع في الوحدة الثالثة درس كان وأخواتها درس ما وراء الكاميرا",
+          "course": "prim6 G Arabic",
+          "docTextPath": "latest-summary.md",
+          "docTextLine": 10,
+          "needsVerification": true
+        },
+        {
+          "title": "weekly assessment 2",
+          "course": "prim6 G Computer",
+          "docTextPath": "latest-summary.md",
+          "docTextLine": 11,
+          "needsVerification": true
+        },
+        {
+          "title": "weekly assessment 3",
+          "course": "prim6 G Computer",
+          "docTextPath": "latest-summary.md",
+          "docTextLine": 12,
+          "needsVerification": true
+        },
+        {
+          "title": "weekly assessment 4",
+          "course": "prim6 G Computer",
+          "docTextPath": "latest-summary.md",
+          "docTextLine": 13,
+          "needsVerification": true
+        },
+        {
+          "title": "weekly assessment 5",
+          "course": "prim6 G Computer",
+          "docTextPath": "latest-summary.md",
+          "docTextLine": 14,
+          "needsVerification": true
+        },
+        {
+          "title": "Week 10",
+          "course": "Prim6 G English AL",
+          "docTextPath": "latest-summary.md",
+          "docTextLine": 15,
+          "needsVerification": true
+        },
+        {
+          "title": "Gr. 6 Weekly Outline Term 1 Week 10",
+          "course": "Prim6 G English AL",
+          "docTextPath": "latest-summary.md",
+          "docTextLine": 16,
+          "needsVerification": true
+        },
+        {
+          "title": "Monthly_Practice_Test_2_Model_Answers",
+          "course": "Prim6 G Science",
+          "docTextPath": "latest-summary.md",
+          "docTextLine": 17,
+          "needsVerification": true
+        },
+        {
+          "title": "Assessment book model answers p.39 ,40, 41, 42",
+          "course": "Prim6 G Science",
+          "docTextPath": "latest-summary.md",
+          "docTextLine": 18,
+          "needsVerification": true
         }
       ]
     }
