@@ -11,7 +11,19 @@ Centralized, privacy-sanitized study hub for **Grade 6** and **Grade 5** combini
 
 ---
 
-## Active Week — Week 10 (Sun 22 Nov – Thu 26 Nov 2026)
+<!-- AUTO:NOW -->
+## School updates for 2026-11-28
+
+- **grade-5** · 2026-11-29 · arabic, religion.
+- **grade-6** · 2026-11-29 · arabic, religion.
+
+[Assessment evidence](docs/indexes/now.json) · [Lesson catalog](docs/indexes/catalog.json) · [School sources](docs/indexes/sources.json)
+<!-- END AUTO:NOW -->
+
+<details>
+<summary>Archived November 2026 subject notes and weekly homework rhythm</summary>
+
+### Week 10 (Sun 22 Nov – Thu 26 Nov 2026)
 > *Week numbering note: English AL Weekly Outlines label 15–19 Nov as Week 9, making **22–26 Nov = Week 10** (Math course notes started counting one week earlier, labelling 15–19 Nov as Week 10 / 22–26 Nov as Week 11).*
 >
 > **Week 10 Exam Note**: No regular weekly quizzes this week (monthly exams start next week), **except the English A-Level (AL) Monthly Test on Thursday, 26 Nov 2026 (2nd, 3rd & 4th sessions)** for both Grade 6 and Grade 5. English O-Level (OL) is on **Tuesday, 1 Dec 2026**.
@@ -33,7 +45,7 @@ Centralized, privacy-sanitized study hub for **Grade 6** and **Grade 5** combini
 | :--- | :--- | :--- |
 | **Arabic** | [`grade-5/arabic/`](grade-5/arabic/) | Nov test revision ([Scope PDF](grade-5/docs/451609875122789578.md)) |
 | **Computer (ICT)** | [`grade-5/computer/`](grade-5/computer/) | ICT Nov exam notice (exam 6–10 Dec) |
-| **English AL** | [`grade-5/english/`](grade-5/english/) | [Nov AL Scope PDF](grade-5/docs/449807784490345089.md) · [English Fieldbook](grade-5/english/packs/october-fieldbook.html) |
+| **English AL** | [`grade-5/english/`](grade-5/english/) | [Nov AL Scope PDF](grade-5/docs/449807784490345089.md) · [English Fieldbook](grade-5/english/packs/october-revision.html) |
 | **English OL** | [`grade-5/english/sources/ordinary-level/`](grade-5/english/sources/ordinary-level/) | Nov test prep |
 | **German** | [`grade-5/german/`](grade-5/german/) | Numbers & Family / Booklet & Revision ([German Pack](grade-5/german/packs/october-revision.html)) |
 | **Mathematics** | [`grade-5/mathematics/`](grade-5/mathematics/) | Nov test prep · [Number Lab](grade-5/mathematics/assessments/2026-11-14-assessment/grade-5-number-lab.html) |
@@ -50,7 +62,7 @@ Centralized, privacy-sanitized study hub for **Grade 6** and **Grade 5** combini
 | **Wednesday** | Social Studies **Quiz** | Social Studies **Quiz** *(German class day)* |
 | **Thursday** | Religion **Quiz** | Science **Quiz** & **HW Due** · Religion **Quiz** |
 
-### Upcoming — Week 11: November Monthly Tests (29 Nov – 3 Dec 2026)
+### Week 11: November Monthly Tests (29 Nov – 3 Dec 2026)
 Official schedules: **[Grade 6 Schedule PDF](grade-6/docs/452327066164050843.md)** · **[Grade 5 Schedule PDF](grade-5/docs/452326834579749715.md)**
 
 | Day | Date | Subjects (Both Grades) |
@@ -63,6 +75,8 @@ Official schedules: **[Grade 6 Schedule PDF](grade-6/docs/452327066164050843.md)
 | **Sun–Thu** | 6–10 Dec 2026 | ICT test (during class sessions) |
 
 ---
+
+</details>
 
 ## Clickable Repository Index
 

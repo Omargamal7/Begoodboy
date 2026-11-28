@@ -7,7 +7,7 @@ description: Use when building or updating an interactive study page or lesson s
 
 Pinned on 19 Nov 2026 from the skill hunt of 16-17 Nov 2026, which covered installed skills and skills on GitHub. The third-party skills sit unchanged in `.claude/skills/`; their sources and licences are listed in `.claude/THIRD_PARTY_SKILLS.md`.
 
-Read these first: `docs/structure.md` (where files go), `docs/authoring.md` (engine lesson sheets, `Q.open`, the children's profiles) and `tools/README.md` (builds and checks). This skill adds a pinned skill to each stage; it does not replace those documents.
+Start with docs/indexes/now.json and docs/authoring/pipeline.md. Use the stage notes below for detailed teaching and accessibility checks.
 
 ## Rules for every page
 
