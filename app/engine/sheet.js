@@ -216,13 +216,37 @@
       return '<button class="tile" id="rw-' + r.id + '" aria-pressed="' + (r.id === reward.id) + '">' + icon(r.icon) + "<span>" + esc(r.label) + "</span></button>";
     }).join("");
     var notes = L.parentNotes.map(function (t) { return "<li>" + md(t) + "</li>"; }).join("");
+    var earlier = [];
+    Object.values(window.LESSONS)
+      .filter(function (lesson) {
+        return lesson.id !== L.id && lesson.grade === L.grade && lesson.subject === L.subject &&
+          (typeof lesson.order !== "number" || typeof L.order !== "number" || lesson.order < L.order);
+      })
+      .sort(function (a, b) { return (a.order || 0) - (b.order || 0); })
+      .forEach(function (lesson) {
+        var done = load(lesson.id).done || {};
+        lesson.sittings.forEach(function (sitting, index) {
+          if (!done[index + 1]) return;
+          sitting.screens.forEach(function (q) {
+            if (q.practice || q.answer == null || !q.right || (q.type !== "mcq" && q.type !== "tf")) return;
+            earlier.push({ prompt: q.stem, answer: q.right, where: lesson.where });
+          });
+        });
+      });
+    var warmup = earlier.length ? '<details><summary>Warm up with earlier questions</summary><p>Say the answer before opening each card.</p>' +
+      earlier.slice(-5).map(function (q) {
+        return '<details><summary>' + esc(q.prompt) + '</summary><p>' + md(q.answer) + '</p><small>' + esc(q.where) + '</small></details>';
+      }).join('') + '</details>' : '';
     var refs = L.references && L.references.length ? '<details class="source-pages"><summary>See the original school pages</summary>' + figures({ figures: L.references }) + '</details>' : '';
     frame(
       '<p class="eyebrow">' + esc(L.where) + "</p><h2>" + esc(L.title) + "</h2>" +
       "<p>Choose the sitting for today.</p><div class=\"tiles\">" + sits + "</div>" +
       "<p>Choose the reward for the Then box.</p><div class=\"tiles\">" + rewards + "</div>" +
       '<details class="parent-notes"><summary>Notes for the parent</summary><ul>' + notes + "</ul></details>" +
-      refs +
+      warmup + refs + (mem.misses && Object.keys(mem.misses).length ?
+        '<details class="missed-review"><summary>Review missed questions</summary>' + Object.values(mem.misses).slice(-5).map(function (m) {
+          return '<details><summary>' + esc(m.stem) + '</summary><p>' + esc(m.answer) + '</p></details>';
+        }).join('') + '<label>Export Missed Items (JSON)<textarea id="misses-json" readonly>' + esc(JSON.stringify(Object.values(mem.misses), null, 2)) + '</textarea></label><p><button type="button" id="copy-misses">Copy missed items JSON</button><span id="copy-misses-status" role="status"></span></p></details>' : '') +
       '<div class="row"><button id="surprise">Show the surprise card</button><a class="btn" href="#">Go to all lessons</a></div>',
       1
     );
@@ -231,6 +255,21 @@
       on("rw-" + r.id, function () { reward = r; mem.reward = r.id; save(); startPage(); });
     });
     on("surprise", surprisePage);
+    if ($("copy-misses")) on("copy-misses", function () {
+      var box = $("misses-json");
+      if (!box) return;
+      box.focus();
+      box.select();
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(box.value).then(function () {
+          if ($("copy-misses-status")) $("copy-misses-status").textContent = " Copied.";
+        }, function () {
+          if ($("copy-misses-status")) $("copy-misses-status").textContent = " Selected JSON above.";
+        });
+      } else if ($("copy-misses-status")) {
+        $("copy-misses-status").textContent = " Selected JSON above.";
+      }
+    });
   }
   function surprisePage() {
     frame('<div class="fact">' + icon("surprise", "big-ic") + '<div class="lines"><h2>Surprise</h2><p>Today something is different.</p><p>Your parent will tell you what it is.</p></div></div>' +
@@ -409,6 +448,12 @@
           if (scored && S.firstTry) S.right++;
           finish(k, "<strong>Yes.</strong> " + md(sc.right));
         } else {
+          if (scored && S.firstTry) {
+            var itemId = JSON.stringify([L.id, sc.fact, sc.stem]);
+            mem.misses = mem.misses || {};
+            mem.misses[itemId] = { itemId: itemId, lesson: L.id, stem: sc.stem, answer: opts[answer].label, fact: sc.fact };
+            save();
+          }
           S.firstTry = false;
           if (sc.fact) RENDER.fact({ id: sc.fact }, part, true);
           else { $("fb").innerHTML = '<div class="feedback">' + md(sc.hint || "Look again and try another answer.") + "</div>"; say(plain(sc.hint || "Try another answer.")); }

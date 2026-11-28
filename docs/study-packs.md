@@ -17,14 +17,12 @@ Each HTML file contains its own code. The English fieldbooks and older assessmen
 - [Grade 5 — German October revision](../grade-5/german/packs/october-revision.html)
 - [Grade 5 class German — optional Arabic](../grade-5/german/packs/class/october-arabic-help.html)
 
-The older fieldbooks below remain available. Use the dated [English](provenance/portal/2026-10-19-english/README.md) and German records for coverage, disputed answers and verification limits. Archive reconciliation is tracked [separately](provenance/portal/2026-10-20-reconciliation/README.md).
+The standalone English fieldbooks were consolidated into the complete English revision packs above; other October packs remain available below. Use the dated [English](provenance/portal/2026-10-19-english/README.md) and German records for coverage, disputed answers and verification limits. Archive reconciliation is tracked [separately](provenance/portal/2026-10-20-reconciliation/README.md).
 
 | Child | Pack |
 |---|---|
 | Grade 5 (2026–2027) | [October lesson explanations and short assessments — 24 lessons](../grade-5/revision/packs/october-lessons.html) |
 | Grade 6 | [October lesson explanations and short assessments — 24 lessons](../grade-6/revision/packs/october-lessons.html) |
-| Grade 5 (2026–2027) | [English Field Club — Units 1–3, 18 models](../grade-5/english/packs/october-fieldbook.html) |
-| Grade 6 | [English Field Club — Units 1–3, 9 models](../grade-6/english/packs/october-fieldbook.html) |
 | Grade 5 (2026–2027) | [Climate Quest assessment](../grade-5/social-studies/packs/climate-quest.html) |
 | Grade 5 (2026–2027) | [Science Chapter 2 assessment revision](../grade-5/science/packs/chapter-02-assessment.html) |
 | Grade 5 (2026–2027) | [Egypt’s coordinates reference](../grade-5/social-studies/packs/egypt-coordinates.html) |

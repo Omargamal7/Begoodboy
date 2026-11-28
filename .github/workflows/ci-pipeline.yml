@@ -1,5 +1,7 @@
 name: Study hub checks
 on:
+  schedule:
+    - cron: "0 6 * * *"
   pull_request:
   push:
     branches: [main]
@@ -10,6 +12,8 @@ permissions:
 
 jobs:
   verify-skills:
+    needs: content
+    if: github.event_name != 'schedule' && needs.content.outputs.browser == 'true'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository (sparse, skip large PDFs)
@@ -24,7 +28,7 @@ jobs:
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: '22'
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -145,7 +149,7 @@ jobs:
         run: |
           browser=true
           if [[ "$GITHUB_EVENT_NAME" == push ]] && git cat-file -e "$BASE^{commit}" 2>/dev/null; then
-            if git diff --quiet "$BASE" HEAD -- app tools index.html ':(glob)grade-*/**/*.html'; then
+            if git diff --quiet "$BASE" HEAD -- app tools .claude .agents .github index.html ':(glob)grade-*/**/*.html'; then
               browser=false
             fi
           fi
@@ -153,7 +157,7 @@ jobs:
 
   lessons:
     needs: content
-    if: needs.content.outputs.browser == 'true'
+    if: github.event_name != 'schedule' && needs.content.outputs.browser == 'true'
     runs-on: ubuntu-latest
     strategy:
       matrix:
@@ -169,4 +173,48 @@ jobs:
           NODE_PATH: ${{ github.workspace }}/.claude/skills/playwright-skill/node_modules
         run: |
           node tools/check/lessons.js "${{ matrix.grade }}"
-          if [[ "${{ matrix.grade }}" == grade5 ]]; then node tools/check/german-revision.js; fi
+          if [[ "${{ matrix.grade }}" == grade5 ]]; then
+            node tools/check/german-revision.js
+            node tools/check/english-revision.js
+            node tools/check/english-interactions.js
+            node tools/check/english-class-interactions.js
+            node tools/check/climate-quiz.js
+            node tools/check/grade-5-coordinates.js
+            node tools/check/grade-5-science-ch2.js
+            node tools/check/pack.mjs grade-5/computer/packs/*.html grade-5/science/packs/english-term1/*.html grade-5/social-studies/packs/october-test-unit1-*.html grade-5/social-studies/packs/unit1-lesson*.html grade-5/english/packs/october-revision.html grade-5/english/packs/class/october-arabic-help.html grade-5/german/packs/october-revision.html grade-5/german/packs/class/october-arabic-help.html
+          else
+            node tools/check/grammar-blocks.js
+            node tools/check/digestion.js
+            node tools/check/science.js
+            node tools/check/pack.mjs grade-6/computer/packs/*.html grade-6/arabic/assessments/*.html grade-6/social-studies/packs/october-test-unit1-*.html grade-6/social-studies/packs/unit1-lesson*.html grade-6/english/packs/october-revision.html grade-6/english/packs/class/october-arabic-help.html
+          fi
+
+
+  indexes:
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency:
+      group: academic-generated-files
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          node tools/index/build-indexes.mjs
+          node tools/index/build-indexes.mjs --check
+          git add README.md docs/indexes
+          if ! git diff --cached --quiet; then
+            git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -m "Refresh academic indexes"
+            git pull --rebase --autostash origin main
+            git push origin HEAD:main
+          fi
+          if [[ "$GITHUB_EVENT_NAME" == schedule ]]; then
+            node tools/index/build-indexes.mjs --check --fail-if-stale
+          fi
