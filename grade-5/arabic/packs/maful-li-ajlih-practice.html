@@ -1,0 +1,1683 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Al-Maf'ul li-Ajlih (المفعول لأجله) · Interactive Practice · Grade 5</title>
+<style>
+  :root {
+    --primary: #006b69;
+    --primary-dark: #004f4d;
+    --primary-soft: #e6f5f3;
+    --accent: #d97706;
+    --accent-soft: #fef3c7;
+    --success: #15803d;
+    --success-bg: #dcfce7;
+    --danger: #b91c1c;
+    --danger-bg: #fee2e2;
+    --ink: #17282e;
+    --muted: #526870;
+    --surface: #ffffff;
+    --bg: #f4f8f7;
+    --border: #cfe0dd;
+    --radius: 16px;
+    --shadow: 0 4px 14px rgba(13, 52, 54, 0.07);
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    color: var(--ink);
+    background: var(--bg);
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .ar {
+    font-family: 'Noto Naskh Arabic', 'Geeza Pro', 'Segoe UI', 'Tahoma', 'Arial', sans-serif;
+    direction: rtl;
+    unicode-bidi: isolate;
+    font-weight: 700;
+  }
+
+  .ar-block {
+    font-family: 'Noto Naskh Arabic', 'Geeza Pro', 'Segoe UI', 'Tahoma', 'Arial', sans-serif;
+    direction: rtl;
+    text-align: right;
+    font-size: 1.32rem;
+    line-height: 1.95;
+    font-weight: 700;
+  }
+
+  .u-target {
+    text-decoration: underline;
+    text-decoration-thickness: 3px;
+    text-underline-offset: 6px;
+    text-decoration-color: var(--accent);
+    background: var(--accent-soft);
+    padding: 0 6px;
+    border-radius: 6px;
+    color: #92400e;
+  }
+
+  .blank-slot {
+    display: inline-block;
+    min-width: 96px;
+    padding: 0 10px;
+    margin: 0 4px;
+    border-bottom: 3px dashed var(--primary);
+    color: var(--primary);
+    text-align: center;
+    border-radius: 6px 6px 0 0;
+    background: var(--primary-soft);
+  }
+
+  body.hide-trans .trans {
+    display: none !important;
+  }
+
+  /* Top Bar */
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(255, 255, 255, 0.96);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border);
+    padding: 12px 16px;
+  }
+
+  .topbar-inner {
+    max-width: 980px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .header-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .brand h1 {
+    font-size: 1.15rem;
+    margin: 0;
+    color: var(--primary-dark);
+  }
+
+  .brand-sub {
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+
+  .controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .score-pill {
+    background: var(--primary-soft);
+    color: var(--primary-dark);
+    border: 1.5px solid var(--border);
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 0.9rem;
+  }
+
+  .btn-ctrl {
+    border: 1.5px solid var(--border);
+    background: #fff;
+    color: var(--ink);
+    padding: 7px 12px;
+    border-radius: 10px;
+    font-family: inherit;
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: background 0.15s, border-color 0.15s;
+  }
+
+  .btn-ctrl:hover { background: var(--primary-soft); border-color: var(--primary); }
+  .btn-ctrl.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+  .btn-ctrl.danger { color: var(--danger); }
+  .btn-ctrl.danger:hover { background: var(--danger-bg); border-color: var(--danger); }
+
+  .progress-wrap {
+    width: 100%;
+    height: 8px;
+    background: #dfecea;
+    border-radius: 999px;
+    overflow: hidden;
+  }
+
+  .progress-fill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #006b69, #10b981);
+    transition: width 0.3s ease;
+  }
+
+  /* Tabs */
+  .tabs-wrap {
+    max-width: 980px;
+    margin: 16px auto 0;
+    padding: 0 16px;
+  }
+
+  .tabs {
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    padding-bottom: 6px;
+    scrollbar-width: thin;
+  }
+
+  .tab-btn {
+    flex: 0 0 auto;
+    border: 1.5px solid var(--border);
+    background: var(--surface);
+    color: var(--muted);
+    padding: 10px 14px;
+    border-radius: 12px;
+    font-family: inherit;
+    font-size: 0.88rem;
+    font-weight: 700;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: all 0.15s;
+  }
+
+  .tab-btn:hover { border-color: var(--primary); color: var(--primary-dark); }
+  .tab-btn.active {
+    background: var(--primary);
+    color: #fff;
+    border-color: var(--primary);
+    box-shadow: 0 3px 10px rgba(0, 107, 105, 0.25);
+  }
+
+  .tab-badge {
+    background: rgba(0, 0, 0, 0.08);
+    padding: 1px 7px;
+    border-radius: 999px;
+    font-size: 0.76rem;
+  }
+
+  .tab-btn.active .tab-badge { background: rgba(255, 255, 255, 0.22); }
+
+  /* Main Container */
+  main {
+    max-width: 980px;
+    margin: 14px auto 48px;
+    padding: 0 16px;
+  }
+
+  .panel { display: none; }
+  .panel.active { display: block; }
+
+  .card {
+    background: var(--surface);
+    border: 1.5px solid var(--border);
+    border-radius: var(--radius);
+    padding: 20px;
+    margin-bottom: 16px;
+    box-shadow: var(--shadow);
+  }
+
+  .card h2 {
+    margin: 0 0 8px;
+    font-size: 1.2rem;
+    color: var(--primary-dark);
+  }
+
+  .card h3 {
+    margin: 0 0 8px;
+    font-size: 1.02rem;
+    color: var(--ink);
+  }
+
+  .subtitle {
+    margin: 0 0 14px;
+    color: var(--muted);
+    font-size: 0.94rem;
+  }
+
+  /* Study Guide Styles */
+  .rule-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 14px;
+    margin-bottom: 16px;
+  }
+
+  .rule-box {
+    background: var(--primary-soft);
+    border: 1.5px solid #b5dcd6;
+    border-radius: 14px;
+    padding: 16px;
+  }
+
+  .rule-box.warn {
+    background: var(--accent-soft);
+    border-color: #f3d082;
+  }
+
+  .rule-box ul {
+    margin: 8px 0 0;
+    padding-left: 18px;
+  }
+
+  .rule-box li { margin-bottom: 6px; }
+
+  .table-wrap { overflow-x: auto; }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.94rem;
+  }
+
+  th, td {
+    text-align: left;
+    padding: 11px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  th {
+    background: var(--primary-soft);
+    color: var(--primary-dark);
+    font-size: 0.86rem;
+  }
+
+  /* Flashcards */
+  .flash-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 12px;
+  }
+
+  .flashcard {
+    background: transparent;
+    perspective: 900px;
+    height: 116px;
+    cursor: pointer;
+    border: none;
+    padding: 0;
+    text-align: center;
+  }
+
+  .flashcard-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.45s;
+    transform-style: preserve-3d;
+  }
+
+  .flashcard.flipped .flashcard-inner { transform: rotateY(180deg); }
+
+  .flash-face {
+    position: absolute;
+    inset: 0;
+    backface-visibility: hidden;
+    border-radius: 14px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    border: 1.5px solid var(--border);
+  }
+
+  .flash-front {
+    background: #fff;
+    color: var(--primary-dark);
+  }
+
+  .flash-front .ar { font-size: 1.6rem; }
+  .flash-front small { font-size: 0.75rem; color: var(--muted); margin-top: 4px; }
+
+  .flash-back {
+    background: var(--primary);
+    color: #fff;
+    border-color: var(--primary-dark);
+    transform: rotateY(180deg);
+  }
+
+  .flash-back strong { font-size: 0.95rem; line-height: 1.25; }
+  .flash-back small { font-size: 0.78rem; opacity: 0.92; margin-top: 5px; }
+
+  /* Question Cards */
+  .q-card {
+    background: var(--surface);
+    border: 1.5px solid var(--border);
+    border-radius: var(--radius);
+    padding: 18px;
+    margin-bottom: 14px;
+    box-shadow: var(--shadow);
+  }
+
+  .q-card.correct { border-color: #86efac; background: #f8fff9; }
+  .q-card.wrong { border-color: #fca5a5; }
+
+  .q-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    font-size: 0.84rem;
+    color: var(--muted);
+    font-weight: 700;
+  }
+
+  .status-tag {
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-size: 0.78rem;
+  }
+  .status-tag.ok { background: var(--success-bg); color: var(--success); }
+  .status-tag.no { background: var(--danger-bg); color: var(--danger); }
+
+  .trans {
+    margin: 6px 0 12px;
+    color: var(--muted);
+    font-size: 0.92rem;
+  }
+
+  .opt-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 9px;
+    margin-top: 10px;
+  }
+
+  .opt-btn {
+    border: 1.5px solid var(--border);
+    background: #fff;
+    color: var(--ink);
+    padding: 11px 14px;
+    border-radius: 12px;
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.14s;
+    text-align: center;
+  }
+
+  .opt-btn:hover:not(:disabled) {
+    border-color: var(--primary);
+    background: var(--primary-soft);
+  }
+
+  .opt-btn.selected-ok {
+    background: var(--success-bg);
+    border-color: var(--success);
+    color: var(--success);
+  }
+
+  .opt-btn.selected-no {
+    background: var(--danger-bg);
+    border-color: var(--danger);
+    color: var(--danger);
+  }
+
+  .opt-btn.reveal-ok {
+    background: var(--success-bg);
+    border-color: var(--success);
+    color: var(--success);
+  }
+
+  .feedback {
+    margin-top: 12px;
+    padding: 11px 14px;
+    border-radius: 10px;
+    font-size: 0.92rem;
+    display: none;
+  }
+
+  .feedback.show { display: block; }
+  .feedback.ok { background: var(--success-bg); color: #14532d; border: 1px solid #86efac; }
+  .feedback.no { background: var(--danger-bg); color: #7f1d1d; border: 1px solid #fca5a5; }
+
+  /* Sentence Builder */
+  .builder-zone {
+    min-height: 60px;
+    background: #f8fbfa;
+    border: 2px dashed var(--border);
+    border-radius: 12px;
+    padding: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    direction: rtl;
+    align-items: center;
+    margin: 10px 0;
+  }
+
+  .word-bank {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    direction: rtl;
+    margin: 10px 0 12px;
+  }
+
+  .word-chip {
+    font-family: 'Noto Naskh Arabic', 'Geeza Pro', 'Segoe UI', 'Tahoma', sans-serif;
+    font-weight: 700;
+    font-size: 1.08rem;
+    background: #fff;
+    border: 1.5px solid var(--primary);
+    color: var(--primary-dark);
+    padding: 7px 14px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.1s, background 0.15s;
+  }
+
+  .word-chip:hover { background: var(--primary-soft); transform: translateY(-1px); }
+  .word-chip.in-zone { background: var(--primary); color: #fff; }
+  .word-chip.used { opacity: 0.35; pointer-events: none; }
+
+  .action-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 8px;
+  }
+
+  .btn-primary {
+    background: var(--primary);
+    color: #fff;
+    border: none;
+    padding: 9px 16px;
+    border-radius: 10px;
+    font-family: inherit;
+    font-weight: 700;
+    font-size: 0.9rem;
+    cursor: pointer;
+  }
+  .btn-primary:hover { background: var(--primary-dark); }
+
+  .btn-secondary {
+    background: #eef4f3;
+    color: var(--ink);
+    border: 1px solid var(--border);
+    padding: 9px 14px;
+    border-radius: 10px;
+    font-family: inherit;
+    font-weight: 700;
+    font-size: 0.9rem;
+    cursor: pointer;
+  }
+  .btn-secondary:hover { background: #e1ecea; }
+
+  /* Exam Quiz */
+  .exam-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+
+  .timer-pill {
+    background: #17282e;
+    color: #fff;
+    padding: 7px 14px;
+    border-radius: 999px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-weight: 700;
+    font-size: 0.95rem;
+  }
+
+  .q-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 16px;
+  }
+
+  .q-dot {
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    border: 1.5px solid var(--border);
+    background: #fff;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .q-dot.current { border-color: var(--primary); box-shadow: 0 0 0 2px rgba(0,107,105,0.2); }
+  .q-dot.answered { background: var(--primary-soft); color: var(--primary-dark); border-color: var(--primary); }
+  .q-dot.graded-ok { background: var(--success-bg); color: var(--success); border-color: var(--success); }
+  .q-dot.graded-no { background: var(--danger-bg); color: var(--danger); border-color: var(--danger); }
+
+  .grade-banner {
+    text-align: center;
+    padding: 20px;
+    border-radius: 14px;
+    background: var(--primary-soft);
+    border: 2px solid var(--primary);
+    margin-bottom: 16px;
+  }
+  .grade-letter {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: var(--primary-dark);
+    line-height: 1.1;
+  }
+
+  /* Modal */
+  .modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(16, 32, 36, 0.55);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    z-index: 100;
+  }
+  .modal-backdrop.open { display: flex; }
+  .modal {
+    background: #fff;
+    border-radius: 16px;
+    max-width: 400px;
+    width: 100%;
+    padding: 22px;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.25);
+  }
+  .modal h3 { margin: 0 0 8px; }
+  .modal p { margin: 0 0 18px; color: var(--muted); }
+  .modal-actions { display: flex; justify-content: flex-end; gap: 8px; }
+
+  @media (max-width: 600px) {
+    .brand h1 { font-size: 1.02rem; }
+    .ar-block { font-size: 1.18rem; }
+    .card, .q-card { padding: 15px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="header-row">
+      <div class="brand">
+        <div>
+          <h1>Al-Maf'ul li-Ajlih <span class="ar">(المفعول لأجله)</span></h1>
+          <div class="brand-sub">Grade 5 Arabic Grammar · Interactive English Guide &amp; Practice</div>
+        </div>
+      </div>
+      <div class="controls">
+        <span class="score-pill" id="scorePill">Score: 0 / 37</span>
+        <button class="btn-ctrl active" id="transToggle" type="button" aria-pressed="true">🌐 Translations: ON</button>
+        <button class="btn-ctrl danger" id="resetOpenBtn" type="button">↺ Reset</button>
+        <a class="btn-ctrl" href="../../../index.html">← Dashboard</a>
+      </div>
+    </div>
+    <div class="progress-wrap" aria-label="Overall progress">
+      <div class="progress-fill" id="progressFill"></div>
+    </div>
+  </div>
+</header>
+
+<div class="tabs-wrap">
+  <nav class="tabs" role="tablist" aria-label="Lesson sections">
+    <button class="tab-btn active" data-tab="guide" role="tab" aria-selected="true">📖 Study Guide</button>
+    <button class="tab-btn" data-tab="part1" role="tab" aria-selected="false">1. Fill Blanks <span class="tab-badge" id="badge-part1">0/10</span></button>
+    <button class="tab-btn" data-tab="part2" role="tab" aria-selected="false">2. Why Mansub? <span class="tab-badge" id="badge-part2">0/6</span></button>
+    <button class="tab-btn" data-tab="part3" role="tab" aria-selected="false">3. Fix Errors <span class="tab-badge" id="badge-part3">0/5</span></button>
+    <button class="tab-btn" data-tab="part4" role="tab" aria-selected="false">4. Sentence Builder <span class="tab-badge" id="badge-part4">0/8</span></button>
+    <button class="tab-btn" data-tab="exam" role="tab" aria-selected="false">📝 Exam Quiz <span class="tab-badge" id="badge-exam">0/8</span></button>
+  </nav>
+</div>
+
+<main>
+  <!-- STUDY GUIDE -->
+  <section class="panel active" id="panel-guide">
+    <div class="card">
+      <h2>What is Al-Maf'ul li-Ajlih <span class="ar">(المفعول لأجله)</span>?</h2>
+      <p class="subtitle">The <strong>Object of Purpose</strong> explains <strong>WHY</strong> an action happened. Turn off "Translations" in the top bar anytime to simulate real Arabic exam conditions.</p>
+
+      <div class="rule-grid">
+        <div class="rule-box">
+          <h3>🎯 The Golden Rule &amp; "Why?" Test</h3>
+          <ul>
+            <li>It is an <strong>indefinite noun</strong> (no <span class="ar">ال</span>).</li>
+            <li>Always <strong>Mansub</strong> (<span class="ar">منصوب وعلامة نصبه الفتحة</span>) with Fatha / Tanween Al-Fath.</li>
+            <li>Ask <strong>"Why?" (<span class="ar">لماذا؟</span>)</strong> before the verb — the answer is the Maf'ul li-Ajlih.</li>
+            <li>Example: <span class="ar">أذاكرُ <u>أملاً</u> في النجاح.</span> (I study <em>hoping</em> for success.)</li>
+          </ul>
+        </div>
+        <div class="rule-box warn">
+          <h3>⚠️ Tanween Al-Fath Spelling Trap</h3>
+          <ul>
+            <li><strong>Normal letters:</strong> Add an extra Alif (<span class="ar">ا</span>):<br><span class="ar">احترام ← احتراماً</span> &nbsp;|&nbsp; <span class="ar">حرص ← حرصاً</span></li>
+            <li><strong>Taa Marbuta (<span class="ar">ة</span>):</strong> NEVER add an extra Alif!<br>✅ <span class="ar">رغبةً ، خدمةً ، حمايةً</span> &nbsp;|&nbsp; ❌ <span class="ar">خدمةاً</span></li>
+            <li><strong>Hamza after Alif (<span class="ar">اء</span>):</strong> NEVER add an extra Alif!<br>✅ <span class="ar">وفاءً</span> &nbsp;|&nbsp; ❌ <span class="ar">وفاءاً</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <h3>Don't Confuse the 3 Mansub Cousins!</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Grammar Role</th>
+              <th>Question It Answers</th>
+              <th>Arabic Example</th>
+              <th>English Meaning</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Maf'ul li-Ajlih</strong><br><span class="ar">مفعول لأجله</span></td>
+              <td><strong>WHY?</strong> (<span class="ar">لماذا؟</span>)</td>
+              <td class="ar">أذاكرُ <u>أملاً</u> في النجاح.</td>
+              <td>I study <strong>hoping</strong> for success.</td>
+            </tr>
+            <tr>
+              <td><strong>Maf'ul Bihi</strong><br><span class="ar">مفعول به</span></td>
+              <td><strong>WHAT / WHOM?</strong> (<span class="ar">ماذا؟</span>)</td>
+              <td class="ar">يقرأُ التلميذُ <u>الكتابَ</u>.</td>
+              <td>The student reads <strong>the book</strong>.</td>
+            </tr>
+            <tr>
+              <td><strong>Zarf Zaman</strong><br><span class="ar">ظرف زمان</span></td>
+              <td><strong>WHEN?</strong> (<span class="ar">متى؟</span>)</td>
+              <td class="ar">نذهبُ إلى المدرسة <u>صباحاً</u>.</td>
+              <td>We go to school <strong>in the morning</strong>.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>12 High-Frequency Flashcards</h2>
+      <p class="subtitle">Tap any card to flip between the Arabic Maf'ul li-Ajlih (with Tanween Al-Fath) and its English meaning + preposition partner.</p>
+      <div class="flash-grid" id="flashGrid"></div>
+    </div>
+  </section>
+
+  <!-- PART 1 -->
+  <section class="panel" id="panel-part1">
+    <div class="card">
+      <h2>Part 1: Fill in the Blank (10 Questions)</h2>
+      <p class="subtitle">Choose the right <strong>Maf'ul li-Ajlih</strong> (watch both the meaning AND the Mansub case ending).</p>
+    </div>
+    <div id="part1List"></div>
+  </section>
+
+  <!-- PART 2 -->
+  <section class="panel" id="panel-part2">
+    <div class="card">
+      <h2>Part 2: Why Is the Underlined Word Mansub? (6 Questions)</h2>
+      <p class="subtitle">Use the 3 questions — <strong>Why?</strong> (Maf'ul li-Ajlih), <strong>What?</strong> (Maf'ul Bihi), or <strong>When?</strong> (Zarf Zaman).</p>
+    </div>
+    <div id="part2List"></div>
+  </section>
+
+  <!-- PART 3 -->
+  <section class="panel" id="panel-part3">
+    <div class="card">
+      <h2>Part 3: Spot &amp; Fix the Error (5 Questions)</h2>
+      <p class="subtitle">Each underlined word has a case-ending error or a Tanween Al-Fath spelling trap. Pick the exact correction.</p>
+    </div>
+    <div id="part3List"></div>
+  </section>
+
+  <!-- PART 4 -->
+  <section class="panel" id="panel-part4">
+    <div class="card">
+      <h2>Part 4: RTL Sentence Builder (8 Sentences)</h2>
+      <p class="subtitle">Tap the Arabic words in the right order (right-to-left) so the target word acts as a <strong>Maf'ul li-Ajlih</strong>.</p>
+    </div>
+    <div id="part4List"></div>
+  </section>
+
+  <!-- EXAM QUIZ -->
+  <section class="panel" id="panel-exam">
+    <div class="card">
+      <div class="exam-header">
+        <div>
+          <h2 style="margin-bottom:4px">Simulated Exam Quiz (8 Questions)</h2>
+          <p class="subtitle" style="margin:0">Mixed exam questions covering all skills. Submit when ready for your grade and review.</p>
+        </div>
+        <div class="timer-pill" id="examTimer">⏱ 00:00</div>
+      </div>
+      <div id="examGradeBox"></div>
+      <div class="q-nav" id="examNav"></div>
+      <div id="examQuestionHost"></div>
+      <div class="action-row" style="justify-content:space-between;margin-top:16px">
+        <div style="display:flex;gap:8px">
+          <button class="btn-secondary" id="examPrevBtn" type="button">← Previous</button>
+          <button class="btn-secondary" id="examNextBtn" type="button">Next →</button>
+        </div>
+        <div style="display:flex;gap:8px">
+          <button class="btn-primary" id="examSubmitBtn" type="button">Submit Exam</button>
+          <button class="btn-secondary" id="examRetakeBtn" type="button" style="display:none">🔀 Randomized Retake</button>
+        </div>
+      </div>
+    </div>
+    <div id="examReviewHost"></div>
+  </section>
+</main>
+
+<!-- Reset Modal -->
+<div class="modal-backdrop" id="resetModal" role="dialog" aria-modal="true" aria-labelledby="resetTitle">
+  <div class="modal">
+    <h3 id="resetTitle">Reset All Progress?</h3>
+    <p>This will clear your answers across Parts 1–4 and the Exam Quiz, and reset your score to 0 / 37.</p>
+    <div class="modal-actions">
+      <button class="btn-secondary" id="resetCancelBtn" type="button">Cancel</button>
+      <button class="btn-primary" id="resetConfirmBtn" type="button" style="background:var(--danger)">Reset Everything</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function () {
+  const STORAGE_KEY = 'begoodboy_g5_maful_li_ajlih_v1';
+
+  const FLASHCARDS = [
+    { ar: 'رغبةً', en: 'Desiring / Out of desire', prep: 'Often followed by في' },
+    { ar: 'أملاً', en: 'Hoping / In hope of', prep: 'Often followed by في' },
+    { ar: 'حباً', en: 'Out of love', prep: 'Often followed by في / لـ' },
+    { ar: 'حرصاً', en: 'Out of keenness / care', prep: 'Often followed by على' },
+    { ar: 'حفاظاً', en: 'In preservation / to protect', prep: 'Often followed by على' },
+    { ar: 'احتراماً', en: 'Out of respect', prep: 'Often followed by لـ' },
+    { ar: 'تقديراً', en: 'In appreciation', prep: 'Often followed by لـ' },
+    { ar: 'طاعةً', en: 'In obedience', prep: 'Often followed by لـ' },
+    { ar: 'شكراً', en: 'In gratitude / thanks', prep: 'Often followed by لـ' },
+    { ar: 'خوفاً', en: 'Out of fear', prep: 'Often followed by من' },
+    { ar: 'حمايةً', en: 'In protection of', prep: 'No extra Alif after ة!' },
+    { ar: 'وفاءً', en: 'Out of loyalty', prep: 'No extra Alif after اء!' }
+  ];
+
+  const PART1 = [
+    {
+      id: 'p1_1',
+      before: 'نزرع الأشجار',
+      after: 'على البيئة.',
+      en: 'We plant trees ______ the environment.',
+      options: ['حفاظاً', 'حفاظٌ', 'صباحاً', 'سريعاً'],
+      answer: 'حفاظاً',
+      exp: 'حفاظاً (to preserve) answers "Why do we plant trees?" and is Mansub with Tanween Al-Fath, pairing with على.'
+    },
+    {
+      id: 'p1_2',
+      before: 'يذهب التلميذ إلى المدرسة',
+      after: 'في العلم.',
+      en: 'The student goes to school ______ knowledge.',
+      options: ['رغبةً', 'رغبةٍ', 'الكتابَ', 'رغبةاً'],
+      answer: 'رغبةً',
+      exp: 'رغبةً (desiring) is Mansub with Fatha. Remember: never add an extra Alif after Taa Marbuta (ة)!'
+    },
+    {
+      id: 'p1_3',
+      before: 'نُكرّم الأمهات',
+      after: 'لفضلهن.',
+      en: 'We honor mothers ______ their kindness.',
+      options: ['تقديراً', 'تقديرٌ', 'تقديرِ', 'اليومَ'],
+      answer: 'تقديراً',
+      exp: 'تقديراً (in appreciation) explains why we honor mothers and takes Tanween Al-Fath + Alif.'
+    },
+    {
+      id: 'p1_4',
+      before: 'أتصدق على الفقراء',
+      after: 'في رضا الله.',
+      en: 'I give charity to the poor ______ God’s pleasure.',
+      options: ['طمعاً', 'طمعٌ', 'الفقراءَ', 'ليلاً'],
+      answer: 'طمعاً',
+      exp: 'طمعاً (hoping/seeking) answers "Why do I give charity?" and pairs naturally with في.'
+    },
+    {
+      id: 'p1_5',
+      before: 'أستمع إلى شرح المعلم',
+      after: 'في الفهم.',
+      en: 'I listen to the teacher’s explanation ______ understanding.',
+      options: ['أملاً', 'أملٌ', 'أملٍ', 'فصلاً'],
+      answer: 'أملاً',
+      exp: 'أملاً (hoping) is a classic Maf\'ul li-Ajlih that pairs with في and ends in Tanween Al-Fath.'
+    },
+    {
+      id: 'p1_6',
+      before: 'نغسل أيدينا قبل الأكل',
+      after: 'من الأمراض.',
+      en: 'We wash our hands before eating ______ diseases.',
+      options: ['وقايةً', 'وقايةاً', 'وقايةٌ', 'مساءً'],
+      answer: 'وقايةً',
+      exp: 'وقايةً (for protection) pairs with من and ends with ة, so no extra Alif is written.'
+    },
+    {
+      id: 'p1_7',
+      before: 'يبذل اللاعب جهده',
+      after: 'في الفوز.',
+      en: 'The player exerts his effort ______ winning.',
+      options: ['رغبةً', 'الفوزَ', 'رغبةٌ', 'ساعةً'],
+      answer: 'رغبةً',
+      exp: 'Why does the player try hard? رغبةً في الفوز (out of desire to win).'
+    },
+    {
+      id: 'p1_8',
+      before: 'أزور جدي كل أسبوع',
+      after: 'عليه.',
+      en: 'I visit my grandfather every week ______ on him.',
+      options: ['اطمئناناً', 'اطمئنانٌ', 'أسبوعاً', 'اطمئنانٍ'],
+      answer: 'اطمئناناً',
+      exp: 'اطمئناناً (to check/reassure oneself) explains the reason for visiting and is Mansub.'
+    },
+    {
+      id: 'p1_9',
+      before: 'نحافظ على نظافة الشارع',
+      after: 'على جمال بلدنا.',
+      en: 'We keep the street clean ______ our country’s beauty.',
+      options: ['حرصاً', 'حرصٌ', 'الشارعَ', 'نهاراً'],
+      answer: 'حرصاً',
+      exp: 'حرصاً (out of keenness/care) answers "Why?" and pairs with على.'
+    },
+    {
+      id: 'p1_10',
+      before: 'نقف تحيةً للعلم',
+      after: 'للوطن.',
+      en: 'We stand saluting the flag ______ our homeland.',
+      options: ['حباً', 'حبٌ', 'حبٍ', 'الوطنَ'],
+      answer: 'حباً',
+      exp: 'حباً (out of love) is an indefinite Mansub noun explaining the purpose of standing.'
+    }
+  ];
+
+  const PART2 = [
+    {
+      id: 'p2_1',
+      before: 'يقرأ التلميذ',
+      target: 'الكتابَ',
+      after: 'باهتمام.',
+      en: 'The student reads the book with interest.',
+      answer: 'Maf\'ul Bihi (مفعول به)',
+      exp: 'Ask: "What does the student read?" → الكتابَ (the book). That makes it a Direct Object (مفعول به).'
+    },
+    {
+      id: 'p2_2',
+      before: 'يجتهد العامل في عمله؛',
+      target: 'طلباً',
+      after: 'للرزق.',
+      en: 'The worker strives in his job seeking livelihood.',
+      answer: 'Maf\'ul li-Ajlih (مفعول لأجله)',
+      exp: 'Ask: "Why does the worker strive?" → طلباً (seeking). It states the reason, so it is Maf\'ul li-Ajlih.'
+    },
+    {
+      id: 'p2_3',
+      before: 'نذهب إلى النادي',
+      target: 'مساءً',
+      after: '.',
+      en: 'We go to the club in the evening.',
+      answer: 'Zarf Zaman (ظرف زمان)',
+      exp: 'Ask: "When do we go to the club?" → مساءً (in the evening). Time words are Zarf Zaman.'
+    },
+    {
+      id: 'p2_4',
+      before: 'سجد المسلم',
+      target: 'شكراً',
+      after: 'لله.',
+      en: 'The Muslim prostrated in gratitude to God.',
+      answer: 'Maf\'ul li-Ajlih (مفعول لأجله)',
+      exp: 'Ask: "Why did he prostrate?" → شكراً (in gratitude). That is Maf\'ul li-Ajlih.'
+    },
+    {
+      id: 'p2_5',
+      before: 'تتفتح الأزهار',
+      target: 'ربيعاً',
+      after: '.',
+      en: 'Flowers bloom in spring.',
+      answer: 'Zarf Zaman (ظرف زمان)',
+      exp: 'Ask: "When do flowers bloom?" → ربيعاً (in spring). That indicates time → Zarf Zaman.'
+    },
+    {
+      id: 'p2_6',
+      before: 'استقبلنا الضيوف',
+      target: 'ترحيباً',
+      after: 'بهم.',
+      en: 'We received the guests in welcome of them.',
+      answer: 'Maf\'ul li-Ajlih (مفعول لأجله)',
+      exp: 'Ask: "Why did we receive them?" → ترحيباً (to welcome them). (Note: الضيوف is the Maf\'ul Bihi!)'
+    }
+  ];
+
+  const PART2_OPTS = [
+    'Maf\'ul li-Ajlih (مفعول لأجله)',
+    'Maf\'ul Bihi (مفعول به)',
+    'Zarf Zaman (ظرف زمان)'
+  ];
+
+  const PART3 = [
+    {
+      id: 'p3_1',
+      before: 'نُطيع والدينا',
+      wrong: 'برٌّ',
+      after: 'بهما.',
+      en: 'We obey our parents out of dutifulness to them.',
+      options: ['براً', 'برٍ', 'البرَّ', 'برٌّ'],
+      answer: 'براً',
+      exp: 'Maf\'ul li-Ajlih is always Mansub (Fatha), never Marfu (Damma): برٌّ → براً.'
+    },
+    {
+      id: 'p3_2',
+      before: 'يشرب المريض الدواء',
+      wrong: 'رغبةِ',
+      after: 'في الشفاء.',
+      en: 'The patient drinks the medicine desiring recovery.',
+      options: ['رغبةً', 'رغبةاً', 'رغبةٌ', 'الرغبةَ'],
+      answer: 'رغبةً',
+      exp: 'Change Kasra (رغبةِ) to Tanween Al-Fath (رغبةً), with NO extra Alif after ة.'
+    },
+    {
+      id: 'p3_3',
+      before: 'استمع التلاميذ للمعلم',
+      wrong: 'احترام',
+      after: 'له.',
+      en: 'The students listened to the teacher out of respect for him.',
+      options: ['احتراماً', 'احترامٌ', 'احترامٍ', 'الاحترامَ'],
+      answer: 'احتراماً',
+      exp: 'It was missing Tanween Al-Fath and its supporting Alif: احترام → احتراماً.'
+    },
+    {
+      id: 'p3_4',
+      before: 'يعمل الأطباء بجد',
+      wrong: 'خدمةاً',
+      after: 'للمرضى.',
+      en: 'Doctors work hard in service of patients.',
+      options: ['خدمةً', 'خدمةٌ', 'خدمةٍ', 'خدمةاً'],
+      answer: 'خدمةً',
+      exp: 'Classic spelling trap! Never add an Alif after Taa Marbuta (ة): write خدمةً.'
+    },
+    {
+      id: 'p3_5',
+      before: 'سافرت الأسرة إلى الإسكندرية',
+      wrong: 'استمتاعٌ',
+      after: 'بالصيف.',
+      en: 'The family traveled to Alexandria to enjoy the summer.',
+      options: ['استمتاعاً', 'استمتاعٍ', 'استمتاعُ', 'الاستمتاعَ'],
+      answer: 'استمتاعاً',
+      exp: 'Replace Damma Tanween (استمتاعٌ) with Fatha Tanween + Alif (استمتاعاً).'
+    }
+  ];
+
+  const PART4 = [
+    {
+      id: 'p4_1',
+      targetWord: 'أملاً',
+      en: 'I study my lessons hoping for success.',
+      words: ['أذاكر', 'دروسي', 'أملاً', 'في', 'النجاح.'],
+      scrambled: ['النجاح.', 'أملاً', 'دروسي', 'أذاكر', 'في'],
+      hint: 'Start with the verb (أذاكر), then object (دروسي), then why (أملاً في النجاح.).'
+    },
+    {
+      id: 'p4_2',
+      targetWord: 'تشجيعاً',
+      en: 'The crowd clapped for the player to encourage him.',
+      words: ['صفق', 'الجمهور', 'للاعب', 'تشجيعاً', 'له.'],
+      scrambled: ['له.', 'الجمهور', 'تشجيعاً', 'صفق', 'للاعب'],
+      hint: 'Verb (صفق) + Subject (الجمهور) + for whom (للاعب) + Why (تشجيعاً له.).'
+    },
+    {
+      id: 'p4_3',
+      targetWord: 'طاعةً',
+      en: 'I listen to my mother’s advice in obedience to her.',
+      words: ['أستمع', 'لنصائح', 'أمي', 'طاعةً', 'لها.'],
+      scrambled: ['طاعةً', 'أمي', 'أستمع', 'لها.', 'لنصائح'],
+      hint: 'Start with أستمع لنصائح أمي, then add the Maf\'ul li-Ajlih phrase.'
+    },
+    {
+      id: 'p4_4',
+      targetWord: 'خوفاً',
+      en: 'I do not go near fire out of fear of harm.',
+      words: ['لا', 'أقترب', 'من', 'النار', 'خوفاً', 'من', 'الأذى.'],
+      scrambled: ['الأذى.', 'خوفاً', 'النار', 'لا', 'من', 'أقترب', 'من'],
+      hint: 'Start with لا أقترب من النار, then خوفاً من الأذى.'
+    },
+    {
+      id: 'p4_5',
+      targetWord: 'اعترافاً',
+      en: 'I honor my teacher in recognition of his kindness.',
+      words: ['أُكرّم', 'معلمي', 'اعترافاً', 'بفضله.'],
+      scrambled: ['بفضله.', 'معلمي', 'اعترافاً', 'أُكرّم'],
+      hint: 'Verb (أُكرّم) + who (معلمي) + Why (اعترافاً بفضله.).'
+    },
+    {
+      id: 'p4_6',
+      targetWord: 'وفاءً',
+      en: 'We remember the martyrs out of loyalty to their sacrifices.',
+      words: ['نتذكر', 'الشهداء', 'وفاءً', 'لتضحياتهم.'],
+      scrambled: ['لتضحياتهم.', 'وفاءً', 'نتذكر', 'الشهداء'],
+      hint: 'Verb (نتذكر) + whom (الشهداء) + Why (وفاءً لتضحياتهم.).'
+    },
+    {
+      id: 'p4_7',
+      targetWord: 'ترحيباً',
+      en: 'We stood at the door welcoming the guests.',
+      words: ['وقفنا', 'عند', 'الباب', 'ترحيباً', 'بالضيوف.'],
+      scrambled: ['بالضيوف.', 'ترحيباً', 'الباب', 'وقفنا', 'عند'],
+      hint: 'Start with وقفنا عند الباب, then ترحيباً بالضيوف.'
+    },
+    {
+      id: 'p4_8',
+      targetWord: 'إخلاصاً',
+      en: 'The worker masters his job out of devotion to his homeland.',
+      words: ['يُتقن', 'العامل', 'عمله', 'إخلاصاً', 'لوطنه.'],
+      scrambled: ['لوطنه.', 'عمله', 'يُتقن', 'إخلاصاً', 'العامل'],
+      hint: 'Verb (يُتقن) + Subject (العامل) + Object (عمله) + Why (إخلاصاً لوطنه.).'
+    }
+  ];
+
+  const EXAM_POOL = [
+    {
+      id: 'e1',
+      promptAr: 'نصلي الفرائض .......... لله.',
+      promptEn: 'Choose the correct Maf\'ul li-Ajlih: "We pray the obligatory prayers ______ to God."',
+      options: ['طاعةٌ', 'طاعةً', 'طاعةٍ', 'طاعةاً'],
+      answer: 'طاعةً',
+      exp: 'Maf\'ul li-Ajlih is Mansub with Fatha, and ة never takes an extra Alif → طاعةً.'
+    },
+    {
+      id: 'e2',
+      promptAr: 'يدافع الجندي عن وطنه <u>حمايةً</u> له.',
+      promptEn: 'What is the grammatical role of the underlined word?',
+      options: ['Maf\'ul Bihi (مفعول به)', 'Zarf Zaman (ظرف زمان)', 'Maf\'ul li-Ajlih (مفعول لأجله)', 'Fa\'il (فاعل)'],
+      answer: 'Maf\'ul li-Ajlih (مفعول لأجله)',
+      exp: 'Why does the soldier defend his homeland? حمايةً (to protect it) → Maf\'ul li-Ajlih.'
+    },
+    {
+      id: 'e3',
+      promptAr: 'أطفأتُ المصابيح <u>توفيراً</u> للكهرباء.',
+      promptEn: 'What is the Nasb sign (علامة النصب) of توفيراً?',
+      options: ['Al-Kasra (الكسرة)', 'Al-Fatha (الفتحة)', 'Al-Damma (الضمة)', 'Al-Yaa (الياء)'],
+      answer: 'Al-Fatha (الفتحة)',
+      exp: 'Maf\'ul li-Ajlih is always Mansub with Al-Fatha (منصوب وعلامة نصبه الفتحة).'
+    },
+    {
+      id: 'e4',
+      promptAr: 'أي جملة تحتوي على مفعول لأجله؟',
+      promptEn: 'Which sentence contains a Maf\'ul li-Ajlih?',
+      options: ['تشرق الشمس صباحاً.', 'زرع الفلاح الأرضَ.', 'نقرأ الكتبَ حباً في المعرفة.', 'عاد المسافر ليلاً.'],
+      answer: 'نقرأ الكتبَ حباً في المعرفة.',
+      exp: 'حباً (out of love) answers "Why do we read books?" The others use Zarf Zaman or Maf\'ul Bihi.'
+    },
+    {
+      id: 'e5',
+      promptAr: 'أذاكر دروسي .......... في التفوق.',
+      promptEn: 'Which word does NOT work as a Maf\'ul li-Ajlih here?',
+      options: ['أملاً', 'رغبةً', 'طمعاً', 'سريعاً'],
+      answer: 'سريعاً',
+      exp: 'سريعاً (quickly) describes HOW, not WHY, so it cannot be a Maf\'ul li-Ajlih.'
+    },
+    {
+      id: 'e6',
+      promptAr: 'وقف التلاميذ في صفوف <u>حرصٌ</u> على النظام.',
+      promptEn: 'Fix the underlined error from the school worksheet:',
+      options: ['حرصاً', 'حرصٍ', 'الحرصَ', 'حرصُ'],
+      answer: 'حرصاً',
+      exp: 'Replace Damma Tanween (حرصٌ) with Mansub Tanween Al-Fath (حرصاً).'
+    },
+    {
+      id: 'e7',
+      promptAr: 'تشقشق العصافير فرحة <u>صباحاً</u>.',
+      promptEn: 'Why is the underlined word Mansub?',
+      options: ['Maf\'ul li-Ajlih (مفعول لأجله)', 'Zarf Zaman (ظرف زمان)', 'Maf\'ul Bihi (مفعول به)', 'Mubtada (مبتدأ)'],
+      answer: 'Zarf Zaman (ظرف زمان)',
+      exp: 'صباحاً answers "When?" (in the morning), making it Zarf Zaman, not Maf\'ul li-Ajlih.'
+    },
+    {
+      id: 'e8',
+      promptAr: 'يسهر الشرطي <u>خدمةٍ</u> للشعب.',
+      promptEn: 'Pick the exact spelling & grammar fix for the underlined word:',
+      options: ['خدمةاً', 'خدمةً', 'خدمةٌ', 'الخدمةَ'],
+      answer: 'خدمةً',
+      exp: 'Change Kasra to Tanween Al-Fath with NO extra Alif after Taa Marbuta → خدمةً.'
+    }
+  ];
+
+  let state = {
+    activeTab: 'guide',
+    showTrans: true,
+    p1: {},
+    p2: {},
+    p3: {},
+    p4: {},
+    examOrder: EXAM_POOL.map(q => q.id),
+    examIdx: 0,
+    examAnswers: {},
+    examSubmitted: false,
+    examSeconds: 0
+  };
+
+  function loadState() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      if (!raw) return;
+      const parsed = JSON.parse(raw);
+      if (parsed && typeof parsed === 'object') {
+        state = Object.assign(state, parsed);
+      }
+    } catch (e) {}
+  }
+
+  function saveState() {
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+    } catch (e) {}
+  }
+
+  function calcScores() {
+    let s1 = 0, s2 = 0, s3 = 0, s4 = 0, se = 0;
+    PART1.forEach(q => { if (state.p1[q.id] === q.answer) s1++; });
+    PART2.forEach(q => { if (state.p2[q.id] === q.answer) s2++; });
+    PART3.forEach(q => { if (state.p3[q.id] === q.answer) s3++; });
+    PART4.forEach(q => { if (state.p4[q.id] && state.p4[q.id].status === 'ok') s4++; });
+    if (state.examSubmitted) {
+      EXAM_POOL.forEach(q => { if (state.examAnswers[q.id] === q.answer) se++; });
+    }
+    const total = s1 + s2 + s3 + s4 + se;
+    return { s1, s2, s3, s4, se, total, max: 37 };
+  }
+
+  function updateHeader() {
+    const sc = calcScores();
+    document.getElementById('scorePill').textContent = `Score: ${sc.total} / ${sc.max}`;
+    document.getElementById('progressFill').style.width = `${Math.round((sc.total / sc.max) * 100)}%`;
+    document.getElementById('badge-part1').textContent = `${sc.s1}/10`;
+    document.getElementById('badge-part2').textContent = `${sc.s2}/6`;
+    document.getElementById('badge-part3').textContent = `${sc.s3}/5`;
+    document.getElementById('badge-part4').textContent = `${sc.s4}/8`;
+    document.getElementById('badge-exam').textContent = state.examSubmitted ? `${sc.se}/8` : `${Object.keys(state.examAnswers).length}/8`;
+
+    document.body.classList.toggle('hide-trans', !state.showTrans);
+    const tBtn = document.getElementById('transToggle');
+    tBtn.textContent = state.showTrans ? '🌐 Translations: ON' : '🌐 Translations: OFF';
+    tBtn.classList.toggle('active', state.showTrans);
+    tBtn.setAttribute('aria-pressed', String(state.showTrans));
+  }
+
+  function renderFlashcards() {
+    const host = document.getElementById('flashGrid');
+    host.innerHTML = '';
+    FLASHCARDS.forEach(fc => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'flashcard';
+      btn.setAttribute('aria-label', `${fc.ar}: tap to reveal English meaning`);
+      btn.innerHTML = `
+        <div class="flashcard-inner">
+          <div class="flash-face flash-front">
+            <span class="ar">${fc.ar}</span>
+            <small>Tap to flip</small>
+          </div>
+          <div class="flash-face flash-back">
+            <strong>${fc.en}</strong>
+            <small>${fc.prep}</small>
+          </div>
+        </div>`;
+      btn.addEventListener('click', () => btn.classList.toggle('flipped'));
+      host.appendChild(btn);
+    });
+  }
+
+  function renderPart1() {
+    const host = document.getElementById('part1List');
+    host.innerHTML = '';
+    PART1.forEach((q, idx) => {
+      const chosen = state.p1[q.id];
+      const isCorrect = chosen === q.answer;
+      const card = document.createElement('article');
+      card.className = 'q-card' + (chosen ? (isCorrect ? ' correct' : ' wrong') : '');
+      const slotText = chosen ? chosen : '...........';
+
+      card.innerHTML = `
+        <div class="q-meta">
+          <span>Question ${idx + 1} of ${PART1.length}</span>
+          ${chosen ? `<span class="status-tag ${isCorrect ? 'ok' : 'no'}">${isCorrect ? '✓ Correct' : '✗ Try again'}</span>` : ''}
+        </div>
+        <div class="ar-block">${q.before} <span class="blank-slot">${slotText}</span> ${q.after}</div>
+        <div class="trans">${q.en}</div>
+        <div class="opt-grid"></div>
+        <div class="feedback ${chosen ? 'show ' + (isCorrect ? 'ok' : 'no') : ''}">
+          ${chosen ? (isCorrect ? '✅ <strong>Great job!</strong> ' + q.exp : '❌ <strong>Not quite.</strong> Check the meaning and Mansub Fatha ending, then try again!') : ''}
+        </div>`;
+
+      const grid = card.querySelector('.opt-grid');
+      q.options.forEach(opt => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'opt-btn ar';
+        b.textContent = opt;
+        if (chosen === opt) b.classList.add(isCorrect ? 'selected-ok' : 'selected-no');
+        b.addEventListener('click', () => {
+          state.p1[q.id] = opt;
+          saveState();
+          renderPart1();
+          updateHeader();
+        });
+        grid.appendChild(b);
+      });
+      host.appendChild(card);
+    });
+  }
+
+  function renderPart2() {
+    const host = document.getElementById('part2List');
+    host.innerHTML = '';
+    PART2.forEach((q, idx) => {
+      const chosen = state.p2[q.id];
+      const isCorrect = chosen === q.answer;
+      const card = document.createElement('article');
+      card.className = 'q-card' + (chosen ? (isCorrect ? ' correct' : ' wrong') : '');
+      card.innerHTML = `
+        <div class="q-meta">
+          <span>Question ${idx + 1} of ${PART2.length}</span>
+          ${chosen ? `<span class="status-tag ${isCorrect ? 'ok' : 'no'}">${isCorrect ? '✓ Correct' : '✗ Try again'}</span>` : ''}
+        </div>
+        <div class="ar-block">${q.before} <span class="u-target">${q.target}</span> ${q.after}</div>
+        <div class="trans">${q.en}</div>
+        <div class="opt-grid"></div>
+        <div class="feedback ${chosen ? 'show ' + (isCorrect ? 'ok' : 'no') : ''}">
+          ${chosen ? (isCorrect ? '✅ <strong>Spot on!</strong> ' + q.exp : '❌ <strong>Try the 3-question test:</strong> Does it answer Why? What? or When?') : ''}
+        </div>`;
+
+      const grid = card.querySelector('.opt-grid');
+      PART2_OPTS.forEach(opt => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'opt-btn';
+        b.textContent = opt;
+        if (chosen === opt) b.classList.add(isCorrect ? 'selected-ok' : 'selected-no');
+        b.addEventListener('click', () => {
+          state.p2[q.id] = opt;
+          saveState();
+          renderPart2();
+          updateHeader();
+        });
+        grid.appendChild(b);
+      });
+      host.appendChild(card);
+    });
+  }
+
+  function renderPart3() {
+    const host = document.getElementById('part3List');
+    host.innerHTML = '';
+    PART3.forEach((q, idx) => {
+      const chosen = state.p3[q.id];
+      const isCorrect = chosen === q.answer;
+      const card = document.createElement('article');
+      card.className = 'q-card' + (chosen ? (isCorrect ? ' correct' : ' wrong') : '');
+      card.innerHTML = `
+        <div class="q-meta">
+          <span>Error Fix ${idx + 1} of ${PART3.length}</span>
+          ${chosen ? `<span class="status-tag ${isCorrect ? 'ok' : 'no'}">${isCorrect ? '✓ Fixed!' : '✗ Still an error'}</span>` : ''}
+        </div>
+        <div class="ar-block">${q.before} <span class="u-target">${q.wrong}</span> ${q.after}</div>
+        <div class="trans">${q.en}</div>
+        <div class="opt-grid"></div>
+        <div class="feedback ${chosen ? 'show ' + (isCorrect ? 'ok' : 'no') : ''}">
+          ${chosen ? (isCorrect ? '✅ <strong>Fixed!</strong> ' + q.exp : '❌ <strong>Watch the case ending &amp; Tanween spelling!</strong> Try another option.') : ''}
+        </div>`;
+
+      const grid = card.querySelector('.opt-grid');
+      q.options.forEach(opt => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'opt-btn ar';
+        b.textContent = opt;
+        if (chosen === opt) b.classList.add(isCorrect ? 'selected-ok' : 'selected-no');
+        b.addEventListener('click', () => {
+          state.p3[q.id] = opt;
+          saveState();
+          renderPart3();
+          updateHeader();
+        });
+        grid.appendChild(b);
+      });
+      host.appendChild(card);
+    });
+  }
+
+  function renderPart4() {
+    const host = document.getElementById('part4List');
+    host.innerHTML = '';
+    PART4.forEach((q, idx) => {
+      if (!state.p4[q.id]) state.p4[q.id] = { built: [], status: null, hintOpen: false };
+      const st = state.p4[q.id];
+      const card = document.createElement('article');
+      card.className = 'q-card' + (st.status === 'ok' ? ' correct' : st.status === 'no' ? ' wrong' : '');
+
+      card.innerHTML = `
+        <div class="q-meta">
+          <span>Sentence ${idx + 1} of ${PART4.length} · Target: <span class="ar" style="color:var(--primary-dark);font-size:1.05rem">${q.targetWord}</span></span>
+          ${st.status ? `<span class="status-tag ${st.status}">${st.status === 'ok' ? '✓ Built!' : '✗ Check order'}</span>` : ''}
+        </div>
+        <div class="trans" style="margin-top:0"><strong>Meaning:</strong> ${q.en}</div>
+        <div class="builder-zone" aria-label="Built Arabic sentence"></div>
+        <div class="word-bank" aria-label="Available words"></div>
+        <div class="action-row">
+          <button class="btn-primary check-btn" type="button">Check Sentence</button>
+          <button class="btn-secondary clear-btn" type="button">Clear</button>
+          <button class="btn-secondary hint-btn" type="button">${st.hintOpen ? 'Hide Hint' : '💡 Hint'}</button>
+        </div>
+        ${st.hintOpen ? `<div class="feedback show" style="background:var(--accent-soft);color:#78350f;border:1px solid #f3d082">💡 ${q.hint}</div>` : ''}
+        <div class="feedback ${st.status ? 'show ' + st.status : ''}">
+          ${st.status === 'ok' ? '✅ <strong>Excellent!</strong> <span class="ar">' + q.words.join(' ') + '</span>' : st.status === 'no' ? '❌ <strong>Order is slightly off.</strong> Tap any placed word to remove it, or tap Hint.' : ''}
+        </div>`;
+
+      const zone = card.querySelector('.builder-zone');
+      const bank = card.querySelector('.word-bank');
+
+      if (st.built.length === 0) {
+        const ph = document.createElement('span');
+        ph.style.cssText = 'color:var(--muted);font-size:0.9rem;direction:ltr';
+        ph.textContent = 'Tap words below to build the Arabic sentence (right → left)…';
+        zone.appendChild(ph);
+      } else {
+        st.built.forEach((sIdx, pos) => {
+          const chip = document.createElement('button');
+          chip.type = 'button';
+          chip.className = 'word-chip in-zone';
+          chip.textContent = q.scrambled[sIdx];
+          chip.addEventListener('click', () => {
+            st.built.splice(pos, 1);
+            st.status = null;
+            saveState();
+            renderPart4();
+            updateHeader();
+          });
+          zone.appendChild(chip);
+        });
+      }
+
+      q.scrambled.forEach((word, sIdx) => {
+        const chip = document.createElement('button');
+        chip.type = 'button';
+        chip.className = 'word-chip' + (st.built.includes(sIdx) ? ' used' : '');
+        chip.textContent = word;
+        chip.addEventListener('click', () => {
+          if (!st.built.includes(sIdx)) {
+            st.built.push(sIdx);
+            st.status = null;
+            saveState();
+            renderPart4();
+          }
+        });
+        bank.appendChild(chip);
+      });
+
+      card.querySelector('.check-btn').addEventListener('click', () => {
+        const userSentence = st.built.map(i => q.scrambled[i]).join(' ');
+        st.status = (userSentence === q.words.join(' ')) ? 'ok' : 'no';
+        saveState();
+        renderPart4();
+        updateHeader();
+      });
+
+      card.querySelector('.clear-btn').addEventListener('click', () => {
+        st.built = [];
+        st.status = null;
+        saveState();
+        renderPart4();
+        updateHeader();
+      });
+
+      card.querySelector('.hint-btn').addEventListener('click', () => {
+        st.hintOpen = !st.hintOpen;
+        saveState();
+        renderPart4();
+      });
+
+      host.appendChild(card);
+    });
+  }
+
+  let timerHandle = null;
+  function formatTime(sec) {
+    const m = String(Math.floor(sec / 60)).padStart(2, '0');
+    const s = String(sec % 60).padStart(2, '0');
+    return `⏱ ${m}:${s}`;
+  }
+
+  function syncTimer() {
+    document.getElementById('examTimer').textContent = formatTime(state.examSeconds);
+    const shouldRun = state.activeTab === 'exam' && !state.examSubmitted;
+    if (shouldRun && !timerHandle) {
+      timerHandle = setInterval(() => {
+        state.examSeconds++;
+        document.getElementById('examTimer').textContent = formatTime(state.examSeconds);
+        saveState();
+      }, 1000);
+    } else if (!shouldRun && timerHandle) {
+      clearInterval(timerHandle);
+      timerHandle = null;
+    }
+  }
+
+  function getExamQuestions() {
+    return state.examOrder.map(id => EXAM_POOL.find(q => q.id === id)).filter(Boolean);
+  }
+
+  function letterGrade(pct) {
+    if (pct >= 95) return 'A+';
+    if (pct >= 88) return 'A';
+    if (pct >= 75) return 'B';
+    if (pct >= 62) return 'C';
+    return 'Keep Practicing';
+  }
+
+  function renderExam() {
+    const list = getExamQuestions();
+    const q = list[state.examIdx] || list[0];
+    const nav = document.getElementById('examNav');
+    const host = document.getElementById('examQuestionHost');
+    const gradeBox = document.getElementById('examGradeBox');
+    const reviewHost = document.getElementById('examReviewHost');
+
+    nav.innerHTML = '';
+    list.forEach((item, i) => {
+      const dot = document.createElement('button');
+      dot.type = 'button';
+      dot.className = 'q-dot';
+      dot.textContent = String(i + 1);
+      if (i === state.examIdx) dot.classList.add('current');
+      if (state.examSubmitted) {
+        dot.classList.add(state.examAnswers[item.id] === item.answer ? 'graded-ok' : 'graded-no');
+      } else if (state.examAnswers[item.id]) {
+        dot.classList.add('answered');
+      }
+      dot.addEventListener('click', () => {
+        state.examIdx = i;
+        saveState();
+        renderExam();
+      });
+      nav.appendChild(dot);
+    });
+
+    const chosen = state.examAnswers[q.id];
+    host.innerHTML = `
+      <div class="q-meta">
+        <span>Exam Question ${state.examIdx + 1} of ${list.length}</span>
+        <span>${chosen ? 'Answered' : 'Unanswered'}</span>
+      </div>
+      <div class="ar-block">${q.promptAr}</div>
+      <div class="trans" style="display:block">${q.promptEn}</div>
+      <div class="opt-grid"></div>`;
+
+    const grid = host.querySelector('.opt-grid');
+    q.options.forEach(opt => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'opt-btn';
+      if (/[\u0600-\u06FF]/.test(opt) && !/[A-Za-z]/.test(opt)) b.classList.add('ar');
+      b.textContent = opt;
+      if (state.examSubmitted) {
+        b.disabled = true;
+        if (opt === q.answer) b.classList.add('reveal-ok');
+        else if (opt === chosen) b.classList.add('selected-no');
+      } else if (opt === chosen) {
+        b.style.borderColor = 'var(--primary)';
+        b.style.background = 'var(--primary-soft)';
+      }
+      b.addEventListener('click', () => {
+        if (state.examSubmitted) return;
+        state.examAnswers[q.id] = opt;
+        saveState();
+        renderExam();
+        updateHeader();
+      });
+      grid.appendChild(b);
+    });
+
+    document.getElementById('examPrevBtn').disabled = state.examIdx === 0;
+    document.getElementById('examNextBtn').disabled = state.examIdx === list.length - 1;
+    document.getElementById('examSubmitBtn').style.display = state.examSubmitted ? 'none' : 'inline-block';
+    document.getElementById('examRetakeBtn').style.display = state.examSubmitted ? 'inline-block' : 'none';
+
+    if (state.examSubmitted) {
+      let right = 0;
+      const missed = [];
+      list.forEach((item, i) => {
+        if (state.examAnswers[item.id] === item.answer) right++;
+        else missed.push({ num: i + 1, item, given: state.examAnswers[item.id] || 'No answer' });
+      });
+      const pct = Math.round((right / list.length) * 100);
+      gradeBox.innerHTML = `
+        <div class="grade-banner">
+          <div class="grade-letter">${letterGrade(pct)}</div>
+          <div><strong>${right} / ${list.length} (${pct}%)</strong> · Completed in ${formatTime(state.examSeconds).replace('⏱ ', '')}</div>
+        </div>`;
+
+      if (missed.length === 0) {
+        reviewHost.innerHTML = `<div class="card" style="border-color:#86efac;background:#f8fff9"><h3>🎉 Perfect Exam Score!</h3><p style="margin:0">Every single question answered accurately. You are ready for the test!</p></div>`;
+      } else {
+        reviewHost.innerHTML = `<div class="card"><h3>Missed Questions Review (${missed.length})</h3>${missed.map(m => `
+          <div style="padding:12px 0;border-top:1px solid var(--border)">
+            <div class="ar-block" style="font-size:1.1rem">Q${m.num}: ${m.item.promptAr}</div>
+            <div>Your answer: <strong style="color:var(--danger)">${m.given}</strong> · Correct: <strong style="color:var(--success)">${m.item.answer}</strong></div>
+            <div style="color:var(--muted);font-size:0.9rem;margin-top:4px">${m.item.exp}</div>
+          </div>`).join('')}</div>`;
+      }
+    } else {
+      gradeBox.innerHTML = '';
+      reviewHost.innerHTML = '';
+    }
+    syncTimer();
+  }
+
+  function switchTab(tabId) {
+    state.activeTab = tabId;
+    document.querySelectorAll('.tab-btn').forEach(b => {
+      const on = b.dataset.tab === tabId;
+      b.classList.toggle('active', on);
+      b.setAttribute('aria-selected', String(on));
+    });
+    document.querySelectorAll('.panel').forEach(p => {
+      p.classList.toggle('active', p.id === `panel-${tabId}`);
+    });
+    saveState();
+    syncTimer();
+  }
+
+  document.querySelectorAll('.tab-btn').forEach(btn => {
+    btn.addEventListener('click', () => switchTab(btn.dataset.tab));
+  });
+
+  document.getElementById('transToggle').addEventListener('click', () => {
+    state.showTrans = !state.showTrans;
+    saveState();
+    updateHeader();
+  });
+
+  document.getElementById('examPrevBtn').addEventListener('click', () => {
+    if (state.examIdx > 0) { state.examIdx--; saveState(); renderExam(); }
+  });
+  document.getElementById('examNextBtn').addEventListener('click', () => {
+    if (state.examIdx < EXAM_POOL.length - 1) { state.examIdx++; saveState(); renderExam(); }
+  });
+  document.getElementById('examSubmitBtn').addEventListener('click', () => {
+    state.examSubmitted = true;
+    saveState();
+    renderExam();
+    updateHeader();
+  });
+  document.getElementById('examRetakeBtn').addEventListener('click', () => {
+    const ids = EXAM_POOL.map(q => q.id);
+    for (let i = ids.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [ids[i], ids[j]] = [ids[j], ids[i]];
+    }
+    state.examOrder = ids;
+    state.examIdx = 0;
+    state.examAnswers = {};
+    state.examSubmitted = false;
+    state.examSeconds = 0;
+    saveState();
+    renderExam();
+    updateHeader();
+  });
+
+  const modal = document.getElementById('resetModal');
+  document.getElementById('resetOpenBtn').addEventListener('click', () => modal.classList.add('open'));
+  document.getElementById('resetCancelBtn').addEventListener('click', () => modal.classList.remove('open'));
+  modal.addEventListener('click', (e) => { if (e.target === modal) modal.classList.remove('open'); });
+  document.getElementById('resetConfirmBtn').addEventListener('click', () => {
+    state.p1 = {};
+    state.p2 = {};
+    state.p3 = {};
+    state.p4 = {};
+    state.examOrder = EXAM_POOL.map(q => q.id);
+    state.examIdx = 0;
+    state.examAnswers = {};
+    state.examSubmitted = false;
+    state.examSeconds = 0;
+    saveState();
+    modal.classList.remove('open');
+    renderAll();
+  });
+
+  function renderAll() {
+    renderFlashcards();
+    renderPart1();
+    renderPart2();
+    renderPart3();
+    renderPart4();
+    renderExam();
+    updateHeader();
+    switchTab(state.activeTab || 'guide');
+  }
+
+  loadState();
+  renderAll();
+})();
+</script>
+</body>
+</html>

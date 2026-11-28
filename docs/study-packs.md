@@ -4,6 +4,7 @@ Each HTML file contains its own code. The English fieldbooks and older assessmen
 
 ## November practice
 
+- Grade 5 · [Arabic: Al-Maf'ul li-Ajlih (المفعول لأجله) interactive guide & practice](../grade-5/arabic/packs/maful-li-ajlih-practice.html)
 - Grade 5 · [Science Showdown](../grade-5/science/packs/weekly-assessment-5-3-6-1.html) and [Number Lab](../grade-5/mathematics/assessments/2026-11-14-assessment/grade-5-number-lab.html)
 - Grade 6 · [Water Quest](../grade-6/science/packs/chapter-6-water-quest.html) and [Algebra Quest](../grade-6/mathematics/assessments/2026-11-14-assessment/grade-6-algebra-quest.html)
 - Grade 6 · [Grammar Blocks — English A Level November test, grammar pages 10–31](../grade-6/english/assessments/2026-11-26-grammar-test/grammar-blocks.html) ([sources and answer key](provenance/grade-6/english/2026-11-21-grammar-blocks.md))
