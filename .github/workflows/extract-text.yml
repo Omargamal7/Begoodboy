@@ -1,0 +1,49 @@
+name: Extract school source text
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'grade-*/**/sources/**'
+      - 'tools/text/**'
+      - 'docs/indexes/overrides.json'
+  workflow_dispatch:
+    inputs:
+      subject:
+        description: Optional subject for on-demand OCR
+        required: false
+        type: string
+permissions:
+  contents: write
+concurrency:
+  group: academic-generated-files
+  cancel-in-progress: false
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: sudo apt-get update && sudo apt-get install -y poppler-utils tesseract-ocr-ara tesseract-ocr-eng
+      - env:
+          SUBJECT: ${{ inputs.subject }}
+        run: |
+          opts=(--priority)
+          if [[ -n "$SUBJECT" ]]; then opts+=(--ocr-subject "$SUBJECT"); fi
+          python3 tools/text/extract.py "${opts[@]}"
+          node tools/index/build-indexes.mjs
+          node tools/index/build-indexes.mjs --check
+          node tools/check/validate-content.mjs --no-browser
+          git add docs/text docs/indexes README.md
+          if ! git diff --cached --quiet; then
+            git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -m "Refresh academic text and indexes"
+            git pull --rebase --autostash origin main
+            git push origin HEAD:main
+          fi
