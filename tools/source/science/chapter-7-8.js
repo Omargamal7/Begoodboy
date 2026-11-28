@@ -1,4 +1,4 @@
-const {f,p,m,t,r,ms,u,lesson} = require('../science-author');
+const {f,p,m,t,r,u,lesson} = require('../science-author');
 lesson('7-1', [
  f('Food chain', ['A **food chain** links organisms through eating and being eaten.', '**Energy and nutrients** pass from one organism to the next.', 'All living organisms need food to live and grow.', 'If a part is missing, it can affect the whole chain.']),
  f('Producers', ['**Producers** are plants that make their own food.', 'They use sunlight, water and air.', 'Plants are the **first part** of the food chain.']),

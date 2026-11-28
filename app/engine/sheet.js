@@ -262,7 +262,7 @@
   function partOf(sc) {
     if (sc.type === "firstthen") return 2;
     if (sc.type === "fact" || sc.type === "pick") return 3;
-    if ((sc.type === "tf" || sc.type === "mcq" || sc.type === "recall" || sc.type === "multi") && !sc.practice) return 5;
+    if ((sc.type === "tf" || sc.type === "mcq" || sc.type === "recall") && !sc.practice) return 5;
     if (sc.type === "sittingdone") return S.sit.parts.indexOf(6) !== -1 ? 6 : S.sit.parts[S.sit.parts.length - 1];
     return 4;
   }
@@ -327,12 +327,11 @@
       });
     },
 
-    tf: function (sc, part) { question(sc, part, [{ label: "True", icon: "tick" }, { label: "False", icon: "cross" }], sc.answer === null ? null : (sc.answer ? 0 : 1)); },
+    tf: function (sc, part) { question(sc, part, [{ label: "True", icon: "tick" }, { label: "False", icon: "cross" }], typeof sc.answer === "boolean" ? (sc.answer ? 0 : 1) : null); },
     mcq: function (sc, part) {
       question(sc, part, sc.options.map(function (o, k) { return { label: String.fromCharCode(97 + k) + ". " + o, icon: null, fill: o }; }), sc.answer);
     },
     recall: function (sc, part) { recall(sc, part); },
-    multi: function (sc, part) { multiple(sc, part); },
 
     sort: function (sc, part) { placer(sc, part, false); },
     photosort: function (sc, part) { placer(sc, part, true); },
@@ -374,7 +373,8 @@
 
   /* ---------- questions (booklet check, and practice questions inside activities) ---------- */
   function question(sc, part, opts, answer) {
-    var scored = !sc.practice && answer !== null && answer !== undefined;
+    if (!Number.isInteger(answer) || answer < 0 || answer >= opts.length) answer = null;
+    var scored = !sc.practice && answer !== null;
     if (scored && !S.seen[S.i]) { S.seen[S.i] = true; S.total++; }
     var blankIndex = 0, targetBlank = sc.blankIndex || 0;
     var stem = esc(sc.stem).replace(/_{3,}/g, function () {
@@ -419,42 +419,20 @@
 
   /* ---------- move-a-card engine: tap a card then tap its place, or drag it ---------- */
   function recall(sc, part) {
-    if (!S.seen[S.i]) { S.seen[S.i] = true; S.total++; }
     frame('<p class="eyebrow">' + esc(sc.kind) + '</p><h2 class="stem">' + esc(sc.stem) + '</h2>' +
-      '<p>Say your answer first.</p><p class="parent">Parent: listen before showing the answer. Check the meaning, not the exact words.</p>' +
+      '<p>Say your answer first. This is unscored practice.</p><p class="parent">Parent: listen before showing the answer. Check the meaning, not the exact words.</p>' +
       '<button class="primary" id="reveal">Show the answer</button><div id="fb"></div>', part);
     on("reveal", function () {
       $("reveal").disabled = true;
       $("fb").innerHTML = '<div class="feedback">' + md(sc.answer) + '</div><p class="parent">Parent: compare this with the spoken answer.</p>' +
         '<div class="row"><button class="primary" id="matched">Parent: answer matched</button><button id="retry">Practise again</button></div>';
       on("matched", function () {
-        if (S.firstTry) S.right++;
         $("fb").innerHTML = '<div class="feedback"><strong>Checked.</strong> ' + md(sc.answer) + '</div><div class="row end"><button class="primary" id="go">' + nextLabel() + '</button></div>';
         on("go", next);
       });
       on("retry", function () { S.firstTry = false; RENDER.fact({ id: sc.fact }, part, true); });
     });
   }
-  function multiple(sc, part) {
-    var selected = {};
-    if (!S.seen[S.i]) { S.seen[S.i] = true; S.total++; }
-    var tiles = sc.options.map(function (option, index) {
-      return '<button class="tile" id="opt-' + index + '" aria-pressed="false">' + esc(String.fromCharCode(65 + index) + '. ' + option) + '</button>';
-    }).join('');
-    frame('<p class="eyebrow">' + esc(sc.kind) + '</p><h2 class="stem">' + esc(sc.stem) + '</h2>' +
-      '<p>Say your answers. Tap every correct answer.</p><div class="tiles">' + tiles + '</div><button class="primary" id="answer">Check these answers</button><div id="fb"></div>', part);
-    sc.options.forEach(function (_, index) { on('opt-' + index, function () { selected[index] = !selected[index]; $('opt-' + index).setAttribute('aria-pressed', String(selected[index])); }); });
-    on('answer', function () {
-      var correct = sc.options.every(function (_, index) { return !!selected[index] === (sc.answer.indexOf(index) !== -1); });
-      if (!correct) { S.firstTry = false; RENDER.fact({ id: sc.fact }, part, true); return; }
-      if (S.firstTry) S.right++;
-      $('answer').disabled = true;
-      sc.options.forEach(function (_, index) { $('opt-' + index).disabled = true; });
-      $('fb').innerHTML = '<div class="feedback"><strong>Yes.</strong> ' + md(sc.right) + '</div><div class="row end"><button class="primary" id="go">' + nextLabel() + '</button></div>';
-      on('go', next);
-    });
-  }
-
   function makeMovable(root, onDrop) {
     var selected = null;
     var lastDrag = 0;

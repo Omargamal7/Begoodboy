@@ -1,4 +1,4 @@
-const {f,p,m,t,r,ms,u,lesson} = require('../science-author');
+const {f,p,m,t,r,u,lesson} = require('../science-author');
 lesson('1-1', [
  f('Combustion', ['**Combustion** means burning.', 'Burning needs **fuel, oxygen and heat**.', 'Wood, paper, candles, gas and charcoal can be fuels.']),
  f('Fresh air', ['**Fresh air** supplies oxygen for burning.', 'Fresh air must flow **in and out continuously**.', 'If there is not enough fresh air, combustion **stops**.']),
@@ -211,7 +211,7 @@ lesson('2-2', [
  r('Through the (① _____) around the lungs, (② _____) in the air is taken into the blood, and (③ _____) in the blood is let out into the air.','① Blood vessels; ② oxygen; ③ carbon dioxide.',1);
  p(84,'Exercise');
  m('What happens to limewater when you blow breathed-out air into it? Choose the correct answer from below.',['It turns milky white.','It turns blue.','It disappears.'],0,4);
- ms('Which statements correctly explain breathing? Choose all correct answers from below.',['The air we breathe out has no oxygen at all.','The air we breathe out also has oxygen.','The air we breathe out has more oxygen than the air we breathe in.','The air we breathe out has more carbon dioxide than the air we breathe in.'],[1,3],4);
+ r('Which statements correctly explain breathing?','The air we breathe out also has oxygen. The air we breathe out has more carbon dioxide than the air we breathe in.',4);
  m('Which statement correctly explains gas exchange in the lungs? Choose the correct answer from below.',['It lets out oxygen from the blood into the air.','It takes in oxygen from the air into the blood.','It takes in carbon dioxide from the air into the blood.'],1,1);
  m('What carries the oxygen taken in by the lungs to the whole body? Choose the correct answer from below.',['Blood','Muscles','Bones'],0,1);
  p(85,'A. Choose the Correct Answer');

@@ -1,8 +1,9 @@
 'use strict';
+const writeOutput = require('./output.cjs');
 const fs=require('fs'),path=require('path');
 const root=path.resolve(__dirname,'../..'),shared=path.join(root,'app/activities/shared');
 const base=path.join(shared,'english-revision');
-const write=(p,s)=>{fs.mkdirSync(path.dirname(p),{recursive:true});fs.writeFileSync(p,s);};
+const write=(p,s)=>{writeOutput(p,s);};
 const replace=(s,a,b)=>{if(!s.includes(a))throw Error('Missing class build anchor: '+a.slice(0,80));return s.replace(a,b);};
 const css=fs.readFileSync(path.join(base,'app.css'),'utf8')+'\n'+fs.readFileSync(path.join(shared,'english-class-arabic.css'),'utf8');
 const helpers=fs.readFileSync(path.join(shared,'english-class-arabic.js'),'utf8');

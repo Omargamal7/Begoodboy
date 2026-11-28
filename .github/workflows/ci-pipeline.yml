@@ -1,14 +1,12 @@
-name: Verify Skills
-
+name: Study hub checks
 on:
-  workflow_dispatch:
+  pull_request:
   push:
-    paths:
-      - '.claude/skills/**'
-      - '.agents/skills/**'
-      - 'tools/sync-skills.mjs'
-      - 'tools/setup-skills.sh'
-      - '.github/workflows/verify-skills.yml'
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
 
 jobs:
   verify-skills:
@@ -128,3 +126,47 @@ jobs:
         with:
           name: skill-verification-receipt
           path: skill-verification-receipt.md
+
+  content:
+    runs-on: ubuntu-latest
+    outputs:
+      browser: ${{ steps.changes.outputs.browser }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node tools/check/validate-content.mjs --no-browser
+      - id: changes
+        env:
+          BASE: ${{ github.event.before }}
+        run: |
+          browser=true
+          if [[ "$GITHUB_EVENT_NAME" == push ]] && git cat-file -e "$BASE^{commit}" 2>/dev/null; then
+            if git diff --quiet "$BASE" HEAD -- app tools index.html ':(glob)grade-*/**/*.html'; then
+              browser=false
+            fi
+          fi
+          echo "browser=$browser" >> "$GITHUB_OUTPUT"
+
+  lessons:
+    needs: content
+    if: needs.content.outputs.browser == 'true'
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        grade: [grade5, grade6]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci --prefix .claude/skills/playwright-skill --no-audit --no-fund
+      - env:
+          CHROMIUM: /usr/bin/google-chrome
+          NODE_PATH: ${{ github.workspace }}/.claude/skills/playwright-skill/node_modules
+        run: |
+          node tools/check/lessons.js "${{ matrix.grade }}"
+          if [[ "${{ matrix.grade }}" == grade5 ]]; then node tools/check/german-revision.js; fi

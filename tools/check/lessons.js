@@ -6,14 +6,10 @@
 const { chromium } = require('playwright');
 const path = require('path'), fs = require('fs'), os = require('os');
 const SHOT = fs.mkdtempSync(path.join(os.tmpdir(), 'sheets-')) + '/';
-const ROOT = 'file://' + path.resolve(__dirname, '../..', 'index.html');
+const ROOT = require('node:url').pathToFileURL(path.resolve(__dirname, '../..', 'index.html')).href;
 const FILTER = process.argv[2] || '';
-function chromePath() {
-  if (process.env.CHROMIUM) return process.env.CHROMIUM;
-  try { return require('child_process').execSync('ls -d /opt/pw-browsers/chromium-*/chrome-linux*/chrome 2>/dev/null | head -1').toString().trim() || undefined; } catch (e) { return undefined; }
-}
 (async () => {
-  const b = await chromium.launch(chromePath() ? { executablePath: chromePath() } : {});
+  const b = await chromium.launch({ executablePath: process.env.CHROMIUM || process.env.PW_EXECUTABLE_PATH || undefined });
   const p = await b.newPage({ viewport: { width: 412, height: 900 } });
   const errs = [];
   p.on('pageerror', e => errs.push('pageerror: ' + e.message));
@@ -33,11 +29,12 @@ function chromePath() {
     const L = await p.evaluate(i => { const x = window.LESSONS[i]; return JSON.parse(JSON.stringify(x, (k, v) => typeof v === 'function' ? undefined : v)); }, id);
     await p.evaluate(i => { location.hash = '#' + i; }, id);
     await p.waitForSelector('#sit-1');
-    let scoredSeen = 0, wrongTested = false;
+    let wrongTested = false;
     for (let n = 1; n <= L.sittings.length; n++) {
       const sit = L.sittings[n - 1];
       await p.click('#sit-' + n);
       await p.click('#go'); // first-then
+      let total = 0, right = 0;
       const screens = [];
       sit.screens.forEach(sc => { if (sc.type === 'fact') { screens.push({ type: 'fact', id: sc.id }); const f = L.facts.find(x => x.id === sc.id); if (f && f.pick) screens.push({ type: 'pick', id: sc.id, f }); } else screens.push(sc); });
       for (const sc of screens) {
@@ -46,10 +43,18 @@ function chromePath() {
         if (t === 'fact') { await p.click('#go'); }
         else if (t === 'pick') { await p.click('#opt-' + sc.f.pick.answer); await p.click('#fb #go'); }
         else if (t === 'tf' || t === 'mcq') {
+          if (sc.answer != null) {
+            if (t === 'tf' ? typeof sc.answer !== 'boolean' : !Number.isInteger(sc.answer) || !sc.options[sc.answer]) throw Error(id + ': invalid answer key');
+            if (!sc.practice) {
+              if (!L.facts.some(f => f.id === sc.fact)) throw Error(id + ': missing answer card for ' + sc.stem);
+              total++; right++;
+            }
+          }
           let ans = t === 'tf' ? (sc.answer === null ? null : (sc.answer ? 0 : 1)) : sc.answer;
           if (ans === null || ans === undefined) { await p.click('#opt-0'); }
           else {
             if (!sc.practice && !wrongTested) {
+              right--;
               const wrong = ans === 0 ? 1 : 0; await p.click('#opt-' + wrong);
               const eb = await p.textContent('.eyebrow');
               if (!/again/i.test(eb)) errs.push(id + ': wrong answer did not show the card again');
@@ -69,10 +74,7 @@ function chromePath() {
           }
           await p.click('#matched'); await p.click('#fb #go');
         }
-        else if (t === 'multi') {
-          for (const index of sc.answer) await p.click('#opt-' + index);
-          await p.click('#answer'); await p.click('#fb #go');
-        }
+        else if (t === 'multi') throw Error(id + ': unsupported scored question type multi');
         else if (t === 'sort') {
           for (let k = 0; k < sc.cards.length; k++) { await p.click(`.chip[data-card="c${k}"]`); await p.click(`.dropbox[data-target="${sc.cards[k].box}"] h3`); }
           if (await p.isHidden('#go')) errs.push(id + ': sort not finished: ' + sc.title);
@@ -131,6 +133,7 @@ function chromePath() {
       const done = await p.textContent('#card');
       if (!/You finished/.test(done)) errs.push(id + ' sitting ' + n + ': did not reach Done');
       const stat = (done.match(/Right the first time(\d+) of (\d+)/) || []).slice(1).join('/');
+      if (stat !== (total ? right + '/' + total : '')) errs.push(id + ' sitting ' + n + ': unexpected score ' + stat + ', expected ' + right + '/' + total);
       report.push(id + ' s' + n + ' ' + stat);
       const hs = await p.evaluate(() => document.documentElement.scrollWidth > window.innerWidth);
       if (hs) errs.push(id + ': horizontal scroll');

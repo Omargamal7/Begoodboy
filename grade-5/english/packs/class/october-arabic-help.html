@@ -39,7 +39,7 @@
   const all=[];const sectionById=new Map();const itemById=new Map();
   DATA.sections.forEach(s=>{sectionById.set(s.id,s);s.items.forEach(q=>{q.section=s;all.push(q);itemById.set(q.id,q);});});
   let saved;let storageOK=true;
-  try{saved=JSON.parse(localStorage.getItem(KEY)||'null');}catch(e){storageOK=false;}
+  try{saved=JSON.parse(localStorage.getItem(KEY)||localStorage.getItem('english-field-club-v1-'+({'grade-5':'jimmy','grade-6':'murad'}[DATA.slug]))||'null');}catch(e){storageOK=false;}
   const state=saved&&saved.version===1?saved:{version:1,progress:{},drafts:{},checks:{},lastRound:null};
   for(const k of ['progress','drafts','checks'])if(!state[k]||typeof state[k]!=='object')state[k]={};
   let view='home',unit='u1',round=null,pos=0,selection=null,ordered=[],feedback=null,hintOpen=false,answerOpen=false,typingOrder=false;

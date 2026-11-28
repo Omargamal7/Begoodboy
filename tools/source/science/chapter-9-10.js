@@ -1,4 +1,4 @@
-const {f,p,m,t,r,ms,u,lesson} = require('../science-author');
+const {f,p,m,t,r,u,lesson} = require('../science-author');
 lesson('9-1', [
  f('Solution', ['A **solution** is a mixture in which a solute dissolves completely in a solvent.', 'The **solute** is the dissolved substance: for salt water, it is salt.', 'The **solvent** dissolves the solute: for salt water, it is water.', 'A **uniform mixture** looks the same throughout.']),
  f('Acidic', ['An **acidic** solution turns blue litmus paper **red**.', 'Red litmus stays red.', 'Examples are **lemon juice, vinegar, carbonated water and dilute hydrochloric acid**.']),

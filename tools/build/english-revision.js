@@ -1,4 +1,5 @@
 'use strict';
+const writeOutput = require('./output.cjs');
 const fs=require('fs');
 const path=require('path');
 const root=path.resolve(__dirname,'../..');
@@ -12,6 +13,6 @@ for(const [slug,folder] of [['grade-5','grade-5'],['grade-6','grade-6']]){
   const pages=JSON.parse(fs.readFileSync(path.join(root,folder,'english/sources/assessment-pages.json'),'utf8'));
   const html=template.replaceAll('__CHILD__',bank.child).replaceAll('__GRADE__',bank.grade).replace('/*__STYLE__*/',css).replace('/*__DATA__*/',safeJSON(bank)).replace('/*__ASSETS__*/',safeJSON(pages)).replace('/*__APP__*/',js);
   const out=path.join(root,folder,'english/packs/october-revision.html');
-  fs.mkdirSync(path.dirname(out),{recursive:true});fs.writeFileSync(out,html);
+  writeOutput(out,html);
   console.log(JSON.stringify({child:bank.child,file:path.relative(root,out),bytes:Buffer.byteLength(html),sections:bank.sections.length,items:bank.sections.reduce((n,s)=>n+s.items.length,0),models:bank.sections.filter(s=>s.kind==='model').length}));
 }

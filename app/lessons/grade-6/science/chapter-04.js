@@ -420,21 +420,12 @@ window.LESSONS["grade6-science-t4-l1"] = {
           }
         },
         {
-          "type": "multi",
-          "stem": "What are the important things that blood carries to the whole body? Choose all correct answers from below.",
-          "answer": [
-            0,
-            2
-          ],
-          "options": [
-            "Oxygen",
-            "Carbon dioxide",
-            "Nutrients",
-            "Muscles"
-          ],
+          "type": "recall",
+          "stem": "What are the important things that blood carries to the whole body?",
+          "answer": "Oxygen and nutrients.",
           "fact": "fact-1",
           "kind": "Page 93 · Try · 2",
-          "right": "Oxygen; Nutrients",
+          "right": "Oxygen and nutrients.",
           "source": {
             "page": 93,
             "section": "Try",
@@ -2031,22 +2022,12 @@ window.LESSONS["grade6-science-t4-l3"] = {
           }
         },
         {
-          "type": "multi",
-          "stem": "Choose 2 organs that are inside the chest of the human body.",
-          "answer": [
-            1,
-            2
-          ],
-          "options": [
-            "Stomach",
-            "Heart",
-            "Lungs",
-            "Large intestine",
-            "Small intestine"
-          ],
+          "type": "recall",
+          "stem": "Name two organs that are inside the chest of the human body.",
+          "answer": "Heart and lungs.",
           "fact": "fact-0",
           "kind": "Page 98 · Exercise · 1",
-          "right": "Heart; Lungs",
+          "right": "Heart and lungs.",
           "source": {
             "page": 98,
             "section": "Exercise",

@@ -1169,21 +1169,12 @@ window.LESSONS["grade6-science-t2-l2"] = {
           }
         },
         {
-          "type": "multi",
-          "stem": "Which statements correctly explain breathing? Choose all correct answers from below.",
-          "answer": [
-            1,
-            3
-          ],
-          "options": [
-            "The air we breathe out has no oxygen at all.",
-            "The air we breathe out also has oxygen.",
-            "The air we breathe out has more oxygen than the air we breathe in.",
-            "The air we breathe out has more carbon dioxide than the air we breathe in."
-          ],
+          "type": "recall",
+          "stem": "Which statements correctly explain breathing?",
+          "answer": "The air we breathe out also has oxygen. The air we breathe out has more carbon dioxide than the air we breathe in.",
           "fact": "fact-4",
           "kind": "Page 84 · Exercise · 2",
-          "right": "The air we breathe out also has oxygen.; The air we breathe out has more carbon dioxide than the air we breathe in.",
+          "right": "The air we breathe out also has oxygen. The air we breathe out has more carbon dioxide than the air we breathe in.",
           "source": {
             "page": 84,
             "section": "Exercise",
