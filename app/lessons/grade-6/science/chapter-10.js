@@ -31,7 +31,7 @@ window.LESSONS["grade6-science-t10-l1"] = {
     "Real-device steps are done with you beside him. Every real step also has an on-screen version, so a skipped step is still covered.",
     "The surprise card is for days when the plan changes.",
     "Original book pages are available below. Questions follow the book’s order.",
-    "For written questions: the student says the answer before revealing it. Parent checks the meaning and chooses whether to practise again.",
+    "For written questions: Grade 6 says the answer before revealing it. Parent checks the meaning and chooses whether to practise again.",
     "Investigations are practised on screen using the book’s observations. No real experiment is needed.",
     "Unscored questions: p. 122 E. Give Reasons for the Following 3: Page 66 specifies separate tubes but does not state the reason. Check with the teacher.",
     "Hydrogen, smaller aluminium pieces and some disappearance are explained on pages 67-68. The solvent definition is borrowed from page 58; pipette use from page 61. The test-tube use is shown in page 66’s experiment."
@@ -719,7 +719,7 @@ window.LESSONS["grade6-science-t10-l2"] = {
     "Real-device steps are done with you beside him. Every real step also has an on-screen version, so a skipped step is still covered.",
     "The surprise card is for days when the plan changes.",
     "Original book pages are available below. Questions follow the book’s order.",
-    "For written questions: the student says the answer before revealing it. Parent checks the meaning and chooses whether to practise again.",
+    "For written questions: Grade 6 says the answer before revealing it. Parent checks the meaning and chooses whether to practise again.",
     "Investigations are practised on screen using the book’s observations. No real experiment is needed.",
     "Unscored questions: p. 123 D. What Happens When...? 5: The book specifies gentle heating, but does not describe the result of this different method. Check with the teacher. p. 123 E. Give Reasons for the Following 4: Page 61 gives this instruction but does not explain why. Page 67 also says evaporate completely dry. Ask the teacher to resolve this wording.",
     "The stop-heating guidance is borrowed from page 61. Page 67 says heat until dry, while page 123 asks why to stop with liquid left; that reason is unscored and flagged for the teacher."

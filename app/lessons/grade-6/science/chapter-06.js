@@ -31,7 +31,7 @@ window.LESSONS["grade6-science-t6-l1"] = {
     "Real-device steps are done with you beside him. Every real step also has an on-screen version, so a skipped step is still covered.",
     "The surprise card is for days when the plan changes.",
     "Original book pages are available below. Questions follow the book’s order.",
-    "For written questions: the student says the answer before revealing it. Parent checks the meaning and chooses whether to practise again.",
+    "For written questions: Grade 6 says the answer before revealing it. Parent checks the meaning and chooses whether to practise again.",
     "Investigations are practised on screen using the book’s observations. No real experiment is needed.",
     "Unscored questions: p. 106 C. Give Reasons for the Following 2: The book specifies similar plants but does not explain why. Check with the teacher. p. 106 C. Give Reasons for the Following 3: Page 44 specifies tied bags but does not explain why. Check with the teacher. p. 106 C. Give Reasons for the Following 4: Page 43 states this role, but does not explain its mechanism. Check the requested reason with the teacher.",
     "The xylem and wilted-plant recovery answers on page 107 are borrowed from page 45."
@@ -755,7 +755,7 @@ window.LESSONS["grade6-science-t6-l2"] = {
     "Real-device steps are done with you beside him. Every real step also has an on-screen version, so a skipped step is still covered.",
     "The surprise card is for days when the plan changes.",
     "Original book pages are available below. Questions follow the book’s order.",
-    "For written questions: the student says the answer before revealing it. Parent checks the meaning and chooses whether to practise again.",
+    "For written questions: Grade 6 says the answer before revealing it. Parent checks the meaning and chooses whether to practise again.",
     "Investigations are practised on screen using the book’s observations. No real experiment is needed.",
     "Unscored questions: p. 108 B. Give Reasons for the Following 1: Page 46 gives this step and notes that roots become clean, but does not state the reason for the experimental step. Check with the teacher."
   ],

@@ -31,7 +31,7 @@ window.LESSONS["grade6-science-t5-l1"] = {
     "Real-device steps are done with you beside him. Every real step also has an on-screen version, so a skipped step is still covered.",
     "The surprise card is for days when the plan changes.",
     "Original book pages are available below. Questions follow the book’s order.",
-    "For written questions: the student says the answer before revealing it. Parent checks the meaning and chooses whether to practise again.",
+    "For written questions: Grade 6 says the answer before revealing it. Parent checks the meaning and chooses whether to practise again.",
     "Investigations are practised on screen using the book’s observations. No real experiment is needed.",
     "Unscored questions: p. 101 C. Complete the Following 4: The binder describes the green colour but does not name its pigment. Check the term with the teacher. p. 102 E. Give Reasons for the Following 4: The book describes heat precautions, but does not explain why the heated leaf itself needs careful handling. Check with the teacher.",
     "Page 39’s procedure has inconsistent leaf labels. The cards use its printed observations and conclusion: sunlight-exposed parts contain starch; the covered part does not."
@@ -894,7 +894,7 @@ window.LESSONS["grade6-science-t5-l2"] = {
     "Real-device steps are done with you beside him. Every real step also has an on-screen version, so a skipped step is still covered.",
     "The surprise card is for days when the plan changes.",
     "Original book pages are available below. Questions follow the book’s order.",
-    "For written questions: the student says the answer before revealing it. Parent checks the meaning and chooses whether to practise again.",
+    "For written questions: Grade 6 says the answer before revealing it. Parent checks the meaning and chooses whether to practise again.",
     "Investigations are practised on screen using the book’s observations. No real experiment is needed.",
     "Unscored questions: p. 105 E. Give Reasons for the Following 3: Page 41 gives this step but does not explain the reason. Check with the teacher. p. 105 E. Give Reasons for the Following 4: Page 41 describes the two readings but does not state this reason explicitly. Check with the teacher.",
     "The sampling-pump function is borrowed from page 9. Page 40’s top illustration has an inconsistent gas arrow; the cards follow its explicit daytime/nighttime text."

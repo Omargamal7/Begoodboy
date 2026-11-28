@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Murad · Science · Digestion</title>
+<title>Grade 6 · Science · Digestion</title>
 <style>
 /* Layout: one calm card per screen under a fixed six-part schedule strip; nothing moves between lessons. */
 :root {
@@ -238,7 +238,7 @@ table.sheet tbody th, table.sheet thead th:first-child { position: sticky; left:
 </style>
 </head>
 <body>
-<div id="app" lang="en"><p>Loading Murad's digestion lessons…</p></div>
+<div id="app" lang="en"><p>Loading Grade 6's digestion lessons…</p></div>
 <script>
 /* Interactive lesson sheet engine.
    Lesson files register themselves in window.LESSONS, then index.html calls SheetEngine.boot().
@@ -1154,22 +1154,22 @@ table.sheet tbody th, table.sheet thead th:first-child { position: sticky; left:
     practice: function (stem, options, answer, right, hint) { return { type: "mcq", practice: true, kind: "Practice", stem: stem, options: options, answer: answer, right: right, hint: hint }; }
   };
 
-  /* Murad: Primary 6, autistic, about 10 minutes a sitting, speaks his answers.
+  /* Grade 6: Primary 6, autistic, about 10 minutes a sitting, speaks his answers.
      Three sittings per lesson: learn the cards, do the activities, answer the booklet questions. */
-  window.murad = function (d) {
+  window.grade6 = function (d) {
     window.LESSONS[d.id] = {
-      id: d.id, order: d.order, child: "Murad", grade: "Primary 6", subject: d.subject || "ICT", dir: d.dir || "ltr", where: d.where, title: d.title,
+      id: d.id, order: d.order, child: "Grade 6 (2026–2027)", grade: "Primary 6", subject: d.subject || "ICT", dir: d.dir || "ltr", where: d.where, title: d.title,
       sittingMinutes: 10,
       rewards: [
         { id: "game", label: "Minecraft or Roblox time", icon: "game" },
         { id: "snack", label: "Favourite snack or drink", icon: "snack" }
       ],
       answerHint: "Say your answer. Then tap it.",
-      homework: "Parent: now Murad writes the same answers in the Questions part of this lesson in his booklet. The school test uses the same questions.",
+      homework: "Parent: now Grade 6 writes the same answers in the Questions part of this lesson in his booklet. The school test uses the same questions.",
       parentNotes: [
         "One sitting is about **10 minutes**. Do one sitting, then give the reward.",
         "Read each card aloud. **Wait 10 seconds.** If you repeat, use **the same words**.",
-        "Murad **says** his answer first, then taps it.",
+        "The student **says** his answer first, then taps it.",
         "A wrong answer shows the card again, then the same question again. There is no red cross and no sound.",
         "Real-device steps are done with you beside him. Every real step also has an on-screen version, so a skipped step is still covered.",
         "The surprise card is for days when the plan changes."
@@ -1183,15 +1183,15 @@ table.sheet tbody th, table.sheet thead th:first-child { position: sticky; left:
     };
   };
 
-  /* Jimmy: Primary 5, reads very well, 15 to 20 minutes a sitting, answers on screen then in his binder.
+  /* Grade 5: Primary 5, reads very well, 15 to 20 minutes a sitting, answers on screen then in his binder.
      Two sittings per lesson. They can be done back to back in one go. */
-  window.jimmy = function (d) {
+  window.grade5 = function (d) {
     window.LESSONS[d.id] = {
-      id: d.id, order: d.order, child: "Jimmy", grade: "Primary 5", subject: d.subject || "ICT", dir: d.dir || "ltr", where: d.where, title: d.title,
+      id: d.id, order: d.order, child: "Grade 5 (2026–2027)", grade: "Primary 5", subject: d.subject || "ICT", dir: d.dir || "ltr", where: d.where, title: d.title,
       sittingMinutes: 20,
       rewards: [{ id: "game", label: "Game or screen time", icon: "game" }],
       answerHint: "Read the question. Tap your answer.",
-      homework: "Parent: now Jimmy writes the same answers in the Questions part of this lesson in his binder. The school test uses the same questions.",
+      homework: "Parent: now Grade 5 writes the same answers in the Questions part of this lesson in his binder. The school test uses the same questions.",
       parentNotes: [
         "One sitting is **15 to 20 minutes**. Both sittings can be done in one go: tap **Start sitting 2** at the end of sitting 1.",
         "Wait **10 seconds** after each question. If you repeat, use **the same words**.",
@@ -1209,10 +1209,10 @@ table.sheet tbody th, table.sheet thead th:first-child { position: sticky; left:
 
 </script>
 <script>
-/* Murad · Primary 6 Science · Chapter 3 · lessons 3-1 and 3-2.
+/* Grade 6 · Primary 6 Science · Chapter 3 · lessons 3-1 and 3-2.
    Source: primary 6 first term binder.pdf, pp. 20-23 and 86-89.
    Check stems retain the binder's wording; free-response items get tap choices
-   after Murad says his answer. The source map records every adapted option set.
+   after Grade 6 says his answer. The source map records every adapted option set.
    Q.open preserves three questions whose answers are not explained in the binder. */
 (function () {
   "use strict";
@@ -1273,18 +1273,18 @@ table.sheet tbody th, table.sheet thead th:first-child { position: sticky; left:
     check("F. Give Reasons for the Following", 5, "A cat and a fish can digest food even though their digestive systems are not arranged in exactly the same way.", ["Both systems break down food, absorb nutrients and get rid of waste.", "Neither animal needs food.", "Both animals use lungs to digest food."], 0, "animals", "The organs are arranged differently, but **both systems do the same jobs**: digest food, absorb nutrients and remove waste.")
   ];
 
-  murad({
-    id: "murad-science-t3-l1", order: 31, subject: "Science",
+  grade6({
+    id: "grade6-science-t3-l1", order: 31, subject: "Science",
     where: "Chapter 3 · Lesson 3-1 · Binder pp. 20-22 / exercises pp. 86-87",
     title: "Digestion and How Does It Work?", doLabel: "Follow and match",
     notes: [
       "Study source: **binder pages 20-22**. Every check is from **pages 86-87**, in binder order.",
-      "The written-answer questions use added tap choices. Murad **says his answer first**, then taps. The question wording is unchanged.",
+      "The written-answer questions use added tap choices. Grade 6 **says his answer first**, then taps. The question wording is unchanged.",
       "The final vocabulary card borrows **solar power** from page 12, **inhalation** from page 14, and **trachea, lungs and alveoli** from page 16. The odd-one-out questions use these words.",
       "The word **absorption** is defined on page 24. It is added to the intestine card because the odd-one-out questions use it.",
       "Page 87, F3 asks why the small intestine is long and coiled. Page 21 describes its shape, but does not explain that reason. This question is **shown without a score**; check it with the teacher.",
       "The checks are divided into **two short sittings**: A-C, then D-F. Give the usual reward after each sitting.",
-      "The separate digestion activity mentioned in the 12 October Toddle notice has not been supplied."
+      "The separate digestion activity mentioned in the 12 October School Portal (2026–2027) notice has not been supplied."
     ],
     facts: [
       { id: "digestion", term: "Digestion", icon: "snack",
@@ -1334,7 +1334,7 @@ table.sheet tbody th, table.sheet thead th:first-child { position: sticky; left:
 
   /* Thirty binder questions need two short check sittings. Keep the child's
      settings, reward, and usual teaching/retry behaviour; only split the queue. */
-  var lesson1 = window.LESSONS["murad-science-t3-l1"];
+  var lesson1 = window.LESSONS["grade6-science-t3-l1"];
   lesson1.sittings[2].label = "Booklet questions · A-C";
   lesson1.sittings[2].screens = digestionChecks.slice(0, 15);
   lesson1.sittings.push({ label: "Booklet questions · D-F", icon: "checkbox", parts: [1, 2, 5, 6], screens: digestionChecks.slice(15) });
@@ -1368,15 +1368,15 @@ table.sheet tbody th, table.sheet thead th:first-child { position: sticky; left:
   salivaChecks[3].blankIndex = 2;
   salivaChecks[4].blankIndex = 3;
 
-  murad({
-    id: "murad-science-t3-l2", order: 32, subject: "Science",
+  grade6({
+    id: "grade6-science-t3-l2", order: 32, subject: "Science",
     where: "Chapter 3 · Lesson 3-2 · Binder p. 23 / exercises pp. 88-89",
     title: "The Function of the Saliva", doLabel: "Sort and follow",
     notes: [
       "Study source: **binder page 23**. Every check is from **pages 88-89**, in binder order.",
       "The four blanks in Try 1 (2) are checked one at a time with the binder's original word bank. Its full sentence is repeated, and the blank number is shown above it.",
       "Exercise 1 (2) says **part of food** in the binder. That wording is retained. The expected term is supported by the page 20 heading and its mouth-to-anus diagram.",
-      "Exercise 2 (1) and 2 (2) refer to a saliva/starch/iodine experiment. Its method and results are not explained in the binder. They are **shown without scores**; obtain the separate Toddle activity to check the answers.",
+      "Exercise 2 (1) and 2 (2) refer to a saliva/starch/iodine experiment. Its method and results are not explained in the binder. They are **shown without scores**; obtain the separate School Portal (2026–2027) activity to check the answers.",
       "The food-path card borrows the digestive-system diagram and organ order from **page 20**, as required by the page 88 questions.",
       "The checks are divided into **two short sittings**: Try/Exercise, then A/B. Give the usual reward after each sitting."
     ],
@@ -1413,7 +1413,7 @@ table.sheet tbody th, table.sheet thead th:first-child { position: sticky; left:
     ],
     checks: salivaChecks
   });
-  var lesson2 = window.LESSONS["murad-science-t3-l2"];
+  var lesson2 = window.LESSONS["grade6-science-t3-l2"];
   lesson2.sittings[2].label = "Booklet questions · Try / Exercise";
   lesson2.sittings[2].screens = salivaChecks.slice(0, 9);
   lesson2.sittings.push({ label: "Booklet questions · A / B", icon: "checkbox", parts: [1, 2, 5, 6], screens: salivaChecks.slice(9) });

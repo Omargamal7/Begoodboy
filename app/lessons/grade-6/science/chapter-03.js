@@ -31,12 +31,12 @@ window.LESSONS["grade6-science-t3-l1"] = {
     "Real-device steps are done with you beside him. Every real step also has an on-screen version, so a skipped step is still covered.",
     "The surprise card is for days when the plan changes.",
     "Study source: **binder pages 20-22**. Every check is from **pages 86-87**, in binder order.",
-    "The written-answer questions use added tap choices. The student **says his answer first**, then taps. The question wording is unchanged.",
+    "The written-answer questions use added tap choices. Grade 6 **says his answer first**, then taps. The question wording is unchanged.",
     "The final vocabulary card borrows **solar power** from page 12, **inhalation** from page 14, and **trachea, lungs and alveoli** from page 16. The odd-one-out questions use these words.",
     "The word **absorption** is defined on page 24. It is added to the intestine card because the odd-one-out questions use it.",
     "Page 87, F3 asks why the small intestine is long and coiled. Page 21 describes its shape, but does not explain that reason. This question is **shown without a score**; check it with the teacher.",
     "The checks are divided into **two short sittings**: A-C, then D-F. Give the usual reward after each sitting.",
-    "The separate digestion activity mentioned in the 12 October School Portal notice has not been supplied."
+    "The separate digestion activity mentioned in the 12 October School Portal (2026–2027) notice has not been supplied."
   ],
   "facts": [
     {
@@ -919,7 +919,7 @@ window.LESSONS["grade6-science-t3-l2"] = {
     "Study source: **binder page 23**. Every check is from **pages 88-89**, in binder order.",
     "The four blanks in Try 1 (2) are checked one at a time with the binder's original word bank. Its full sentence is repeated, and the blank number is shown above it.",
     "Exercise 1 (2) says **part of food** in the binder. That wording is retained. The expected term is supported by the page 20 heading and its mouth-to-anus diagram.",
-    "Exercise 2 (1) and 2 (2) refer to a saliva/starch/iodine experiment. Its method and results are not explained in the binder. They are **shown without scores**; obtain the separate School Portal activity to check the answers.",
+    "Exercise 2 (1) and 2 (2) refer to a saliva/starch/iodine experiment. Its method and results are not explained in the binder. They are **shown without scores**; obtain the separate School Portal (2026–2027) activity to check the answers.",
     "The food-path card borrows the digestive-system diagram and organ order from **page 20**, as required by the page 88 questions.",
     "The checks are divided into **two short sittings**: Try/Exercise, then A/B. Give the usual reward after each sitting."
   ],
@@ -1533,7 +1533,7 @@ window.LESSONS["grade6-science-t3-l3"] = {
     "Real-device steps are done with you beside him. Every real step also has an on-screen version, so a skipped step is still covered.",
     "The surprise card is for days when the plan changes.",
     "Original book pages are available below. Questions follow the book’s order.",
-    "For written questions: the student says the answer before revealing it. Parent checks the meaning and chooses whether to practise again.",
+    "For written questions: Grade 6 says the answer before revealing it. Parent checks the meaning and chooses whether to practise again.",
     "Investigations are practised on screen using the book’s observations. No real experiment is needed."
   ],
   "facts": [

@@ -8,7 +8,7 @@ Original files are organized by child, then subject. These are school documents 
 - [18 October live sweep and attachment reconciliation](../docs/provenance/portal/2026-10-18/README.md)
 - [17 October downloaded-file index](../docs/provenance/portal/2026-10-17/downloads.md)
 
-Open the PDF or document directly from the relevant student and subject folder. The [large-original inventory](provenance/large-originals.json) lists the paths and full SHA-256 hashes of all 25 previously split originals. Run `python3 tools/source/restore-originals.py` to verify the downloaded files.
+Open the PDF or document directly from the relevant student and subject folder. The [large-original inventory](provenance/large-originals.json) lists the paths and full SHA-256 hashes of all 25 previously split originals. Run `python3 tools/source/restore-originals.py --check` to verify the inventory. The baseline contains 24 of 25 originals. The back-to-school guide is listed as missing. Add `--strict` to require all 25.
 
 Additional originals from the [October School Portal (2026–2027) recovery](provenance/portal/2026-10-18-cloud/README.md) are recorded in the [combined catalogue](provenance/portal/2026-10-18/catalog.index.json).
 

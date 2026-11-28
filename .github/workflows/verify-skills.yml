@@ -5,6 +5,8 @@ on:
   push:
     paths:
       - '.claude/skills/**'
+      - '.agents/skills/**'
+      - 'tools/sync-skills.mjs'
       - 'tools/setup-skills.sh'
       - '.github/workflows/verify-skills.yml'
 
@@ -17,6 +19,7 @@ jobs:
         with:
           sparse-checkout: |
             .claude
+            .agents
             tools
           sparse-checkout-cone-mode: true
 
@@ -32,7 +35,12 @@ jobs:
 
       - name: Run skill session bootstrap
         run: |
+          npm ci --prefix .claude/skills/playwright-skill --no-audit --no-fund
+          export NODE_PATH="$PWD/.claude/skills/playwright-skill/node_modules"
+          echo "NODE_PATH=$NODE_PATH" >> "$GITHUB_ENV"
+          python3 -m pip install pypdfium2
           source tools/setup-skills.sh
+          node tools/sync-skills.mjs --check
           echo "CHROMIUM=$CHROMIUM" >> "$GITHUB_ENV"
           echo "PW_EXECUTABLE_PATH=$PW_EXECUTABLE_PATH" >> "$GITHUB_ENV"
           echo "PW_HEADLESS=$PW_HEADLESS" >> "$GITHUB_ENV"
@@ -74,7 +82,8 @@ jobs:
           console.log('a11y-core JSON schemas valid');
           "
           for f in .claude/skills/a11y-core/scripts/*.mjs; do node --check "$f"; done
-          echo "a11y-core scripts syntax ok" 
+          node .claude/skills/a11y-core/scripts/test-findings-contract.mjs
+          echo "a11y-core scripts and findings contract ok"
 
       - name: Verify universal-exam-cram-coach CLI & pypdfium2
         run: |

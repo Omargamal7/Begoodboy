@@ -31,7 +31,7 @@ window.LESSONS["grade6-science-t7-l1"] = {
     "Real-device steps are done with you beside him. Every real step also has an on-screen version, so a skipped step is still covered.",
     "The surprise card is for days when the plan changes.",
     "Original book pages are available below. Questions follow the book’s order.",
-    "For written questions: the student says the answer before revealing it. Parent checks the meaning and chooses whether to practise again.",
+    "For written questions: Grade 6 says the answer before revealing it. Parent checks the meaning and chooses whether to practise again.",
     "Investigations are practised on screen using the book’s observations. No real experiment is needed.",
     "Unscored questions: p. 109 A. Complete the Following 5: The diagrams label the eagle “apex predator”, but the book does not explain “no natural predator”. Check this definition with the teacher. p. 110 C. What Happens When...? 3: The book states that missing parts affect the chain, but does not give this particular outcome. Discuss and check with the teacher. p. 110 C. What Happens When...? 5: The book does not describe the particular result of removing a top predator. Check with the teacher."
   ],
@@ -694,7 +694,7 @@ window.LESSONS["grade6-science-t7-l2"] = {
     "Real-device steps are done with you beside him. Every real step also has an on-screen version, so a skipped step is still covered.",
     "The surprise card is for days when the plan changes.",
     "Original book pages are available below. Questions follow the book’s order.",
-    "For written questions: the student says the answer before revealing it. Parent checks the meaning and chooses whether to practise again.",
+    "For written questions: Grade 6 says the answer before revealing it. Parent checks the meaning and chooses whether to practise again.",
     "Investigations are practised on screen using the book’s observations. No real experiment is needed.",
     "Unscored questions: p. 113 C. What Happens When...? 5: Page 52 asks the learner to predict this, but does not provide an outcome. Discuss and check with the teacher.",
     "The food-chain questions on page 111 are printed under Lesson 7-2. Their recap uses pages 50-51 and the question’s own wheat-chain illustration. Root absorption is borrowed from page 45."

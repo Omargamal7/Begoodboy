@@ -1,6 +1,6 @@
 # Science binder source coverage
 
-Source: school release `school-term1-2026`, `murad-science-primary-6-first-term-binder.pdf`. SHA-256 `25336920caa1d2c7e9fd2c65265dd2fd54f789909d39593bd550b5d878f4f999`.
+Source: school release `school-term1-2026`, `grade-6-science-primary-6-first-term-binder.pdf`. SHA-256 `25336920caa1d2c7e9fd2c65265dd2fd54f789909d39593bd550b5d878f4f999`.
 
 22 numbered lessons. Page 67 is Lesson 10-2; page 111 is under Lesson 7-2. Actual page headings are used because the contents page has older pagination. Page 124 is blank. Lab safety/tools pp. 70-71 are supplied separately.
 

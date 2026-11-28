@@ -22,7 +22,7 @@ Begin with the actual booklet page, learning goal and answer key. The page teach
 | Source books and figures | Use the existing `<child>/<subject>/sources/` hierarchy or the appropriate shared source folder. [Repository structure](structure.md) |
 | Source map and review | `docs/provenance/<child>/<subject>/<YYYY-MM-DD>-<lesson>.md`. The [science assessment source map](provenance/grade-5/science/chapter-02-assessment-source-map.md) illustrates how to tie an item back to the book. |
 
-The shared engine’s [learner helpers](../app/engine/common.js) define three sittings for `grade-6` and two for `grade-5` through `grade-5({...})`. Keep each learner’s content and progress separate. For a subject taught in Arabic use `dir: "rtl"` and Arabic lesson text. Reuse the [engine renderer](../app/engine/sheet.js) and [styles](../app/engine/sheet.css) when the page fits an existing engine lesson.
+The shared engine’s [learner helpers](../app/engine/common.js) define three sittings through `grade6({...})` and two through `grade5({...})`. Keep each learner’s content and progress separate. For a subject taught in Arabic use `dir: "rtl"` and Arabic lesson text. Reuse the [engine renderer](../app/engine/sheet.js) and [styles](../app/engine/sheet.css) when the page fits an existing engine lesson.
 
 ## From source to score
 

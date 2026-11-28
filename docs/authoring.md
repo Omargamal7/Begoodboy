@@ -2,9 +2,9 @@
 
 Use this to turn any school booklet (any subject) into interactive sheets, with any model, without re-planning.
 
-## Standing sync rule · all subjects
+## Delivery
 
-For every subject covered, sync the finished revision and its editable content/source references to both the user's cloud and this GitHub repository. Include personal and class editions when created. Verify the saved versions and the pushed `main` commit. Record any inaccessible source or incomplete upload honestly; a local-only file is not a completed sync. Do not send materials to WhatsApp or other people unless explicitly instructed.
+Keep editable sources, review evidence and learner pages together in the repository. Pushing, cloud uploads and publication require explicit owner approval.
 
 **How to use it**
 
@@ -83,15 +83,15 @@ Write content that follows these rules:
 index.html            home page; lists every lesson; loads every lesson file with <script> tags
 app/engine/sheet.js       the engine (schedule strip, First-Then box, cards, activities, checks)
 app/engine/sheet.css      the look
-app/engine/common.js    each child's settings and the helpers grade-6({...}), grade-5({...}), Q.*
+app/engine/common.js    each child's settings and the helpers grade6({...}), grade5({...}), Q.*
 app/lessons/grade-6/ict/theme-01.js   WORKED EXAMPLE: 6 finished ICT lessons for Grade 6. Copy its style.
 app/lessons/grade-5/ict/theme-01.js   WORKED EXAMPLE: 6 finished ICT lessons for Grade 5. Copy its style.
 tools/check/lessons.js        automatic test: clicks through every sitting and reports problems
 
 The helpers build the sittings for you:
-- grade-6({...}) makes 3 sittings: Learn the words (fact cards), Do the activities, Answer the
+- grade6({...}) makes 3 sittings: Learn the words (fact cards), Do the activities, Answer the
   booklet questions. Each about 10 minutes.
-- grade-5({...}) makes 2 sittings: Learn and do (fact cards + activities), Answer the binder
+- grade5({...}) makes 2 sittings: Learn and do (fact cards + activities), Answer the binder
   questions. They can run back to back.
 You only write content.
 
@@ -115,13 +115,12 @@ You only write content.
    device), and every booklet question as a check, in booklet order, exact wording.
 5. Add one <script src="app/lessons/<child>/<subject>/<file>.js"></script> line per new file in index.html, after
    app/engine/common.js and before the line that calls SheetEngine.boot.
-6. Run: node --check app/lessons/<child>/<subject>/<file>.js   then   node tools/check/lessons.js <child>-<subject>
-   (first time only: npm install playwright, then npx playwright install chromium if no browser is found)
+6. Run: node --check app/lessons/<child>/<subject>/<file>.js   then   node tools/check/lessons.js grade6
+   (use grade5 for a Grade 5 lesson; source tools/setup-skills.sh first)
    It must end with "problems: 0" and print no "note:" lines. Fix every problem and run it again.
    If it says no lessons match, the file is missing from index.html or the ids do not match.
 7. Open index.html in a browser at phone width and look at one sheet of each activity type.
-8. Commit and push directly to main. Do not create a branch or pull request for this educational
-   repository. In the commit or source notes, list every Q.open question and every fact card
+8. Create a local commit for the verified lesson. In the commit or source notes, list every Q.open question and every fact card
    that came from a different lesson than the question.
 
 ==================================================================
@@ -131,7 +130,7 @@ You only write content.
   "use strict";
   var tf = Q.tf, mcq = Q.mcq, match = Q.match, word = Q.word;
 
-  grade-6({                                   // or grade-5({ ... })
+  grade6({                                   // or grade5({ ... })
     id: "grade6-science-t1-l1", order: 11, subject: "Science",
     where: "Theme 1 · Lesson 1", title: "Living Things",   // booklet's lesson title
     doLabel: "Sort and find",               // Grade 6 only: name of sitting 2
@@ -161,9 +160,9 @@ Field rules:
 - Every fact needs a pick (a tap-the-picture check with 2 or 3 options).
 - rightText starts with the reason, uses ** for bold, and never says "Wrong".
 - For a booklet "Match" question with N items, write N match(...) questions that share one
-  options list (see grade-6-t1.js Lesson 3).
+  options list (see app/lessons/grade-6/ict/theme-01.js Lesson 3).
 - For "Complete from the words between brackets", use word(...) with the bracket words as the
-  options, the same list for every sentence (see grade-5-t2.js Lesson 1).
+  options, the same list for every sentence (see app/lessons/grade-5/ict/theme-02.js Lesson 1).
 - Never put a bold multiply sign (** * **) in text; write "the star sign ( * )".
 
 Icons available (anything else falls back to a file icon):
@@ -201,10 +200,10 @@ TEXTPRACTICE (copy and paste a sentence into a box):
   { type: "textpractice", title: "...", steps: [...], sentence: "...", parent: "...", done: "..." }
 
 BUILDER (put devices or things in a chain from top to bottom, then a row underneath):
-  see grade-6-t1.js Lesson 1 and grade-5-t1.js Lesson 2.
+  see app/lessons/grade-6/ict/theme-01.js Lesson 1 and app/lessons/grade-5/ict/theme-01.js Lesson 2.
 
 HTMLEDITOR, GRID (spreadsheet), TRADE (pretend buying and selling):
-  see grade-6-t1.js Lesson 6, grade-5-t1.js Lesson 6, grade-6-t2.js Lesson 4.
+  see app/lessons/grade-6/ict/theme-01.js Lesson 6, app/lessons/grade-5/ict/theme-01.js Lesson 6, app/lessons/grade-6/ict/theme-02.js Lesson 4.
   HTMLEDITOR and GRID must include testInput, so tools/check/lessons.js can finish them:
   - htmleditor: testInput: "<the HTML a child would type that completes every task>"
   - grid: testInput: { cells: { A4: "3", A7: "=A4+A5" }, sort: true|false,
@@ -227,7 +226,7 @@ Good activity choices by subject (use only facts from the booklet):
     Unresolved questions use Q.open.
 [ ] Every check question's factId points to a card that teaches it.
 [ ] Every real-device step also has an on-screen activity in the same lesson.
-[ ] node tools/check/lessons.js <child>-<subject> ends with "problems: 0".
+[ ] node tools/check/lessons.js grade6 ends with "problems: 0".
 [ ] index.html loads the new file(s), and the home page shows the new subject.
 [ ] The source notes list the Q.open questions and any borrowed fact cards.
 

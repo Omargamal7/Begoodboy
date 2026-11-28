@@ -31,7 +31,7 @@ window.LESSONS["grade6-science-t2-l1"] = {
     "Real-device steps are done with you beside him. Every real step also has an on-screen version, so a skipped step is still covered.",
     "The surprise card is for days when the plan changes.",
     "Original book pages are available below. Questions follow the book’s order.",
-    "For written questions: the student says the answer before revealing it. Parent checks the meaning and chooses whether to practise again.",
+    "For written questions: Grade 6 says the answer before revealing it. Parent checks the meaning and chooses whether to practise again.",
     "Investigations are practised on screen using the book’s observations. No real experiment is needed.",
     "Unscored questions: p. 83 D. Give Reasons for the Following 2: Page 15 shows two bags for comparison but does not explain this reason explicitly. Check with the teacher. p. 83 D. Give Reasons for the Following 3: Page 15 describes the comparison, without stating the reason. Check with the teacher. p. 83 D. Give Reasons for the Following 4: Page 15 gives this method but does not explain why. Check with the teacher."
   ],
@@ -758,7 +758,7 @@ window.LESSONS["grade6-science-t2-l2"] = {
     "Real-device steps are done with you beside him. Every real step also has an on-screen version, so a skipped step is still covered.",
     "The surprise card is for days when the plan changes.",
     "Original book pages are available below. Questions follow the book’s order.",
-    "For written questions: the student says the answer before revealing it. Parent checks the meaning and chooses whether to practise again.",
+    "For written questions: Grade 6 says the answer before revealing it. Parent checks the meaning and chooses whether to practise again.",
     "Investigations are practised on screen using the book’s observations. No real experiment is needed.",
     "The exhaled-air and limewater facts used by page 84 are borrowed from pages 14-15."
   ],
