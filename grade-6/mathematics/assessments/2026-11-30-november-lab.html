@@ -1,0 +1,1026 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Grade 6 Mathematics — November Monthly Exam Lab (2026–2027)</title>
+<style>
+:root {
+  --bg: #eef3f0;
+  --surface: #ffffff;
+  --surface-2: #f5f8f6;
+  --ink: #14221b;
+  --muted: #4b5e54;
+  --line: #cfdcd4;
+  --accent: #1b8a5a;
+  --accent-dark: #136340;
+  --accent-soft: #dff4ea;
+  --diamond: #1d70b8;
+  --diamond-soft: #e3f0fb;
+  --gold: #b87a0d;
+  --gold-soft: #fdf3dc;
+  --purple: #7c3aed;
+  --purple-soft: #f0e8ff;
+  --red: #c0392b;
+  --red-soft: #fde8e6;
+  --good: #1b8a5a;
+  --good-bg: #dff4ea;
+  --bad: #c0392b;
+  --bad-bg: #fde8e6;
+  --radius: 14px;
+  --shadow: 0 2px 10px rgba(20,34,27,.06);
+}
+:root[data-theme="dark"] {
+  --bg: #0f1512;
+  --surface: #18211d;
+  --surface-2: #1f2b25;
+  --ink: #e8f2ec;
+  --muted: #9db3a7;
+  --line: #2d3e36;
+  --accent: #34d399;
+  --accent-dark: #10b981;
+  --accent-soft: #133528;
+  --diamond: #60a5fa;
+  --diamond-soft: #172a42;
+  --gold: #fbbf24;
+  --gold-soft: #382b0f;
+  --purple: #c084fc;
+  --purple-soft: #2c1c42;
+  --red: #f87171;
+  --red-soft: #3d1a1a;
+  --good: #34d399;
+  --good-bg: #133528;
+  --bad: #f87171;
+  --bad-bg: #3d1a1a;
+  --shadow: 0 2px 12px rgba(0,0,0,.35);
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: var(--bg); color: var(--ink); font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; font-size: 16px; line-height: 1.55; overflow-x: hidden; }
+button, select, input { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+/* Header */
+.topbar {
+  background: linear-gradient(135deg, #123c2a 0%, #1b6b47 60%, #145339 100%);
+  color: #fff;
+  padding: 18px 16px 14px;
+  border-bottom: 4px solid #34d399;
+}
+.wrap { max-width: 1020px; margin: 0 auto; padding: 0 14px; }
+.top-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+.brand-kicker { font-size: 0.78rem; letter-spacing: .08em; text-transform: uppercase; color: #a7f3d0; font-weight: 700; }
+.brand-title { margin: 2px 0 0; font-size: clamp(1.3rem, 3.6vw, 1.85rem); font-weight: 800; line-height: 1.15; }
+.brand-sub { margin: 4px 0 0; font-size: 0.9rem; color: #d1fae5; }
+.top-controls { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.xp-pill { background: rgba(0,0,0,.28); border: 1px solid rgba(167,243,208,.4); border-radius: 999px; padding: 6px 12px; font-size: 0.85rem; font-weight: 700; color: #ecfdf5; }
+.theme-btn { background: rgba(255,255,255,.15); color: #fff; border: 1px solid rgba(255,255,255,.35); border-radius: 999px; padding: 6px 12px; font-size: 0.85rem; font-weight: 600; }
+.theme-btn:hover { background: rgba(255,255,255,.26); }
+
+/* Sticky Tab Bar */
+.tabbar-wrap { position: sticky; top: 0; z-index: 20; background: var(--surface); border-bottom: 1px solid var(--line); box-shadow: var(--shadow); }
+.tabbar { display: flex; gap: 6px; overflow-x: auto; padding: 10px 14px; max-width: 1020px; margin: 0 auto; scrollbar-width: thin; }
+.tab-btn {
+  flex: 0 0 auto;
+  border: 1.5px solid var(--line);
+  background: var(--surface-2);
+  color: var(--ink);
+  border-radius: 10px;
+  padding: 8px 13px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  white-space: nowrap;
+  transition: background .15s, border-color .15s;
+}
+.tab-btn:hover { border-color: var(--accent); }
+.tab-btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+:root[data-theme="dark"] .tab-btn.active { color: #092217; }
+
+/* Panels & Cards */
+main { padding: 18px 0 42px; }
+.panel { display: none; }
+.panel.active { display: block; }
+.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 18px;
+  margin-bottom: 16px;
+  box-shadow: var(--shadow);
+}
+.card h2 { margin: 0 0 8px; font-size: 1.3rem; font-weight: 800; }
+.card h3 { margin: 0 0 6px; font-size: 1.05rem; font-weight: 700; }
+.muted { color: var(--muted); }
+.grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+.grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; }
+.grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+
+/* Badges & Tags */
+.badge { display: inline-block; padding: 2px 9px; border-radius: 999px; font-size: 0.76rem; font-weight: 700; letter-spacing: .02em; }
+.b-emerald { background: var(--accent-soft); color: var(--accent-dark); }
+:root[data-theme="dark"] .b-emerald { color: var(--accent); }
+.b-diamond { background: var(--diamond-soft); color: var(--diamond); }
+.b-gold { background: var(--gold-soft); color: var(--gold); }
+.b-purple { background: var(--purple-soft); color: var(--purple); }
+.b-red { background: var(--red-soft); color: var(--red); }
+
+/* Rule boxes & Warm-up details */
+.rule-box { background: var(--surface-2); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 10px; padding: 12px 14px; }
+.rule-box.diamond { border-left-color: var(--diamond); }
+.rule-box.gold { border-left-color: var(--gold); }
+.rule-box.purple { border-left-color: var(--purple); }
+.ladder { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.rung { padding: 4px 10px; border-radius: 8px; font-size: 0.84rem; font-weight: 700; }
+.rung-1 { background: var(--red-soft); color: var(--red); }
+.rung-2 { background: var(--purple-soft); color: var(--purple); }
+.rung-3 { background: var(--diamond-soft); color: var(--diamond); }
+.rung-4 { background: var(--accent-soft); color: var(--accent-dark); }
+:root[data-theme="dark"] .rung-4 { color: var(--accent); }
+
+details.flip { background: var(--surface-2); border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; margin-bottom: 8px; }
+details.flip summary { font-weight: 700; cursor: pointer; }
+details.flip p { margin: 8px 0 2px; }
+
+/* Interactive Lab Controls */
+.chip-row { display: flex; flex-wrap: wrap; gap: 7px; margin: 10px 0; }
+.chip {
+  border: 1.5px solid var(--line);
+  background: var(--surface-2);
+  border-radius: 9px;
+  padding: 6px 11px;
+  font-size: 0.88rem;
+  font-weight: 700;
+}
+.chip.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+:root[data-theme="dark"] .chip.active { color: #092217; }
+
+.btn {
+  display: inline-flex; align-items: center; gap: 6px;
+  border: 1.5px solid var(--accent);
+  background: var(--accent);
+  color: #fff;
+  border-radius: 10px;
+  padding: 8px 14px;
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+:root[data-theme="dark"] .btn { color: #092217; }
+.btn.secondary { background: var(--surface-2); color: var(--ink); border-color: var(--line); }
+.btn.secondary:hover { border-color: var(--accent); }
+.btn:disabled { opacity: .45; cursor: not-allowed; }
+
+.step-stage {
+  background: var(--surface-2);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 14px;
+  margin-top: 10px;
+}
+.expr-big { font-size: clamp(1.25rem, 3.5vw, 1.65rem); font-weight: 800; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; margin: 4px 0 10px; }
+.step-item { padding: 8px 12px; border-radius: 9px; background: var(--surface); border: 1px solid var(--line); margin-bottom: 7px; display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
+.step-code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-weight: 700; font-size: 1rem; }
+
+/* Equivalence & Table */
+.compare-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-top: 10px; }
+.compare-box { background: var(--surface); border: 1.5px solid var(--line); border-radius: 12px; padding: 12px; text-align: center; }
+.compare-val { font-size: 1.6rem; font-weight: 800; color: var(--accent); margin: 4px 0; font-family: ui-monospace, monospace; }
+.verdict { margin-top: 10px; padding: 10px 14px; border-radius: 10px; font-weight: 700; }
+.verdict.ok { background: var(--good-bg); color: var(--good); }
+.verdict.no { background: var(--bad-bg); color: var(--bad); }
+
+/* SVG containers */
+.svg-wrap { width: 100%; overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 10px; margin: 10px 0; }
+svg { display: block; margin: 0 auto; max-width: 100%; height: auto; }
+
+/* MCQ Cards */
+.lesson-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(155px, 1fr)); gap: 8px; margin-bottom: 14px; }
+.lesson-card {
+  text-align: left;
+  background: var(--surface-2);
+  border: 1.5px solid var(--line);
+  border-radius: 11px;
+  padding: 10px 11px;
+}
+.lesson-card.active { border-color: var(--accent); background: var(--accent-soft); }
+.lesson-card .lc-title { font-weight: 800; font-size: 0.85rem; display: block; }
+.lesson-card .lc-meta { font-size: 0.78rem; color: var(--muted); display: block; margin-top: 3px; }
+
+.toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
+.q-card {
+  background: var(--surface);
+  border: 1.5px solid var(--line);
+  border-radius: 13px;
+  padding: 15px;
+  margin-bottom: 12px;
+}
+.q-meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px; margin-bottom: 8px; font-size: 0.78rem; color: var(--muted); }
+.q-prompt { font-weight: 700; font-size: 1.03rem; margin-bottom: 10px; }
+.opt-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 8px; }
+.opt-btn {
+  text-align: left;
+  background: var(--surface-2);
+  border: 1.5px solid var(--line);
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-weight: 600;
+  transition: border-color .15s, background .15s;
+}
+.opt-btn:hover { border-color: var(--accent); }
+.opt-btn.correct { background: var(--good-bg); border-color: var(--good); color: var(--good); }
+.opt-btn.wrong { background: var(--bad-bg); border-color: var(--bad); color: var(--bad); }
+.q-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 10px; }
+.hint-box { margin-top: 8px; padding: 8px 11px; border-radius: 9px; background: var(--gold-soft); color: var(--ink); font-size: 0.88rem; }
+.fb-box { margin-top: 8px; padding: 8px 11px; border-radius: 9px; font-size: 0.9rem; font-weight: 600; }
+.fb-box.ok { background: var(--good-bg); color: var(--good); }
+.fb-box.no { background: var(--bad-bg); color: var(--bad); }
+
+.stat-strip { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 12px; }
+.stat-box { flex: 1 1 130px; background: var(--surface-2); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; }
+.stat-num { font-size: 1.35rem; font-weight: 800; color: var(--accent); }
+.stat-lbl { font-size: 0.78rem; color: var(--muted); }
+
+textarea.miss-export { width: 100%; min-height: 110px; margin-top: 8px; padding: 10px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface-2); font-family: ui-monospace, monospace; font-size: 0.82rem; }
+table.mini { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: 0.92rem; }
+table.mini th, table.mini td { border: 1px solid var(--line); padding: 7px 10px; text-align: center; }
+table.mini th { background: var(--surface-2); }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <div class="top-row">
+      <div>
+        <div class="brand-kicker">Primary 6 · Mathematics · 2026–2027 Term 1</div>
+        <h1 class="brand-title">November Monthly Exam Study Lab</h1>
+        <p class="brand-sub">Exam: Monday, Nov 30, 2026 · Unit 3 (L4–L7) · Unit 4 (All) · Unit 5 (L1–L2)</p>
+      </div>
+      <div class="top-controls">
+        <span class="xp-pill" id="xp-pill">XP: 0 · Bank 0/40 · Mock 0/20</span>
+        <a class="theme-btn" href="../../../index.html" style="text-decoration:none;">← Study Hub</a>
+        <button class="theme-btn" id="read-aloud-btn" type="button">Read Aloud</button>
+        <button class="theme-btn" id="theme-toggle" type="button">Dark Mode</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="tabbar-wrap">
+  <nav class="tabbar" role="tablist" aria-label="Study sections">
+    <button class="tab-btn active" role="tab" data-tab="overview">1. Overview &amp; Rules</button>
+    <button class="tab-btn" role="tab" data-tab="unit3">2. Unit 3 (L4–L7)</button>
+    <button class="tab-btn" role="tab" data-tab="unit4">3. Unit 4 (All)</button>
+    <button class="tab-btn" role="tab" data-tab="unit5">4. Unit 5 (L1–L2)</button>
+    <button class="tab-btn" role="tab" data-tab="mcqbank">5. Full MCQ Bank (40)</button>
+    <button class="tab-btn" role="tab" data-tab="mock">6. November Mock Exam (20)</button>
+  </nav>
+</div>
+
+<main class="wrap">
+
+  <!-- ================= TAB 1: OVERVIEW & RULES ================= -->
+  <section id="tab-overview" class="panel active">
+    <div class="card">
+      <h2>Exam Scope Map — Monday, Nov 30, 2026</h2>
+      <p class="muted">Everything in this lab is sourced strictly from the official November Revision Sheet, Teacher Model Answers, Classwork Binder, and Ministry Assessment Book.</p>
+      <div class="grid-3" style="margin-top:12px;">
+        <div class="rule-box">
+          <span class="badge b-emerald">Unit 3 · Lessons 4–7</span>
+          <h3 style="margin-top:6px;">Order, Evaluation &amp; Equivalence</h3>
+          <p class="muted">Exponents (base &amp; power), Order of Operations, evaluating expressions, word applications, and testing equivalent algebraic expressions.</p>
+        </div>
+        <div class="rule-box diamond">
+          <span class="badge b-diamond">Unit 4 · All (Lessons 1–3)</span>
+          <h3 style="margin-top:6px;">Equations &amp; Inequalities</h3>
+          <p class="muted">Solving 1-step equations with balance models &amp; inverse operations, writing inequalities (&lt;, &gt;, ≤, ≥), and graphing integer solutions on number lines.</p>
+        </div>
+        <div class="rule-box purple">
+          <span class="badge b-purple">Unit 5 · Lessons 1–2</span>
+          <h3 style="margin-top:6px;">Dependent &amp; Independent</h3>
+          <p class="muted">Cause (independent) vs. Effect (dependent) in real-life stories and equations, writing two-variable equations, and completing input/output tables.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>4-Pillar Exam Rules Cheat Sheet</h2>
+      <div class="grid-2">
+        <div class="rule-box">
+          <h3>1. Order of Operations Ladder</h3>
+          <p class="muted">Always climb from Step 1 down to Step 4:</p>
+          <div class="ladder">
+            <span class="rung rung-1">1. Brackets ( )</span>
+            <span class="rung rung-2">2. Exponents aⁿ</span>
+            <span class="rung rung-3">3. × or ÷ (L → R)</span>
+            <span class="rung rung-4">4. + or − (L → R)</span>
+          </div>
+        </div>
+        <div class="rule-box gold">
+          <h3>2. Parts of an Expression</h3>
+          <p>In <strong>5x + 2y + 7</strong>: <strong>Terms</strong> = 3 (5x, 2y, 7) · <strong>Coefficients</strong> = 5, 2 · <strong>Constant</strong> = 7. In <strong>x + 3</strong>, the hidden coefficient of x is <strong>1</strong>.</p>
+        </div>
+        <div class="rule-box diamond">
+          <h3>3. Equations vs. Inequalities</h3>
+          <p><strong>Equation (=)</strong> has one exact balance value (e.g. x + 3 = 7 → x = 4). <strong>Inequality (&lt;, &gt;, ≤, ≥)</strong> has many solutions. <strong>≤ / ≥</strong> includes the boundary number; <strong>&lt; / &gt;</strong> does NOT.</p>
+        </div>
+        <div class="rule-box purple">
+          <h3>4. Independent vs. Dependent</h3>
+          <p><strong>Independent = Cause</strong> (input you choose). <strong>Dependent = Effect</strong> (output standing alone on one side of =). In <code>x = 3y − 5</code>: <strong>y</strong> is independent, <strong>x</strong> is dependent.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Quick Warm-Up (Tap to Check)</h2>
+      <details class="flip"><summary>Warm-up 1: Write 2 × 2 × 2 in exponential form.</summary><p><strong>2³</strong> — base 2, exponent 3. <span class="muted">(Nov Revision Sheet p. 1, Q3c)</span></p></details>
+      <details class="flip"><summary>Warm-up 2: What is the coefficient in the expression x + 3?</summary><p><strong>1</strong> — when a letter has no number in front of it, its coefficient is 1. <span class="muted">(Nov Revision Sheet p. 1, Q3b)</span></p></details>
+      <details class="flip"><summary>Warm-up 3: Write "Subtract 5 from k" as an algebraic expression.</summary><p><strong>k − 5</strong> — whatever comes after "from" always goes first! <span class="muted">(Nov Revision Sheet p. 4, Q8 #16)</span></p></details>
+      <details class="flip"><summary>Warm-up 4: Hoda has 30 pounds and saves 10 pounds daily. Total after s days?</summary><p><strong>30 + 10s</strong> (starting 30 pounds plus 10 pounds per day). <span class="muted">(Nov Revision Sheet p. 2, Q4)</span></p></details>
+    </div>
+
+    <div class="card">
+      <span class="badge b-gold">Monthly Review · Worked Examples (Q1–Q7)</span>
+      <h2 style="margin-top:6px;">Official Revision Sheet — Modelled &amp; Guided Steps</h2>
+      <p class="muted" style="margin-bottom:10px;">Tap any item to check the exact step-by-step teacher model answer (November Revision Sheet pp. 1–2).</p>
+      <details class="flip"><summary>Q1a: Evaluate 2m + 7 when m = 0</summary><p>2(0) + 7 = 0 + 7 = <strong>7</strong>.</p></details>
+      <details class="flip"><summary>Q1b: Evaluate m² + 2 for m = 5</summary><p>5² + 2 = 25 + 2 = <strong>27</strong>.</p></details>
+      <details class="flip"><summary>Q2a: Find the result of 2 + 5(7² − 8)</summary><p>2 + 5(49 − 8) = 2 + 5(41) = 2 + 205 = <strong>207</strong>.</p></details>
+      <details class="flip"><summary>Q2b: Find the result of 2 × 3² − 6 + 31</summary><p>2 × 9 − 6 + 31 = 18 − 6 + 31 = 12 + 31 = <strong>43</strong>.</p></details>
+      <details class="flip"><summary>Q3a: Write the verbal form of 2m + 5</summary><p><strong>A number times 2 plus 5</strong> (or twice m plus 5).</p></details>
+      <details class="flip"><summary>Q5: Write the algebraic equation for "twice m added to 3 is 13"</summary><p><strong>2m + 3 = 13</strong>.</p></details>
+      <details class="flip"><summary>Q6: Write an inequality for "x is less than or equal to 9"</summary><p><strong>x ≤ 9</strong>.</p></details>
+      <details class="flip"><summary>Q7: Write an inequality for "all values to the left of 3"</summary><p><strong>x &lt; 3</strong>.</p></details>
+    </div>
+
+    <div class="card">
+      <span class="badge b-emerald">Spoken Practice · Unscored</span>
+      <h2 style="margin-top:6px;">Say It Out Loud (Parent &amp; Learner Check)</h2>
+      <details class="flip"><summary>Spoken 1: Say the 4 steps in order to evaluate 2 + 5(7² − 8).</summary><p>1) Exponent inside brackets (7² = 49) → 2) Subtract inside brackets (49 − 8 = 41) → 3) Multiply (5 × 41 = 205) → 4) Add (2 + 205 = 207).</p></details>
+      <details class="flip"><summary>Spoken 2: Explain the difference between an equation and an inequality with one example of each.</summary><p>An equation uses an equals sign (=), like 3x + 4 = 7. An inequality uses &lt;, &gt;, ≤, or ≥, like 3x &gt; 21 or x ≤ 9.</p></details>
+    </div>
+  </section>
+
+  <!-- ================= TAB 2: UNIT 3 LAB ================= -->
+  <section id="tab-unit3" class="panel">
+    <div class="card">
+      <span class="badge b-emerald">Unit 3 · Lessons 4–6</span>
+      <h2 style="margin-top:6px;">Step-by-Step Order of Operations &amp; Evaluator</h2>
+      <p class="muted">Pick a question from the November Revision Sheet, think through the next rung, then tap <strong>Reveal Next Step</strong> one step at a time.</p>
+      <div class="chip-row" id="u3-stepper-chips"></div>
+      <div class="step-stage">
+        <div class="muted" id="u3-stepper-src" style="font-size:.82rem;"></div>
+        <div class="expr-big" id="u3-stepper-expr"></div>
+        <div id="u3-stepper-list"></div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;">
+          <button class="btn" id="u3-next-step" type="button">Reveal Next Step</button>
+          <button class="btn secondary" id="u3-reset-step" type="button">Reset Steps</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <span class="badge b-purple">Unit 3 · Lesson 7</span>
+      <h2 style="margin-top:6px;">Equivalent Expressions Tester</h2>
+      <p class="muted">Two expressions are <strong>equivalent</strong> only if they give the <strong>exact same value</strong> for EVERY value of x (Classwork Binder pp. 142–143).</p>
+      <div class="chip-row" id="u3-eq-pair-chips"></div>
+      <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:8px;">
+        <strong>Test value x =</strong>
+        <div class="chip-row" id="u3-eq-x-chips" style="margin:0;"></div>
+      </div>
+      <div class="compare-grid">
+        <div class="compare-box">
+          <div class="muted" id="u3-eq-l-name">Expression A</div>
+          <div class="compare-val" id="u3-eq-l-val">—</div>
+          <div class="muted" id="u3-eq-l-work" style="font-size:.86rem;"></div>
+        </div>
+        <div class="compare-box">
+          <div class="muted" id="u3-eq-r-name">Expression B</div>
+          <div class="compare-val" id="u3-eq-r-val">—</div>
+          <div class="muted" id="u3-eq-r-work" style="font-size:.86rem;"></div>
+        </div>
+      </div>
+      <div class="verdict" id="u3-eq-verdict"></div>
+    </div>
+  </section>
+
+  <!-- ================= TAB 3: UNIT 4 LAB ================= -->
+  <section id="tab-unit4" class="panel">
+    <div class="card">
+      <span class="badge b-diamond">Unit 4 · Lesson 1</span>
+      <h2 style="margin-top:6px;">Balance Scale Equation Solver</h2>
+      <p class="muted">Whatever you do to one pan of the balance scale, do the exact same to the other pan!</p>
+      <div class="chip-row" id="u4-eq-chips"></div>
+      <div class="svg-wrap" id="u4-scale-svg"></div>
+      <div class="step-stage" id="u4-eq-steps"></div>
+    </div>
+
+    <div class="card">
+      <span class="badge b-emerald">Unit 4 · Lessons 2–3</span>
+      <h2 style="margin-top:6px;">Integer Number-Line Inequality Explorer</h2>
+      <p class="muted">Select an inequality from the November Revision Sheet or Classwork Binder (pp. 162–164) to see its integer solutions on the number line, then test any number!</p>
+      <div class="chip-row" id="u4-ineq-chips"></div>
+      <div class="svg-wrap" id="u4-nl-svg"></div>
+      <div id="u4-ineq-info" class="rule-box" style="margin-top:8px;"></div>
+      <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:12px;">
+        <label for="u4-test-num"><strong>Test a number:</strong></label>
+        <input id="u4-test-num" type="number" step="0.5" value="5" style="width:90px;padding:6px 10px;border-radius:8px;border:1.5px solid var(--line);background:var(--surface-2);">
+        <button class="btn" id="u4-test-btn" type="button">Check Solution</button>
+        <span id="u4-test-out" style="font-weight:700;"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TAB 4: UNIT 5 LAB ================= -->
+  <section id="tab-unit5" class="panel">
+    <div class="card">
+      <span class="badge b-purple">Unit 5 · Lessons 1–2</span>
+      <h2 style="margin-top:6px;">Cause → Effect: Dependent vs. Independent Sorter</h2>
+      <p class="muted">Tap the <strong>DEPENDENT</strong> variable in each book example (remember: the dependent variable is the <em>effect</em>, or the letter standing alone on one side of =).</p>
+      <div id="u5-sorter-list" class="grid-2" style="margin-top:12px;"></div>
+    </div>
+
+    <div class="card">
+      <span class="badge b-gold">Unit 5 · Lesson 2</span>
+      <h2 style="margin-top:6px;">Equation Table &amp; Ordered Pair Evaluator</h2>
+      <p class="muted">Choose a Unit 5 equation and click an independent input value to compute the dependent output and ordered pair <code>(x, y)</code> (Classwork Binder p. 121).</p>
+      <div class="chip-row" id="u5-tbl-chips"></div>
+      <div class="step-stage">
+        <div class="expr-big" id="u5-tbl-eq"></div>
+        <div id="u5-tbl-roles" class="muted" style="margin-bottom:8px;"></div>
+        <table class="mini" id="u5-tbl-grid"></table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TAB 5: FULL MCQ BANK (40) ================= -->
+  <section id="tab-mcqbank" class="panel">
+    <div class="card">
+      <div class="toolbar">
+        <div>
+          <h2 style="margin:0;">Full MCQ Bank — All 40 Verified Questions</h2>
+          <p class="muted" style="margin:2px 0 0;">All 25 official November Revision Sheet MCQs + 15 Classwork Binder &amp; Ministry MCQs. Tap a lesson card to drill one topic.</p>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <button class="btn secondary" id="bank-mode-toggle" type="button">Switch to One-by-One</button>
+          <button class="btn secondary" id="bank-reset" type="button">Reset Bank</button>
+        </div>
+      </div>
+      <div class="lesson-grid" id="bank-lesson-grid"></div>
+      <div id="bank-one-nav" style="display:none;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px;flex-wrap:wrap;">
+        <button class="btn secondary" id="bank-prev" type="button">← Previous</button>
+        <strong id="bank-counter">Question 1 of 40</strong>
+        <button class="btn" id="bank-next" type="button">Next →</button>
+      </div>
+      <div id="bank-list"></div>
+    </div>
+  </section>
+
+  <!-- ================= TAB 6: NOVEMBER MOCK EXAM (20) ================= -->
+  <section id="tab-mock" class="panel">
+    <div class="card">
+      <div class="toolbar">
+        <div>
+          <h2 style="margin:0;">November Monthly Mock Exam (20 Questions)</h2>
+          <p class="muted" style="margin:2px 0 0;">Single-correct MCQ &amp; True/False only (matching MLS exam format). First-try accuracy is tracked automatically.</p>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <button class="btn secondary" id="mock-retry-missed" type="button">Retry Missed Only</button>
+          <button class="btn secondary" id="mock-reset" type="button">Restart Exam</button>
+        </div>
+      </div>
+
+      <div class="stat-strip">
+        <div class="stat-box"><div class="stat-num" id="mock-answered">0 / 20</div><div class="stat-lbl">Answered</div></div>
+        <div class="stat-box"><div class="stat-num" id="mock-firsttry">0 / 0</div><div class="stat-lbl">First-Try Score</div></div>
+        <div class="stat-box"><div class="stat-num" id="mock-pct">0%</div><div class="stat-lbl">Accuracy</div></div>
+      </div>
+
+      <div id="mock-list"></div>
+
+      <details class="flip" style="margin-top:14px;">
+        <summary>Missed Items Export (for quick parent/student review)</summary>
+        <p class="muted" style="font-size:.85rem;">Any question missed on the first try appears below automatically:</p>
+        <textarea class="miss-export" id="mock-miss-json" readonly aria-label="Missed items JSON"></textarea>
+      </details>
+    </div>
+  </section>
+
+</main>
+
+<script>
+const MCQ_BANK = [{"id": "u3-01", "lesson": "u3-order", "lessonLabel": "Unit 3 · L4–5 Order & Exponents", "prompt": "The exponential form of a number with base 5 and exponent 2 is ......", "options": ["5²", "2⁵", "5 × 2", "5 ÷ 2"], "answer": 0, "hint": "The base is the big bottom number; the exponent is the small raised power.", "explain": "Base 5 with exponent 2 is written as 5² (which equals 5 × 5 = 25).", "source": "November Revision Sheet · p. 3 (Q8 #1)"}, {"id": "u3-02", "lesson": "u3-order", "lessonLabel": "Unit 3 · L4–5 Order & Exponents", "prompt": "The exponential form of a number with base 2 and exponent 7 is ......", "options": ["7²", "2⁷", "2 × 7", "2 ÷ 7"], "answer": 1, "hint": "Put the base (2) on the bottom and the exponent (7) as the superscript.", "explain": "Base 2 and exponent 7 is written as 2⁷.", "source": "November Revision Sheet · p. 3 (Q8 #2)"}, {"id": "u3-03", "lesson": "u3-order", "lessonLabel": "Unit 3 · L4–5 Order & Exponents", "prompt": "The first step to simplify the expression 31 − 9 ÷ 3² is ......", "options": ["subtraction", "division", "exponent", "addition"], "answer": 2, "hint": "Follow the ladder: Brackets → Exponents → × / ÷ → + / −.", "explain": "There are no brackets, so Exponents (3² = 9) come before division and subtraction.", "source": "November Revision Sheet · p. 3 (Q8 #8)"}, {"id": "u3-04", "lesson": "u3-order", "lessonLabel": "Unit 3 · L4–5 Order & Exponents", "prompt": "If x = 5, then 2x + 4 = ......", "options": ["2", "4", "10", "14"], "answer": 3, "hint": "Replace x with 5, multiply 2 × 5 first, then add 4.", "explain": "2(5) + 4 = 10 + 4 = 14.", "source": "November Revision Sheet · p. 3 (Q8 #11)"}, {"id": "u3-05", "lesson": "u3-order", "lessonLabel": "Unit 3 · L4–5 Order & Exponents", "prompt": "9 squared = ......", "options": ["9 × 2", "9⁴", "9²", "9 × 4"], "answer": 2, "hint": "'Squared' means raised to the power of 2 (multiplied by itself).", "explain": "9 squared means 9² (which is 9 × 9 = 81, NOT 9 × 2).", "source": "November Revision Sheet · p. 4 (Q8 #17)"}, {"id": "u3-06", "lesson": "u3-order", "lessonLabel": "Unit 3 · L4–5 Order & Exponents", "prompt": "3 + 2 × 5 = ......", "options": ["25", "15", "13", "30"], "answer": 2, "hint": "Multiply before you add!", "explain": "2 × 5 = 10, then 3 + 10 = 13.", "source": "November Revision Sheet · p. 4 (Q8 #18)"}, {"id": "u3-07", "lesson": "u3-order", "lessonLabel": "Unit 3 · L4–5 Order & Exponents", "prompt": "5 + (2 − 1)² = ......", "options": ["5", "6", "7", "8"], "answer": 1, "hint": "Compute inside the brackets first (2 − 1), then square it, then add 5.", "explain": "5 + (1)² = 5 + 1 = 6.", "source": "November Revision Sheet · p. 4 (Q8 #19)"}, {"id": "u3-08", "lesson": "u3-order", "lessonLabel": "Unit 3 · L4–5 Order & Exponents", "prompt": "5 squared = 5^(...)", "options": ["2", "3", "4", "5"], "answer": 0, "hint": "What exponent does the word 'squared' stand for?", "explain": "'Squared' always means exponent 2, so 5 squared = 5².", "source": "November Revision Sheet · p. 4 (Q8 #20)"}, {"id": "u3-09", "lesson": "u3-order", "lessonLabel": "Unit 3 · L4–5 Order & Exponents", "prompt": "Evaluate 2 + 5(7² − 8).", "options": ["207", "287", "43", "205"], "answer": 0, "hint": "Inside brackets: 7² = 49, then 49 − 8 = 41. Next multiply by 5, then add 2.", "explain": "2 + 5(49 − 8) = 2 + 5(41) = 2 + 205 = 207.", "source": "November Revision Sheet · p. 1 (Q2a)"}, {"id": "u3-10", "lesson": "u3-order", "lessonLabel": "Unit 3 · L4–5 Order & Exponents", "prompt": "Find the value of 2 × 3² − 6 + 31.", "options": ["37", "43", "61", "49"], "answer": 1, "hint": "Exponent first (3² = 9), then multiply (2 × 9 = 18), then subtract and add left to right.", "explain": "2 × 9 − 6 + 31 = 18 − 6 + 31 = 12 + 31 = 43.", "source": "November Revision Sheet · p. 1 (Q2b)"}, {"id": "u3-11", "lesson": "u3-order", "lessonLabel": "Unit 3 · L4–5 Order & Exponents", "prompt": "Evaluate m² + 2 when m = 5.", "options": ["12", "25", "27", "49"], "answer": 2, "hint": "Substitute m = 5 into m² first (5 × 5), then add 2.", "explain": "5² + 2 = 25 + 2 = 27.", "source": "November Revision Sheet · p. 1 (Q1b)"}, {"id": "u3-12", "lesson": "u3-expr", "lessonLabel": "Unit 3 · L6–7 Expressions & Equivalence", "prompt": "Which of the following represents a numerical expression?", "options": ["3x + 1", "x² − 3", "12 ÷ 3", "x + y"], "answer": 2, "hint": "A numerical expression has ONLY numbers and operations — no variables (letters).", "explain": "12 ÷ 3 has only numbers and an operation sign, so it is a numerical expression.", "source": "November Revision Sheet · p. 3 (Q8 #3)"}, {"id": "u3-13", "lesson": "u3-expr", "lessonLabel": "Unit 3 · L6–7 Expressions & Equivalence", "prompt": "Which of the following represents an algebraic expression?", "options": ["3x + 1", "5² − 3", "12 ÷ 3", "7 × 3"], "answer": 0, "hint": "An algebraic expression must contain at least one variable (letter).", "explain": "3x + 1 contains the variable x, making it an algebraic expression.", "source": "November Revision Sheet · p. 3 (Q8 #4)"}, {"id": "u3-14", "lesson": "u3-expr", "lessonLabel": "Unit 3 · L6–7 Expressions & Equivalence", "prompt": "The constant of the expression 5x + 2y + 7 is ......", "options": ["5", "2", "7", "x, y"], "answer": 2, "hint": "A constant is a number standing on its own without any variable attached.", "explain": "7 has no variable attached, so 7 is the constant.", "source": "November Revision Sheet · p. 3 (Q8 #12)"}, {"id": "u3-15", "lesson": "u3-expr", "lessonLabel": "Unit 3 · L6–7 Expressions & Equivalence", "prompt": "The number of terms of the expression 2a + 3b − 5 is ......", "options": ["1", "2", "3", "−5"], "answer": 2, "hint": "Terms are separated by + and − signs. Count each piece.", "explain": "The terms are 2a, 3b, and −5 — that is 3 terms.", "source": "November Revision Sheet · p. 3 (Q8 #13)"}, {"id": "u3-16", "lesson": "u3-expr", "lessonLabel": "Unit 3 · L6–7 Expressions & Equivalence", "prompt": "The coefficients of the expression 5x + 2y − 4 are ......", "options": ["x", "y", "−4", "5, 2"], "answer": 3, "hint": "Coefficients are the numbers multiplied directly in front of the variables.", "explain": "5 multiplies x and 2 multiplies y, so the coefficients are 5 and 2.", "source": "November Revision Sheet · p. 4 (Q8 #14)"}, {"id": "u3-17", "lesson": "u3-expr", "lessonLabel": "Unit 3 · L6–7 Expressions & Equivalence", "prompt": "Twice the sum of a number and five is ......", "options": ["2x + 5", "2x − 5", "2 × 5", "2(x + 5)"], "answer": 3, "hint": "'Twice the sum' means you first find the sum (x + 5) inside brackets, then multiply the whole sum by 2.", "explain": "The sum of x and 5 is (x + 5); twice that sum is 2(x + 5).", "source": "November Revision Sheet · p. 4 (Q8 #15)"}, {"id": "u3-18", "lesson": "u3-expr", "lessonLabel": "Unit 3 · L6–7 Expressions & Equivalence", "prompt": "Subtract 5 from k is written as ......", "options": ["5 − k", "k − 5", "5k", "k + 5"], "answer": 1, "hint": "Watch the word 'from'! Whatever comes after 'from' goes FIRST.", "explain": "Taking 5 away from k starts with k: k − 5.", "source": "November Revision Sheet · p. 4 (Q8 #16)"}, {"id": "u3-19", "lesson": "u3-expr", "lessonLabel": "Unit 3 · L6–7 Expressions & Equivalence", "prompt": "12 + (......) × 2 is called a numerical expression.", "options": ["2x + 1", "3y − 5", "12 ÷ 4", "3k ÷ 3"], "answer": 2, "hint": "To stay a numerical expression, the missing part must have NO variables.", "explain": "Only 12 ÷ 4 has no variables, keeping the entire expression numerical.", "source": "November Revision Sheet · p. 4 (Q8 #21)"}, {"id": "u3-20", "lesson": "u3-expr", "lessonLabel": "Unit 3 · L6–7 Expressions & Equivalence", "prompt": "Which algebraic expression is equivalent to 2x + 10 for every value of x?", "options": ["2(x + 1) + 8", "2(x + 10)", "x + 12", "2x + 8"], "answer": 0, "hint": "Test x = 1 and x = 3 in 2x + 10 (gives 12 and 16) and check which option matches both!", "explain": "2(x + 1) + 8 = 2x + 2 + 8 = 2x + 10, so both give 12 at x=1, 16 at x=3, and 20 at x=5.", "source": "Classwork Binder · p. 142 (Unit 3 L7)"}, {"id": "u4-01", "lesson": "u4-eq", "lessonLabel": "Unit 4 · L1 Equations", "prompt": "Which of the equations has a solution of 8?", "options": ["y − 4 = 12", "d + 2 = 10", "x + 1 = 7", "m − 1 = 9"], "answer": 1, "hint": "Substitute 8 for the variable in each equation and see which one makes both sides equal.", "explain": "For d + 2 = 10: 8 + 2 = 10 (True!). The others give 4≠12, 9≠7, and 7≠9.", "source": "November Revision Sheet · p. 3 (Q8 #7)"}, {"id": "u4-02", "lesson": "u4-eq", "lessonLabel": "Unit 4 · L1 Equations", "prompt": "If x + 3 = 7, then x = ......", "options": ["3", "4", "7", "10"], "answer": 1, "hint": "Use the inverse of + 3: subtract 3 from 7.", "explain": "x = 7 − 3 = 4.", "source": "November Revision Sheet · p. 3 (Q8 #9)"}, {"id": "u4-03", "lesson": "u4-eq", "lessonLabel": "Unit 4 · L1 Equations", "prompt": "...... is called an equation.", "options": ["3x + 4 = 7", "5x − 2 < 5", "3x > 21", "5x ≤ 10"], "answer": 0, "hint": "An equation ALWAYS contains an equals sign (=).", "explain": "3x + 4 = 7 has an equals sign (=); the others have inequality signs.", "source": "November Revision Sheet · p. 4 (Q8 #22)"}, {"id": "u4-04", "lesson": "u4-eq", "lessonLabel": "Unit 4 · L1 Equations", "prompt": "The equation that represents a balanced scale with two x-blocks on the left and six 1-blocks on the right is ......", "options": ["x + 2 = 6", "2x = 6", "x − 2 = 6", "x + 2 = 5"], "answer": 1, "hint": "Two identical x-blocks means 2 times x (2x), balanced with 6 unit blocks.", "explain": "Two x-blocks equal 2x, and six 1-blocks equal 6 → 2x = 6 (so x = 3).", "source": "November Revision Sheet · p. 4 (Q8 #23)"}, {"id": "u4-05", "lesson": "u4-eq", "lessonLabel": "Unit 4 · L1 Equations", "prompt": "Which algebraic equation represents 'twice m added to 3 is 13'?", "options": ["2(m + 3) = 13", "2m + 3 = 13", "m + 6 = 13", "2m − 3 = 13"], "answer": 1, "hint": "'Twice m' is 2m, 'added to 3' is + 3, and 'is 13' means = 13.", "explain": "Twice m added to 3 is 13 translates directly to 2m + 3 = 13.", "source": "November Revision Sheet · p. 2 (Q5)"}, {"id": "u4-06", "lesson": "u4-eq", "lessonLabel": "Unit 4 · L1 Equations", "prompt": "Which algebraic expression is equivalent to 3(x + 5)?", "options": ["3x + 5", "3x + 15", "x + 15", "3x + 8"], "answer": 1, "hint": "Distribute the 3 to BOTH x and 5 inside the brackets.", "explain": "3(x + 5) = 3 × x + 3 × 5 = 3x + 15.", "source": "Ministry Assessment Book · p. 32 (Unit 3 L7)"}, {"id": "u4-07", "lesson": "u4-ineq", "lessonLabel": "Unit 4 · L2–3 Inequalities", "prompt": "If x ≤ 5, then x may = ......", "options": ["10", "9", "8", "5"], "answer": 3, "hint": "The symbol ≤ means 'less than OR equal to', so 5 itself is included!", "explain": "5 ≤ 5 is true, while 8, 9, and 10 are all greater than 5.", "source": "November Revision Sheet · p. 3 (Q8 #10)"}, {"id": "u4-08", "lesson": "u4-ineq", "lessonLabel": "Unit 4 · L2–3 Inequalities", "prompt": "...... is called an inequality.", "options": ["3x + 4 = 7", "5x − 2 = 5", "3x > 21", "5x = 10"], "answer": 2, "hint": "An inequality contains one of the signs <, >, ≤, or ≥.", "explain": "3x > 21 uses the greater-than sign (>), so it is an inequality.", "source": "November Revision Sheet · p. 4 (Q8 #24)"}, {"id": "u4-09", "lesson": "u4-ineq", "lessonLabel": "Unit 4 · L2–3 Inequalities", "prompt": "5 belongs to the solution of the inequality ......", "options": ["x > 5", "x < 5", "x > 7", "x < 9"], "answer": 3, "hint": "Plug 5 in for x in each choice and check which statement is true.", "explain": "5 < 9 is true! (5 > 5, 5 < 5, and 5 > 7 are all false.)", "source": "November Revision Sheet · p. 4 (Q8 #25)"}, {"id": "u4-10", "lesson": "u4-ineq", "lessonLabel": "Unit 4 · L2–3 Inequalities", "prompt": "The inequality that expresses 'all values that are to the left of 3' is ......", "options": ["x > 3", "x ≥ 3", "x < 3", "x ≤ 3"], "answer": 2, "hint": "On a number line, numbers to the LEFT are strictly smaller than 3.", "explain": "Values strictly to the left of 3 are written as x < 3.", "source": "November Revision Sheet · p. 2 (Q7)"}, {"id": "u4-11", "lesson": "u4-ineq", "lessonLabel": "Unit 4 · L2–3 Inequalities", "prompt": "The inequality which represents 'All values greater than 0' is ......", "options": ["x > 0", "x < 0", "x ≤ 0", "x ≥ 0"], "answer": 0, "hint": "'Greater than' without 'or equal to' uses the strict > sign.", "explain": "All values greater than 0 is written as x > 0.", "source": "Classwork Binder · p. 164 (Unit 4 L2–3 #9)"}, {"id": "u4-12", "lesson": "u4-ineq", "lessonLabel": "Unit 4 · L2–3 Inequalities", "prompt": "Which of the following values is NOT a solution to the inequality x > −1?", "options": ["1", "0", "−2", "−0.5"], "answer": 2, "hint": "On the number line, numbers greater than −1 sit to the RIGHT of −1. Which choice sits to the LEFT of −1?", "explain": "−2 is to the left of −1 (so −2 < −1), making −2 NOT a solution to x > −1.", "source": "Classwork Binder · p. 164 (Unit 4 L2–3 #10)"}, {"id": "u4-13", "lesson": "u4-ineq", "lessonLabel": "Unit 4 · L2–3 Inequalities", "prompt": "In the set of integers, which list shows the first four solutions to x > −3?", "options": ["−3, −2, −1, 0", "−2, −1, 0, 1", "−4, −5, −6, −7", "−3, −4, −5, −6"], "answer": 1, "hint": "Because the sign is strictly >, −3 is NOT included — start one integer to its right!", "explain": "The integers strictly greater than −3 are −2, −1, 0, 1, 2, ...", "source": "Classwork Binder · p. 162 (Unit 4 L2–3)"}, {"id": "u5-01", "lesson": "u5-vars", "lessonLabel": "Unit 5 · L1–2 Variables & Equations", "prompt": "In the equation x = 3y − 5, the dependent variable is ......", "options": ["x", "y", "3", "5"], "answer": 0, "hint": "The variable standing alone on one side of '=' depends on the other variable!", "explain": "x sits alone and its value depends on what you choose for y, so x is the dependent variable.", "source": "November Revision Sheet · p. 3 (Q8 #5)"}, {"id": "u5-02", "lesson": "u5-vars", "lessonLabel": "Unit 5 · L1–2 Variables & Equations", "prompt": "In the equation x = 3y − 5, the independent variable is ......", "options": ["x", "y", "3", "5"], "answer": 1, "hint": "The independent variable is the input inside the rule (the one you pick freely).", "explain": "You plug a value into y to get x, so y is the independent variable.", "source": "November Revision Sheet · p. 3 (Q8 #6)"}, {"id": "u5-03", "lesson": "u5-vars", "lessonLabel": "Unit 5 · L1–2 Variables & Equations", "prompt": "In the equation x = 6y + 7, the dependent variable is ......", "options": ["x", "y", "6", "7"], "answer": 0, "hint": "Notice x is isolated by itself — it depends on y!", "explain": "x is alone on one side, so x is the dependent variable.", "source": "Classwork Binder · p. 118 (Unit 5 L2 #1)"}, {"id": "u5-04", "lesson": "u5-vars", "lessonLabel": "Unit 5 · L1–2 Variables & Equations", "prompt": "In the equation 6a + 24 = b, the dependent variable is ......", "options": ["a", "b", "24", "6"], "answer": 1, "hint": "Even when it is on the right side of '=', look for the variable standing alone.", "explain": "b stands alone and depends on a, so b is the dependent variable.", "source": "Classwork Binder · p. 118 (Unit 5 L2 #2)"}, {"id": "u5-05", "lesson": "u5-vars", "lessonLabel": "Unit 5 · L1–2 Variables & Equations", "prompt": "'7 is more than u equals v' written as an equation is ......", "options": ["u = v + 7", "v = u + 7", "v = 7u", "v = u − 7"], "answer": 1, "hint": "'7 more than u' means u + 7, and that equals v.", "explain": "7 more than u is u + 7, so v = u + 7.", "source": "Classwork Binder · p. 118 (Unit 5 L2 #3)"}, {"id": "u5-06", "lesson": "u5-vars", "lessonLabel": "Unit 5 · L1–2 Variables & Equations", "prompt": "'m equals the product of n and 9' written as an equation is ......", "options": ["n = 9m", "m = 9n", "m = 9 + n", "m = n − 9"], "answer": 1, "hint": "'Product' means multiplication: 9 × n = 9n.", "explain": "The product of n and 9 is 9n, so m = 9n.", "source": "Classwork Binder · p. 118 (Unit 5 L2 #4)"}, {"id": "u5-07", "lesson": "u5-vars", "lessonLabel": "Unit 5 · L1–2 Variables & Equations", "prompt": "In 'Time spent studying causes a change in test score', which is the independent variable?", "options": ["Test score", "Time spent studying", "Number of exams", "Classroom size"], "answer": 1, "hint": "Remember: Independent = Cause, Dependent = Effect.", "explain": "Time spent studying is the Cause (independent variable); test score is the Effect (dependent variable).", "source": "Classwork Binder · p. 110 (Unit 5 L1)"}];
+const MOCK_EXAM = [{"type": "mcq", "unit": "Unit 3", "prompt": "1) The exponential form of a number with base 5 and exponent 2 is ......", "options": ["5²", "2⁵", "5 × 2", "5 ÷ 2"], "answer": 0, "source": "Nov Revision Sheet · p. 3"}, {"type": "mcq", "unit": "Unit 3", "prompt": "2) The first step to simplify 31 − 9 ÷ 3² is ......", "options": ["subtraction", "division", "exponent", "addition"], "answer": 2, "source": "Nov Revision Sheet · p. 3"}, {"type": "mcq", "unit": "Unit 3", "prompt": "3) 3 + 2 × 5 = ......", "options": ["25", "15", "13", "30"], "answer": 2, "source": "Nov Revision Sheet · p. 4"}, {"type": "mcq", "unit": "Unit 3", "prompt": "4) 5 + (2 − 1)² = ......", "options": ["5", "6", "7", "8"], "answer": 1, "source": "Nov Revision Sheet · p. 4"}, {"type": "mcq", "unit": "Unit 3", "prompt": "5) Evaluate 2 + 5(7² − 8).", "options": ["207", "287", "43", "205"], "answer": 0, "source": "Nov Revision Sheet · p. 1"}, {"type": "mcq", "unit": "Unit 3", "prompt": "6) Which of the following represents a numerical expression?", "options": ["3x + 1", "x² − 3", "12 ÷ 3", "x + y"], "answer": 2, "source": "Nov Revision Sheet · p. 3"}, {"type": "mcq", "unit": "Unit 3", "prompt": "7) The coefficients of the expression 5x + 2y − 4 are ......", "options": ["x", "y", "−4", "5, 2"], "answer": 3, "source": "Nov Revision Sheet · p. 4"}, {"type": "mcq", "unit": "Unit 3", "prompt": "8) Twice the sum of a number and five is ......", "options": ["2x + 5", "2x − 5", "2 × 5", "2(x + 5)"], "answer": 3, "source": "Nov Revision Sheet · p. 4"}, {"type": "mcq", "unit": "Unit 3", "prompt": "9) Subtract 5 from k is written as ......", "options": ["5 − k", "k − 5", "5k", "k + 5"], "answer": 1, "source": "Nov Revision Sheet · p. 4"}, {"type": "tf", "unit": "Unit 3", "prompt": "10) True or False: The expressions 2x + 10 and 2(x + 1) + 8 are equivalent for every value of x.", "options": ["True", "False"], "answer": 0, "source": "Classwork Binder · p. 142"}, {"type": "mcq", "unit": "Unit 4", "prompt": "11) Which of the equations has a solution of 8?", "options": ["y − 4 = 12", "d + 2 = 10", "x + 1 = 7", "m − 1 = 9"], "answer": 1, "source": "Nov Revision Sheet · p. 3"}, {"type": "mcq", "unit": "Unit 4", "prompt": "12) If x + 3 = 7, then x = ......", "options": ["3", "4", "7", "10"], "answer": 1, "source": "Nov Revision Sheet · p. 3"}, {"type": "mcq", "unit": "Unit 4", "prompt": "13) ...... is called an inequality.", "options": ["3x + 4 = 7", "5x − 2 = 5", "3x > 21", "5x = 10"], "answer": 2, "source": "Nov Revision Sheet · p. 4"}, {"type": "mcq", "unit": "Unit 4", "prompt": "14) If x ≤ 5, then x may = ......", "options": ["10", "9", "8", "5"], "answer": 3, "source": "Nov Revision Sheet · p. 3"}, {"type": "mcq", "unit": "Unit 4", "prompt": "15) Which value is NOT a solution to the inequality x > −1?", "options": ["1", "0", "−2", "−0.5"], "answer": 2, "source": "Classwork Binder · p. 164"}, {"type": "tf", "unit": "Unit 4", "prompt": "16) True or False: 5 belongs to the solution set of x > 5.", "options": ["True", "False"], "answer": 1, "source": "Nov Revision Sheet · p. 4"}, {"type": "mcq", "unit": "Unit 5", "prompt": "17) In the equation x = 3y − 5, the dependent variable is ......", "options": ["x", "y", "3", "5"], "answer": 0, "source": "Nov Revision Sheet · p. 3"}, {"type": "mcq", "unit": "Unit 5", "prompt": "18) In the equation 6a + 24 = b, the dependent variable is ......", "options": ["a", "b", "24", "6"], "answer": 1, "source": "Classwork Binder · p. 118"}, {"type": "tf", "unit": "Unit 5", "prompt": "19) True or False: In y = 3x + 5, x is the independent variable and y is the dependent variable.", "options": ["True", "False"], "answer": 0, "source": "Classwork Binder · p. 121"}, {"type": "tf", "unit": "Unit 5", "prompt": "20) True or False: 'm equals the product of n and 9' is written as m = 9 + n.", "options": ["True", "False"], "answer": 1, "source": "Classwork Binder · p. 118"}];
+
+const STORAGE_KEY = "g6_math_nov2026_lab_v1";
+let state = { bank: {}, mockFirst: {}, mockCurrent: {}, theme: "light" };
+try {
+  const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || "null");
+  if (saved && typeof saved === "object") state = Object.assign(state, saved);
+} catch {}
+function saveState() {
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch {}
+  updateXP();
+}
+
+// --- Theme ---
+function applyTheme() {
+  document.documentElement.setAttribute("data-theme", state.theme);
+  document.getElementById("theme-toggle").textContent = state.theme === "dark" ? "Light Mode" : "Dark Mode";
+}
+document.getElementById("theme-toggle").onclick = () => {
+  state.theme = state.theme === "dark" ? "light" : "dark";
+  applyTheme(); saveState();
+};
+applyTheme();
+
+// --- Tabs ---
+document.querySelectorAll(".tab-btn").forEach(btn => {
+  btn.onclick = () => {
+    document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+    document.querySelectorAll(".panel").forEach(p => p.classList.remove("active"));
+    btn.classList.add("active");
+    document.getElementById("tab-" + btn.dataset.tab).classList.add("active");
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  };
+});
+
+function updateXP() {
+  const bankRight = Object.entries(state.bank).filter(([id, ans]) => {
+    const q = MCQ_BANK.find(x => x.id === id);
+    return q && q.answer === ans;
+  }).length;
+  const mockRight = Object.entries(state.mockFirst).filter(([, v]) => v.right).length;
+  const xp = bankRight * 10 + mockRight * 15;
+  document.getElementById("xp-pill").textContent = `XP: ${xp} · Bank ${bankRight}/${MCQ_BANK.length} · Mock ${mockRight}/${MOCK_EXAM.length}`;
+}
+
+// ================= UNIT 3: ORDER OF OPERATIONS STEPPER =================
+const U3_PROBLEMS = [
+  {
+    label: "2 + 5(7² − 8)",
+    source: "November Revision Sheet · p. 1 (Q2a)",
+    expr: "2 + 5(7² − 8)",
+    steps: [
+      { rung: "Inside Brackets → Exponent", code: "2 + 5(49 − 8)", note: "Compute 7² = 49 first inside the brackets." },
+      { rung: "Finish Brackets", code: "2 + 5(41)", note: "Subtract inside brackets: 49 − 8 = 41." },
+      { rung: "Multiply", code: "2 + 205", note: "Multiply 5 × 41 = 205 before adding." },
+      { rung: "Add → Final Answer", code: "207", note: "2 + 205 = 207." }
+    ]
+  },
+  {
+    label: "2 × 3² − 6 + 31",
+    source: "November Revision Sheet · p. 1 (Q2b)",
+    expr: "2 × 3² − 6 + 31",
+    steps: [
+      { rung: "Exponent", code: "2 × 9 − 6 + 31", note: "Compute 3² = 9 first." },
+      { rung: "Multiply", code: "18 − 6 + 31", note: "Multiply 2 × 9 = 18." },
+      { rung: "Subtract (L → R)", code: "12 + 31", note: "Work left to right: 18 − 6 = 12." },
+      { rung: "Add → Final Answer", code: "43", note: "12 + 31 = 43." }
+    ]
+  },
+  {
+    label: "31 − 9 ÷ 3²",
+    source: "November Revision Sheet · p. 3 (Q8 #8)",
+    expr: "31 − 9 ÷ 3²",
+    steps: [
+      { rung: "Exponent First", code: "31 − 9 ÷ 9", note: "First step is exponent: 3² = 9." },
+      { rung: "Divide", code: "31 − 1", note: "Divide 9 ÷ 9 = 1 before subtracting." },
+      { rung: "Subtract → Final Answer", code: "30", note: "31 − 1 = 30." }
+    ]
+  },
+  {
+    label: "m² + 2 (m = 5)",
+    source: "November Revision Sheet · p. 1 (Q1b)",
+    expr: "m² + 2   when m = 5",
+    steps: [
+      { rung: "Substitute", code: "5² + 2", note: "Replace m with 5." },
+      { rung: "Exponent", code: "25 + 2", note: "5² means 5 × 5 = 25." },
+      { rung: "Add → Final Answer", code: "27", note: "25 + 2 = 27." }
+    ]
+  },
+  {
+    label: "2m + 7 (m = 0)",
+    source: "November Revision Sheet · p. 1 (Q1a)",
+    expr: "2m + 7   when m = 0",
+    steps: [
+      { rung: "Substitute", code: "2(0) + 7", note: "Replace m with 0." },
+      { rung: "Multiply", code: "0 + 7", note: "2 × 0 = 0." },
+      { rung: "Add → Final Answer", code: "7", note: "0 + 7 = 7." }
+    ]
+  },
+  {
+    label: "5 + (2 − 1)²",
+    source: "November Revision Sheet · p. 4 (Q8 #19)",
+    expr: "5 + (2 − 1)²",
+    steps: [
+      { rung: "Brackets", code: "5 + (1)²", note: "Subtract inside brackets: 2 − 1 = 1." },
+      { rung: "Exponent", code: "5 + 1", note: "1² = 1 × 1 = 1." },
+      { rung: "Add → Final Answer", code: "6", note: "5 + 1 = 6." }
+    ]
+  }
+];
+let curU3 = 0, curStep = 0;
+function renderU3Stepper() {
+  const chips = document.getElementById("u3-stepper-chips");
+  chips.innerHTML = U3_PROBLEMS.map((p, i) => `<button class="chip ${i===curU3?'active':''}" data-i="${i}" type="button">${p.label}</button>`).join("");
+  chips.querySelectorAll("button").forEach(b => b.onclick = () => { curU3 = Number(b.dataset.i); curStep = 0; renderU3Stepper(); });
+  const p = U3_PROBLEMS[curU3];
+  document.getElementById("u3-stepper-src").textContent = p.source;
+  document.getElementById("u3-stepper-expr").textContent = p.expr;
+  const list = document.getElementById("u3-stepper-list");
+  if (curStep === 0) {
+    list.innerHTML = `<p class="muted">Tap <strong>Reveal Next Step</strong> to work through Step 1 of ${p.steps.length}.</p>`;
+  } else {
+    list.innerHTML = p.steps.slice(0, curStep).map((s, idx) =>
+      `<div class="step-item"><div><span class="badge b-emerald">Step ${idx+1}: ${s.rung}</span><div class="muted" style="font-size:.86rem;margin-top:3px;">${s.note}</div></div><div class="step-code">${s.code}</div></div>`
+    ).join("");
+  }
+  document.getElementById("u3-next-step").disabled = curStep >= p.steps.length;
+}
+document.getElementById("u3-next-step").onclick = () => { if (curStep < U3_PROBLEMS[curU3].steps.length) { curStep++; renderU3Stepper(); } };
+document.getElementById("u3-reset-step").onclick = () => { curStep = 0; renderU3Stepper(); };
+renderU3Stepper();
+
+// ================= UNIT 3: EQUIVALENT EXPRESSIONS TESTER =================
+const EQ_PAIRS = [
+  {
+    label: "2x + 10 vs 2(x + 1) + 8",
+    aName: "2x + 10", bName: "2(x + 1) + 8",
+    aFn: x => 2*x + 10, bFn: x => 2*(x + 1) + 8,
+    aWork: x => `2(${x}) + 10 = ${2*x} + 10`,
+    bWork: x => `2(${x}+1) + 8 = 2(${x+1}) + 8 = ${2*(x+1)} + 8`,
+    equiv: true,
+    note: "Equivalent! Expanding 2(x + 1) + 8 gives 2x + 2 + 8 = 2x + 10 (Classwork Binder p. 142)."
+  },
+  {
+    label: "3x + 1 vs 2x + 5",
+    aName: "3x + 1", bName: "2x + 5",
+    aFn: x => 3*x + 1, bFn: x => 2*x + 5,
+    aWork: x => `3(${x}) + 1 = ${3*x} + 1`,
+    bWork: x => `2(${x}) + 5 = ${2*x} + 5`,
+    equiv: false,
+    note: "NOT equivalent! Even though x = 4 gives 13 for both, x = 1 gives 4 vs 7 — one mismatch proves NOT equivalent (Classwork Binder p. 143)."
+  },
+  {
+    label: "3(x + 5) vs 3x + 15",
+    aName: "3(x + 5)", bName: "3x + 15",
+    aFn: x => 3*(x + 5), bFn: x => 3*x + 15,
+    aWork: x => `3(${x} + 5) = 3(${x+5})`,
+    bWork: x => `3(${x}) + 15 = ${3*x} + 15`,
+    equiv: true,
+    note: "Equivalent! By the Distributive Property, 3(x + 5) = 3x + 15 (Ministry Assessment Book p. 32)."
+  }
+];
+let curPair = 0, curX = 3;
+function renderEqTester() {
+  const pChips = document.getElementById("u3-eq-pair-chips");
+  pChips.innerHTML = EQ_PAIRS.map((p, i) => `<button class="chip ${i===curPair?'active':''}" data-i="${i}" type="button">${p.label}</button>`).join("");
+  pChips.querySelectorAll("button").forEach(b => b.onclick = () => { curPair = Number(b.dataset.i); renderEqTester(); });
+  const xChips = document.getElementById("u3-eq-x-chips");
+  xChips.innerHTML = [1, 2, 3, 4, 5].map(v => `<button class="chip ${v===curX?'active':''}" data-v="${v}" type="button">${v}</button>`).join("");
+  xChips.querySelectorAll("button").forEach(b => b.onclick = () => { curX = Number(b.dataset.v); renderEqTester(); });
+  const pair = EQ_PAIRS[curPair];
+  const av = pair.aFn(curX), bv = pair.bFn(curX);
+  document.getElementById("u3-eq-l-name").textContent = pair.aName;
+  document.getElementById("u3-eq-r-name").textContent = pair.bName;
+  document.getElementById("u3-eq-l-val").textContent = av;
+  document.getElementById("u3-eq-r-val").textContent = bv;
+  document.getElementById("u3-eq-l-work").textContent = pair.aWork(curX);
+  document.getElementById("u3-eq-r-work").textContent = pair.bWork(curX);
+  const vEl = document.getElementById("u3-eq-verdict");
+  const sameNow = av === bv;
+  vEl.className = "verdict " + (pair.equiv ? "ok" : (sameNow ? "ok" : "no"));
+  vEl.textContent = (sameNow ? `At x = ${curX}, both equal ${av}. ` : `At x = ${curX}, ${av} ≠ ${bv}! `) + pair.note;
+}
+renderEqTester();
+
+// ================= UNIT 4: BALANCE SCALE EQUATION SOLVER =================
+const U4_EQS = [
+  { label: "2x = 6", left: ["x", "x"], right: ["1","1","1","1","1","1"], steps: ["Start with balanced pans: 2x = 6 (Nov Revision Q8 #23).", "Divide both pans by 2 equally.", "Result: x = 3."] },
+  { label: "x + 3 = 7", left: ["x", "1", "1", "1"], right: ["1","1","1","1","1","1","1"], steps: ["Start with balanced pans: x + 3 = 7 (Nov Revision Q8 #9).", "Subtract 3 unit blocks from both pans.", "Result: x = 4."] },
+  { label: "d + 2 = 10", left: ["d", "2"], right: ["10"], steps: ["Start with balanced pans: d + 2 = 10 (Nov Revision Q8 #7).", "Subtract 2 from both sides: d = 10 − 2.", "Result: d = 8."] },
+  { label: "2m + 3 = 13", left: ["m", "m", "3"], right: ["13"], steps: ["Equation from words: 'twice m added to 3 is 13' (Nov Revision Q5).", "Subtract 3 from both sides: 2m = 10.", "Divide both sides by 2: m = 5."] }
+];
+let curU4Eq = 0;
+function renderBalance() {
+  const chips = document.getElementById("u4-eq-chips");
+  chips.innerHTML = U4_EQS.map((e, i) => `<button class="chip ${i===curU4Eq?'active':''}" data-i="${i}" type="button">${e.label}</button>`).join("");
+  chips.querySelectorAll("button").forEach(b => b.onclick = () => { curU4Eq = Number(b.dataset.i); renderBalance(); });
+  const eq = U4_EQS[curU4Eq];
+  const drawBlocks = (items, cx) => items.map((t, i) => {
+    const cols = Math.min(items.length, 4);
+    const col = i % cols, row = Math.floor(i / cols);
+    const w = 34, h = 26, gap = 4;
+    const totalW = cols * w + (cols - 1) * gap;
+    const x = cx - totalW / 2 + col * (w + gap);
+    const y = 92 - (row + 1) * (h + gap);
+    const isVar = /[a-z]/i.test(t);
+    return `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="6" fill="${isVar ? '#1b8a5a' : '#1d70b8'}" /><text x="${x+w/2}" y="${y+18}" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">${t}</text>`;
+  }).join("");
+  document.getElementById("u4-scale-svg").innerHTML = `
+    <svg viewBox="0 0 520 155" width="520" height="155" role="img" aria-label="Balance scale for ${eq.label}">
+      <polygon points="260,104 238,144 282,144" fill="#64748b"/>
+      <rect x="70" y="96" width="380" height="8" rx="4" fill="#475569"/>
+      <rect x="80" y="92" width="150" height="6" rx="3" fill="#1b8a5a"/>
+      <rect x="290" y="92" width="150" height="6" rx="3" fill="#1d70b8"/>
+      ${drawBlocks(eq.left, 155)}
+      ${drawBlocks(eq.right, 365)}
+      <text x="260" y="132" text-anchor="middle" fill="#fff" font-size="16" font-weight="800">=</text>
+    </svg>`;
+  document.getElementById("u4-eq-steps").innerHTML = eq.steps.map((s, idx) =>
+    `<div class="step-item"><div><span class="badge b-diamond">Step ${idx+1}</span> ${s}</div></div>`
+  ).join("");
+}
+renderBalance();
+
+// ================= UNIT 4: INEQUALITY NUMBER-LINE EXPLORER =================
+const U4_INEQS = [
+  { label: "x > −3", op: ">", bound: -3, min: -6, max: 6, note: "Strict > : −3 is NOT included (open circle). Integer solutions: −2, −1, 0, 1, 2, ... (Classwork Binder p. 162)." },
+  { label: "x ≤ −3", op: "<=", bound: -3, min: -6, max: 6, note: "Includes −3 (filled dot) and everything to its left. Integer solutions: −3, −4, −5, ... (Classwork Binder p. 162)." },
+  { label: "x ≤ 9", op: "<=", bound: 9, min: 0, max: 12, note: "x is less than or equal to 9: filled dot at 9, arrow to the left (Nov Revision Sheet p. 2, Q6)." },
+  { label: "x < 3", op: "<", bound: 3, min: -4, max: 8, note: "All values to the left of 3: open circle at 3, arrow left. Integer solutions: 2, 1, 0, −1, ... (Nov Revision Sheet p. 2, Q7)." },
+  { label: "x > −1", op: ">", bound: -1, min: -5, max: 7, note: "Open circle at −1, arrow right. Notice −2 is to the LEFT of −1, so −2 is NOT a solution! (Classwork Binder p. 164)." },
+  { label: "x ≤ 5", op: "<=", bound: 5, min: -2, max: 10, note: "Filled dot at 5, arrow left. 5 IS a solution; 8, 9, 10 are NOT (Nov Revision Sheet p. 3, Q8 #10)." }
+];
+let curIneq = 0;
+function checkIneq(val, iq) {
+  if (iq.op === ">") return val > iq.bound;
+  if (iq.op === ">=") return val >= iq.bound;
+  if (iq.op === "<") return val < iq.bound;
+  return val <= iq.bound;
+}
+function renderInequality() {
+  const chips = document.getElementById("u4-ineq-chips");
+  chips.innerHTML = U4_INEQS.map((iq, i) => `<button class="chip ${i===curIneq?'active':''}" data-i="${i}" type="button">${iq.label}</button>`).join("");
+  chips.querySelectorAll("button").forEach(b => b.onclick = () => { curIneq = Number(b.dataset.i); renderInequality(); });
+  const iq = U4_INEQS[curIneq];
+  const span = iq.max - iq.min;
+  const xOf = n => 45 + ((n - iq.min) / span) * 470;
+  const bx = xOf(iq.bound);
+  const goesRight = iq.op === ">" || iq.op === ">=";
+  const closed = iq.op === ">=" || iq.op === "<=";
+  const ticks = [];
+  for (let n = iq.min; n <= iq.max; n++) {
+    const x = xOf(n);
+    const sol = checkIneq(n, iq);
+    ticks.push(`<line x1="${x}" y1="54" x2="${x}" y2="68" stroke="#64748b" stroke-width="2"/>`);
+    ticks.push(`<text x="${x}" y="88" text-anchor="middle" fill="currentColor" font-size="13" font-weight="${n===iq.bound?'800':'500'}">${n}</text>`);
+    if (sol) ticks.push(`<circle cx="${x}" cy="40" r="6" fill="#1b8a5a"/>`);
+  }
+  const rayEnd = goesRight ? 532 : 28;
+  const arrowPts = goesRight ? "536,40 524,33 524,47" : "24,40 36,33 36,47";
+  document.getElementById("u4-nl-svg").innerHTML = `
+    <svg viewBox="0 0 560 105" width="560" height="105" role="img" aria-label="Number line for ${iq.label}">
+      <line x1="25" y1="61" x2="535" y2="61" stroke="#64748b" stroke-width="2.5"/>
+      <line x1="${bx}" y1="40" x2="${rayEnd}" y2="40" stroke="#1b8a5a" stroke-width="4"/>
+      <polygon points="${arrowPts}" fill="#1b8a5a"/>
+      ${ticks.join("")}
+      <circle cx="${bx}" cy="40" r="8" fill="${closed ? '#1b8a5a' : '#ffffff'}" stroke="#1b8a5a" stroke-width="3"/>
+    </svg>`;
+  document.getElementById("u4-ineq-info").innerHTML = `<strong>${iq.label}:</strong> ${iq.note}`;
+  testIneqNum();
+}
+function testIneqNum() {
+  const iq = U4_INEQS[curIneq];
+  const val = Number(document.getElementById("u4-test-num").value);
+  const out = document.getElementById("u4-test-out");
+  if (Number.isNaN(val)) { out.textContent = ""; return; }
+  const ok = checkIneq(val, iq);
+  out.style.color = ok ? "var(--good)" : "var(--bad)";
+  out.textContent = ok ? `✓ Yes! ${val} makes ${iq.label} TRUE.` : `✗ No! ${val} makes ${iq.label} FALSE.`;
+}
+document.getElementById("u4-test-btn").onclick = testIneqNum;
+renderInequality();
+
+// ================= UNIT 5: DEPENDENT VS INDEPENDENT SORTER =================
+const U5_ITEMS = [
+  { title: "Equation: x = 3y − 5", a: "x", b: "y", dep: "a", reason: "x stands alone on one side, so x depends on y (Nov Revision p. 3)." },
+  { title: "Equation: 6a + 24 = b", a: "a", b: "b", dep: "b", reason: "b stands alone on the right side, so b depends on a (Classwork Binder p. 118)." },
+  { title: "Equation: y = x − 8", a: "x", b: "y", dep: "b", reason: "y stands alone and depends on x (Classwork Binder p. 118)." },
+  { title: "Equation: 15b = a", a: "a", b: "b", dep: "a", reason: "a stands alone, so a is dependent and b is independent (Classwork Binder p. 118)." },
+  { title: "Time studying → Test score", a: "Time studying", b: "Test score", dep: "b", reason: "Test score is the Effect (dependent); time studying is the Cause (Classwork Binder p. 110)." },
+  { title: "Hoda saves 10 LE/day: T = 30 + 10s", a: "Total money (T)", b: "Days (s)", dep: "a", reason: "Total money T depends on the number of days s (Nov Revision p. 2, Q4)." }
+];
+function renderU5Sorter() {
+  const box = document.getElementById("u5-sorter-list");
+  box.innerHTML = U5_ITEMS.map((it, i) => `
+    <div class="rule-box purple" data-u5="${i}">
+      <div style="font-weight:800;margin-bottom:8px;">${it.title}</div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <button class="opt-btn" data-pick="a" type="button">${it.a}</button>
+        <button class="opt-btn" data-pick="b" type="button">${it.b}</button>
+      </div>
+      <div class="fb-box" style="display:none;"></div>
+    </div>
+  `).join("");
+  box.querySelectorAll("[data-u5]").forEach(card => {
+    const idx = Number(card.dataset.u5), it = U5_ITEMS[idx];
+    card.querySelectorAll("button").forEach(btn => {
+      btn.onclick = () => {
+        card.querySelectorAll("button").forEach(b => b.classList.remove("correct","wrong"));
+        const ok = btn.dataset.pick === it.dep;
+        btn.classList.add(ok ? "correct" : "wrong");
+        const fb = card.querySelector(".fb-box");
+        fb.style.display = "block";
+        fb.className = "fb-box " + (ok ? "ok" : "no");
+        fb.textContent = (ok ? "Correct! " : "Not quite — ") + it.reason;
+      };
+    });
+  });
+}
+renderU5Sorter();
+
+// ================= UNIT 5: EQUATION TABLE EVALUATOR =================
+const U5_TABLES = [
+  { label: "y = 3x + 5", eq: "y = 3x + 5", roles: "Independent: x · Dependent: y (Ministry Assessment Book p. 41)", xs: [0, 1, 2, 3, 5], fn: x => 3*x + 5 },
+  { label: "y = x − 8", eq: "y = x − 8", roles: "Independent: x · Dependent: y (Classwork Binder p. 118)", xs: [8, 10, 12, 15, 20], fn: x => x - 8 },
+  { label: "T = 30 + 10s", eq: "T = 30 + 10s", roles: "Independent: days (s) · Dependent: total pounds (T) (Nov Revision p. 2, Q4)", xs: [0, 1, 2, 3, 5], fn: s => 30 + 10*s }
+];
+let curU5Tbl = 0;
+function renderU5Table() {
+  const chips = document.getElementById("u5-tbl-chips");
+  chips.innerHTML = U5_TABLES.map((t, i) => `<button class="chip ${i===curU5Tbl?'active':''}" data-i="${i}" type="button">${t.label}</button>`).join("");
+  chips.querySelectorAll("button").forEach(b => b.onclick = () => { curU5Tbl = Number(b.dataset.i); renderU5Table(); });
+  const t = U5_TABLES[curU5Tbl];
+  document.getElementById("u5-tbl-eq").textContent = t.eq;
+  document.getElementById("u5-tbl-roles").textContent = t.roles;
+  document.getElementById("u5-tbl-grid").innerHTML = `
+    <thead><tr><th>Independent Input</th>${t.xs.map(x => `<th>${x}</th>`).join("")}</tr></thead>
+    <tbody>
+      <tr><td><strong>Dependent Output</strong></td>${t.xs.map(x => `<td><strong>${t.fn(x)}</strong></td>`).join("")}</tr>
+      <tr><td>Ordered Pair (in, out)</td>${t.xs.map(x => `<td>(${x}, ${t.fn(x)})</td>`).join("")}</tr>
+    </tbody>`;
+}
+renderU5Table();
+
+// ================= TAB 5: FULL MCQ BANK (40) =================
+const LESSONS = [
+  { id: "all", label: "All Lessons" },
+  { id: "u3-order", label: "Unit 3 · L4–5 Order & Exp" },
+  { id: "u3-expr", label: "Unit 3 · L6–7 Expressions" },
+  { id: "u4-eq", label: "Unit 4 · L1 Equations" },
+  { id: "u4-ineq", label: "Unit 4 · L2–3 Inequalities" },
+  { id: "u5-vars", label: "Unit 5 · L1–2 Variables" }
+];
+let bankFilter = "all", bankOneByOne = false, bankIdx = 0;
+
+function getFilteredBank() {
+  return bankFilter === "all" ? MCQ_BANK : MCQ_BANK.filter(q => q.lesson === bankFilter);
+}
+
+function renderBank() {
+  const grid = document.getElementById("bank-lesson-grid");
+  grid.innerHTML = LESSONS.map(l => {
+    const qs = l.id === "all" ? MCQ_BANK : MCQ_BANK.filter(q => q.lesson === l.id);
+    const done = qs.filter(q => state.bank[q.id] === q.answer).length;
+    return `<button class="lesson-card ${bankFilter===l.id?'active':''}" data-l="${l.id}" type="button"><span class="lc-title">${l.label}</span><span class="lc-meta">${done} / ${qs.length} correct</span></button>`;
+  }).join("");
+  grid.querySelectorAll("button").forEach(b => b.onclick = () => { bankFilter = b.dataset.l; bankIdx = 0; renderBank(); });
+
+  const list = getFilteredBank();
+  if (bankIdx >= list.length) bankIdx = 0;
+  const nav = document.getElementById("bank-one-nav");
+  nav.style.display = bankOneByOne ? "flex" : "none";
+  document.getElementById("bank-mode-toggle").textContent = bankOneByOne ? "Switch to Full List" : "Switch to One-by-One";
+  if (bankOneByOne) {
+    document.getElementById("bank-counter").textContent = `Question ${bankIdx + 1} of ${list.length}`;
+    document.getElementById("bank-prev").disabled = bankIdx === 0;
+    document.getElementById("bank-next").disabled = bankIdx >= list.length - 1;
+  }
+
+  const toShow = bankOneByOne ? [list[bankIdx]] : list;
+  const container = document.getElementById("bank-list");
+  container.innerHTML = toShow.map((q, localIdx) => {
+    const picked = state.bank[q.id];
+    const hasPick = typeof picked === "number";
+    const isRight = hasPick && picked === q.answer;
+    const num = bankOneByOne ? bankIdx + 1 : localIdx + 1;
+    return `
+      <div class="q-card" data-qid="${q.id}">
+        <div class="q-meta">
+          <span class="badge b-emerald">#${num} · ${q.lessonLabel}</span>
+          <span>${q.source}</span>
+        </div>
+        <div class="q-prompt">${q.prompt}</div>
+        <div class="opt-grid">
+          ${q.options.map((opt, oi) => {
+            let cls = "opt-btn";
+            if (hasPick && oi === picked) cls += isRight ? " correct" : " wrong";
+            return `<button class="${cls}" data-oi="${oi}" type="button"><strong>${String.fromCharCode(65+oi)}.</strong> ${opt}</button>`;
+          }).join("")}
+        </div>
+        <div class="q-actions">
+          <button class="btn secondary hint-btn" type="button" style="padding:5px 10px;font-size:.82rem;">Step Hint</button>
+        </div>
+        <div class="hint-box" style="display:none;">💡 ${q.hint}</div>
+        ${hasPick ? `<div class="fb-box ${isRight?'ok':'no'}">${isRight ? "✓ Correct! " + q.explain : "✗ Not quite — check the hint and try another choice."}</div>` : ""}
+      </div>`;
+  }).join("");
+
+  container.querySelectorAll(".q-card").forEach(card => {
+    const qid = card.dataset.qid;
+    card.querySelectorAll(".opt-btn").forEach(btn => {
+      btn.onclick = () => {
+        state.bank[qid] = Number(btn.dataset.oi);
+        saveState(); renderBank();
+      };
+    });
+    card.querySelector(".hint-btn").onclick = () => {
+      const hb = card.querySelector(".hint-box");
+      hb.style.display = hb.style.display === "none" ? "block" : "none";
+    };
+  });
+}
+document.getElementById("bank-mode-toggle").onclick = () => { bankOneByOne = !bankOneByOne; renderBank(); };
+document.getElementById("bank-prev").onclick = () => { if (bankIdx > 0) { bankIdx--; renderBank(); } };
+document.getElementById("bank-next").onclick = () => { if (bankIdx < getFilteredBank().length - 1) { bankIdx++; renderBank(); } };
+document.getElementById("bank-reset").onclick = () => { state.bank = {}; saveState(); renderBank(); };
+renderBank();
+
+// ================= TAB 6: NOVEMBER MOCK EXAM (20) =================
+let mockMissedOnly = false;
+function renderMock() {
+  const answeredIds = Object.keys(state.mockFirst);
+  const firstRight = answeredIds.filter(i => state.mockFirst[i].right).length;
+  document.getElementById("mock-answered").textContent = `${answeredIds.length} / ${MOCK_EXAM.length}`;
+  document.getElementById("mock-firsttry").textContent = `${firstRight} / ${answeredIds.length}`;
+  document.getElementById("mock-pct").textContent = answeredIds.length ? Math.round((firstRight / answeredIds.length) * 100) + "%" : "0%";
+  document.getElementById("mock-retry-missed").textContent = mockMissedOnly ? "Show All 20" : "Retry Missed Only";
+
+  const misses = answeredIds.filter(i => !state.mockFirst[i].right).map(i => ({
+    question: MOCK_EXAM[i].prompt,
+    unit: MOCK_EXAM[i].unit,
+    source: MOCK_EXAM[i].source
+  }));
+  document.getElementById("mock-miss-json").value = JSON.stringify(misses, null, 2);
+
+  const indices = MOCK_EXAM.map((_, i) => i).filter(i => !mockMissedOnly || (state.mockFirst[i] && !state.mockFirst[i].right));
+  const container = document.getElementById("mock-list");
+  if (!indices.length) {
+    container.innerHTML = `<div class="verdict ok">No missed questions right now! Switch back to Show All 20 to continue or review.</div>`;
+    return;
+  }
+  container.innerHTML = indices.map(i => {
+    const q = MOCK_EXAM[i];
+    const picked = state.mockCurrent[i];
+    const hasPick = typeof picked === "number";
+    const isRight = hasPick && picked === q.answer;
+    return `
+      <div class="q-card" data-mi="${i}">
+        <div class="q-meta">
+          <span class="badge ${q.type==='tf'?'b-gold':'b-diamond'}">${q.unit} · ${q.type==='tf'?'True / False':'MCQ'}</span>
+          <span>${q.source}</span>
+        </div>
+        <div class="q-prompt">${q.prompt}</div>
+        <div class="opt-grid">
+          ${q.options.map((opt, oi) => {
+            let cls = "opt-btn";
+            if (hasPick && oi === picked) cls += isRight ? " correct" : " wrong";
+            return `<button class="${cls}" data-oi="${oi}" type="button">${q.type==='mcq' ? `<strong>${String.fromCharCode(65+oi)}.</strong> ` : ""}${opt}</button>`;
+          }).join("")}
+        </div>
+        ${hasPick ? `<div class="fb-box ${isRight?'ok':'no'}">${isRight ? "✓ Correct!" : "✗ Not quite — review the rule and try again."}</div>` : ""}
+      </div>`;
+  }).join("");
+
+  container.querySelectorAll(".q-card").forEach(card => {
+    const i = Number(card.dataset.mi), q = MOCK_EXAM[i];
+    card.querySelectorAll(".opt-btn").forEach(btn => {
+      btn.onclick = () => {
+        const oi = Number(btn.dataset.oi);
+        const right = oi === q.answer;
+        if (!state.mockFirst[i]) state.mockFirst[i] = { right };
+        state.mockCurrent[i] = oi;
+        saveState(); renderMock();
+      };
+    });
+  });
+}
+document.getElementById("mock-retry-missed").onclick = () => { mockMissedOnly = !mockMissedOnly; renderMock(); };
+document.getElementById("mock-reset").onclick = () => { state.mockFirst = {}; state.mockCurrent = {}; mockMissedOnly = false; saveState(); renderMock(); };
+renderMock();
+
+// --- Offline Read Aloud ---
+const readBtn = document.getElementById("read-aloud-btn");
+if (readBtn) {
+  let speaking = false;
+  readBtn.onclick = () => {
+    const synth = window.speechSynthesis;
+    if (!synth) return;
+    if (speaking) { synth.cancel(); speaking = false; readBtn.textContent = "Read Aloud"; return; }
+    const activePanel = document.querySelector(".panel.active");
+    const text = Array.from(activePanel.querySelectorAll("h2, summary, .q-prompt")).slice(0, 12).map(e => e.textContent).join(". ");
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = "en";
+    u.onend = () => { speaking = false; readBtn.textContent = "Read Aloud"; };
+    synth.cancel();
+    speaking = true;
+    readBtn.textContent = "Stop Reading";
+    synth.speak(u);
+  };
+}
+
+updateXP();
+</script>
+</body>
+</html>
