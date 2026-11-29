@@ -6,11 +6,11 @@ Auto-synced from Toddle (Announcements, Primary Notices, and Course Plans).
 ### Recent School Announcements
 - **2026-11-26** — Important Announcement
 - **2026-11-25** — Important Announcement
-- **2026-11-25** — Primary 6 Monthly Tests November 2026 ([PDF](grade-6/docs/452327066164050843.md))
+- **2026-11-25** — Primary 6 Monthly Tests November 2026 ([PDF](grade-6/schedules/sources/toddle/Primary 6 Monthly Tests November 2026_050843.pdf))
 - **2026-11-25** — ICT November exam
-- **2026-11-23** — Items to be revised for November 2026 Primary 6 ([PDF](grade-6/docs/451610097433484554.md))
+- **2026-11-23** — Items to be revised for November 2026 Primary 6 ([PDF](grade-6/schedules/sources/toddle/Items to be revised for November 2026 Primary 6_484554.pdf))
 - **2026-11-19** — اليوم العالمي للغة العربية
-- **2026-11-18** — Items to be revised Primary 6 AL November Test 2026-2027- English ([PDF](grade-6/docs/449808003416236752.md))
+- **2026-11-18** — Items to be revised Primary 6 AL November Test 2026-2027- English ([PDF](grade-6/schedules/sources/toddle/Items to be revised Primary 6 AL November Test 2026-2027- English (1)_236752.pdf))
 - **2026-11-18** — Important Announcement
 
 ### Course Plan Item Counts
@@ -28,11 +28,11 @@ Auto-synced from Toddle (Announcements, Primary Notices, and Course Plans).
 - **2026-11-26** — ICT November prim 5
 - **2026-11-26** — Important Announcement
 - **2026-11-25** — Important Announcement
-- **2026-11-25** — Primary 5 Monthly Tests November 2026 ([PDF](grade-5/docs/452326834579749715.md))
+- **2026-11-25** — Primary 5 Monthly Tests November 2026 ([PDF](grade-5/schedules/sources/toddle/Primary 5 Monthly Tests November 2026_749715.pdf))
 - **2026-11-25** — ICT November exam
-- **2026-11-23** — Items to be revised for November 2026 Primary 5 ([PDF](grade-5/docs/451609875122789578.md))
+- **2026-11-23** — Items to be revised for November 2026 Primary 5 ([PDF](grade-5/schedules/sources/toddle/Items to be revised for November 2026 Primary 5_789578.pdf))
 - **2026-11-19** — اليوم العالمي للغة العربية
-- **2026-11-18** — Items to be revised Primary 5 AL November Test 2026-2027- English ([PDF](grade-5/docs/449807784490345089.md))
+- **2026-11-18** — Items to be revised Primary 5 AL November Test 2026-2027- English ([PDF](grade-5/schedules/sources/toddle/Items to be revised Primary 5 AL November Test 2026-2027- English (1)_345089.pdf))
 
 ### Course Plan Item Counts
 - **prim5 A Arabic**: 26 items
