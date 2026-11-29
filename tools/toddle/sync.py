@@ -1,14 +1,13 @@
 #!/usr/bin/env python3
 """GitHub Actions Toddle -> Omargamal7/Begoodboy sync.
 
-Fetches Announcements, Primary Notices, and Course Plans for Grade 5 & Grade 6,
-applies subject filters and name scrubbing, archives new PDFs directly under
-grade-{5,6}/<subject>/sources/toddle/ (deduplicated by SHA-256), and updates
-grade-{5,6}/updates.json + latest-summary.md.
+Fetches ONLY Course Plans and per-subject Class Announcements (createdIn=CLASS)
+for active synced subjects in Grade 5 & Grade 6 (skipping school-wide GLOBAL
+announcements). Scrubs student names, sorts PDFs into week/folder subfolders
+under grade-{5,6}/<subject>/sources/toddle/<bucket>/ (deduplicated by SHA-256),
+and updates grade-{5,6}/updates.json + latest-summary.md.
 """
 
-import argparse
-import datetime as dt
 import hashlib
 import html
 import json
@@ -44,6 +43,14 @@ PII_PATTERNS = [
     re.compile(r"eyJ[A-Za-z0-9_-]+\.eyJ[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+"),
     re.compile(r"\b(misr\s+language\s+schools?|mls\.edu\.eg)\b", re.I),
     re.compile(r"\b(mourad|murad|gamal|jimmy|omar\s+gamal)\b", re.I),
+]
+
+ARABIC_WEEK_MAP = [
+    ("الحادي عشر", 11), ("الحادى عشر", 11), ("الثاني عشر", 12), ("الثانى عشر", 12),
+    ("الثالث عشر", 13), ("الرابع عشر", 14), ("الخامس عشر", 15),
+    ("الأول", 1), ("الاول", 1), ("الثاني", 2), ("الثانى", 2),
+    ("الثالث", 3), ("الرابع", 4), ("الخامس", 5), ("السادس", 6),
+    ("السابع", 7), ("الثامن", 8), ("التاسع", 9), ("العاشر", 10),
 ]
 
 QUERIES = {
@@ -90,6 +97,53 @@ def scrub_text(val):
     for pat in PII_PATTERNS:
         text = pat.sub("[redacted]", text)
     return text
+
+
+def detect_bucket(label, fallback="general"):
+    s = (label or "").strip()
+    low = s.lower()
+    m = re.search(r"\bweek\s*\(?(\d{1,2})\)?\b", low)
+    if m:
+        return f"week-{int(m.group(1)):02d}"
+    for ar, num in ARABIC_WEEK_MAP:
+        if ar in s and ("اسبوع" in s or "أسبوع" in s):
+            return f"week-{num:02d}"
+    if "october" in low or "أكتوبر" in s or "اكتوبر" in s or "oktober" in low:
+        return "revision-2026-10"
+    if "november" in low or "نوفمبر" in s:
+        return "revision-2026-11"
+    if "december" in low or "ديسمبر" in s:
+        return "revision-2026-12"
+    if "model answer" in low or "إجابات" in s or "اجابات" in s or "اجابة" in s or "إجابة" in s:
+        return "model-answers"
+    if "booklet" in low or "binder" in low or "books" in low:
+        return "booklets"
+    if re.search(r"\bh\.?w\.?\b|homework", low):
+        return "homework"
+    if "grammar" in low or "نحو" in s:
+        return "grammar"
+    if "extra" in low or "sheet" in low or "worksheet" in low:
+        return "worksheets"
+    return fallback
+
+
+def resolve_item_bucket(item, items_by_id):
+    # Walk parent folders first, then check item title itself
+    cur = item.get("parentId")
+    seen = set()
+    labels = []
+    while cur and cur not in seen and cur in items_by_id:
+        seen.add(cur)
+        parent = items_by_id[cur]
+        if parent.get("title"):
+            labels.append(parent["title"])
+        cur = parent.get("parentId")
+    labels.append(item.get("title") or item.get("fileName") or "")
+    for lbl in labels:
+        b = detect_bucket(lbl, fallback="")
+        if b:
+            return b
+    return "general"
 
 
 def safe_pdf_filename(title, att_id):
@@ -171,7 +225,7 @@ def save_manifest(grade, manifest):
     return True
 
 
-def archive_pdf(grade, subject_slug, att_id, url, title, manifest, existing_hashes):
+def archive_pdf(grade, subject_slug, bucket, att_id, url, title, manifest, existing_hashes):
     if not att_id or not url:
         return None, False
     att_id = str(att_id)
@@ -207,21 +261,21 @@ def archive_pdf(grade, subject_slug, att_id, url, title, manifest, existing_hash
             manifest[att_id] = rec
             return rec, False
 
-        dest_dir = ROOT / grade / subject_slug / "sources" / "toddle"
+        dest_dir = ROOT / grade / subject_slug / "sources" / "toddle" / bucket
         dest_dir.mkdir(parents=True, exist_ok=True)
         fname = safe_pdf_filename(title, att_id)
         dest_path = dest_dir / fname
         dest_path.write_bytes(data)
         rel = dest_path.relative_to(ROOT).as_posix()
         existing_hashes[digest] = rel
-        rec = {"status": "archived", "sha256": digest, "sourcePath": rel}
+        rec = {"status": "archived", "sha256": digest, "sourcePath": rel, "bucket": bucket}
         manifest[att_id] = rec
         return rec, True
     except Exception as e:
         return {"status": f"error:{type(e).__name__}", "sourcePath": None}, False
 
 
-def fetch_announcements(client, student_id, limit=25):
+def fetch_class_announcements(client, student_id, course_id, course_title, limit=15):
     data = client.gql("getAnnouncementsFeed", {
         "getFilteredAnnouncementsCount": False,
         "isRecipientsVisible": False,
@@ -233,7 +287,8 @@ def fetch_announcements(client, student_id, limit=25):
         "orderByDirection": "DESC",
         "academicYearId": ACADEMIC_YEAR_ID,
         "studentIds": [student_id],
-        "createdIn": "GLOBAL",
+        "courseIds": [course_id],
+        "createdIn": "CLASS",
         "curriculumProgramIds": [PROGRAM_ID],
         "createdAfter": "2026-08-08T21:00:00.000Z",
         "createdBefore": "2027-08-10T20:59:59.999Z",
@@ -254,52 +309,15 @@ def fetch_announcements(client, student_id, limit=25):
             atts.append(att_entry)
         out.append({
             "id": n.get("id"),
+            "course": course_title,
+            "subject": course_to_subject_slug(course_title),
             "title": scrub_text(n.get("title")),
             "description": scrub_text(n.get("description"))[:1500],
             "publishedAt": n.get("publishedAt"),
             "updatedAt": n.get("updatedAt"),
-            "isRead": n.get("isRead"),
             "attachments": atts,
         })
     return out
-
-
-def fetch_notifications(client):
-    results = {}
-    for tab, cats in [
-        ("announcements", ["ANNOUNCEMENTS"]),
-        ("primary", ["PRIMARY", "PORTFOLIO", "CLASS_STREAM"]),
-    ]:
-        data = client.gql("getNotificationsV2", {
-            "id": FAMILY_MEMBER_ID,
-            "type": "FAMILY_MEMBER",
-            "filters": {"showOnlyUnread": False},
-            "notificationCategoryFilter": cats,
-        })
-        notif = (data.get("node") or {}).get("notification") or {}
-        edges = notif.get("edge") or []
-        items = []
-        for e in edges:
-            n = e.get("node") or {}
-            msg = n.get("messageData")
-            clean_msg = ""
-            if isinstance(msg, dict):
-                toks = {t.get("key"): t.get("value", "") for t in (msg.get("tokens") or []) if isinstance(t, dict)}
-                parts = [toks.get("name"), toks.get("title"), toks.get("courseName")]
-                clean_msg = " — ".join(p.strip().strip('"') for p in parts if p and str(p).strip())
-                if not clean_msg:
-                    clean_msg = msg.get("localeKey") or json.dumps(msg, ensure_ascii=False)
-            else:
-                clean_msg = str(msg or "")
-            items.append({
-                "id": n.get("id"),
-                "category": n.get("category"),
-                "createdAt": n.get("createdAt"),
-                "isRead": n.get("isRead"),
-                "message": scrub_text(clean_msg)[:300],
-            })
-        results[tab] = items
-    return results
 
 
 def fetch_courses(client, student_id):
@@ -399,79 +417,78 @@ def write_if_changed(path, content):
     return True
 
 
-def build_summary_md(grade_data, notifications):
+def build_summary_md(grade_data):
     lines = [
         "# Latest School Updates (Sanitized)",
         "",
-        "Auto-synced from Toddle (Announcements, Primary Notices, and Course Plans).",
+        "Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide circulars excluded).",
         "",
     ]
     for grade in ["grade-6", "grade-5"]:
         g = grade_data[grade]
         lines.append(f"## {grade.upper()}")
-        lines.append("### Recent School Announcements")
-        for a in g["announcements"][:8]:
+        lines.append("### Recent Class Announcements")
+        for a in g["classAnnouncements"][:12]:
             pub = (a.get("publishedAt") or "")[:10]
+            subj = a.get("subject", "")
             att_links = [
                 f"[PDF]({att['sourcePath']})"
                 for att in (a.get("attachments") or [])
                 if att.get("sourcePath")
             ]
             suffix = f" ({', '.join(att_links)})" if att_links else ""
-            lines.append(f"- **{pub}** — {a['title']}{suffix}")
+            lines.append(f"- **{pub} · {subj}** — {a['title']}{suffix}")
         lines.append("")
         lines.append("### Course Plan Item Counts")
         for c in g["courses"]:
             lines.append(f"- **{c['title']}**: {len(c.get('items', []))} items")
         lines.append("")
-
-    lines.append("## Notification Center (Latest 10)")
-    for n in (notifications.get("announcements", [])[:5] + notifications.get("primary", [])[:5]):
-        ts = (n.get("createdAt") or "")[:16].replace("T", " ")
-        lines.append(f"- `{n.get('category')}` ({ts}): {n.get('message', '')[:140]}")
-    lines.append("")
     return "\n".join(lines)
 
 
 def main():
     client = ToddleClient(os.environ.get("TODDLE_JWT", ""))
-    notifications = fetch_notifications(client)
     grade_data = {}
     new_pdfs = []
 
     for grade, sid in STUDENTS.items():
-        announcements = fetch_announcements(client, sid)
         courses = [c for c in fetch_courses(client, sid) if not is_excluded_course(grade, c.get("title"))]
-        for c in courses:
-            c["items"] = fetch_course_plan(client, c["id"], sid)
-
         manifest = load_manifest(grade)
         existing_hashes = index_existing_pdfs(grade)
+        all_class_announcements = []
 
-        # Archive PDFs from announcements
-        for a in announcements:
-            for att in a.get("attachments") or []:
-                surl = att.pop("_signedUrl", None)
-                if surl and att.get("id"):
-                    rec, added = archive_pdf(
-                        grade, "schedules", att["id"], surl,
-                        att.get("name") or a.get("title"), manifest, existing_hashes
-                    )
-                    if rec:
-                        att["pdfStatus"] = rec["status"]
-                        if rec.get("sourcePath"):
-                            att["sourcePath"] = rec["sourcePath"]
-                        if added:
-                            new_pdfs.append(rec["sourcePath"])
-
-        # Archive recent PDFs from each course plan
         for c in courses:
             subj = course_to_subject_slug(c.get("title"))
-            pdf_items = [it for it in c.get("items", []) if it.get("_signedUrl")]
+            # 1. Per-subject Class Announcements (createdIn=CLASS)
+            c_anns = fetch_class_announcements(client, sid, c["id"], c["title"])
+            for a in c_anns:
+                ym = (a.get("publishedAt") or "")[:7] or "general"
+                bucket = detect_bucket(a.get("title"), fallback=f"announcements/{ym}")
+                for att in a.get("attachments") or []:
+                    surl = att.pop("_signedUrl", None)
+                    if surl and att.get("id"):
+                        rec, added = archive_pdf(
+                            grade, subj, bucket, att["id"], surl,
+                            att.get("name") or a.get("title"), manifest, existing_hashes
+                        )
+                        if rec:
+                            att["pdfStatus"] = rec["status"]
+                            if rec.get("sourcePath"):
+                                att["sourcePath"] = rec["sourcePath"]
+                            if added:
+                                new_pdfs.append(rec["sourcePath"])
+            c["classAnnouncements"] = c_anns
+            all_class_announcements.extend(c_anns)
+
+            # 2. Course Plan items (sorted into week/folder buckets via parentId)
+            items = fetch_course_plan(client, c["id"], sid)
+            items_by_id = {it["id"]: it for it in items if it.get("id")}
+            pdf_items = [it for it in items if it.get("_signedUrl")]
             for it in pdf_items[-MAX_RECENT_COURSE_PDFS:]:
                 surl = it.pop("_signedUrl", None)
+                bucket = resolve_item_bucket(it, items_by_id)
                 rec, added = archive_pdf(
-                    grade, subj, it.get("attachmentId"), surl,
+                    grade, subj, bucket, it.get("attachmentId"), surl,
                     it.get("title") or it.get("fileName"), manifest, existing_hashes
                 )
                 if rec:
@@ -480,15 +497,17 @@ def main():
                         it["sourcePath"] = rec["sourcePath"]
                     if added:
                         new_pdfs.append(rec["sourcePath"])
-            for it in c.get("items", []):
+            for it in items:
                 it.pop("_signedUrl", None)
+            c["items"] = items
 
+        all_class_announcements.sort(key=lambda x: x.get("publishedAt") or "", reverse=True)
         save_manifest(grade, manifest)
 
         payload = {
             "grade": grade,
             "academicYear": "2026-2027",
-            "announcements": announcements,
+            "classAnnouncements": all_class_announcements,
             "courses": courses,
         }
         grade_data[grade] = payload
@@ -497,7 +516,7 @@ def main():
             json.dumps(payload, indent=2, ensure_ascii=False) + "\n",
         )
 
-    write_if_changed(ROOT / "latest-summary.md", build_summary_md(grade_data, notifications))
+    write_if_changed(ROOT / "latest-summary.md", build_summary_md(grade_data))
 
     print(json.dumps({
         "new_pdfs_count": len(new_pdfs),
