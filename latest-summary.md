@@ -51,8 +51,8 @@ Auto-synced from Toddle (Announcements, Primary Notices, and Course Plans).
 - `ANNOUNCEMENTS` (2026-11-26 10:51): Nesma Emad — ICT November prim 5
 - `ANNOUNCEMENTS` (2026-11-26 07:30): Amr ElSayed — Important Announcement
 - `ANNOUNCEMENTS` (2026-11-26 06:40): Aisha Zaky — دراسات اجتماعية
-- `CLASS_STREAM` (2026-11-28 17:37): 'A Level November Test'
-- `CLASS_STREAM` (2026-11-27 15:06): notif_lock_student_assignment
-- `CLASS_STREAM` (2026-11-27 15:06): 'Quiz ( 7 )'
-- `CLASS_STREAM` (2026-11-27 15:06): 'Quiz (6)'
-- `CLASS_STREAM` (2026-11-27 15:06): notif_lock_student_assignment
+- `CLASS_STREAM` (2026-11-29 06:49): 'تقييم الأسبوع الثامن'
+- `CLASS_STREAM` (2026-11-29 06:49): notif_lock_student_assignment
+- `CLASS_STREAM` (2026-11-29 06:40): 'التقييم السابع'
+- `CLASS_STREAM` (2026-11-29 06:39): 'التقييم السابع'
+- `CLASS_STREAM` (2026-11-29 06:39): notif_lock_student_assignment
