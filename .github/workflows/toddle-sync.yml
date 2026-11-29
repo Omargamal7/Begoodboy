@@ -1,0 +1,60 @@
+name: Toddle school sync
+on:
+  schedule:
+    # Every 30 min, 9:13 AM – 11:43 PM Cairo time (UTC+2), Sun–Thu
+    - cron: "13,43 7-21 * * 0-4"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: academic-generated-files
+  cancel-in-progress: false
+
+jobs:
+  sync-toddle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Pull Toddle updates and archive new PDFs
+        env:
+          TODDLE_JWT: ${{ secrets.TODDLE_JWT }}
+        run: |
+          python3 tools/toddle/sync.py | tee /tmp/toddle_sync_out.json
+          NEW_PDFS=$(python3 -c 'import json; print(json.load(open("/tmp/toddle_sync_out.json")).get("new_pdfs_count", 0))')
+          echo "NEW_PDFS=$NEW_PDFS" >> "$GITHUB_ENV"
+
+      - name: Extract text and refresh indexes when new PDFs arrive
+        if: env.NEW_PDFS != '0'
+        run: |
+          sudo apt-get update && sudo apt-get install -y poppler-utils tesseract-ocr-ara tesseract-ocr-eng
+          python3 tools/text/extract.py --priority
+          node tools/index/build-indexes.mjs
+          node tools/index/build-indexes.mjs --check
+          node tools/check/validate-content.mjs --no-browser
+
+      - name: Commit and push atomic update to main
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add grade-5 grade-6 latest-summary.md docs/text docs/indexes README.md
+          if ! git diff --cached --quiet; then
+            TS=$(date -u +"%Y-%m-%d %H:%M UTC")
+            git commit -m "sync(toddle): automated updates ($TS)"
+            git push origin main
+          else
+            echo "No changes to commit."
+          fi

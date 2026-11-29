@@ -1,0 +1,509 @@
+#!/usr/bin/env python3
+"""GitHub Actions Toddle -> Omargamal7/Begoodboy sync.
+
+Fetches Announcements, Primary Notices, and Course Plans for Grade 5 & Grade 6,
+applies subject filters and name scrubbing, archives new PDFs directly under
+grade-{5,6}/<subject>/sources/toddle/ (deduplicated by SHA-256), and updates
+grade-{5,6}/updates.json + latest-summary.md.
+"""
+
+import argparse
+import datetime as dt
+import hashlib
+import html
+import json
+import os
+import re
+import sys
+import urllib.error
+import urllib.request
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+ENDPOINT = "https://eu-central-1-production-apis.toddleapp.com/graphql"
+ORG_ID = "281777506153955703"
+PROGRAM_ID = "289164276797572330"
+ACADEMIC_YEAR_ID = "281777506791490995"
+FAMILY_MEMBER_ID = "429186883294102215"
+
+STUDENTS = {
+    "grade-5": "429851207918454644",
+    "grade-6": "426892605947685845",
+}
+
+EXCLUDED_COURSES = {
+    "grade-5": [r"\bmusic\b", r"\bp\.?e\.?\b", r"\bart\b", r"\bfrench\b", r"زراع"],
+    "grade-6": [r"\bmusic\b", r"\bp\.?e\.?\b", r"\bart\b", r"\bfrench\b", r"زراع", r"\bgerman\b"],
+}
+
+MAX_PDF_BYTES = 15 * 1024 * 1024
+MAX_RECENT_COURSE_PDFS = 15
+
+PII_PATTERNS = [
+    re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}"),
+    re.compile(r"eyJ[A-Za-z0-9_-]+\.eyJ[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+"),
+    re.compile(r"\b(misr\s+language\s+schools?|mls\.edu\.eg)\b", re.I),
+    re.compile(r"\b(mourad|murad|gamal|jimmy|omar\s+gamal)\b", re.I),
+]
+
+QUERIES = {
+  "getAnnouncementsFeed": "query getAnnouncementsFeed($organizationId: ID!, $first: Int, $after: String, $orderBy: ORDERBY_FIELD_ENUM, $orderByDirection: ORDER_BY_DIRECTION, $searchText: String, $createdAfter: String, $createdBefore: String, $studentIds: [ID!], $states: [CIRCULAR_STATE_ENUM!], $sharedWith: [CIRCULAR_SHARED_WITH_ENUM!], $createdBy: CIRCULAR_CREATED_BY_FILTER_ENUM, $createdByIds: [ID!], $curriculumProgramIds: [ID!], $academicYearId: ID!, $getFilteredAnnouncementsCount: Boolean = false, $isRead: Boolean, $courseIds: [ID!], $isRecipientsVisible: Boolean = false, $createdIn: CIRCULAR_ANNOUNCEMENT_TYPE_ENUM) {\n  node(id: $organizationId, type: ORGANIZATION) {\n    id\n    ... on Organization {\n      id\n      circularFeedV3(input: {first: $first, after: $after, orderBy: $orderBy, orderByDirection: $orderByDirection, searchText: $searchText, createdAfter: $createdAfter, createdBefore: $createdBefore, states: $states, createdBy: $createdBy, createdByIds: $createdByIds, curriculumProgramIds: $curriculumProgramIds, academicYearId: $academicYearId, studentIds: $studentIds, sharedWith: $sharedWith, isRead: $isRead, courseIds: $courseIds, createdIn: $createdIn}) {\n        pageInfo {\n          hasNextPage\n          endCursor\n          __typename\n        }\n        edges {\n          node {\n            ...announcementItem\n            coursesV2(input: {academicYearId: $academicYearId}) @include(if: $isRecipientsVisible) {\n              totalCount\n              __typename\n            }\n            recipients(input: {academicYearId: $academicYearId}) @include(if: $isRecipientsVisible) {\n              totalCount\n              __typename\n            }\n            entityMap {\n              entityType\n              schoolGroups {\n                id\n                __typename\n              }\n              __typename\n            }\n            __typename\n          }\n          __typename\n        }\n        countForFilters: totalCount(input: {searchText: $searchText, createdAfter: $createdAfter, createdBefore: $createdBefore, states: $states, createdBy: $createdBy, createdByIds: $createdByIds, curriculumProgramIds: $curriculumProgramIds, academicYearId: $academicYearId, studentIds: $studentIds, createdIn: $createdIn, courseIds: $courseIds, isRead: $isRead, sharedWith: $sharedWith}) @include(if: $getFilteredAnnouncementsCount)\n        __typename\n      }\n      __typename\n    }\n    __typename\n  }\n}\n\nfragment announcementItem on Circular {\n  id\n  title\n  attachments {\n    id\n    name\n    url\n    signedUrl\n    mimeType\n  }\n  bannerV2 {\n    id\n    url\n    name\n    type\n    mimeType\n    metadata\n    __typename\n  }\n  description\n  isPublished\n  isArchived\n  publishedAt\n  isRead\n  isNew\n  updatedAt\n  archivedAt\n  createdBy {\n    id\n    firstName\n    middleName\n    lastName\n    type\n    email\n    profileImage\n    preferredName\n    pronouns\n    prefix\n    suffix\n    __typename\n  }\n  publishedBy {\n    id\n    firstName\n    middleName\n    lastName\n    type\n    email\n    profileImage\n    preferredName\n    pronouns\n    prefix\n    suffix\n    __typename\n  }\n  updatedBy {\n    id\n    firstName\n    middleName\n    lastName\n    type\n    email\n    profileImage\n    preferredName\n    pronouns\n    prefix\n    suffix\n    __typename\n  }\n  archivedBy {\n    id\n    firstName\n    middleName\n    lastName\n    type\n    email\n    profileImage\n    preferredName\n    pronouns\n    prefix\n    suffix\n    __typename\n  }\n  state\n  isV2\n  __typename\n}\n",
+  "getUserCourses": "query getUserCourses($id: ID!, $type: ENTITY_TYPE_ENUM!, $filters: CourseFilter, $isCurriculumProgramFree: Boolean! = false, $courseGradeFilters: CourseGradeFilters, $enabledModulesFilters: EnabledModulesFiltersInput) {\n  node(id: $id, type: $type) {\n    id\n    ... on Staff {\n      ...staffItem\n      __typename\n    }\n    ... on Student {\n      ...studentCourseItem\n      __typename\n    }\n    __typename\n  }\n}\n\nfragment studentCourseItem on Student {\n  id\n  courses(orderBy: TITLE, orderByDirection: ASC, filters: $filters) {\n    ...courseFeedItem\n    isExcludedFromAttendanceCalculation\n    __typename\n  }\n  __typename\n}\n\nfragment courseFeedItem on Course {\n  id\n  title\n  primaryGrade(filters: $courseGradeFilters) {\n    id\n    name\n    __typename\n  }\n  profileImageData {\n    url\n    icon\n    color\n    acronym\n    __typename\n  }\n  grades(filters: $courseGradeFilters) {\n    id\n    name\n    globalGrade {\n      id\n      uid\n      name\n      constants\n      __typename\n    }\n    displaySequence\n    __typename\n  }\n  calendar {\n    id\n    __typename\n  }\n  curriculumProgram {\n    ...curriculumProgramBasicDetailsItem\n    __typename\n  }\n  academicYears {\n    ...academicYearItem\n    __typename\n  }\n  subjects {\n    id\n    name\n    type\n    __typename\n  }\n  subjectGroups {\n    id\n    name\n    __typename\n  }\n  projectGroups {\n    ...basicProjectGroupDetails\n    __typename\n  }\n  isDemo\n  isRemovedCourseForLoggedInUser\n  isArchived\n  genericTags {\n    id\n    label\n    type\n    __typename\n  }\n  enabledModules(filters: $enabledModulesFilters)\n  learningCourse {\n    id\n    title\n    academicCourse {\n      id\n      label\n      __typename\n    }\n    gradingPeriods {\n      edges {\n        node {\n          id\n          __typename\n        }\n        __typename\n      }\n      __typename\n    }\n    displayMetadata\n    isClassFlowEnabled\n    __typename\n  }\n  __typename\n}\n\nfragment academicYearItem on AcademicYear {\n  id\n  startDate\n  endDate\n  isCurrentAcademicYear\n  isUpcomingAcademicYear\n  transitionReviewStatus\n  label\n  __typename\n}\n\nfragment curriculumProgramBasicDetailsItem on CurriculumProgram {\n  id\n  type\n  nodeInterfaceType\n  label\n  acronym\n  academicSetupType\n  programType\n  ... on IbDpCurriculumProgram {\n    examSessionMonth\n    __typename\n  }\n  __typename\n}\n\nfragment basicProjectGroupDetails on ProjectGroup {\n  id\n  name\n  type\n  subType\n  curriculumProgram {\n    id\n    type\n    __typename\n  }\n  __typename\n}\n\nfragment staffItem on Staff {\n  id\n  courses(orderBy: TITLE, orderByDirection: ASC, filters: $filters) {\n    ...courseItem\n    __typename\n  }\n  __typename\n}\n\nfragment courseItem on Course {\n  id\n  title\n  isArchived\n  enabledModules(filters: $enabledModulesFilters)\n  grades(filters: $courseGradeFilters) {\n    ...gradeItem\n    __typename\n  }\n  curriculumProgram {\n    ...curriculumProgramBasicDetailsItem\n    __typename\n  }\n  calendar {\n    id\n    __typename\n  }\n  isDemo\n  academicYears {\n    ...academicYearItem\n    __typename\n  }\n  subjectGroups {\n    id\n    name\n    __typename\n  }\n  projectGroups {\n    ...basicProjectGroupDetails\n    __typename\n  }\n  profileImage\n  isRemovedCourseForLoggedInUser\n  tags {\n    id\n    key\n    value\n    __typename\n  }\n  subjects {\n    id\n    name\n    __typename\n  }\n  __typename\n}\n\nfragment gradeItem on Grade {\n  id\n  name\n  unitPlanCount(innerUserIdFilter: $id) @include(if: $isCurriculumProgramFree)\n  globalGrade {\n    id\n    constants\n    displaySequence\n    __typename\n  }\n  displaySequence\n  __typename\n}\n",
+  "getNotificationsV2": "query getNotificationsV2($id: ID!, $after: String, $type: ENTITY_TYPE_ENUM!, $filters: NotificationFilters, $notificationCategoryFilter: [NOTIFICATION_CATEGORY_ENUM!]) {\n  node(id: $id, type: $type) {\n    id\n    ... on Staff {\n      ...staffItem\n      __typename\n    }\n    ... on Student {\n      ...studentItem\n      __typename\n    }\n    ... on FamilyMember {\n      ...parentItem\n      __typename\n    }\n    __typename\n  }\n}\n\nfragment staffItem on Staff {\n  id\n  notification(appType: WEB, filters: $filters, notificationCategoryFilter: $notificationCategoryFilter) {\n    ...notificationConnectionItem\n    edge(first: 30, after: $after) {\n      cursor\n      node {\n        ...notificationItem\n        __typename\n      }\n      __typename\n    }\n    pageInfo(first: 30, after: $after) {\n      ...pageInfoItem\n      __typename\n    }\n    __typename\n  }\n  __typename\n}\n\nfragment pageInfoItem on PageInfo {\n  hasNextPage\n  hasPreviousPage\n  startCursor\n  endCursor\n  __typename\n}\n\nfragment notificationConnectionItem on NotificationConnection {\n  totalCount\n  newCount\n  earlierCount\n  categorisedNewCount {\n    category\n    count\n    __typename\n  }\n  categorisedTotalCount {\n    category\n    count\n    __typename\n  }\n  __typename\n}\n\nfragment notificationItem on Notification {\n  id\n  type\n  primaryEntity\n  isNew\n  isRead\n  metadata\n  category\n  createdBy {\n    id\n    firstName\n    lastName\n    middleName\n    profileImage\n    type\n    profileImage\n    ... on Student {\n      preferredName\n      pronouns\n      suffix\n      __typename\n    }\n    __typename\n  }\n  createdAt\n  updatedBy {\n    id\n    firstName\n    lastName\n    middleName\n    profileImage\n    ... on Student {\n      preferredName\n      pronouns\n      suffix\n      __typename\n    }\n    __typename\n  }\n  course {\n    ...courseItem\n    grades {\n      id\n      name\n      __typename\n    }\n    curriculumProgram {\n      id\n      type\n      __typename\n    }\n    __typename\n  }\n  courses {\n    id\n    title\n    curriculumProgram {\n      id\n      type\n      __typename\n    }\n    __typename\n  }\n  updatedAt\n  contextData {\n    ... on Grade {\n      id\n      name\n      __typename\n    }\n    ... on Course {\n      id\n      title\n      learningCourse {\n        id\n        title\n        academicCourse {\n          id\n          label\n          __typename\n        }\n        __typename\n      }\n      __typename\n    }\n    ... on YearGroup {\n      id\n      name\n      __typename\n    }\n    ... on Student {\n      id\n      firstName\n      lastName\n      middleName\n      type\n      preferredName\n      pronouns\n      suffix\n      __typename\n    }\n    ... on BehaviourIncident {\n      id\n      uid\n      category {\n        id\n        rootCategory {\n          id\n          name\n          __typename\n        }\n        __typename\n      }\n      __typename\n    }\n    __typename\n  }\n  messageData\n  extensionType\n  extensionData\n  __typename\n}\n\nfragment courseItem on Course {\n  id\n  title\n  isArchived\n  __typename\n}\n\nfragment studentItem on Student {\n  id\n  notification(appType: WEB, filters: $filters, notificationCategoryFilter: $notificationCategoryFilter) {\n    ...notificationConnectionItem\n    edge(first: 30, after: $after) {\n      cursor\n      node {\n        ...notificationItem\n        __typename\n      }\n      __typename\n    }\n    pageInfo(first: 30, after: $after) {\n      ...pageInfoItem\n      __typename\n    }\n    __typename\n  }\n  __typename\n}\n\nfragment parentItem on FamilyMember {\n  id\n  notification(appType: WEB, filters: $filters, notificationCategoryFilter: $notificationCategoryFilter) {\n    ...notificationConnectionItem\n    edge(first: 30, after: $after) {\n      cursor\n      node {\n        ...notificationItem\n        __typename\n      }\n      __typename\n    }\n    pageInfo(first: 30, after: $after) {\n      ...pageInfoItem\n      __typename\n    }\n    __typename\n  }\n  __typename\n}\n",
+  "getCourseFlowMultiNode": "query getCourseFlowMultiNode($ids: [ID!], $assessmentAssignmentsFilters: AssessmentAssignmentsFilters, $studentIds: [ID!], $skipAssignedStudents: Boolean! = true, $stateFilters: LearningCourseFlowStateFilter, $filters: LearningCourseFlowFilter, $syncedBluePrintItemFilters: SyncedBluePrintItemFilter, $assessmentFieldUids: [String!], $includeCourseSyncStatus: Boolean = false) {\n  multiNode(ids: $ids, type: LEARNING_COURSE_FLOW) {\n    id\n    ... on LearningCourseFlow {\n      ...courseFlowResource\n      __typename\n    }\n    __typename\n  }\n}\n\nfragment courseFlowResource on LearningCourseFlow {\n  id\n  label\n  depth\n  resourceType: itemType\n  isRepeated\n  repeatedResources\n  parent {\n    id\n    __typename\n  }\n  item {\n    id\n    ... on Assessment {\n      ...assessmentItem\n      fields(uids: $assessmentFieldUids) {\n        id\n        uid\n        value\n        resolvedMinimalTree {\n          id\n          ... on ResolvedFieldPlannerElementSet {\n            id\n            nodes {\n              id\n              dataSetNodeWrapper {\n                plannerElementNodeSet {\n                  id\n                  __typename\n                }\n                __typename\n              }\n              __typename\n            }\n            __typename\n          }\n          ... on ResolvedFieldSubjectSet {\n            id\n            subjects {\n              id\n              name\n              __typename\n            }\n            __typename\n          }\n          __typename\n        }\n        __typename\n      }\n      __typename\n    }\n    ... on Attachment {\n      ...attachmentItem\n      __typename\n    }\n    ... on UnitPlan {\n      ...unitPlanItem\n      __typename\n    }\n    __typename\n  }\n  importState\n  sourceItem {\n    __typename\n    ... on Assessment {\n      ...assessmentItem\n      __typename\n    }\n    ... on UnitPlan {\n      ...unitPlanItem\n      __typename\n    }\n  }\n  state(filters: $stateFilters)\n  sharedDetails {\n    class {\n      id\n      title\n      __typename\n    }\n    students {\n      id\n      __typename\n    }\n    __typename\n  }\n  lockingInfo {\n    isLocked\n    __typename\n  }\n  hasPublishedAssessments\n  linkedResources {\n    id\n    __typename\n  }\n  isSyncedFromBluePrintCourse(filters: $syncedBluePrintItemFilters)\n  isSyncedWithAllTeacherCourseV2(filters: $syncedBluePrintItemFilters) {\n    isConflictExists\n    status\n    courseSyncStatus @include(if: $includeCourseSyncStatus) {\n      course {\n        id\n        title\n        __typename\n      }\n      status\n      __typename\n    }\n    __typename\n  }\n  childrenV2: children(filters: $filters) {\n    id\n    __typename\n  }\n  childrenHierarchyInfo(filters: $filters) {\n    maxDepth\n    totalCount\n    totalCountWithFolder\n    __typename\n  }\n  __typename\n}\n\nfragment assessmentItem on Assessment {\n  id\n  type\n  title {\n    id\n    value\n    __typename\n  }\n  academicTerm {\n    id\n    label\n    lockingStatus\n    __typename\n  }\n  assessmentType {\n    id\n    value\n    __typename\n  }\n  taskType {\n    id\n    type\n    label\n    color\n    displaySequence\n    metaData\n    __typename\n  }\n  image {\n    id\n    value\n    __typename\n  }\n  category {\n    id\n    label\n    __typename\n  }\n  globalCategories {\n    id\n    name\n    __typename\n  }\n  lockingInfo {\n    isLocked\n    __typename\n  }\n  isSyncedFromBluePrintCourse(filters: $syncedBluePrintItemFilters)\n  isSyncedWithAllTeacherCourseV2(filters: $syncedBluePrintItemFilters) {\n    isConflictExists\n    status\n    __typename\n  }\n  assignments(filters: $assessmentAssignmentsFilters) {\n    edges {\n      id\n      state {\n        state\n        __typename\n      }\n      course {\n        id\n        __typename\n      }\n      assignedStudents(studentIds: $studentIds) @skip(if: $skipAssignedStudents) {\n        id\n        status\n        submission {\n          id\n          statusV2\n          __typename\n        }\n        isEvaluationApplicable\n        isEvaluated\n        __typename\n      }\n      __typename\n    }\n    __typename\n  }\n  __typename\n}\n\nfragment attachmentItem on Attachment {\n  id\n  attachmentType: type\n  attachmentTitle: title\n  name\n  mimeType\n  url\n  signedUrl\n  thumbUrl\n  __typename\n}\n\nfragment unitPlanItem on UnitPlan {\n  id\n  templateId\n  title {\n    id\n    value\n    __typename\n  }\n  unitType {\n    id\n    value\n    __typename\n  }\n  startDate\n  endDate\n  owner {\n    id\n    __typename\n  }\n  isSharedWithStudents\n  isSharedWithFamilies\n  enabledSections {\n    userType\n    sections\n    __typename\n  }\n  lockingInfo {\n    isLocked\n    __typename\n  }\n  subjects {\n    id\n    value\n    lockingInfo {\n      isLocked\n      __typename\n    }\n    __typename\n  }\n  learningCourses {\n    id\n    title\n    __typename\n  }\n  unshareRestrictedLearningCourseIds\n  standardLockingInfo {\n    uid\n    value\n    lockingInfo {\n      isLocked\n      __typename\n    }\n    __typename\n  }\n  fields(uids: [\"pace\"]) {\n    id\n    uid\n    value\n    __typename\n  }\n  isSyncedFromBluePrintCourse(filters: $syncedBluePrintItemFilters)\n  isSyncedWithAllTeacherCourseV2(filters: $syncedBluePrintItemFilters) {\n    isConflictExists\n    status\n    __typename\n  }\n  defaultStaffAccess\n  state\n  hasResourcesImportInProgress\n  image {\n    id\n    value\n    resolvedMinimalTree {\n      ... on ResolvedFieldVideoAttachment {\n        id\n        type\n        attachment {\n          id\n          url\n          thumbUrl\n          __typename\n        }\n        __typename\n      }\n      __typename\n    }\n    __typename\n  }\n  taggedPractices {\n    evaluationCycle {\n      id\n      __typename\n    }\n    taggedPractice {\n      taggedBy {\n        id\n        __typename\n      }\n      practice {\n        id\n        __typename\n      }\n      evidenceStatus\n      __typename\n    }\n    __typename\n  }\n  __typename\n}\n",
+  "getEntireCourseFlowFeed": "query getEntireCourseFlowFeed($id: ID!, $filters: LearningCourseFlowFilter, $type: ENTITY_TYPE_ENUM!, $stateFilters: LearningCourseFlowStateFilter, $syncedBluePrintItemFilters: SyncedBluePrintItemFilter, $assessmentFieldUids: [String!], $skipAssessmentFields: Boolean! = true, $includeCourseSyncStatus: Boolean = false, $skipSyncStatus: Boolean! = true) {\n  node(id: $id, type: $type) {\n    id\n    ... on Course {\n      classFlowFeedWrapper {\n        learningCourseFlowFeed(first: 10000, filters: $filters) {\n          edges {\n            node {\n              ...courseFlowResource\n              __typename\n            }\n            __typename\n          }\n          resourceBasedCount {\n            totalCount\n            __typename\n          }\n          __typename\n        }\n        __typename\n      }\n      __typename\n    }\n    ... on LearningCourse {\n      id\n      learningCourseFlowFeedWrapper {\n        learningCourseFlowFeed(first: 10000, filters: $filters) {\n          edges {\n            node {\n              ...courseFlowResource\n              __typename\n            }\n            __typename\n          }\n          resourceBasedCount {\n            totalCount\n            __typename\n          }\n          __typename\n        }\n        __typename\n      }\n      __typename\n    }\n    __typename\n  }\n}\n\nfragment courseFlowResource on LearningCourseFlow {\n  id\n  label\n  depth\n  resourceType: itemType\n  state(filters: $stateFilters)\n  parent {\n    id\n    __typename\n  }\n  item {\n    id\n    ... on Assessment {\n      type\n      academicTerm {\n        id\n        lockingStatus\n        __typename\n      }\n      assessmentType {\n        id\n        value\n        __typename\n      }\n      taskType {\n        id\n        type\n        __typename\n      }\n      lockingInfo {\n        isLocked\n        __typename\n      }\n      fields(uids: $assessmentFieldUids) @skip(if: $skipAssessmentFields) {\n        id\n        uid\n        value\n        resolvedMinimalTree {\n          id\n          ... on ResolvedFieldPlannerElementSet {\n            id\n            nodes {\n              id\n              dataSetNodeWrapper {\n                plannerElementNodeSet {\n                  id\n                  __typename\n                }\n                __typename\n              }\n              __typename\n            }\n            __typename\n          }\n          ... on ResolvedFieldSubjectSet {\n            id\n            subjects {\n              id\n              name\n              __typename\n            }\n            __typename\n          }\n          __typename\n        }\n        __typename\n      }\n      __typename\n    }\n    ... on Attachment {\n      attachmentType: type\n      __typename\n    }\n    ... on UnitPlan {\n      lockingInfo {\n        isLocked\n        __typename\n      }\n      unitType {\n        id\n        value\n        __typename\n      }\n      subjects {\n        id\n        value\n        lockingInfo {\n          isLocked\n          __typename\n        }\n        __typename\n      }\n      standardLockingInfo {\n        uid\n        value\n        lockingInfo {\n          isLocked\n          __typename\n        }\n        __typename\n      }\n      fields(uids: [\"pace\"]) {\n        id\n        uid\n        value\n        __typename\n      }\n      unshareRestrictedLearningCourseIds\n      hasResourcesImportInProgress\n      __typename\n    }\n    __typename\n  }\n  importState\n  lockingInfo {\n    isLocked\n    __typename\n  }\n  hasPublishedAssessments\n  linkedResources {\n    id\n    __typename\n  }\n  isSyncedFromBluePrintCourse(filters: $syncedBluePrintItemFilters)\n  isSyncedWithAllTeacherCourseV2(filters: $syncedBluePrintItemFilters) @skip(if: $skipSyncStatus) {\n    isConflictExists\n    status\n    courseSyncStatus @include(if: $includeCourseSyncStatus) {\n      course {\n        id\n        __typename\n      }\n      status\n      __typename\n    }\n    __typename\n  }\n  childrenV2: children(filters: $filters) {\n    id\n    __typename\n  }\n  childrenHierarchyInfo(filters: $filters) {\n    maxDepth\n    totalCount\n    totalCountWithFolder\n    __typename\n  }\n  __typename\n}\n"
+}
+
+
+def is_excluded_course(grade, title):
+    t = (title or "").lower()
+    return any(re.search(pat, t) for pat in EXCLUDED_COURSES.get(grade, []))
+
+
+def course_to_subject_slug(title):
+    t = (title or "").lower()
+    if "math" in t or "ماث" in t or "رياض" in t:
+        return "mathematics"
+    if "science" in t or "ساينس" in t or "علوم" in t:
+        return "science"
+    if "religion" in t or "دين" in t:
+        return "religion"
+    if "social" in t or "دراسات" in t:
+        return "social-studies"
+    if "arabic" in t or "عرب" in t:
+        return "arabic"
+    if "english" in t:
+        return "english"
+    if "computer" in t or "ict" in t:
+        return "computer"
+    if "german" in t or "deutsch" in t:
+        return "german"
+    return "schedules"
+
+
+def scrub_text(val):
+    if not val:
+        return ""
+    text = html.unescape(str(val))
+    text = re.sub(r"<[^>]+>", " ", text)
+    text = re.sub(r"\s+", " ", text).strip()
+    for pat in PII_PATTERNS:
+        text = pat.sub("[redacted]", text)
+    return text
+
+
+def safe_pdf_filename(title, att_id):
+    clean = scrub_text(title or "document")
+    clean = re.sub(r"\.pdf$", "", clean, flags=re.I)
+    clean = re.sub(r'[\\/:*?"<>|\r\n\t]+', " ", clean)
+    clean = re.sub(r"\s+", " ", clean).strip(" ._-")
+    if not clean:
+        clean = "document"
+    clean = clean[:80].strip(" ._-")
+    suffix = str(att_id)[-6:] if att_id else "toddle"
+    return f"{clean}_{suffix}.pdf"
+
+
+class ToddleClient:
+    def __init__(self, jwt):
+        if not jwt:
+            raise RuntimeError("TODDLE_JWT environment variable is missing")
+        self.jwt = jwt.strip()
+
+    def gql(self, op_name, variables):
+        payload = json.dumps({
+            "operationName": op_name,
+            "variables": variables,
+            "query": QUERIES[op_name],
+        }).encode("utf-8")
+        req = urllib.request.Request(
+            ENDPOINT,
+            data=payload,
+            headers={
+                "authorization": f"Bearer {self.jwt}",
+                "content-type": "application/json",
+                "x-tod-lang": "en",
+                "x-tod-source": "WEB",
+            },
+            method="POST",
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=25) as resp:
+                body = json.loads(resp.read().decode("utf-8"))
+                if "errors" in body and not body.get("data"):
+                    raise RuntimeError(f"GraphQL error in {op_name}: {body['errors'][:1]}")
+                return body.get("data", {})
+        except urllib.error.HTTPError as e:
+            if e.code == 401:
+                print("TODDLE_AUTH_EXPIRED=401", file=sys.stderr)
+            raise
+
+
+def index_existing_pdfs(grade):
+    hashes = {}
+    grade_dir = ROOT / grade
+    if not grade_dir.exists():
+        return hashes
+    for p in grade_dir.rglob("*.pdf"):
+        if "sources" not in p.parts:
+            continue
+        h = hashlib.sha256(p.read_bytes()).hexdigest()
+        hashes[h] = p.relative_to(ROOT).as_posix()
+    return hashes
+
+
+def load_manifest(grade):
+    p = ROOT / grade / "toddle-pdfs.json"
+    if p.exists():
+        try:
+            return json.loads(p.read_text(encoding="utf-8"))
+        except Exception:
+            pass
+    return {}
+
+
+def save_manifest(grade, manifest):
+    p = ROOT / grade / "toddle-pdfs.json"
+    new_text = json.dumps(manifest, indent=2, ensure_ascii=False, sort_keys=True) + "\n"
+    if p.exists() and p.read_text(encoding="utf-8") == new_text:
+        return False
+    p.write_text(new_text, encoding="utf-8")
+    return True
+
+
+def archive_pdf(grade, subject_slug, att_id, url, title, manifest, existing_hashes):
+    if not att_id or not url:
+        return None, False
+    att_id = str(att_id)
+    if att_id in manifest:
+        rec = manifest[att_id]
+        sp = rec.get("sourcePath")
+        if sp and (ROOT / sp).exists():
+            return rec, False
+        if rec.get("status") in ("skipped_large", "not_pdf"):
+            return rec, False
+
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            cl = r.headers.get("Content-Length")
+            if cl and int(cl) > MAX_PDF_BYTES:
+                rec = {"status": "skipped_large", "sourcePath": None}
+                manifest[att_id] = rec
+                return rec, False
+            data = r.read(MAX_PDF_BYTES + 1)
+            if len(data) > MAX_PDF_BYTES:
+                rec = {"status": "skipped_large", "sourcePath": None}
+                manifest[att_id] = rec
+                return rec, False
+        if not data.startswith(b"%PDF"):
+            rec = {"status": "not_pdf", "sourcePath": None}
+            manifest[att_id] = rec
+            return rec, False
+
+        digest = hashlib.sha256(data).hexdigest()
+        if digest in existing_hashes:
+            rec = {"status": "existing", "sha256": digest, "sourcePath": existing_hashes[digest]}
+            manifest[att_id] = rec
+            return rec, False
+
+        dest_dir = ROOT / grade / subject_slug / "sources" / "toddle"
+        dest_dir.mkdir(parents=True, exist_ok=True)
+        fname = safe_pdf_filename(title, att_id)
+        dest_path = dest_dir / fname
+        dest_path.write_bytes(data)
+        rel = dest_path.relative_to(ROOT).as_posix()
+        existing_hashes[digest] = rel
+        rec = {"status": "archived", "sha256": digest, "sourcePath": rel}
+        manifest[att_id] = rec
+        return rec, True
+    except Exception as e:
+        return {"status": f"error:{type(e).__name__}", "sourcePath": None}, False
+
+
+def fetch_announcements(client, student_id, limit=25):
+    data = client.gql("getAnnouncementsFeed", {
+        "getFilteredAnnouncementsCount": False,
+        "isRecipientsVisible": False,
+        "organizationId": ORG_ID,
+        "first": limit,
+        "createdBy": "OTHERS",
+        "states": ["PUBLISHED"],
+        "orderBy": "PUBLISHED_AT",
+        "orderByDirection": "DESC",
+        "academicYearId": ACADEMIC_YEAR_ID,
+        "studentIds": [student_id],
+        "createdIn": "GLOBAL",
+        "curriculumProgramIds": [PROGRAM_ID],
+        "createdAfter": "2026-08-08T21:00:00.000Z",
+        "createdBefore": "2027-08-10T20:59:59.999Z",
+    })
+    edges = (data.get("node") or {}).get("circularFeedV3", {}).get("edges") or []
+    out = []
+    for e in edges:
+        n = e.get("node") or {}
+        atts = []
+        for a in n.get("attachments") or []:
+            att_id = a.get("id")
+            att_name = scrub_text(a.get("name"))
+            mime = a.get("mimeType") or ""
+            surl = a.get("signedUrl") or a.get("url") or ""
+            att_entry = {"id": att_id, "name": att_name, "mimeType": mime}
+            if att_id and surl and ("pdf" in mime.lower() or att_name.lower().endswith(".pdf") or ".pdf" in surl.lower()):
+                att_entry["_signedUrl"] = surl
+            atts.append(att_entry)
+        out.append({
+            "id": n.get("id"),
+            "title": scrub_text(n.get("title")),
+            "description": scrub_text(n.get("description"))[:1500],
+            "publishedAt": n.get("publishedAt"),
+            "updatedAt": n.get("updatedAt"),
+            "isRead": n.get("isRead"),
+            "attachments": atts,
+        })
+    return out
+
+
+def fetch_notifications(client):
+    results = {}
+    for tab, cats in [
+        ("announcements", ["ANNOUNCEMENTS"]),
+        ("primary", ["PRIMARY", "PORTFOLIO", "CLASS_STREAM"]),
+    ]:
+        data = client.gql("getNotificationsV2", {
+            "id": FAMILY_MEMBER_ID,
+            "type": "FAMILY_MEMBER",
+            "filters": {"showOnlyUnread": False},
+            "notificationCategoryFilter": cats,
+        })
+        notif = (data.get("node") or {}).get("notification") or {}
+        edges = notif.get("edge") or []
+        items = []
+        for e in edges:
+            n = e.get("node") or {}
+            msg = n.get("messageData")
+            clean_msg = ""
+            if isinstance(msg, dict):
+                toks = {t.get("key"): t.get("value", "") for t in (msg.get("tokens") or []) if isinstance(t, dict)}
+                parts = [toks.get("name"), toks.get("title"), toks.get("courseName")]
+                clean_msg = " — ".join(p.strip().strip('"') for p in parts if p and str(p).strip())
+                if not clean_msg:
+                    clean_msg = msg.get("localeKey") or json.dumps(msg, ensure_ascii=False)
+            else:
+                clean_msg = str(msg or "")
+            items.append({
+                "id": n.get("id"),
+                "category": n.get("category"),
+                "createdAt": n.get("createdAt"),
+                "isRead": n.get("isRead"),
+                "message": scrub_text(clean_msg)[:300],
+            })
+        results[tab] = items
+    return results
+
+
+def fetch_courses(client, student_id):
+    data = client.gql("getUserCourses", {
+        "isCurriculumProgramFree": False,
+        "id": student_id,
+        "type": "STUDENT",
+        "filters": {
+            "curriculumProgramIds": [PROGRAM_ID],
+            "archivalState": "ALL",
+            "includeRemovedCoursesForStudent": False,
+        },
+        "courseGradeFilters": {"academicYearId": ACADEMIC_YEAR_ID},
+    })
+    courses = (data.get("node") or {}).get("courses") or []
+    return [{"id": c.get("id"), "title": scrub_text(c.get("title"))} for c in courses]
+
+
+def fetch_course_plan(client, course_id, student_id):
+    data = client.gql("getEntireCourseFlowFeed", {
+        "skipAssessmentFields": True,
+        "includeCourseSyncStatus": False,
+        "skipSyncStatus": True,
+        "id": course_id,
+        "type": "COURSE",
+        "filters": {
+            "searchText": "",
+            "unitTypes": [],
+            "sharedWith": [],
+            "itemTypes": ["FOLDER", "ASSESSMENT", "UNIT_PLAN", "FILE"],
+            "classIds": [course_id],
+            "subjects": [],
+            "assessmentFilters": {"assessmentType": [], "groupTypes": [], "studentAssignmentStatus": []},
+            "attachmentTypes": [],
+            "createdBy": [],
+            "shouldShowSharedItemsOnly": False,
+            "studentIds": [student_id],
+        },
+        "syncedBluePrintItemFilters": {"learningCourseId": course_id},
+        "stateFilters": {"classIds": []},
+        "assessmentFieldUids": ["subjects", "learningStandardUBD", "pace"],
+    })
+    wrapper = (data.get("node") or {}).get("classFlowFeedWrapper") or {}
+    edges = (wrapper.get("learningCourseFlowFeed") or {}).get("edges") or []
+    node_ids = [e["node"]["id"] for e in edges if (e.get("node") or {}).get("id")]
+
+    hydrated = []
+    for i in range(0, len(node_ids), 40):
+        chunk = node_ids[i : i + 40]
+        mdata = client.gql("getCourseFlowMultiNode", {
+            "skipAssignedStudents": True,
+            "includeCourseSyncStatus": False,
+            "ids": chunk,
+            "syncedBluePrintItemFilters": {"learningCourseId": course_id},
+        })
+        for n in mdata.get("multiNode") or []:
+            if not n:
+                continue
+            item = n.get("item") or {}
+            title = n.get("label") or ""
+            if isinstance(item.get("title"), dict):
+                title = item["title"].get("text") or title
+            elif isinstance(item.get("title"), str):
+                title = item["title"] or title
+            elif item.get("attachmentTitle"):
+                title = item["attachmentTitle"]
+            elif item.get("name"):
+                title = item["name"]
+
+            entry = {
+                "id": n.get("id"),
+                "type": n.get("resourceType"),
+                "depth": n.get("depth"),
+                "parentId": (n.get("parent") or {}).get("id"),
+                "title": scrub_text(title),
+            }
+            if item.get("mimeType"):
+                entry["mimeType"] = item.get("mimeType")
+            if item.get("name"):
+                entry["fileName"] = scrub_text(item.get("name"))
+            mime = item.get("mimeType") or ""
+            surl = item.get("signedUrl") or item.get("url") or ""
+            att_id = item.get("id")
+            if att_id and surl and ("pdf" in mime.lower() or (item.get("name") or "").lower().endswith(".pdf")):
+                entry["attachmentId"] = att_id
+                entry["_signedUrl"] = surl
+            hydrated.append(entry)
+    return hydrated
+
+
+def write_if_changed(path, content):
+    p = Path(path)
+    p.parent.mkdir(parents=True, exist_ok=True)
+    if p.exists() and p.read_text(encoding="utf-8") == content:
+        return False
+    p.write_text(content, encoding="utf-8")
+    return True
+
+
+def build_summary_md(grade_data, notifications):
+    lines = [
+        "# Latest School Updates (Sanitized)",
+        "",
+        "Auto-synced from Toddle (Announcements, Primary Notices, and Course Plans).",
+        "",
+    ]
+    for grade in ["grade-6", "grade-5"]:
+        g = grade_data[grade]
+        lines.append(f"## {grade.upper()}")
+        lines.append("### Recent School Announcements")
+        for a in g["announcements"][:8]:
+            pub = (a.get("publishedAt") or "")[:10]
+            att_links = [
+                f"[PDF]({att['sourcePath']})"
+                for att in (a.get("attachments") or [])
+                if att.get("sourcePath")
+            ]
+            suffix = f" ({', '.join(att_links)})" if att_links else ""
+            lines.append(f"- **{pub}** — {a['title']}{suffix}")
+        lines.append("")
+        lines.append("### Course Plan Item Counts")
+        for c in g["courses"]:
+            lines.append(f"- **{c['title']}**: {len(c.get('items', []))} items")
+        lines.append("")
+
+    lines.append("## Notification Center (Latest 10)")
+    for n in (notifications.get("announcements", [])[:5] + notifications.get("primary", [])[:5]):
+        ts = (n.get("createdAt") or "")[:16].replace("T", " ")
+        lines.append(f"- `{n.get('category')}` ({ts}): {n.get('message', '')[:140]}")
+    lines.append("")
+    return "\n".join(lines)
+
+
+def main():
+    client = ToddleClient(os.environ.get("TODDLE_JWT", ""))
+    notifications = fetch_notifications(client)
+    grade_data = {}
+    new_pdfs = []
+
+    for grade, sid in STUDENTS.items():
+        announcements = fetch_announcements(client, sid)
+        courses = [c for c in fetch_courses(client, sid) if not is_excluded_course(grade, c.get("title"))]
+        for c in courses:
+            c["items"] = fetch_course_plan(client, c["id"], sid)
+
+        manifest = load_manifest(grade)
+        existing_hashes = index_existing_pdfs(grade)
+
+        # Archive PDFs from announcements
+        for a in announcements:
+            for att in a.get("attachments") or []:
+                surl = att.pop("_signedUrl", None)
+                if surl and att.get("id"):
+                    rec, added = archive_pdf(
+                        grade, "schedules", att["id"], surl,
+                        att.get("name") or a.get("title"), manifest, existing_hashes
+                    )
+                    if rec:
+                        att["pdfStatus"] = rec["status"]
+                        if rec.get("sourcePath"):
+                            att["sourcePath"] = rec["sourcePath"]
+                        if added:
+                            new_pdfs.append(rec["sourcePath"])
+
+        # Archive recent PDFs from each course plan
+        for c in courses:
+            subj = course_to_subject_slug(c.get("title"))
+            pdf_items = [it for it in c.get("items", []) if it.get("_signedUrl")]
+            for it in pdf_items[-MAX_RECENT_COURSE_PDFS:]:
+                surl = it.pop("_signedUrl", None)
+                rec, added = archive_pdf(
+                    grade, subj, it.get("attachmentId"), surl,
+                    it.get("title") or it.get("fileName"), manifest, existing_hashes
+                )
+                if rec:
+                    it["pdfStatus"] = rec["status"]
+                    if rec.get("sourcePath"):
+                        it["sourcePath"] = rec["sourcePath"]
+                    if added:
+                        new_pdfs.append(rec["sourcePath"])
+            for it in c.get("items", []):
+                it.pop("_signedUrl", None)
+
+        save_manifest(grade, manifest)
+
+        payload = {
+            "grade": grade,
+            "academicYear": "2026-2027",
+            "announcements": announcements,
+            "courses": courses,
+        }
+        grade_data[grade] = payload
+        write_if_changed(
+            ROOT / grade / "updates.json",
+            json.dumps(payload, indent=2, ensure_ascii=False) + "\n",
+        )
+
+    write_if_changed(ROOT / "latest-summary.md", build_summary_md(grade_data, notifications))
+
+    print(json.dumps({
+        "new_pdfs_count": len(new_pdfs),
+        "new_pdfs": new_pdfs,
+    }, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    main()
