@@ -1,0 +1,1825 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Primary 5 Mathematics · November Monthly Exam Study Lab</title>
+<style>
+:root{
+  --bg:#F3F7F7; --card:#FFFFFF; --ink:#13283A; --muted:#516577; --line:#D3DFE2; --soft:#E6EEF0;
+  --sea:#0B7A75; --sea-dark:#085D59; --sea-ink:#FFFFFF; --coral:#D2492A; --both:#7B4BB7;
+  --good:#1F8A3E; --good-bg:#E2F3E6; --bad:#B42626; --bad-bg:#FBE6E6; --hl:#FFE36E; --hl-ink:#13283A;
+  --f-display:"Trebuchet MS","Avenir Next","Segoe UI",system-ui,sans-serif;
+  --f-body:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --f-mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --r:16px;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0D171E; --card:#15222B; --ink:#E4EEF2; --muted:#9AB0BC; --line:#284050; --soft:#1C2E39;
+    --sea:#3FC7BE; --sea-dark:#2AA69E; --sea-ink:#0D171E; --coral:#FF8A6B; --both:#C29BF2;
+    --good:#6BD884; --good-bg:#15301E; --bad:#FF8C8C; --bad-bg:#3A1A1D; --hl:#6A5600; --hl-ink:#FFF4C2;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0D171E; --card:#15222B; --ink:#E4EEF2; --muted:#9AB0BC; --line:#284050; --soft:#1C2E39;
+  --sea:#3FC7BE; --sea-dark:#2AA69E; --sea-ink:#0D171E; --coral:#FF8A6B; --both:#C29BF2;
+  --good:#6BD884; --good-bg:#15301E; --bad:#FF8C8C; --bad-bg:#3A1A1D; --hl:#6A5600; --hl-ink:#FFF4C2;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.58}
+body{padding-bottom:64px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 16px}
+h1,h2,h3,h4{font-family:var(--f-display);margin:0;line-height:1.2;font-weight:700}
+h1{font-size:clamp(1.65rem,4.5vw,2.5rem)}
+h2{font-size:clamp(1.3rem,3.4vw,1.8rem)}
+h3{font-size:1.12rem}
+p{margin:0}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--sea);outline-offset:2px}
+.mono,.n{font-family:var(--f-mono);font-variant-numeric:tabular-nums;font-weight:700}
+.muted{color:var(--muted)}
+.kicker{font-size:.76rem;letter-spacing:.11em;text-transform:uppercase;font-weight:700;color:var(--sea)}
+
+/* Top Header */
+header.top{background:var(--card);border-bottom:1px solid var(--line);padding:18px 0 14px}
+.top-row{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
+.top-actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.pill-meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.pill{background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:3px 10px;font-size:.82rem;font-weight:600}
+.pill.sea{background:var(--sea);color:var(--sea-ink);border-color:var(--sea)}
+
+/* Sticky Tab Bar */
+nav.tabs{position:sticky;top:0;z-index:30;background:var(--card);border-bottom:2px solid var(--line);box-shadow:0 2px 10px rgba(0,0,0,.04)}
+nav.tabs .wrap{display:flex;gap:6px;overflow-x:auto;padding-top:10px;padding-bottom:10px;scrollbar-width:thin}
+.tab-btn{flex:0 0 auto;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:8px 14px;font-weight:700;font-size:.88rem;display:inline-flex;align-items:center;gap:6px;white-space:nowrap;transition:border-color .15s,background .15s}
+.tab-btn:hover{border-color:var(--sea)}
+.tab-btn[aria-selected="true"]{background:var(--sea);color:var(--sea-ink);border-color:var(--sea)}
+.tab-btn .badge{font-family:var(--f-mono);font-size:.75rem;padding:1px 6px;border-radius:999px;background:rgba(0,0,0,.12)}
+.tab-btn[aria-selected="true"] .badge{background:rgba(255,255,255,.22)}
+
+/* Panels & Cards */
+.panel{display:none;padding-top:22px}
+.panel.active{display:block}
+.stack{display:grid;gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px;display:grid;gap:10px;min-width:0}
+.card.accent{border:2px solid var(--sea)}
+.grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.grid-4{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+
+/* Buttons */
+.btn{border:0;border-radius:10px;padding:9px 14px;font-weight:700;font-size:.92rem;background:var(--sea);color:var(--sea-ink);display:inline-flex;align-items:center;gap:6px;justify-content:center}
+.btn:hover:not(:disabled){opacity:.92}
+.btn.coral{background:var(--coral);color:#fff}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.btn.ghost:hover:not(:disabled){border-color:var(--sea)}
+.btn.small{padding:6px 11px;font-size:.84rem}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.between{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+
+/* Inputs */
+input.inp,select.inp,textarea.inp{background:var(--bg);border:1.5px solid var(--line);border-radius:10px;padding:8px 10px;min-width:0}
+input.inp.num{width:7.5em;font-family:var(--f-mono);font-weight:700}
+
+/* Feedback & Hints */
+.fb{border-radius:10px;padding:10px 12px;font-weight:600;font-size:.94rem}
+.fb:empty{display:none}
+.fb.ok{background:var(--good-bg);color:var(--good);border:1px solid var(--good)}
+.fb.no{background:var(--bad-bg);color:var(--bad);border:1px solid var(--bad)}
+.fb.info{background:var(--soft);color:var(--ink);font-weight:500;border:1px solid var(--line)}
+
+/* Scope Table */
+.scroll-x{overflow-x:auto;min-width:0}
+table.scope{width:100%;border-collapse:collapse;font-size:.9rem}
+table.scope th,table.scope td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+table.scope th{background:var(--soft);font-weight:700}
+
+/* Flip Cards */
+.flip-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.flip-card{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:14px;min-height:142px;display:grid;align-content:space-between;gap:8px;text-align:left;transition:border-color .15s,background .15s}
+.flip-card:hover{border-color:var(--sea)}
+.flip-card.flipped{border-color:var(--sea);background:var(--soft)}
+.flip-tag{font-size:.74rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--sea)}
+.flip-ans{font-family:var(--f-mono);font-size:1.08rem;font-weight:700;color:var(--good)}
+
+/* Step-by-step boxes */
+.steps-list{display:grid;gap:8px}
+.step-item{background:var(--soft);border-left:4px solid var(--sea);border-radius:8px;padding:9px 12px;font-size:.94rem}
+.step-item.coral{border-left-color:var(--coral)}
+.step-item.good{border-left-color:var(--good);background:var(--good-bg)}
+
+/* Area Model Tables */
+table.area{border-collapse:collapse;font-family:var(--f-mono);font-variant-numeric:tabular-nums;margin:4px 0}
+table.area th{padding:6px 10px;color:var(--sea);font-weight:700;text-align:center}
+table.area th.side{color:var(--coral);text-align:right}
+table.area td{border:2px solid var(--ink);padding:8px 10px;text-align:center;font-weight:700;min-width:78px;background:var(--card)}
+table.area td.hi{background:var(--hl);color:var(--hl-ink)}
+table.area td.ok{background:var(--good-bg);color:var(--good)}
+table.area td.no{background:var(--bad-bg);color:var(--bad)}
+table.area input.cell{width:5.4em;text-align:center;font-family:var(--f-mono);font-weight:700;padding:5px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg)}
+
+/* Division Area & Algorithm */
+.div-boxes{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch}
+.div-box{border:2px solid var(--sea);border-radius:10px;padding:8px 12px;min-width:110px;background:var(--bg);font-family:var(--f-mono);display:grid;gap:3px;text-align:right}
+.div-box .pq{color:var(--sea);font-size:1rem;border-bottom:2px solid var(--sea);padding-bottom:3px;text-align:center}
+.div-box .sub{color:var(--coral)}
+.div-box .rem{border-top:1.5px solid var(--ink);padding-top:3px}
+.algo-box{font-family:var(--f-mono);background:var(--soft);border-radius:12px;padding:12px 14px;display:grid;gap:4px;font-size:.96rem}
+
+/* Powers of 10 Place Value Table */
+.pv-table{width:100%;border-collapse:collapse;font-family:var(--f-mono);text-align:center}
+.pv-table th{font-family:var(--f-body);font-size:.74rem;padding:6px 4px;background:var(--soft);border:1px solid var(--line)}
+.pv-table td{padding:10px 4px;font-size:1.15rem;font-weight:700;border:1px solid var(--line);background:var(--card)}
+.pv-table td.dot{width:22px;background:var(--soft);color:var(--coral);font-size:1.4rem}
+.pv-table td.active-digit{background:var(--hl);color:var(--hl-ink)}
+
+/* 10x10 Decimal Grid */
+.dec-grid{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:2px;max-width:300px;width:100%;background:var(--line);padding:3px;border-radius:10px}
+.dec-cell{aspect-ratio:1;background:var(--card);border-radius:2px}
+.dec-cell.c-a{background:rgba(11,122,117,.32)}
+.dec-cell.c-b{background:rgba(210,73,42,.32)}
+.dec-cell.c-ab{background:var(--both)}
+
+/* MCQ & Exam Cards */
+.filter-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:8px}
+.f-card{border:1.5px solid var(--line);background:var(--card);border-radius:12px;padding:8px 10px;text-align:left;display:grid;gap:3px}
+.f-card:hover{border-color:var(--sea)}
+.f-card.active{border-color:var(--sea);background:var(--soft);box-shadow:inset 3px 0 0 var(--sea)}
+.f-card .f-code{font-size:.74rem;font-weight:700;color:var(--sea);text-transform:uppercase}
+.f-card .f-name{font-size:.82rem;font-weight:600;line-height:1.25}
+.f-card .f-sc{font-family:var(--f-mono);font-size:.78rem;color:var(--muted)}
+
+.q-card{background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:15px 16px;display:grid;gap:10px}
+.q-card.ok{border-color:var(--good);box-shadow:inset 4px 0 0 var(--good)}
+.q-card.no{border-color:var(--bad);box-shadow:inset 4px 0 0 var(--bad)}
+.q-meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:space-between;font-size:.8rem;color:var(--muted)}
+.q-tag{background:var(--soft);border-radius:999px;padding:2px 9px;font-weight:700;color:var(--sea)}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:8px}
+.opt{border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:10px;padding:10px 12px;text-align:left;font-weight:600;display:flex;gap:8px;align-items:flex-start}
+.opt:hover:not(:disabled){border-color:var(--sea)}
+.opt.right{border-color:var(--good);background:var(--good-bg);color:var(--good)}
+.opt.wrong{border-color:var(--bad);background:var(--bad-bg);color:var(--bad)}
+.opt:disabled{cursor:default}
+.opt-k{font-family:var(--f-mono);font-weight:700;opacity:.75}
+
+.score-big{font-family:var(--f-display);font-size:1.85rem;font-weight:700;color:var(--sea)}
+textarea.json-box{width:100%;min-height:130px;font-family:var(--f-mono);font-size:.82rem;background:var(--bg);border:1.5px solid var(--line);border-radius:10px;padding:10px;resize:vertical}
+
+.recall-card{background:var(--soft);border:1.5px solid var(--line);border-radius:12px;padding:13px 15px;display:grid;gap:8px}
+.speaking{outline:2px solid var(--coral)}
+
+@media (max-width:600px){
+  .wrap{padding:0 12px}
+  .card{padding:14px}
+  .opts{grid-template-columns:1fr}
+  .pv-table th{font-size:.64rem;padding:4px 2px}
+  .pv-table td{font-size:.98rem;padding:7px 2px}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="top-row">
+      <div>
+        <div class="kicker">Primary 5 · Mathematics · 2026–2027 Term 1</div>
+        <h1>November Monthly Exam Study Lab</h1>
+      </div>
+      <div class="top-actions">
+        <button class="btn small ghost" id="readAllBtn" type="button" aria-label="Read overview aloud">🔊 Read Aloud</button>
+        <button class="btn small ghost" id="stopReadBtn" type="button" style="display:none">⏹ Stop</button>
+        <button class="btn small ghost" id="themeBtn" type="button" aria-label="Toggle light and dark theme">🌙 Dark</button>
+      </div>
+    </div>
+    <div class="pill-meta">
+      <span class="pill sea">Exam: Mon 30 Nov 2026</span>
+      <span class="pill">Unit 2: L8</span>
+      <span class="pill">Unit 3: All (L1–L5)</span>
+      <span class="pill">Unit 4: All (L1–L5)</span>
+      <span class="pill">Unit 5: L1–L3</span>
+      <span class="pill">100% Offline</span>
+    </div>
+  </div>
+</header>
+
+<nav class="tabs" aria-label="Study Lab Sections">
+  <div class="wrap" role="tablist">
+    <button class="tab-btn" role="tab" aria-selected="true" data-tab="t-overview">1. Overview &amp; Examples</button>
+    <button class="tab-btn" role="tab" aria-selected="false" data-tab="t-u2u3">2. Unit 2 L8 &amp; Unit 3 Lab</button>
+    <button class="tab-btn" role="tab" aria-selected="false" data-tab="t-u4">3. Unit 4 Division Lab</button>
+    <button class="tab-btn" role="tab" aria-selected="false" data-tab="t-u5">4. Unit 5 Decimals Lab</button>
+    <button class="tab-btn" role="tab" aria-selected="false" data-tab="t-mcq">5. Full MCQ Bank <span class="badge" id="navMcqBadge">0/38</span></button>
+    <button class="tab-btn" role="tab" aria-selected="false" data-tab="t-exam">6. Mock Exam <span class="badge" id="navExamBadge">0/20</span></button>
+  </div>
+</nav>
+
+<main class="wrap">
+  <!-- ==================== TAB 1: OVERVIEW, WARM-UP & WORKED EXAMPLES ==================== -->
+  <section id="t-overview" class="panel active stack">
+    <div class="card accent" id="overviewSpeakBlock">
+      <div class="between">
+        <div>
+          <div class="kicker">Exam Scope Map · 14 Lessons</div>
+          <h2>What Is on Monday’s Exam (30 November 2026)</h2>
+        </div>
+        <button class="btn small" type="button" onclick="speakElement('overviewSpeakBlock')">🔊 Read Scope</button>
+      </div>
+      <p class="muted">Every worked example, interactive lab, MCQ, and mock exam item below is drawn from the November Revision Sheet, Ministry Student Book, and Ministry Assessment Book.</p>
+      <div class="scroll-x">
+        <table class="scope">
+          <thead>
+            <tr><th>Unit</th><th>Lessons in Scope</th><th>Core Skills Tested</th><th>Book Pages</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><b>Unit 2</b></td>
+              <td><b>L8:</b> Factors or Multiples?</td>
+              <td>Deciding GCF (splitting into equal groups) vs. LCM (repeating cycles meeting together).</td>
+              <td class="mono">SB p. 62 · Assmt p. 29–30</td>
+            </tr>
+            <tr>
+              <td><b>Unit 3</b></td>
+              <td><b>L1–L5 (All):</b> Area Model, Distributive Property, 2-Digit Algorithm, Multi-Digit Multiplication, Real-World Problems</td>
+              <td>Decomposing factors, partial products, estimating products, standard algorithm, word problems.</td>
+              <td class="mono">SB p. 65–80 · Assmt p. 32–33</td>
+            </tr>
+            <tr>
+              <td><b>Unit 4</b></td>
+              <td><b>L1–L5 (All):</b> Division Area Model, Estimating Quotients, Division Algorithm, Relation to Multiplication, Multistep Problems</td>
+              <td>Partial quotients, compatible estimates, long division, <span class="mono">Dividend = Quotient × Divisor + R</span>, 2-step stories.</td>
+              <td class="mono">SB p. 81–91 · Assmt p. 35–41</td>
+            </tr>
+            <tr>
+              <td><b>Unit 5</b></td>
+              <td><b>L1–L3:</b> Powers of Ten, Decimals × Whole Numbers, Tenths × Tenths</td>
+              <td>Shifting decimal point (<span class="mono">×10/100/1000</span> right; <span class="mono">×0.1/0.01/0.001</span> left), decimal × whole, 10×10 grid.</td>
+              <td class="mono">SB p. 92–98 · Assmt p. 42–45</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Cumulative Warm-Up Flip Cards -->
+    <div class="card">
+      <div class="between">
+        <div>
+          <div class="kicker">Cumulative Warm-Up · Tap to Flip</div>
+          <h2>5 Quick Flip-to-Check Cards</h2>
+        </div>
+        <button class="btn small ghost" type="button" id="resetFlipsBtn">Reset Cards</button>
+      </div>
+      <div class="flip-grid" id="flipGrid"></div>
+    </div>
+
+    <!-- Modelled + Guided Worked Examples -->
+    <div class="card">
+      <div class="kicker">Modelled &amp; Guided Worked Examples</div>
+      <h2>One Clean Model per Unit (with Source Citations)</h2>
+      <div class="grid-2">
+        <article class="card" style="background:var(--bg)">
+          <div class="between"><span class="q-tag">Unit 2 · L8</span><span class="muted" style="font-size:.78rem">Nov. Revision Sheet p. 6 · Q6</span></div>
+          <h3>Factors or Multiples? (Splitting Equally)</h3>
+          <p><b>Problem:</b> Distribute <b>14 notebooks</b> and <b>42 pens</b> equally among the greatest number of friends with none left over.</p>
+          <div class="steps-list">
+            <div class="step-item"><b>1. Spot the clue:</b> "Distribute equally" &amp; "greatest number" → use <b>Factors (GCF)</b>.</div>
+            <div class="step-item"><b>2. Prime factors:</b> <span class="mono">14 = 2 × 7</span> and <span class="mono">42 = 2 × 3 × 7</span>.</div>
+            <div class="step-item good"><b>3. Multiply common primes:</b> <span class="mono">GCF = 2 × 7 = 14 friends</span> (each gets 1 notebook &amp; 3 pens).</div>
+          </div>
+        </article>
+
+        <article class="card" style="background:var(--bg)">
+          <div class="between"><span class="q-tag">Unit 3 · L1–L2</span><span class="muted" style="font-size:.78rem">Nov. Revision Sheet p. 1 · Q1 &amp; p. 5</span></div>
+          <h3>Area Model &amp; Distributive Property</h3>
+          <p><b>Problem:</b> Find <span class="mono">45 × 37</span> using expanded form.</p>
+          <div class="steps-list">
+            <div class="step-item"><b>1. Decompose:</b> <span class="mono">45 = 40 + 5</span> and <span class="mono">37 = 30 + 7</span>.</div>
+            <div class="step-item"><b>2. Four partial products:</b> <span class="mono">(40×30) + (40×7) + (5×30) + (5×7) = 1,200 + 280 + 150 + 35</span>.</div>
+            <div class="step-item good"><b>3. Add them up:</b> <span class="mono">1,200 + 280 = 1,480</span>; <span class="mono">1,480 + 185 = 1,665</span>.</div>
+          </div>
+        </article>
+
+        <article class="card" style="background:var(--bg)">
+          <div class="between"><span class="q-tag">Unit 4 · L1 &amp; L4</span><span class="muted" style="font-size:.78rem">Nov. Revision Sheet p. 3 · Q23 &amp; Q26</span></div>
+          <h3>Division Area Model + Multiplication Check</h3>
+          <p><b>Problem:</b> Find <span class="mono">2,500 ÷ 12</span> and check your answer.</p>
+          <div class="steps-list">
+            <div class="step-item"><b>1. Big chunk:</b> <span class="mono">12 × 200 = 2,400</span> → remaining <span class="mono">2,500 − 2,400 = 100</span>.</div>
+            <div class="step-item"><b>2. Next chunk:</b> <span class="mono">12 × 8 = 96</span> → remaining <span class="mono">100 − 96 = 4</span> (<span class="mono">4 &lt; 12</span>, stop!).</div>
+            <div class="step-item good"><b>3. Result &amp; Check:</b> Quotient <span class="mono">200 + 8 = 208</span>, Remainder <span class="mono">4</span>. Check: <span class="mono">208 × 12 + 4 = 2,496 + 4 = 2,500</span> ✓</div>
+          </div>
+        </article>
+
+        <article class="card" style="background:var(--bg)">
+          <div class="between"><span class="q-tag">Unit 5 · L1–L3</span><span class="muted" style="font-size:.78rem">Nov. Revision Sheet p. 4 &amp; p. 7</span></div>
+          <h3>Powers of 10 &amp; Tenths × Tenths</h3>
+          <p><b>Problems:</b> (a) <span class="mono">5.81 × 0.01</span> &nbsp; (b) <span class="mono">0.9 × 0.3</span></p>
+          <div class="steps-list">
+            <div class="step-item"><b>(a) × 0.01:</b> Multiplying by hundredths makes the number smaller → shift decimal point <b>2 places left</b>: <span class="mono">0.0581</span>.</div>
+            <div class="step-item"><b>(b) 0.9 × 0.3:</b> Multiply whole numbers <span class="mono">9 × 3 = 27</span>. Count decimal places: <span class="mono">1 + 1 = 2</span>.</div>
+            <div class="step-item good"><b>Grid meaning:</b> 27 out of 100 squares shaded = <span class="mono">0.27</span> (not <span class="mono">2.7</span>!).</div>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <!-- Unscored Spoken Recall Prompts -->
+    <div class="card">
+      <div class="between">
+        <div>
+          <div class="kicker">Unscored Spoken Recall · Say It Out Loud</div>
+          <h2>Explain It Before You Peek</h2>
+        </div>
+        <span class="muted" style="font-size:.85rem">Not graded — builds exam confidence</span>
+      </div>
+      <div class="grid-3" id="recallGrid"></div>
+    </div>
+  </section>
+
+  <!-- ==================== TAB 2: UNIT 2 (L8) & UNIT 3 LAB ==================== -->
+  <section id="t-u2u3" class="panel stack">
+    <div class="card accent">
+      <div class="kicker">Unit 2 · Lesson 8 · Interactive Step-by-Step</div>
+      <h2>Factors (GCF) or Multiples (LCM)? Classifier &amp; Stepper</h2>
+      <p class="muted">Read the story, decide whether it uses <b>Factors (GCF)</b> or <b>Multiples (LCM)</b>, then reveal one step at a time—the final answer stays hidden until you check it!</p>
+      <div class="row" id="u2PresetRow"></div>
+      <div id="u2WorkArea" class="stack"></div>
+    </div>
+
+    <div class="card accent">
+      <div class="kicker">Unit 3 · Lessons 1–4 · Area Model &amp; Distributive Builder</div>
+      <h2>Step-by-Step Multiplication Area Model</h2>
+      <p class="muted">Pick a verified exam problem or enter your own numbers. Fill the partial-product boxes yourself, or press <b>Reveal Next Step</b> one step at a time without spoiling the final product early.</p>
+      <div class="row" id="u3PresetRow"></div>
+      <div class="row">
+        <label>Factor A: <input type="number" id="u3A" class="inp num" min="11" max="999" value="45"></label>
+        <label>× Factor B: <input type="number" id="u3B" class="inp num" min="11" max="99" value="37"></label>
+        <button class="btn small" type="button" id="u3BuildBtn">Build Model</button>
+      </div>
+      <div id="u3WorkArea" class="stack"></div>
+    </div>
+  </section>
+
+  <!-- ==================== TAB 3: UNIT 4 (ALL) DIVISION LAB ==================== -->
+  <section id="t-u4" class="panel stack">
+    <div class="card accent">
+      <div class="between">
+        <div>
+          <div class="kicker">Unit 4 · Lessons 1–5 · Interactive Division Builder</div>
+          <h2>Division Area Model, Algorithm &amp; Multiply-to-Check</h2>
+        </div>
+        <div class="row">
+          <button class="btn small" type="button" id="u4ModeArea">Area Model</button>
+          <button class="btn small ghost" type="button" id="u4ModeAlgo">Standard Algorithm</button>
+        </div>
+      </div>
+      <p class="muted">Choose a book-verified problem (or type your own). First check the compatible estimate (L2), then reveal one division step at a time without spoiling the final quotient, and verify with <span class="mono">Quotient × Divisor + Remainder = Dividend</span> (L4).</p>
+      <div class="row" id="u4PresetRow"></div>
+      <div class="row">
+        <label>Dividend: <input type="number" id="u4Divd" class="inp num" min="100" max="99999" value="2500"></label>
+        <label>÷ Divisor: <input type="number" id="u4Divr" class="inp num" min="2" max="99" value="12"></label>
+        <button class="btn small" type="button" id="u4BuildBtn">Load Division</button>
+      </div>
+      <div id="u4WorkArea" class="stack"></div>
+    </div>
+  </section>
+
+  <!-- ==================== TAB 4: UNIT 5 (L1–L3) DECIMALS LAB ==================== -->
+  <section id="t-u5" class="panel stack">
+    <div class="card accent">
+      <div class="kicker">Unit 5 · Lesson 1 · Powers of Ten Explorer</div>
+      <h2>Place-Value Shifter (<span class="mono">× 10, 100, 1,000</span> &amp; <span class="mono">× 0.1, 0.01, 0.001</span>)</h2>
+      <p class="muted">Type any decimal or tap a preset from the November Revision Sheet, then tap a power of ten to watch every digit shift across the place-value chart.</p>
+      <div class="row">
+        <label>Number: <input type="text" id="u5Num" class="inp num" value="5.81" inputmode="decimal"></label>
+        <button class="btn small ghost u5-pre" type="button" data-val="3.5">3.5</button>
+        <button class="btn small ghost u5-pre" type="button" data-val="4.25">4.25</button>
+        <button class="btn small ghost u5-pre" type="button" data-val="5.81">5.81</button>
+        <button class="btn small ghost u5-pre" type="button" data-val="14.5">14.5</button>
+        <button class="btn small ghost u5-pre" type="button" data-val="4.12">4.12</button>
+      </div>
+      <div class="row" id="u5PowRow">
+        <button class="btn small u5-pow" type="button" data-p="1">× 10</button>
+        <button class="btn small u5-pow" type="button" data-p="2">× 100</button>
+        <button class="btn small u5-pow" type="button" data-p="3">× 1,000</button>
+        <button class="btn small coral u5-pow" type="button" data-p="-1">× 0.1</button>
+        <button class="btn small coral u5-pow" type="button" data-p="-2">× 0.01</button>
+        <button class="btn small coral u5-pow" type="button" data-p="-3">× 0.001</button>
+      </div>
+      <div id="u5ShiftOut" class="stack"></div>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <div class="kicker">Unit 5 · Lesson 3 · Visual Grid</div>
+        <h2>Tenths × Tenths (10 × 10 Grid)</h2>
+        <p class="muted">Shade columns (teal) and rows (coral). The purple overlap counts hundredths!</p>
+        <div class="row">
+          <button class="btn small ghost u5g-pre" type="button" data-a="7" data-b="7">0.7 × 0.7</button>
+          <button class="btn small ghost u5g-pre" type="button" data-a="9" data-b="3">0.9 × 0.3</button>
+          <button class="btn small ghost u5g-pre" type="button" data-a="6" data-b="8">0.6 × 0.8</button>
+          <button class="btn small ghost u5g-pre" type="button" data-a="2" data-b="5">0.2 × 0.5</button>
+        </div>
+        <div class="row">
+          <label>Columns: <span class="mono" id="u5gALbl">0.9</span> <input type="range" id="u5gA" min="1" max="9" value="9"></label>
+          <label>Rows: <span class="mono" id="u5gBLbl">0.3</span> <input type="range" id="u5gB" min="1" max="9" value="3"></label>
+        </div>
+        <div style="display:flex;justify-content:center"><div class="dec-grid" id="u5DecGrid" aria-label="10 by 10 hundredths grid"></div></div>
+        <div class="fb info" id="u5GridExplain"></div>
+      </div>
+
+      <div class="card">
+        <div class="kicker">Unit 5 · Lessons 2–3 · Step-by-Step</div>
+        <h2>Decimal Multiplication Practice</h2>
+        <p class="muted">Reveal one step at a time, then type and check your decimal answer.</p>
+        <div class="row" id="u5PracRow"></div>
+        <div id="u5PracArea" class="stack"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== TAB 5: FULL MCQ BANK (38 QUESTIONS) ==================== -->
+  <section id="t-mcq" class="panel stack">
+    <div class="card accent">
+      <div class="between">
+        <div>
+          <div class="kicker">Complete Coverage · All 14 Lessons · 38 MCQs</div>
+          <h2>Full MCQ Bank with Lesson Filters &amp; Step Hints</h2>
+        </div>
+        <div class="row">
+          <button class="btn small" type="button" id="mcqViewList">Full List</button>
+          <button class="btn small ghost" type="button" id="mcqViewOne">One-by-One</button>
+          <button class="btn small ghost" type="button" id="mcqResetBtn">Reset Bank</button>
+        </div>
+      </div>
+      <div class="between">
+        <div class="score-big" id="mcqTotalScore">0 / 38 correct</div>
+        <div class="muted" id="mcqAttemptedMeta">0 answered</div>
+      </div>
+      <div class="filter-grid" id="mcqFilterGrid"></div>
+    </div>
+    <div id="mcqContainer" class="stack"></div>
+  </section>
+
+  <!-- ==================== TAB 6: NOVEMBER MOCK EXAM (20 QUESTIONS) ==================== -->
+  <section id="t-exam" class="panel stack">
+    <div class="card accent">
+      <div class="between">
+        <div>
+          <div class="kicker">Exam Simulation · Single-Correct MCQ &amp; True/False Only</div>
+          <h2>November Monthly Mock Exam (20 Questions)</h2>
+        </div>
+        <div class="row">
+          <button class="btn small coral" type="button" id="examRetryMissedBtn" disabled>Retry Missed Only</button>
+          <button class="btn small ghost" type="button" id="examShowAllBtn" style="display:none">Show All 20</button>
+          <button class="btn small ghost" type="button" id="examResetBtn">New Attempt</button>
+        </div>
+      </div>
+      <p class="muted">Your <b>first try</b> on each question locks your official exam score. After answering, use <b>Retry Missed Only</b> to drill weak spots and export your Missed Items JSON below.</p>
+      <div class="between">
+        <div class="score-big" id="examScoreDisplay">First-Try Score: 0 / 20</div>
+        <div class="pill" id="examStatusPill">0 / 20 answered</div>
+      </div>
+    </div>
+
+    <div id="examContainer" class="stack"></div>
+
+    <div class="card" id="examJsonCard">
+      <div class="between">
+        <div>
+          <div class="kicker">Review Export</div>
+          <h3>Missed Items JSON</h3>
+        </div>
+        <div class="row">
+          <button class="btn small ghost" type="button" id="copyJsonBtn">Copy JSON</button>
+          <button class="btn small ghost" type="button" id="dlJsonBtn">Download .json</button>
+        </div>
+      </div>
+      <textarea id="missedJsonBox" class="json-box" readonly aria-label="Missed items JSON export"></textarea>
+      <div class="fb" id="jsonCopyFb"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap" style="margin-top:32px;padding-top:14px;border-top:1px solid var(--line);font-size:.86rem;color:var(--muted)">
+  Primary 5 Mathematics · November Monthly Exam Study Lab (2026–2027 Term 1) · Sources: November Revision Sheet &amp; Model Answers, Ministry Student Book (p. 62–98), and Ministry Assessment Book (p. 29–45). Works 100% offline.
+</footer>
+
+<script>
+"use strict";
+
+/* ==================== VERIFIED DATA (ZERO EXTERNAL CDNs, ZERO PII) ==================== */
+const LESSONS = [
+  { id:"U2L8", unit:"U2", code:"U2 L8", name:"Factors or Multiples?", pages:"SB p. 62" },
+  { id:"U3L1", unit:"U3", code:"U3 L1", name:"Area Model Multiplication", pages:"SB p. 65" },
+  { id:"U3L2", unit:"U3", code:"U3 L2", name:"Distributive Property", pages:"SB p. 68" },
+  { id:"U3L3", unit:"U3", code:"U3 L3", name:"2-Digit Algorithm", pages:"SB p. 72" },
+  { id:"U3L4", unit:"U3", code:"U3 L4", name:"Multi-Digit & Estimation", pages:"SB p. 75" },
+  { id:"U3L5", unit:"U3", code:"U3 L5", name:"Multiplication Word Problems", pages:"SB p. 78" },
+  { id:"U4L1", unit:"U4", code:"U4 L1", name:"Division Area Model", pages:"SB p. 81" },
+  { id:"U4L2", unit:"U4", code:"U4 L2", name:"Estimating Quotients", pages:"SB p. 83" },
+  { id:"U4L3", unit:"U4", code:"U4 L3", name:"Division Algorithm", pages:"SB p. 85" },
+  { id:"U4L4", unit:"U4", code:"U4 L4", name:"Division–Multiplication Link", pages:"SB p. 87" },
+  { id:"U4L5", unit:"U4", code:"U4 L5", name:"Multistep Division Stories", pages:"SB p. 89" },
+  { id:"U5L1", unit:"U5", code:"U5 L1", name:"Multiplying by Powers of 10", pages:"SB p. 92" },
+  { id:"U5L2", unit:"U5", code:"U5 L2", name:"Decimals × Whole Numbers", pages:"SB p. 95" },
+  { id:"U5L3", unit:"U5", code:"U5 L3", name:"Tenths × Tenths", pages:"SB p. 97" }
+];
+
+const WARMUP_CARDS = [
+  { tag:"Unit 2 · L8", q:"Splitting 14 notebooks & 42 pens equally into the greatest number of kits: GCF or LCM?", a:"GCF (Factors) → 14 kits", rule:"Equal splitting / greatest groups = GCF. (Nov. Rev p. 6)" },
+  { tag:"Unit 3 · L2", q:"What does (39 × 4) + (39 × 10) + (39 × 100) simplify to?", a:"39 × 114", rule:"Keep the shared factor 39 and add 4 + 10 + 100 = 114. (Nov. Rev p. 3)" },
+  { tag:"Unit 4 · L4", q:"Complete the division check rule: Dividend = Quotient × Divisor + ___", a:"Remainder (R)", rule:"Remainder is always smaller than the divisor! (Nov. Rev p. 3)" },
+  { tag:"Unit 5 · L1", q:"Which way does the decimal point move in 5.81 × 0.01?", a:"2 places LEFT → 0.0581", rule:"× 0.01 makes a number 100 times smaller. (Nov. Rev p. 7)" },
+  { tag:"Unit 5 · L3", q:"How many hundredths squares are shaded for 0.7 × 0.7?", a:"49 squares = 0.49", rule:"7 × 7 = 49, and 1 + 1 = 2 decimal places → 0.49. (Nov. Rev p. 4)" }
+];
+
+const RECALL_PROMPTS = [
+  {
+    title:"Prompt 1 · Factors vs. Multiples (U2 L8)",
+    prompt:"In your own words, how do you tell in 5 seconds whether a word problem needs GCF (factors) or LCM (multiples)? Give one clue word for each.",
+    model:"Clue for GCF: splitting, cutting, or distributing into equal groups with the 'greatest' or 'largest' size. Clue for LCM: repeating schedules, cycles, or packs meeting 'together again' for the 'least' or 'first' time."
+  },
+  {
+    title:"Prompt 2 · Checking Division (U4 L1–L4)",
+    prompt:"Say out loud the formula that connects Dividend, Divisor, Quotient, and Remainder, and explain what must be true about the remainder.",
+    model:"Dividend = Quotient × Divisor + Remainder. The remainder must always be less than the divisor (0 ≤ R < Divisor)."
+  },
+  {
+    title:"Prompt 3 · Decimal Point Direction (U5 L1–L3)",
+    prompt:"Explain the difference between multiplying a decimal by 100 versus multiplying it by 0.01, and why 0.9 × 0.3 equals 0.27 instead of 2.7.",
+    model:"Multiplying by 100 shifts the decimal point 2 places RIGHT (larger). Multiplying by 0.01 shifts it 2 places LEFT (smaller). In 0.9 × 0.3, tenths × tenths = hundredths (2 decimal places), so 9 × 3 = 27 becomes 0.27."
+  }
+];
+
+const U2_TASKS = [
+  {
+    id:"u2-1", label:"14 notebooks & 42 pens", src:"Nov. Revision Sheet p. 6 · Q6",
+    story:"A student wants to distribute 14 notebooks and 42 pens equally among the greatest possible number of friends, with nothing left over. How many friends can receive the items?",
+    type:"GCF", ans:14, unit:"friends",
+    steps:[
+      "Spot the clue: 'distribute equally' and 'greatest number' → we are splitting into equal groups, so use GCF (Factors).",
+      "Prime factorize both numbers: 14 = 2 × 7, and 42 = 2 × 3 × 7.",
+      "Circle the common prime factors: both numbers share 2 and 7. Multiply those shared primes to get the GCF!"
+    ]
+  },
+  {
+    id:"u2-2", label:"Training every 3 & 4 days", src:"Nov. Revision Sheet p. 6 · Q7",
+    story:"One athlete trains every 3 days and another trains every 4 days. Both train together today. How many days will pass until they train together for the next time?",
+    type:"LCM", ans:12, unit:"days",
+    steps:[
+      "Spot the clue: repeating every 3 days and every 4 days until they meet 'together' → use LCM (Multiples).",
+      "List multiples: Multiples of 3 → 3, 6, 9, 12, 15… | Multiples of 4 → 4, 8, 12, 16…",
+      "Find the smallest number that appears in both lists to get the LCM!"
+    ]
+  },
+  {
+    id:"u2-3", label:"GCF of 12 and 16", src:"Nov. Revision Sheet p. 6 · Q5",
+    story:"Find the Greatest Common Factor (GCF) of 12 and 16.",
+    type:"GCF", ans:4, unit:"",
+    steps:[
+      "We want the greatest factor shared by 12 and 16 → GCF.",
+      "Prime factorize: 12 = 2 × 2 × 3, and 16 = 2 × 2 × 2 × 2.",
+      "Common prime factors are two 2s (2 × 2). Multiply them to get the GCF!"
+    ]
+  },
+  {
+    id:"u2-4", label:"LCM of 10 and 15", src:"Nov. Revision Sheet p. 5 · Q2 / Assmt p. 30",
+    story:"Two shuttle buses depart together now: Bus A leaves every 10 minutes and Bus B leaves every 15 minutes. After how many minutes will both leave together again?",
+    type:"LCM", ans:30, unit:"minutes",
+    steps:[
+      "Repeating intervals meeting together again → LCM (Multiples).",
+      "Prime factorize: 10 = 2 × 5, and 15 = 3 × 5.",
+      "Take the shared 5 once, plus the remaining factors 2 and 3: multiply 2 × 3 × 5!"
+    ]
+  },
+  {
+    id:"u2-5", label:"24 tiles in equal rows", src:"Ministry Student Book p. 62 (parallel)",
+    story:"You have 24 square tiles and 36 triangular tiles to arrange into the greatest number of identical art kits with none left over. How many kits can you make?",
+    type:"GCF", ans:12, unit:"kits",
+    steps:[
+      "Splitting 24 and 36 into the greatest number of identical kits → GCF (Factors).",
+      "Prime factorize: 24 = 2 × 2 × 2 × 3, and 36 = 2 × 2 × 3 × 3.",
+      "Common prime factors: 2, 2, and 3. Multiply 2 × 2 × 3 to find the GCF!"
+    ]
+  }
+];
+
+const U3_PRESETS = [
+  { a:45, b:37, label:"45 × 37 (Nov Rev Q1)" },
+  { a:24, b:32, label:"24 × 32 (Nov Rev C3)" },
+  { a:53, b:21, label:"53 × 21 (Nov Rev Q10)" },
+  { a:306, b:19, label:"306 × 19 (Nov Rev Q8)" },
+  { a:219, b:41, label:"219 × 41 (Nov Rev C9)" }
+];
+
+const U4_PRESETS = [
+  { d:2500, v:12, label:"2,500 ÷ 12 (Nov Rev Q23/26)", est:"2,400 ÷ 12 = 200" },
+  { d:3813, v:31, label:"3,813 ÷ 31 (Assmt p. 35)", est:"3,900 ÷ 30 = 130" },
+  { d:4285, v:25, label:"4,285 ÷ 25 (Assmt p. 35)", est:"4,000 ÷ 25 = 160" },
+  { d:2679, v:25, label:"2,679 ÷ 25 (Assmt p. 43)", est:"2,500 ÷ 25 = 100" },
+  { d:9180, v:18, label:"9,180 ÷ 18 (Assmt p. 43)", est:"9,000 ÷ 18 = 500" },
+  { d:2275, v:13, label:"2,275 ÷ 13 (Assmt p. 40)", est:"2,600 ÷ 13 = 200" }
+];
+
+const U5_PRACTICE = [
+  {
+    id:"u5p-1", label:"9 × 1.2", src:"Nov. Revision Sheet p. 7 · Q13",
+    prompt:"Calculate 9 × 1.2", ans:"10.8",
+    steps:[
+      "Ignore the decimal point temporarily and multiply whole numbers: 9 × 12 = 108.",
+      "Count total decimal places in the factors: 1.2 has 1 decimal place (tenths), 9 has 0 → total 1 decimal place.",
+      "Place the decimal point 1 digit from the right in 108 to write your final answer!"
+    ]
+  },
+  {
+    id:"u5p-2", label:"8 × 3.4", src:"Nov. Revision Sheet p. 4 · Q30",
+    prompt:"Calculate 8 × 3.4", ans:"27.2",
+    steps:[
+      "Multiply as whole numbers: 8 × 34 = (8 × 30) + (8 × 4) = 240 + 32 = 272.",
+      "Count decimal places: 3.4 has 1 decimal place → product has 1 decimal place.",
+      "Place the decimal point 1 digit from the right in 272!"
+    ]
+  },
+  {
+    id:"u5p-3", label:"34.6 × 5", src:"Nov. Revision Sheet p. 4 · Q33",
+    prompt:"Calculate 34.6 × 5", ans:"173",
+    steps:[
+      "Multiply as whole numbers: 346 × 5 = (300×5) + (40×5) + (6×5) = 1,500 + 200 + 30 = 1,730.",
+      "Count decimal places: 34.6 has 1 decimal place → move decimal 1 place from the right in 1,730.",
+      "Drop the trailing .0 to get the clean whole number!"
+    ]
+  },
+  {
+    id:"u5p-4", label:"1.62 × 25", src:"Nov. Revision Sheet p. 7 · Q17",
+    prompt:"Dalia bought 1.62 kg at 25 LE per kg. How much did she pay?", ans:"40.5",
+    steps:[
+      "Multiply as whole numbers: 162 × 25 = (162 × 20) + (162 × 5) = 3,240 + 810 = 4,050.",
+      "Count decimal places: 1.62 has 2 decimal places → place decimal 2 digits from the right in 4,050.",
+      "40.50 simplifies to 40.5 (both 40.5 and 40.50 are accepted)!"
+    ]
+  },
+  {
+    id:"u5p-5", label:"0.6 × 0.8", src:"Ministry Assessment Model A · Zakroly p. 52",
+    prompt:"Calculate 0.6 × 0.8", ans:"0.48",
+    steps:[
+      "Multiply whole digits: 6 × 8 = 48.",
+      "Count total decimal places: 0.6 (1) + 0.8 (1) = 2 decimal places (hundredths).",
+      "Put the decimal point 2 places from the right in 48!"
+    ]
+  }
+];
+
+/* ==================== FULL MCQ BANK: 38 SINGLE-CORRECT 4-OPTION MCQs (ALL 14 LESSONS) ==================== */
+const MCQ_BANK = [
+  // U2 L8 (3)
+  { id:1, lesson:"U2L8", src:"Nov. Revision Sheet p. 6 · Q6",
+    q:"A student wants to distribute 14 notebooks and 42 pens equally among the greatest number of friends with none left over. What is the greatest number of friends?",
+    opts:["7","14","28","42"], ans:1,
+    hints:["Equal distribution for the greatest number of groups uses GCF (factors).","Prime factors: 14 = 2 × 7 and 42 = 2 × 3 × 7. Multiply the shared primes 2 × 7."] },
+  { id:2, lesson:"U2L8", src:"Nov. Revision Sheet p. 6 · Q7",
+    q:"One runner trains every 3 days and another trains every 4 days. Both train together today. After how many days will they train together again?",
+    opts:["7 days","12 days","16 days","24 days"], ans:1,
+    hints:["Repeating cycles meeting together again uses LCM (multiples).","List multiples of 3 (3, 6, 9, 12…) and 4 (4, 8, 12…). Find the smallest common multiple."] },
+  { id:3, lesson:"U2L8", src:"Ministry Student Book p. 62",
+    q:"Which real-world problem requires finding Factors (GCF) instead of Multiples (LCM)?",
+    opts:["Splitting 24 apples and 36 oranges into the greatest number of identical baskets","Finding when two buses leaving every 6 min and 8 min meet again","Finding the total length of 5 ribbons of 8 m joined end to end","Finding when two alarms every 4 h and 10 h ring together"], ans:0,
+    hints:["Factors (GCF) split quantities into equal groups without remainder.","Multiples (LCM) grow by repeating equal intervals or cycles."] },
+
+  // U3 L1 (3)
+  { id:4, lesson:"U3L1", src:"Nov. Revision Sheet p. 1 · Q1",
+    q:"45 × 37 = (40 × 30) + (40 × ___) + (5 × 30) + (5 × 7). What is the missing number?",
+    opts:["3","30","7","70"], ans:2,
+    hints:["Decompose 45 = 40 + 5 and 37 = 30 + 7.","40 must multiply both parts of 37: 30 and the ones digit of 37."] },
+  { id:5, lesson:"U3L1", src:"Nov. Revision Sheet p. 2 · Q10",
+    q:"In an area model for 53 × 21, the top is split into 50 and 3, and the side into 20 and 1. The boxes show 1,000, [ ? ], 50, and 3. What is the missing box?",
+    opts:["23","17","60","7"], ans:2,
+    hints:["The missing box sits in row 20 and column 3.","Multiply the row header by the column header: 20 × 3."] },
+  { id:6, lesson:"U3L1", src:"Nov. Revision Sheet p. 5 · Complete Q3",
+    q:"Using the area model (20 + 4) × (30 + 2), what is the product of 24 × 32?",
+    opts:["648","728","768","816"], ans:2,
+    hints:["Find the 4 partial products: 20×30 = 600, 20×2 = 40, 4×30 = 120, 4×2 = 8.","Add all four partial products: 600 + 40 + 120 + 8."] },
+
+  // U3 L2 (3)
+  { id:7, lesson:"U3L2", src:"Nov. Revision Sheet p. 1 · Q5",
+    q:"(4 × 85) + (2 × 85) = ___ × 85",
+    opts:["24","42","8","6"], ans:3,
+    hints:["Both parentheses share the common factor 85.","By the distributive property, add the other two numbers: 4 + 2."] },
+  { id:8, lesson:"U3L2", src:"Nov. Revision Sheet p. 3 · Q20",
+    q:"(39 × 4) + (39 × 10) + (39 × 100) = 39 × ___",
+    opts:["711","141","114","411"], ans:2,
+    hints:["39 is multiplied by 4, 10, and 100.","Combine those expanded parts: 100 + 10 + 4."] },
+  { id:9, lesson:"U3L2", src:"Nov. Revision Sheet p. 3 · Q28",
+    q:"(70 × 30) + (70 × 8) + (9 × 30) + (9 × 8) = ___",
+    opts:["70 × 30","70 × 9","30 × 8","79 × 38"], ans:3,
+    hints:["Look at the first factor in each pair: 70 and 9 → 70 + 9 = 79.","Look at the second factor in each pair: 30 and 8 → 30 + 8 = 38."] },
+
+  // U3 L3 (3)
+  { id:10, lesson:"U3L3", src:"Nov. Revision Sheet p. 1 · Q4",
+    q:"What is the ones digit in the product 37 × 124?",
+    opts:["2","3","6","8"], ans:3,
+    hints:["Only the ones digits of each factor determine the ones digit of the product.","Multiply 7 × 4 = 28 and read its ones digit."] },
+  { id:11, lesson:"U3L3", src:"Nov. Revision Sheet p. 5 · Complete Q9",
+    q:"Find the product using the standard algorithm: 219 × 41 =",
+    opts:["8,760","8,979","9,019","8,879"], ans:1,
+    hints:["Split 41 into 40 + 1: 219 × 1 = 219, and 219 × 40 = 8,760.","Add the two rows: 8,760 + 219."] },
+  { id:12, lesson:"U3L3", src:"Nov. Revision Sheet p. 6 · Q8",
+    q:"Find the product: 306 × 19 =",
+    opts:["5,508","5,814","6,120","5,714"], ans:1,
+    hints:["Quick check: 306 × 19 = (306 × 20) − 306.","306 × 20 = 6,120; now subtract 306."] },
+
+  // U3 L4 (3)
+  { id:13, lesson:"U3L4", src:"Nov. Revision Sheet p. 1 · Q3",
+    q:"21 × 300 = ___",
+    opts:["63 tens","63 hundreds","63 thousands","63"], ans:1,
+    hints:["21 × 3 = 63, and 300 is 3 hundreds.","So 21 × 3 hundreds = 63 hundreds (6,300)."] },
+  { id:14, lesson:"U3L4", src:"Nov. Revision Sheet p. 1 · Q2",
+    q:"The product of 230 × 49 is closer to ___",
+    opts:["10,000","1,000","20,000","8,000"], ans:0,
+    hints:["Round each factor to its greatest place value: 230 → 200 and 49 → 50.","Multiply the rounded numbers: 200 × 50."] },
+  { id:15, lesson:"U3L4", src:"Nov. Revision Sheet p. 2 · Q17",
+    q:"The product of 237 × 58 is closer to ___",
+    opts:["12,000","10,000","9,000","7,000"], ans:0,
+    hints:["Round 237 to the nearest hundred (200) and 58 to the nearest ten (60).","Multiply 200 × 60."] },
+
+  // U3 L5 (2)
+  { id:16, lesson:"U3L5", src:"Nov. Revision Sheet p. 6 · Q11 / Assmt p. 32",
+    q:"A driver drives 60 km every day. How many kilometers will he drive in 187 days?",
+    opts:["10,220 km","11,220 km","11,420 km","1,122 km"], ans:1,
+    hints:["Multiply distance per day by number of days: 187 × 60.","Compute 187 × 6 = 1,122, then multiply by 10."] },
+  { id:17, lesson:"U3L5", src:"Ministry Assessment Book p. 37 · Model B",
+    q:"A shipping company delivered 56 boxes, each weighing 135 kg. What is the total weight?",
+    opts:["6,750 kg","7,460 kg","7,560 kg","8,100 kg"], ans:2,
+    hints:["Multiply 135 × 56 using 50 + 6.","135 × 50 = 6,750 and 135 × 6 = 810. Add 6,750 + 810."] },
+
+  // U4 L1 (3)
+  { id:18, lesson:"U4L1", src:"Nov. Revision Sheet p. 3 · Q23",
+    q:"In the division area model for 2,500 ÷ 12, the two boxes have partial quotients 200 and 8 on top (subtracting 2,400 then 96). What is the quotient?",
+    opts:["12","2,500","280","208"], ans:3,
+    hints:["In a division area model, the quotient is the sum of the numbers across the top.","Add the partial quotients: 200 + 8."] },
+  { id:19, lesson:"U4L1", src:"Nov. Revision Sheet p. 3 · Q26",
+    q:"In the same division area model for 2,500 ÷ 12 (first box: 2,500 − 2,400 = 100; second box: 100 − 96 = 4), what is the remainder?",
+    opts:["208","4","2,500","96"], ans:1,
+    hints:["The remainder is the leftover number at the bottom of the last box.","100 − 96 leaves a number smaller than 12."] },
+  { id:20, lesson:"U4L1", src:"Ministry Assessment Book p. 35 · HW Q1",
+    q:"Use the rectangle area model to find 3,813 ÷ 31.",
+    opts:["113","123","132","121"], ans:1,
+    hints:["Chunk 1: 31 × 100 = 3,100 (left: 713). Chunk 2: 31 × 20 = 620 (left: 93).","Chunk 3: 93 ÷ 31 = 3. Add 100 + 20 + 3."] },
+
+  // U4 L2 (3)
+  { id:21, lesson:"U4L2", src:"Ministry Assessment Book p. 36 · HW Q1",
+    q:"What is the closest compatible estimate for 726 ÷ 22?",
+    opts:["35","25","45","70"], ans:0,
+    hints:["Round to compatible numbers: 726 → 700 and 22 → 20.","Divide 700 ÷ 20 = 70 ÷ 2."] },
+  { id:22, lesson:"U4L2", src:"Ministry Assessment Book p. 36 · HW Q5",
+    q:"Estimate the quotient of 899 ÷ 29 using compatible rounding.",
+    opts:["20","30","40","90"], ans:1,
+    hints:["Round 899 up to 900 and 29 up to 30.","Divide 900 ÷ 30."] },
+  { id:23, lesson:"U4L2", src:"Ministry Assessment Book p. 36 · HW Q3",
+    q:"Estimate the quotient of 1,134 ÷ 18 by rounding to compatible numbers (1,000 ÷ 20).",
+    opts:["40","50","60","500"], ans:1,
+    hints:["1,134 rounds to 1,000 and 18 rounds to 20.","Cancel one zero from each: 100 ÷ 2."] },
+
+  // U4 L3 (3)
+  { id:24, lesson:"U4L3", src:"Nov. Revision Sheet p. 2 · Q12",
+    q:"3,636 ÷ 36 = ___",
+    opts:["11","101","36","110"], ans:1,
+    hints:["36 ÷ 36 = 1; bring down 3 (3 < 36, write 0 in the quotient!).","Bring down 6 to make 36: 36 ÷ 36 = 1. Read the digits in order."] },
+  { id:25, lesson:"U4L3", src:"Nov. Revision Sheet p. 5 · Complete Q8",
+    q:"9,933 ÷ 33 = ___",
+    opts:["31","301","310","331"], ans:1,
+    hints:["99 ÷ 33 = 3; bring down 3 (3 < 33, so place 0 in the tens place!).","Bring down the next 3 to make 33: 33 ÷ 33 = 1."] },
+  { id:26, lesson:"U4L3", src:"Ministry Assessment Book p. 37 · Model A",
+    q:"Find the quotient: 8,625 ÷ 75 =",
+    opts:["119","15","115","118"], ans:2,
+    hints:["86 ÷ 75 = 1 (rem 11); bring down 2 → 112 ÷ 75 = 1 (rem 37).","Bring down 5 → 375 ÷ 75 = 5."] },
+
+  // U4 L4 (3)
+  { id:27, lesson:"U4L4", src:"Nov. Revision Sheet p. 3 · Q21",
+    q:"Dividend = Quotient × Divisor + ___",
+    opts:["dividend","quotient","divisor","remainder"], ans:3,
+    hints:["Think of checking a division problem with a leftover amount.","Multiply quotient × divisor, then add what was left over."] },
+  { id:28, lesson:"U4L4", src:"Nov. Revision Sheet p. 2 · Q13",
+    q:"If 36 × 29 = 1,044, then 1,045 ÷ 36 = 29 and R = ___",
+    opts:["1","2","3","4"], ans:0,
+    hints:["Compare 1,045 with 36 × 29 = 1,044.","Subtract 1,045 − 1,044 to find the remainder."] },
+  { id:29, lesson:"U4L4", src:"Nov. Revision Sheet p. 7 · Q16",
+    q:"What is the number that, when divided by 44, gives a quotient of 213 (with remainder 0)?",
+    opts:["8,520","9,372","9,272","9,472"], ans:1,
+    hints:["Use the inverse rule: Dividend = Divisor × Quotient.","Multiply 213 × 44 = (213 × 40) + (213 × 4) = 8,520 + 852."] },
+
+  // U4 L5 (3)
+  { id:30, lesson:"U4L5", src:"Ministry Assessment Book p. 40 · HW Q1",
+    q:"A teacher collected 1,625 LE in one month and 650 LE the next month, then divided the total equally among 13 charities. How much did each charity get?",
+    opts:["125 LE","165 LE","175 LE","185 LE"], ans:2,
+    hints:["Step 1 (add): 1,625 + 650 = 2,275 LE.","Step 2 (divide): 2,275 ÷ 13."] },
+  { id:31, lesson:"U4L5", src:"Ministry Assessment Book p. 40 · HW Q3",
+    q:"A merchant collected 2,800 kg of wheat, gave 1,750 kg to one shop, and split the rest equally among 15 trucks. How many kg did each truck carry?",
+    opts:["60 kg","70 kg","75 kg","80 kg"], ans:1,
+    hints:["Step 1 (subtract): 2,800 − 1,750 = 1,050 kg.","Step 2 (divide): 1,050 ÷ 15."] },
+  { id:32, lesson:"U4L5", src:"Ministry Assessment Book p. 43 · Model A",
+    q:"2,679 test sheets are packed into files of 25 sheets each. How many complete files and leftover sheets are there?",
+    opts:["106 files, R 29","107 files, R 4","108 files, R 4","107 files, R 14"], ans:1,
+    hints:["Divide 2,679 ÷ 25: 25 × 100 = 2,500 (left: 179).","25 × 7 = 175; 179 − 175 = 4 leftover sheets."] },
+
+  // U5 L1 (2)
+  { id:33, lesson:"U5L1", src:"Nov. Revision Sheet p. 4 · Q32",
+    q:"4.5 × ___ = 450",
+    opts:["10","100","1,000","0.1"], ans:1,
+    hints:["Count how many places the decimal point moved right from 4.5 to 450.","4.5 → 45 (1 place) → 450 (2 places) = multiplying by 100."] },
+  { id:34, lesson:"U5L1", src:"Nov. Revision Sheet p. 4 · Q36",
+    q:"14.5 × 0.1 = ___",
+    opts:["145","14.05","1.45","1.54"], ans:2,
+    hints:["Multiplying by 0.1 makes the number 10 times smaller.","Move the decimal point 1 place to the LEFT."] },
+
+  // U5 L2 (2)
+  { id:35, lesson:"U5L2", src:"Nov. Revision Sheet p. 4 · Q30",
+    q:"8 × 3.4 = ___",
+    opts:["0.272","2.72","272","27.2"], ans:3,
+    hints:["Multiply whole numbers first: 8 × 34 = 272.","There is 1 decimal place in 3.4, so place the decimal 1 digit from the right."] },
+  { id:36, lesson:"U5L2", src:"Nov. Revision Sheet p. 4 · Q33",
+    q:"34.6 × 5 = ___",
+    opts:["12.3","132","213","173"], ans:3,
+    hints:["Multiply 346 × 5 = 1,730.","Place 1 decimal place from the right → 173.0 = 173."] },
+
+  // U5 L3 (2)
+  { id:37, lesson:"U5L3", src:"Nov. Revision Sheet p. 4 · Q29",
+    q:"0.7 × 0.7 = ___",
+    opts:["0.049","0.49","49","4.9"], ans:1,
+    hints:["7 × 7 = 49.","Tenths × tenths = hundredths (1 + 1 = 2 decimal places)."] },
+  { id:38, lesson:"U5L3", src:"Nov. Revision Sheet p. 4 · Q34",
+    q:"0.2 × 0.5 = ___",
+    opts:["0.1","10","1,000","100"], ans:0,
+    hints:["2 × 5 = 10, with 2 decimal places → 0.10.","Drop the trailing zero: 0.10 = 0.1."] }
+];
+
+/* ==================== NOVEMBER MOCK EXAM: 20 QUESTIONS (MCQ + TRUE/FALSE ONLY) ==================== */
+const MOCK_EXAM = [
+  { id:"M1", type:"mcq", lesson:"U2 L8", src:"Ministry Student Book p. 62 (parallel)",
+    q:"Two bells ring every 6 minutes and every 10 minutes. Both ring together at 8:00 AM. After how many minutes will they ring together again?",
+    opts:["16 minutes","24 minutes","30 minutes","60 minutes"], ans:2,
+    exp:"Repeating cycles meeting together use LCM(6, 10) = 30 minutes." },
+  { id:"M2", type:"tf", lesson:"U2 L8", src:"Ministry Student Book p. 62",
+    q:"True or False: Cutting two ropes of lengths 18 m and 24 m into the longest possible equal pieces with nothing left over is a GCF (factors) problem.",
+    opts:["True","False"], ans:0,
+    exp:"True — cutting into equal longest pieces splits both lengths, so you find GCF(18, 24) = 6 m." },
+  { id:"M3", type:"mcq", lesson:"U3 L1", src:"Ministry Student Book p. 65 (parallel)",
+    q:"Which multiplication and product match the area model (60 + 4) × (20 + 7)?",
+    opts:["64 × 27 = 1,728","64 × 27 = 1,628","46 × 72 = 3,312","64 × 72 = 4,608"], ans:0,
+    exp:"1,200 + 420 + 80 + 28 = 1,728." },
+  { id:"M4", type:"mcq", lesson:"U3 L2", src:"Nov. Revision Sheet p. 4 · Q35",
+    q:"(25 × 7) + (25 × 10) + (25 × 100) = 25 × ___",
+    opts:["711","171","117","11.7"], ans:2,
+    exp:"Combine 7 + 10 + 100 = 117." },
+  { id:"M5", type:"mcq", lesson:"U3 L3", src:"Ministry Assessment Book p. 33 · Model A",
+    q:"Find the product: 32 × 54 =",
+    opts:["1,628","1,728","1,738","1,828"], ans:1,
+    exp:"32 × 50 = 1,600 and 32 × 4 = 128; 1,600 + 128 = 1,728." },
+  { id:"M6", type:"mcq", lesson:"U3 L4", src:"Ministry Assessment Book p. 37 · Model A",
+    q:"The closest estimate for 3,324 × 12 is ___",
+    opts:["60,000","20,000","30,000","90,000"], ans:2,
+    exp:"Round to 3,000 × 10 = 30,000." },
+  { id:"M7", type:"tf", lesson:"U3 L5", src:"Ministry Assessment Book p. 37 · Model A",
+    q:"True or False: If 12 factory workers each work 128 hours in a month, their total is 1,536 hours.",
+    opts:["True","False"], ans:0,
+    exp:"True — 128 × 12 = 1,280 + 256 = 1,536 hours." },
+  { id:"M8", type:"mcq", lesson:"U4 L1", src:"Nov. Revision Sheet p. 2 · Q11",
+    q:"In the division equation 21 ÷ 7 = 3, the number 21 is called the ___",
+    opts:["divisor","quotient","remainder","dividend"], ans:3,
+    exp:"21 is the dividend (the number being divided), 7 is the divisor, and 3 is the quotient." },
+  { id:"M9", type:"mcq", lesson:"U4 L1", src:"Ministry Assessment Book p. 35 · HW Q2",
+    q:"Find the quotient: 5,126 ÷ 22 =",
+    opts:["223","233","243","213"], ans:1,
+    exp:"22 × 200 = 4,400 (left 726); 22 × 30 = 660 (left 66); 66 ÷ 22 = 3 → 233." },
+  { id:"M10", type:"mcq", lesson:"U4 L2", src:"Nov. Revision Sheet p. 6 · Q10",
+    q:"8,100 ÷ 90 = ___",
+    opts:["9","90","900","81"], ans:1,
+    exp:"Cancel one zero from each: 810 ÷ 9 = 90." },
+  { id:"M11", type:"mcq", lesson:"U4 L3", src:"Ministry Assessment Book p. 43 · Model A",
+    q:"The quotient of 935 ÷ 17 is ___",
+    opts:["99","35","55","132"], ans:2,
+    exp:"17 × 50 = 850 (left 85); 85 ÷ 17 = 5 → 55." },
+  { id:"M12", type:"mcq", lesson:"U4 L4", src:"Nov. Revision Sheet p. 3 · Q22",
+    q:"If 123 × 34 = 4,182, then 4,182 ÷ 34 = ___",
+    opts:["123","132","321","231"], ans:0,
+    exp:"Division is the inverse of multiplication, so 4,182 ÷ 34 = 123." },
+  { id:"M13", type:"tf", lesson:"U4 L4", src:"Nov. Revision Sheet p. 2 · Q16",
+    q:"True or False: 0 ÷ 12 = 12.",
+    opts:["True","False"], ans:1,
+    exp:"False — 0 divided by any nonzero number is always 0 (0 ÷ 12 = 0)." },
+  { id:"M14", type:"mcq", lesson:"U4 L5", src:"Ministry Assessment Book p. 40 · Activity 1b",
+    q:"A library has 1,250 history books and 1,150 science books placed evenly on 25 shelves. How many books are on each shelf?",
+    opts:["86","92","96","104"], ans:2,
+    exp:"Total books = 1,250 + 1,150 = 2,400; 2,400 ÷ 25 = 96 books per shelf." },
+  { id:"M15", type:"tf", lesson:"U4 L5", src:"Nov. Revision Sheet p. 6 · Q9",
+    q:"True or False: If the price of 12 books is 480 pounds, then each book costs 40 pounds.",
+    opts:["True","False"], ans:0,
+    exp:"True — 480 ÷ 12 = 40 pounds per book." },
+  { id:"M16", type:"mcq", lesson:"U5 L1", src:"Nov. Revision Sheet p. 4 · Q37",
+    q:"4.12 × 100 = ___",
+    opts:["0.412","412","41.2","0.0412"], ans:1,
+    exp:"Multiplying by 100 shifts the decimal point 2 places right: 4.12 → 412." },
+  { id:"M17", type:"mcq", lesson:"U5 L1", src:"Nov. Revision Sheet p. 7 · Q15",
+    q:"1,000 × 4.25 = ___",
+    opts:["42.5","425","4,250","42,500"], ans:2,
+    exp:"Shift the decimal point 3 places right (adding one zero): 4.25 → 4,250." },
+  { id:"M18", type:"tf", lesson:"U5 L1", src:"Nov. Revision Sheet p. 7 · Q18",
+    q:"True or False: When multiplying 5.81 × 0.01, the decimal point moves 2 places to the left, giving 0.0581.",
+    opts:["True","False"], ans:0,
+    exp:"True — × 0.01 shifts 2 places left: 5.81 → 0.0581." },
+  { id:"M19", type:"mcq", lesson:"U5 L2", src:"Nov. Revision Sheet p. 4 · Q31",
+    q:"6 × 0.4 = ___",
+    opts:["240","0.24","24","2.4"], ans:3,
+    exp:"6 × 4 = 24 with 1 decimal place → 2.4." },
+  { id:"M20", type:"tf", lesson:"U5 L3", src:"Nov. Revision Sheet p. 7 · Q19",
+    q:"True or False: On a 10 × 10 hundredths grid, 0.9 × 0.3 shades 27 small squares, which equals 2.7.",
+    opts:["True","False"], ans:1,
+    exp:"False — 27 out of 100 squares equals 0.27 (27 hundredths), not 2.7." }
+];
+
+/* ==================== HELPERS & THEME ==================== */
+const $ = (s, r=document) => r.querySelector(s);
+const $$ = (s, r=document) => Array.from(r.querySelectorAll(s));
+const fmt = n => Number(n).toLocaleString("en-US");
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safeGet = k => { try { return localStorage.getItem(k); } catch { return null; } };
+const safeSet = (k, v) => { try { localStorage.setItem(k, v); } catch {} };
+
+(function initTheme(){
+  const btn = $("#themeBtn");
+  function apply(mode){
+    if(mode === "dark") document.documentElement.setAttribute("data-theme","dark");
+    else if(mode === "light") document.documentElement.setAttribute("data-theme","light");
+    else document.documentElement.removeAttribute("data-theme");
+    const isDark = document.documentElement.getAttribute("data-theme") === "dark" ||
+      (!document.documentElement.hasAttribute("data-theme") && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
+    btn.textContent = isDark ? "☀ Light" : "🌙 Dark";
+  }
+  apply(safeGet("p5_nov_theme"));
+  btn.addEventListener("click", () => {
+    const cur = document.documentElement.getAttribute("data-theme");
+    const next = cur === "dark" ? "light" : "dark";
+    safeSet("p5_nov_theme", next);
+    apply(next);
+  });
+})();
+
+/* ==================== TABS ==================== */
+$$(".tab-btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    $$(".tab-btn").forEach(b => b.setAttribute("aria-selected", b === btn ? "true" : "false"));
+    $$(".panel").forEach(p => p.classList.toggle("active", p.id === btn.dataset.tab));
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+});
+
+/* ==================== READ-ALOUD (OFFLINE WEB SPEECH API) ==================== */
+function stopSpeech(){
+  if("speechSynthesis" in window) window.speechSynthesis.cancel();
+  $("#stopReadBtn").style.display = "none";
+  $$(".speaking").forEach(el => el.classList.remove("speaking"));
+}
+function speakText(text, el){
+  stopSpeech();
+  if(!("speechSynthesis" in window)){
+    alert("Read-aloud is not supported in this browser, but all text is ready to read offline.");
+    return;
+  }
+  const u = new SpeechSynthesisUtterance(text.replace(/\s+/g," ").trim());
+  u.lang = "en-US";
+  u.rate = 0.94;
+  if(el) el.classList.add("speaking");
+  $("#stopReadBtn").style.display = "inline-flex";
+  u.onend = u.onerror = () => stopSpeech();
+  window.speechSynthesis.speak(u);
+}
+window.speakElement = function(id){
+  const el = document.getElementById(id);
+  if(el) speakText(el.innerText, el);
+};
+$("#readAllBtn").addEventListener("click", () => {
+  const active = $(".panel.active");
+  if(active) speakText(active.innerText.slice(0, 1800), active);
+});
+$("#stopReadBtn").addEventListener("click", stopSpeech);
+
+/* ==================== TAB 1: FLIP CARDS & SPOKEN RECALL ==================== */
+function renderFlips(){
+  const grid = $("#flipGrid");
+  grid.innerHTML = "";
+  WARMUP_CARDS.forEach((c, idx) => {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "flip-card";
+    btn.setAttribute("aria-pressed", "false");
+    const draw = (flipped) => {
+      btn.classList.toggle("flipped", flipped);
+      btn.setAttribute("aria-pressed", String(flipped));
+      btn.innerHTML = flipped
+        ? `<div class="flip-tag">${esc(c.tag)} · Answer</div><div class="flip-ans">${esc(c.a)}</div><div class="muted" style="font-size:.82rem">${esc(c.rule)}</div>`
+        : `<div class="flip-tag">${esc(c.tag)} · Card ${idx+1}</div><div style="font-weight:700">${esc(c.q)}</div><div class="muted" style="font-size:.8rem">Tap to flip ↻</div>`;
+    };
+    draw(false);
+    btn.addEventListener("click", () => draw(!btn.classList.contains("flipped")));
+    grid.appendChild(btn);
+  });
+}
+$("#resetFlipsBtn").addEventListener("click", renderFlips);
+renderFlips();
+
+(function renderRecall(){
+  const grid = $("#recallGrid");
+  RECALL_PROMPTS.forEach((r, i) => {
+    const div = document.createElement("div");
+    div.className = "recall-card";
+    div.id = "recall-" + i;
+    div.innerHTML = `
+      <div class="between"><b>${esc(r.title)}</b><button type="button" class="btn small ghost" data-say="${i}">🔊 Listen</button></div>
+      <p>${esc(r.prompt)}</p>
+      <div class="row">
+        <button type="button" class="btn small" data-peek="${i}">Check Key Idea</button>
+      </div>
+      <div class="fb info" id="recall-ans-${i}" style="display:none">${esc(r.model)}</div>
+    `;
+    div.querySelector("[data-say]").addEventListener("click", () => speakText(r.prompt, div));
+    div.querySelector("[data-peek]").addEventListener("click", (e) => {
+      const box = $("#recall-ans-" + i);
+      const show = box.style.display === "none";
+      box.style.display = show ? "block" : "none";
+      e.target.textContent = show ? "Hide Key Idea" : "Check Key Idea";
+    });
+    grid.appendChild(div);
+  });
+})();
+
+/* ==================== TAB 2A: UNIT 2 LESSON 8 STEP-BY-STEP ==================== */
+let u2Idx = 0;
+function renderU2(){
+  const row = $("#u2PresetRow");
+  row.innerHTML = "";
+  U2_TASKS.forEach((t, i) => {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "btn small " + (i === u2Idx ? "" : "ghost");
+    b.textContent = t.label;
+    b.addEventListener("click", () => { u2Idx = i; renderU2(); });
+    row.appendChild(b);
+  });
+  const t = U2_TASKS[u2Idx];
+  let stepCount = 0;
+  let pickedType = null;
+  const area = $("#u2WorkArea");
+  area.innerHTML = `
+    <div class="card" style="background:var(--bg)">
+      <div class="between"><span class="q-tag">Unit 2 · Lesson 8</span><span class="muted" style="font-size:.8rem">${esc(t.src)}</span></div>
+      <p style="font-weight:600">${esc(t.story)}</p>
+      <div class="row">
+        <span class="muted" style="font-weight:700">Step A — Choose strategy:</span>
+        <button type="button" class="btn small ghost" id="u2PickGCF">Factors (GCF)</button>
+        <button type="button" class="btn small ghost" id="u2PickLCM">Multiples (LCM)</button>
+      </div>
+      <div class="fb" id="u2TypeFb"></div>
+      <div class="row">
+        <button type="button" class="btn small" id="u2NextStepBtn">Reveal Next Step (0/${t.steps.length})</button>
+      </div>
+      <div class="steps-list" id="u2StepsOut"></div>
+      <div class="row">
+        <label>Your final answer: <input type="number" id="u2AnsInp" class="inp num" placeholder="?"></label>
+        <span>${esc(t.unit)}</span>
+        <button type="button" class="btn small" id="u2CheckBtn">Check Answer</button>
+      </div>
+      <div class="fb" id="u2AnsFb"></div>
+    </div>
+  `;
+  const setType = (choice) => {
+    pickedType = choice;
+    const fb = $("#u2TypeFb");
+    if(choice === t.type){
+      fb.className = "fb ok";
+      fb.textContent = `Spot on! This is a ${t.type} problem.`;
+    } else {
+      fb.className = "fb no";
+      fb.textContent = `Not quite — look closely at whether we are splitting into equal groups (GCF) or repeating until meeting together (LCM).`;
+    }
+  };
+  $("#u2PickGCF").addEventListener("click", () => setType("GCF"));
+  $("#u2PickLCM").addEventListener("click", () => setType("LCM"));
+  $("#u2NextStepBtn").addEventListener("click", (e) => {
+    if(stepCount >= t.steps.length) return;
+    const d = document.createElement("div");
+    d.className = "step-item";
+    d.innerHTML = `<b>Step ${stepCount+1}:</b> ${esc(t.steps[stepCount])}`;
+    $("#u2StepsOut").appendChild(d);
+    stepCount++;
+    e.target.textContent = stepCount < t.steps.length ? `Reveal Next Step (${stepCount}/${t.steps.length})` : `All ${t.steps.length} hints shown — now check your answer!`;
+    if(stepCount >= t.steps.length) e.target.disabled = true;
+  });
+  $("#u2CheckBtn").addEventListener("click", () => {
+    const val = Number($("#u2AnsInp").value.trim());
+    const fb = $("#u2AnsFb");
+    if(!$("#u2AnsInp").value.trim()){
+      fb.className = "fb info"; fb.textContent = "Type a number first, or use Reveal Next Step if you want a hint."; return;
+    }
+    if(val === t.ans){
+      fb.className = "fb ok";
+      fb.textContent = `Correct! ${t.ans}${t.unit ? " " + t.unit : ""} (${t.type}).`;
+    } else {
+      fb.className = "fb no";
+      fb.textContent = `Not yet — try revealing the next step and rechecking your multiplication of prime factors.`;
+    }
+  });
+}
+renderU2();
+
+/* ==================== TAB 2B: UNIT 3 AREA MODEL STEP-BY-STEP BUILDER ==================== */
+function splitPlaceValues(n){
+  const parts = [];
+  const s = String(Math.floor(n));
+  for(let i=0;i<s.length;i++){
+    const d = Number(s[i]);
+    const p = d * Math.pow(10, s.length - 1 - i);
+    if(p > 0) parts.push(p);
+  }
+  return parts;
+}
+function renderU3Presets(){
+  const row = $("#u3PresetRow");
+  row.innerHTML = "";
+  U3_PRESETS.forEach(p => {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "btn small ghost";
+    b.textContent = p.label;
+    b.addEventListener("click", () => { $("#u3A").value = p.a; $("#u3B").value = p.b; buildU3(); });
+    row.appendChild(b);
+  });
+}
+function buildU3(){
+  const a = Math.max(11, Math.min(999, Math.floor(Number($("#u3A").value) || 45)));
+  const b = Math.max(11, Math.min(99, Math.floor(Number($("#u3B").value) || 37)));
+  $("#u3A").value = a; $("#u3B").value = b;
+  const cols = splitPlaceValues(a);
+  const rows = splitPlaceValues(b);
+  const cells = [];
+  rows.forEach((r, ri) => cols.forEach((c, ci) => cells.push({ ri, ci, r, c, prod: r * c })));
+  let revealed = 0; // 0 = decomposed headers, 1..cells.length = reveal each partial product, never spoils final total!
+  const area = $("#u3WorkArea");
+  area.innerHTML = `
+    <div class="card" style="background:var(--bg)">
+      <div class="between">
+        <h3>Area Model: <span class="mono">${fmt(a)} × ${fmt(b)}</span></h3>
+        <span class="muted" style="font-size:.82rem">Decomposed: (${cols.join(" + ")}) × (${rows.join(" + ")})</span>
+      </div>
+      <div class="scroll-x">
+        <table class="area" id="u3Table">
+          <thead><tr><th>×</th>${cols.map(c => `<th>${fmt(c)}</th>`).join("")}</tr></thead>
+          <tbody>
+            ${rows.map((r, ri) => `<tr><th class="side">${fmt(r)}</th>${cols.map((c, ci) =>
+              `<td id="u3c-${ri}-${ci}"><input type="number" class="cell" data-exp="${r*c}" aria-label="${r} times ${c}" placeholder="${r}×${c}"></td>`
+            ).join("")}</tr>`).join("")}
+          </tbody>
+        </table>
+      </div>
+      <div class="row">
+        <button type="button" class="btn small" id="u3CheckBoxesBtn">Check My Boxes</button>
+        <button type="button" class="btn small ghost" id="u3RevealOneBtn">Reveal 1 Box (0/${cells.length})</button>
+      </div>
+      <div class="fb" id="u3BoxFb"></div>
+      <div class="row">
+        <label>Add all partial products → Final Product: <input type="number" id="u3FinalInp" class="inp num" placeholder="?"></label>
+        <button type="button" class="btn small" id="u3CheckFinalBtn">Check Final Product</button>
+      </div>
+      <div class="fb" id="u3FinalFb"></div>
+    </div>
+  `;
+  $("#u3CheckBoxesBtn").addEventListener("click", () => {
+    let ok = 0, total = cells.length;
+    $$("#u3Table input.cell").forEach(inp => {
+      const td = inp.parentElement;
+      const exp = Number(inp.dataset.exp);
+      const val = Number(inp.value.trim());
+      if(inp.value.trim() !== "" && val === exp){ td.className = "ok"; ok++; }
+      else { td.className = "no"; }
+    });
+    const fb = $("#u3BoxFb");
+    fb.className = ok === total ? "fb ok" : "fb info";
+    fb.textContent = ok === total
+      ? `All ${total} partial products are right! Now add them together to find the final product.`
+      : `${ok} of ${total} boxes correct. Check the highlighted boxes (multiply row header × column header).`;
+  });
+  $("#u3RevealOneBtn").addEventListener("click", (e) => {
+    if(revealed >= cells.length) return;
+    const cell = cells[revealed];
+    const td = $(`#u3c-${cell.ri}-${cell.ci}`);
+    const inp = td.querySelector("input");
+    inp.value = cell.prod;
+    td.className = "hi";
+    revealed++;
+    e.target.textContent = revealed < cells.length ? `Reveal 1 Box (${revealed}/${cells.length})` : `All ${cells.length} boxes filled — now add them!`;
+    if(revealed >= cells.length) e.target.disabled = true;
+    const fb = $("#u3BoxFb");
+    fb.className = "fb info";
+    fb.textContent = `Box ${revealed}: ${fmt(cell.r)} × ${fmt(cell.c)} = ${fmt(cell.prod)}.`;
+  });
+  $("#u3CheckFinalBtn").addEventListener("click", () => {
+    const val = Number($("#u3FinalInp").value.trim());
+    const exact = a * b;
+    const fb = $("#u3FinalFb");
+    if(!$("#u3FinalInp").value.trim()){ fb.className = "fb info"; fb.textContent = "Add the partial products and type your final total."; return; }
+    if(val === exact){
+      fb.className = "fb ok";
+      fb.textContent = `Correct! ${fmt(a)} × ${fmt(b)} = ${fmt(exact)}.`;
+    } else {
+      fb.className = "fb no";
+      fb.textContent = `Not quite — double-check your addition of the ${cells.length} partial products.`;
+    }
+  });
+}
+$("#u3BuildBtn").addEventListener("click", buildU3);
+renderU3Presets();
+buildU3();
+
+/* ==================== TAB 3: UNIT 4 DIVISION LAB (AREA MODEL + ALGORITHM + CHECK) ==================== */
+let u4Mode = "area";
+function computeDivisionSteps(dividend, divisor){
+  const steps = [];
+  let rem = dividend;
+  const maxPlace = Math.pow(10, Math.max(0, String(Math.floor(dividend / divisor)).length - 1));
+  for(let place = maxPlace; place >= 1; place = Math.floor(place / 10)){
+    const digit = Math.floor(rem / (divisor * place));
+    if(digit > 0){
+      const pq = digit * place;
+      const sub = pq * divisor;
+      const nextRem = rem - sub;
+      steps.push({ start: rem, pq, sub, rem: nextRem, place, digit });
+      rem = nextRem;
+    }
+    if(place === 1) break;
+  }
+  if(steps.length === 0) steps.push({ start: dividend, pq: 0, sub: 0, rem: dividend, place: 1, digit: 0 });
+  return { steps, quotient: Math.floor(dividend / divisor), remainder: dividend % divisor };
+}
+
+function renderU4Presets(){
+  const row = $("#u4PresetRow");
+  row.innerHTML = "";
+  U4_PRESETS.forEach(p => {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "btn small ghost";
+    b.textContent = p.label;
+    b.addEventListener("click", () => { $("#u4Divd").value = p.d; $("#u4Divr").value = p.v; buildU4(p.est); });
+    row.appendChild(b);
+  });
+}
+
+function buildU4(customEst){
+  const d = Math.max(10, Math.min(99999, Math.floor(Number($("#u4Divd").value) || 2500)));
+  const v = Math.max(2, Math.min(99, Math.floor(Number($("#u4Divr").value) || 12)));
+  $("#u4Divd").value = d; $("#u4Divr").value = v;
+  const calc = computeDivisionSteps(d, v);
+  const rv = v >= 10 ? Math.round(v / 10) * 10 || 10 : v;
+  const rd = Math.round(d / (rv * 10)) * (rv * 10) || rv;
+  const estStr = customEst || `${fmt(rd)} ÷ ${fmt(rv)} ≈ ${fmt(Math.round(rd / rv))}`;
+  let shown = 0;
+
+  const area = $("#u4WorkArea");
+  area.innerHTML = `
+    <div class="card" style="background:var(--bg)">
+      <div class="between">
+        <h3>Division: <span class="mono">${fmt(d)} ÷ ${fmt(v)}</span></h3>
+        <span class="pill">L2 Estimate: <span class="mono">${esc(estStr)}</span></span>
+      </div>
+      <div class="row">
+        <button type="button" class="btn small" id="u4NextBtn">Reveal Step 1 of ${calc.steps.length}</button>
+        <button type="button" class="btn small ghost" id="u4ResetStepsBtn">Hide Steps</button>
+      </div>
+      <div id="u4Visual"></div>
+      <div class="row" style="margin-top:6px">
+        <label>Quotient: <input type="number" id="u4QInp" class="inp num" placeholder="?"></label>
+        <label>Remainder: <input type="number" id="u4RInp" class="inp num" placeholder="0"></label>
+        <button type="button" class="btn small" id="u4CheckBtn">Check &amp; Multiply-Verify</button>
+      </div>
+      <div class="fb" id="u4CheckFb"></div>
+    </div>
+  `;
+
+  function drawSteps(){
+    const vis = $("#u4Visual");
+    if(shown === 0){
+      vis.innerHTML = `<div class="fb info">Press <b>Reveal Step 1</b> to take the first chunk out of <span class="mono">${fmt(d)}</span> using divisor <span class="mono">${fmt(v)}</span>. The final quotient stays hidden until you check!</div>`;
+      return;
+    }
+    const slice = calc.steps.slice(0, shown);
+    if(u4Mode === "area"){
+      vis.innerHTML = `
+        <div class="div-boxes">
+          <div style="display:grid;place-items:center;padding:8px 12px;font-family:var(--f-mono);font-weight:700;color:var(--coral);font-size:1.15rem">${fmt(v)}</div>
+          ${slice.map((st, idx) => `
+            <div class="div-box">
+              <div class="pq">+${fmt(st.pq)}</div>
+              <div>${fmt(st.start)}</div>
+              <div class="sub">− ${fmt(st.sub)}</div>
+              <div class="rem">${fmt(st.rem)}</div>
+              <div class="muted" style="font-size:.72rem;text-align:center">Step ${idx+1}: ${fmt(v)}×${fmt(st.pq)}</div>
+            </div>
+          `).join("")}
+        </div>
+        <div class="fb info" style="margin-top:8px">${
+          shown < calc.steps.length
+            ? `Remaining: <span class="mono">${fmt(slice[slice.length-1].rem)}</span> (still ≥ ${fmt(v)}, so keep going!).`
+            : `Remaining <span class="mono">${fmt(slice[slice.length-1].rem)}</span> is less than <span class="mono">${fmt(v)}</span> — stop! Add the top partial quotients to type your final Quotient &amp; Remainder.`
+        }</div>
+      `;
+    } else {
+      vis.innerHTML = `
+        <div class="algo-box">
+          <div><b>Standard Algorithm (${fmt(d)} ÷ ${fmt(v)})</b></div>
+          ${slice.map((st, idx) => `
+            <div>Step ${idx+1}: Take <b>${fmt(st.pq)}</b> → ${fmt(v)} × ${fmt(st.pq)} = <b>${fmt(st.sub)}</b> | ${fmt(st.start)} − ${fmt(st.sub)} = <b>${fmt(st.rem)}</b></div>
+          `).join("")}
+          <div class="muted" style="font-family:var(--f-body);font-size:.86rem">${
+            shown < calc.steps.length
+              ? `Next chunk comes from ${fmt(slice[slice.length-1].rem)}.`
+              : `Done dividing! Combine your partial quotients (${slice.map(s=>fmt(s.pq)).join(" + ")}) and enter Quotient &amp; Remainder below.`
+          }</div>
+        </div>
+      `;
+    }
+  }
+  drawSteps();
+
+  $("#u4NextBtn").addEventListener("click", (e) => {
+    if(shown < calc.steps.length){
+      shown++;
+      drawSteps();
+      e.target.textContent = shown < calc.steps.length ? `Reveal Step ${shown+1} of ${calc.steps.length}` : `All ${calc.steps.length} steps shown`;
+      if(shown >= calc.steps.length) e.target.disabled = true;
+    }
+  });
+  $("#u4ResetStepsBtn").addEventListener("click", () => {
+    shown = 0;
+    const b = $("#u4NextBtn");
+    b.disabled = false;
+    b.textContent = `Reveal Step 1 of ${calc.steps.length}`;
+    drawSteps();
+  });
+  $("#u4CheckBtn").addEventListener("click", () => {
+    const qVal = Number($("#u4QInp").value.trim());
+    const rVal = $("#u4RInp").value.trim() === "" ? 0 : Number($("#u4RInp").value.trim());
+    const fb = $("#u4CheckFb");
+    if($("#u4QInp").value.trim() === ""){ fb.className = "fb info"; fb.textContent = "Enter your Quotient (and Remainder if any) to check."; return; }
+    const checkProd = qVal * v + rVal;
+    if(qVal === calc.quotient && rVal === calc.remainder){
+      fb.className = "fb ok";
+      fb.innerHTML = `Correct! Quotient = <span class="mono">${fmt(calc.quotient)}</span>, Remainder = <span class="mono">${fmt(calc.remainder)}</span>. Multiply check (L4): <span class="mono">${fmt(qVal)} × ${fmt(v)} + ${fmt(rVal)} = ${fmt(checkProd)}</span> ✓`;
+    } else {
+      fb.className = "fb no";
+      fb.innerHTML = `Not quite — your check gives <span class="mono">${fmt(qVal)} × ${fmt(v)} + ${fmt(rVal)} = ${fmt(checkProd)}</span> (target dividend is <span class="mono">${fmt(d)}</span>${rVal >= v ? ", and remainder must be < " + v : ""}).`;
+    }
+  });
+}
+
+$("#u4ModeArea").addEventListener("click", () => {
+  u4Mode = "area";
+  $("#u4ModeArea").className = "btn small";
+  $("#u4ModeAlgo").className = "btn small ghost";
+  buildU4();
+});
+$("#u4ModeAlgo").addEventListener("click", () => {
+  u4Mode = "algo";
+  $("#u4ModeAlgo").className = "btn small";
+  $("#u4ModeArea").className = "btn small ghost";
+  buildU4();
+});
+$("#u4BuildBtn").addEventListener("click", () => buildU4());
+renderU4Presets();
+buildU4(U4_PRESETS[0].est);
+
+/* ==================== TAB 4: UNIT 5 DECIMALS LAB ==================== */
+function formatCleanDec(n){
+  const s = Number(n.toPrecision(12)).toString();
+  return s.includes("e") ? n.toFixed(6).replace(/0+$/,"").replace(/\.$/,"") : s;
+}
+function renderU5Shift(pow){
+  const raw = ($("#u5Num").value || "5.81").trim().replace(/,/g,"");
+  const num = Number(raw);
+  const out = $("#u5ShiftOut");
+  if(!Number.isFinite(num) || num < 0 || num > 99999){
+    out.innerHTML = `<div class="fb no">Please enter a positive decimal number (e.g. 5.81 or 4.25).</div>`;
+    return;
+  }
+  const factor = Math.pow(10, pow);
+  const res = num * factor;
+  const factorStr = pow > 0 ? fmt(factor) : (pow === -1 ? "0.1" : pow === -2 ? "0.01" : "0.001");
+  const resStr = formatCleanDec(res);
+  const places = [
+    { lbl:"Ten Thous.", exp:4 }, { lbl:"Thous.", exp:3 }, { lbl:"Hund.", exp:2 },
+    { lbl:"Tens", exp:1 }, { lbl:"Ones", exp:0 }, { lbl:".", dot:true },
+    { lbl:"Tenths", exp:-1 }, { lbl:"Hund-ths", exp:-2 }, { lbl:"Thous-ths", exp:-3 }, { lbl:"Ten-Th-ths", exp:-4 }
+  ];
+  function digitAt(str, exp){
+    const [ip, fp=""] = str.split(".");
+    if(exp >= 0){
+      const idx = ip.length - 1 - exp;
+      return idx >= 0 ? ip[idx] : "";
+    } else {
+      const idx = -exp - 1;
+      return idx < fp.length ? fp[idx] : "";
+    }
+  }
+  const dirText = pow > 0
+    ? `Multiplying by <b>${factorStr}</b> makes the number larger: digits shift <b>${pow} place${pow>1?"s":""} LEFT</b> (the decimal point moves <b>${pow} place${pow>1?"s":""} RIGHT</b>).`
+    : `Multiplying by <b>${factorStr}</b> makes the number smaller: digits shift <b>${Math.abs(pow)} place${Math.abs(pow)>1?"s":""} RIGHT</b> (the decimal point moves <b>${Math.abs(pow)} place${Math.abs(pow)>1?"s":""} LEFT</b>).`;
+
+  out.innerHTML = `
+    <div class="fb ok" style="font-size:1.05rem"><span class="mono">${esc(raw)} × ${factorStr} = ${esc(resStr)}</span></div>
+    <div class="fb info">${dirText}</div>
+    <div class="scroll-x">
+      <table class="pv-table">
+        <thead><tr><th>Row</th>${places.map(p => `<th>${p.lbl}</th>`).join("")}</tr></thead>
+        <tbody>
+          <tr><td style="font-size:.8rem">Start</td>${places.map(p => p.dot ? `<td class="dot">.</td>` : `<td>${digitAt(formatCleanDec(num), p.exp) || "·"}</td>`).join("")}</tr>
+          <tr><td style="font-size:.8rem">Result</td>${places.map(p => {
+            if(p.dot) return `<td class="dot">.</td>`;
+            const d = digitAt(resStr, p.exp);
+            return `<td class="${d ? "active-digit" : ""}">${d || "·"}</td>`;
+          }).join("")}</tr>
+        </tbody>
+      </table>
+    </div>
+  `;
+}
+$$(".u5-pre").forEach(b => b.addEventListener("click", () => { $("#u5Num").value = b.dataset.val; renderU5Shift(-2); }));
+$$(".u5-pow").forEach(b => b.addEventListener("click", () => renderU5Shift(Number(b.dataset.p))));
+renderU5Shift(-2);
+
+// 10x10 Tenths x Tenths Grid
+function renderDecGrid(){
+  const a = Number($("#u5gA").value);
+  const b = Number($("#u5gB").value);
+  $("#u5gALbl").textContent = (a/10).toFixed(1);
+  $("#u5gBLbl").textContent = (b/10).toFixed(1);
+  const grid = $("#u5DecGrid");
+  grid.innerHTML = "";
+  for(let r=0;r<10;r++){
+    for(let c=0;c<10;c++){
+      const cell = document.createElement("div");
+      const inA = c < a, inB = r < b;
+      cell.className = "dec-cell" + (inA && inB ? " c-ab" : inA ? " c-a" : inB ? " c-b" : "");
+      grid.appendChild(cell);
+    }
+  }
+  const sq = a * b;
+  const prod = formatCleanDec(sq / 100);
+  $("#u5GridExplain").innerHTML = `<span class="mono">0.${a} × 0.${b} = ${prod}</span> — <b>${sq}</b> overlapping purple squares out of 100 = <b>${sq} hundredths</b>.`;
+}
+$("#u5gA").addEventListener("input", renderDecGrid);
+$("#u5gB").addEventListener("input", renderDecGrid);
+$$(".u5g-pre").forEach(b => b.addEventListener("click", () => {
+  $("#u5gA").value = b.dataset.a;
+  $("#u5gB").value = b.dataset.b;
+  renderDecGrid();
+}));
+renderDecGrid();
+
+// U5 Step-by-Step Practice
+let u5pIdx = 0;
+function renderU5Prac(){
+  const row = $("#u5PracRow");
+  row.innerHTML = "";
+  U5_PRACTICE.forEach((p, i) => {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "btn small " + (i === u5pIdx ? "" : "ghost");
+    b.textContent = p.label;
+    b.addEventListener("click", () => { u5pIdx = i; renderU5Prac(); });
+    row.appendChild(b);
+  });
+  const p = U5_PRACTICE[u5pIdx];
+  let st = 0;
+  const area = $("#u5PracArea");
+  area.innerHTML = `
+    <div style="font-size:.8rem" class="muted">${esc(p.src)}</div>
+    <p style="font-weight:700;font-size:1.05rem">${esc(p.prompt)}</p>
+    <div class="row">
+      <button type="button" class="btn small" id="u5pNext">Reveal Next Step (0/${p.steps.length})</button>
+    </div>
+    <div class="steps-list" id="u5pSteps"></div>
+    <div class="row">
+      <input type="text" id="u5pInp" class="inp num" inputmode="decimal" placeholder="e.g. 10.8">
+      <button type="button" class="btn small" id="u5pCheck">Check</button>
+    </div>
+    <div class="fb" id="u5pFb"></div>
+  `;
+  $("#u5pNext").addEventListener("click", (e) => {
+    if(st >= p.steps.length) return;
+    const d = document.createElement("div");
+    d.className = "step-item";
+    d.innerHTML = `<b>Step ${st+1}:</b> ${esc(p.steps[st])}`;
+    $("#u5pSteps").appendChild(d);
+    st++;
+    e.target.textContent = st < p.steps.length ? `Reveal Next Step (${st}/${p.steps.length})` : `All ${p.steps.length} steps shown`;
+    if(st >= p.steps.length) e.target.disabled = true;
+  });
+  $("#u5pCheck").addEventListener("click", () => {
+    const raw = $("#u5pInp").value.trim().replace(/,/g,"");
+    const fb = $("#u5pFb");
+    if(!raw){ fb.className = "fb info"; fb.textContent = "Type your answer first."; return; }
+    if(Math.abs(Number(raw) - Number(p.ans)) < 1e-9){
+      fb.className = "fb ok";
+      fb.textContent = `Correct! The answer is ${p.ans}.`;
+    } else {
+      fb.className = "fb no";
+      fb.textContent = `Not quite — double-check both your whole-number product and how many decimal places to count from the right.`;
+    }
+  });
+}
+renderU5Prac();
+
+/* ==================== TAB 5: FULL MCQ BANK (38 MCQs, PER-LESSON SCORES, ONE-BY-ONE / LIST) ==================== */
+let mcqFilter = "ALL";
+let mcqView = "list"; // "list" | "one"
+let mcqOneIdx = 0;
+const mcqState = {}; // id -> { chosen: idx, hintStage: 0..2 }
+
+function getFilteredMcqs(){
+  return mcqFilter === "ALL" ? MCQ_BANK : MCQ_BANK.filter(q => q.lesson === mcqFilter);
+}
+function renderMcqFilters(){
+  const grid = $("#mcqFilterGrid");
+  grid.innerHTML = "";
+  let totalOk = 0, totalAns = 0;
+  MCQ_BANK.forEach(q => {
+    const st = mcqState[q.id];
+    if(st && st.chosen !== undefined){ totalAns++; if(st.chosen === q.ans) totalOk++; }
+  });
+  $("#mcqTotalScore").textContent = `${totalOk} / ${MCQ_BANK.length} correct`;
+  $("#mcqAttemptedMeta").textContent = `${totalAns} answered`;
+  $("#navMcqBadge").textContent = `${totalOk}/${MCQ_BANK.length}`;
+
+  const allBtn = document.createElement("button");
+  allBtn.type = "button";
+  allBtn.className = "f-card" + (mcqFilter === "ALL" ? " active" : "");
+  allBtn.innerHTML = `<div class="f-code">ALL UNITS</div><div class="f-name">All 14 Lessons</div><div class="f-sc">${totalOk}/${MCQ_BANK.length} correct</div>`;
+  allBtn.addEventListener("click", () => { mcqFilter = "ALL"; mcqOneIdx = 0; renderMcqBank(); });
+  grid.appendChild(allBtn);
+
+  LESSONS.forEach(L => {
+    const items = MCQ_BANK.filter(q => q.lesson === L.id);
+    const ok = items.filter(q => mcqState[q.id]?.chosen === q.ans).length;
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "f-card" + (mcqFilter === L.id ? " active" : "");
+    b.innerHTML = `<div class="f-code">${esc(L.code)} · ${esc(L.pages)}</div><div class="f-name">${esc(L.name)}</div><div class="f-sc">${ok}/${items.length} correct</div>`;
+    b.addEventListener("click", () => { mcqFilter = L.id; mcqOneIdx = 0; renderMcqBank(); });
+    grid.appendChild(b);
+  });
+}
+
+function buildMcqCard(q, posLabel){
+  const st = mcqState[q.id] || { hintStage: 0 };
+  const L = LESSONS.find(x => x.id === q.lesson);
+  const card = document.createElement("article");
+  const isAns = st.chosen !== undefined;
+  const isRight = isAns && st.chosen === q.ans;
+  card.className = "q-card" + (isAns ? (isRight ? " ok" : " no") : "");
+  const letters = ["A","B","C","D"];
+  card.innerHTML = `
+    <div class="q-meta">
+      <span class="q-tag">${esc(L ? L.code + " · " + L.name : q.lesson)}</span>
+      <span>${esc(posLabel)} · ${esc(q.src)}</span>
+    </div>
+    <p style="font-weight:700;font-size:1.03rem">${esc(q.q)}</p>
+    <div class="opts">
+      ${q.opts.map((o, i) => {
+        let cls = "opt";
+        if(isAns){
+          if(i === q.ans) cls += " right";
+          else if(i === st.chosen) cls += " wrong";
+        }
+        return `<button type="button" class="${cls}" data-i="${i}" ${isAns ? "disabled" : ""}><span class="opt-k">${letters[i]}.</span><span>${esc(o)}</span></button>`;
+      }).join("")}
+    </div>
+    <div class="row">
+      <button type="button" class="btn small ghost" data-hint="1" ${st.hintStage >= q.hints.length ? "disabled" : ""}>
+        ${st.hintStage === 0 ? "💡 Hint Step 1" : st.hintStage < q.hints.length ? `💡 Hint Step ${st.hintStage+1}` : "All Hints Shown"}
+      </button>
+      ${isAns ? `<button type="button" class="btn small ghost" data-retry="1">Try Again</button>` : ""}
+    </div>
+    <div class="steps-list" data-hints-out="1">
+      ${q.hints.slice(0, st.hintStage).map((h, idx) => `<div class="step-item"><b>Hint ${idx+1}:</b> ${esc(h)}</div>`).join("")}
+    </div>
+    <div class="fb ${isAns ? (isRight ? "ok" : "no") : ""}">${
+      isAns ? (isRight ? `Correct! Answer: ${letters[q.ans]}. ${esc(q.opts[q.ans])}` : `Incorrect — the correct answer is ${letters[q.ans]}. ${esc(q.opts[q.ans])}.`) : ""
+    }</div>
+  `;
+  $$(".opt", card).forEach(btn => {
+    btn.addEventListener("click", () => {
+      mcqState[q.id] = { ...(mcqState[q.id] || { hintStage: 0 }), chosen: Number(btn.dataset.i) };
+      renderMcqBank();
+    });
+  });
+  const hBtn = card.querySelector("[data-hint]");
+  if(hBtn) hBtn.addEventListener("click", () => {
+    const cur = mcqState[q.id] || { hintStage: 0 };
+    if(cur.hintStage < q.hints.length){
+      mcqState[q.id] = { ...cur, hintStage: cur.hintStage + 1 };
+      renderMcqBank();
+    }
+  });
+  const rBtn = card.querySelector("[data-retry]");
+  if(rBtn) rBtn.addEventListener("click", () => {
+    mcqState[q.id] = { hintStage: 0 };
+    renderMcqBank();
+  });
+  return card;
+}
+
+function renderMcqBank(){
+  renderMcqFilters();
+  const list = getFilteredMcqs();
+  const box = $("#mcqContainer");
+  box.innerHTML = "";
+  if(!list.length){ box.innerHTML = `<div class="card">No questions match this filter.</div>`; return; }
+
+  if(mcqView === "one"){
+    if(mcqOneIdx >= list.length) mcqOneIdx = 0;
+    const nav = document.createElement("div");
+    nav.className = "card";
+    nav.innerHTML = `
+      <div class="between">
+        <button type="button" class="btn small ghost" id="onePrev" ${mcqOneIdx === 0 ? "disabled" : ""}>← Previous</button>
+        <b>Question ${mcqOneIdx + 1} of ${list.length}</b>
+        <button type="button" class="btn small" id="oneNext" ${mcqOneIdx >= list.length - 1 ? "disabled" : ""}>Next →</button>
+      </div>
+    `;
+    nav.querySelector("#onePrev").addEventListener("click", () => { if(mcqOneIdx > 0){ mcqOneIdx--; renderMcqBank(); } });
+    nav.querySelector("#oneNext").addEventListener("click", () => { if(mcqOneIdx < list.length - 1){ mcqOneIdx++; renderMcqBank(); } });
+    box.appendChild(nav);
+    box.appendChild(buildMcqCard(list[mcqOneIdx], `Q${list[mcqOneIdx].id} (${mcqOneIdx+1}/${list.length})`));
+  } else {
+    list.forEach((q, idx) => box.appendChild(buildMcqCard(q, `Q${q.id} (${idx+1}/${list.length})`)));
+  }
+}
+
+$("#mcqViewList").addEventListener("click", () => {
+  mcqView = "list";
+  $("#mcqViewList").className = "btn small";
+  $("#mcqViewOne").className = "btn small ghost";
+  renderMcqBank();
+});
+$("#mcqViewOne").addEventListener("click", () => {
+  mcqView = "one";
+  $("#mcqViewOne").className = "btn small";
+  $("#mcqViewList").className = "btn small ghost";
+  renderMcqBank();
+});
+$("#mcqResetBtn").addEventListener("click", () => {
+  Object.keys(mcqState).forEach(k => delete mcqState[k]);
+  mcqOneIdx = 0;
+  renderMcqBank();
+});
+renderMcqBank();
+
+/* ==================== TAB 6: NOVEMBER MOCK EXAM (20 Qs, FIRST-TRY SCORING, RETRY MISSED, JSON EXPORT) ==================== */
+let examRetryOnly = false;
+const examFirstTry = {}; // id -> chosenIndex (locked on first try!)
+const examRetryAns = {}; // id -> chosenIndex during Retry Missed Only
+
+function updateExamSummary(){
+  const answered = Object.keys(examFirstTry).length;
+  const correct = MOCK_EXAM.filter(q => examFirstTry[q.id] === q.ans).length;
+  const missedList = MOCK_EXAM.filter(q => examFirstTry[q.id] !== undefined && examFirstTry[q.id] !== q.ans);
+  const pct = answered ? Math.round((correct / MOCK_EXAM.length) * 100) : 0;
+
+  $("#examScoreDisplay").textContent = `First-Try Score: ${correct} / ${MOCK_EXAM.length} (${pct}%)`;
+  $("#examStatusPill").textContent = `${answered} / ${MOCK_EXAM.length} answered · ${missedList.length} missed`;
+  $("#navExamBadge").textContent = `${correct}/${MOCK_EXAM.length}`;
+  $("#examRetryMissedBtn").disabled = missedList.length === 0;
+  $("#examShowAllBtn").style.display = examRetryOnly ? "inline-flex" : "none";
+
+  const payload = {
+    exam: "Primary 5 Mathematics — November Monthly Mock Exam",
+    examDate: "2026-11-30",
+    firstTryScore: correct,
+    answered,
+    total: MOCK_EXAM.length,
+    missedCount: missedList.length,
+    missed: missedList.map(q => ({
+      id: q.id,
+      type: q.type === "tf" ? "True/False" : "MCQ",
+      lesson: q.lesson,
+      prompt: q.q,
+      chosen: q.opts[examFirstTry[q.id]],
+      correct: q.opts[q.ans],
+      source: q.src
+    }))
+  };
+  $("#missedJsonBox").value = JSON.stringify(payload, null, 2);
+}
+
+function renderExam(){
+  updateExamSummary();
+  const box = $("#examContainer");
+  box.innerHTML = "";
+  const items = examRetryOnly
+    ? MOCK_EXAM.filter(q => examFirstTry[q.id] !== undefined && examFirstTry[q.id] !== q.ans)
+    : MOCK_EXAM;
+
+  if(examRetryOnly && items.length === 0){
+    box.innerHTML = `<div class="card"><div class="fb ok">No missed questions left to retry!</div></div>`;
+    return;
+  }
+
+  const letters = ["A","B","C","D"];
+  items.forEach((q, idx) => {
+    const first = examFirstTry[q.id];
+    const activeAns = examRetryOnly ? examRetryAns[q.id] : first;
+    const isAnswered = activeAns !== undefined;
+    const isRight = isAnswered && activeAns === q.ans;
+
+    const card = document.createElement("article");
+    card.className = "q-card" + (isAnswered ? (isRight ? " ok" : " no") : "");
+    card.innerHTML = `
+      <div class="q-meta">
+        <span class="q-tag">${esc(q.id)} · ${esc(q.lesson)} · ${q.type === "tf" ? "True / False" : "MCQ"}</span>
+        <span>${examRetryOnly ? "Retry Round" : `Question ${idx+1} of ${MOCK_EXAM.length}`} · ${esc(q.src)}</span>
+      </div>
+      <p style="font-weight:700;font-size:1.03rem">${esc(q.q)}</p>
+      <div class="opts">
+        ${q.opts.map((o, i) => {
+          let cls = "opt";
+          if(isAnswered){
+            if(i === q.ans) cls += " right";
+            else if(i === activeAns) cls += " wrong";
+          }
+          const k = q.type === "tf" ? (i === 0 ? "T" : "F") : letters[i];
+          return `<button type="button" class="${cls}" data-i="${i}" ${isAnswered ? "disabled" : ""}><span class="opt-k">${k}.</span><span>${esc(o)}</span></button>`;
+        }).join("")}
+      </div>
+      <div class="fb ${isAnswered ? (isRight ? "ok" : "no") : ""}">${
+        isAnswered ? ((isRight ? "Correct! " : `Missed (correct: ${esc(q.opts[q.ans])}). `) + esc(q.exp)) : ""
+      }</div>
+    `;
+    $$(".opt", card).forEach(btn => {
+      btn.addEventListener("click", () => {
+        const pick = Number(btn.dataset.i);
+        if(examRetryOnly){
+          examRetryAns[q.id] = pick;
+        } else if(examFirstTry[q.id] === undefined){
+          examFirstTry[q.id] = pick;
+        }
+        renderExam();
+      });
+    });
+    box.appendChild(card);
+  });
+}
+
+$("#examRetryMissedBtn").addEventListener("click", () => {
+  Object.keys(examRetryAns).forEach(k => delete examRetryAns[k]);
+  examRetryOnly = true;
+  renderExam();
+  window.scrollTo({ top: 0, behavior: "smooth" });
+});
+$("#examShowAllBtn").addEventListener("click", () => {
+  examRetryOnly = false;
+  renderExam();
+});
+$("#examResetBtn").addEventListener("click", () => {
+  Object.keys(examFirstTry).forEach(k => delete examFirstTry[k]);
+  Object.keys(examRetryAns).forEach(k => delete examRetryAns[k]);
+  examRetryOnly = false;
+  renderExam();
+});
+$("#copyJsonBtn").addEventListener("click", async () => {
+  const txt = $("#missedJsonBox").value;
+  const fb = $("#jsonCopyFb");
+  try {
+    await navigator.clipboard.writeText(txt);
+    fb.className = "fb ok"; fb.textContent = "Copied Missed Items JSON to clipboard.";
+  } catch {
+    $("#missedJsonBox").select();
+    document.execCommand("copy");
+    fb.className = "fb ok"; fb.textContent = "Selected and copied Missed Items JSON.";
+  }
+});
+$("#dlJsonBtn").addEventListener("click", () => {
+  const blob = new Blob([$("#missedJsonBox").value], { type: "application/json" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "p5-november-math-missed-items.json";
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+});
+renderExam();
+</script>
+</body>
+</html>
