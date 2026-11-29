@@ -1,0 +1,70 @@
+name: Toddle API smoke test
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ping-toddle:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Test Toddle GraphQL from GitHub Actions runner
+        env:
+          TODDLE_JWT: ${{ secrets.TODDLE_JWT }}
+          TODDLE_PROGRAM_ID: ${{ secrets.TODDLE_PROGRAM_ID }}
+          TODDLE_STUDENT_G5_ID: ${{ secrets.TODDLE_STUDENT_G5_ID }}
+        run: |
+          python3 - << 'PY'
+          import json, os, urllib.request, urllib.error
+
+          endpoint = "https://eu-central-1-production-apis.toddleapp.com/graphql"
+          query = """
+          query getUserCourses($id: ID!, $type: ENTITY_TYPE_ENUM!, $filters: CourseFilter) {
+            node(id: $id, type: $type) {
+              ... on Student {
+                courses(orderBy: TITLE, orderByDirection: ASC, filters: $filters) { id }
+              }
+            }
+          }
+          """
+          payload = json.dumps({
+              "operationName": "getUserCourses",
+              "variables": {
+                  "id": os.environ["TODDLE_STUDENT_G5_ID"],
+                  "type": "STUDENT",
+                  "filters": {
+                      "curriculumProgramIds": [os.environ["TODDLE_PROGRAM_ID"]],
+                      "archivalState": "ALL",
+                      "includeRemovedCoursesForStudent": False,
+                  },
+              },
+              "query": query,
+          }).encode("utf-8")
+
+          req = urllib.request.Request(
+              endpoint,
+              data=payload,
+              headers={
+                  "authorization": f"Bearer {os.environ['TODDLE_JWT']}",
+                  "content-type": "application/json",
+                  "x-tod-lang": "en",
+                  "x-tod-source": "WEB",
+              },
+              method="POST",
+          )
+          try:
+              with urllib.request.urlopen(req, timeout=20) as resp:
+                  body = json.loads(resp.read().decode("utf-8"))
+                  courses = ((body.get("data") or {}).get("node") or {}).get("courses") or []
+                  errs = body.get("errors") or []
+                  print(f"HTTP_STATUS={resp.status}")
+                  print(f"COURSES_COUNT={len(courses)}")
+                  print(f"GRAPHQL_ERRORS={len(errs)}")
+                  if errs:
+                      print("FIRST_ERROR_MSG:", errs[0].get("message", "unknown"))
+                      raise SystemExit(1)
+          except urllib.error.HTTPError as e:
+              print(f"HTTP_ERROR={e.code}")
+              raise SystemExit(1)
+          PY
