@@ -1,4 +1,4 @@
-const {f,p,m,t,r,ms,u,lesson} = require('../science-author');
+const {f,p,m,t,r,u,lesson} = require('../science-author');
 lesson('5-1', [
  f('Photosynthesis', ['**Photosynthesis** is how plants make their own food.', 'They use **sunlight, water and carbon dioxide**.', 'They release **oxygen** and store food as **starch**.', 'Plants also need nutrients from soil and air to grow.']),
  f('Sunlight comparison', ['To check whether sunlight is needed, change the **sunlight reaching the leaf**.', '**Aluminium foil** blocks sunlight.', 'Cover leaves the day before, because they may already contain starch.', 'A covered part is compared with a part that receives sunlight.']),

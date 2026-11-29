@@ -1,6 +1,6 @@
 # Science binder source coverage
 
-Source: school release `school-term1-2026`, `murad-science-primary-6-first-term-binder.pdf`. SHA-256 `25336920caa1d2c7e9fd2c65265dd2fd54f789909d39593bd550b5d878f4f999`.
+Source: school release `school-term1-2026`, `grade-6-science-primary-6-first-term-binder.pdf`. SHA-256 `25336920caa1d2c7e9fd2c65265dd2fd54f789909d39593bd550b5d878f4f999`.
 
 22 numbered lessons. Page 67 is Lesson 10-2; page 111 is under Lesson 7-2. Actual page headings are used because the contents page has older pagination. Page 124 is blank. Lab safety/tools pp. 70-71 are supplied separately.
 
@@ -31,7 +31,7 @@ Source: school release `school-term1-2026`, `murad-science-primary-6-first-term-
 
 ## Question and answer-card map
 
-Written questions use spoken recall checked by a parent. Multiple-choice options, true/false and choose-all formats are retained. Underlines and arrows are normalised. Written multi-blank items have one full answer; page 88’s four blanks are checked separately.
+Written questions use spoken recall checked by a parent. Only single-answer multiple-choice and true/false items are scored. Written and multiple-answer items are oral practice. Underlines and arrows are normalised. Written multi-blank items have one full answer; page 88’s four blanks are checked separately.
 
 ### 1-1
 
@@ -204,7 +204,7 @@ The exhaled-air and limewater facts used by page 84 are borrowed from pages 14-1
 - p. 84 Try 3 — What is the organ in our chest called that exchanges oxygen and carbon dioxide? → Card 2: Lungs.
 - p. 84 Try 4 — Through the (① _____) around the lungs, (② _____) in the air is taken into the blood, and (③ _____) in the blood is let out into the air. → Card 2: ① Blood vessels; ② oxygen; ③ carbon dioxide.
 - p. 84 Exercise 1 — What happens to limewater when you blow breathed-out air into it? Choose the correct answer from below. → Card 5: It turns milky white.
-- p. 84 Exercise 2 — Which statements correctly explain breathing? Choose all correct answers from below. → Card 5: The air we breathe out also has oxygen.; The air we breathe out has more carbon dioxide than the air we breathe in.
+- p. 84 Exercise 2 — Which statements correctly explain breathing? → Card 5: The air we breathe out also has oxygen. The air we breathe out has more carbon dioxide than the air we breathe in.
 - p. 84 Exercise 3 — Which statement correctly explains gas exchange in the lungs? Choose the correct answer from below. → Card 2: It takes in oxygen from the air into the blood.
 - p. 84 Exercise 4 — What carries the oxygen taken in by the lungs to the whole body? Choose the correct answer from below. → Card 2: Blood
 - p. 85 A. Choose the Correct Answer 1 — Which structure is the main entrance for air into the respiratory system? → Card 1: Nose
@@ -252,7 +252,7 @@ The exhaled-air and limewater facts used by page 84 are borrowed from pages 14-1
 
 
 - p. 93 Try 1 — What is the organ that works like a pump to send blood to the whole body? → Card 1: Heart.
-- p. 93 Try 2 — What are the important things that blood carries to the whole body? Choose all correct answers from below. → Card 2: Oxygen; Nutrients
+- p. 93 Try 2 — What are the important things that blood carries to the whole body? → Card 2: Oxygen and nutrients.
 - p. 93 Try 3 — Why does your pulse become faster after exercising? Choose the correct answer from below. → Card 6: To carry more oxygen and nutrients to the whole body quickly.
 - p. 93 Exercise 1 — Which statement correctly explains the heart? Choose the correct answer from below. → Card 1: The heart is constantly beating to pump out blood.
 - p. 93 Exercise 2 — What do we call the movement of the heart pumping out blood? → Card 5: Heartbeat.
@@ -320,7 +320,7 @@ The food-pipe connection is borrowed from binder page 20. Kidney and urine facts
 - p. 98 Try 1 — What is the organ called that filters the blood and filters out waste products? → Card 3: Kidney.
 - p. 98 Try 2 — What is the liquid waste produced in (1) called? → Card 3: Urine.
 - p. 98 Try 3 — How many of (1) are there in the body? → Card 2: Two kidneys.
-- p. 98 Exercise 1 — Choose 2 organs that are inside the chest of the human body. → Card 1: Heart; Lungs
+- p. 98 Exercise 1 — Name two organs that are inside the chest of the human body. → Card 1: Heart and lungs.
 - p. 98 Exercise 2 — Among the following organs, which one has one on each side of the body, for a total of two? Choose the correct answer from below. → Card 1: Lungs
 - p. 99 Exercise continued 1 — Which statement correctly explains how the kidneys work? Choose the correct answer. → Card 3: It takes out waste products from the blood.
 - p. 99 Exercise continued 2 — Where is the urine produced in the kidneys temporarily stored until it is discharged out of the body? → Card 3: Bladder.

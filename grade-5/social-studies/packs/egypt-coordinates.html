@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Jimmy · Social Studies · Egypt’s coordinates</title><style>/* Layout: one calm card per screen under a fixed six-part schedule strip; nothing moves between lessons. */
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Grade 5 · Social Studies · Egypt’s coordinates</title><style>/* Layout: one calm card per screen under a fixed six-part schedule strip; nothing moves between lessons. */
 :root {
   --bg: #eef3f6;
   --surface: #ffffff;
@@ -447,13 +447,37 @@ table.sheet tbody th, table.sheet thead th:first-child { position: sticky; left:
       return '<button class="tile" id="rw-' + r.id + '" aria-pressed="' + (r.id === reward.id) + '">' + icon(r.icon) + "<span>" + esc(r.label) + "</span></button>";
     }).join("");
     var notes = L.parentNotes.map(function (t) { return "<li>" + md(t) + "</li>"; }).join("");
+    var earlier = [];
+    Object.values(window.LESSONS)
+      .filter(function (lesson) {
+        return lesson.id !== L.id && lesson.grade === L.grade && lesson.subject === L.subject &&
+          (typeof lesson.order !== "number" || typeof L.order !== "number" || lesson.order < L.order);
+      })
+      .sort(function (a, b) { return (a.order || 0) - (b.order || 0); })
+      .forEach(function (lesson) {
+        var done = load(lesson.id).done || {};
+        lesson.sittings.forEach(function (sitting, index) {
+          if (!done[index + 1]) return;
+          sitting.screens.forEach(function (q) {
+            if (q.practice || q.answer == null || !q.right || (q.type !== "mcq" && q.type !== "tf")) return;
+            earlier.push({ prompt: q.stem, answer: q.right, where: lesson.where });
+          });
+        });
+      });
+    var warmup = earlier.length ? '<details><summary>Warm up with earlier questions</summary><p>Say the answer before opening each card.</p>' +
+      earlier.slice(-5).map(function (q) {
+        return '<details><summary>' + esc(q.prompt) + '</summary><p>' + md(q.answer) + '</p><small>' + esc(q.where) + '</small></details>';
+      }).join('') + '</details>' : '';
     var refs = L.references && L.references.length ? '<details class="source-pages"><summary>See the original school pages</summary>' + figures({ figures: L.references }) + '</details>' : '';
     frame(
       '<p class="eyebrow">' + esc(L.where) + "</p><h2>" + esc(L.title) + "</h2>" +
       "<p>Choose the sitting for today.</p><div class=\"tiles\">" + sits + "</div>" +
       "<p>Choose the reward for the Then box.</p><div class=\"tiles\">" + rewards + "</div>" +
       '<details class="parent-notes"><summary>Notes for the parent</summary><ul>' + notes + "</ul></details>" +
-      refs +
+      warmup + refs + (mem.misses && Object.keys(mem.misses).length ?
+        '<details class="missed-review"><summary>Review missed questions</summary>' + Object.values(mem.misses).slice(-5).map(function (m) {
+          return '<details><summary>' + esc(m.stem) + '</summary><p>' + esc(m.answer) + '</p></details>';
+        }).join('') + '<label>Export Missed Items (JSON)<textarea id="misses-json" readonly>' + esc(JSON.stringify(Object.values(mem.misses), null, 2)) + '</textarea></label><p><button type="button" id="copy-misses">Copy missed items JSON</button><span id="copy-misses-status" role="status"></span></p></details>' : '') +
       '<div class="row"><button id="surprise">Show the surprise card</button><a class="btn" href="#">Go to all lessons</a></div>',
       1
     );
@@ -462,6 +486,21 @@ table.sheet tbody th, table.sheet thead th:first-child { position: sticky; left:
       on("rw-" + r.id, function () { reward = r; mem.reward = r.id; save(); startPage(); });
     });
     on("surprise", surprisePage);
+    if ($("copy-misses")) on("copy-misses", function () {
+      var box = $("misses-json");
+      if (!box) return;
+      box.focus();
+      box.select();
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(box.value).then(function () {
+          if ($("copy-misses-status")) $("copy-misses-status").textContent = " Copied.";
+        }, function () {
+          if ($("copy-misses-status")) $("copy-misses-status").textContent = " Selected JSON above.";
+        });
+      } else if ($("copy-misses-status")) {
+        $("copy-misses-status").textContent = " Selected JSON above.";
+      }
+    });
   }
   function surprisePage() {
     frame('<div class="fact">' + icon("surprise", "big-ic") + '<div class="lines"><h2>Surprise</h2><p>Today something is different.</p><p>Your parent will tell you what it is.</p></div></div>' +
@@ -493,7 +532,7 @@ table.sheet tbody th, table.sheet thead th:first-child { position: sticky; left:
   function partOf(sc) {
     if (sc.type === "firstthen") return 2;
     if (sc.type === "fact" || sc.type === "pick") return 3;
-    if ((sc.type === "tf" || sc.type === "mcq" || sc.type === "recall" || sc.type === "multi") && !sc.practice) return 5;
+    if ((sc.type === "tf" || sc.type === "mcq" || sc.type === "recall") && !sc.practice) return 5;
     if (sc.type === "sittingdone") return S.sit.parts.indexOf(6) !== -1 ? 6 : S.sit.parts[S.sit.parts.length - 1];
     return 4;
   }
@@ -558,12 +597,11 @@ table.sheet tbody th, table.sheet thead th:first-child { position: sticky; left:
       });
     },
 
-    tf: function (sc, part) { question(sc, part, [{ label: "True", icon: "tick" }, { label: "False", icon: "cross" }], sc.answer === null ? null : (sc.answer ? 0 : 1)); },
+    tf: function (sc, part) { question(sc, part, [{ label: "True", icon: "tick" }, { label: "False", icon: "cross" }], typeof sc.answer === "boolean" ? (sc.answer ? 0 : 1) : null); },
     mcq: function (sc, part) {
       question(sc, part, sc.options.map(function (o, k) { return { label: String.fromCharCode(97 + k) + ". " + o, icon: null, fill: o }; }), sc.answer);
     },
     recall: function (sc, part) { recall(sc, part); },
-    multi: function (sc, part) { multiple(sc, part); },
 
     sort: function (sc, part) { placer(sc, part, false); },
     photosort: function (sc, part) { placer(sc, part, true); },
@@ -605,7 +643,8 @@ table.sheet tbody th, table.sheet thead th:first-child { position: sticky; left:
 
   /* ---------- questions (booklet check, and practice questions inside activities) ---------- */
   function question(sc, part, opts, answer) {
-    var scored = !sc.practice && answer !== null && answer !== undefined;
+    if (!Number.isInteger(answer) || answer < 0 || answer >= opts.length) answer = null;
+    var scored = !sc.practice && answer !== null;
     if (scored && !S.seen[S.i]) { S.seen[S.i] = true; S.total++; }
     var blankIndex = 0, targetBlank = sc.blankIndex || 0;
     var stem = esc(sc.stem).replace(/_{3,}/g, function () {
@@ -640,6 +679,12 @@ table.sheet tbody th, table.sheet thead th:first-child { position: sticky; left:
           if (scored && S.firstTry) S.right++;
           finish(k, "<strong>Yes.</strong> " + md(sc.right));
         } else {
+          if (scored && S.firstTry) {
+            var itemId = JSON.stringify([L.id, sc.fact, sc.stem]);
+            mem.misses = mem.misses || {};
+            mem.misses[itemId] = { itemId: itemId, lesson: L.id, stem: sc.stem, answer: opts[answer].label, fact: sc.fact };
+            save();
+          }
           S.firstTry = false;
           if (sc.fact) RENDER.fact({ id: sc.fact }, part, true);
           else { $("fb").innerHTML = '<div class="feedback">' + md(sc.hint || "Look again and try another answer.") + "</div>"; say(plain(sc.hint || "Try another answer.")); }
@@ -650,42 +695,20 @@ table.sheet tbody th, table.sheet thead th:first-child { position: sticky; left:
 
   /* ---------- move-a-card engine: tap a card then tap its place, or drag it ---------- */
   function recall(sc, part) {
-    if (!S.seen[S.i]) { S.seen[S.i] = true; S.total++; }
     frame('<p class="eyebrow">' + esc(sc.kind) + '</p><h2 class="stem">' + esc(sc.stem) + '</h2>' +
-      '<p>Say your answer first.</p><p class="parent">Parent: listen before showing the answer. Check the meaning, not the exact words.</p>' +
+      '<p>Say your answer first. This is unscored practice.</p><p class="parent">Parent: listen before showing the answer. Check the meaning, not the exact words.</p>' +
       '<button class="primary" id="reveal">Show the answer</button><div id="fb"></div>', part);
     on("reveal", function () {
       $("reveal").disabled = true;
       $("fb").innerHTML = '<div class="feedback">' + md(sc.answer) + '</div><p class="parent">Parent: compare this with the spoken answer.</p>' +
         '<div class="row"><button class="primary" id="matched">Parent: answer matched</button><button id="retry">Practise again</button></div>';
       on("matched", function () {
-        if (S.firstTry) S.right++;
         $("fb").innerHTML = '<div class="feedback"><strong>Checked.</strong> ' + md(sc.answer) + '</div><div class="row end"><button class="primary" id="go">' + nextLabel() + '</button></div>';
         on("go", next);
       });
       on("retry", function () { S.firstTry = false; RENDER.fact({ id: sc.fact }, part, true); });
     });
   }
-  function multiple(sc, part) {
-    var selected = {};
-    if (!S.seen[S.i]) { S.seen[S.i] = true; S.total++; }
-    var tiles = sc.options.map(function (option, index) {
-      return '<button class="tile" id="opt-' + index + '" aria-pressed="false">' + esc(String.fromCharCode(65 + index) + '. ' + option) + '</button>';
-    }).join('');
-    frame('<p class="eyebrow">' + esc(sc.kind) + '</p><h2 class="stem">' + esc(sc.stem) + '</h2>' +
-      '<p>Say your answers. Tap every correct answer.</p><div class="tiles">' + tiles + '</div><button class="primary" id="answer">Check these answers</button><div id="fb"></div>', part);
-    sc.options.forEach(function (_, index) { on('opt-' + index, function () { selected[index] = !selected[index]; $('opt-' + index).setAttribute('aria-pressed', String(selected[index])); }); });
-    on('answer', function () {
-      var correct = sc.options.every(function (_, index) { return !!selected[index] === (sc.answer.indexOf(index) !== -1); });
-      if (!correct) { S.firstTry = false; RENDER.fact({ id: sc.fact }, part, true); return; }
-      if (S.firstTry) S.right++;
-      $('answer').disabled = true;
-      sc.options.forEach(function (_, index) { $('opt-' + index).disabled = true; });
-      $('fb').innerHTML = '<div class="feedback"><strong>Yes.</strong> ' + md(sc.right) + '</div><div class="row end"><button class="primary" id="go">' + nextLabel() + '</button></div>';
-      on('go', next);
-    });
-  }
-
   function makeMovable(root, onDrop) {
     var selected = null;
     var lastDrag = 0;
@@ -1134,7 +1157,6 @@ table.sheet tbody th, table.sheet thead th:first-child { position: sticky; left:
     word: function (stem, bank, answer, fact, right) { return { type: "mcq", kind: CW, stem: stem, options: bank, answer: answer, fact: fact, right: right }; },
     match: function (stem, options, answer, fact, right) { return { type: "mcq", kind: MA, stem: stem, options: options, answer: answer, fact: fact, right: right }; },
     recall: function (stem, answer, fact) { return { type: "recall", kind: "Say your answer", stem: stem, answer: answer, fact: fact }; },
-    multi: function (stem, options, answer, fact, right) { return { type: "multi", kind: "Choose all correct answers", stem: stem, options: options, answer: answer, fact: fact, right: right }; },
     /* a question whose answer is not written in the booklet: shown, never scored */
     open: function (kind, stem, options) {
       return { type: kind === "tf" ? "tf" : "mcq", kind: kind === "tf" ? TF : MC, stem: stem, options: options, answer: null };
@@ -1142,22 +1164,22 @@ table.sheet tbody th, table.sheet thead th:first-child { position: sticky; left:
     practice: function (stem, options, answer, right, hint) { return { type: "mcq", practice: true, kind: "Practice", stem: stem, options: options, answer: answer, right: right, hint: hint }; }
   };
 
-  /* Murad: Primary 6, autistic, about 10 minutes a sitting, speaks his answers.
+  /* Grade 6: Primary 6, autistic, about 10 minutes a sitting, speaks his answers.
      Three sittings per lesson: learn the cards, do the activities, answer the booklet questions. */
-  window.murad = function (d) {
+  window.grade6 = function (d) {
     window.LESSONS[d.id] = {
-      id: d.id, order: d.order, child: "Murad", grade: "Primary 6", subject: d.subject || "ICT", dir: d.dir || "ltr", where: d.where, title: d.title,
+      id: d.id, order: d.order, child: "Grade 6 (2026–2027)", grade: "Primary 6", subject: d.subject || "ICT", dir: d.dir || "ltr", where: d.where, title: d.title,
       sittingMinutes: 10,
       rewards: [
         { id: "game", label: "Minecraft or Roblox time", icon: "game" },
         { id: "snack", label: "Favourite snack or drink", icon: "snack" }
       ],
       answerHint: "Say your answer. Then tap it.",
-      homework: "Parent: now Murad writes the same answers in the Questions part of this lesson in his booklet. The school test uses the same questions.",
+      homework: "Parent: now Grade 6 writes the same answers in the Questions part of this lesson in his booklet. The school test uses the same questions.",
       parentNotes: [
         "One sitting is about **10 minutes**. Do one sitting, then give the reward.",
         "Read each card aloud. **Wait 10 seconds.** If you repeat, use **the same words**.",
-        "Murad **says** his answer first, then taps it.",
+        "The student **says** his answer first, then taps it.",
         "A wrong answer shows the card again, then the same question again. There is no red cross and no sound.",
         "Real-device steps are done with you beside him. Every real step also has an on-screen version, so a skipped step is still covered.",
         "The surprise card is for days when the plan changes."
@@ -1171,15 +1193,15 @@ table.sheet tbody th, table.sheet thead th:first-child { position: sticky; left:
     };
   };
 
-  /* Jimmy: Primary 5, reads very well, 15 to 20 minutes a sitting, answers on screen then in his binder.
+  /* Grade 5: Primary 5, reads very well, 15 to 20 minutes a sitting, answers on screen then in his binder.
      Two sittings per lesson. They can be done back to back in one go. */
-  window.jimmy = function (d) {
+  window.grade5 = function (d) {
     window.LESSONS[d.id] = {
-      id: d.id, order: d.order, child: "Jimmy", grade: "Primary 5", subject: d.subject || "ICT", dir: d.dir || "ltr", where: d.where, title: d.title,
+      id: d.id, order: d.order, child: "Grade 5 (2026–2027)", grade: "Primary 5", subject: d.subject || "ICT", dir: d.dir || "ltr", where: d.where, title: d.title,
       sittingMinutes: 20,
       rewards: [{ id: "game", label: "Game or screen time", icon: "game" }],
       answerHint: "Read the question. Tap your answer.",
-      homework: "Parent: now Jimmy writes the same answers in the Questions part of this lesson in his binder. The school test uses the same questions.",
+      homework: "Parent: now Grade 5 writes the same answers in the Questions part of this lesson in his binder. The school test uses the same questions.",
       parentNotes: [
         "One sitting is **15 to 20 minutes**. Both sittings can be done in one go: tap **Start sitting 2** at the end of sitting 1.",
         "Wait **10 seconds** after each question. If you repeat, use **the same words**.",
@@ -1198,19 +1220,19 @@ table.sheet tbody th, table.sheet thead th:first-child { position: sticky; left:
 </script><script>
 /* Grade 5 Social Studies starter. Ministry reference edition: 2025-26.
    Printed pp. 8-11 (PDF pp. 9-12). English explanations and original practice.
-   Jimmy's 2026-27 school booklet has not been supplied: these are not its questions. */
+   The student’s 2026-27 school booklet has not been supplied: these are not its questions. */
 (function(){
  'use strict';
- var id='jimmy-social-studies-t1-l1';
+ var id='grade5-social-studies-t1-l1';
  function fact(id,term,lines,prompt,options,answer,right,figure){return {id:id,term:term,icon:'book',lines:lines,pick:{prompt:prompt,options:options.map(function(label){return {label:label,icon:'book'};}),answer:answer,right:right},figure:figure};}
  function question(stem,options,answer,fact,right){var q=Q.mcq(stem,options,answer,fact,right);q.kind='Practice · say it, then tap';return q;}
- jimmy({id:id,order:11,subject:'Social Studies',dir:'ltr',
+ grade5({id:id,order:11,subject:'Social Studies',dir:'ltr',
   where:'Unit 1 · Lesson 1 · Ministry reference 2025–26 · pp. 8–11',
   title:'Egypt’s coordinates · موقع مصر الفلكي',
   notes:[
-   'This starter uses the **2025–26 Ministry reference book**, printed pages **8–11**. It has not yet been matched to Jimmy’s 2026–27 school booklet.',
+   'This starter uses the **2025–26 Ministry reference book**, printed pages **8–11**. It has not yet been matched to the student’s 2026–27 school booklet.',
    'The explanations are in **English**, with the important **Arabic terms** alongside them.',
-   'These are **new practice questions**. Jimmy’s exact school questions will be added when the school pages are supplied.',
+   'These are **new practice questions**. The student’s exact school questions will be added when the school pages are supplied.',
    'The time activity uses the book’s **simplified longitude model**. It does not show today’s clock times or daylight-saving changes.',
    'The Ministry preface says numbers, dates and enrichment activities are illustrative rather than examination targets. Use the teacher’s instructions to set the assessment scope.'
   ],
@@ -1281,7 +1303,7 @@ table.sheet tbody th, table.sheet thead th:first-child { position: sticky; left:
  });
  var L=window.LESSONS[id];
  L.sittings[1].label='Practice and review';
- L.homework='Parent: ask Jimmy to explain one latitude fact and one longitude fact. Match this reference lesson with his school worksheet when that worksheet is supplied.';
+ L.homework='Parent: ask the student to explain one latitude fact and one longitude fact. Match this reference lesson with his school worksheet when that worksheet is supplied.';
  L.source={edition:'2025–26 reference; school year 2026–27 not yet matched',printedPages:[8,9,10,11],pdfPages:[9,10,11,12],url:'https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Primary/Primary5/Term1/StudentBook/Social_prim5_T1.pdf',sha256:'d2712bc7be89d5a70f5dfd0b62bc1025504be36fc874ff8949e9835fe202b580',practice:'Original questions, not copied school exercises'};
 })();
 

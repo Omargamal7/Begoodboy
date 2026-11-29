@@ -62,7 +62,7 @@
     check("F. Give Reasons for the Following", 5, "A cat and a fish can digest food even though their digestive systems are not arranged in exactly the same way.", ["Both systems break down food, absorb nutrients and get rid of waste.", "Neither animal needs food.", "Both animals use lungs to digest food."], 0, "animals", "The organs are arranged differently, but **both systems do the same jobs**: digest food, absorb nutrients and remove waste.")
   ];
 
-  grade-6({
+  grade6({
     id: "grade6-science-t3-l1", order: 31, subject: "Science",
     where: "Chapter 3 · Lesson 3-1 · Binder pp. 20-22 / exercises pp. 86-87",
     title: "Digestion and How Does It Work?", doLabel: "Follow and match",
@@ -157,7 +157,7 @@
   salivaChecks[3].blankIndex = 2;
   salivaChecks[4].blankIndex = 3;
 
-  grade-6({
+  grade6({
     id: "grade6-science-t3-l2", order: 32, subject: "Science",
     where: "Chapter 3 · Lesson 3-2 · Binder p. 23 / exercises pp. 88-89",
     title: "The Function of the Saliva", doLabel: "Sort and follow",

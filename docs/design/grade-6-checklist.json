@@ -1,0 +1,385 @@
+{
+  "source": "docs/design/grade-6-design-guide.md",
+  "criteria": [
+    {
+      "number": 1,
+      "criterion": "Are the title, content area and Back/Next buttons in the same position, with the same labels, as on every other page?",
+      "sourceLine": 260
+    },
+    {
+      "number": 2,
+      "criterion": "After he selects an option, does the page stay still until he presses a clearly labelled button?",
+      "sourceLine": 261
+    },
+    {
+      "number": 3,
+      "criterion": "Does every screen show \"Part X of Y\" or \"Question X of Y\"?",
+      "sourceLine": 262
+    },
+    {
+      "number": 4,
+      "criterion": "Does the first screen list the lesson parts and the number of questions?",
+      "sourceLine": 263
+    },
+    {
+      "number": 5,
+      "criterion": "Does every button name its action (e.g., \"Check my answer\", \"Next question\"), with no \"Click here\"?",
+      "sourceLine": 264
+    },
+    {
+      "number": 6,
+      "criterion": "Is the page free of idioms, metaphors, sarcasm and jokes?",
+      "sourceLine": 265
+    },
+    {
+      "number": 7,
+      "criterion": "Is every paragraph three sentences or fewer, with lists used for steps?",
+      "sourceLine": 266
+    },
+    {
+      "number": 8,
+      "criterion": "Does every new subject word have a short definition or glossary pop-up on the same screen?",
+      "sourceLine": 267
+    },
+    {
+      "number": 9,
+      "criterion": "Can each sentence be read only one way (checked by a second adult reader)?",
+      "sourceLine": 268
+    },
+    {
+      "number": 10,
+      "criterion": "Does each key idea have one directly related picture or diagram next to it?",
+      "sourceLine": 269
+    },
+    {
+      "number": 11,
+      "criterion": "Does every image directly show the object or idea named in the text?",
+      "sourceLine": 270
+    },
+    {
+      "number": 12,
+      "criterion": "Does every informative image have alt text that states what it shows?",
+      "sourceLine": 271
+    },
+    {
+      "number": 13,
+      "criterion": "Does every icon have a visible text label next to it?",
+      "sourceLine": 272
+    },
+    {
+      "number": 14,
+      "criterion": "Does the page use no more than a few calm colours, with no neon or saturated colour blocks?",
+      "sourceLine": 273
+    },
+    {
+      "number": 15,
+      "criterion": "Does all text pass an automated WCAG 1.4.3 contrast check?",
+      "sourceLine": 274
+    },
+    {
+      "number": 16,
+      "criterion": "Is right/wrong also shown with a word (e.g., \"Correct\") and a shape or icon?",
+      "sourceLine": 275
+    },
+    {
+      "number": 17,
+      "criterion": "Is there a visible control to switch to at least one alternative colour theme?",
+      "sourceLine": 276
+    },
+    {
+      "number": 18,
+      "criterion": "Is the page free of any animation, video or sound that starts by itself?",
+      "sourceLine": 277
+    },
+    {
+      "number": 19,
+      "criterion": "Is the page free of anything that flashes more than three times in one second?",
+      "sourceLine": 278
+    },
+    {
+      "number": 20,
+      "criterion": "Does every sound start only when he presses a button, with a visible stop control?",
+      "sourceLine": 279
+    },
+    {
+      "number": 21,
+      "criterion": "Is there a setting that turns off all non-essential animation (and is it honoured)?",
+      "sourceLine": 280
+    },
+    {
+      "number": 22,
+      "criterion": "Does the wrong-answer message state the correct answer, give one reason, and link to the lesson section?",
+      "sourceLine": 281
+    },
+    {
+      "number": 23,
+      "criterion": "Can he return to the lesson and try the question again without losing points or progress?",
+      "sourceLine": 282
+    },
+    {
+      "number": 24,
+      "criterion": "Does every correct answer get immediate positive feedback in the same place and style?",
+      "sourceLine": 283
+    },
+    {
+      "number": 25,
+      "criterion": "Does feedback always appear in the same screen location with the same layout?",
+      "sourceLine": 284
+    },
+    {
+      "number": 26,
+      "criterion": "Is there a review screen listing his answers before he finishes?",
+      "sourceLine": 285
+    },
+    {
+      "number": 27,
+      "criterion": "Does the page include his chosen interest in a way he has confirmed he likes?",
+      "sourceLine": 286
+    },
+    {
+      "number": 28,
+      "criterion": "Is there a predictable reward (e.g., a block added to a build) after correct answers or completed sections?",
+      "sourceLine": 287
+    },
+    {
+      "number": 29,
+      "criterion": "Can every question be answered without any Minecraft knowledge, with reward screens appearing only between sections?",
+      "sourceLine": 288
+    },
+    {
+      "number": 30,
+      "criterion": "Is the Minecraft-style theme limited to the frame and rewards, and has his inclusion team agreed it?",
+      "sourceLine": 289
+    },
+    {
+      "number": 31,
+      "criterion": "Does every text block, question and answer option have a \"Read aloud\" button that only plays when pressed?",
+      "sourceLine": 290
+    },
+    {
+      "number": 32,
+      "criterion": "Does the read-aloud highlight each word or sentence as it is spoken?",
+      "sourceLine": 291
+    },
+    {
+      "number": 33,
+      "criterion": "Does the page declare its language, and is every Arabic or English passage inside the other language marked with its own language?",
+      "sourceLine": 292
+    },
+    {
+      "number": 34,
+      "criterion": "Do key Arabic words that read-aloud must pronounce carry diacritics?",
+      "sourceLine": 293
+    },
+    {
+      "number": 35,
+      "criterion": "Are there visible voice and speed controls for read-aloud?",
+      "sourceLine": 294
+    },
+    {
+      "number": 36,
+      "criterion": "Is the page free of any countdown, timer or automatic timeout?",
+      "sourceLine": 295
+    },
+    {
+      "number": 37,
+      "criterion": "Can he stop after any part and return later to the same place without losing answers?",
+      "sourceLine": 296
+    },
+    {
+      "number": 38,
+      "criterion": "Is a progress indicator visible on every screen?",
+      "sourceLine": 297
+    },
+    {
+      "number": 39,
+      "criterion": "Has the session and break length been set using his inclusion team's recommendation?",
+      "sourceLine": 298
+    },
+    {
+      "number": 40,
+      "criterion": "Are all items multiple choice or True/False, in the same layout as his school's papers?",
+      "sourceLine": 299
+    },
+    {
+      "number": 41,
+      "criterion": "Does each MCQ have the agreed number of options (3, or the school's number), used consistently?",
+      "sourceLine": 300
+    },
+    {
+      "number": 42,
+      "criterion": "Is every stem free of NOT/EXCEPT (or, if present, is it in bold capitals)?",
+      "sourceLine": 301
+    },
+    {
+      "number": 43,
+      "criterion": "Is every item free of \"all of the above\" and \"none of the above\"?",
+      "sourceLine": 302
+    },
+    {
+      "number": 44,
+      "criterion": "Is each wrong option a mistake a Grade 6 student could realistically make?",
+      "sourceLine": 303
+    },
+    {
+      "number": 45,
+      "criterion": "Are all options of one item roughly the same length and grammatical form?",
+      "sourceLine": 304
+    },
+    {
+      "number": 46,
+      "criterion": "Would a second adult agree no item is designed to mislead?",
+      "sourceLine": 305
+    },
+    {
+      "number": 47,
+      "criterion": "Does each True/False statement test exactly one fact that is fully true or fully false?",
+      "sourceLine": 306
+    },
+    {
+      "number": 48,
+      "criterion": "Is every True/False statement free of always/never/all/none (unless they appear equally in true and false items)?",
+      "sourceLine": 307
+    },
+    {
+      "number": 49,
+      "criterion": "Is every True/False statement free of \"not\", \"no\" and double negatives?",
+      "sourceLine": 308
+    },
+    {
+      "number": 50,
+      "criterion": "Is every item free of combination options like \"1 and 3 only\"?",
+      "sourceLine": 309
+    },
+    {
+      "number": 51,
+      "criterion": "Can each option be selected with a large tap target and with the keyboard?",
+      "sourceLine": 310
+    },
+    {
+      "number": 52,
+      "criterion": "Does each screen present only one lesson idea or one question?",
+      "sourceLine": 311
+    },
+    {
+      "number": 53,
+      "criterion": "Does each section have a heading and visible space separating it from the next?",
+      "sourceLine": 312
+    },
+    {
+      "number": 54,
+      "criterion": "Are the instruction, question and all options visible together on one screen?",
+      "sourceLine": 313
+    },
+    {
+      "number": 55,
+      "criterion": "Is the screen free of ads, side panels, pop-ups and unrelated links?",
+      "sourceLine": 314
+    },
+    {
+      "number": 56,
+      "criterion": "Do Arabic pages have dir=\"rtl\" and lang=\"ar\" on the html tag, and render text, buttons and tables right-to-left?",
+      "sourceLine": 315
+    },
+    {
+      "number": 57,
+      "criterion": "Is every embedded English phrase in Arabic text (and vice versa) marked with its language?",
+      "sourceLine": 316
+    },
+    {
+      "number": 58,
+      "criterion": "Has the inclusion team confirmed which language(s) each lesson page should use for him?",
+      "sourceLine": 317
+    },
+    {
+      "number": 59,
+      "criterion": "Can the whole lesson and quiz be completed using only Tab, Enter/Space and arrow keys?",
+      "sourceLine": 318
+    },
+    {
+      "number": 60,
+      "criterion": "Is there a clearly visible outline on whichever control has focus?",
+      "sourceLine": 319
+    },
+    {
+      "number": 61,
+      "criterion": "Does a screen reader announce the question and each option's label when tabbing through?",
+      "sourceLine": 320
+    },
+    {
+      "number": 62,
+      "criterion": "Is the page free of any learning-style label or style-matched version?",
+      "sourceLine": 321
+    },
+    {
+      "number": 63,
+      "criterion": "Is the page free of anything that plays or moves by itself?",
+      "sourceLine": 322
+    },
+    {
+      "number": 64,
+      "criterion": "Is the page free of flashing above three times per second?",
+      "sourceLine": 323
+    },
+    {
+      "number": 65,
+      "criterion": "Is the page free of neon colours, busy backgrounds and decorative clutter?",
+      "sourceLine": 324
+    },
+    {
+      "number": 66,
+      "criterion": "Is the page free of idioms and figurative language?",
+      "sourceLine": 325
+    },
+    {
+      "number": 67,
+      "criterion": "Is the page free of timers and time pressure?",
+      "sourceLine": 326
+    },
+    {
+      "number": 68,
+      "criterion": "Is wrong-answer feedback silent (or a soft, user-enabled sound) and free of penalties and alarm imagery?",
+      "sourceLine": 327
+    },
+    {
+      "number": 69,
+      "criterion": "Is every right/wrong signal shown with text plus an icon, not colour alone?",
+      "sourceLine": 328
+    },
+    {
+      "number": 70,
+      "criterion": "Is every item free of \"all of the above\" and \"none of the above\" options?",
+      "sourceLine": 329
+    },
+    {
+      "number": 71,
+      "criterion": "Is every stem and statement free of negatives (or are unavoidable ones in bold capitals)?",
+      "sourceLine": 330
+    },
+    {
+      "number": 72,
+      "criterion": "Is every item free of deliberately misleading wording?",
+      "sourceLine": 331
+    },
+    {
+      "number": 73,
+      "criterion": "Is every True/False statement free of absolute words used as clues?",
+      "sourceLine": 332
+    },
+    {
+      "number": 74,
+      "criterion": "Is every item free of combination options?",
+      "sourceLine": 333
+    },
+    {
+      "number": 75,
+      "criterion": "Does every image literally show what the text says?",
+      "sourceLine": 334
+    },
+    {
+      "number": 76,
+      "criterion": "Is every button labelled with its action in words?",
+      "sourceLine": 335
+    }
+  ]
+}

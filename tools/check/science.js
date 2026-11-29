@@ -25,16 +25,19 @@ const links=JSON.parse(fs.readFileSync(path.join(pack,'lesson-list.json'),'utf8'
     await page.click('#card #go');
    }
    if(width===360){
-    let recallShot=false,multiShot=false;
+    let recallShot=false;
     for(let n=0;n<L.sittings.length;n++){
-     const screens=L.sittings[n].screens;if(!screens.some(s=>['recall','multi'].includes(s.type)))continue;
+     const screens=L.sittings[n].screens;if(screens.some(s=>s.type==='multi'))throw Error(x.id+' contains a multi-answer question');if(!screens.some(s=>s.type==='recall'))continue;
      await page.click('#sit-'+(n+1));await page.click('#go');
      for(const sc of screens){
       if(sc.type==='recall'){await page.click('#reveal');if(!recallShot){await page.screenshot({path:path.join(qa,'recall-answer.png'),fullPage:true});await page.click('#retry');await page.click('#go');await page.click('#reveal');recallShot=true;}await page.click('#matched');}
-      else if(sc.type==='multi'){if(!multiShot){await page.click('#answer');assert(/again/i.test(await page.textContent('.eyebrow')),'Empty multi did not retry');await page.click('#go');multiShot=true;}for(const i of sc.answer)await page.click('#opt-'+i);await page.click('#answer');await page.screenshot({path:path.join(qa,'choose-all.png'),fullPage:true});}
       else await page.click('#opt-'+(sc.answer===null?0:sc.type==='tf'?(sc.answer?0:1):sc.answer));
       await fits(x.id+' question');await page.click('#fb #go');
-     }await page.click('#card #go');
+     }
+     const scored=screens.filter(sc=>!sc.practice && sc.answer!=null && ['tf','mcq'].includes(sc.type)).length;
+     const summary=await page.textContent('#card');
+     assert(scored ? summary.includes('Right the first time'+scored+' of '+scored) : !summary.includes('Right the first time'),x.id+' incorrect score');
+     await page.click('#card #go');
     }
    }
   }

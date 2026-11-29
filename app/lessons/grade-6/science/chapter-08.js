@@ -31,7 +31,7 @@ window.LESSONS["grade6-science-t8-l1"] = {
     "Real-device steps are done with you beside him. Every real step also has an on-screen version, so a skipped step is still covered.",
     "The surprise card is for days when the plan changes.",
     "Original book pages are available below. Questions follow the book’s order.",
-    "For written questions: the student says the answer before revealing it. Parent checks the meaning and chooses whether to practise again.",
+    "For written questions: Grade 6 says the answer before revealing it. Parent checks the meaning and chooses whether to practise again.",
     "Investigations are practised on screen using the book’s observations. No real experiment is needed.",
     "Unscored questions: p. 114 Try 2: This asks for the learner’s own prediction. Discuss without a score. p. 115 A. Choose the Correct Answer 5: The book states that food can be scarce and that foxes eat small animals, but does not give this particular prediction. Check with the teacher.",
     "The energy-dependence and carnivore definitions are borrowed from pages 50-51. Pages 54 and 55 use different Nile chain examples; each is kept as its own example."

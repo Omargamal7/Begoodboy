@@ -1,0 +1,36 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>كان وأخواتها</title><style>body{font:1.12rem/1.6 system-ui;color:#153344;background:#f6f9f9;max-width:44rem;margin:auto;padding:1rem}section,details,fieldset{background:white;border:1px solid #a6b9bd;border-radius:.6rem;margin:1rem 0;padding:1rem}summary,button{cursor:pointer}button{font:inherit;padding:.6rem;margin:.2rem}small{display:block;overflow-wrap:anywhere}textarea{width:96%;height:7rem}</style>
+<a href="../../../index.html">Study hub</a><main><h1 dir="auto">كان وأخواتها</h1><p dir="auto">تدريب على جزء النحو من اختبار نوفمبر</p>
+
+<h2>Study with a parent</h2><section dir="auto" lang="ar"><details><summary>الجو معتدلٌ. كان الجو معتدلًا.</summary><p>الجو اسم كان، ومعتدلًا خبر كان.</p><small><a href="../sources/booklet-term1-revised.pdf#page=62">booklet-term1-revised.pdf · PDF 62 · printed 65</a></small></details><details><summary>كان الجو معتدلًا.</summary><p>معتدلًا خبر كان مفرد.</p><small><a href="../sources/booklet-term1-revised.pdf#page=64">booklet-term1-revised.pdf · PDF 64 · printed 67</a></small></details></section>
+<h2>Try it yourself</h2><fieldset data-item="0"><legend dir="auto">كان الجو معتدلًا. ما نوع خبر كان؟</legend><button data-answer="0">مفرد</button><button data-answer="1">جملة اسمية</button><button data-answer="2">جملة فعلية</button><p aria-live="polite"></p><small><a href="../sources/booklet-term1-revised.pdf#page=64">booklet-term1-revised.pdf · PDF 64 · printed 67</a></small></fieldset><p>Spoken practice · unscored</p><div dir="auto"><details><summary>قل الجملة بعد إدخال كان على «الجو معتدلٌ».</summary><p>كان الجو معتدلًا.</p><small><a href="../sources/booklet-term1-revised.pdf#page=62">booklet-term1-revised.pdf · PDF 62 · printed 65</a></small></details></div>
+<p id="score" role="status"></p><p><button id="read">Read the lesson aloud</button><button id="stop">Stop reading</button></p><p role="status" id="speech"></p><details><summary>Missed items</summary><textarea readonly aria-label="Copy missed items"></textarea></details></main>
+<script>
+const items=[{"type":"mcq","prompt":"كان الجو معتدلًا. ما نوع خبر كان؟","options":["مفرد","جملة اسمية","جملة فعلية"],"answer":0,"pdf":64,"printed":67,"verifiedBy":"image"},{"type":"recall","prompt":"قل الجملة بعد إدخال كان على «الجو معتدلٌ».","answer":"كان الجو معتدلًا.","pdf":62,"printed":65,"verifiedBy":"image"}];
+const key="revision:grade-6/arabic/2026-11-29/kana";
+let first={};try{first=JSON.parse(localStorage.getItem(key))||{};}catch{}
+function refresh(){
+ const ids=Object.keys(first).filter(i=>items[i] && items[i].prompt===first[i].prompt && items[i].type!=='recall');
+ document.querySelector('#score').textContent='First try: '+ids.filter(i=>first[i].right).length+' of '+ids.length;
+ document.querySelector('textarea').value=JSON.stringify(ids.filter(i=>!first[i].right).map(i=>({prompt:items[i].prompt,pdf:items[i].pdf,source:"grade-6/arabic/sources/booklet-term1-revised.pdf"})),null,2);
+}
+for(const group of document.querySelectorAll('fieldset')){
+ const i=group.dataset.item,q=items[i];group.onclick=e=>{
+ if(!e.target.matches('button'))return;
+ const right=Number(e.target.dataset.answer)===q.answer;
+ if(first[i]?.prompt!==q.prompt){first[i]={prompt:q.prompt,right};try{localStorage.setItem(key,JSON.stringify(first));}catch{}}
+ group.querySelector('p').textContent=right?'Correct.':'Check the source page and try again.';
+ refresh();
+ };
+}
+document.querySelector('#read').onclick=()=>{
+ const synth=window.speechSynthesis, lang="ar";
+ const voice=synth?.getVoices().find(v=>v.localService && v.lang.split('-')[0]===lang);
+ if(!voice){document.querySelector('#speech').textContent='No offline voice is available for this language.';return;}
+ synth.cancel();
+ const message=new SpeechSynthesisUtterance(Array.from(document.querySelectorAll('h1, summary, legend')).map(e=>e.textContent).join('. '));
+ message.lang=lang;message.voice=voice;synth.speak(message);
+};
+document.querySelector('#stop').onclick=()=>window.speechSynthesis?.cancel();
+refresh();
+</script></html>

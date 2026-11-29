@@ -1,0 +1,18 @@
+{
+  "grade": "grade-6",
+  "subject": "arabic",
+  "assessment": "2026-11-29",
+  "slug": "kana",
+  "title": "كان وأخواتها",
+  "lang": "ar",
+  "scope": "تدريب على جزء النحو من اختبار نوفمبر",
+  "source": "grade-6/arabic/sources/booklet-term1-revised.pdf",
+  "cards": [
+    {"prompt":"الجو معتدلٌ. كان الجو معتدلًا.","answer":"الجو اسم كان، ومعتدلًا خبر كان.","pdf":62,"printed":65,"verifiedBy":"image"},
+    {"prompt":"كان الجو معتدلًا.","answer":"معتدلًا خبر كان مفرد.","pdf":64,"printed":67,"verifiedBy":"image"}
+  ],
+  "items": [
+    {"type":"mcq","prompt":"كان الجو معتدلًا. ما نوع خبر كان؟","options":["مفرد","جملة اسمية","جملة فعلية"],"answer":0,"pdf":64,"printed":67,"verifiedBy":"image"},
+    {"type":"recall","prompt":"قل الجملة بعد إدخال كان على «الجو معتدلٌ».","answer":"كان الجو معتدلًا.","pdf":62,"printed":65,"verifiedBy":"image"}
+  ]
+}

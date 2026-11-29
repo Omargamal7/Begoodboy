@@ -31,7 +31,7 @@ window.LESSONS["grade6-science-t1-l1"] = {
     "Real-device steps are done with you beside him. Every real step also has an on-screen version, so a skipped step is still covered.",
     "The surprise card is for days when the plan changes.",
     "Original book pages are available below. Questions follow the book’s order.",
-    "For written questions: the student says the answer before revealing it. Parent checks the meaning and chooses whether to practise again.",
+    "For written questions: Grade 6 says the answer before revealing it. Parent checks the meaning and chooses whether to practise again.",
     "Investigations are practised on screen using the book’s observations. No real experiment is needed."
   ],
   "facts": [
@@ -749,7 +749,7 @@ window.LESSONS["grade6-science-t1-l2"] = {
     "Real-device steps are done with you beside him. Every real step also has an on-screen version, so a skipped step is still covered.",
     "The surprise card is for days when the plan changes.",
     "Original book pages are available below. Questions follow the book’s order.",
-    "For written questions: the student says the answer before revealing it. Parent checks the meaning and chooses whether to practise again.",
+    "For written questions: Grade 6 says the answer before revealing it. Parent checks the meaning and chooses whether to practise again.",
     "Investigations are practised on screen using the book’s observations. No real experiment is needed.",
     "Unscored questions: p. 77 F. Give reasons for the following 2: Page 5 states equal amounts, but does not explain why. Check the reason with the teacher. p. 77 F. Give reasons for the following 3: Page 6 shows the inverted jar but does not explain the reason. Check with the teacher.",
     "Combustion and continuous fresh air are borrowed from pages 3-4. More oxygen causing faster, hotter burning is borrowed from page 11."
@@ -1715,7 +1715,7 @@ window.LESSONS["grade6-science-t1-l3"] = {
     "Real-device steps are done with you beside him. Every real step also has an on-screen version, so a skipped step is still covered.",
     "The surprise card is for days when the plan changes.",
     "Original book pages are available below. Questions follow the book’s order.",
-    "For written questions: the student says the answer before revealing it. Parent checks the meaning and chooses whether to practise again.",
+    "For written questions: Grade 6 says the answer before revealing it. Parent checks the meaning and chooses whether to practise again.",
     "Investigations are practised on screen using the book’s observations. No real experiment is needed.",
     "Unscored questions: p. 81 F. Give Reasons for the Following 4: Page 8 describes the comparison but does not state why the two jars are needed. Check the reason with the teacher.",
     "Closed-jar and fresh-air facts used in the checks are borrowed from pages 3-4. Page 81 E2 prints two conditions together; both are retained. Page 79 A6 has three printed options, labelled a, b and d; all three are retained."

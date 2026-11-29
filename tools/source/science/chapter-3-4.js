@@ -1,4 +1,4 @@
-const {f,p,m,t,r,ms,u,lesson} = require('../science-author');
+const {f,p,m,t,r,u,lesson} = require('../science-author');
 lesson('3-3', [
  f('Absorption', ['**Absorption** moves digested nutrients and water from the intestine into the blood.', 'Most absorption happens in the **small intestine**.', 'Digestion makes nutrients **small and simple** first.', 'The body uses nutrients for **energy, growth and repair**.']),
  f('Villi', ['**Villi** are tiny bumps on the inner wall of the small intestine.', 'They increase the **surface area** for efficient absorption.', 'Villi contain many **blood vessels**.', 'Nutrients and water enter the blood vessels.']),
@@ -49,7 +49,7 @@ lesson('4-1', [
 ], [['Heart','Pump blood'],['Blood vessels','Carry blood between body parts'],['Blood','Transport oxygen, nutrients and wastes']], ['Heart pumps oxygen-rich blood','Body cells get oxygen and nutrients','Blood collects carbon dioxide and wastes','Blood returns to the heart','Blood goes to the lungs for gas exchange','Oxygen-rich blood returns to the heart'], () => {
  p(93,'Try');
  r('What is the organ that works like a pump to send blood to the whole body?','Heart.',0);
- ms('What are the important things that blood carries to the whole body? Choose all correct answers from below.',['Oxygen','Carbon dioxide','Nutrients','Muscles'],[0,2],1);
+ r('What are the important things that blood carries to the whole body?','Oxygen and nutrients.',1);
  m('Why does your pulse become faster after exercising? Choose the correct answer from below.',['To let the blood rest slowly.','To carry more oxygen and nutrients to the whole body quickly.','Because there are not enough nutrients.'],1,5);
  p(93,'Exercise');
  m('Which statement correctly explains the heart? Choose the correct answer from below.',['The heart plays a role in digesting the food we eat.','The heart is constantly beating to pump out blood.','The heart plays a role in storing nutrients.'],1,0);
@@ -135,7 +135,7 @@ lesson('4-3', [
  r('What is the liquid waste produced in (1) called?','Urine.',2);
  r('How many of (1) are there in the body?','Two kidneys.',1);
  p(98,'Exercise');
- ms('Choose 2 organs that are inside the chest of the human body.',['Stomach','Heart','Lungs','Large intestine','Small intestine'],[1,2],0);
+ r('Name two organs that are inside the chest of the human body.','Heart and lungs.',0);
  m('Among the following organs, which one has one on each side of the body, for a total of two? Choose the correct answer from below.',['Lungs','Stomach','Heart','Small intestine'],0,0);
  p(99,'Exercise continued');
  m('Which statement correctly explains how the kidneys work? Choose the correct answer.',['It absorbs oxygen from the blood.','It pumps blood to the whole body.','It takes out waste products from the blood.'],2,2);

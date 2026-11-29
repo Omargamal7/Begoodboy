@@ -1,8 +1,9 @@
 'use strict';
+const writeOutput = require('./output.cjs');
 const fs=require('fs'),path=require('path');
 const root=path.resolve(__dirname,'../..'),shared=path.join(root,'app/activities/shared');
 const base=path.join(shared,'english-revision');
-const write=(p,s)=>{fs.mkdirSync(path.dirname(p),{recursive:true});fs.writeFileSync(p,s);};
+const write=(p,s)=>{writeOutput(p,s);};
 const replace=(s,a,b)=>{if(!s.includes(a))throw Error('Missing class build anchor: '+a.slice(0,80));return s.replace(a,b);};
 const css=fs.readFileSync(path.join(base,'app.css'),'utf8')+'\n'+fs.readFileSync(path.join(shared,'english-class-arabic.css'),'utf8');
 const helpers=fs.readFileSync(path.join(shared,'english-class-arabic.js'),'utf8');
@@ -66,8 +67,17 @@ for(const [level,folder] of [[5,'grade-5'],[6,'grade-6']]){
  const text=JSON.stringify(d);if(/\(2026–2027\)|School Portal/i.test(text))throw Error('Personal label remains in grade '+level);
  write(path.join(root,'app/activities/class','grade'+level,'data.json'),JSON.stringify(d,null,2)+'\n');
  const pages=JSON.parse(fs.readFileSync(path.join(root,folder,'english/sources/assessment-pages.json'),'utf8'));
+ const pageRefs={};
+ for(const [k,uri] of Object.entries(pages)){
+  const m=String(uri).match(/^data:image\/([a-z0-9+.-]+);base64,([A-Za-z0-9+/=]+)$/i);
+  if(!m) throw Error('Expected base64 image data URI');
+  const ext=m[1]==='jpeg'?'jpg':m[1].toLowerCase();
+  const name='page-'+String(k).padStart(2,'0')+'.'+ext;
+  writeOutput(path.join(root,folder,'english/packs/images',name),Buffer.from(m[2],'base64'));
+  pageRefs[k]='../images/'+name;
+ }
  const json=x=>JSON.stringify(x).replace(/</g,'\\u003c');
- const html=template.replaceAll('__CHILD__',d.child).replaceAll('__GRADE__',d.grade).replace('/*__STYLE__*/',css).replace('/*__DATA__*/',json(d)).replace('/*__ASSETS__*/',json(pages)).replace('/*__APP__*/',js);
+ const html=template.replaceAll('__CHILD__',d.child).replaceAll('__GRADE__',d.grade).replace('/*__STYLE__*/',css).replace('/*__DATA__*/',json(d)).replace('/*__ASSETS__*/',json(pageRefs)).replace('/*__APP__*/',js);
  write(path.join(root,folder,'english/packs/class/october-arabic-help.html'),html);
  console.log(JSON.stringify({grade:level,items:d.sections.reduce((n,s)=>n+s.items.length,0),models:d.sections.filter(s=>s.kind==='model').length,arabicTips:support.units.reduce((n,u)=>n+u.tips.length,0),vocabulary:support.units.reduce((n,u)=>n+u.glossary.length,0),bytes:Buffer.byteLength(html)}));
 }

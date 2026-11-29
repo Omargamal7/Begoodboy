@@ -1,0 +1,766 @@
+{
+  "asOf": "2026-11-29",
+  "weekStart": "2026-11-29",
+  "grades": {
+    "grade-5": {
+      "lastFeedChange": "2026-11-26T21:38:15+02:00",
+      "staleWarning": true,
+      "newestNote": {
+        "title": "ICT November prim 5",
+        "date": "2026-11-26T10:51:04.372Z",
+        "dateSource": "publishedAt",
+        "subject": "computer",
+        "fullText": "Please be informed that the Primary 5 ICT exam has been postponed. The assessment will now take place during the regular class session Sunday, 6 December 2026 Please make sure to review the covered material and come prepared with all required materials.",
+        "docTextPath": "grade-5/updates.json",
+        "docTextLine": 8
+      },
+      "selectionRule": "Newest subject-specific dated academic announcement, otherwise newest observed course batch. Tied course items are listed together. Literal newest feed announcement is in newestDatedAnnouncement.",
+      "newestDatedAnnouncement": {
+        "title": "ICT November prim 5",
+        "date": "2026-11-26T10:51:04.372Z",
+        "dateSource": "publishedAt",
+        "subject": "computer",
+        "fullText": "Please be informed that the Primary 5 ICT exam has been postponed. The assessment will now take place during the regular class session Sunday, 6 December 2026 Please make sure to review the covered material and come prepared with all required materials.",
+        "docTextPath": "grade-5/updates.json",
+        "docTextLine": 8
+      },
+      "newestDatedAcademicAnnouncement": {
+        "title": "ICT November prim 5",
+        "date": "2026-11-26T10:51:04.372Z",
+        "dateSource": "publishedAt",
+        "subject": "computer",
+        "fullText": "Please be informed that the Primary 5 ICT exam has been postponed. The assessment will now take place during the regular class session Sunday, 6 December 2026 Please make sure to review the covered material and come prepared with all required materials.",
+        "docTextPath": "grade-5/updates.json",
+        "docTextLine": 8
+      },
+      "pendingAssessmentNotices": [],
+      "datingLimitation": "Legacy course items lack publication times. Digest order does not establish publication order.",
+      "upcomingAssessments": [
+        {
+          "date": "2026-11-29",
+          "subject": "arabic",
+          "scheduleRef": "grade-5/docs/452326834579749715.md",
+          "noticeRef": "grade-5/docs/451609875122789578.md",
+          "noticeLineRange": [
+            11,
+            13
+          ],
+          "scopeSummary": "Unit 2 and Unit 3 lesson 1. Grammar: direct object with the dual, masculine and feminine plurals, and object of purpose.",
+          "needsVerification": true,
+          "sources": [
+            {
+              "source": "grade-5/arabic/sources/ministry/Arabic_langugae_prim5_t1.pdf",
+              "printedPages": [
+                53,
+                100
+              ],
+              "pdfPages": [
+                54,
+                101
+              ],
+              "verifiedBy": "image",
+              "coverage": "Unit 2 lessons through the end of Unit 3 lesson 1. Includes intervening review pages."
+            }
+          ],
+          "needsManualSourceUpload": true,
+          "reviewedThrough": "2026-11-26",
+          "manualSourceUploadReason": "Original school assessment notice PDF/image is not stored in the repo; the textbook/booklet PDFs listed in sources[] are already present in the repo.",
+          "assessmentId": "2026-11-29-arabic",
+          "relatedPageCount": 1,
+          "relatedPages": [
+            "grade-5/arabic/packs/maful-li-ajlih-practice.html"
+          ],
+          "sourceCatalog": "docs/indexes/sources.json",
+          "existingAssessmentPages": [],
+          "missingDeliverables": [
+            "Complete scope revision after original notice verification"
+          ],
+          "recommendedRecipe": "docs/authoring/pipeline.md",
+          "recommendedInitCmd": "node tools/build/study-pack.mjs --init grade-5 arabic 2026-11-29 monthly-review",
+          "recommendedBuilderCmd": "node tools/build/study-pack.mjs tools/source/revision/grade-5-arabic-2026-11-29-monthly-review.json",
+          "recommendedCheckCmd": "node tools/check/pack.mjs grade-5/arabic/assessments/2026-11-29-monthly-review.html",
+          "recommendedTemplate": "scope-revision"
+        },
+        {
+          "date": "2026-11-29",
+          "subject": "religion",
+          "scheduleRef": "grade-5/docs/452326834579749715.md",
+          "noticeRef": "grade-5/docs/451609875122789578.md",
+          "noticeLineRange": [
+            14,
+            15
+          ],
+          "scopeSummary": "Islamic education: Unit 2. The extracted notice merges Islamic and Christian columns.",
+          "needsVerification": true,
+          "sources": [
+            {
+              "source": "grade-5/religion/sources/ministry/Islamic_prim5_tr1.pdf",
+              "printedPages": [
+                39,
+                67
+              ],
+              "pdfPages": [
+                39,
+                67
+              ],
+              "verifiedBy": "image",
+              "coverage": "Unit 2 lessons and review. Unit 3 divider starts at PDF 68."
+            }
+          ],
+          "needsManualSourceUpload": true,
+          "manualSourceUploadReason": "Original school assessment notice PDF/image is not stored in the repo; the textbook/booklet PDFs listed in sources[] are already present in the repo.",
+          "assessmentId": "2026-11-29-religion",
+          "relatedPageCount": 0,
+          "relatedPages": [],
+          "sourceCatalog": "docs/indexes/sources.json",
+          "existingAssessmentPages": [],
+          "missingDeliverables": [
+            "Complete scope revision after original notice verification"
+          ],
+          "recommendedRecipe": "docs/authoring/pipeline.md",
+          "recommendedInitCmd": "node tools/build/study-pack.mjs --init grade-5 religion 2026-11-29 monthly-review",
+          "recommendedBuilderCmd": "node tools/build/study-pack.mjs tools/source/revision/grade-5-religion-2026-11-29-monthly-review.json",
+          "recommendedCheckCmd": "node tools/check/pack.mjs grade-5/religion/assessments/2026-11-29-monthly-review.html",
+          "recommendedTemplate": "scope-revision"
+        },
+        {
+          "date": "2026-11-30",
+          "subject": "mathematics",
+          "scheduleRef": "grade-5/docs/452326834579749715.md",
+          "noticeRef": "grade-5/docs/451609875122789578.md",
+          "noticeLineRange": [
+            25,
+            28
+          ],
+          "scopeSummary": "Math • Unit 2 lesson 8 • Unit 3 All • Unit 4 All • Unit 5 till lesson 3",
+          "needsVerification": true,
+          "assessmentId": "2026-11-30-mathematics",
+          "relatedPageCount": 2,
+          "relatedPages": [
+            "grade-5/mathematics/assessments/2026-11-14-assessment/grade-5-number-lab.html",
+            "grade-5/mathematics/packs/decimal-lab-october-2026.html"
+          ],
+          "sourceCatalog": "docs/indexes/sources.json",
+          "existingAssessmentPages": [],
+          "missingDeliverables": [
+            "Complete scope revision after original notice verification"
+          ],
+          "recommendedRecipe": "docs/authoring/pipeline.md",
+          "recommendedInitCmd": "node tools/build/study-pack.mjs --init grade-5 mathematics 2026-11-30 monthly-review",
+          "recommendedBuilderCmd": "node tools/build/study-pack.mjs tools/source/revision/grade-5-mathematics-2026-11-30-monthly-review.json",
+          "recommendedCheckCmd": "node tools/check/pack.mjs grade-5/mathematics/assessments/2026-11-30-monthly-review.html",
+          "recommendedTemplate": "scope-revision"
+        },
+        {
+          "date": "2026-12-01",
+          "subject": "english",
+          "scheduleRef": "grade-5/docs/452326834579749715.md",
+          "noticeRef": "grade-5/docs/451609875122789578.md",
+          "noticeLineRange": [
+            38,
+            39
+          ],
+          "scopeSummary": "English Unit 3 Lessons 4 and 5 + Units 4 and 5 O.L. Main book + Assessment Book",
+          "needsVerification": true,
+          "assessmentId": "2026-12-01-english",
+          "relatedPageCount": 5,
+          "relatedPages": [
+            "grade-5/english/assessments/2026-11-26-al-monthly-test/paper-2-exam.html",
+            "grade-5/english/assessments/2026-11-26-al-monthly-test/paper-2-study-mock.html",
+            "grade-5/english/assessments/2026-11-26-al-monthly-test/paper-2-study.html",
+            "grade-5/english/packs/class/october-arabic-help.html",
+            "grade-5/english/packs/october-revision.html"
+          ],
+          "sourceCatalog": "docs/indexes/sources.json",
+          "existingAssessmentPages": [],
+          "missingDeliverables": [
+            "Complete scope revision after original notice verification"
+          ],
+          "recommendedRecipe": "docs/authoring/pipeline.md",
+          "recommendedInitCmd": "node tools/build/study-pack.mjs --init grade-5 english 2026-12-01 monthly-review",
+          "recommendedBuilderCmd": "node tools/build/study-pack.mjs tools/source/revision/grade-5-english-2026-12-01-monthly-review.json",
+          "recommendedCheckCmd": "node tools/check/pack.mjs grade-5/english/assessments/2026-12-01-monthly-review.html",
+          "recommendedTemplate": "scope-revision"
+        },
+        {
+          "date": "2026-12-01",
+          "subject": "second-language",
+          "scheduleRef": "grade-5/docs/452326834579749715.md",
+          "noticeRef": "grade-5/docs/451609875122789578.md",
+          "noticeLineRange": [
+            29,
+            37
+          ],
+          "scopeSummary": "French -Le livre : Unité 0 “ Vive la rentrée” p.4, 5, 6 ,7 Unité 1 : Bienvenue p.8-9 Cahier d’activités p. 2,3,4,5,6 Grammaire : Les verbes (déjà pris) - Les adjectifs possessifs / -Les prépositions - La négation simple (c’est--→ ce n’est pas…) - Le féminin et le pluriel. - La fiche : p.4,5,7,8,9,10,11,12,13,14,15,16 et 17 German Booklet from 1 to 38 & From 46 to 54",
+          "needsVerification": true,
+          "assessmentId": "2026-12-01-second-language",
+          "relatedPageCount": 0,
+          "relatedPages": [],
+          "sourceCatalog": "docs/indexes/sources.json",
+          "existingAssessmentPages": [],
+          "missingDeliverables": [
+            "Complete scope revision after original notice verification"
+          ],
+          "recommendedRecipe": "docs/authoring/pipeline.md",
+          "recommendedInitCmd": "node tools/build/study-pack.mjs --init grade-5 second-language 2026-12-01 monthly-review",
+          "recommendedBuilderCmd": "node tools/build/study-pack.mjs tools/source/revision/grade-5-second-language-2026-12-01-monthly-review.json",
+          "recommendedCheckCmd": "node tools/check/pack.mjs grade-5/second-language/assessments/2026-12-01-monthly-review.html",
+          "recommendedTemplate": "scope-revision"
+        },
+        {
+          "date": "2026-12-02",
+          "subject": "science",
+          "scheduleRef": "grade-5/docs/452326834579749715.md",
+          "noticeRef": "grade-5/docs/451609875122789578.md",
+          "noticeLineRange": [
+            16,
+            22
+          ],
+          "scopeSummary": "Science Chapter 3: Conditions for germination Lesson 3-4: Temperature and germination Lesson 3-5: Summary of germination Chapter 4: Conditions for growth Chapter 5: From flower to fruit Chapter 6: Human growth and reproduction Study Science Binder pages Binder pages 26 till 39",
+          "needsVerification": true,
+          "assessmentId": "2026-12-02-science",
+          "relatedPageCount": 52,
+          "relatedPages": "See docs/indexes/catalog.json",
+          "sourceCatalog": "docs/indexes/sources.json",
+          "existingAssessmentPages": [],
+          "missingDeliverables": [
+            "Complete scope revision after original notice verification"
+          ],
+          "recommendedRecipe": "docs/authoring/pipeline.md",
+          "recommendedInitCmd": "node tools/build/study-pack.mjs --init grade-5 science 2026-12-02 monthly-review",
+          "recommendedBuilderCmd": "node tools/build/study-pack.mjs tools/source/revision/grade-5-science-2026-12-02-monthly-review.json",
+          "recommendedCheckCmd": "node tools/check/pack.mjs grade-5/science/assessments/2026-12-02-monthly-review.html",
+          "recommendedTemplate": "scope-revision"
+        },
+        {
+          "date": "2026-12-03",
+          "subject": "social-studies",
+          "scheduleRef": "grade-5/docs/452326834579749715.md",
+          "noticeRef": "grade-5/docs/451609875122789578.md",
+          "noticeLineRange": [
+            23,
+            24
+          ],
+          "scopeSummary": "Social ‫ عوامل قيام الحضارة‬/ ‫النباتات الطبيعية والحيوانات البرية‬ Studies ‫حياة المصري القديم ما قبل التاريخ والعصور التاريخية‬",
+          "needsVerification": true,
+          "assessmentId": "2026-12-03-social-studies",
+          "relatedPageCount": 9,
+          "relatedPages": "See docs/indexes/catalog.json",
+          "sourceCatalog": "docs/indexes/sources.json",
+          "existingAssessmentPages": [],
+          "missingDeliverables": [
+            "Complete scope revision after original notice verification"
+          ],
+          "recommendedRecipe": "docs/authoring/pipeline.md",
+          "recommendedInitCmd": "node tools/build/study-pack.mjs --init grade-5 social-studies 2026-12-03 monthly-review",
+          "recommendedBuilderCmd": "node tools/build/study-pack.mjs tools/source/revision/grade-5-social-studies-2026-12-03-monthly-review.json",
+          "recommendedCheckCmd": "node tools/check/pack.mjs grade-5/social-studies/assessments/2026-12-03-monthly-review.html",
+          "recommendedTemplate": "scope-revision"
+        },
+        {
+          "date": "2026-12-06",
+          "subject": "computer",
+          "scheduleRef": "grade-5/docs/452326834579749715.md",
+          "noticeRef": "grade-5/updates.json",
+          "noticeLineRange": null,
+          "scopeSummary": "Please be informed that the ICT November exam will take place next week during regular class sessions. 📚 Exam topics: Theme 1: Lessons 5 and 6 Theme 2: Lessons 1, 2, 3, and 4 📖 Revision materials: Revision resources have been uploaded. Please ensure you review them thoroughly ahead of your session.",
+          "needsVerification": true,
+          "noticeId": "452276493322584155",
+          "dateNoticeId": "452675862865677040",
+          "assessmentId": "2026-12-06-computer",
+          "relatedPageCount": 12,
+          "relatedPages": "See docs/indexes/catalog.json",
+          "sourceCatalog": "docs/indexes/sources.json",
+          "existingAssessmentPages": [],
+          "missingDeliverables": [
+            "Complete scope revision after original notice verification"
+          ],
+          "recommendedRecipe": "docs/authoring/pipeline.md",
+          "recommendedInitCmd": "node tools/build/study-pack.mjs --init grade-5 computer 2026-12-06 monthly-review",
+          "recommendedBuilderCmd": "node tools/build/study-pack.mjs tools/source/revision/grade-5-computer-2026-12-06-monthly-review.json",
+          "recommendedCheckCmd": "node tools/check/pack.mjs grade-5/computer/assessments/2026-12-06-monthly-review.html",
+          "recommendedTemplate": "scope-revision"
+        }
+      ],
+      "newestObservedCourseNotes": [
+        {
+          "title": "شيت الصف الخامس",
+          "subject": "prim5 A Arabic",
+          "date": "2026-11-26T19:38:15.000Z",
+          "dateSource": "first observed in Git",
+          "docTextPath": "grade-5/docs/452683228399051596.md",
+          "docTextLine": 1,
+          "needsManualSourceUpload": false,
+          "needsVerification": true,
+          "hasExtraction": true
+        },
+        {
+          "title": "ماتم تدريسه من 22/11إلي 26/11 تم الانتهاء من الوحة الثانية ونص الاستماع في الوحدة الثالثة",
+          "subject": "prim5 A Arabic",
+          "date": "2026-11-26T19:38:15.000Z",
+          "dateSource": "first observed in Git",
+          "docTextPath": "grade-5/updates.json",
+          "docTextLine": 592,
+          "needsManualSourceUpload": false,
+          "needsVerification": true,
+          "hasExtraction": false
+        },
+        {
+          "title": "Gr. 5 Weekly Outline Term 1 Week 10",
+          "subject": "Prim5 A English AL",
+          "date": "2026-11-26T19:38:15.000Z",
+          "dateSource": "first observed in Git",
+          "docTextPath": "grade-5/updates.json",
+          "docTextLine": 937,
+          "needsManualSourceUpload": true,
+          "needsVerification": true,
+          "hasExtraction": false
+        },
+        {
+          "title": "Classes 5 A , B , E , F started the lesson of farm animals S 57 HW study for the exam",
+          "subject": "prim5 A German",
+          "date": "2026-11-26T19:38:15.000Z",
+          "dateSource": "first observed in Git",
+          "docTextPath": "grade-5/updates.json",
+          "docTextLine": 1472,
+          "needsManualSourceUpload": false,
+          "needsVerification": true,
+          "hasExtraction": false
+        }
+      ],
+      "recentCourseNotes": []
+    },
+    "grade-6": {
+      "lastFeedChange": "2026-11-26T21:38:15+02:00",
+      "staleWarning": true,
+      "newestNote": {
+        "title": "Important Announcement",
+        "date": "2026-11-25T13:57:10.309Z",
+        "dateSource": "publishedAt",
+        "subject": "english",
+        "fullText": "Dear Parents of Primary 4–6 Students, Kindly be informed that tomorrow’s A-Level monthly test will be conducted over three consecutive sessions: the 2nd, 3rd, and 4th sessions. Your cooperation and understanding are greatly appreciated. Best regards, English Language Arts Department Primary School Administration",
+        "docTextPath": "grade-6/updates.json",
+        "docTextLine": 17
+      },
+      "selectionRule": "Newest subject-specific dated academic announcement, otherwise newest observed course batch. Tied course items are listed together. Literal newest feed announcement is in newestDatedAnnouncement.",
+      "newestDatedAnnouncement": {
+        "title": "Important Announcement",
+        "date": "2026-11-26T07:30:33.972Z",
+        "dateSource": "publishedAt",
+        "subject": "general",
+        "fullText": "السادة اولياء الامور الافاضل برجاء العلم انه قد تم توزيع كارنيهات التأمين الصحى على الطلاب بجميع المراحل (الذين قاموا بإرسال صورة لعمل الكارنية )",
+        "docTextPath": "grade-6/updates.json",
+        "docTextLine": 8
+      },
+      "newestDatedAcademicAnnouncement": {
+        "title": "Important Announcement",
+        "date": "2026-11-25T13:57:10.309Z",
+        "dateSource": "publishedAt",
+        "subject": "english",
+        "fullText": "Dear Parents of Primary 4–6 Students, Kindly be informed that tomorrow’s A-Level monthly test will be conducted over three consecutive sessions: the 2nd, 3rd, and 4th sessions. Your cooperation and understanding are greatly appreciated. Best regards, English Language Arts Department Primary School Administration",
+        "docTextPath": "grade-6/updates.json",
+        "docTextLine": 17
+      },
+      "pendingAssessmentNotices": [],
+      "datingLimitation": "Legacy course items lack publication times. Digest order does not establish publication order.",
+      "upcomingAssessments": [
+        {
+          "date": "2026-11-29",
+          "subject": "arabic",
+          "scheduleRef": "grade-6/docs/452327066164050843.md",
+          "noticeRef": "grade-6/docs/451610097433484554.md",
+          "noticeLineRange": [
+            12,
+            13
+          ],
+          "scopeSummary": "Unit 2 and Unit 3 lesson 1. Grammar: the five nouns, types of predicate, and kana and its sisters.",
+          "needsVerification": true,
+          "sources": [
+            {
+              "source": "grade-6/arabic/sources/booklet-term1-revised.pdf",
+              "printedPages": [
+                65,
+                67
+              ],
+              "pdfPages": [
+                62,
+                64
+              ],
+              "verifiedBy": "image",
+              "coverage": "Kana and its sisters only. This range covers part of the assessment."
+            },
+            {
+              "source": "grade-6/arabic/sources/Arabic_Primary6_T1_Ministry_Textbook.pdf",
+              "printedPages": [
+                53,
+                101
+              ],
+              "pdfPages": [
+                54,
+                102
+              ],
+              "verifiedBy": "image",
+              "coverage": "Unit 2 lessons through the end of Unit 3 lesson 1. Includes intervening review pages."
+            }
+          ],
+          "needsManualSourceUpload": true,
+          "reviewedThrough": "2026-11-26",
+          "manualSourceUploadReason": "Original school assessment notice PDF/image is not stored in the repo; the textbook/booklet PDFs listed in sources[] are already present in the repo.",
+          "assessmentId": "2026-11-29-arabic",
+          "relatedPageCount": 1,
+          "relatedPages": [
+            "grade-6/arabic/assessments/2026-11-29-kana.html"
+          ],
+          "sourceCatalog": "docs/indexes/sources.json",
+          "existingAssessmentPages": [
+            "grade-6/arabic/assessments/2026-11-29-kana.html"
+          ],
+          "missingDeliverables": [
+            "Partial coverage exists (grade-6/arabic/assessments/2026-11-29-kana.html); complete scope revision still missing after original notice verification"
+          ],
+          "recommendedRecipe": "docs/authoring/pipeline.md",
+          "recommendedInitCmd": "node tools/build/study-pack.mjs --init grade-6 arabic 2026-11-29 monthly-review",
+          "recommendedBuilderCmd": "node tools/build/study-pack.mjs tools/source/revision/grade-6-arabic-2026-11-29-monthly-review.json",
+          "recommendedCheckCmd": "node tools/check/pack.mjs grade-6/arabic/assessments/2026-11-29-monthly-review.html",
+          "recommendedTemplate": "scope-revision"
+        },
+        {
+          "date": "2026-11-29",
+          "subject": "religion",
+          "scheduleRef": "grade-6/docs/452327066164050843.md",
+          "noticeRef": "grade-6/docs/451610097433484554.md",
+          "noticeLineRange": [
+            14,
+            16
+          ],
+          "scopeSummary": "Islamic education: textbook printed pages 40–80. The extracted notice merges Islamic and Christian columns.",
+          "needsVerification": true,
+          "sources": [
+            {
+              "source": "grade-6/religion/sources/Islamic_Education_Primary6_T1.pdf",
+              "printedPages": [
+                40,
+                80
+              ],
+              "pdfPages": [
+                41,
+                81
+              ],
+              "verifiedBy": "image",
+              "coverage": "Scope identified in the existing master notice extraction. Both book endpoints verified."
+            }
+          ],
+          "needsManualSourceUpload": true,
+          "manualSourceUploadReason": "Original school assessment notice PDF/image is not stored in the repo; the textbook/booklet PDFs listed in sources[] are already present in the repo.",
+          "assessmentId": "2026-11-29-religion",
+          "relatedPageCount": 0,
+          "relatedPages": [],
+          "sourceCatalog": "docs/indexes/sources.json",
+          "existingAssessmentPages": [],
+          "missingDeliverables": [
+            "Complete scope revision after original notice verification"
+          ],
+          "recommendedRecipe": "docs/authoring/pipeline.md",
+          "recommendedInitCmd": "node tools/build/study-pack.mjs --init grade-6 religion 2026-11-29 monthly-review",
+          "recommendedBuilderCmd": "node tools/build/study-pack.mjs tools/source/revision/grade-6-religion-2026-11-29-monthly-review.json",
+          "recommendedCheckCmd": "node tools/check/pack.mjs grade-6/religion/assessments/2026-11-29-monthly-review.html",
+          "recommendedTemplate": "scope-revision"
+        },
+        {
+          "date": "2026-11-30",
+          "subject": "mathematics",
+          "scheduleRef": "grade-6/docs/452327066164050843.md",
+          "noticeRef": "grade-6/docs/451610097433484554.md",
+          "noticeLineRange": [
+            24,
+            26
+          ],
+          "scopeSummary": "Math • Unit 3 from lesson 4 till lesson 7 • Unit 4 All • Unit 5 till lesson 2",
+          "needsVerification": true,
+          "assessmentId": "2026-11-30-mathematics",
+          "relatedPageCount": 2,
+          "relatedPages": [
+            "grade-6/mathematics/assessments/2026-11-14-assessment/grade-6-algebra-quest.html",
+            "grade-6/mathematics/packs/october-2026.html"
+          ],
+          "sourceCatalog": "docs/indexes/sources.json",
+          "existingAssessmentPages": [],
+          "missingDeliverables": [
+            "Complete scope revision after original notice verification"
+          ],
+          "recommendedRecipe": "docs/authoring/pipeline.md",
+          "recommendedInitCmd": "node tools/build/study-pack.mjs --init grade-6 mathematics 2026-11-30 monthly-review",
+          "recommendedBuilderCmd": "node tools/build/study-pack.mjs tools/source/revision/grade-6-mathematics-2026-11-30-monthly-review.json",
+          "recommendedCheckCmd": "node tools/check/pack.mjs grade-6/mathematics/assessments/2026-11-30-monthly-review.html",
+          "recommendedTemplate": "scope-revision"
+        },
+        {
+          "date": "2026-12-01",
+          "subject": "english",
+          "scheduleRef": "grade-6/docs/452327066164050843.md",
+          "noticeRef": "grade-6/docs/451610097433484554.md",
+          "noticeLineRange": [
+            35,
+            36
+          ],
+          "scopeSummary": "English Unit 3 Lessons 4 and 5 + Units 4 and 5 O.L. Main book + Assessment Book",
+          "needsVerification": true,
+          "assessmentId": "2026-12-01-english",
+          "relatedPageCount": 5,
+          "relatedPages": [
+            "grade-6/english/assessments/2026-11-17-vocabulary-quiz/summit-words.html",
+            "grade-6/english/assessments/2026-11-26-al-monthly-test/paper-1-study-mock.html",
+            "grade-6/english/assessments/2026-11-26-grammar-test/grammar-blocks.html",
+            "grade-6/english/packs/class/october-arabic-help.html",
+            "grade-6/english/packs/october-revision.html"
+          ],
+          "sourceCatalog": "docs/indexes/sources.json",
+          "existingAssessmentPages": [],
+          "missingDeliverables": [
+            "Complete scope revision after original notice verification"
+          ],
+          "recommendedRecipe": "docs/authoring/pipeline.md",
+          "recommendedInitCmd": "node tools/build/study-pack.mjs --init grade-6 english 2026-12-01 monthly-review",
+          "recommendedBuilderCmd": "node tools/build/study-pack.mjs tools/source/revision/grade-6-english-2026-12-01-monthly-review.json",
+          "recommendedCheckCmd": "node tools/check/pack.mjs grade-6/english/assessments/2026-12-01-monthly-review.html",
+          "recommendedTemplate": "scope-revision"
+        },
+        {
+          "date": "2026-12-01",
+          "subject": "second-language",
+          "scheduleRef": "grade-6/docs/452327066164050843.md",
+          "noticeRef": "grade-6/docs/451610097433484554.md",
+          "noticeLineRange": [
+            27,
+            34
+          ],
+          "scopeSummary": "French Unité 4 “ Nos loisirs préférés” - Livre p. 46, 47 - Cahier d’activités : p.30 Fiche : p.4,5,6,8,9,10,11,12,13,14,15,16,17,18, 19 et 20 - Les articles partitifs - Les verbes (tous les verbes déjà pris) - La routine quotidienne German Booklet from page 3 to 63",
+          "needsVerification": true,
+          "assessmentId": "2026-12-01-second-language",
+          "relatedPageCount": 0,
+          "relatedPages": [],
+          "sourceCatalog": "docs/indexes/sources.json",
+          "existingAssessmentPages": [],
+          "missingDeliverables": [
+            "Complete scope revision after original notice verification"
+          ],
+          "recommendedRecipe": "docs/authoring/pipeline.md",
+          "recommendedInitCmd": "node tools/build/study-pack.mjs --init grade-6 second-language 2026-12-01 monthly-review",
+          "recommendedBuilderCmd": "node tools/build/study-pack.mjs tools/source/revision/grade-6-second-language-2026-12-01-monthly-review.json",
+          "recommendedCheckCmd": "node tools/check/pack.mjs grade-6/second-language/assessments/2026-12-01-monthly-review.html",
+          "recommendedTemplate": "scope-revision"
+        },
+        {
+          "date": "2026-12-02",
+          "subject": "science",
+          "scheduleRef": "grade-6/docs/452327066164050843.md",
+          "noticeRef": "grade-6/docs/451610097433484554.md",
+          "noticeLineRange": [
+            17,
+            21
+          ],
+          "scopeSummary": "Science Chapter 4: Circulation and Excretion Chapter 5: Photosynthesis Chapter 6: Transpiration of water in plants Chapter 7: Food Chain Study Science Binder pages 27 till 52",
+          "needsVerification": true,
+          "assessmentId": "2026-12-02-science",
+          "relatedPageCount": 2,
+          "relatedPages": [
+            "grade-6/science/packs/chapter-6-water-quest.html",
+            "grade-6/science/packs/digestion.html"
+          ],
+          "sourceCatalog": "docs/indexes/sources.json",
+          "existingAssessmentPages": [],
+          "missingDeliverables": [
+            "Complete scope revision after original notice verification"
+          ],
+          "recommendedRecipe": "docs/authoring/pipeline.md",
+          "recommendedInitCmd": "node tools/build/study-pack.mjs --init grade-6 science 2026-12-02 monthly-review",
+          "recommendedBuilderCmd": "node tools/build/study-pack.mjs tools/source/revision/grade-6-science-2026-12-02-monthly-review.json",
+          "recommendedCheckCmd": "node tools/check/pack.mjs grade-6/science/assessments/2026-12-02-monthly-review.html",
+          "recommendedTemplate": "scope-revision"
+        },
+        {
+          "date": "2026-12-03",
+          "subject": "social-studies",
+          "scheduleRef": "grade-6/docs/452327066164050843.md",
+          "noticeRef": "grade-6/docs/451610097433484554.md",
+          "noticeLineRange": [
+            22,
+            23
+          ],
+          "scopeSummary": "Social Studies ‫ شبه الجزيرة العربية قبل وبعد ظهور‬/ ‫التحديات البيئية فى الوطن العربي‬ ‫ انجازات الخلفاء الراشدين‬/ ‫ الهجرة وعالمية الدعوة‬/ ‫االسالم‬",
+          "needsVerification": true,
+          "assessmentId": "2026-12-03-social-studies",
+          "relatedPageCount": 8,
+          "relatedPages": [
+            "grade-6/social-studies/packs/october-test-unit1-arabic.html",
+            "grade-6/social-studies/packs/october-test-unit1-english.html",
+            "grade-6/social-studies/packs/october-test-unit1-hybrid.html",
+            "grade-6/social-studies/packs/unit1-lesson1-location-importance-hybrid.html",
+            "grade-6/social-studies/packs/unit1-lesson2-landforms-hybrid.html",
+            "grade-6/social-studies/packs/unit1-lesson3-climate-plants-hybrid.html",
+            "grade-6/social-studies/packs/unit1-lesson4-environmental-challenges-hybrid.html",
+            "grade-6/social-studies/packs/unit1-lessons-hybrid.html"
+          ],
+          "sourceCatalog": "docs/indexes/sources.json",
+          "existingAssessmentPages": [],
+          "missingDeliverables": [
+            "Complete scope revision after original notice verification"
+          ],
+          "recommendedRecipe": "docs/authoring/pipeline.md",
+          "recommendedInitCmd": "node tools/build/study-pack.mjs --init grade-6 social-studies 2026-12-03 monthly-review",
+          "recommendedBuilderCmd": "node tools/build/study-pack.mjs tools/source/revision/grade-6-social-studies-2026-12-03-monthly-review.json",
+          "recommendedCheckCmd": "node tools/check/pack.mjs grade-6/social-studies/assessments/2026-12-03-monthly-review.html",
+          "recommendedTemplate": "scope-revision"
+        },
+        {
+          "date": "2026-12-06",
+          "subject": "computer",
+          "scheduleRef": "grade-6/docs/452327066164050843.md",
+          "noticeRef": "grade-6/updates.json",
+          "noticeLineRange": null,
+          "scopeSummary": "Please be informed that the ICT monthly exam will take place during regular class sessions starting the week of Sunday, 6 December 2026. 📚 Exam Topics: Theme 1: Lessons 5 and 6 Theme 2: Lessons 1, 2, 3, and 4 📝 Revision Material: The revision sheet has been uploaded to help with exam preparation. Please review all topics thoroughly",
+          "needsVerification": true,
+          "noticeId": "452286554988118230",
+          "endDate": "2026-12-10",
+          "assessmentId": "2026-12-06-computer",
+          "relatedPageCount": 12,
+          "relatedPages": "See docs/indexes/catalog.json",
+          "sourceCatalog": "docs/indexes/sources.json",
+          "existingAssessmentPages": [],
+          "missingDeliverables": [
+            "Complete scope revision after original notice verification"
+          ],
+          "recommendedRecipe": "docs/authoring/pipeline.md",
+          "recommendedInitCmd": "node tools/build/study-pack.mjs --init grade-6 computer 2026-12-06 monthly-review",
+          "recommendedBuilderCmd": "node tools/build/study-pack.mjs tools/source/revision/grade-6-computer-2026-12-06-monthly-review.json",
+          "recommendedCheckCmd": "node tools/check/pack.mjs grade-6/computer/assessments/2026-12-06-monthly-review.html",
+          "recommendedTemplate": "scope-revision"
+        }
+      ],
+      "newestObservedCourseNotes": [
+        {
+          "title": "تدريبات على كان وأخواتها",
+          "subject": "prim6 G Arabic",
+          "date": "2026-11-26T19:38:15.000Z",
+          "dateSource": "first observed in Git",
+          "docTextPath": "grade-6/docs/452681691639619597.md",
+          "docTextLine": 1,
+          "needsManualSourceUpload": false,
+          "needsVerification": true,
+          "hasExtraction": true
+        },
+        {
+          "title": "إجابة تدريبات كان وأخواتها",
+          "subject": "prim6 G Arabic",
+          "date": "2026-11-26T19:38:15.000Z",
+          "dateSource": "first observed in Git",
+          "docTextPath": "grade-6/docs/452681190822944486.md",
+          "docTextLine": 1,
+          "needsManualSourceUpload": false,
+          "needsVerification": true,
+          "hasExtraction": true
+        },
+        {
+          "title": "تدريبات كان وأخواتها",
+          "subject": "prim6 G Arabic",
+          "date": "2026-11-26T19:38:15.000Z",
+          "dateSource": "first observed in Git",
+          "docTextPath": "grade-6/docs/452681190822944485.md",
+          "docTextLine": 1,
+          "needsManualSourceUpload": false,
+          "needsVerification": true,
+          "hasExtraction": true
+        },
+        {
+          "title": "ماتم تدريسه من 22/11إلي 26/11 تم الانتهاء من الوحة الثانية ونص الاستماع في الوحدة الثالثة درس كان وأخواتها درس ما وراء الكاميرا",
+          "subject": "prim6 G Arabic",
+          "date": "2026-11-26T19:38:15.000Z",
+          "dateSource": "first observed in Git",
+          "docTextPath": "grade-6/updates.json",
+          "docTextLine": 635,
+          "needsManualSourceUpload": false,
+          "needsVerification": true,
+          "hasExtraction": false
+        },
+        {
+          "title": "weekly assessment 2",
+          "subject": "prim6 G Computer",
+          "date": "2026-11-26T19:38:15.000Z",
+          "dateSource": "first observed in Git",
+          "docTextPath": "grade-6/updates.json",
+          "docTextLine": 776,
+          "needsManualSourceUpload": false,
+          "needsVerification": true,
+          "hasExtraction": false
+        },
+        {
+          "title": "weekly assessment 3",
+          "subject": "prim6 G Computer",
+          "date": "2026-11-26T19:38:15.000Z",
+          "dateSource": "first observed in Git",
+          "docTextPath": "grade-6/updates.json",
+          "docTextLine": 783,
+          "needsManualSourceUpload": false,
+          "needsVerification": true,
+          "hasExtraction": false
+        },
+        {
+          "title": "weekly assessment 4",
+          "subject": "prim6 G Computer",
+          "date": "2026-11-26T19:38:15.000Z",
+          "dateSource": "first observed in Git",
+          "docTextPath": "grade-6/updates.json",
+          "docTextLine": 790,
+          "needsManualSourceUpload": false,
+          "needsVerification": true,
+          "hasExtraction": false
+        },
+        {
+          "title": "weekly assessment 5",
+          "subject": "prim6 G Computer",
+          "date": "2026-11-26T19:38:15.000Z",
+          "dateSource": "first observed in Git",
+          "docTextPath": "grade-6/updates.json",
+          "docTextLine": 797,
+          "needsManualSourceUpload": false,
+          "needsVerification": true,
+          "hasExtraction": false
+        },
+        {
+          "title": "Gr. 6 Weekly Outline Term 1 Week 10",
+          "subject": "Prim6 G English AL",
+          "date": "2026-11-26T19:38:15.000Z",
+          "dateSource": "first observed in Git",
+          "docTextPath": "grade-6/updates.json",
+          "docTextLine": 1018,
+          "needsManualSourceUpload": true,
+          "needsVerification": true,
+          "hasExtraction": false
+        },
+        {
+          "title": "Monthly_Practice_Test_2_Model_Answers",
+          "subject": "Prim6 G Science",
+          "date": "2026-11-26T19:38:15.000Z",
+          "dateSource": "first observed in Git",
+          "docTextPath": "grade-6/updates.json",
+          "docTextLine": 1988,
+          "needsManualSourceUpload": true,
+          "needsVerification": true,
+          "hasExtraction": false
+        },
+        {
+          "title": "Assessment book model answers p.39 ,40, 41, 42",
+          "subject": "Prim6 G Science",
+          "date": "2026-11-26T19:38:15.000Z",
+          "dateSource": "first observed in Git",
+          "docTextPath": "grade-6/updates.json",
+          "docTextLine": 1998,
+          "needsManualSourceUpload": true,
+          "needsVerification": true,
+          "hasExtraction": false
+        }
+      ],
+      "recentCourseNotes": []
+    }
+  }
+}

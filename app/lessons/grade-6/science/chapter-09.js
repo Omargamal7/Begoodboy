@@ -31,7 +31,7 @@ window.LESSONS["grade6-science-t9-l1"] = {
     "Real-device steps are done with you beside him. Every real step also has an on-screen version, so a skipped step is still covered.",
     "The surprise card is for days when the plan changes.",
     "Original book pages are available below. Questions follow the book’s order.",
-    "For written questions: the student says the answer before revealing it. Parent checks the meaning and chooses whether to practise again.",
+    "For written questions: Grade 6 says the answer before revealing it. Parent checks the meaning and chooses whether to practise again.",
     "Investigations are practised on screen using the book’s observations. No real experiment is needed.",
     "Unscored questions: p. 117 E. Give Reasons for the Following 2: Page 59 gives the cleaning step, but does not explain the reason. Check with the teacher.",
     "The eye-protection reason for goggles is borrowed from page 70. Page 58’s small neutral diagram has an inconsistent “turns red” label; the cards use its explicit neutral definition and page 59’s results table."
@@ -790,7 +790,7 @@ window.LESSONS["grade6-science-t9-l2"] = {
     "Real-device steps are done with you beside him. Every real step also has an on-screen version, so a skipped step is still covered.",
     "The surprise card is for days when the plan changes.",
     "Original book pages are available below. Questions follow the book’s order.",
-    "For written questions: the student says the answer before revealing it. Parent checks the meaning and chooses whether to practise again.",
+    "For written questions: Grade 6 says the answer before revealing it. Parent checks the meaning and chooses whether to practise again.",
     "Investigations are practised on screen using the book’s observations. No real experiment is needed.",
     "Unscored questions: p. 120 D. What Happens When...? 5: Page 61 instructs waiting until objects cool but does not describe this outcome. Discuss and check with the teacher. p. 120 E. Give Reasons for the Following 2: Page 61 specifies gentle heating but does not explain why. Check with the teacher. p. 120 E. Give Reasons for the Following 5: Page 61 gives this precaution but does not explain the requested reason. Check with the teacher.",
     "The litmus questions on page 118 borrow the neutral and alkaline facts from page 58. Goggles protecting eyes is explained on page 70."

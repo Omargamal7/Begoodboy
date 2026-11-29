@@ -21,7 +21,7 @@ for(const [slug,folder,models,first,last] of [['grade-5','grade-5',18,4,35],['gr
  for(const [series,abc] of trios)assert.deepEqual(abc.sort(),['A','B','C'],'incomplete model trio '+series);
  const html=fs.readFileSync(path.join(root,folder,'english/packs/october-revision.html'),'utf8');
  assert(!html.includes('/*__'),'unfilled template');assert(!/\b(?:src|href)="https?:/.test(html),'external runtime dependency');
- const scripts=[...html.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/g)].map(x=>x[1]);assert.equal(scripts.length,3);JSON.parse(scripts[0]);JSON.parse(scripts[1]);new vm.Script(scripts[2]);
+ const scripts=[...html.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/g)].map(x=>x[1]);assert.equal(scripts.length,3);JSON.parse(scripts[0]);const pref=JSON.parse(scripts[1]);new vm.Script(scripts[2]);for(const rel of Object.values(pref))assert(fs.existsSync(path.resolve(root,folder,'english/packs',rel)),'missing english image '+rel);
  assert(!/\b(?:fetch|XMLHttpRequest|WebSocket|Audio)\s*\(/.test(scripts[2]),'runtime network/sound dependency');
  console.log(JSON.stringify({child:d.child,items,models,modelTrios:trios.size,pageImages:Object.keys(pages).length,questionSourcePages:usedPages.size,unscoredIssues:d.sections.flatMap(s=>s.items).filter(q=>q.issue).length,bytes:Buffer.byteLength(html),problems:0}));total+=items;
 }
