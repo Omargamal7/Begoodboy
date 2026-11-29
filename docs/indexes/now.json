@@ -135,18 +135,15 @@
           "scopeSummary": "Math • Unit 2 lesson 8 • Unit 3 All • Unit 4 All • Unit 5 till lesson 3",
           "needsVerification": true,
           "assessmentId": "2026-11-30-mathematics",
-          "relatedPageCount": 3,
+          "relatedPageCount": 2,
           "relatedPages": [
             "grade-5/mathematics/assessments/2026-11-14-assessment/grade-5-number-lab.html",
-            "grade-5/mathematics/assessments/2026-11-30-november-math-lab.html",
             "grade-5/mathematics/packs/decimal-lab-october-2026.html"
           ],
           "sourceCatalog": "docs/indexes/sources.json",
-          "existingAssessmentPages": [
-            "grade-5/mathematics/assessments/2026-11-30-november-math-lab.html"
-          ],
+          "existingAssessmentPages": [],
           "missingDeliverables": [
-            "Partial coverage exists (grade-5/mathematics/assessments/2026-11-30-november-math-lab.html); complete scope revision still missing after original notice verification"
+            "Complete scope revision after original notice verification"
           ],
           "recommendedRecipe": "docs/authoring/pipeline.md",
           "recommendedInitCmd": "node tools/build/study-pack.mjs --init grade-5 mathematics 2026-11-30 monthly-review",
