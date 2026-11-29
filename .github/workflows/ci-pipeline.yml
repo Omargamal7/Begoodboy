@@ -185,6 +185,7 @@ jobs:
           else
             node tools/check/grammar-blocks.js
             node tools/check/digestion.js
+            node tools/build/science.js
             node tools/check/science.js
             node tools/check/pack.mjs grade-6/computer/packs/*.html grade-6/arabic/assessments/*.html grade-6/social-studies/packs/october-test-unit1-*.html grade-6/social-studies/packs/unit1-lesson*.html grade-6/english/packs/october-revision.html grade-6/english/packs/class/october-arabic-help.html
           fi
