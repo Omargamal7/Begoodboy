@@ -2,23 +2,6 @@
 
 Auto-synced from Toddle (Announcements, Primary Notices, and Course Plans).
 
-## New in Last 48 Hours
-- **GRADE-6 · Announcement** — Important Announcement
-- **GRADE-6 · prim6 G Arabic** — تدريبات على كان وأخواتها ([PDF](grade-6/docs/452681691639619597.md))
-- **GRADE-6 · prim6 G Arabic** — إجابة تدريبات كان وأخواتها ([PDF](grade-6/docs/452681190822944486.md))
-- **GRADE-6 · prim6 G Arabic** — تدريبات كان وأخواتها ([PDF](grade-6/docs/452681190822944485.md))
-- **GRADE-6 · prim6 G Arabic** — ماتم تدريسه من 22/11إلي 26/11 تم الانتهاء من الوحة الثانية ونص الاستماع في الوحدة الثالثة درس كان وأخواتها درس ما وراء الكاميرا
-- **GRADE-6 · prim6 G Computer** — weekly assessment 2
-- **GRADE-6 · prim6 G Computer** — weekly assessment 3
-- **GRADE-6 · prim6 G Computer** — weekly assessment 4
-- **GRADE-6 · prim6 G Computer** — weekly assessment 5
-- **GRADE-6 · Prim6 G English AL** — Week 10
-- **GRADE-6 · Prim6 G English AL** — Gr. 6 Weekly Outline Term 1 Week 10
-- **GRADE-6 · Prim6 G Science** — Monthly_Practice_Test_2_Model_Answers
-- **GRADE-6 · Prim6 G Science** — Assessment book model answers p.39 ,40, 41, 42
-- **GRADE-5 · Announcement** — ICT November prim 5
-- **GRADE-5 · Announcement** — Important Announcement
-
 ## GRADE-6
 ### Recent School Announcements
 - **2026-11-26** — Important Announcement
@@ -63,13 +46,13 @@ Auto-synced from Toddle (Announcements, Primary Notices, and Course Plans).
 - **Prim5 A Social Studies**: 6 items
 
 ## Notification Center (Latest 10)
+- `ANNOUNCEMENTS` (2026-11-28 11:31): Nada El Laham — Weekly Materials Covered
 - `ANNOUNCEMENTS` (2026-11-26 10:52): Rasha Mostafa — الاسبوع الحادي عشر / الصف السادس / دراسات اجتماعية
 - `ANNOUNCEMENTS` (2026-11-26 10:51): Nesma Emad — ICT November prim 5
 - `ANNOUNCEMENTS` (2026-11-26 07:30): Amr ElSayed — Important Announcement
 - `ANNOUNCEMENTS` (2026-11-26 06:40): Aisha Zaky — دراسات اجتماعية
-- `ANNOUNCEMENTS` (2026-11-25 13:57): Amr ElSayed — Important Announcement
+- `CLASS_STREAM` (2026-11-28 17:37): 'A Level November Test'
 - `CLASS_STREAM` (2026-11-27 15:06): notif_lock_student_assignment
 - `CLASS_STREAM` (2026-11-27 15:06): 'Quiz ( 7 )'
 - `CLASS_STREAM` (2026-11-27 15:06): 'Quiz (6)'
 - `CLASS_STREAM` (2026-11-27 15:06): notif_lock_student_assignment
-- `CLASS_STREAM` (2026-11-26 11:41): 'weekly assessment 5'
