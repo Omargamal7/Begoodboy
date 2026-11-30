@@ -5,8 +5,8 @@ Centralized, privacy-sanitized study hub for **Grade 6** and **Grade 5** combini
 ## Quick Access
 - **[Interactive Study Hub (`index.html`)](index.html)** — Launcher for all offline HTML lesson & revision packs
 - **[Live 48-Hour Digest (`latest-summary.md`)](latest-summary.md)** — Auto-synced announcements, recent PDFs & Notification Center
-- **[Grade 6 Live Feed (`grade-6/updates.json`)](grade-6/updates.json)** · **[Grade 6 Extracted PDFs (`grade-6/docs/`)](grade-6/docs/)**
-- **[Grade 5 Live Feed (`grade-5/updates.json`)](grade-5/updates.json)** · **[Grade 5 Extracted PDFs (`grade-5/docs/`)](grade-5/docs/)**
+- **[Grade 6 Live Feed (`grade-6/updates.json`)](grade-6/updates.json)** · **[Grade 6 Schedules & Notices (`grade-6/schedules/`)](grade-6/schedules/)**
+- **[Grade 5 Live Feed (`grade-5/updates.json`)](grade-5/updates.json)** · **[Grade 5 Schedules & Notices (`grade-5/schedules/`)](grade-5/schedules/)**
 - **[Book Coverage & Provenance Audit (`docs/ministry-book-coverage.md`)](docs/ministry-book-coverage.md)**
 
 ---
@@ -31,27 +31,27 @@ Centralized, privacy-sanitized study hub for **Grade 6** and **Grade 5** combini
 ### Grade 6 — Active Subjects (8)
 | Subject | Folder | This Week / November Revision |
 | :--- | :--- | :--- |
-| **Arabic** | [`grade-6/arabic/`](grade-6/arabic/) | Nov test revision ([Scope PDF](grade-6/docs/451610097433484554.md)) |
+| **Arabic** | [`grade-6/arabic/`](grade-6/arabic/) | Nov test revision ([Scope PDF](<grade-6/schedules/sources/toddle/Items to be revised for November 2026 Primary 6_484554.pdf>)) |
 | **Computer (ICT)** | [`grade-6/computer/`](grade-6/computer/) | ICT Nov exam notice (exam 6–10 Dec) |
-| **English AL** | [`grade-6/english/`](grade-6/english/) | Grammar test Thu 26 Nov ([Grammar Blocks](grade-6/english/assessments/2026-11-26-grammar-test/grammar-blocks.html)) · [Nov AL Scope PDF](grade-6/docs/449808003416236752.md) |
+| **English AL** | [`grade-6/english/`](grade-6/english/) | Grammar test Thu 26 Nov ([Grammar Blocks](grade-6/english/assessments/2026-11-26-grammar-test/grammar-blocks.html)) · [Nov AL Scope PDF](<grade-6/schedules/sources/toddle/Items to be revised Primary 6 AL November Test 2026-2027- English (1)_236752.pdf>) |
 | **English OL** | [`grade-6/english/sources/ordinary-level/`](grade-6/english/sources/ordinary-level/) | Nov test prep |
-| **Mathematics** | [`grade-6/mathematics/`](grade-6/mathematics/) | Units 3 (L4–7), 4, 5 (to L2) ([Scope PDF](grade-6/docs/451610097433484554.md)) · [Algebra Quest](grade-6/mathematics/assessments/2026-11-14-assessment/grade-6-algebra-quest.html) |
-| **Religion** | [`grade-6/religion/`](grade-6/religion/) | Textbook p. 40–80 ([Scope PDF](grade-6/docs/451610097433484554.md)) |
-| **Science** | [`grade-6/science/`](grade-6/science/) | Ch. 4–7 / Binder p. 27–52 ([Scope PDF](grade-6/docs/451610097433484554.md)) · [Water Quest Ch. 6](grade-6/science/packs/chapter-6-water-quest.html) |
-| **Social Studies** | [`grade-6/social-studies/`](grade-6/social-studies/) | Environmental Challenges, Pre/Post-Islam, Hijra, Caliphs ([Scope PDF](grade-6/docs/451610097433484554.md)) |
+| **Mathematics** | [`grade-6/mathematics/`](grade-6/mathematics/) | Units 3 (L4–7), 4, 5 (to L2) ([Scope PDF](<grade-6/schedules/sources/toddle/Items to be revised for November 2026 Primary 6_484554.pdf>)) · [Algebra Quest](grade-6/mathematics/assessments/2026-11-14-assessment/grade-6-algebra-quest.html) |
+| **Religion** | [`grade-6/religion/`](grade-6/religion/) | Textbook p. 40–80 ([Scope PDF](<grade-6/schedules/sources/toddle/Items to be revised for November 2026 Primary 6_484554.pdf>)) |
+| **Science** | [`grade-6/science/`](grade-6/science/) | Ch. 4–7 / Binder p. 27–52 ([Scope PDF](<grade-6/schedules/sources/toddle/Items to be revised for November 2026 Primary 6_484554.pdf>)) · [Water Quest Ch. 6](grade-6/science/packs/chapter-6-water-quest.html) |
+| **Social Studies** | [`grade-6/social-studies/`](grade-6/social-studies/) | Environmental Challenges, Pre/Post-Islam, Hijra, Caliphs ([Scope PDF](<grade-6/schedules/sources/toddle/Items to be revised for November 2026 Primary 6_484554.pdf>)) |
 
 ### Grade 5 — Active Subjects (9)
 | Subject | Folder | This Week / November Revision |
 | :--- | :--- | :--- |
-| **Arabic** | [`grade-5/arabic/`](grade-5/arabic/) | Nov test revision ([Scope PDF](grade-5/docs/451609875122789578.md)) |
+| **Arabic** | [`grade-5/arabic/`](grade-5/arabic/) | Nov test revision ([Scope Notice](grade-5/updates.json)) |
 | **Computer (ICT)** | [`grade-5/computer/`](grade-5/computer/) | ICT Nov exam notice (exam 6–10 Dec) |
-| **English AL** | [`grade-5/english/`](grade-5/english/) | [Nov AL Scope PDF](grade-5/docs/449807784490345089.md) · [English Fieldbook](grade-5/english/packs/october-revision.html) |
+| **English AL** | [`grade-5/english/`](grade-5/english/) | [Nov AL Scope Notice](grade-5/updates.json) · [English Fieldbook](grade-5/english/packs/october-revision.html) |
 | **English OL** | [`grade-5/english/sources/ordinary-level/`](grade-5/english/sources/ordinary-level/) | Nov test prep |
 | **German** | [`grade-5/german/`](grade-5/german/) | Numbers & Family / Booklet & Revision ([German Pack](grade-5/german/packs/october-revision.html)) |
 | **Mathematics** | [`grade-5/mathematics/`](grade-5/mathematics/) | Nov test prep · [Number Lab](grade-5/mathematics/assessments/2026-11-14-assessment/grade-5-number-lab.html) |
-| **Religion** | [`grade-5/religion/`](grade-5/religion/) | Nov test revision ([Scope PDF](grade-5/docs/451609875122789578.md)) |
-| **Science** | [`grade-5/science/`](grade-5/science/) | Nov test revision ([Scope PDF](grade-5/docs/451609875122789578.md)) · [English Term 1 Hub](grade-5/science/packs/english-term1/index.html) |
-| **Social Studies** | [`grade-5/social-studies/`](grade-5/social-studies/) | Nov test revision ([Scope PDF](grade-5/docs/451609875122789578.md)) · [Climate Quest](grade-5/social-studies/packs/climate-quest.html) |
+| **Religion** | [`grade-5/religion/`](grade-5/religion/) | Nov test revision ([Scope Notice](grade-5/updates.json)) |
+| **Science** | [`grade-5/science/`](grade-5/science/) | Nov test revision ([Scope Notice](grade-5/updates.json)) · [English Term 1 Hub](grade-5/science/packs/english-term1/index.html) |
+| **Social Studies** | [`grade-5/social-studies/`](grade-5/social-studies/) | Nov test revision ([Scope Notice](grade-5/updates.json)) · [Climate Quest](grade-5/social-studies/packs/climate-quest.html) |
 
 ### Weekly Quiz & Homework Rhythm (Every Sun–Thu)
 | Day | Grade 6 | Grade 5 |
@@ -63,7 +63,7 @@ Centralized, privacy-sanitized study hub for **Grade 6** and **Grade 5** combini
 | **Thursday** | Religion **Quiz** | Science **Quiz** & **HW Due** · Religion **Quiz** |
 
 ### Week 11: November Monthly Tests (29 Nov – 3 Dec 2026)
-Official schedules: **[Grade 6 Schedule PDF](grade-6/docs/452327066164050843.md)** · **[Grade 5 Schedule PDF](grade-5/docs/452326834579749715.md)**
+Official schedules: **[Grade 6 Schedule PDF](<grade-6/schedules/sources/toddle/Primary 6 Monthly Tests November 2026_050843.pdf>)** · **[Grade 5 Schedule Notice](grade-5/updates.json)**
 
 | Day | Date | Subjects (Both Grades) |
 | :--- | :--- | :--- |
@@ -86,7 +86,7 @@ Official schedules: **[Grade 6 Schedule PDF](grade-6/docs/452327066164050843.md)
 - [`README.md`](README.md) — This index
 
 ### [`grade-6/`](grade-6/)
-- [`grade-6/README.md`](grade-6/README.md) · [`grade-6/updates.json`](grade-6/updates.json) · [`grade-6/docs/`](grade-6/docs/) *(extracted Toddle PDFs)*
+- [`grade-6/README.md`](grade-6/README.md) · [`grade-6/updates.json`](grade-6/updates.json) · [`docs/indexes/sources.json`](docs/indexes/sources.json) *(extracted source index)*
 - [`grade-6/schedules/`](grade-6/schedules/) — Timetables & exam schedules ([`sources/`](grade-6/schedules/sources/))
 - [`grade-6/arabic/`](grade-6/arabic/) — [`packs/class/`](grade-6/arabic/packs/class/) · [`sources/`](grade-6/arabic/sources/) ([`ministry/`](grade-6/arabic/sources/ministry/), [`revision/2026-10/`](grade-6/arabic/sources/revision/2026-10/), [`weekly/`](grade-6/arabic/sources/weekly/))
 - [`grade-6/computer/`](grade-6/computer/) — [`sources/booklets/`](grade-6/computer/sources/booklets/) · [`evaluations/`](grade-6/computer/sources/evaluations/) · [`handouts/`](grade-6/computer/sources/handouts/) · [`revision/2026-10/`](grade-6/computer/sources/revision/2026-10/)
@@ -98,7 +98,7 @@ Official schedules: **[Grade 6 Schedule PDF](grade-6/docs/452327066164050843.md)
 - [`grade-6/revision/`](grade-6/revision/) — [`packs/october-lessons.html`](grade-6/revision/packs/october-lessons.html)
 
 ### [`grade-5/`](grade-5/)
-- [`grade-5/README.md`](grade-5/README.md) · [`grade-5/updates.json`](grade-5/updates.json) · [`grade-5/docs/`](grade-5/docs/) *(extracted Toddle PDFs)*
+- [`grade-5/README.md`](grade-5/README.md) · [`grade-5/updates.json`](grade-5/updates.json) · [`docs/indexes/sources.json`](docs/indexes/sources.json) *(extracted source index)*
 - [`grade-5/schedules/`](grade-5/schedules/) — Timetables & exam schedules ([`sources/`](grade-5/schedules/sources/))
 - [`grade-5/arabic/`](grade-5/arabic/) — [`sources/`](grade-5/arabic/sources/) ([`ministry/`](grade-5/arabic/sources/ministry/), [`revision/2026-10/`](grade-5/arabic/sources/revision/2026-10/), [`weekly/`](grade-5/arabic/sources/weekly/))
 - [`grade-5/computer/`](grade-5/computer/) — [`sources/booklets/`](grade-5/computer/sources/booklets/) · [`evaluations/`](grade-5/computer/sources/evaluations/) · [`revision/2026-10/`](grade-5/computer/sources/revision/2026-10/)

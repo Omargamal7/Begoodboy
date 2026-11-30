@@ -4,7 +4,7 @@ Original files are organized by child, then subject. These are school documents 
 
 - [Grade 6](../grade-6/)
 - [Grade 5 (2026–2027)](../grade-5/)
-- [Grade 5 school notices](../grade-5/docs/) and [Grade 6 school notices](../grade-6/docs/)
+- [Grade 5 school feed](../grade-5/updates.json) and [Grade 6 school feed](../grade-6/updates.json)
 - [18 October live sweep and attachment reconciliation](../docs/provenance/portal/2026-10-18/README.md)
 - [17 October downloaded-file index](../docs/provenance/portal/2026-10-17/downloads.md)
 
