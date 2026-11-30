@@ -4,20 +4,23 @@
 <style>
 :root{font:17px/1.55 system-ui,sans-serif;color:#182c24;background:#e8f2e9;--green:#173e30;--paper:#fff;--line:#cbdcd1}
 *{box-sizing:border-box}body{margin:0}header{background:var(--green);color:white;border-bottom:7px solid #c8e28b;padding:1.2rem max(1rem,calc((100% - 720px)/2))}h1{font-size:clamp(1.7rem,6vw,2.8rem);line-height:1.12;margin:.25rem 0}header p{margin:.55rem 0}main{max-width:752px;margin:auto;padding:1rem}nav,.actions{display:flex;flex-wrap:wrap;gap:.55rem}button{font:inherit;min-height:46px;border:1px solid #8fac9d;border-radius:.55rem;background:white;color:#142c22;padding:.55rem .8rem;text-align:left;cursor:pointer}button:focus-visible,h2:focus-visible,summary:focus-visible{outline:3px solid #805100;outline-offset:3px}button[aria-pressed=true],button.primary{background:var(--green);color:white;border-color:var(--green)}button:disabled{opacity:1;cursor:default}article,details{margin:1rem 0;background:white;border:1px solid var(--line);border-radius:1rem;padding:clamp(.8rem,4vw,1.6rem)}.options{display:grid;gap:.55rem}button.correct{background:#e0f4e4;border:2px solid #327643}button.wrong{background:#ffebe6;border:2px solid #a63528}progress{width:100%;accent-color:#2c7152;height:14px}.caption,small{color:#446253}h2{line-height:1.25;font-size:1.35rem;margin:.65rem 0 1rem}.caption,p.status{margin:.45rem 0}#feedback:empty{display:none}#feedback{background:#edf4ee;padding:.7rem;border-radius:.5rem}a{color:#1d6749}summary{cursor:pointer;font-weight:700}ol{padding-left:1.5rem}body[data-grade="6"]{--green:#254236;border-top:8px solid #608556}body[data-grade="6"] header{background:repeating-linear-gradient(90deg,#254236 0 32px,#294739 32px 64px)}
-#feedback h3{font-size:1.1rem;margin:.3rem 0}#feedback p{margin:.5rem 0}#feedback li{margin:.25rem 0}#speech{margin-block:.8rem}#feedback button{margin-top:.6rem}</style>
+#feedback h3{font-size:1.1rem;margin:.3rem 0}#feedback p{margin:.5rem 0}#feedback li{margin:.25rem 0}#speech{margin-block:.8rem}#feedback button{margin-top:.6rem}[hidden]{display:none!important}.modes{margin-bottom:1rem;border-bottom:1px solid var(--line);padding-bottom:.8rem}#lesson section{border-top:1px solid var(--line);padding:.2rem 0}#lesson h3{margin-bottom:.25rem}.quiz-actions{margin-top:1rem}button:disabled.primary{opacity:.5}#mockPanel details button{display:block;margin-top:.6rem}</style>
 <body data-grade="6">
 <header><p>November monthly revision · Tuesday, 1 December 2026</p><h1>Grade 6 English O-Level</h1><p>English O-Level · second session</p></header>
 <main>
+<nav class="modes" aria-label="Study mode"><button id="learnMode">Learn and practise</button><button id="mockMode">Mock quiz · 12 questions</button></nav>
 <nav id="sections" aria-label="Choose a revision section"></nav>
-<article id="lesson"></article>
+<article id="learnPanel"><div id="lesson"></div><div class="actions" id="studyActions"></div></article>
+<div id="practicePanel" hidden>
 <div class="actions" id="speech" aria-label="Read aloud controls"></div>
 <article>
 <p class="caption" id="count"></p><progress id="progress" aria-label="Questions answered"></progress>
 <h2 id="question" tabindex="-1"></h2>
 <div class="options" id="options"></div>
-<p id="feedback" role="status"></p>
+<div id="feedback" role="status"></div>
 <div class="actions" id="actions"></div>
 </article>
+</div><article id="mockPanel" hidden></article>
 <details><summary>Exam scope and school sources</summary><p>English O-Level · Unit 3 Lessons 4–5 and all of Units 4–5, from the main book and Assessment Book.</p><p>These practice questions sample the exam scope. Oral prompts in the lesson cards are unscored.</p><ul><li><a href="https://github.com/Omargamal7/Begoodboy/blob/main/grade-6/schedules/sources/toddle/Items%20to%20be%20revised%20for%20November%202026%20Primary%206_484554.pdf">MLS November revision scope</a></li><li><a href="https://github.com/Omargamal7/Begoodboy/blob/main/grade-6/schedules/sources/toddle/Primary%206%20Monthly%20Tests%20November%202026_050843.pdf">MLS monthly exam schedule</a></li><li><a href="https://github.com/Omargamal7/Begoodboy/blob/main/grade-6/english/sources/ordinary-level/Gr_6_O_Level_Book_Term_1.pdf">English O-Level main book</a></li><li><a href="https://github.com/Omargamal7/Begoodboy/blob/main/grade-6/english/sources/ordinary-level/ministry/English_prim6_t1_Assmt.pdf">English O-Level Assessment Book</a></li></ul></details>
 </main>
 <script>
@@ -93,7 +96,7 @@ function updateSpeech(q) {
     controls.textContent = 'Read aloud is unavailable in this browser.';
     return;
   }
-  controls.append(button('Read lesson aloud', readLesson));
+  controls.append(button('Back to lesson', () => showLesson(section)));
   if (q) {
     const lang = q.lang === 'de' ? 'de-DE' : 'en-GB';
     controls.append(button('Read question and choices', () => readText([
@@ -129,12 +132,6 @@ function render(focus) {
   const options = get('options');
   const actions = get('actions');
   const feedback = get('feedback');
-  get('sections').replaceChildren(...sections.map(label => {
-    const control = button(label, () => start(label, data.filter(q => label === sections[0] || q.section === label)));
-    control.setAttribute('aria-pressed', String(label === section));
-    return control;
-  }));
-  get('lesson').innerHTML = intro[section] ?? intro['Mixed review'];
   options.replaceChildren();
   actions.replaceChildren();
   feedback.textContent = '';
@@ -149,6 +146,9 @@ function render(focus) {
     question.textContent = `Score ${correctCount} / ${queue.length}`;
     addResults(feedback);
     if (missed.length) actions.append(button('Retry missed questions', () => start(section, [...missed])));
+    const nextTopic = topics[topics.indexOf(section) + 1];
+    if (nextTopic) actions.append(button('Study the next lesson', () => showLesson(nextTopic)));
+    else actions.append(button('Open mock quiz', () => showMock()));
     actions.append(button('Restart section', () => start(section, data.filter(q => section === sections[0] || q.section === section))));
   } else {
     question.textContent = q.prompt;
@@ -206,6 +206,158 @@ function render(focus) {
   if (focus) question.focus();
 }
 window.addEventListener('pagehide', () => synthesis?.cancel());
-start(sections[0], data, false);
+const readings = [["A scientist and a community problem", "Mostafa El-Sayed is an Egyptian scientist who studied extremely small things. In his biography, details about his early life lead into his scientific work. In the food-waste chart, cooking more than people need is a cause, throwing away good food is an effect, and planning meals is a solution. Look for the role each detail plays."], ["From materials to objects", "Iron is a natural material used to make steel. Sand is used to make glass. A glass window is a finished object. Trace each change from its starting material to its product. When you research a material, write a short note in your own words, then check its meaning against the source."], ["A journey, a story, and a solar park", "A traveller packs luggage, boards a plane, and might buy a souvenir. The Lotus Chalice is made of alabaster and resembles a lotus flower. In the bundle-of-sticks story, the sons find one stick easier to break than the bundle. The father uses that difference to teach cooperation. At Benban Solar Park near Aswan, solar panels generate electricity and the project provides local jobs."]];
+const mockData = [{"prompt": "Which opening best fits a biography?", "choices": ["Mostafa El-Sayed was born in Egypt and later became a scientist.", "First, collect two sticks and some paper.", "Once upon a time, a dragon visited a museum.", "Turn left at the museum entrance."], "explanation": "A biography recounts a real person's life. The first opening gives a real person's name and a detail from his life.", "section": "Unit 3 · Lessons 4–5", "lang": "en", "optionLang": "en", "url": "https://github.com/Omargamal7/Begoodboy/blob/main/grade-6/english/sources/ordinary-level/Gr_6_O_Level_Book_Term_1.pdf#page=46", "citation": "Main book, printed p. 46 (PDF p. 46)"}, {"prompt": "A museum rule forbids touching the exhibits. Complete the sign. “Visitors ___ touch the exhibits.”", "choices": ["mustn't", "must", "should", "can"], "explanation": "Forbids means that an action is against the rules. Mustn't expresses that prohibition.", "section": "Unit 4 · Resources Around Us", "lang": "en", "optionLang": "en", "url": "https://github.com/Omargamal7/Begoodboy/blob/main/grade-6/english/sources/ordinary-level/Gr_6_O_Level_Book_Term_1.pdf#page=60", "citation": "Main book, printed p. 60 (PDF p. 60)"}, {"prompt": "Yesterday we ___ the museum and then took some photos.", "choices": ["visited", "visit", "visiting", "visits"], "explanation": "Yesterday places both actions in the past. Visit is regular, so its past form ends in -ed.", "section": "Unit 5 · Made in Egypt", "lang": "en", "optionLang": "en", "url": "https://github.com/Omargamal7/Begoodboy/blob/main/grade-6/english/sources/ordinary-level/Gr_6_O_Level_Book_Term_1.pdf#page=75", "citation": "Main book, printed p. 75 (PDF p. 75)"}, {"prompt": "A family cooks more food than it can eat. Some of the food goes in the bin. Which event is the cause?", "choices": ["The family cooks too much.", "Food goes in the bin.", "The family plans its next meal.", "The family shares extra food."], "explanation": "The cause comes before the result and helps explain it. Cooking too much leads to food being left over.", "section": "Unit 3 · Lessons 4–5", "lang": "en", "optionLang": "en", "url": "https://github.com/Omargamal7/Begoodboy/blob/main/grade-6/english/sources/ordinary-level/Gr_6_O_Level_Book_Term_1.pdf#page=48", "citation": "Main book, printed p. 48 (PDF p. 48)"}, {"prompt": "Which pair shows a natural material first and a product made from it second?", "choices": ["Sand → glass", "Glass → sand", "Window → glass", "Paper → tree"], "explanation": "Follow the direction of the arrow. The reading describes glass as a material people make from sand.", "section": "Unit 4 · Resources Around Us", "lang": "en", "optionLang": "en", "url": "https://github.com/Omargamal7/Begoodboy/blob/main/grade-6/english/sources/ordinary-level/Gr_6_O_Level_Book_Term_1.pdf#page=65", "citation": "Main book, printed p. 65 (PDF p. 65)"}, {"prompt": "“The Lotus Chalice is the most beautiful object in the museum” expresses an opinion.", "choices": ["True", "False"], "explanation": "Most beautiful is a judgment. Visitors could agree about the material and still disagree about its beauty.", "section": "Unit 5 · Made in Egypt", "lang": "en", "optionLang": "en", "url": "https://github.com/Omargamal7/Begoodboy/blob/main/grade-6/english/sources/ordinary-level/Gr_6_O_Level_Book_Term_1.pdf#page=80", "citation": "Main book, printed p. 80 (PDF p. 80)"}, {"prompt": "A scientist describes particles too small to see with your eyes. Which field from the biography fits this work?", "choices": ["Nanoscience", "History", "Geography", "Architecture"], "explanation": "Nano points to the very small. The biography connects this scale with El-Sayed’s scientific work.", "section": "Unit 3 · Lessons 4–5", "lang": "en", "optionLang": "en", "url": "https://github.com/Omargamal7/Begoodboy/blob/main/grade-6/english/sources/ordinary-level/Gr_6_O_Level_Book_Term_1.pdf#page=46", "citation": "Main book, printed p. 46 (PDF p. 46)"}, {"prompt": "You find a paragraph for your project. What should you do before adding a note?", "choices": ["Read it, then explain the important idea in your own words.", "Copy the whole paragraph without reading it.", "Choose the longest sentence and copy it.", "Copy the first word from every line."], "explanation": "A useful note captures meaning. Reading first lets you decide what matters and explain it briefly.", "section": "Unit 4 · Resources Around Us", "lang": "en", "optionLang": "en", "url": "https://github.com/Omargamal7/Begoodboy/blob/main/grade-6/english/sources/ordinary-level/Gr_6_O_Level_Book_Term_1.pdf#page=66", "citation": "Main book, printed p. 66 (PDF p. 66)"}, {"prompt": "Choose the sentence that describes a past trip correctly.", "choices": ["They didn’t buy a souvenir.", "They didn’t bought a souvenir.", "They don’t bought a souvenir.", "They didn’t buying a souvenir."], "explanation": "Didn’t already signals the past. The verb that follows stays in its base form, buy.", "section": "Unit 5 · Made in Egypt", "lang": "en", "optionLang": "en", "url": "https://github.com/Omargamal7/Begoodboy/blob/main/grade-6/english/sources/ordinary-level/Gr_6_O_Level_Book_Term_1.pdf#page=75", "citation": "Main book, printed p. 75 (PDF p. 75)"}, {"prompt": "Your friend asks for advice about saving energy. Which reply gives a suggestion?", "choices": ["You should turn off unused lights.", "You turned off the light yesterday.", "Did you turn off the light?", "You are turning off the light."], "explanation": "Should followed by a base verb is a way to recommend an action.", "section": "Unit 4 · Resources Around Us", "lang": "en", "optionLang": "en", "url": "https://github.com/Omargamal7/Begoodboy/blob/main/grade-6/english/sources/ordinary-level/Gr_6_O_Level_Book_Term_1.pdf#page=60", "citation": "Main book, printed p. 60 (PDF p. 60)"}, {"prompt": "The sons can break single sticks more easily than the whole bundle. What does this detail help the father teach?", "choices": ["The sons are stronger when they work together.", "Each son should solve every problem alone.", "A bundle is easier to break than a single stick.", "It is always better to work quickly."], "explanation": "The sticks model the sons. Joined together, they can resist something that overcomes one of them alone.", "section": "Unit 5 · Made in Egypt", "lang": "en", "optionLang": "en", "url": "https://github.com/Omargamal7/Begoodboy/blob/main/grade-6/english/sources/ordinary-level/Gr_6_O_Level_Book_Term_1.pdf#page=77", "citation": "Main book, printed p. 77 (PDF p. 77)"}, {"prompt": "A guide says, “It is time to board the plane.” What should the travellers do next?", "choices": ["Get on the plane.", "Collect their bags after landing.", "Reserve a ticket for next month.", "Leave the plane."], "explanation": "Board is a verb here. The next action is to get onto the plane.", "section": "Unit 5 · Made in Egypt", "lang": "en", "optionLang": "en", "url": "https://github.com/Omargamal7/Begoodboy/blob/main/grade-6/english/sources/ordinary-level/Gr_6_O_Level_Book_Term_1.pdf#page=70", "citation": "Main book, printed p. 70 (PDF p. 70)"}];
+const examples = {"0": "A text begins with a scientist’s childhood, then describes his discoveries. The order follows a real life. That is a clue you are reading a biography.", "2": "A café orders too much bread (cause). Unsold bread ends up in the bin (effect). The café orders smaller amounts next time (solution). To distinguish them, ask when each happens.", "4": "An ancient statue stood there long before the modern buildings. The contrast with modern helps you work out that ancient means very old.", "5": "Compare two signs. ‘You must wear a helmet’ requires an action. ‘You mustn’t enter’ forbids one. If a friend says ‘You should wear a jacket,’ the friend is giving advice.", "7": "Sand → glass → window. Sand is the starting material. Glass is the material people make. A window is something they use the glass for. Read the question to see which step it asks about.", "9": "Suppose you read that sand is used to make glass. Close the book and jot down ‘glass comes from sand’. Reopen the page and check that your note kept the original meaning.", "10": "In ‘We board at noon’, board is an action. In ‘Our luggage is heavy’, luggage names something we carry. Check the job the word does before choosing a meaning.", "12": "Start with ‘We go’. Make it yesterday: ‘We went’. Now make it negative: ‘We didn’t go’. Did carries the past meaning, so go returns to its base form.", "15": "In the story, one stick breaks easily and a bundle resists. Ask what changes between the two cases. The sticks are joined together, so the detail supports a message about unity.", "16": "‘The park uses solar panels’ is a detail you can check. ‘The park is wonderful’ tells you how someone feels. Even without the words I think, wonderful signals an opinion.", "17": "For a museum object, distinguish what it looks like from what it is made of. The chalice looks like a flower. Its material is alabaster."};
+const topics = [...new Set(data.map(item => item.section))];
+let currentTopic = topics[0];
+let screen;
+const mockAnswers = Array(mockData.length).fill(null);
+let mockPosition = 0;
+let submitted = false;
+function element(tag, text) {
+  const el = document.createElement(tag);
+  el.textContent = text;
+  return el;
+}
+function switchScreen(next) {
+  synthesis?.cancel();
+  screen = next;
+  get('sections').hidden = next === 'mock';
+  get('learnPanel').hidden = next !== 'learn';
+  get('practicePanel').hidden = next !== 'practice';
+  get('mockPanel').hidden = next !== 'mock';
+  get('learnMode').setAttribute('aria-pressed', String(next !== 'mock'));
+  get('mockMode').setAttribute('aria-pressed', String(next === 'mock'));
+}
+function showLesson(topic, focus = true) {
+  currentTopic = topic;
+  switchScreen('learn');
+  get('sections').replaceChildren(...topics.map(label => {
+    const control = button(label, () => showLesson(label));
+    control.setAttribute('aria-pressed', String(label === topic));
+    return control;
+  }));
+  const lesson = get('lesson');
+  const title = element('h2',topic);
+  title.tabIndex = -1;
+  lesson.replaceChildren(title);
+  const [readingTitle, passage] = readings[topics.indexOf(topic)];
+  lesson.append(element('h3',readingTitle), element('p',passage));
+  const questions = data.filter(q => q.section === topic);
+  for (const q of questions) {
+    if (!examples[q.id]) continue;
+    const block = document.createElement('section');
+    const heading = element('h3',q.skill);
+    const worked = element('p',examples[q.id]);
+    block.append(heading, element('p',q.strategy), worked);
+    lesson.append(block);
+  }
+  const guided = document.createElement('section');
+  guided.innerHTML = intro[topic];
+  lesson.append(guided);
+  const studyActions = get('studyActions');
+  studyActions.replaceChildren();
+  if (synthesis) studyActions.append(button('Read lesson aloud',readLesson),button('Stop reading',()=>synthesis.cancel()));
+  const practise = button('Practise this lesson · ' + questions.length + ' questions', () => {
+    switchScreen('practice');
+    start(topic, questions);
+  });
+  practise.className = 'primary';
+  studyActions.append(practise);
+  if (focus) title.focus();
+}
+function showMock(focus = true) {
+  switchScreen('mock');
+  const panel = get('mockPanel');
+  const heading = element('h2',submitted ? 'Mock quiz results' : 'Mock quiz');
+  heading.tabIndex = -1;
+  panel.replaceChildren(heading);
+  if (submitted) {
+    let score = 0;
+    const totals = new Map();
+    mockData.forEach((q, i) => {
+      const correct = mockAnswers[i] === q.choices[0];
+      if (correct) score++;
+      const group = totals.get(q.section) || [0,0];
+      group[0] += Number(correct);
+      group[1]++;
+      totals.set(q.section,group);
+    });
+    panel.append(element('h3','Score ' + score + ' / ' + mockData.length));
+    for (const [section, [right,total]] of totals) {
+      panel.append(element('p',section + ' · ' + right + '/' + total));
+    }
+    panel.append(element('h3','Review your answers'));
+    mockData.forEach((q,i) => {
+      const row = document.createElement('details');
+      const right = mockAnswers[i] === q.choices[0];
+      const label = element('summary',(i+1) + '. ' + (right ? 'Correct' : 'Review') + ' · ' + q.prompt);
+      const source = element('a',q.citation);
+      source.href = q.url;
+      row.append(label,element('p','Your answer: ' + mockAnswers[i]));
+      if (!right) row.append(element('p','Correct answer: ' + q.choices[0]));
+      row.append(element('p',q.explanation),source);
+      if(synthesis) row.append(button('Read explanation aloud',()=>readText([{text:q.prompt,lang:q.lang},{text:q.choices[0],lang:q.optionLang},{text:q.explanation}])));
+      panel.append(row);
+    });
+    panel.append(button('Retake mock quiz',() => {
+      mockAnswers.fill(null);
+      mockPosition = 0;
+      submitted = false;
+      showMock();
+    }));
+  } else {
+    const q = mockData[mockPosition];
+    panel.append(element('p','12 new questions. Choose one answer each. You can go back and change it before submitting. Your score and explanations appear at the end.'));
+    panel.append(element('p','Question ' + (mockPosition+1) + ' of ' + mockData.length));
+    const prompt = element('h3',q.prompt);
+    prompt.lang = q.lang;
+    prompt.tabIndex = -1;
+    panel.append(prompt);
+    const choices = q.choices.map((label,index)=>({label,index}));
+    if (choices.length === 2) choices.sort((a,b)=>a.label === 'True' ? -1 : 1);
+    else choices.push(...choices.splice(0,(mockPosition*3 + 1) % choices.length));
+    const options = document.createElement('div');
+    options.className = 'options';
+    options.setAttribute('role','group');
+    options.setAttribute('aria-label','Answer choices');
+    const last = mockPosition === mockData.length-1;
+    const next = button(last ? 'Submit mock quiz' : 'Next question',() => {
+      if (mockAnswers[mockPosition] === null) return;
+      if (last) submitted = true;
+      else mockPosition++;
+      showMock();
+    });
+    next.className = 'primary';
+    next.disabled = mockAnswers[mockPosition] === null;
+    for (const choice of choices) {
+      const control = button(choice.label,() => {
+        mockAnswers[mockPosition] = choice.label;
+        for (const other of options.children) other.setAttribute('aria-pressed', String(other === control));
+        next.disabled = false;
+      });
+      control.setAttribute('aria-pressed',String(mockAnswers[mockPosition] === choice.label));
+      control.lang = q.optionLang;
+      options.append(control);
+    }
+    panel.append(options);
+    const controls = document.createElement('div');
+    controls.className = 'actions quiz-actions';
+    if (synthesis) controls.append(button('Read question and choices',() => readText([
+      {text:q.prompt,lang:q.lang}, ...choices.map((c,i)=>({text:(i+1)+'. '+c.label,lang:q.optionLang}))
+    ])),button('Stop reading',()=>synthesis.cancel()));
+    if (mockPosition) controls.append(button('Previous question',()=>{mockPosition--; showMock();}));
+    controls.append(next);
+    panel.append(controls);
+    if (focus) prompt.focus();
+    return;
+  }
+  if (focus) heading.focus();
+}
+get('learnMode').addEventListener('click',()=>showLesson(currentTopic));
+get('mockMode').addEventListener('click',()=>showMock());
+showLesson(currentTopic,false);
+
 </script>
 </body></html>
