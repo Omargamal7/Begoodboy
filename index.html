@@ -3,300 +3,452 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Grade 5 & Grade 6 Lesson Sheets · 2026–2027 Term 1</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Lexend:wght@500;600&display=swap">
+<title>Study Hub · Grade 5 &amp; Grade 6 (2026–2027 Term 1)</title>
 <link rel="stylesheet" href="app/engine/sheet.css">
 <style>
-  :root {
-    --grade5-primary: #006b69;
-    --grade5-bg: #f0faf6;
-    --grade5-border: #badbd2;
-    --grade6-primary: #15445a;
-    --grade6-bg: #f0f5fa;
-    --grade6-border: #b8cde0;
-    --card-radius: 16px;
-  }
-  body {
-    font-family: 'Atkinson Hyperlegible', -apple-system, BlinkMacSystemFont, Arial, sans-serif;
-    color: #1a2a30;
-    background: #f8faf9;
-    margin: 0;
-    padding: 16px;
-    line-height: 1.5;
-  }
-  .container {
-    max-width: 1080px;
-    margin: 0 auto;
-  }
-  header {
-    margin-bottom: 24px;
-    text-align: center;
-  }
-  header h1 {
-    font-family: 'Lexend', sans-serif;
-    margin: 0 0 8px 0;
-    color: #123440;
-    font-size: 28px;
-  }
-  header p {
-    margin: 0;
-    color: #45616b;
-  }
-  .shelf {
-    background: white;
-    border-radius: var(--card-radius);
-    padding: 20px 24px;
-    margin-bottom: 24px;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
-  }
-  .shelf-grade5 {
-    border: 2px solid var(--grade5-border);
-    background: var(--grade5-bg);
-  }
-  .shelf-grade6 {
-    border: 2px solid var(--grade6-border);
-    background: var(--grade6-bg);
-  }
-  .shelf-title {
-    font-family: 'Lexend', sans-serif;
-    font-size: 20px;
-    margin: 0 0 12px 0;
-    display: flex;
-    align-items: center;
-    gap: 8px;
-  }
-  .shelf-grade5 .shelf-title { color: var(--grade5-primary); }
-  .shelf-grade6 .shelf-title { color: var(--grade6-primary); }
-  .sub-shelf {
-    background: white;
-    border-radius: 12px;
-    padding: 14px 16px;
-    margin-top: 12px;
-    border: 1px solid rgba(0,0,0,0.06);
-  }
-  .sub-shelf h3 {
-    margin: 0 0 10px 0;
-    font-size: 15px;
-    text-transform: uppercase;
-    letter-spacing: 0.5px;
-    color: #47626d;
-  }
-  .btn-grid {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-  }
-  .btn {
-    display: inline-flex;
-    align-items: center;
-    padding: 10px 14px;
-    border-radius: 10px;
-    text-decoration: none;
-    font-weight: 700;
-    font-size: 14px;
-    transition: transform 0.1s, opacity 0.1s;
-  }
-  .btn:active {
-    transform: scale(0.98);
-  }
-  .btn-grade5-solid {
-    background: var(--grade5-primary);
-    color: white;
-  }
-  .btn-grade5-outline {
-    background: white;
-    border: 1.5px solid var(--grade5-border);
-    color: var(--grade5-primary);
-  }
-  .btn-grade6-solid {
-    background: var(--grade6-primary);
-    color: white;
-  }
-  .btn-grade6-outline {
-    background: white;
-    border: 1.5px solid var(--grade6-border);
-    color: var(--grade6-primary);
-  }
-  .btn-maths {
-    background: #087d72;
-    color: white;
-  }
-  .btn-maths-grade6 {
-    background: #2268bd;
-    color: white;
-  }
-  .btn-test {
-    background: #b84318;
-    color: white;
-  }
-  .btn-quiet {
-    background: #eef3f2;
-    color: #24484b;
-    border: 1px solid #d5e3e0;
-  }
-  .btn-quiet-grade-6 {
-    background: #edf2f7;
-    color: #1e3a52;
-    border: 1px solid #cbdbe8;
-  }
-  .class-shelf {
-    border: 1px solid #d0dcd9;
-    background: #ffffff;
-  }
+:root {
+  --bg: #f3f6f4;
+  --surface: #ffffff;
+  --surface-2: #f7faf8;
+  --ink: #132328;
+  --muted: #4f646b;
+  --line: #d4e0dd;
+  --g5: #0d7c74;
+  --g5-soft: #e3f5f2;
+  --g5-border: #a7d9d3;
+  --g6: #1b6b47;
+  --g6-soft: #e4f4ec;
+  --g6-border: #abd7c1;
+  --exam: #b84318;
+  --exam-soft: #fdf0ea;
+  --exam-border: #efc3b0;
+  --radius: 14px;
+  --shadow: 0 2px 10px rgba(19,35,40,.06);
+}
+:root[data-theme="dark"] {
+  --bg: #0e1416;
+  --surface: #161f22;
+  --surface-2: #1d282c;
+  --ink: #e8f1f3;
+  --muted: #98aeb5;
+  --line: #2a3a40;
+  --g5: #2dd4bf;
+  --g5-soft: #103230;
+  --g5-border: #1e5954;
+  --g6: #34d399;
+  --g6-soft: #113023;
+  --g6-border: #205c43;
+  --exam: #fb923c;
+  --exam-soft: #361f12;
+  --exam-border: #6e3b1f;
+  --shadow: 0 2px 12px rgba(0,0,0,.38);
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; padding: 0;
+  background: var(--bg); color: var(--ink);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 16px; line-height: 1.5;
+}
+a { color: inherit; }
+button, input { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 3px solid var(--g5); outline-offset: 2px; }
+
+/* Header */
+.hero {
+  background: linear-gradient(135deg, #10353b 0%, #145447 60%, #19455c 100%);
+  color: #fff;
+  padding: 18px 16px 16px;
+  border-bottom: 3px solid #2dd4bf;
+}
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 14px; }
+.hero-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+.kicker { font-size: .76rem; text-transform: uppercase; letter-spacing: .08em; color: #a7f3d0; font-weight: 700; }
+.hero h1 { margin: 2px 0 0; font-size: clamp(1.35rem, 3.5vw, 1.85rem); font-weight: 800; line-height: 1.15; }
+.hero-sub { margin: 4px 0 0; font-size: .88rem; color: #d5f5ee; }
+.theme-btn {
+  background: rgba(255,255,255,.15); color: #fff;
+  border: 1px solid rgba(255,255,255,.35); border-radius: 999px;
+  padding: 6px 13px; font-size: .85rem; font-weight: 700;
+}
+.theme-btn:hover { background: rgba(255,255,255,.26); }
+
+/* Sticky Filter Bar */
+.controls-wrap {
+  position: sticky; top: 0; z-index: 20;
+  background: var(--surface); border-bottom: 1px solid var(--line);
+  box-shadow: var(--shadow);
+}
+.controls {
+  max-width: 1080px; margin: 0 auto; padding: 10px 14px;
+  display: flex; flex-wrap: wrap; align-items: center; gap: 10px;
+}
+.seg { display: flex; gap: 6px; flex-wrap: wrap; }
+.seg-btn {
+  border: 1.5px solid var(--line); background: var(--surface-2);
+  border-radius: 999px; padding: 6px 14px; font-size: .88rem; font-weight: 700;
+}
+.seg-btn.active { background: var(--ink); color: var(--surface); border-color: var(--ink); }
+.seg-btn[data-grade="grade-5"].active { background: var(--g5); border-color: var(--g5); color: #fff; }
+.seg-btn[data-grade="grade-6"].active { background: var(--g6); border-color: var(--g6); color: #fff; }
+:root[data-theme="dark"] .seg-btn[data-grade="grade-5"].active,
+:root[data-theme="dark"] .seg-btn[data-grade="grade-6"].active { color: #091d1a; }
+
+.search-box {
+  flex: 1 1 220px; min-width: 180px;
+  padding: 7px 12px; border-radius: 999px;
+  border: 1.5px solid var(--line); background: var(--surface-2);
+  font-size: .9rem;
+}
+
+main { padding: 18px 0 44px; }
+
+/* Priority Active Exams Banner */
+.priority-card {
+  background: var(--surface);
+  border: 1.5px solid var(--exam-border);
+  border-left: 5px solid var(--exam);
+  border-radius: var(--radius);
+  padding: 16px 18px;
+  margin-bottom: 22px;
+  box-shadow: var(--shadow);
+}
+.section-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px; margin-bottom: 12px; }
+.section-head h2 { margin: 0; font-size: 1.2rem; font-weight: 800; }
+.section-head .meta { font-size: .84rem; color: var(--muted); }
+
+.exam-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 10px; }
+.exam-tile {
+  display: flex; flex-direction: column; gap: 4px;
+  padding: 12px 14px; border-radius: 12px; text-decoration: none;
+  border: 1.5px solid var(--line); background: var(--surface-2);
+  transition: border-color .15s, transform .1s;
+}
+.exam-tile:hover { border-color: var(--exam); transform: translateY(-1px); }
+.exam-tile.g5 { border-color: var(--g5-border); background: var(--g5-soft); }
+.exam-tile.g6 { border-color: var(--g6-border); background: var(--g6-soft); }
+.exam-tag { font-size: .74rem; font-weight: 800; text-transform: uppercase; letter-spacing: .04em; color: var(--exam); }
+.exam-tile.g5 .exam-tag { color: var(--g5); }
+.exam-tile.g6 .exam-tag { color: var(--g6); }
+.exam-title { font-weight: 800; font-size: .98rem; }
+.exam-sub { font-size: .82rem; color: var(--muted); }
+
+/* Grade Shelves */
+.grade-shelf { margin-bottom: 26px; }
+.grade-banner {
+  display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  padding: 10px 14px; border-radius: 12px; margin-bottom: 12px;
+  font-weight: 800; font-size: 1.1rem;
+}
+.grade-banner.g5 { background: var(--g5-soft); color: var(--g5); border: 1.5px solid var(--g5-border); }
+.grade-banner.g6 { background: var(--g6-soft); color: var(--g6); border: 1.5px solid var(--g6-border); }
+.grade-banner small { font-weight: 600; font-size: .82rem; opacity: .85; }
+
+.subject-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; }
+.subj-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 15px 16px;
+  box-shadow: var(--shadow);
+  display: flex; flex-direction: column; gap: 10px;
+}
+.subj-card h3 { margin: 0; font-size: 1.02rem; font-weight: 800; display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.subj-card .ar-sub { font-size: .85rem; color: var(--muted); font-weight: 600; }
+
+.link-list { display: flex; flex-direction: column; gap: 7px; }
+.link-item {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  padding: 9px 12px; border-radius: 10px; text-decoration: none;
+  background: var(--surface-2); border: 1px solid var(--line);
+  font-weight: 700; font-size: .9rem;
+  transition: border-color .15s, background .15s;
+}
+.link-item:hover { border-color: var(--g5); }
+.link-item.primary-g5 { background: var(--g5); color: #fff; border-color: var(--g5); }
+.link-item.primary-g6 { background: var(--g6); color: #fff; border-color: var(--g6); }
+.link-item.exam-hi { background: var(--exam-soft); border-color: var(--exam-border); color: var(--ink); }
+:root[data-theme="dark"] .link-item.primary-g5,
+:root[data-theme="dark"] .link-item.primary-g6 { color: #091d1a; }
+
+.pill {
+  flex: 0 0 auto; font-size: .72rem; font-weight: 800; padding: 2px 7px;
+  border-radius: 999px; background: rgba(0,0,0,.08);
+}
+.primary-g5 .pill, .primary-g6 .pill { background: rgba(255,255,255,.22); color: inherit; }
+
+/* Collapsible Details */
+details.drawer {
+  background: var(--surface-2); border: 1px solid var(--line);
+  border-radius: 10px; padding: 8px 12px;
+}
+details.drawer summary { font-weight: 700; font-size: .86rem; cursor: pointer; color: var(--muted); }
+details.drawer[open] summary { margin-bottom: 8px; color: var(--ink); }
+
+.archive-shelf {
+  background: var(--surface); border: 1px solid var(--line);
+  border-radius: var(--radius); padding: 16px 18px;
+  display: flex; flex-direction: column; gap: 10px;
+}
+.archive-shelf h2 { margin: 0 0 4px; font-size: 1.05rem; font-weight: 800; color: var(--muted); }
+.compact-links { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 6px; }
+.chip-link {
+  display: inline-block; padding: 6px 10px; border-radius: 8px;
+  background: var(--surface); border: 1px solid var(--line);
+  text-decoration: none; font-size: .84rem; font-weight: 600;
+}
+.chip-link:hover { border-color: var(--g5); }
+.hidden { display: none !important; }
+.empty-msg { padding: 14px; text-align: center; color: var(--muted); font-weight: 600; }
 </style>
 </head>
 <body>
-<div class="container">
 
-<header>
-  <h1>Grade 5 & Grade 6 · Learning Dashboard (2026–2027)</h1>
-  <p>School Year 2026–2027 · Term 1 revision and offline lesson packs</p>
+<header class="hero">
+  <div class="wrap">
+    <div class="hero-row">
+      <div>
+        <div class="kicker">School Year 2026–2027 · Term 1</div>
+        <h1>Grade 5 &amp; Grade 6 Study Hub</h1>
+        <p class="hero-sub">Offline-ready interactive exam labs, revision sheets &amp; subject libraries</p>
+      </div>
+      <button class="theme-btn" id="theme-toggle" type="button">Dark Mode</button>
+    </div>
+  </div>
 </header>
 
-<!-- QUICK LAUNCH ROW -->
-<aside style="margin-bottom:20px;padding:16px 20px;background:#edf6ee;border:1px solid #bfd9c8;border-radius:var(--card-radius);color:#163a48;line-height:1.6">
-  <strong>Primary 6 & Primary 5 October Revision Launchers:</strong>
-  <div class="btn-grid" style="margin-top:10px">
-    <a class="btn btn-grade5-solid" href="grade-5/revision/packs/october-lessons.html">Grade 5 · All October Lessons →</a>
-    <a class="btn btn-grade6-solid" href="grade-6/revision/packs/october-lessons.html">Grade 6 · All October Lessons →</a>
-    <a class="btn btn-maths" href="grade-5/mathematics/packs/decimal-lab-october-2026.html">Grade 5 Decimal Lab (Maths)</a>
-    <a class="btn btn-maths-grade6" href="grade-6/mathematics/packs/october-2026.html">Grade 6 Maths Revision (5 Lessons)</a>
-  </div>
-</aside>
-
-<!-- ==================== GRADE-5 (GRADE Grade 5) ==================== -->
-<section class="shelf shelf-grade5" aria-label="Grade 5">
-  <div class="shelf-title">
-    <span>👦 Grade 5 Shelf</span>
-  </div>
-
-  <!-- Social Studies -->
-  <div class="sub-shelf">
-    <h3>Social Studies (الدراسات الاجتماعية) · مناخ وموقع وتضاريس مصر</h3>
-    <div class="btn-grid">
-      <a class="btn btn-grade5-solid" href="grade-5/social-studies/packs/climate-quest.html">Climate Quest (مناخ مصر)</a>
-      <a class="btn btn-grade5-outline" href="grade-5/social-studies/packs/unit1-lessons-hybrid.html">Unit 1: All 3 Lessons (Hybrid)</a>
-      <a class="btn btn-grade5-outline" href="grade-5/social-studies/packs/egypt-coordinates.html">Egypt’s Coordinates (Reference)</a>
-      <a class="btn btn-quiet" href="grade-5/social-studies/packs/unit1-lesson1-astronomical-location-hybrid.html">Lesson 1: Astronomical Location</a>
-      <a class="btn btn-quiet" href="grade-5/social-studies/packs/unit1-lesson2-landforms-hybrid.html">Lesson 2: Landforms</a>
-      <a class="btn btn-quiet" href="grade-5/social-studies/packs/unit1-lesson3-climate-hybrid.html">Lesson 3: Climate</a>
-      <a class="btn btn-test" href="grade-5/social-studies/packs/october-test-unit1-hybrid.html">October Test Revision (Hybrid) ★</a>
-      <a class="btn btn-quiet" href="grade-5/social-studies/packs/october-test-unit1-arabic.html">Test (Arabic)</a>
-      <a class="btn btn-quiet" href="grade-5/social-studies/packs/october-test-unit1-english.html">Test (English)</a>
+<div class="controls-wrap">
+  <div class="controls">
+    <div class="seg" role="group" aria-label="Filter by grade">
+      <button class="seg-btn active" data-grade="all" type="button">All Grades</button>
+      <button class="seg-btn" data-grade="grade-5" type="button">Grade 5</button>
+      <button class="seg-btn" data-grade="grade-6" type="button">Grade 6</button>
     </div>
+    <input class="search-box" id="hub-search" type="search" placeholder="Search subjects, lessons, exams (e.g. math, kana, germination)…" aria-label="Search study hub">
   </div>
+</div>
 
-  <!-- Science -->
-  <div class="sub-shelf">
-    <h3>Science · Arabic Book Term 1 (English Translation + Practice)</h3>
-    <div class="btn-grid">
-      <a class="btn btn-grade5-solid" href="grade-5/science/packs/arabic-book-term1/revision-chapters-1-3.html">Revision Chapters 1–3 ★</a>
-      <a class="btn btn-grade5-solid" href="grade-5/science/packs/arabic-book-term1/revision-chapters-4-9.html">Revision Chapters 4–9 ★</a>
-      <a class="btn btn-quiet" href="grade-5/science/packs/arabic-book-term1/chapter-1-bones-and-muscles.html">Ch 1: Bones & Muscles</a>
-      <a class="btn btn-quiet" href="grade-5/science/packs/arabic-book-term1/chapter-2-changes-in-seasons.html">Ch 2: Seasons</a>
-      <a class="btn btn-quiet" href="grade-5/science/packs/arabic-book-term1/chapter-3-germination.html">Ch 3: Germination</a>
-      <a class="btn btn-quiet" href="grade-5/science/packs/arabic-book-term1/chapter-4-conditions-for-growth.html">Ch 4: Growth</a>
-      <a class="btn btn-quiet" href="grade-5/science/packs/arabic-book-term1/chapter-5-from-flower-to-fruit.html">Ch 5: Flower to Fruit</a>
-      <a class="btn btn-quiet" href="grade-5/science/packs/arabic-book-term1/chapter-6-human-growth-and-reproduction.html">Ch 6: Human Growth</a>
-      <a class="btn btn-quiet" href="grade-5/science/packs/arabic-book-term1/chapter-7-animal-growth-and-reproduction.html">Ch 7: Animal Growth</a>
-      <a class="btn btn-quiet" href="grade-5/science/packs/arabic-book-term1/chapter-8-weather-changes.html">Ch 8: Weather</a>
-      <a class="btn btn-quiet" href="grade-5/science/packs/arabic-book-term1/chapter-9-water-cycle.html">Ch 9: Water Cycle</a>
+<main class="wrap">
+
+  <!-- ==================== PRIORITY: NOVEMBER 2026 MONTHLY EXAMS ==================== -->
+  <section class="priority-card" aria-label="November 2026 Monthly Exams">
+    <div class="section-head">
+      <h2>Active November 2026 Monthly Exams</h2>
+      <span class="meta">Direct jump to current exam prep</span>
     </div>
-  </div>
-
-  <div class="sub-shelf">
-    <h3>Science &amp; Maths practice</h3>
-    <div class="btn-grid">
-      <a class="btn btn-grade5-solid" href="grade-5/science/packs/weekly-assessment-5-3-6-1.html">Science Showdown</a>
-      <a class="btn btn-grade5-outline" href="grade-5/science/packs/english-term1/index.html">English Science · Term 1</a>
-      <a class="btn btn-quiet" href="grade-5/science/packs/english-term1/science-skills.html">Science Skills and Tools</a>
-      <a class="btn btn-grade5-outline" href="grade-5/science/packs/chapter-02-assessment.html">Science · Ch. 2 Assessment Revision</a>
-      <a class="btn btn-maths" href="grade-5/mathematics/assessments/2026-11-14-assessment/grade-5-number-lab.html">Grade 5’s Number Lab</a>
-      <a class="btn btn-maths" href="grade-5/mathematics/assessments/2026-11-30-november-math-lab.html">November Monthly Exam Study Lab (Mon 30 Nov) ★</a>
+    <div class="exam-grid">
+      <a class="exam-tile g5" data-grade-item="grade-5" data-search="grade 5 math mathematics november monthly exam study lab unit 2 3 4 5" href="grade-5/mathematics/assessments/2026-11-30-november-math-lab.html">
+        <span class="exam-tag">Grade 5 · Mon 30 Nov · Mathematics</span>
+        <span class="exam-title">November Monthly Exam Study Lab ★</span>
+        <span class="exam-sub">Unit 2 L8 · Unit 3 All · Unit 4 All · Unit 5 L1–3</span>
+      </a>
+      <a class="exam-tile g6" data-grade-item="grade-6" data-search="grade 6 math mathematics november monthly exam review lab unit 3 4 5 algebra inequalities variables" href="grade-6/mathematics/assessments/2026-11-30-november-lab.html">
+        <span class="exam-tag">Grade 6 · Mon 30 Nov · Mathematics</span>
+        <span class="exam-title">November Monthly Exam Review &amp; Lab ★</span>
+        <span class="exam-sub">Unit 3 L4–7 · Unit 4 All · Unit 5 L1–2 · 40 MCQs + Mock</span>
+      </a>
+      <a class="exam-tile g6" data-grade-item="grade-6" data-search="grade 6 arabic kana sisters كان وأخواتها november grammar" href="grade-6/arabic/assessments/2026-11-29-kana.html">
+        <span class="exam-tag">Grade 6 · Nov 29 · Arabic</span>
+        <span class="exam-title">كان وأخواتها · November Grammar Practice</span>
+        <span class="exam-sub">Kana and its sisters · verified booklet drill</span>
+      </a>
+      <a class="exam-tile g5" data-grade-item="grade-5" data-search="grade 5 english al paper 2 study mock november 26" href="grade-5/english/assessments/2026-11-26-al-monthly-test/paper-2-study-mock.html">
+        <span class="exam-tag">Grade 5 · Nov 26 · English AL</span>
+        <span class="exam-title">English AL Paper II · Study &amp; Mock</span>
+        <span class="exam-sub">Monthly test study pack &amp; mock</span>
+      </a>
+      <a class="exam-tile g6" data-grade-item="grade-6" data-search="grade 6 english al paper 1 study mock grammar blocks november 26" href="grade-6/english/assessments/2026-11-26-al-monthly-test/paper-1-study-mock.html">
+        <span class="exam-tag">Grade 6 · Nov 26 · English AL</span>
+        <span class="exam-title">English AL Paper I · Study &amp; Mock</span>
+        <span class="exam-sub">Monthly test study pack &amp; mock</span>
+      </a>
     </div>
-  </div>
+  </section>
 
-  <!-- Arabic & Languages -->
-  <div class="sub-shelf">
-    <h3>Arabic &amp; Languages · اللغة العربية · English AL · German</h3>
-    <div class="btn-grid">
-      <a class="btn btn-grade5-solid" href="grade-5/arabic/packs/maful-li-ajlih-practice.html">Arabic: Al-Maf'ul li-Ajlih (المفعول لأجله) ★</a>
-      <a class="btn btn-test" href="grade-5/english/assessments/2026-11-26-al-monthly-test/paper-2-study.html">English AL Paper II · Study Guide (Nov 26)</a>
-      <a class="btn btn-test" href="grade-5/english/assessments/2026-11-26-al-monthly-test/paper-2-study-mock.html">English AL Paper II · Study &amp; Mock (Nov 26)</a>
-      <a class="btn btn-test" href="grade-5/english/assessments/2026-11-26-al-monthly-test/paper-2-exam.html">English AL Paper II · One-Try Exam (Nov 26)</a>
-      <a class="btn btn-grade5-outline" href="grade-5/english/packs/october-revision.html">Complete English Revision (18 Models)</a>
-      <a class="btn btn-grade5-solid" href="grade-5/german/packs/october-revision.html">German Revision (212 Items)</a>
+  <!-- ==================== GRADE 5 SHELF ==================== -->
+  <section class="grade-shelf" data-grade-section="grade-5" aria-label="Grade 5 Shelf">
+    <div class="grade-banner g5">
+      <span>Grade 5 · Subject Library</span>
+      <small>Primary 5 · 2026–2027 Term 1</small>
     </div>
-  </div>
-</section>
 
-<!-- ==================== GRADE-6 (GRADE Grade 6) ==================== -->
-<section class="shelf shelf-grade6" aria-label="Grade 6">
-  <div class="shelf-title">
-    <span>🧑 Grade 6 Shelf</span>
-  </div>
+    <div class="subject-grid">
 
-  <!-- Social Studies -->
-  <div class="sub-shelf">
-    <h3>Social Studies (الدراسات الاجتماعية) · «وطننا العربي»</h3>
-    <div class="btn-grid">
-      <a class="btn btn-grade6-solid" href="grade-6/social-studies/packs/unit1-lessons-hybrid.html">Unit 1: All 4 Lessons (Hybrid)</a>
-      <a class="btn btn-quiet-grade-6" href="grade-6/social-studies/packs/unit1-lesson1-location-importance-hybrid.html">Lesson 1: Arab World Location</a>
-      <a class="btn btn-quiet-grade-6" href="grade-6/social-studies/packs/unit1-lesson2-landforms-hybrid.html">Lesson 2: Landforms</a>
-      <a class="btn btn-quiet-grade-6" href="grade-6/social-studies/packs/unit1-lesson3-climate-plants-hybrid.html">Lesson 3: Climate &amp; Plants</a>
-      <a class="btn btn-quiet-grade-6" href="grade-6/social-studies/packs/unit1-lesson4-environmental-challenges-hybrid.html">Lesson 4: Environmental Challenges</a>
-      <a class="btn btn-test" href="grade-6/social-studies/packs/october-test-unit1-hybrid.html">October Test Revision (Hybrid) ★</a>
-      <a class="btn btn-quiet-grade-6" href="grade-6/social-studies/packs/october-test-unit1-arabic.html">Test (Arabic)</a>
-      <a class="btn btn-quiet-grade-6" href="grade-6/social-studies/packs/october-test-unit1-english.html">Test (English)</a>
+      <!-- Grade 5: Mathematics -->
+      <article class="subj-card" data-search="grade 5 mathematics math november lab number lab decimal lab">
+        <h3>Mathematics <span class="ar-sub">الرياضيات</span></h3>
+        <div class="link-list">
+          <a class="link-item primary-g5" href="grade-5/mathematics/assessments/2026-11-30-november-math-lab.html"><span>November Monthly Exam Study Lab</span><span class="pill">30 Nov</span></a>
+          <a class="link-item" href="grade-5/mathematics/assessments/2026-11-14-assessment/grade-5-number-lab.html"><span>Number Lab (Unit 3 &amp; Unit 4 L1)</span><span class="pill">14 Nov</span></a>
+          <a class="link-item" href="grade-5/mathematics/packs/decimal-lab-october-2026.html"><span>Decimal Lab · October Revision</span><span class="pill">Oct</span></a>
+        </div>
+      </article>
+
+      <!-- Grade 5: Arabic -->
+      <article class="subj-card" data-search="grade 5 arabic اللغة العربية maful li ajlih المفعول لأجله">
+        <h3>Arabic <span class="ar-sub">اللغة العربية</span></h3>
+        <div class="link-list">
+          <a class="link-item primary-g5" href="grade-5/arabic/packs/maful-li-ajlih-practice.html"><span>Al-Maf'ul li-Ajlih (المفعول لأجله)</span><span class="pill">Grammar</span></a>
+        </div>
+      </article>
+
+      <!-- Grade 5: English -->
+      <article class="subj-card" data-search="grade 5 english al ol paper 2 study mock exam october revision">
+        <h3>English <span class="ar-sub">AL &amp; OL</span></h3>
+        <div class="link-list">
+          <a class="link-item exam-hi" href="grade-5/english/assessments/2026-11-26-al-monthly-test/paper-2-study-mock.html"><span>AL Paper II · Study &amp; Mock</span><span class="pill">26 Nov</span></a>
+          <a class="link-item" href="grade-5/english/assessments/2026-11-26-al-monthly-test/paper-2-study.html"><span>AL Paper II · Study Guide</span><span class="pill">26 Nov</span></a>
+          <a class="link-item" href="grade-5/english/assessments/2026-11-26-al-monthly-test/paper-2-exam.html"><span>AL Paper II · One-Try Exam</span><span class="pill">Exam</span></a>
+          <a class="link-item" href="grade-5/english/packs/october-revision.html"><span>Complete English Revision (18 Models)</span><span class="pill">Oct</span></a>
+        </div>
+      </article>
+
+      <!-- Grade 5: Science -->
+      <article class="subj-card" data-search="grade 5 science showdown english term 1 skills chapter 1 2 3 4 5 6 7 8 9 bones seasons germination growth flower human animal weather water cycle">
+        <h3>Science <span class="ar-sub">العلوم</span></h3>
+        <div class="link-list">
+          <a class="link-item primary-g5" href="grade-5/science/packs/weekly-assessment-5-3-6-1.html"><span>Science Showdown</span><span class="pill">Practice</span></a>
+          <a class="link-item" href="grade-5/science/packs/english-term1/index.html"><span>English Science · Term 1 Hub</span><span class="pill">Term 1</span></a>
+          <a class="link-item" href="grade-5/science/packs/english-term1/science-skills.html"><span>Science Skills &amp; Tools</span><span class="pill">Guide</span></a>
+          <a class="link-item" href="grade-5/science/packs/chapter-02-assessment.html"><span>Ch. 2 Assessment Revision</span><span class="pill">Ch. 2</span></a>
+          <a class="link-item" href="grade-5/science/packs/arabic-book-term1/revision-chapters-1-3.html"><span>Arabic Book · Revision Ch. 1–3</span><span class="pill">Rev</span></a>
+          <a class="link-item" href="grade-5/science/packs/arabic-book-term1/revision-chapters-4-9.html"><span>Arabic Book · Revision Ch. 4–9</span><span class="pill">Rev</span></a>
+        </div>
+        <details class="drawer">
+          <summary>All 9 Arabic-Book Science Chapters (Translated)</summary>
+          <div class="compact-links">
+            <a class="chip-link" href="grade-5/science/packs/arabic-book-term1/chapter-1-bones-and-muscles.html">Ch 1: Bones &amp; Muscles</a>
+            <a class="chip-link" href="grade-5/science/packs/arabic-book-term1/chapter-2-changes-in-seasons.html">Ch 2: Seasons</a>
+            <a class="chip-link" href="grade-5/science/packs/arabic-book-term1/chapter-3-germination.html">Ch 3: Germination</a>
+            <a class="chip-link" href="grade-5/science/packs/arabic-book-term1/chapter-4-conditions-for-growth.html">Ch 4: Growth</a>
+            <a class="chip-link" href="grade-5/science/packs/arabic-book-term1/chapter-5-from-flower-to-fruit.html">Ch 5: Flower to Fruit</a>
+            <a class="chip-link" href="grade-5/science/packs/arabic-book-term1/chapter-6-human-growth-and-reproduction.html">Ch 6: Human Growth</a>
+            <a class="chip-link" href="grade-5/science/packs/arabic-book-term1/chapter-7-animal-growth-and-reproduction.html">Ch 7: Animal Growth</a>
+            <a class="chip-link" href="grade-5/science/packs/arabic-book-term1/chapter-8-weather-changes.html">Ch 8: Weather</a>
+            <a class="chip-link" href="grade-5/science/packs/arabic-book-term1/chapter-9-water-cycle.html">Ch 9: Water Cycle</a>
+          </div>
+        </details>
+      </article>
+
+      <!-- Grade 5: Social Studies -->
+      <article class="subj-card" data-search="grade 5 social studies الدراسات الاجتماعية climate quest مناخ مصر egypt coordinates landforms astronomical location october test">
+        <h3>Social Studies <span class="ar-sub">الدراسات الاجتماعية</span></h3>
+        <div class="link-list">
+          <a class="link-item primary-g5" href="grade-5/social-studies/packs/climate-quest.html"><span>Climate Quest (مناخ مصر)</span><span class="pill">Quest</span></a>
+          <a class="link-item" href="grade-5/social-studies/packs/unit1-lessons-hybrid.html"><span>Unit 1: All 3 Lessons (Hybrid)</span><span class="pill">Unit 1</span></a>
+          <a class="link-item" href="grade-5/social-studies/packs/egypt-coordinates.html"><span>Egypt’s Coordinates (Reference)</span><span class="pill">Map</span></a>
+          <a class="link-item exam-hi" href="grade-5/social-studies/packs/october-test-unit1-hybrid.html"><span>October Test Revision (Hybrid) ★</span><span class="pill">Test</span></a>
+        </div>
+        <details class="drawer">
+          <summary>Individual Unit 1 Lessons &amp; Language Editions</summary>
+          <div class="compact-links">
+            <a class="chip-link" href="grade-5/social-studies/packs/unit1-lesson1-astronomical-location-hybrid.html">L1: Astronomical Location</a>
+            <a class="chip-link" href="grade-5/social-studies/packs/unit1-lesson2-landforms-hybrid.html">L2: Landforms</a>
+            <a class="chip-link" href="grade-5/social-studies/packs/unit1-lesson3-climate-hybrid.html">L3: Climate</a>
+            <a class="chip-link" href="grade-5/social-studies/packs/october-test-unit1-arabic.html">Oct Test (Arabic)</a>
+            <a class="chip-link" href="grade-5/social-studies/packs/october-test-unit1-english.html">Oct Test (English)</a>
+          </div>
+        </details>
+      </article>
+
+      <!-- Grade 5: German -->
+      <article class="subj-card" data-search="grade 5 german deutsch revision 212 items">
+        <h3>German <span class="ar-sub">Deutsch</span></h3>
+        <div class="link-list">
+          <a class="link-item primary-g5" href="grade-5/german/packs/october-revision.html"><span>German Revision (212 Items)</span><span class="pill">Oct</span></a>
+        </div>
+      </article>
+
     </div>
-  </div>
+  </section>
 
-  <!-- Science -->
-  <div class="sub-shelf">
-    <h3>Science · Human Body & Digestion</h3>
-    <div class="btn-grid">
-      <a class="btn btn-grade6-solid" href="grade-6/science/packs/digestion.html">Interactive Digestion Pack →</a>
-      <a class="btn btn-grade6-outline" href="grade-6/science/packs/chapter-6-water-quest.html">Water Quest · Chapter 6</a>
+  <!-- ==================== GRADE 6 SHELF ==================== -->
+  <section class="grade-shelf" data-grade-section="grade-6" aria-label="Grade 6 Shelf">
+    <div class="grade-banner g6">
+      <span>Grade 6 · Subject Library</span>
+      <small>Primary 6 · 2026–2027 Term 1</small>
     </div>
-  </div>
 
-  <!-- English & Mathematics -->
-  <div class="sub-shelf">
-    <h3>Mathematics & English (O-Level &amp; AL)</h3>
-    <div class="btn-grid">
-      <a class="btn btn-maths-grade6" href="grade-6/mathematics/packs/october-2026.html">Maths October Revision (5 Lessons)</a>
-      <a class="btn btn-maths-grade6" href="grade-6/mathematics/assessments/2026-11-14-assessment/grade-6-algebra-quest.html">Grade 6’s Algebra Quest</a>
-      <a class="btn btn-maths-grade6" href="grade-6/mathematics/assessments/2026-11-30-november-lab.html">Grade 6 Maths November Exam Review &amp; Lab (30 Nov)</a>
-      <a class="btn btn-test" href="grade-6/english/assessments/2026-11-26-al-monthly-test/paper-1-study-mock.html">English AL Paper I · Study &amp; Mock (Nov 26)</a>
-      <a class="btn btn-test" href="grade-6/english/assessments/2026-11-26-grammar-test/grammar-blocks.html">Grammar Blocks · Nov 26 Test</a>
-      <a class="btn btn-grade6-outline" href="grade-6/english/assessments/2026-11-17-vocabulary-quiz/summit-words.html">Summit Words · Nov 17 Quiz</a>
-      <a class="btn btn-grade6-outline" href="grade-6/english/packs/october-revision.html">Complete English Revision (9 Models)</a>
+    <div class="subject-grid">
+
+      <!-- Grade 6: Mathematics -->
+      <article class="subj-card" data-search="grade 6 mathematics math november lab review algebra quest october revision">
+        <h3>Mathematics <span class="ar-sub">الرياضيات</span></h3>
+        <div class="link-list">
+          <a class="link-item primary-g6" href="grade-6/mathematics/assessments/2026-11-30-november-lab.html"><span>November Exam Review &amp; Lab</span><span class="pill">30 Nov</span></a>
+          <a class="link-item" href="grade-6/mathematics/assessments/2026-11-14-assessment/grade-6-algebra-quest.html"><span>Algebra Quest (Unit 3 L4–7 &amp; Unit 4 L1)</span><span class="pill">14 Nov</span></a>
+          <a class="link-item" href="grade-6/mathematics/packs/october-2026.html"><span>October Revision (5 Lessons)</span><span class="pill">Oct</span></a>
+        </div>
+      </article>
+
+      <!-- Grade 6: Arabic -->
+      <article class="subj-card" data-search="grade 6 arabic اللغة العربية كان وأخواتها kana sisters november grammar">
+        <h3>Arabic <span class="ar-sub">اللغة العربية</span></h3>
+        <div class="link-list">
+          <a class="link-item primary-g6" href="grade-6/arabic/assessments/2026-11-29-kana.html"><span>كان وأخواتها · November Grammar Practice</span><span class="pill">29 Nov</span></a>
+        </div>
+      </article>
+
+      <!-- Grade 6: English -->
+      <article class="subj-card" data-search="grade 6 english al ol paper 1 grammar blocks summit words vocabulary october revision">
+        <h3>English <span class="ar-sub">AL &amp; OL</span></h3>
+        <div class="link-list">
+          <a class="link-item exam-hi" href="grade-6/english/assessments/2026-11-26-al-monthly-test/paper-1-study-mock.html"><span>AL Paper I · Study &amp; Mock</span><span class="pill">26 Nov</span></a>
+          <a class="link-item exam-hi" href="grade-6/english/assessments/2026-11-26-grammar-test/grammar-blocks.html"><span>Grammar Blocks · Monthly Test</span><span class="pill">26 Nov</span></a>
+          <a class="link-item" href="grade-6/english/assessments/2026-11-17-vocabulary-quiz/summit-words.html"><span>Summit Words · Vocabulary Quiz</span><span class="pill">17 Nov</span></a>
+          <a class="link-item" href="grade-6/english/packs/october-revision.html"><span>Complete English Revision (9 Models)</span><span class="pill">Oct</span></a>
+        </div>
+      </article>
+
+      <!-- Grade 6: Science -->
+      <article class="subj-card" data-search="grade 6 science digestion water quest chapter 6 human body transpiration">
+        <h3>Science <span class="ar-sub">العلوم</span></h3>
+        <div class="link-list">
+          <a class="link-item primary-g6" href="grade-6/science/packs/chapter-6-water-quest.html"><span>Water Quest · Chapter 6</span><span class="pill">Ch. 6</span></a>
+          <a class="link-item" href="grade-6/science/packs/digestion.html"><span>Interactive Digestion Pack</span><span class="pill">Body</span></a>
+        </div>
+      </article>
+
+      <!-- Grade 6: Social Studies -->
+      <article class="subj-card" data-search="grade 6 social studies الدراسات الاجتماعية وطننا العربي arab world location landforms climate plants environmental challenges october test">
+        <h3>Social Studies <span class="ar-sub">الدراسات الاجتماعية</span></h3>
+        <div class="link-list">
+          <a class="link-item primary-g6" href="grade-6/social-studies/packs/unit1-lessons-hybrid.html"><span>Unit 1: All 4 Lessons (Hybrid)</span><span class="pill">Unit 1</span></a>
+          <a class="link-item exam-hi" href="grade-6/social-studies/packs/october-test-unit1-hybrid.html"><span>October Test Revision (Hybrid) ★</span><span class="pill">Test</span></a>
+        </div>
+        <details class="drawer">
+          <summary>Individual Unit 1 Lessons &amp; Language Editions</summary>
+          <div class="compact-links">
+            <a class="chip-link" href="grade-6/social-studies/packs/unit1-lesson1-location-importance-hybrid.html">L1: Arab World Location</a>
+            <a class="chip-link" href="grade-6/social-studies/packs/unit1-lesson2-landforms-hybrid.html">L2: Landforms</a>
+            <a class="chip-link" href="grade-6/social-studies/packs/unit1-lesson3-climate-plants-hybrid.html">L3: Climate &amp; Plants</a>
+            <a class="chip-link" href="grade-6/social-studies/packs/unit1-lesson4-environmental-challenges-hybrid.html">L4: Environmental Challenges</a>
+            <a class="chip-link" href="grade-6/social-studies/packs/october-test-unit1-arabic.html">Oct Test (Arabic)</a>
+            <a class="chip-link" href="grade-6/social-studies/packs/october-test-unit1-english.html">Oct Test (English)</a>
+          </div>
+        </details>
+      </article>
+
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- ==================== CLASS EDITIONS ==================== -->
-<section class="shelf class-shelf" aria-label="Class Editions">
-  <div class="shelf-title" style="color:#39535e">
-    <span>🏫 Class Editions · Optional Arabic Help</span>
-  </div>
-  <p style="margin:0 0 12px 0;font-size:14px;color:#5c737d">Community and class versions formatted for peer sharing with optional bilingual vocabulary aids.</p>
-  <div class="btn-grid">
-    <a class="btn btn-quiet" href="grade-5/english/packs/class/october-arabic-help.html">Grade 5 English (Arabic Help)</a>
-    <a class="btn btn-quiet" href="grade-6/english/packs/class/october-arabic-help.html">Grade 6 English (Arabic Help)</a>
-    <a class="btn btn-quiet" href="grade-5/german/packs/class/october-arabic-help.html">Grade 5 German (Arabic Help)</a>
-  </div>
-</section>
+  <!-- ==================== ARCHIVE, CLASS EDITIONS & ICT / LEGACY ENGINE ==================== -->
+  <section class="archive-shelf" aria-label="Archive, Class Editions and ICT Engine">
+    <h2>Archive, Class Editions &amp; Offline ICT / Binder Engine</h2>
 
-<!-- ==================== LEGACY SHARED ENGINE ==================== -->
-<section class="shelf" style="border:1px dashed #cad9d6;background:#fafcfb" aria-label="Original Lesson Engine">
-  <div class="shelf-title" style="font-size:17px;color:#55727a">
-    <span>📚 Full Binder Lesson Engine (48 Lessons)</span>
-  </div>
-  <p style="font-size:13px;color:#67828a;margin:0 0 12px 0">Interactive binder exercises including all 22 numbered lessons from Grade 6’s Science binder and Grade 5’s ICT themes.</p>
-  <p><a href="grade-6/arabic/assessments/2026-11-29-kana.html">Grade 6 Arabic · كان وأخواتها · November grammar practice</a></p>
+    <details class="drawer" data-search="october revision launchers class editions arabic help peer sharing">
+      <summary>October Revision Hubs &amp; Class Editions (with Arabic Vocabulary Help)</summary>
+      <div class="compact-links">
+        <a class="chip-link" href="grade-5/revision/packs/october-lessons.html">Grade 5 · All October Lessons</a>
+        <a class="chip-link" href="grade-6/revision/packs/october-lessons.html">Grade 6 · All October Lessons</a>
+        <a class="chip-link" href="grade-5/english/packs/class/october-arabic-help.html">Grade 5 English (Arabic Help)</a>
+        <a class="chip-link" href="grade-6/english/packs/class/october-arabic-help.html">Grade 6 English (Arabic Help)</a>
+        <a class="chip-link" href="grade-5/german/packs/class/october-arabic-help.html">Grade 5 German (Arabic Help)</a>
+      </div>
+    </details>
+
+    <div class="drawer" style="background:var(--surface-2);border:1px solid var(--line);border-radius:10px;padding:8px 12px;" data-search="ict computer theme 1 theme 2 grade 5 grade 6 lessons">
 <!-- ICT COPIES -->
 <details><summary>Individual offline ICT lessons</summary><ul>
 <li><a href="grade-5/computer/packs/grade5-t1-l1.html">grade-5 · Theme 1 · Lesson 1 · Computer Accessories</a></li>
@@ -325,11 +477,66 @@
 <li><a href="grade-6/computer/packs/grade6-t2-l6.html">grade-6 · Theme 2 · Lesson 6 · Cloud Computing Applications</a></li>
 </ul></details>
 <!-- END ICT COPIES -->
-<div id="app" lang="en"><p>Loading the lessons…</p></div>
-</section>
+    </div>
 
-</div>
+    <details class="drawer" data-search="binder lesson engine 48 lessons science chapters ict themes">
+      <summary>Full Binder Lesson Engine (48 Interactive Science &amp; ICT Lessons)</summary>
+      <div id="app" lang="en" style="margin-top:10px;"><p>Loading the lessons…</p></div>
+    </details>
+  </section>
 
+</main>
+
+<script>
+(() => {
+  const KEY_THEME = "begoodboy_hub_theme";
+  const KEY_GRADE = "begoodboy_hub_grade";
+
+  // Theme
+  let theme = "light";
+  try { theme = localStorage.getItem(KEY_THEME) || "light"; } catch {}
+  const applyTheme = () => {
+    document.documentElement.setAttribute("data-theme", theme);
+    document.getElementById("theme-toggle").textContent = theme === "dark" ? "Light Mode" : "Dark Mode";
+  };
+  document.getElementById("theme-toggle").onclick = () => {
+    theme = theme === "dark" ? "light" : "dark";
+    try { localStorage.setItem(KEY_THEME, theme); } catch {}
+    applyTheme();
+  };
+  applyTheme();
+
+  // Grade switcher
+  let activeGrade = "all";
+  try { activeGrade = localStorage.getItem(KEY_GRADE) || "all"; } catch {}
+  const applyFilters = () => {
+    const q = (document.getElementById("hub-search").value || "").trim().toLowerCase();
+    document.querySelectorAll(".seg-btn").forEach(b => b.classList.toggle("active", b.dataset.grade === activeGrade));
+    document.querySelectorAll("[data-grade-section]").forEach(sec => {
+      const okGrade = activeGrade === "all" || sec.dataset.gradeSection === activeGrade;
+      sec.classList.toggle("hidden", !okGrade);
+    });
+    document.querySelectorAll("[data-grade-item]").forEach(el => {
+      const okGrade = activeGrade === "all" || el.dataset.gradeItem === activeGrade;
+      const hay = ((el.dataset.search || "") + " " + el.textContent).toLowerCase();
+      el.classList.toggle("hidden", !(okGrade && (!q || hay.includes(q))));
+    });
+    document.querySelectorAll(".subj-card").forEach(card => {
+      const hay = ((card.dataset.search || "") + " " + card.textContent).toLowerCase();
+      card.classList.toggle("hidden", Boolean(q && !hay.includes(q)));
+    });
+  };
+  document.querySelectorAll(".seg-btn").forEach(b => {
+    b.onclick = () => {
+      activeGrade = b.dataset.grade;
+      try { localStorage.setItem(KEY_GRADE, activeGrade); } catch {}
+      applyFilters();
+    };
+  });
+  document.getElementById("hub-search").oninput = applyFilters;
+  applyFilters();
+})();
+</script>
 <script src="app/engine/sheet.js"></script>
 <script src="app/engine/common.js"></script>
 <script src="app/lessons/grade-6/science/chapter-01.js"></script>
