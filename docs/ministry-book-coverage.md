@@ -77,3 +77,19 @@ Public searches used both school-name variants, Primary 5/Grade 5, German/Deutsc
 - Search hits for [Cambridge Checkpoint Science Paper 2, 2017](https://www.studocu.com/row/document/misr-language-school/physics/science-paper-2-checkpoint-cambridge-international-examinations-april-2017/156943602) and [St Fatima Primary 5 worksheet, second term 2024/2025](https://www.sfls.edu.eg/wp-content/uploads/2025/01/sciencep5st2025.pdf) were excluded at discovery for wrong curriculum/date or school/term. They were not downloaded or accepted on snippets. No claim of full-file inspection is made for rejected search hits.
 
 The remaining acquisition is the complete clean **assigned SY-2026-2027 Mini D 5 German booklet/course book**, with term/year confirmed, and the actual **SY-2026-2027 Primary 5 English Science first-term explanatory binder/textbook**, if separately issued. Retrieve authorized school originals and verify their internal covers, contents, final pages and assigned scope before closing either gap.
+
+
+## Source book additions — 30 November 2026
+
+Updated after adding newly archived Grade 5 and Grade 6 source books and inspecting covers/opening pages via OCR (`pdftoppm` + `tesseract`).
+
+| Grade | Subject / teaching language | File path | Pages / SHA-256 | Notes |
+|---|---|---|---|---|
+| 6 | Mathematics / English | [Math_EN_P6_T1.pdf](../grade-6/mathematics/sources/ministry/Math_EN_P6_T1.pdf) | 122 pp · `d78f94a266d326971c00d719a2b89486afd652a4ce68f0cc2c22602ca1e51a13` | MoETE Primary 6 Math Term 1 Student Book (scanned PDF, no embedded text layer). Complements the existing MLS classwork and homework binders. |
+| 6 | Science / English | [Science_EN_prim6_TR1.pdf](../grade-6/science/sources/ministry/Science_EN_prim6_TR1.pdf) | 97 pp · `c8c5025f7f243ad4d3a736325b05d1e2b6c847a04a6afab99241fd8d1dbd8bf2` | MoETE Primary 6 Science Term 1 Textbook (Egyptian-Japanese edition; scanned PDF, no embedded text layer). Complements the existing 124-page MLS Science binder. |
+| 5 | German / German | [booklet-term1.pdf](../grade-5/german/sources/booklet-term1.pdf) | 119 pp · `b407d3c35c0811249d3d84798550f051bf20b5a10f08926e06919486f7a99ce2` | Added in commit `657ecbcd` (single-page split scan). Closes the Primary 5 German booklet gap noted on 2 November 2026. |
+| 5 | ICT / English | [Primary 5 - ICT - Textbook Term 1.pdf](../grade-5/computer/sources/Primary%205%20-%20ICT%20-%20Textbook%20Term%201.pdf) | 168 pp · `bf5038a2c13b4c7d2ef519729e4b2947ed159b4b927c03561c0985ab86571f00` | Added in commit `5e987a15`. Opening-page OCR identifies the commercial *Pony in ICT* Primary 5 Term 1 series (not an official MoETE publication); the SY-2026-2027 school DOCX binder remains the primary school source. |
+
+### Remaining gap
+
+- **Grade 5 Science / English (MLS binder):** Still missing. The 2 December exam notice specifies *Science Binder pages 26 till 39*; only the Ministry Grade 5 Science textbook/assessments and Chapters 1–3 homework model answers are archived.
