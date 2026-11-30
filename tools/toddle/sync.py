@@ -464,7 +464,7 @@ def build_summary_md(grade_data):
         g = grade_data[grade]
         lines.append(f"## {grade.upper()}")
         lines.append("### Recent Class Announcements")
-        for a in g["classAnnouncements"][:12]:
+        for a in g["announcements"][:12]:
             pub = (a.get("publishedAt") or "")[:10]
             subj = a.get("subject", "")
             att_links = [
@@ -545,7 +545,7 @@ def main():
         payload = {
             "grade": grade,
             "academicYear": "2026-2027",
-            "classAnnouncements": all_class_announcements,
+            "announcements": all_class_announcements,
             "courses": courses,
         }
         grade_data[grade] = payload

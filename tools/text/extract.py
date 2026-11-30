@@ -80,6 +80,7 @@ def extract(path, digest, ocr_pages):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--priority", action="store_true", help="OCR flagged pages in mapped assessment ranges")
+    parser.add_argument("--ocr-all", action="store_true", help="OCR all non-ok pages across all tracked sources (cached by SHA-256)")
     parser.add_argument("--ocr-subject", help="OCR flagged pages for this subject only")
     parser.add_argument("--ocr-source", help="OCR flagged pages in one canonical source")
     parser.add_argument("--pages", help="PDF pages, e.g. 41-81 or 4,9")
@@ -118,7 +119,7 @@ def main():
         selected = prior
         if filename in priority and selected != "all":
             selected = sorted(set(selected) | priority[filename])
-        if args.ocr_subject == path.relative_to(ROOT).parts[1] or (args.ocr_source == filename and not requested):
+        if args.ocr_all or args.ocr_subject == path.relative_to(ROOT).parts[1] or (args.ocr_source == filename and not requested):
             selected = "all"
         elif args.ocr_source == filename and selected != "all":
             selected = sorted(set(selected + requested))

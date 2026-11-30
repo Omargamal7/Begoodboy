@@ -35,7 +35,7 @@ jobs:
       - env:
           SUBJECT: ${{ inputs.subject }}
         run: |
-          opts=(--priority)
+          opts=(--priority --ocr-all)
           if [[ -n "$SUBJECT" ]]; then opts+=(--ocr-subject "$SUBJECT"); fi
           python3 tools/text/extract.py "${opts[@]}"
           node tools/index/build-indexes.mjs
