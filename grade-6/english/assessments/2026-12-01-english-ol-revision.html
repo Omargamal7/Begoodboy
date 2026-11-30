@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grade 6 English O-Level</title>
+<style>
+:root{font:17px/1.55 system-ui,sans-serif;color:#182c24;background:#e8f2e9;--green:#173e30;--paper:#fff;--line:#cbdcd1}
+*{box-sizing:border-box}body{margin:0}header{background:var(--green);color:white;border-bottom:7px solid #c8e28b;padding:1.2rem max(1rem,calc((100% - 720px)/2))}h1{font-size:clamp(1.7rem,6vw,2.8rem);line-height:1.12;margin:.25rem 0}header p{margin:.55rem 0}main{max-width:752px;margin:auto;padding:1rem}nav,.actions{display:flex;flex-wrap:wrap;gap:.55rem}button{font:inherit;min-height:46px;border:1px solid #8fac9d;border-radius:.55rem;background:white;color:#142c22;padding:.55rem .8rem;text-align:left;cursor:pointer}button:focus-visible,h2:focus-visible,summary:focus-visible{outline:3px solid #805100;outline-offset:3px}button[aria-pressed=true],button.primary{background:var(--green);color:white;border-color:var(--green)}button:disabled{opacity:1;cursor:default}article,details{margin:1rem 0;background:white;border:1px solid var(--line);border-radius:1rem;padding:clamp(.8rem,4vw,1.6rem)}.options{display:grid;gap:.55rem}button.correct{background:#e0f4e4;border:2px solid #327643}button.wrong{background:#ffebe6;border:2px solid #a63528}progress{width:100%;accent-color:#2c7152;height:14px}.caption,small{color:#446253}h2{line-height:1.25;font-size:1.35rem;margin:.65rem 0 1rem}.caption,p.status{margin:.45rem 0}#feedback:empty{display:none}#feedback{background:#edf4ee;padding:.7rem;border-radius:.5rem}a{color:#1d6749}summary{cursor:pointer;font-weight:700}ol{padding-left:1.5rem}body[data-grade="6"]{--green:#254236;border-top:8px solid #608556}body[data-grade="6"] header{background:repeating-linear-gradient(90deg,#254236 0 32px,#294739 32px 64px)}
+</style>
+<body data-grade="6">
+<header><p>November monthly revision · Tuesday, 1 December 2026</p><h1>Grade 6 English O-Level</h1><p>English O-Level · second session</p></header>
+<main>
+<nav id="sections" aria-label="Choose a revision section"></nav>
+<article id="lesson"></article>
+<article>
+<p class="caption" id="count"></p><progress id="progress" aria-label="Questions answered"></progress>
+<h2 id="question" tabindex="-1"></h2>
+<div class="options" id="options"></div>
+<p id="feedback" role="status"></p>
+<div class="actions" id="actions"></div>
+</article>
+<details><summary>Exam scope and school sources</summary><p>English O-Level · Unit 3 Lessons 4–5 and all of Units 4–5, from the main book and Assessment Book.</p><p>These practice questions sample the exam scope. Oral prompts in the lesson cards are unscored.</p><ul><li><a href="https://github.com/Omargamal7/Begoodboy/blob/main/grade-6/schedules/sources/toddle/Items%20to%20be%20revised%20for%20November%202026%20Primary%206_484554.pdf">MLS November revision scope</a></li><li><a href="https://github.com/Omargamal7/Begoodboy/blob/main/grade-6/schedules/sources/toddle/Primary%206%20Monthly%20Tests%20November%202026_050843.pdf">MLS monthly exam schedule</a></li><li><a href="https://github.com/Omargamal7/Begoodboy/blob/main/grade-6/english/sources/ordinary-level/Gr_6_O_Level_Book_Term_1.pdf">English O-Level main book</a></li><li><a href="https://github.com/Omargamal7/Begoodboy/blob/main/grade-6/english/sources/ordinary-level/ministry/English_prim6_t1_Assmt.pdf">English O-Level Assessment Book</a></li></ul></details>
+</main>
+<script>
+'use strict';
+const data = [{"section": "Unit 3 · Lessons 4–5", "prompt": "What is a biography mainly about?", "choices": ["A real person's life", "Instructions for a project", "An imaginary place", "A list of places"], "explanation": "The text tells the story of scientist Mostafa El-Sayed's life and work.", "citation": "Main book, printed p. 46 (PDF p. 46)", "source": "grade-6/english/sources/ordinary-level/Gr_6_O_Level_Book_Term_1.pdf", "url": "https://github.com/Omargamal7/Begoodboy/blob/main/grade-6/english/sources/ordinary-level/Gr_6_O_Level_Book_Term_1.pdf#page=46", "verifiedBy": "image", "lang": "en", "id": 0}, {"section": "Unit 3 · Lessons 4–5", "prompt": "What does nanoscience study?", "choices": ["Very tiny things", "Ocean tides", "Ancient buildings", "Very distant stars"], "explanation": "The biography explains that nanoscience studies extremely small things.", "citation": "Main book, printed p. 46 (PDF p. 46)", "source": "grade-6/english/sources/ordinary-level/Gr_6_O_Level_Book_Term_1.pdf", "url": "https://github.com/Omargamal7/Begoodboy/blob/main/grade-6/english/sources/ordinary-level/Gr_6_O_Level_Book_Term_1.pdf#page=46", "verifiedBy": "image", "lang": "en", "id": 1}, {"section": "Unit 3 · Lessons 4–5", "prompt": "Which is a solution to food waste?", "choices": ["Plan meals before shopping.", "Prepare more food than people eat.", "Throw away leftovers.", "Ignore extra food."], "explanation": "Planning meals can reduce the amount of extra food.", "citation": "Main book, printed p. 48 (PDF p. 48)", "source": "grade-6/english/sources/ordinary-level/Gr_6_O_Level_Book_Term_1.pdf", "url": "https://github.com/Omargamal7/Begoodboy/blob/main/grade-6/english/sources/ordinary-level/Gr_6_O_Level_Book_Term_1.pdf#page=48", "verifiedBy": "image", "lang": "en", "id": 2}, {"section": "Unit 3 · Lessons 4–5", "prompt": "Throwing away good food is an effect of food waste in the chart.", "choices": ["True", "False"], "explanation": "The chart puts discarded food in the effects column.", "citation": "Main book, printed p. 48 (PDF p. 48)", "source": "grade-6/english/sources/ordinary-level/Gr_6_O_Level_Book_Term_1.pdf", "url": "https://github.com/Omargamal7/Begoodboy/blob/main/grade-6/english/sources/ordinary-level/Gr_6_O_Level_Book_Term_1.pdf#page=48", "verifiedBy": "image", "lang": "en", "id": 3}, {"section": "Unit 4 · Resources Around Us", "prompt": "What does ancient mean?", "choices": ["Very old", "Recently made", "Covered with cloth", "Easy to break"], "explanation": "Ancient describes something from a long time ago.", "citation": "Main book, printed p. 56 (PDF p. 56)", "source": "grade-6/english/sources/ordinary-level/Gr_6_O_Level_Book_Term_1.pdf", "url": "https://github.com/Omargamal7/Begoodboy/blob/main/grade-6/english/sources/ordinary-level/Gr_6_O_Level_Book_Term_1.pdf#page=56", "verifiedBy": "image", "lang": "en", "id": 4}, {"section": "Unit 4 · Resources Around Us", "prompt": "Choose the word that makes this a prohibition. “You ___ touch electrical wires.”", "choices": ["mustn't", "must", "should", "can"], "explanation": "Mustn't means the action is forbidden.", "citation": "Main book, printed p. 60 (PDF p. 60)", "source": "grade-6/english/sources/ordinary-level/Gr_6_O_Level_Book_Term_1.pdf", "url": "https://github.com/Omargamal7/Begoodboy/blob/main/grade-6/english/sources/ordinary-level/Gr_6_O_Level_Book_Term_1.pdf#page=60", "verifiedBy": "image", "lang": "en", "id": 5}, {"section": "Unit 4 · Resources Around Us", "prompt": "Choose the word that gives advice. “You ___ take a reusable bag.”", "choices": ["should", "mustn't", "shouldn't", "couldn't"], "explanation": "Should gives positive advice.", "citation": "Main book, printed p. 60 (PDF p. 60)", "source": "grade-6/english/sources/ordinary-level/Gr_6_O_Level_Book_Term_1.pdf", "url": "https://github.com/Omargamal7/Begoodboy/blob/main/grade-6/english/sources/ordinary-level/Gr_6_O_Level_Book_Term_1.pdf#page=60", "verifiedBy": "image", "lang": "en", "id": 6}, {"section": "Unit 4 · Resources Around Us", "prompt": "What is iron used to make in the reading?", "choices": ["Steel", "Glass", "Paper", "Plastic"], "explanation": "The reading identifies iron as a material used to make steel.", "citation": "Main book, printed p. 62 (PDF p. 62)", "source": "grade-6/english/sources/ordinary-level/Gr_6_O_Level_Book_Term_1.pdf", "url": "https://github.com/Omargamal7/Begoodboy/blob/main/grade-6/english/sources/ordinary-level/Gr_6_O_Level_Book_Term_1.pdf#page=62", "verifiedBy": "image", "lang": "en", "id": 7}, {"section": "Unit 4 · Resources Around Us", "prompt": "Which resource is made by people using sand?", "choices": ["Glass", "Natural gas", "Gold", "Crude oil"], "explanation": "The reading gives glass as a man-made resource produced from sand.", "citation": "Main book, printed p. 65 (PDF p. 65)", "source": "grade-6/english/sources/ordinary-level/Gr_6_O_Level_Book_Term_1.pdf", "url": "https://github.com/Omargamal7/Begoodboy/blob/main/grade-6/english/sources/ordinary-level/Gr_6_O_Level_Book_Term_1.pdf#page=65", "verifiedBy": "image", "lang": "en", "id": 8}, {"section": "Unit 4 · Resources Around Us", "prompt": "What is a good way to take notes for a research project?", "choices": ["Write short notes in your own words.", "Copy everything from the internet.", "Use only one source.", "Skip checking spelling."], "explanation": "The research checklist recommends short notes in your own words.", "citation": "Main book, printed p. 66 (PDF p. 66)", "source": "grade-6/english/sources/ordinary-level/Gr_6_O_Level_Book_Term_1.pdf", "url": "https://github.com/Omargamal7/Begoodboy/blob/main/grade-6/english/sources/ordinary-level/Gr_6_O_Level_Book_Term_1.pdf#page=66", "verifiedBy": "image", "lang": "en", "id": 9}, {"section": "Unit 5 · Made in Egypt", "prompt": "What do you call the bags you take on a trip?", "choices": ["Luggage", "Passport", "Exhibition", "Brochure"], "explanation": "Luggage means bags or suitcases taken on a journey.", "citation": "Main book, printed p. 70 (PDF p. 70)", "source": "grade-6/english/sources/ordinary-level/Gr_6_O_Level_Book_Term_1.pdf", "url": "https://github.com/Omargamal7/Begoodboy/blob/main/grade-6/english/sources/ordinary-level/Gr_6_O_Level_Book_Term_1.pdf#page=70", "verifiedBy": "image", "lang": "en", "id": 10}, {"section": "Unit 5 · Made in Egypt", "prompt": "What does board mean in “board the plane”?", "choices": ["Get on", "Pack", "Reserve", "Get off"], "explanation": "To board a plane means to get on it.", "citation": "Main book, printed p. 70 (PDF p. 70)", "source": "grade-6/english/sources/ordinary-level/Gr_6_O_Level_Book_Term_1.pdf", "url": "https://github.com/Omargamal7/Begoodboy/blob/main/grade-6/english/sources/ordinary-level/Gr_6_O_Level_Book_Term_1.pdf#page=70", "verifiedBy": "image", "lang": "en", "id": 11}, {"section": "Unit 5 · Made in Egypt", "prompt": "We ___ souvenirs yesterday.", "choices": ["bought", "buy", "buying", "buys"], "explanation": "Bought is the irregular past form of buy.", "citation": "Main book, printed p. 75 (PDF p. 75)", "source": "grade-6/english/sources/ordinary-level/Gr_6_O_Level_Book_Term_1.pdf", "url": "https://github.com/Omargamal7/Begoodboy/blob/main/grade-6/english/sources/ordinary-level/Gr_6_O_Level_Book_Term_1.pdf#page=75", "verifiedBy": "image", "lang": "en", "id": 12}, {"section": "Unit 5 · Made in Egypt", "prompt": "Which past simple question is correct?", "choices": ["Did you visit the museum?", "Did you visited the museum?", "Do you visited the museum?", "Did you visits the museum?"], "explanation": "After did, use the base verb visit.", "citation": "Main book, printed p. 75 (PDF p. 75)", "source": "grade-6/english/sources/ordinary-level/Gr_6_O_Level_Book_Term_1.pdf", "url": "https://github.com/Omargamal7/Begoodboy/blob/main/grade-6/english/sources/ordinary-level/Gr_6_O_Level_Book_Term_1.pdf#page=75", "verifiedBy": "image", "lang": "en", "id": 13}, {"section": "Unit 5 · Made in Egypt", "prompt": "“She didn’t went to the museum” is correct.", "choices": ["False", "True"], "explanation": "Use the base form go after didn’t.", "citation": "Main book, printed p. 75 (PDF p. 75)", "source": "grade-6/english/sources/ordinary-level/Gr_6_O_Level_Book_Term_1.pdf", "url": "https://github.com/Omargamal7/Begoodboy/blob/main/grade-6/english/sources/ordinary-level/Gr_6_O_Level_Book_Term_1.pdf#page=75", "verifiedBy": "image", "lang": "en", "id": 14}, {"section": "Unit 5 · Made in Egypt", "prompt": "Why are the sticks tied in a bundle in the story?", "choices": ["To show the strength of working together", "To teach the sons how to build a house", "To keep the sticks dry", "To teach the sons how to count"], "explanation": "The bundle is hard to break, showing that unity makes them stronger.", "citation": "Main book, printed p. 77 (PDF p. 77)", "source": "grade-6/english/sources/ordinary-level/Gr_6_O_Level_Book_Term_1.pdf", "url": "https://github.com/Omargamal7/Begoodboy/blob/main/grade-6/english/sources/ordinary-level/Gr_6_O_Level_Book_Term_1.pdf#page=77", "verifiedBy": "image", "lang": "en", "id": 15}, {"section": "Unit 5 · Made in Egypt", "prompt": "Which sentence is an opinion?", "choices": ["I think the solar park is a great idea.", "The sun provides solar energy.", "A solar panel uses sunlight.", "The project is in Egypt."], "explanation": "The words “I think” introduce what the writer believes.", "citation": "Main book, printed p. 80 (PDF p. 80)", "source": "grade-6/english/sources/ordinary-level/Gr_6_O_Level_Book_Term_1.pdf", "url": "https://github.com/Omargamal7/Begoodboy/blob/main/grade-6/english/sources/ordinary-level/Gr_6_O_Level_Book_Term_1.pdf#page=80", "verifiedBy": "image", "lang": "en", "id": 16}, {"section": "Unit 5 · Made in Egypt", "prompt": "What is the Lotus Chalice made of?", "choices": ["Alabaster", "Iron", "Clay", "Plastic"], "explanation": "The display board identifies alabaster as the material.", "citation": "Main book, printed p. 81 (PDF p. 81)", "source": "grade-6/english/sources/ordinary-level/Gr_6_O_Level_Book_Term_1.pdf", "url": "https://github.com/Omargamal7/Begoodboy/blob/main/grade-6/english/sources/ordinary-level/Gr_6_O_Level_Book_Term_1.pdf#page=81", "verifiedBy": "image", "lang": "en", "id": 17}, {"section": "Unit 5 · Made in Egypt", "prompt": "How does Benban Solar Park help people in Upper Egypt?", "choices": ["It creates local jobs.", "It uses more oil.", "It closes schools.", "It stops people from working."], "explanation": "The passage describes jobs for engineers, builders, and local workers.", "citation": "Assessment Book, printed p. 53 (PDF p. 54)", "source": "grade-6/english/sources/ordinary-level/ministry/English_prim6_t1_Assmt.pdf", "url": "https://github.com/Omargamal7/Begoodboy/blob/main/grade-6/english/sources/ordinary-level/ministry/English_prim6_t1_Assmt.pdf#page=54", "verifiedBy": "image", "lang": "en", "id": 18}];
+const intro = {"Unit 3 · Lessons 4–5": "<strong>Biography and community problems</strong><p>A biography tells the true story of someone’s life. A problem chart separates causes, effects, and solutions.</p><p>Food goes unused because someone cooks too much. Is cooking too much a cause or an effect?</p><details><summary>Show the worked answer</summary><p>A cause. It explains why food goes unused.</p><a href=\"https://github.com/Omargamal7/Begoodboy/blob/main/grade-6/english/sources/ordinary-level/Gr_6_O_Level_Book_Term_1.pdf#page=48\">Book example</a></details><p><strong>Say it aloud.</strong> Name one way to reduce food waste.</p>", "Unit 4 · Resources Around Us": "<strong>Rules and advice</strong><p><b>Must</b> signals a rule or necessity. <b>Mustn’t</b> means forbidden. <b>Should</b> gives advice.</p><p>Which word makes this a rule? You ___ turn off the lights before leaving.</p><details><summary>Show the worked answer</summary><p>Must. A rule requires the action.</p><a href=\"https://github.com/Omargamal7/Begoodboy/blob/main/grade-6/english/sources/ordinary-level/Gr_6_O_Level_Book_Term_1.pdf#page=60\">Book example</a></details><p><strong>Say it aloud.</strong> Say one school rule and one piece of advice.</p>", "Unit 5 · Made in Egypt": "<strong>Past simple</strong><p>Say <b>We visited</b> in an affirmative sentence, but <b>We didn’t visit</b> in a negative sentence.</p><p>Try a question. Did they see or saw the museum?</p><details><summary>Show the worked answer</summary><p>Did they <b>see</b> the museum? Use the base form after did.</p><a href=\"https://github.com/Omargamal7/Begoodboy/blob/main/grade-6/english/sources/ordinary-level/Gr_6_O_Level_Book_Term_1.pdf#page=75\">Book example</a></details><p><strong>Say it aloud.</strong> Say what you did yesterday and ask a matching question.</p>", "Mixed review": "<strong>Read, tap, and check</strong><p>Start with one section for a short practice round, or work through the mixed review. After each answer, read the explanation. At the end you can retry just the questions you missed.</p>"};
+const get = id => document.getElementById(id);
+const sections = ['Mixed review', ...new Set(data.map(q => q.section))];
+let section, queue, position, answers, missed;
+function button(label, handler) {
+  const control = document.createElement('button');
+  control.type = 'button';
+  control.textContent = label;
+  control.addEventListener('click', handler);
+  return control;
+}
+function start(label, questions, focus = true) {
+  section = label;
+  queue = questions;
+  position = 0;
+  answers = [];
+  missed = [];
+  render(focus);
+}
+function render(focus) {
+  const question = get('question');
+  const options = get('options');
+  const actions = get('actions');
+  const feedback = get('feedback');
+  get('sections').replaceChildren(...sections.map(label => {
+    const control = button(label, () => start(label, data.filter(q => label === sections[0] || q.section === label)));
+    control.setAttribute('aria-pressed', String(label === section));
+    return control;
+  }));
+  get('lesson').innerHTML = intro[section] ?? intro['Mixed review'];
+  options.replaceChildren();
+  actions.replaceChildren();
+  feedback.textContent = '';
+  get('progress').max = queue.length;
+  get('progress').value = answers.length;
+  const q = queue[position];
+  const correctCount = answers.filter(Boolean).length;
+  get('count').textContent = q ? `${q.section} · Question ${position + 1} of ${queue.length}` : `${answers.length} questions checked`;
+  question.lang = q?.lang ?? 'en';
+  if (!q) {
+    question.textContent = `Score ${correctCount} / ${queue.length}`;
+    if (missed.length) actions.append(button('Retry missed questions', () => start(section, [...missed])));
+    actions.append(button('Restart section', () => start(section, data.filter(q => section === sections[0] || q.section === section))));
+  } else {
+    question.textContent = q.prompt;
+    const choices = q.choices.map((label, index) => ({label, correct:index === 0}));
+    if (choices.length === 2) choices.sort((a, b) => (a.label === 'True' ? -1 : 1) - (b.label === 'True' ? -1 : 1));
+    else choices.push(...choices.splice(0, (q.id * 3 + Math.floor(q.id / 3)) % choices.length));
+    for (const choice of choices) {
+      const option = button(choice.label, () => {
+        if (answers.length > position) return;
+        answers.push(choice.correct);
+        if (!choice.correct) missed.push(q);
+        get('progress').value = answers.length;
+        for (const [index, control] of Array.from(options.children).entries()) {
+          control.disabled = true;
+          if (choices[index].correct) control.classList.add('correct');
+        }
+        if (!choice.correct) option.classList.add('wrong');
+        feedback.textContent = (choice.correct ? 'Correct. ' : 'Answer: ' + q.choices[0] + '. ') + q.explanation;
+        const source = document.createElement('a');
+        source.href = q.url;
+        source.textContent = ' · ' + q.citation;
+        feedback.append(source);
+        next.hidden = false;
+        next.focus();
+      });
+      option.lang = q.lang ?? 'en';
+      options.append(option);
+    }
+    const next = button(position + 1 === queue.length ? 'See score' : 'Next question', () => {
+      position += 1;
+      render(true);
+    });
+    next.className = 'primary';
+    next.hidden = true;
+    actions.append(next);
+  }
+  if (focus) question.focus();
+}
+start(sections[0], data, false);
+</script>
+</body></html>
