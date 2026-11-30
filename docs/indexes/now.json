@@ -83,18 +83,21 @@
           "scheduleNoticeId": "452326758201459527",
           "noticeId": "451609800610984712",
           "assessmentId": "2026-12-01-english",
-          "relatedPageCount": 5,
+          "relatedPageCount": 6,
           "relatedPages": [
             "grade-5/english/assessments/2026-11-26-al-monthly-test/paper-2-exam.html",
             "grade-5/english/assessments/2026-11-26-al-monthly-test/paper-2-study-mock.html",
             "grade-5/english/assessments/2026-11-26-al-monthly-test/paper-2-study.html",
+            "grade-5/english/assessments/2026-12-01-english-ol-revision.html",
             "grade-5/english/packs/class/october-arabic-help.html",
             "grade-5/english/packs/october-revision.html"
           ],
           "sourceCatalog": "docs/indexes/sources.json",
-          "existingAssessmentPages": [],
+          "existingAssessmentPages": [
+            "grade-5/english/assessments/2026-12-01-english-ol-revision.html"
+          ],
           "missingDeliverables": [
-            "Complete scope revision after original notice verification"
+            "Partial coverage exists (grade-5/english/assessments/2026-12-01-english-ol-revision.html); complete scope revision still missing after original notice verification"
           ],
           "recommendedRecipe": "docs/authoring/pipeline.md",
           "recommendedInitCmd": "node tools/build/study-pack.mjs --init grade-5 english 2026-12-01 monthly-review",
@@ -334,18 +337,21 @@
           "scopeSummary": "English Unit 3 Lessons 4 and 5 + Units 4 and 5 O.L. Main book + Assessment Book",
           "needsVerification": true,
           "assessmentId": "2026-12-01-english",
-          "relatedPageCount": 5,
+          "relatedPageCount": 6,
           "relatedPages": [
             "grade-6/english/assessments/2026-11-17-vocabulary-quiz/summit-words.html",
             "grade-6/english/assessments/2026-11-26-al-monthly-test/paper-1-study-mock.html",
             "grade-6/english/assessments/2026-11-26-grammar-test/grammar-blocks.html",
+            "grade-6/english/assessments/2026-12-01-english-ol-revision.html",
             "grade-6/english/packs/class/october-arabic-help.html",
             "grade-6/english/packs/october-revision.html"
           ],
           "sourceCatalog": "docs/indexes/sources.json",
-          "existingAssessmentPages": [],
+          "existingAssessmentPages": [
+            "grade-6/english/assessments/2026-12-01-english-ol-revision.html"
+          ],
           "missingDeliverables": [
-            "Complete scope revision after original notice verification"
+            "Partial coverage exists (grade-6/english/assessments/2026-12-01-english-ol-revision.html); complete scope revision still missing after original notice verification"
           ],
           "recommendedRecipe": "docs/authoring/pipeline.md",
           "recommendedInitCmd": "node tools/build/study-pack.mjs --init grade-6 english 2026-12-01 monthly-review",
