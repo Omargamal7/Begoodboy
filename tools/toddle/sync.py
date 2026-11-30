@@ -37,15 +37,13 @@ EXCLUDED_COURSES = {
 
 MAX_PDF_BYTES = 15 * 1024 * 1024
 MAX_RECENT_COURSE_PDFS = 15
-ALLOWED_EXTS = {".pdf", ".docx", ".doc", ".pptx", ".png", ".jpg", ".jpeg", ".webp"}
+ALLOWED_EXTS = {".pdf", ".docx", ".doc", ".pptx", ".png", ".webp"}
 MIME_TO_EXT = {
     "application/pdf": ".pdf",
     "application/vnd.openxmlformats-officedocument.wordprocessingml.document": ".docx",
     "application/msword": ".doc",
     "application/vnd.openxmlformats-officedocument.presentationml.presentation": ".pptx",
     "image/png": ".png",
-    "image/jpeg": ".jpg",
-    "image/jpg": ".jpg",
     "image/webp": ".webp",
 }
 
