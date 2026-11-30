@@ -37,6 +37,28 @@ EXCLUDED_COURSES = {
 
 MAX_PDF_BYTES = 15 * 1024 * 1024
 MAX_RECENT_COURSE_PDFS = 15
+ALLOWED_EXTS = {".pdf", ".docx", ".doc", ".pptx", ".png", ".jpg", ".jpeg", ".webp"}
+MIME_TO_EXT = {
+    "application/pdf": ".pdf",
+    "application/vnd.openxmlformats-officedocument.wordprocessingml.document": ".docx",
+    "application/msword": ".doc",
+    "application/vnd.openxmlformats-officedocument.presentationml.presentation": ".pptx",
+    "image/png": ".png",
+    "image/jpeg": ".jpg",
+    "image/jpg": ".jpg",
+    "image/webp": ".webp",
+}
+
+
+def detect_ext(mime, name, url):
+    m = (mime or "").lower().split(";")[0].strip()
+    if m in MIME_TO_EXT:
+        return MIME_TO_EXT[m]
+    for candidate in (name or "", (url or "").split("?")[0]):
+        ext = Path(candidate).suffix.lower()
+        if ext in ALLOWED_EXTS:
+            return ".jpg" if ext == ".jpeg" else ext
+    return None
 
 PII_PATTERNS = [
     re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}"),
@@ -146,16 +168,16 @@ def resolve_item_bucket(item, items_by_id):
     return "general"
 
 
-def safe_pdf_filename(title, att_id):
+def safe_filename(title, att_id, ext=".pdf"):
     clean = scrub_text(title or "document")
-    clean = re.sub(r"\.pdf$", "", clean, flags=re.I)
+    clean = re.sub(r"\.(pdf|docx|doc|pptx|png|jpe?g|webp)$", "", clean, flags=re.I)
     clean = re.sub(r'[\\/:*?"<>|\r\n\t]+', " ", clean)
     clean = re.sub(r"\s+", " ", clean).strip(" ._-")
     if not clean:
         clean = "document"
     clean = clean[:80].strip(" ._-")
     suffix = str(att_id)[-6:] if att_id else "toddle"
-    return f"{clean}_{suffix}.pdf"
+    return f"{clean}_{suffix}{ext}"
 
 
 class ToddleClient:
@@ -198,8 +220,8 @@ def index_existing_pdfs(grade):
     grade_dir = ROOT / grade
     if not grade_dir.exists():
         return hashes
-    for p in grade_dir.rglob("*.pdf"):
-        if "sources" not in p.parts:
+    for p in grade_dir.rglob("*"):
+        if not p.is_file() or "sources" not in p.parts or p.suffix.lower() not in ALLOWED_EXTS:
             continue
         h = hashlib.sha256(p.read_bytes()).hexdigest()
         hashes[h] = p.relative_to(ROOT).as_posix()
@@ -225,7 +247,7 @@ def save_manifest(grade, manifest):
     return True
 
 
-def archive_pdf(grade, subject_slug, bucket, att_id, url, title, manifest, existing_hashes):
+def archive_pdf(grade, subject_slug, bucket, att_id, url, title, manifest, existing_hashes, ext=".pdf"):
     if not att_id or not url:
         return None, False
     att_id = str(att_id)
@@ -250,8 +272,20 @@ def archive_pdf(grade, subject_slug, bucket, att_id, url, title, manifest, exist
                 rec = {"status": "skipped_large", "sourcePath": None}
                 manifest[att_id] = rec
                 return rec, False
-        if not data.startswith(b"%PDF"):
+        if ext == ".pdf" and not data.startswith(b"%PDF"):
             rec = {"status": "not_pdf", "sourcePath": None}
+            manifest[att_id] = rec
+            return rec, False
+        if ext in (".docx", ".pptx") and not data.startswith(b"PK\x03\x04"):
+            rec = {"status": "invalid_office", "sourcePath": None}
+            manifest[att_id] = rec
+            return rec, False
+        if ext == ".png" and not data.startswith(b"\x89PNG"):
+            rec = {"status": "invalid_png", "sourcePath": None}
+            manifest[att_id] = rec
+            return rec, False
+        if ext in (".jpg", ".jpeg") and not data.startswith(b"\xff\xd8\xff"):
+            rec = {"status": "invalid_jpg", "sourcePath": None}
             manifest[att_id] = rec
             return rec, False
 
@@ -263,7 +297,7 @@ def archive_pdf(grade, subject_slug, bucket, att_id, url, title, manifest, exist
 
         dest_dir = ROOT / grade / subject_slug / "sources" / "toddle" / bucket
         dest_dir.mkdir(parents=True, exist_ok=True)
-        fname = safe_pdf_filename(title, att_id)
+        fname = safe_filename(title, att_id, ext)
         dest_path = dest_dir / fname
         dest_path.write_bytes(data)
         rel = dest_path.relative_to(ROOT).as_posix()
@@ -304,8 +338,10 @@ def fetch_class_announcements(client, student_id, course_id, course_title, limit
             mime = a.get("mimeType") or ""
             surl = a.get("signedUrl") or a.get("url") or ""
             att_entry = {"id": att_id, "name": att_name, "mimeType": mime}
-            if att_id and surl and ("pdf" in mime.lower() or att_name.lower().endswith(".pdf") or ".pdf" in surl.lower()):
+            ext = detect_ext(mime, att_name, surl)
+            if att_id and surl and ext:
                 att_entry["_signedUrl"] = surl
+                att_entry["_ext"] = ext
             atts.append(att_entry)
         out.append({
             "id": n.get("id"),
@@ -401,9 +437,11 @@ def fetch_course_plan(client, course_id, student_id):
             mime = item.get("mimeType") or ""
             surl = item.get("signedUrl") or item.get("url") or ""
             att_id = item.get("id")
-            if att_id and surl and ("pdf" in mime.lower() or (item.get("name") or "").lower().endswith(".pdf")):
+            ext = detect_ext(mime, item.get("name"), surl)
+            if att_id and surl and ext:
                 entry["attachmentId"] = att_id
                 entry["_signedUrl"] = surl
+                entry["_ext"] = ext
             hydrated.append(entry)
     return hydrated
 
@@ -466,10 +504,11 @@ def main():
                 bucket = detect_bucket(a.get("title"), fallback=f"announcements/{ym}")
                 for att in a.get("attachments") or []:
                     surl = att.pop("_signedUrl", None)
+                    ext = att.pop("_ext", ".pdf")
                     if surl and att.get("id"):
                         rec, added = archive_pdf(
                             grade, subj, bucket, att["id"], surl,
-                            att.get("name") or a.get("title"), manifest, existing_hashes
+                            att.get("name") or a.get("title"), manifest, existing_hashes, ext=ext
                         )
                         if rec:
                             att["pdfStatus"] = rec["status"]
@@ -485,11 +524,12 @@ def main():
             items_by_id = {it["id"]: it for it in items if it.get("id")}
             pdf_items = [it for it in items if it.get("_signedUrl")]
             for it in pdf_items[-MAX_RECENT_COURSE_PDFS:]:
-                surl = it.pop("_signedUrl", None)
+                surl = it.pop("_signedUrl", None); it.pop("_ext", None)
+                ext = it.pop("_ext", ".pdf")
                 bucket = resolve_item_bucket(it, items_by_id)
                 rec, added = archive_pdf(
                     grade, subj, bucket, it.get("attachmentId"), surl,
-                    it.get("title") or it.get("fileName"), manifest, existing_hashes
+                    it.get("title") or it.get("fileName"), manifest, existing_hashes, ext=ext
                 )
                 if rec:
                     it["pdfStatus"] = rec["status"]
