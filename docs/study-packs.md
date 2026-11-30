@@ -44,22 +44,11 @@ Both packs open independently offline and save individual progress in the curren
 
 ## Science · Arabic ministry book, Chapters 1–3 · 20 October 2026
 
-- [Grade 5 — Chapter 1: Bones and Muscles](../grade-5/science/packs/arabic-book-term1/chapter-1-bones-and-muscles.html)
-- [Grade 5 — Chapter 2: Changes in the Seasons](../grade-5/science/packs/arabic-book-term1/chapter-2-changes-in-seasons.html)
-- [Grade 5 — Chapter 3: Conditions for Germination](../grade-5/science/packs/arabic-book-term1/chapter-3-germination.html)
-- [Grade 5 — Revision, Chapters 1–3](../grade-5/science/packs/arabic-book-term1/revision-chapters-1-3.html)
 
 English translation of the Arabic Grade 5 Science book (Term 1), with Arabic key terms. Each chapter has an Explanation tab and an Assessment tab with every حاول/تدرَّب question; answers are authored. Provenance.
 
 ## Science · Arabic ministry book, Chapters 4–9 · 21 October 2026
 
-- [Grade 5 — Chapter 4: Conditions for Growth](../grade-5/science/packs/arabic-book-term1/chapter-4-conditions-for-growth.html)
-- [Grade 5 — Chapter 5: From Flower to Fruit](../grade-5/science/packs/arabic-book-term1/chapter-5-from-flower-to-fruit.html)
-- [Grade 5 — Chapter 6: Human Growth and Reproduction](../grade-5/science/packs/arabic-book-term1/chapter-6-human-growth-and-reproduction.html)
-- [Grade 5 — Chapter 7: Animal Growth and Reproduction](../grade-5/science/packs/arabic-book-term1/chapter-7-animal-growth-and-reproduction.html)
-- [Grade 5 — Chapter 8: Weather Changes](../grade-5/science/packs/arabic-book-term1/chapter-8-weather-changes.html)
-- [Grade 5 — Chapter 9: The Water Cycle](../grade-5/science/packs/arabic-book-term1/chapter-9-water-cycle.html)
-- [Grade 5 — Revision, Chapters 4–9](../grade-5/science/packs/arabic-book-term1/revision-chapters-4-9.html)
 
 Completes the Term 1 book (pages 44–107) in the same format as Chapters 1–3. Provenance.
 
