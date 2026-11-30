@@ -4,12 +4,13 @@
 <style>
 :root{font:17px/1.55 system-ui,sans-serif;color:#182c24;background:#e8f2e9;--green:#173e30;--paper:#fff;--line:#cbdcd1}
 *{box-sizing:border-box}body{margin:0}header{background:var(--green);color:white;border-bottom:7px solid #c8e28b;padding:1.2rem max(1rem,calc((100% - 720px)/2))}h1{font-size:clamp(1.7rem,6vw,2.8rem);line-height:1.12;margin:.25rem 0}header p{margin:.55rem 0}main{max-width:752px;margin:auto;padding:1rem}nav,.actions{display:flex;flex-wrap:wrap;gap:.55rem}button{font:inherit;min-height:46px;border:1px solid #8fac9d;border-radius:.55rem;background:white;color:#142c22;padding:.55rem .8rem;text-align:left;cursor:pointer}button:focus-visible,h2:focus-visible,summary:focus-visible{outline:3px solid #805100;outline-offset:3px}button[aria-pressed=true],button.primary{background:var(--green);color:white;border-color:var(--green)}button:disabled{opacity:1;cursor:default}article,details{margin:1rem 0;background:white;border:1px solid var(--line);border-radius:1rem;padding:clamp(.8rem,4vw,1.6rem)}.options{display:grid;gap:.55rem}button.correct{background:#e0f4e4;border:2px solid #327643}button.wrong{background:#ffebe6;border:2px solid #a63528}progress{width:100%;accent-color:#2c7152;height:14px}.caption,small{color:#446253}h2{line-height:1.25;font-size:1.35rem;margin:.65rem 0 1rem}.caption,p.status{margin:.45rem 0}#feedback:empty{display:none}#feedback{background:#edf4ee;padding:.7rem;border-radius:.5rem}a{color:#1d6749}summary{cursor:pointer;font-weight:700}ol{padding-left:1.5rem}body[data-grade="6"]{--green:#254236;border-top:8px solid #608556}body[data-grade="6"] header{background:repeating-linear-gradient(90deg,#254236 0 32px,#294739 32px 64px)}
-#feedback h3{font-size:1.1rem;margin:.3rem 0}#feedback p{margin:.5rem 0}#feedback li{margin:.25rem 0}</style>
+#feedback h3{font-size:1.1rem;margin:.3rem 0}#feedback p{margin:.5rem 0}#feedback li{margin:.25rem 0}#speech{margin-block:.8rem}#feedback button{margin-top:.6rem}</style>
 <body data-grade="5">
 <header><p>November monthly revision · Tuesday, 1 December 2026</p><h1>Grade 5 German</h1><p>German · third session</p></header>
 <main>
 <nav id="sections" aria-label="Choose a revision section"></nav>
 <article id="lesson"></article>
+<div class="actions" id="speech" aria-label="Read aloud controls"></div>
 <article>
 <p class="caption" id="count"></p><progress id="progress" aria-label="Questions answered"></progress>
 <h2 id="question" tabindex="-1"></h2>
@@ -50,6 +51,63 @@ function addResults(target) {
   target.append(heading, list, note);
 }
 
+
+const synthesis = 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window
+  ? window.speechSynthesis : null;
+function readText(parts) {
+  if (!synthesis) return;
+  synthesis.cancel();
+  const voices = synthesis.getVoices();
+  for (const {text, lang = 'en-GB'} of parts) {
+    if (!text.trim()) continue;
+    const utterance = new SpeechSynthesisUtterance(text);
+    utterance.lang = lang;
+    utterance.rate = 0.88;
+    const language = lang.split('-')[0];
+    const voice = voices.find(v => v.localService && v.lang === lang)
+      ?? voices.find(v => v.localService && v.lang.split('-')[0] === language)
+      ?? voices.find(v => v.lang === lang);
+    if (voice) utterance.voice = voice;
+    synthesis.speak(utterance);
+  }
+}
+function readLesson() {
+  const walker = document.createTreeWalker(get('lesson'), NodeFilter.SHOW_TEXT);
+  const parts = [];
+  while (walker.nextNode()) {
+    const node = walker.currentNode;
+    const parent = node.parentElement;
+    if (parent.closest('details:not([open])') && !parent.closest('summary')) continue;
+    const text = node.textContent.trim();
+    if (!text) continue;
+    const lang = parent.closest('[lang="de"]') ? 'de-DE' : 'en-GB';
+    if (parts.at(-1)?.lang === lang) parts.at(-1).text += ' ' + text;
+    else parts.push({text, lang});
+  }
+  readText(parts);
+}
+function updateSpeech(q) {
+  const controls = get('speech');
+  controls.replaceChildren();
+  if (!synthesis) {
+    controls.textContent = 'Read aloud is unavailable in this browser.';
+    return;
+  }
+  controls.append(button('Read lesson aloud', readLesson));
+  if (q) {
+    const lang = q.lang === 'de' ? 'de-DE' : 'en-GB';
+    controls.append(button('Read question and choices', () => readText([
+      {text: q.prompt, lang},
+      ...Array.from(get('options').children, (choice, i) => ({
+        text: (i + 1) + '. ' + choice.textContent,
+        lang: (q.lang === 'de' && q.id !== 28) ? 'de-DE' : 'en-GB'
+      }))
+    ])));
+  }
+  const stop = button('Stop reading', () => synthesis.cancel());
+  controls.append(stop);
+}
+
 function button(label, handler) {
   const control = document.createElement('button');
   control.type = 'button';
@@ -66,6 +124,7 @@ function start(label, questions, focus = true) {
   render(focus);
 }
 function render(focus) {
+  synthesis?.cancel();
   const question = get('question');
   const options = get('options');
   const actions = get('actions');
@@ -82,6 +141,7 @@ function render(focus) {
   get('progress').max = queue.length;
   get('progress').value = answers.length;
   const q = queue[position];
+  updateSpeech(q);
   const correctCount = answers.filter(Boolean).length;
   get('count').textContent = q ? `${q.section} · Question ${position + 1} of ${queue.length}` : `${answers.length} questions checked`;
   question.lang = q?.lang ?? 'en';
@@ -120,6 +180,14 @@ function render(focus) {
         source.href = q.url;
         source.textContent = q.citation;
         feedback.append(source);
+        if (synthesis) {
+          feedback.append(document.createElement('br'), button('Read explanation aloud', () => readText([
+            {text: title.textContent},
+            {text: 'Correct answer.'},
+            {text: q.choices[0], lang: q.lang === 'de' && q.id !== 28 ? 'de-DE' : 'en-GB'},
+            {text: reason.textContent + ' ' + strategy.textContent}
+          ])));
+        }
         next.hidden = false;
         feedback.setAttribute('tabindex', '-1');
         feedback.focus();
@@ -137,6 +205,7 @@ function render(focus) {
   }
   if (focus) question.focus();
 }
+window.addEventListener('pagehide', () => synthesis?.cancel());
 start(sections[0], data, false);
 </script>
 </body></html>
