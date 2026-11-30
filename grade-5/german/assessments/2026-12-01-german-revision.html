@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grade 5 German</title>
+<style>
+:root{font:17px/1.55 system-ui,sans-serif;color:#182c24;background:#e8f2e9;--green:#173e30;--paper:#fff;--line:#cbdcd1}
+*{box-sizing:border-box}body{margin:0}header{background:var(--green);color:white;border-bottom:7px solid #c8e28b;padding:1.2rem max(1rem,calc((100% - 720px)/2))}h1{font-size:clamp(1.7rem,6vw,2.8rem);line-height:1.12;margin:.25rem 0}header p{margin:.55rem 0}main{max-width:752px;margin:auto;padding:1rem}nav,.actions{display:flex;flex-wrap:wrap;gap:.55rem}button{font:inherit;min-height:46px;border:1px solid #8fac9d;border-radius:.55rem;background:white;color:#142c22;padding:.55rem .8rem;text-align:left;cursor:pointer}button:focus-visible,h2:focus-visible,summary:focus-visible{outline:3px solid #805100;outline-offset:3px}button[aria-pressed=true],button.primary{background:var(--green);color:white;border-color:var(--green)}button:disabled{opacity:1;cursor:default}article,details{margin:1rem 0;background:white;border:1px solid var(--line);border-radius:1rem;padding:clamp(.8rem,4vw,1.6rem)}.options{display:grid;gap:.55rem}button.correct{background:#e0f4e4;border:2px solid #327643}button.wrong{background:#ffebe6;border:2px solid #a63528}progress{width:100%;accent-color:#2c7152;height:14px}.caption,small{color:#446253}h2{line-height:1.25;font-size:1.35rem;margin:.65rem 0 1rem}.caption,p.status{margin:.45rem 0}#feedback:empty{display:none}#feedback{background:#edf4ee;padding:.7rem;border-radius:.5rem}a{color:#1d6749}summary{cursor:pointer;font-weight:700}ol{padding-left:1.5rem}body[data-grade="6"]{--green:#254236;border-top:8px solid #608556}body[data-grade="6"] header{background:repeating-linear-gradient(90deg,#254236 0 32px,#294739 32px 64px)}
+</style>
+<body data-grade="5">
+<header><p>November monthly revision · Tuesday, 1 December 2026</p><h1>Grade 5 German</h1><p>German · third session</p></header>
+<main>
+<nav id="sections" aria-label="Choose a revision section"></nav>
+<article id="lesson"></article>
+<article>
+<p class="caption" id="count"></p><progress id="progress" aria-label="Questions answered"></progress>
+<h2 id="question" tabindex="-1"></h2>
+<div class="options" id="options"></div>
+<p id="feedback" role="status"></p>
+<div class="actions" id="actions"></div>
+</article>
+<details><summary>Exam scope and school sources</summary><p>German · Booklet printed pp. 1–38 and 46–54.</p><p>These practice questions sample the exam scope. Oral prompts in the lesson cards are unscored.</p><ul><li><a href="https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/schedules/sources/toddle/Items%20to%20be%20revised%20for%20November%202026%20Primary%205_789578.pdf">MLS November revision scope</a></li><li><a href="https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/schedules/sources/toddle/Primary%205%20Monthly%20Tests%20November%202026_749715.pdf">MLS monthly exam schedule</a></li><li><a href="https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/german/sources/booklet-term1.pdf">German booklet</a></li></ul></details>
+</main>
+<script>
+'use strict';
+const data = [{"section": "German · Greetings and introductions", "prompt": "Welche Begrüßung passt am Morgen?", "choices": ["Guten Morgen!", "Gute Nacht!", "Guten Abend!", "Tschüss!"], "explanation": "Guten Morgen means “good morning.”", "citation": "German booklet, printed p. 6 (PDF p. 3)", "source": "grade-5/german/sources/booklet-term1.pdf", "url": "https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/german/sources/booklet-term1.pdf#page=3", "verifiedBy": "image", "lang": "de", "id": 19}, {"section": "German · Greetings and introductions", "prompt": "Was sagst du zum Abschied?", "choices": ["Auf Wiedersehen!", "Guten Morgen!", "Guten Tag!", "Wie heißt du?"], "explanation": "Auf Wiedersehen is a way to say goodbye.", "citation": "German booklet, printed p. 7 (PDF p. 4)", "source": "grade-5/german/sources/booklet-term1.pdf", "url": "https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/german/sources/booklet-term1.pdf#page=4", "verifiedBy": "image", "lang": "de", "id": 20}, {"section": "German · Greetings and introductions", "prompt": "„Wie heißt du?“ — „___“", "choices": ["Ich heiße Ali.", "Ich bin zehn Jahre alt.", "Danke, gut.", "Gute Nacht!"], "explanation": "Wie heißt du? asks for your name.", "citation": "German booklet, printed p. 9 (PDF p. 6)", "source": "grade-5/german/sources/booklet-term1.pdf", "url": "https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/german/sources/booklet-term1.pdf#page=6", "verifiedBy": "image", "lang": "de", "id": 21}, {"section": "German · Greetings and introductions", "prompt": "„Wie geht es dir?“ — „___“", "choices": ["Danke, prima.", "Ich heiße Nina.", "Ich wohne in Kairo.", "Bis morgen!"], "explanation": "Danke, prima means “Thanks, great.”", "citation": "German booklet, printed p. 15 (PDF p. 12)", "source": "grade-5/german/sources/booklet-term1.pdf", "url": "https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/german/sources/booklet-term1.pdf#page=12", "verifiedBy": "image", "lang": "de", "id": 22}, {"section": "German · Greetings and introductions", "prompt": "„Bist du Monika?“ — „Ja, ___“", "choices": ["ich bin Monika.", "du bist Monika.", "ich heiße Peter.", "ich bin Hans."], "explanation": "After Ja, use ich bin to say “I am.”", "citation": "German booklet, printed p. 15 (PDF p. 12)", "source": "grade-5/german/sources/booklet-term1.pdf", "url": "https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/german/sources/booklet-term1.pdf#page=12", "verifiedBy": "image", "lang": "de", "id": 23}, {"section": "German · Numbers and age", "prompt": "Welche Zahl ist „zwölf“?", "choices": ["12", "2", "10", "11"], "explanation": "Zwölf means twelve.", "citation": "German booklet, printed p. 21 (PDF p. 18)", "source": "grade-5/german/sources/booklet-term1.pdf", "url": "https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/german/sources/booklet-term1.pdf#page=18", "verifiedBy": "image", "lang": "de", "id": 24}, {"section": "German · Numbers and age", "prompt": "„Wie alt bist du?“ — „___“", "choices": ["Ich bin zehn Jahre alt.", "Ich heiße Omar.", "Ich wohne in Kairo.", "Ich komme aus Ägypten."], "explanation": "Wie alt asks how old you are.", "citation": "German booklet, printed p. 23 (PDF p. 20)", "source": "grade-5/german/sources/booklet-term1.pdf", "url": "https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/german/sources/booklet-term1.pdf#page=20", "verifiedBy": "image", "lang": "de", "id": 25}, {"section": "German · Numbers and age", "prompt": "Welche Zahl ist „sechzehn“?", "choices": ["16", "6", "17", "19"], "explanation": "Sechzehn means sixteen.", "citation": "German booklet, printed p. 27 (PDF p. 24)", "source": "grade-5/german/sources/booklet-term1.pdf", "url": "https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/german/sources/booklet-term1.pdf#page=24", "verifiedBy": "image", "lang": "de", "id": 26}, {"section": "German · Numbers and age", "prompt": "Wie schreibt man 20?", "choices": ["zwanzig", "zwölf", "zwei", "neunzehn"], "explanation": "Zwanzig means twenty.", "citation": "German booklet, printed p. 27 (PDF p. 24)", "source": "grade-5/german/sources/booklet-term1.pdf", "url": "https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/german/sources/booklet-term1.pdf#page=24", "verifiedBy": "image", "lang": "de", "id": 27}, {"section": "German · Family, colors and school", "prompt": "Welche Person ist „die Schwester“?", "choices": ["sister", "brother", "mother", "aunt"], "explanation": "Die Schwester means sister.", "citation": "German booklet, printed p. 31 (PDF p. 30)", "source": "grade-5/german/sources/booklet-term1.pdf", "url": "https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/german/sources/booklet-term1.pdf#page=30", "verifiedBy": "image", "lang": "de", "id": 28}, {"section": "German · Family, colors and school", "prompt": "„Wie heißt deine Mutter?“ — „___“", "choices": ["Meine Mutter heißt Heba.", "Mein Vater heißt Ahmed.", "Ich bin zehn Jahre alt.", "Das ist mein Buch."], "explanation": "Use meine Mutter for “my mother.”", "citation": "German booklet, printed p. 33 (PDF p. 32)", "source": "grade-5/german/sources/booklet-term1.pdf", "url": "https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/german/sources/booklet-term1.pdf#page=32", "verifiedBy": "image", "lang": "de", "id": 29}, {"section": "German · Family, colors and school", "prompt": "Welche Farbe hat die Banane im Heft?", "choices": ["gelb", "rot", "blau", "grün"], "explanation": "Gelb means yellow.", "citation": "German booklet, printed p. 36 (PDF p. 35)", "source": "grade-5/german/sources/booklet-term1.pdf", "url": "https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/german/sources/booklet-term1.pdf#page=35", "verifiedBy": "image", "lang": "de", "id": 30}, {"section": "German · Family, colors and school", "prompt": "Welches Wort bedeutet „book“?", "choices": ["das Buch", "das Heft", "die Tasche", "der Bleistift"], "explanation": "Das Buch means book. Das Heft is a copybook.", "citation": "German booklet, printed p. 38 (PDF p. 37)", "source": "grade-5/german/sources/booklet-term1.pdf", "url": "https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/german/sources/booklet-term1.pdf#page=37", "verifiedBy": "image", "lang": "de", "id": 31}, {"section": "German · Family, colors and school", "prompt": "Ergänze den Artikel. ___ Tasche.", "choices": ["die", "das", "der", "den"], "explanation": "The booklet groups Tasche under die.", "citation": "German booklet, printed p. 38 (PDF p. 37)", "source": "grade-5/german/sources/booklet-term1.pdf", "url": "https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/german/sources/booklet-term1.pdf#page=37", "verifiedBy": "image", "lang": "de", "id": 32}, {"section": "German · Where you are from and live", "prompt": "„Woher kommst du?“ — „Ich komme ___ Italien.“", "choices": ["aus", "in", "am", "um"], "explanation": "Use aus to say where you come from.", "citation": "German booklet, printed p. 46 (PDF p. 49)", "source": "grade-5/german/sources/booklet-term1.pdf", "url": "https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/german/sources/booklet-term1.pdf#page=49", "verifiedBy": "image", "lang": "de", "id": 33}, {"section": "German · Where you are from and live", "prompt": "„Wo wohnst du?“ — „Ich wohne ___ Rom.“", "choices": ["in", "aus", "am", "zum"], "explanation": "Use in for the city where you live.", "citation": "German booklet, printed p. 46 (PDF p. 49)", "source": "grade-5/german/sources/booklet-term1.pdf", "url": "https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/german/sources/booklet-term1.pdf#page=49", "verifiedBy": "image", "lang": "de", "id": 34}, {"section": "German · Where you are from and live", "prompt": "Peter kommt aus England. Welches Wort passt? „___ kommt aus England.“", "choices": ["Er", "Sie", "Ich", "Du"], "explanation": "Er means “he” and refers to Peter.", "citation": "German booklet, printed p. 48 (PDF p. 51)", "source": "grade-5/german/sources/booklet-term1.pdf", "url": "https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/german/sources/booklet-term1.pdf#page=51", "verifiedBy": "image", "lang": "de", "id": 35}, {"section": "German · Where you are from and live", "prompt": "„Wo ___ du?“", "choices": ["wohnst", "wohnt", "wohne", "wohnen"], "explanation": "Use wohnst with du.", "citation": "German booklet, printed p. 49 (PDF p. 52)", "source": "grade-5/german/sources/booklet-term1.pdf", "url": "https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/german/sources/booklet-term1.pdf#page=52", "verifiedBy": "image", "lang": "de", "id": 36}, {"section": "German · Where you are from and live", "prompt": "„Mark ___ aus Deutschland.“", "choices": ["kommt", "komme", "kommst", "kommen"], "explanation": "With a singular name like Mark, use kommt.", "citation": "German booklet, printed p. 49 (PDF p. 52)", "source": "grade-5/german/sources/booklet-term1.pdf", "url": "https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/german/sources/booklet-term1.pdf#page=52", "verifiedBy": "image", "lang": "de", "id": 37}, {"section": "German · Where you are from and live", "prompt": "Welche Frage passt zu „Ich komme aus Ägypten“?", "choices": ["Woher kommst du?", "Wo wohnst du?", "Wie heißt du?", "Wie alt bist du?"], "explanation": "Woher asks where you are from. Wo asks where you live.", "citation": "German booklet, printed p. 53 (PDF p. 56)", "source": "grade-5/german/sources/booklet-term1.pdf", "url": "https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/german/sources/booklet-term1.pdf#page=56", "verifiedBy": "image", "lang": "de", "id": 38}];
+const intro = {"German · Greetings and introductions": "<strong>Say hello and give your name</strong><p><span lang=\"de\">Guten Morgen! Ich heiße Ali.</span> means “Good morning! My name is Ali.”</p><p>How would you ask someone’s name?</p><details><summary>Show the worked answer</summary><p><span lang=\"de\">Wie heißt du?</span></p><a href=\"https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/german/sources/booklet-term1.pdf#page=6\">Book example</a></details><p><strong>Say it aloud.</strong> Answer the question using your own name.</p>", "German · Numbers and age": "<strong>Ask about age</strong><p><span lang=\"de\">Wie alt bist du?</span> means “How old are you?”</p><p>How do you say “I’m ten years old”?</p><details><summary>Show the worked answer</summary><p><span lang=\"de\">Ich bin zehn Jahre alt.</span></p><a href=\"https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/german/sources/booklet-term1.pdf#page=18\">Book example</a></details><p><strong>Say it aloud.</strong> Ask the question, then answer with your own age.</p>", "German · Family, colors and school": "<strong>Name and describe an object</strong><p><span lang=\"de\">Der Bleistift ist blau.</span> The pencil is blue.</p><p>How would you say “The bag is red”?</p><details><summary>Show the worked answer</summary><p><span lang=\"de\">Die Tasche ist rot.</span></p><a href=\"https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/german/sources/booklet-term1.pdf#page=37\">Book example</a></details><p><strong>Say it aloud.</strong> Pick something in your school bag and say its color.</p>", "German · Where you are from and live": "<strong>Use aus or in</strong><p><span lang=\"de\">Ich komme aus Italien. Ich wohne in Rom.</span> I am from Italy. I live in Rome.</p><p>Which asks where you live? <span lang=\"de\">Wo wohnst du?</span> or <span lang=\"de\">Woher kommst du?</span></p><details><summary>Show the worked answer</summary><p><span lang=\"de\">Wo wohnst du?</span> asks where you live.</p><a href=\"https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/german/sources/booklet-term1.pdf#page=49\">Book example</a></details><p><strong>Say it aloud.</strong> Say where you come from and where you live.</p>", "Mixed review": "<strong>Read, tap, and check</strong><p>Start with one section for a short practice round, or work through the mixed review. After each answer, read the explanation. At the end you can retry just the questions you missed.</p>"};
+const get = id => document.getElementById(id);
+const sections = ['Mixed review', ...new Set(data.map(q => q.section))];
+let section, queue, position, answers, missed;
+function button(label, handler) {
+  const control = document.createElement('button');
+  control.type = 'button';
+  control.textContent = label;
+  control.addEventListener('click', handler);
+  return control;
+}
+function start(label, questions, focus = true) {
+  section = label;
+  queue = questions;
+  position = 0;
+  answers = [];
+  missed = [];
+  render(focus);
+}
+function render(focus) {
+  const question = get('question');
+  const options = get('options');
+  const actions = get('actions');
+  const feedback = get('feedback');
+  get('sections').replaceChildren(...sections.map(label => {
+    const control = button(label, () => start(label, data.filter(q => label === sections[0] || q.section === label)));
+    control.setAttribute('aria-pressed', String(label === section));
+    return control;
+  }));
+  get('lesson').innerHTML = intro[section] ?? intro['Mixed review'];
+  options.replaceChildren();
+  actions.replaceChildren();
+  feedback.textContent = '';
+  get('progress').max = queue.length;
+  get('progress').value = answers.length;
+  const q = queue[position];
+  const correctCount = answers.filter(Boolean).length;
+  get('count').textContent = q ? `${q.section} · Question ${position + 1} of ${queue.length}` : `${answers.length} questions checked`;
+  question.lang = q?.lang ?? 'en';
+  if (!q) {
+    question.textContent = `Score ${correctCount} / ${queue.length}`;
+    if (missed.length) actions.append(button('Retry missed questions', () => start(section, [...missed])));
+    actions.append(button('Restart section', () => start(section, data.filter(q => section === sections[0] || q.section === section))));
+  } else {
+    question.textContent = q.prompt;
+    const choices = q.choices.map((label, index) => ({label, correct:index === 0}));
+    if (choices.length === 2) choices.sort((a, b) => (a.label === 'True' ? -1 : 1) - (b.label === 'True' ? -1 : 1));
+    else choices.push(...choices.splice(0, (q.id * 3 + Math.floor(q.id / 3)) % choices.length));
+    for (const choice of choices) {
+      const option = button(choice.label, () => {
+        if (answers.length > position) return;
+        answers.push(choice.correct);
+        if (!choice.correct) missed.push(q);
+        get('progress').value = answers.length;
+        for (const [index, control] of Array.from(options.children).entries()) {
+          control.disabled = true;
+          if (choices[index].correct) control.classList.add('correct');
+        }
+        if (!choice.correct) option.classList.add('wrong');
+        feedback.textContent = (choice.correct ? 'Correct. ' : 'Answer: ' + q.choices[0] + '. ') + q.explanation;
+        const source = document.createElement('a');
+        source.href = q.url;
+        source.textContent = ' · ' + q.citation;
+        feedback.append(source);
+        next.hidden = false;
+        next.focus();
+      });
+      option.lang = q.lang ?? 'en';
+      options.append(option);
+    }
+    const next = button(position + 1 === queue.length ? 'See score' : 'Next question', () => {
+      position += 1;
+      render(true);
+    });
+    next.className = 'primary';
+    next.hidden = true;
+    actions.append(next);
+  }
+  if (focus) question.focus();
+}
+start(sections[0], data, false);
+</script>
+</body></html>
