@@ -12,10 +12,10 @@ Centralized, privacy-sanitized study hub for **Grade 6** and **Grade 5** combini
 ---
 
 <!-- AUTO:NOW -->
-## School updates for 2026-11-30
+## School updates for 2026-12-01
 
-- **grade-5** · 2026-11-30 · mathematics.
-- **grade-6** · 2026-11-30 · mathematics.
+- **grade-5** · 2026-12-01 · english, second-language.
+- **grade-6** · 2026-12-01 · english, second-language.
 
 [Assessment evidence](docs/indexes/now.json) · [Lesson catalog](docs/indexes/catalog.json) · [School sources](docs/indexes/sources.json)
 <!-- END AUTO:NOW -->
