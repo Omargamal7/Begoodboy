@@ -4,12 +4,13 @@ on:
     branches: [main]
     paths:
       - 'grade-*/**/sources/**'
-      - 'tools/text/**'
+      - 'tools/text/extract.py'
+      - 'tools/text/arabic_qa.py'
       - 'docs/indexes/overrides.json'
   workflow_dispatch:
     inputs:
       subject:
-        description: Optional subject for on-demand OCR
+        description: Optional subject for on-demand OCR; blank runs all subjects
         required: false
         type: string
 permissions:
@@ -32,18 +33,43 @@ jobs:
         with:
           node-version: '22'
       - run: sudo apt-get update && sudo apt-get install -y poppler-utils tesseract-ocr-ara tesseract-ocr-eng
-      - env:
+      - name: Extract and validate source text
+        env:
           SUBJECT: ${{ inputs.subject }}
         run: |
-          opts=(--priority --ocr-all)
-          if [[ -n "$SUBJECT" ]]; then opts+=(--ocr-subject "$SUBJECT"); fi
+          opts=(--priority)
+          if [[ -n "$SUBJECT" ]]; then
+            opts+=(--ocr-subject "$SUBJECT")
+          else
+            opts+=(--ocr-all)
+          fi
           python3 tools/text/extract.py "${opts[@]}"
+          python3 tools/text/validate_extraction.py
+      - name: Publish validated text independently
+        run: |
+          git add docs/text
+          if ! git diff --cached --quiet; then
+            git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -m "Refresh academic source text"
+            git fetch origin main
+            if ! git diff --quiet HEAD^ origin/main -- ':(glob)grade-*/**/sources/**' tools/text/extract.py tools/text/arabic_qa.py docs/indexes/overrides.json; then
+              echo "::error::Source inputs changed during extraction; rerun against current main instead of publishing stale text."
+              exit 1
+            fi
+            git rebase origin/main
+            git push origin HEAD:main
+          fi
+      - name: Refresh indexes after text publication
+        run: |
           node tools/index/build-indexes.mjs
           node tools/index/build-indexes.mjs --check
-          node tools/check/validate-content.mjs --no-browser
-          git add docs/text docs/indexes README.md
+          git add docs/indexes README.md
           if ! git diff --cached --quiet; then
-            git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -m "Refresh academic text and indexes"
-            git pull --rebase --autostash origin main
+            git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -m "Refresh academic indexes from source text"
+            git fetch origin main
+            if ! git diff --quiet HEAD^ origin/main -- grade-5 grade-6 docs/text docs/indexes tools/index README.md; then
+              echo "::error::Index inputs changed during generation; rerun indexes against current main."
+              exit 1
+            fi
+            git rebase origin/main
             git push origin HEAD:main
           fi
