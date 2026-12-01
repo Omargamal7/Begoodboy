@@ -84,3 +84,27 @@ None. Every scored item has a stated answer on a cited page.
 - The inclusion team's session length, colour and read-aloud settings are not recorded. The defaults are used: no timer, a light theme that can be changed, and reading aloud only when asked.
 - No interest theme was added, because the team's agreement to one is not recorded.
 - The published GitHub Pages address was not checked through the GitHub API, which returned HTTP 403 for Pages settings. It is to be confirmed by opening the published link after the push.
+
+## Update: page audit and added items (1 December 2026, evening)
+
+Binder PDF pages 1 to 14 (printed 26 to 39) were checked again, page by page, against the page images by four reviewers working in parallel. Each reviewer checked its pages alone; the planned second reviewer per page could not be started in this session. The 30 earlier scored items all match their pages. No key was wrong.
+
+Page facts found in the audit:
+- PDF 3 (Chapter 4 cover), PDF 7 (Chapter 5 cover) and PDF 11 (Chapter 6 cover) are picture pages with nothing to score.
+- No printed page number is visible on PDF 2, 3, 7 and 11 to 14 (cut off or artwork). Their printed numbers follow from the +25 offset, which PDF 1 (26), PDF 8 to 10 (33 to 35) and PDF 15 (40) confirm.
+- g5-p4-03 (Flower A grew a fruit): the page shows the result in the "Look at the results!" picture, not in a printed sentence. The picture was checked.
+
+Wording corrected to follow the book:
+- "Germinate" now says that the book gives no one-line definition, and quotes what it does say (printed page 27).
+- "Condition to change" now describes this experiment only (printed page 26).
+- Prepared-slide steps now keep "If you need water" and "around the edges" (printed page 34).
+- The glossary term "Pollen carriers" (not book language) is now "Bees and other insects" (printed page 35).
+- The growth-stages figure no longer says "four stages" and shows youth and adulthood as separate stages, as the page does (printed page 37).
+
+Explanation added: water, air and an appropriate temperature are needed to grow further after germination (printed 27); the nine microscope parts and what each does (printed 34); the meaning of reproduction (printed 37); the six food groups and drinking water (printed 39).
+
+New scored items, each key printed on the cited page (status: stated): g5-p1-07 (27), g5-p2-07 and g5-p2-08 (30), g5-p3-07 to g5-p3-09 (33), g5-p3-10 to g5-p3-16 (34), g5-p4-06 and g5-p4-07 (35), g5-p5-08 and g5-p5-09 (37), g5-p5-10 to g5-p5-14 (39). Wrong options are written for this sheet; g5-p3-16 and g5-p5-12 are False statements that the page contradicts directly.
+
+Checks: `revision-sheet.mjs` passed (52 scored items, 5 thinking items); `revision-sheet-clicks.mjs` passed at 390 and 820 pixels (72 steps, 57 question screens).
+
+Still open: binder homework pages and Ministry assessment pages for these chapters need a printed answer key before they can be used.
