@@ -1,105 +1,216 @@
 [
   {
-    "source": "grade-5/arabic/sources/booklet-term1-complete.pdf"
+    "source": "grade-5/arabic/sources/booklet-term1-complete.pdf",
+    "textPath": "docs/text/grade-5/arabic/booklet-term1-complete.pdf.md",
+    "quality": "check",
+    "pageMap": null
   },
   {
-    "source": "grade-5/arabic/sources/ministry/Arabic_langugae_prim5_t1.pdf"
+    "source": "grade-5/arabic/sources/ministry/Arabic_langugae_prim5_t1.pdf",
+    "textPath": "docs/text/grade-5/arabic/ministry/Arabic_langugae_prim5_t1.pdf.md",
+    "quality": "check",
+    "pageMap": {
+      "type": "piecewise_ranges",
+      "ranges": [
+        {
+          "pdfPages": [
+            54,
+            101
+          ],
+          "printedPages": [
+            53,
+            100
+          ],
+          "verifiedBy": "image"
+        }
+      ]
+    }
   },
   {
-    "source": "grade-5/arabic/sources/ministry/Arabic_prim5_t1_Assmt.pdf"
+    "source": "grade-5/arabic/sources/ministry/Arabic_prim5_t1_Assmt.pdf",
+    "textPath": "docs/text/grade-5/arabic/ministry/Arabic_prim5_t1_Assmt.pdf.md",
+    "quality": "failed",
+    "pageMap": null
   },
   {
-    "source": "grade-5/arabic/sources/model-answers/Primary 5 - Arabic - Term 1 Assessments Model Answers (Zakroly).pdf"
+    "source": "grade-5/arabic/sources/model-answers/Primary 5 - Arabic - Term 1 Assessments Model Answers (Zakroly).pdf",
+    "textPath": "docs/text/grade-5/arabic/model-answers/Primary 5 - Arabic - Term 1 Assessments Model Answers (Zakroly).pdf.md",
+    "quality": "failed",
+    "pageMap": null
   },
   {
-    "source": "grade-5/arabic/sources/revision/2026-10/Arabic_Dual_Subject_Object_Answers.pdf"
+    "source": "grade-5/arabic/sources/revision/2026-10/Arabic_Dual_Subject_Object_Answers.pdf",
+    "textPath": "docs/text/grade-5/arabic/revision/2026-10/Arabic_Dual_Subject_Object_Answers.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-5/arabic/sources/revision/2026-10/Arabic_Dual_Subject_Object_Worksheet.pdf"
+    "source": "grade-5/arabic/sources/revision/2026-10/Arabic_Dual_Subject_Object_Worksheet.pdf",
+    "textPath": "docs/text/grade-5/arabic/revision/2026-10/Arabic_Dual_Subject_Object_Worksheet.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-5/arabic/sources/revision/2026-10/Arabic_Object_Before_Subject_Answers.pdf"
+    "source": "grade-5/arabic/sources/revision/2026-10/Arabic_Object_Before_Subject_Answers.pdf",
+    "textPath": "docs/text/grade-5/arabic/revision/2026-10/Arabic_Object_Before_Subject_Answers.pdf.md",
+    "quality": "check",
+    "pageMap": null
   },
   {
-    "source": "grade-5/arabic/sources/revision/2026-10/Arabic_Object_Before_Subject_Worksheet.pdf"
+    "source": "grade-5/arabic/sources/revision/2026-10/Arabic_Object_Before_Subject_Worksheet.pdf",
+    "textPath": "docs/text/grade-5/arabic/revision/2026-10/Arabic_Object_Before_Subject_Worksheet.pdf.md",
+    "quality": "check",
+    "pageMap": null
   },
   {
-    "source": "grade-5/arabic/sources/revision/2026-10/Arabic_Unit1_Revision_Grade5.pdf"
+    "source": "grade-5/arabic/sources/revision/2026-10/Arabic_Unit1_Revision_Grade5.pdf",
+    "textPath": "docs/text/grade-5/arabic/revision/2026-10/Arabic_Unit1_Revision_Grade5.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-5/arabic/sources/revision/2026-11/arabic-november-revision-grade5.pdf"
+    "source": "grade-5/arabic/sources/revision/2026-11/arabic-november-revision-grade5.pdf",
+    "textPath": "docs/text/grade-5/arabic/revision/2026-11/arabic-november-revision-grade5.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-5/arabic/sources/revision/2026-11/arabic-purpose-object-answers.pdf"
+    "source": "grade-5/arabic/sources/revision/2026-11/arabic-purpose-object-answers.pdf",
+    "textPath": "docs/text/grade-5/arabic/revision/2026-11/arabic-purpose-object-answers.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-5/arabic/sources/revision/2026-11/arabic-purpose-object-worksheet.docx"
+    "source": "grade-5/arabic/sources/revision/2026-11/arabic-purpose-object-worksheet.docx",
+    "textPath": "docs/text/grade-5/arabic/revision/2026-11/arabic-purpose-object-worksheet.docx.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
     "source": "grade-5/arabic/sources/revision/2026-11/arabic-purpose-object-worksheet.md"
   },
   {
-    "source": "grade-5/arabic/sources/textbook-answers-term1.pdf"
+    "source": "grade-5/arabic/sources/textbook-answers-term1.pdf",
+    "textPath": "docs/text/grade-5/arabic/textbook-answers-term1.pdf.md",
+    "quality": "failed",
+    "pageMap": null
   },
   {
-    "source": "grade-5/arabic/sources/toddle/شيت الصف الخامس_051596.pdf"
+    "source": "grade-5/arabic/sources/toddle/شيت الصف الخامس_051596.pdf",
+    "textPath": "docs/text/grade-5/arabic/toddle/شيت الصف الخامس_051596.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-5/arabic/sources/weekly/Arabic-Feminine-Plural-Worksheet-2026-10-29.pdf"
+    "source": "grade-5/arabic/sources/weekly/Arabic-Feminine-Plural-Worksheet-2026-10-29.pdf",
+    "textPath": "docs/text/grade-5/arabic/weekly/Arabic-Feminine-Plural-Worksheet-2026-10-29.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-5/computer/sources/Primary 5 - ICT - Textbook Term 1.pdf"
+    "source": "grade-5/computer/sources/Primary 5 - ICT - Textbook Term 1.pdf",
+    "textPath": "docs/text/grade-5/computer/Primary 5 - ICT - Textbook Term 1.pdf.md",
+    "quality": "failed",
+    "pageMap": null
   },
   {
-    "source": "grade-5/computer/sources/booklets/term1-binder.docx"
+    "source": "grade-5/computer/sources/booklets/term1-binder.docx",
+    "textPath": "docs/text/grade-5/computer/booklets/term1-binder.docx.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-5/computer/sources/evaluations/week-01.docx"
+    "source": "grade-5/computer/sources/evaluations/week-01.docx",
+    "textPath": "docs/text/grade-5/computer/evaluations/week-01.docx.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-5/computer/sources/evaluations/week-02.docx"
+    "source": "grade-5/computer/sources/evaluations/week-02.docx",
+    "textPath": "docs/text/grade-5/computer/evaluations/week-02.docx.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-5/computer/sources/evaluations/week-03.docx"
+    "source": "grade-5/computer/sources/evaluations/week-03.docx",
+    "textPath": "docs/text/grade-5/computer/evaluations/week-03.docx.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-5/computer/sources/revision/2026-10/revsion prim5 october.doc"
+    "source": "grade-5/computer/sources/revision/2026-10/revsion prim5 october.doc",
+    "textPath": "docs/text/grade-5/computer/revision/2026-10/revsion prim5 october.doc.md",
+    "quality": "failed",
+    "pageMap": null
   },
   {
-    "source": "grade-5/computer/sources/toddle/revision november prim 5_911228.pdf"
+    "source": "grade-5/computer/sources/toddle/revision november prim 5_911228.pdf",
+    "textPath": "docs/text/grade-5/computer/toddle/revision november prim 5_911228.pdf.md",
+    "quality": "check",
+    "pageMap": null
   },
   {
-    "source": "grade-5/english/sources/Fiction_Organizer.png"
+    "source": "grade-5/english/sources/Fiction_Organizer.png",
+    "textPath": "docs/text/grade-5/english/Fiction_Organizer.png.md",
+    "quality": "failed",
+    "pageMap": null
   },
   {
-    "source": "grade-5/english/sources/Grammar_Model_Answers_Up_to_p12.pdf"
+    "source": "grade-5/english/sources/Grammar_Model_Answers_Up_to_p12.pdf",
+    "textPath": "docs/text/grade-5/english/Grammar_Model_Answers_Up_to_p12.pdf.md",
+    "quality": "check",
+    "pageMap": null
   },
   {
-    "source": "grade-5/english/sources/Vocabulary_for_Writing_Prompt1_Words.pdf"
+    "source": "grade-5/english/sources/Vocabulary_for_Writing_Prompt1_Words.pdf",
+    "textPath": "docs/text/grade-5/english/Vocabulary_for_Writing_Prompt1_Words.pdf.md",
+    "quality": "check",
+    "pageMap": null
   },
   {
     "source": "grade-5/english/sources/assessment-pages.json"
   },
   {
-    "source": "grade-5/english/sources/booklets/Gr. 5 Wonders Leveled Readers 2026-2027.pdf"
+    "source": "grade-5/english/sources/booklets/Gr. 5 Wonders Leveled Readers 2026-2027.pdf",
+    "textPath": "docs/text/grade-5/english/booklets/Gr. 5 Wonders Leveled Readers 2026-2027.pdf.md",
+    "quality": "check",
+    "pageMap": null
   },
   {
-    "source": "grade-5/english/sources/booklets/Gr. 5 Writing Booklet 2026-2027 First Term.pdf"
+    "source": "grade-5/english/sources/booklets/Gr. 5 Writing Booklet 2026-2027 First Term.pdf",
+    "textPath": "docs/text/grade-5/english/booklets/Gr. 5 Writing Booklet 2026-2027 First Term.pdf.md",
+    "quality": "check",
+    "pageMap": null
   },
   {
-    "source": "grade-5/english/sources/booklets/Gr5_Assessment_Book_Term1.pdf"
+    "source": "grade-5/english/sources/booklets/Gr5_Assessment_Book_Term1.pdf",
+    "textPath": "docs/text/grade-5/english/booklets/Gr5_Assessment_Book_Term1.pdf.md",
+    "quality": "check",
+    "pageMap": null
   },
   {
-    "source": "grade-5/english/sources/booklets/fiction-booklet.pdf"
+    "source": "grade-5/english/sources/booklets/fiction-booklet.pdf",
+    "textPath": "docs/text/grade-5/english/booklets/fiction-booklet.pdf.md",
+    "quality": "check",
+    "pageMap": null
   },
   {
-    "source": "grade-5/english/sources/booklets/grammar-booklet.pdf"
+    "source": "grade-5/english/sources/booklets/grammar-booklet.pdf",
+    "textPath": "docs/text/grade-5/english/booklets/grammar-booklet.pdf.md",
+    "quality": "check",
+    "pageMap": null
   },
   {
-    "source": "grade-5/english/sources/booklets/nonfiction-booklet.pdf"
+    "source": "grade-5/english/sources/booklets/nonfiction-booklet.pdf",
+    "textPath": "docs/text/grade-5/english/booklets/nonfiction-booklet.pdf.md",
+    "quality": "check",
+    "pageMap": null
   },
   {
-    "source": "grade-5/english/sources/dictations/Home Dictation Routine.pdf"
+    "source": "grade-5/english/sources/dictations/Home Dictation Routine.pdf",
+    "textPath": "docs/text/grade-5/english/dictations/Home Dictation Routine.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
     "source": "grade-5/english/sources/dictations/dictation-1/Gr. 5 Home Dictation 1- Regular Speed.m4a"
@@ -108,10 +219,16 @@
     "source": "grade-5/english/sources/dictations/dictation-1/Gr. 5 Home Dictation 1- Slow Speed.m4a"
   },
   {
-    "source": "grade-5/english/sources/dictations/dictation-1/Gr. 5 Home Dictation 1.pdf"
+    "source": "grade-5/english/sources/dictations/dictation-1/Gr. 5 Home Dictation 1.pdf",
+    "textPath": "docs/text/grade-5/english/dictations/dictation-1/Gr. 5 Home Dictation 1.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-5/english/sources/dictations/dictation-2/Gr5_Home_Dictation2.pdf"
+    "source": "grade-5/english/sources/dictations/dictation-2/Gr5_Home_Dictation2.pdf",
+    "textPath": "docs/text/grade-5/english/dictations/dictation-2/Gr5_Home_Dictation2.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
     "source": "grade-5/english/sources/dictations/dictation-2/Gr5_Home_Dictation2_Recording1.m4a"
@@ -120,175 +237,358 @@
     "source": "grade-5/english/sources/dictations/dictation-2/Gr5_Home_Dictation2_Recording2.m4a"
   },
   {
-    "source": "grade-5/english/sources/model-answers/fiction-booklet-answers-to-p6.pdf"
+    "source": "grade-5/english/sources/model-answers/fiction-booklet-answers-to-p6.pdf",
+    "textPath": "docs/text/grade-5/english/model-answers/fiction-booklet-answers-to-p6.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-5/english/sources/model-answers/nonfiction-booklet-answers-to-p7.pdf"
+    "source": "grade-5/english/sources/model-answers/nonfiction-booklet-answers-to-p7.pdf",
+    "textPath": "docs/text/grade-5/english/model-answers/nonfiction-booklet-answers-to-p7.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-5/english/sources/ordinary-level/ministry/English_language_prim5_t1.pdf"
+    "source": "grade-5/english/sources/ordinary-level/ministry/English_language_prim5_t1.pdf",
+    "textPath": "docs/text/grade-5/english/ordinary-level/ministry/English_language_prim5_t1.pdf.md",
+    "quality": "check",
+    "pageMap": null
   },
   {
-    "source": "grade-5/english/sources/ordinary-level/ministry/English_prim5_t1_Assmt.pdf"
+    "source": "grade-5/english/sources/ordinary-level/ministry/English_prim5_t1_Assmt.pdf",
+    "textPath": "docs/text/grade-5/english/ordinary-level/ministry/English_prim5_t1_Assmt.pdf.md",
+    "quality": "check",
+    "pageMap": null
   },
   {
-    "source": "grade-5/english/sources/toddle/Gr. 5 Home Dictation 3_619223.pdf"
+    "source": "grade-5/english/sources/toddle/Gr. 5 Home Dictation 3_619223.pdf",
+    "textPath": "docs/text/grade-5/english/toddle/Gr. 5 Home Dictation 3_619223.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-5/english/sources/toddle/Gr. 5 Weekly Outline Term 1 Week 5_715320.pdf"
+    "source": "grade-5/english/sources/toddle/Gr. 5 Weekly Outline Term 1 Week 5_715320.pdf",
+    "textPath": "docs/text/grade-5/english/toddle/Gr. 5 Weekly Outline Term 1 Week 5_715320.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-5/english/sources/toddle/Gr. 5 Weekly Outline Term 1 Week 6_940468.pdf"
+    "source": "grade-5/english/sources/toddle/Gr. 5 Weekly Outline Term 1 Week 6_940468.pdf",
+    "textPath": "docs/text/grade-5/english/toddle/Gr. 5 Weekly Outline Term 1 Week 6_940468.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-5/english/sources/toddle/Gr. 5 Weekly Outline Term 1 Week 7_186385.pdf"
+    "source": "grade-5/english/sources/toddle/Gr. 5 Weekly Outline Term 1 Week 7_186385.pdf",
+    "textPath": "docs/text/grade-5/english/toddle/Gr. 5 Weekly Outline Term 1 Week 7_186385.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-5/english/sources/toddle/Model Answers Gr. 5 Assessment Book 26 27 up to Unit 3_316806.pdf"
+    "source": "grade-5/english/sources/toddle/Model Answers Gr. 5 Assessment Book 26 27 up to Unit 3_316806.pdf",
+    "textPath": "docs/text/grade-5/english/toddle/Model Answers Gr. 5 Assessment Book 26 27 up to Unit 3_316806.pdf.md",
+    "quality": "check",
+    "pageMap": null
   },
   {
-    "source": "grade-5/english/sources/toddle/Unit 3 Week 4 Gulf Spill Superheroes_742814.pdf"
+    "source": "grade-5/english/sources/toddle/Unit 3 Week 4 Gulf Spill Superheroes_742814.pdf",
+    "textPath": "docs/text/grade-5/english/toddle/Unit 3 Week 4 Gulf Spill Superheroes_742814.pdf.md",
+    "quality": "failed",
+    "pageMap": null
   },
   {
-    "source": "grade-5/english/sources/weekly/Gr5-Grammar-Revision-2026-11-11.pdf"
+    "source": "grade-5/english/sources/weekly/Gr5-Grammar-Revision-2026-11-11.pdf",
+    "textPath": "docs/text/grade-5/english/weekly/Gr5-Grammar-Revision-2026-11-11.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-5/english/sources/weekly/Gr5-Grammar-Revision-Answers-2026-11-11.pdf"
+    "source": "grade-5/english/sources/weekly/Gr5-Grammar-Revision-Answers-2026-11-11.pdf",
+    "textPath": "docs/text/grade-5/english/weekly/Gr5-Grammar-Revision-Answers-2026-11-11.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-5/english/sources/weekly/week-0/Gr. 5 Weekly Outline Term 1 Week 0.pdf"
+    "source": "grade-5/english/sources/weekly/week-0/Gr. 5 Weekly Outline Term 1 Week 0.pdf",
+    "textPath": "docs/text/grade-5/english/weekly/week-0/Gr. 5 Weekly Outline Term 1 Week 0.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-5/english/sources/weekly/week-0/Living_Better_Thanks_to_Inventions.pdf"
+    "source": "grade-5/english/sources/weekly/week-0/Living_Better_Thanks_to_Inventions.pdf",
+    "textPath": "docs/text/grade-5/english/weekly/week-0/Living_Better_Thanks_to_Inventions.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-5/english/sources/weekly/week-1/Gr. 5 Weekly Outline Term 1 Week 1.pdf"
+    "source": "grade-5/english/sources/weekly/week-1/Gr. 5 Weekly Outline Term 1 Week 1.pdf",
+    "textPath": "docs/text/grade-5/english/weekly/week-1/Gr. 5 Weekly Outline Term 1 Week 1.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-5/english/sources/weekly/week-2/A Fresh Idea.pdf"
+    "source": "grade-5/english/sources/weekly/week-2/A Fresh Idea.pdf",
+    "textPath": "docs/text/grade-5/english/weekly/week-2/A Fresh Idea.pdf.md",
+    "quality": "failed",
+    "pageMap": null
   },
   {
-    "source": "grade-5/english/sources/weekly/week-2/Gr. 5 Weekly Outline Term 1 Week 2.pdf"
+    "source": "grade-5/english/sources/weekly/week-2/Gr. 5 Weekly Outline Term 1 Week 2.pdf",
+    "textPath": "docs/text/grade-5/english/weekly/week-2/Gr. 5 Weekly Outline Term 1 Week 2.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-5/english/sources/weekly/week-3/Weekly_Outline_Grade5_Term1_Week3.pdf"
+    "source": "grade-5/english/sources/weekly/week-3/Weekly_Outline_Grade5_Term1_Week3.pdf",
+    "textPath": "docs/text/grade-5/english/weekly/week-3/Weekly_Outline_Grade5_Term1_Week3.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-5/english/sources/weekly/week-4/Weekly_Outline_Grade5_Term1_Week4.pdf"
+    "source": "grade-5/english/sources/weekly/week-4/Weekly_Outline_Grade5_Term1_Week4.pdf",
+    "textPath": "docs/text/grade-5/english/weekly/week-4/Weekly_Outline_Grade5_Term1_Week4.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-5/english/sources/wonders/graphic-organizers/Nonfiction Organizer.png"
+    "source": "grade-5/english/sources/wonders/graphic-organizers/Nonfiction Organizer.png",
+    "textPath": "docs/text/grade-5/english/wonders/graphic-organizers/Nonfiction Organizer.png.md",
+    "quality": "failed",
+    "pageMap": null
   },
   {
-    "source": "grade-5/english/sources/wonders/graphic-organizers/Story Elements Organizer.png"
+    "source": "grade-5/english/sources/wonders/graphic-organizers/Story Elements Organizer.png",
+    "textPath": "docs/text/grade-5/english/wonders/graphic-organizers/Story Elements Organizer.png.md",
+    "quality": "failed",
+    "pageMap": null
   },
   {
     "source": "grade-5/english/sources/wonders/unit-1-week-1/Unit 1 Week 1 Finding a Way.mp3"
   },
   {
-    "source": "grade-5/english/sources/wonders/unit-1-week-1/essential-question.pdf"
+    "source": "grade-5/english/sources/wonders/unit-1-week-1/essential-question.pdf",
+    "textPath": "docs/text/grade-5/english/wonders/unit-1-week-1/essential-question.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-5/english/sources/worksheets/Primary 5 - English - Past Simple Revision Worksheet.pdf"
+    "source": "grade-5/english/sources/worksheets/Primary 5 - English - Past Simple Revision Worksheet.pdf",
+    "textPath": "docs/text/grade-5/english/worksheets/Primary 5 - English - Past Simple Revision Worksheet.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-5/german/sources/booklet-term1.pdf"
+    "source": "grade-5/german/sources/booklet-term1.pdf",
+    "textPath": "docs/text/grade-5/german/booklet-term1.pdf.md",
+    "quality": "failed",
+    "pageMap": null
   },
   {
-    "source": "grade-5/german/sources/revision/2026-10/booklet-answers-exercises-01-22.pdf"
+    "source": "grade-5/german/sources/revision/2026-10/booklet-answers-exercises-01-22.pdf",
+    "textPath": "docs/text/grade-5/german/revision/2026-10/booklet-answers-exercises-01-22.pdf.md",
+    "quality": "check",
+    "pageMap": null
   },
   {
-    "source": "grade-5/german/sources/revision/2026-10/october-model-answers.pdf"
+    "source": "grade-5/german/sources/revision/2026-10/october-model-answers.pdf",
+    "textPath": "docs/text/grade-5/german/revision/2026-10/october-model-answers.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-5/german/sources/revision/2026-10/october-worksheet.pdf"
+    "source": "grade-5/german/sources/revision/2026-10/october-worksheet.pdf",
+    "textPath": "docs/text/grade-5/german/revision/2026-10/october-worksheet.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-5/mathematics/sources/booklets/Primary 5 - Math - Unit 1 Decimals Solved Booklet.pdf"
+    "source": "grade-5/mathematics/sources/booklets/Primary 5 - Math - Unit 1 Decimals Solved Booklet.pdf",
+    "textPath": "docs/text/grade-5/mathematics/booklets/Primary 5 - Math - Unit 1 Decimals Solved Booklet.pdf.md",
+    "quality": "failed",
+    "pageMap": null
   },
   {
-    "source": "grade-5/mathematics/sources/ministry/Math_EN_prim5_t1.pdf"
+    "source": "grade-5/mathematics/sources/ministry/Math_EN_prim5_t1.pdf",
+    "textPath": "docs/text/grade-5/mathematics/ministry/Math_EN_prim5_t1.pdf.md",
+    "quality": "failed",
+    "pageMap": null
   },
   {
-    "source": "grade-5/mathematics/sources/ministry/Math_en_prim5_t1_Assmt.pdf"
+    "source": "grade-5/mathematics/sources/ministry/Math_en_prim5_t1_Assmt.pdf",
+    "textPath": "docs/text/grade-5/mathematics/ministry/Math_en_prim5_t1_Assmt.pdf.md",
+    "quality": "check",
+    "pageMap": null
   },
   {
-    "source": "grade-5/mathematics/sources/model-answers/Primary 5 - Math - Term 1 Assessments Model Answers (Zakroly).pdf"
+    "source": "grade-5/mathematics/sources/model-answers/Primary 5 - Math - Term 1 Assessments Model Answers (Zakroly).pdf",
+    "textPath": "docs/text/grade-5/mathematics/model-answers/Primary 5 - Math - Term 1 Assessments Model Answers (Zakroly).pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-5/mathematics/sources/revision/2026-10/Primary 5 - Math - El-Moasser October Monthly Tests.pdf"
+    "source": "grade-5/mathematics/sources/revision/2026-10/Primary 5 - Math - El-Moasser October Monthly Tests.pdf",
+    "textPath": "docs/text/grade-5/mathematics/revision/2026-10/Primary 5 - Math - El-Moasser October Monthly Tests.pdf.md",
+    "quality": "failed",
+    "pageMap": null
   },
   {
-    "source": "grade-5/mathematics/sources/revision/2026-10/Primary 5 - Math - October Revision Sheet.pdf"
+    "source": "grade-5/mathematics/sources/revision/2026-10/Primary 5 - Math - October Revision Sheet.pdf",
+    "textPath": "docs/text/grade-5/mathematics/revision/2026-10/Primary 5 - Math - October Revision Sheet.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-5/mathematics/sources/revision/2026-11/Primary 5 - Math - November Revision Model Answers.pdf"
+    "source": "grade-5/mathematics/sources/revision/2026-11/Primary 5 - Math - November Revision Model Answers.pdf",
+    "textPath": "docs/text/grade-5/mathematics/revision/2026-11/Primary 5 - Math - November Revision Model Answers.pdf.md",
+    "quality": "failed",
+    "pageMap": null
   },
   {
-    "source": "grade-5/mathematics/sources/revision/2026-11/Primary 5 - Math - November Revision Sheet.pdf"
+    "source": "grade-5/mathematics/sources/revision/2026-11/Primary 5 - Math - November Revision Sheet.pdf",
+    "textPath": "docs/text/grade-5/mathematics/revision/2026-11/Primary 5 - Math - November Revision Sheet.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-5/mathematics/sources/worksheets/Primary 5 - Math - Place Value and Decimals Worksheet.pdf"
+    "source": "grade-5/mathematics/sources/worksheets/Primary 5 - Math - Place Value and Decimals Worksheet.pdf",
+    "textPath": "docs/text/grade-5/mathematics/worksheets/Primary 5 - Math - Place Value and Decimals Worksheet.pdf.md",
+    "quality": "check",
+    "pageMap": null
   },
   {
-    "source": "grade-5/mathematics/sources/worksheets/Primary 5 - Math - Revision Lessons 1-2 Decimals.pdf"
+    "source": "grade-5/mathematics/sources/worksheets/Primary 5 - Math - Revision Lessons 1-2 Decimals.pdf",
+    "textPath": "docs/text/grade-5/mathematics/worksheets/Primary 5 - Math - Revision Lessons 1-2 Decimals.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-5/religion/sources/ministry/Islamic_prim5_tr1.pdf"
+    "source": "grade-5/religion/sources/ministry/Islamic_prim5_tr1.pdf",
+    "textPath": "docs/text/grade-5/religion/ministry/Islamic_prim5_tr1.pdf.md",
+    "quality": "check",
+    "pageMap": {
+      "type": "piecewise_ranges",
+      "ranges": [
+        {
+          "pdfPages": [
+            39,
+            67
+          ],
+          "printedPages": [
+            39,
+            67
+          ],
+          "verifiedBy": "image"
+        }
+      ]
+    }
   },
   {
-    "source": "grade-5/religion/sources/revision/2026-10/Primary 5 - Religion - Al-Adwaa October Tests.pdf"
+    "source": "grade-5/religion/sources/revision/2026-10/Primary 5 - Religion - Al-Adwaa October Tests.pdf",
+    "textPath": "docs/text/grade-5/religion/revision/2026-10/Primary 5 - Religion - Al-Adwaa October Tests.pdf.md",
+    "quality": "failed",
+    "pageMap": null
   },
   {
-    "source": "grade-5/religion/sources/revision/2026-10/Religion_Unit1_Revision_Grade5.pdf"
+    "source": "grade-5/religion/sources/revision/2026-10/Religion_Unit1_Revision_Grade5.pdf",
+    "textPath": "docs/text/grade-5/religion/revision/2026-10/Religion_Unit1_Revision_Grade5.pdf.md",
+    "quality": "check",
+    "pageMap": null
   },
   {
-    "source": "grade-5/religion/sources/revision/2026-11/religion-november-revision-grade5.pdf"
+    "source": "grade-5/religion/sources/revision/2026-11/religion-november-revision-grade5.pdf",
+    "textPath": "docs/text/grade-5/religion/revision/2026-11/religion-november-revision-grade5.pdf.md",
+    "quality": "check",
+    "pageMap": null
   },
   {
-    "source": "grade-5/schedules/sources/Assessment_Exam_Schedule_Term1_2026-2027_Pr5.pdf"
+    "source": "grade-5/schedules/sources/Assessment_Exam_Schedule_Term1_2026-2027_Pr5.pdf",
+    "textPath": "docs/text/grade-5/schedules/Assessment_Exam_Schedule_Term1_2026-2027_Pr5.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-5/schedules/sources/Primary5_Monthly_Tests_October_2026.pdf"
+    "source": "grade-5/schedules/sources/Primary5_Monthly_Tests_October_2026.pdf",
+    "textPath": "docs/text/grade-5/schedules/Primary5_Monthly_Tests_October_2026.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-5/schedules/sources/Weekly_Assessment_Schedule_Primary5_13Oct2026.pdf"
+    "source": "grade-5/schedules/sources/Weekly_Assessment_Schedule_Primary5_13Oct2026.pdf",
+    "textPath": "docs/text/grade-5/schedules/Weekly_Assessment_Schedule_Primary5_13Oct2026.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-5/schedules/sources/toddle/Items to be revised Primary 5 AL November Test 2026-2027- English (1)_345089.pdf"
+    "source": "grade-5/schedules/sources/toddle/Items to be revised Primary 5 AL November Test 2026-2027- English (1)_345089.pdf",
+    "textPath": "docs/text/grade-5/schedules/toddle/Items to be revised Primary 5 AL November Test 2026-2027- English (1)_345089.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-5/schedules/sources/toddle/Items to be revised for November 2026 Primary 5_789578.pdf"
+    "source": "grade-5/schedules/sources/toddle/Items to be revised for November 2026 Primary 5_789578.pdf",
+    "textPath": "docs/text/grade-5/schedules/toddle/Items to be revised for November 2026 Primary 5_789578.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-5/schedules/sources/toddle/Primary 5 Monthly Tests November 2026_749715.pdf"
+    "source": "grade-5/schedules/sources/toddle/Primary 5 Monthly Tests November 2026_749715.pdf",
+    "textPath": "docs/text/grade-5/schedules/toddle/Primary 5 Monthly Tests November 2026_749715.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf"
+    "source": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+    "textPath": "docs/text/grade-5/science/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf.md",
+    "quality": "check",
+    "pageMap": null
   },
   {
-    "source": "grade-5/science/sources/assessments/chapter-02/source-1.jpg"
+    "source": "grade-5/science/sources/assessments/chapter-02/source-1.jpg",
+    "textPath": "docs/text/grade-5/science/assessments/chapter-02/source-1.jpg.md",
+    "quality": "failed",
+    "pageMap": null
   },
   {
-    "source": "grade-5/science/sources/assessments/chapter-02/source-2.jpg"
+    "source": "grade-5/science/sources/assessments/chapter-02/source-2.jpg",
+    "textPath": "docs/text/grade-5/science/assessments/chapter-02/source-2.jpg.md",
+    "quality": "failed",
+    "pageMap": null
   },
   {
-    "source": "grade-5/science/sources/assessments/chapter-02/source-3.jpg"
+    "source": "grade-5/science/sources/assessments/chapter-02/source-3.jpg",
+    "textPath": "docs/text/grade-5/science/assessments/chapter-02/source-3.jpg.md",
+    "quality": "failed",
+    "pageMap": null
   },
   {
-    "source": "grade-5/science/sources/assessments/chapter-02/source-4.jpg"
+    "source": "grade-5/science/sources/assessments/chapter-02/source-4.jpg",
+    "textPath": "docs/text/grade-5/science/assessments/chapter-02/source-4.jpg.md",
+    "quality": "failed",
+    "pageMap": null
   },
   {
-    "source": "grade-5/science/sources/assessments/chapter-02/source-5.jpg"
+    "source": "grade-5/science/sources/assessments/chapter-02/source-5.jpg",
+    "textPath": "docs/text/grade-5/science/assessments/chapter-02/source-5.jpg.md",
+    "quality": "failed",
+    "pageMap": null
   },
   {
-    "source": "grade-5/science/sources/ministry/Performance_and_Assessments_Grade5_Term1_2026-2027_English.pdf"
+    "source": "grade-5/science/sources/ministry/Performance_and_Assessments_Grade5_Term1_2026-2027_English.pdf",
+    "textPath": "docs/text/grade-5/science/ministry/Performance_and_Assessments_Grade5_Term1_2026-2027_English.pdf.md",
+    "quality": "check",
+    "pageMap": null
   },
   {
-    "source": "grade-5/science/sources/ministry/Science_Grade5_Term1_2026-2027_English_Textbook.pdf"
+    "source": "grade-5/science/sources/ministry/Science_Grade5_Term1_2026-2027_English_Textbook.pdf",
+    "textPath": "docs/text/grade-5/science/ministry/Science_Grade5_Term1_2026-2027_English_Textbook.pdf.md",
+    "quality": "check",
+    "pageMap": null
   },
   {
-    "source": "grade-5/science/sources/ministry/Science_en_prim5_t1_Assmt.pdf"
+    "source": "grade-5/science/sources/ministry/Science_en_prim5_t1_Assmt.pdf",
+    "textPath": "docs/text/grade-5/science/ministry/Science_en_prim5_t1_Assmt.pdf.md",
+    "quality": "failed",
+    "pageMap": null
   },
   {
     "source": "grade-5/science/sources/ministry/homework-scope.md"
@@ -297,151 +597,325 @@
     "source": "grade-5/science/sources/ministry/textbook.md"
   },
   {
-    "source": "grade-5/science/sources/model-answers/Primary 5 - Science - Chapter 1 Homework Model Answers.pdf"
+    "source": "grade-5/science/sources/model-answers/Primary 5 - Science - Chapter 1 Homework Model Answers.pdf",
+    "textPath": "docs/text/grade-5/science/model-answers/Primary 5 - Science - Chapter 1 Homework Model Answers.pdf.md",
+    "quality": "failed",
+    "pageMap": null
   },
   {
-    "source": "grade-5/science/sources/model-answers/Primary 5 - Science - Chapter 2 Homework Model Answers.pdf"
+    "source": "grade-5/science/sources/model-answers/Primary 5 - Science - Chapter 2 Homework Model Answers.pdf",
+    "textPath": "docs/text/grade-5/science/model-answers/Primary 5 - Science - Chapter 2 Homework Model Answers.pdf.md",
+    "quality": "failed",
+    "pageMap": null
   },
   {
-    "source": "grade-5/science/sources/model-answers/Primary 5 - Science - Chapter 3 Homework Model Answers.pdf"
+    "source": "grade-5/science/sources/model-answers/Primary 5 - Science - Chapter 3 Homework Model Answers.pdf",
+    "textPath": "docs/text/grade-5/science/model-answers/Primary 5 - Science - Chapter 3 Homework Model Answers.pdf.md",
+    "quality": "failed",
+    "pageMap": null
   },
   {
-    "source": "grade-5/social-studies/sources/assessment-answers.pdf"
+    "source": "grade-5/social-studies/sources/assessment-answers.pdf",
+    "textPath": "docs/text/grade-5/social-studies/assessment-answers.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-5/social-studies/sources/assessments/climate/school-page-1.jpg"
+    "source": "grade-5/social-studies/sources/assessments/climate/school-page-1.jpg",
+    "textPath": "docs/text/grade-5/social-studies/assessments/climate/school-page-1.jpg.md",
+    "quality": "failed",
+    "pageMap": null
   },
   {
-    "source": "grade-5/social-studies/sources/assessments/climate/school-page-2.jpg"
+    "source": "grade-5/social-studies/sources/assessments/climate/school-page-2.jpg",
+    "textPath": "docs/text/grade-5/social-studies/assessments/climate/school-page-2.jpg.md",
+    "quality": "failed",
+    "pageMap": null
   },
   {
-    "source": "grade-5/social-studies/sources/assessments/climate/school-page-3.jpg"
+    "source": "grade-5/social-studies/sources/assessments/climate/school-page-3.jpg",
+    "textPath": "docs/text/grade-5/social-studies/assessments/climate/school-page-3.jpg.md",
+    "quality": "failed",
+    "pageMap": null
   },
   {
-    "source": "grade-5/social-studies/sources/assessments/climate/school-page-4.jpg"
+    "source": "grade-5/social-studies/sources/assessments/climate/school-page-4.jpg",
+    "textPath": "docs/text/grade-5/social-studies/assessments/climate/school-page-4.jpg.md",
+    "quality": "failed",
+    "pageMap": null
   },
   {
-    "source": "grade-5/social-studies/sources/ministry/Social_studies_prim5_t1.pdf"
+    "source": "grade-5/social-studies/sources/ministry/Social_studies_prim5_t1.pdf",
+    "textPath": "docs/text/grade-5/social-studies/ministry/Social_studies_prim5_t1.pdf.md",
+    "quality": "check",
+    "pageMap": null
   },
   {
-    "source": "grade-5/social-studies/sources/ministry/Social_studies_prim5_t1_Assmt.pdf"
+    "source": "grade-5/social-studies/sources/ministry/Social_studies_prim5_t1_Assmt.pdf",
+    "textPath": "docs/text/grade-5/social-studies/ministry/Social_studies_prim5_t1_Assmt.pdf.md",
+    "quality": "check",
+    "pageMap": null
   },
   {
-    "source": "grade-5/social-studies/sources/toddle/إجابات اسئلة الدرس الثاني من كتاب الوزارة ( تضاريس_202610151004_38904_303328.pdf"
+    "source": "grade-5/social-studies/sources/toddle/إجابات اسئلة الدرس الثاني من كتاب الوزارة ( تضاريس_202610151004_38904_303328.pdf",
+    "textPath": "docs/text/grade-5/social-studies/toddle/إجابات اسئلة الدرس الثاني من كتاب الوزارة ( تضاريس_202610151004_38904_303328.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-5/social-studies/sources/toddle/اجابة اسئلة الدرس الأول ( الموقع الفلكي لمصر )_202610142221_11640_630569.pdf"
+    "source": "grade-5/social-studies/sources/toddle/اجابة اسئلة الدرس الأول ( الموقع الفلكي لمصر )_202610142221_11640_630569.pdf",
+    "textPath": "docs/text/grade-5/social-studies/toddle/اجابة اسئلة الدرس الأول ( الموقع الفلكي لمصر )_202610142221_11640_630569.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-5/social-studies/sources/toddle/اجابة درس مناخ مصر_202610182038_18728_433957.pdf"
+    "source": "grade-5/social-studies/sources/toddle/اجابة درس مناخ مصر_202610182038_18728_433957.pdf",
+    "textPath": "docs/text/grade-5/social-studies/toddle/اجابة درس مناخ مصر_202610182038_18728_433957.pdf.md",
+    "quality": "failed",
+    "pageMap": null
   },
   {
-    "source": "grade-5/social-studies/sources/weekly/Primary 5 - Social Studies - Weekly Assessment 1 (Egypt Astronomical Location).pdf"
+    "source": "grade-5/social-studies/sources/weekly/Primary 5 - Social Studies - Weekly Assessment 1 (Egypt Astronomical Location).pdf",
+    "textPath": "docs/text/grade-5/social-studies/weekly/Primary 5 - Social Studies - Weekly Assessment 1 (Egypt Astronomical Location).pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/arabic/sources/Arabic_Primary6_T1_Ministry_Assessments.pdf"
+    "source": "grade-6/arabic/sources/Arabic_Primary6_T1_Ministry_Assessments.pdf",
+    "textPath": "docs/text/grade-6/arabic/Arabic_Primary6_T1_Ministry_Assessments.pdf.md",
+    "quality": "failed",
+    "pageMap": null
   },
   {
-    "source": "grade-6/arabic/sources/Arabic_Primary6_T1_Ministry_Textbook.pdf"
+    "source": "grade-6/arabic/sources/Arabic_Primary6_T1_Ministry_Textbook.pdf",
+    "textPath": "docs/text/grade-6/arabic/Arabic_Primary6_T1_Ministry_Textbook.pdf.md",
+    "quality": "check",
+    "pageMap": {
+      "type": "piecewise_ranges",
+      "ranges": [
+        {
+          "pdfPages": [
+            54,
+            102
+          ],
+          "printedPages": [
+            53,
+            101
+          ],
+          "verifiedBy": "image"
+        }
+      ]
+    }
   },
   {
-    "source": "grade-6/arabic/sources/activities/Primary 6 - Arabic - World Arabic Language Day Game Slides.pdf"
+    "source": "grade-6/arabic/sources/activities/Primary 6 - Arabic - World Arabic Language Day Game Slides.pdf",
+    "textPath": "docs/text/grade-6/arabic/activities/Primary 6 - Arabic - World Arabic Language Day Game Slides.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/arabic/sources/activities/Primary 6 - Arabic - World Arabic Language Day Printable Kit.pdf"
+    "source": "grade-6/arabic/sources/activities/Primary 6 - Arabic - World Arabic Language Day Printable Kit.pdf",
+    "textPath": "docs/text/grade-6/arabic/activities/Primary 6 - Arabic - World Arabic Language Day Printable Kit.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/arabic/sources/booklet-term1-revised.pdf"
+    "source": "grade-6/arabic/sources/booklet-term1-revised.pdf",
+    "textPath": "docs/text/grade-6/arabic/booklet-term1-revised.pdf.md",
+    "quality": "check",
+    "pageMap": {
+      "type": "piecewise_ranges",
+      "ranges": [
+        {
+          "pdfPages": [
+            62,
+            64
+          ],
+          "printedPages": [
+            65,
+            67
+          ],
+          "verifiedBy": "image"
+        }
+      ]
+    }
   },
   {
-    "source": "grade-6/arabic/sources/ministry/Arabic_prim6_t1_Assmt.pdf"
+    "source": "grade-6/arabic/sources/ministry/Arabic_prim6_t1_Assmt.pdf",
+    "textPath": "docs/text/grade-6/arabic/ministry/Arabic_prim6_t1_Assmt.pdf.md",
+    "quality": "failed",
+    "pageMap": null
   },
   {
-    "source": "grade-6/arabic/sources/model-answers/Primary 6 - Arabic - Selah El-Telmeez Term 1 Assessments with Answers.pdf"
+    "source": "grade-6/arabic/sources/model-answers/Primary 6 - Arabic - Selah El-Telmeez Term 1 Assessments with Answers.pdf",
+    "textPath": "docs/text/grade-6/arabic/model-answers/Primary 6 - Arabic - Selah El-Telmeez Term 1 Assessments with Answers.pdf.md",
+    "quality": "check",
+    "pageMap": null
   },
   {
-    "source": "grade-6/arabic/sources/revision/2026-10/Arabic_Unit1_Revision_Grade6.pdf"
+    "source": "grade-6/arabic/sources/revision/2026-10/Arabic_Unit1_Revision_Grade6.pdf",
+    "textPath": "docs/text/grade-6/arabic/revision/2026-10/Arabic_Unit1_Revision_Grade6.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/arabic/sources/revision/2026-10/indefinite-and-definite-nouns.pptx"
+    "source": "grade-6/arabic/sources/revision/2026-10/indefinite-and-definite-nouns.pptx",
+    "textPath": "docs/text/grade-6/arabic/revision/2026-10/indefinite-and-definite-nouns.pptx.md",
+    "quality": "failed",
+    "pageMap": null
   },
   {
-    "source": "grade-6/arabic/sources/toddle/إجابة تدريبات كان وأخواتها_944486.pdf"
+    "source": "grade-6/arabic/sources/toddle/إجابة تدريبات كان وأخواتها_944486.pdf",
+    "textPath": "docs/text/grade-6/arabic/toddle/إجابة تدريبات كان وأخواتها_944486.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/arabic/sources/toddle/اختبارات_شهر_نوفمبر_لغة_عربية_الصف_السادس_الابتدائي_كتاب_الامتحان_715379.pdf"
+    "source": "grade-6/arabic/sources/toddle/اختبارات_شهر_نوفمبر_لغة_عربية_الصف_السادس_الابتدائي_كتاب_الامتحان_715379.pdf",
+    "textPath": "docs/text/grade-6/arabic/toddle/اختبارات_شهر_نوفمبر_لغة_عربية_الصف_السادس_الابتدائي_كتاب_الامتحان_715379.pdf.md",
+    "quality": "check",
+    "pageMap": null
   },
   {
-    "source": "grade-6/arabic/sources/toddle/التربية الدينية - الصف السادس_686900.pdf"
+    "source": "grade-6/arabic/sources/toddle/التربية الدينية - الصف السادس_686900.pdf",
+    "textPath": "docs/text/grade-6/arabic/toddle/التربية الدينية - الصف السادس_686900.pdf.md",
+    "quality": "check",
+    "pageMap": null
   },
   {
-    "source": "grade-6/arabic/sources/toddle/تدريبات على كان وأخواتها_619597.pdf"
+    "source": "grade-6/arabic/sources/toddle/تدريبات على كان وأخواتها_619597.pdf",
+    "textPath": "docs/text/grade-6/arabic/toddle/تدريبات على كان وأخواتها_619597.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/arabic/sources/toddle/تدريبات كان وأخواتها_944485.pdf"
+    "source": "grade-6/arabic/sources/toddle/تدريبات كان وأخواتها_944485.pdf",
+    "textPath": "docs/text/grade-6/arabic/toddle/تدريبات كان وأخواتها_944485.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/arabic/sources/toddle/مراجعة الصف السادس شهر نوفمبر_715378.pdf"
+    "source": "grade-6/arabic/sources/toddle/مراجعة الصف السادس شهر نوفمبر_715378.pdf",
+    "textPath": "docs/text/grade-6/arabic/toddle/مراجعة الصف السادس شهر نوفمبر_715378.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/arabic/sources/weekly/week-of-2026-10-18/nouns-1.docx"
+    "source": "grade-6/arabic/sources/weekly/week-of-2026-10-18/nouns-1.docx",
+    "textPath": "docs/text/grade-6/arabic/weekly/week-of-2026-10-18/nouns-1.docx.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/arabic/sources/weekly/week-of-2026-10-25/verses-vs-beautiful-expressions.pdf"
+    "source": "grade-6/arabic/sources/weekly/week-of-2026-10-25/verses-vs-beautiful-expressions.pdf",
+    "textPath": "docs/text/grade-6/arabic/weekly/week-of-2026-10-25/verses-vs-beautiful-expressions.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/arabic/sources/weekly/week-of-2026-11-01/predicate-types.docx"
+    "source": "grade-6/arabic/sources/weekly/week-of-2026-11-01/predicate-types.docx",
+    "textPath": "docs/text/grade-6/arabic/weekly/week-of-2026-11-01/predicate-types.docx.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/arabic/sources/weekly/week-of-2026-11-08/builders-of-glory-exercises.docx"
+    "source": "grade-6/arabic/sources/weekly/week-of-2026-11-08/builders-of-glory-exercises.docx",
+    "textPath": "docs/text/grade-6/arabic/weekly/week-of-2026-11-08/builders-of-glory-exercises.docx.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/arabic/sources/worksheets/Primary 6 - Arabic - Types of Predicate (Anwaa Al-Khabar) Worksheet.pdf"
+    "source": "grade-6/arabic/sources/worksheets/Primary 6 - Arabic - Types of Predicate (Anwaa Al-Khabar) Worksheet.pdf",
+    "textPath": "docs/text/grade-6/arabic/worksheets/Primary 6 - Arabic - Types of Predicate (Anwaa Al-Khabar) Worksheet.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/computer/sources/booklets/ICT primary 6 booklet 1st term 2025-2026 1.docx"
+    "source": "grade-6/computer/sources/booklets/ICT primary 6 booklet 1st term 2025-2026 1.docx",
+    "textPath": "docs/text/grade-6/computer/booklets/ICT primary 6 booklet 1st term 2025-2026 1.docx.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/computer/sources/evaluations/week-01.docx"
+    "source": "grade-6/computer/sources/evaluations/week-01.docx",
+    "textPath": "docs/text/grade-6/computer/evaluations/week-01.docx.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/computer/sources/evaluations/week-02.docx"
+    "source": "grade-6/computer/sources/evaluations/week-02.docx",
+    "textPath": "docs/text/grade-6/computer/evaluations/week-02.docx.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/computer/sources/evaluations/week-03.docx"
+    "source": "grade-6/computer/sources/evaluations/week-03.docx",
+    "textPath": "docs/text/grade-6/computer/evaluations/week-03.docx.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/computer/sources/handouts/Prim 6 lesson 1.docx"
+    "source": "grade-6/computer/sources/handouts/Prim 6 lesson 1.docx",
+    "textPath": "docs/text/grade-6/computer/handouts/Prim 6 lesson 1.docx.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/computer/sources/handouts/prim 6 lesson 2.docx"
+    "source": "grade-6/computer/sources/handouts/prim 6 lesson 2.docx",
+    "textPath": "docs/text/grade-6/computer/handouts/prim 6 lesson 2.docx.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/computer/sources/revision/2026-10/revision prim 6 october.docx"
+    "source": "grade-6/computer/sources/revision/2026-10/revision prim 6 october.docx",
+    "textPath": "docs/text/grade-6/computer/revision/2026-10/revision prim 6 october.docx.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/computer/sources/toddle/revision november prim 6_387649.pdf"
+    "source": "grade-6/computer/sources/toddle/revision november prim 6_387649.pdf",
+    "textPath": "docs/text/grade-6/computer/toddle/revision november prim 6_387649.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
     "source": "grade-6/english/sources/assessment-pages.json"
   },
   {
-    "source": "grade-6/english/sources/booklets/Gr. 6 Assessment Book Term 1.pdf"
+    "source": "grade-6/english/sources/booklets/Gr. 6 Assessment Book Term 1.pdf",
+    "textPath": "docs/text/grade-6/english/booklets/Gr. 6 Assessment Book Term 1.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/english/sources/booklets/Gr. 6 Grammar and Sentence Structure 2026-2027.pdf"
+    "source": "grade-6/english/sources/booklets/Gr. 6 Grammar and Sentence Structure 2026-2027.pdf",
+    "textPath": "docs/text/grade-6/english/booklets/Gr. 6 Grammar and Sentence Structure 2026-2027.pdf.md",
+    "quality": "check",
+    "pageMap": null
   },
   {
-    "source": "grade-6/english/sources/booklets/Gr. 6 Wonders Leveled Readers 2026-2027.pdf"
+    "source": "grade-6/english/sources/booklets/Gr. 6 Wonders Leveled Readers 2026-2027.pdf",
+    "textPath": "docs/text/grade-6/english/booklets/Gr. 6 Wonders Leveled Readers 2026-2027.pdf.md",
+    "quality": "check",
+    "pageMap": null
   },
   {
-    "source": "grade-6/english/sources/booklets/Gr. 6 Writing Booklet First Term 2026-2027.pdf"
+    "source": "grade-6/english/sources/booklets/Gr. 6 Writing Booklet First Term 2026-2027.pdf",
+    "textPath": "docs/text/grade-6/english/booklets/Gr. 6 Writing Booklet First Term 2026-2027.pdf.md",
+    "quality": "check",
+    "pageMap": null
   },
   {
-    "source": "grade-6/english/sources/booklets/fiction-booklet.pdf"
+    "source": "grade-6/english/sources/booklets/fiction-booklet.pdf",
+    "textPath": "docs/text/grade-6/english/booklets/fiction-booklet.pdf.md",
+    "quality": "check",
+    "pageMap": null
   },
   {
-    "source": "grade-6/english/sources/booklets/nonfiction-booklet.pdf"
+    "source": "grade-6/english/sources/booklets/nonfiction-booklet.pdf",
+    "textPath": "docs/text/grade-6/english/booklets/nonfiction-booklet.pdf.md",
+    "quality": "check",
+    "pageMap": null
   },
   {
     "source": "grade-6/english/sources/dictations/dictation-1/Gr. 6 Home Dictation 1- Regular Speed.m4a"
@@ -450,7 +924,10 @@
     "source": "grade-6/english/sources/dictations/dictation-1/Gr. 6 Home Dictation 1- Slow Speed.m4a"
   },
   {
-    "source": "grade-6/english/sources/dictations/dictation-1/Gr. 6 Home Dictation 1.pdf"
+    "source": "grade-6/english/sources/dictations/dictation-1/Gr. 6 Home Dictation 1.pdf",
+    "textPath": "docs/text/grade-6/english/dictations/dictation-1/Gr. 6 Home Dictation 1.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
     "source": "grade-6/english/sources/dictations/dictation-2/Gr. 6 Home Dictation 2- Normal Speed.m4a"
@@ -459,7 +936,10 @@
     "source": "grade-6/english/sources/dictations/dictation-2/Gr. 6 Home Dictation 2- Slow Speed.m4a"
   },
   {
-    "source": "grade-6/english/sources/dictations/dictation-2/Gr. 6 Home Dictation 2.pdf"
+    "source": "grade-6/english/sources/dictations/dictation-2/Gr. 6 Home Dictation 2.pdf",
+    "textPath": "docs/text/grade-6/english/dictations/dictation-2/Gr. 6 Home Dictation 2.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
     "source": "grade-6/english/sources/dictations/dictation-3/Gr. 6 Home Dictation 3- Normal Speed.m4a"
@@ -468,303 +948,615 @@
     "source": "grade-6/english/sources/dictations/dictation-3/Gr. 6 Home Dictation 3- Slow Speed.m4a"
   },
   {
-    "source": "grade-6/english/sources/dictations/dictation-3/Gr. 6 Home Dictation 3.pdf"
+    "source": "grade-6/english/sources/dictations/dictation-3/Gr. 6 Home Dictation 3.pdf",
+    "textPath": "docs/text/grade-6/english/dictations/dictation-3/Gr. 6 Home Dictation 3.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/english/sources/grammar/Gr. 6 Grammar Revision- Compound Sentences.pdf"
+    "source": "grade-6/english/sources/grammar/Gr. 6 Grammar Revision- Compound Sentences.pdf",
+    "textPath": "docs/text/grade-6/english/grammar/Gr. 6 Grammar Revision- Compound Sentences.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/english/sources/grammar/compound-sentences-answers.pdf"
+    "source": "grade-6/english/sources/grammar/compound-sentences-answers.pdf",
+    "textPath": "docs/text/grade-6/english/grammar/compound-sentences-answers.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/english/sources/grammar/parts-of-speech-compound-answers.pdf"
+    "source": "grade-6/english/sources/grammar/parts-of-speech-compound-answers.pdf",
+    "textPath": "docs/text/grade-6/english/grammar/parts-of-speech-compound-answers.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/english/sources/grammar/parts-of-speech-compound.pdf"
+    "source": "grade-6/english/sources/grammar/parts-of-speech-compound.pdf",
+    "textPath": "docs/text/grade-6/english/grammar/parts-of-speech-compound.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/english/sources/lesson-distribution/Lesson Distribution - - Grade6.pdf"
+    "source": "grade-6/english/sources/lesson-distribution/Lesson Distribution - - Grade6.pdf",
+    "textPath": "docs/text/grade-6/english/lesson-distribution/Lesson Distribution - - Grade6.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/english/sources/model-answers/fiction-booklet-annotated-to-p12.pdf"
+    "source": "grade-6/english/sources/model-answers/fiction-booklet-annotated-to-p12.pdf",
+    "textPath": "docs/text/grade-6/english/model-answers/fiction-booklet-annotated-to-p12.pdf.md",
+    "quality": "check",
+    "pageMap": null
   },
   {
-    "source": "grade-6/english/sources/model-answers/fiction-booklet-annotated-to-p36.pdf"
+    "source": "grade-6/english/sources/model-answers/fiction-booklet-annotated-to-p36.pdf",
+    "textPath": "docs/text/grade-6/english/model-answers/fiction-booklet-annotated-to-p36.pdf.md",
+    "quality": "check",
+    "pageMap": null
   },
   {
-    "source": "grade-6/english/sources/model-answers/grammar-answers-to-p33.pdf"
+    "source": "grade-6/english/sources/model-answers/grammar-answers-to-p33.pdf",
+    "textPath": "docs/text/grade-6/english/model-answers/grammar-answers-to-p33.pdf.md",
+    "quality": "check",
+    "pageMap": null
   },
   {
-    "source": "grade-6/english/sources/model-answers/grammar-answers-to-p6.pdf"
+    "source": "grade-6/english/sources/model-answers/grammar-answers-to-p6.pdf",
+    "textPath": "docs/text/grade-6/english/model-answers/grammar-answers-to-p6.pdf.md",
+    "quality": "check",
+    "pageMap": null
   },
   {
-    "source": "grade-6/english/sources/model-answers/nonfiction-booklet-annotated-to-p8.pdf"
+    "source": "grade-6/english/sources/model-answers/nonfiction-booklet-annotated-to-p8.pdf",
+    "textPath": "docs/text/grade-6/english/model-answers/nonfiction-booklet-annotated-to-p8.pdf.md",
+    "quality": "check",
+    "pageMap": null
   },
   {
-    "source": "grade-6/english/sources/ordinary-level/Assessment_Book_Model_Answers_Unit3_Lesson3.pdf"
+    "source": "grade-6/english/sources/ordinary-level/Assessment_Book_Model_Answers_Unit3_Lesson3.pdf",
+    "textPath": "docs/text/grade-6/english/ordinary-level/Assessment_Book_Model_Answers_Unit3_Lesson3.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/english/sources/ordinary-level/Gr_6_O_Level_Book_Term_1.pdf"
+    "source": "grade-6/english/sources/ordinary-level/Gr_6_O_Level_Book_Term_1.pdf",
+    "textPath": "docs/text/grade-6/english/ordinary-level/Gr_6_O_Level_Book_Term_1.pdf.md",
+    "quality": "check",
+    "pageMap": null
   },
   {
-    "source": "grade-6/english/sources/ordinary-level/ministry/English_Primary6_T1.pdf"
+    "source": "grade-6/english/sources/ordinary-level/ministry/English_Primary6_T1.pdf",
+    "textPath": "docs/text/grade-6/english/ordinary-level/ministry/English_Primary6_T1.pdf.md",
+    "quality": "failed",
+    "pageMap": null
   },
   {
-    "source": "grade-6/english/sources/ordinary-level/ministry/English_prim6_t1_Assmt.pdf"
+    "source": "grade-6/english/sources/ordinary-level/ministry/English_prim6_t1_Assmt.pdf",
+    "textPath": "docs/text/grade-6/english/ordinary-level/ministry/English_prim6_t1_Assmt.pdf.md",
+    "quality": "check",
+    "pageMap": null
   },
   {
-    "source": "grade-6/english/sources/toddle/Gr. 6 Weekly Outline Term 1 Week 8_956006.pdf"
+    "source": "grade-6/english/sources/toddle/Gr. 6 Weekly Outline Term 1 Week 8_956006.pdf",
+    "textPath": "docs/text/grade-6/english/toddle/Gr. 6 Weekly Outline Term 1 Week 8_956006.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/english/sources/weekly/Grade6-Argumentative-Writing-Sports.pdf"
+    "source": "grade-6/english/sources/weekly/Grade6-Argumentative-Writing-Sports.pdf",
+    "textPath": "docs/text/grade-6/english/weekly/Grade6-Argumentative-Writing-Sports.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/english/sources/weekly/week-0/Deserts and People.pdf"
+    "source": "grade-6/english/sources/weekly/week-0/Deserts and People.pdf",
+    "textPath": "docs/text/grade-6/english/weekly/week-0/Deserts and People.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/english/sources/weekly/week-0/Gr. 6 Weekly Outline Term 1 Week 0.pdf"
+    "source": "grade-6/english/sources/weekly/week-0/Gr. 6 Weekly Outline Term 1 Week 0.pdf",
+    "textPath": "docs/text/grade-6/english/weekly/week-0/Gr. 6 Weekly Outline Term 1 Week 0.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/english/sources/weekly/week-1/Gr. 6 Weekly Outline Term 1 Week 1.pdf"
+    "source": "grade-6/english/sources/weekly/week-1/Gr. 6 Weekly Outline Term 1 Week 1.pdf",
+    "textPath": "docs/text/grade-6/english/weekly/week-1/Gr. 6 Weekly Outline Term 1 Week 1.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/english/sources/weekly/week-2/Cow Music.pdf"
+    "source": "grade-6/english/sources/weekly/week-2/Cow Music.pdf",
+    "textPath": "docs/text/grade-6/english/weekly/week-2/Cow Music.pdf.md",
+    "quality": "failed",
+    "pageMap": null
   },
   {
-    "source": "grade-6/english/sources/weekly/week-2/Gr. 6 Weekly Outline Term 1 Week 2.pdf"
+    "source": "grade-6/english/sources/weekly/week-2/Gr. 6 Weekly Outline Term 1 Week 2.pdf",
+    "textPath": "docs/text/grade-6/english/weekly/week-2/Gr. 6 Weekly Outline Term 1 Week 2.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/english/sources/weekly/week-3/Gr. 6 Weekly Outline Term 1 Week 3.pdf"
+    "source": "grade-6/english/sources/weekly/week-3/Gr. 6 Weekly Outline Term 1 Week 3.pdf",
+    "textPath": "docs/text/grade-6/english/weekly/week-3/Gr. 6 Weekly Outline Term 1 Week 3.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/english/sources/weekly/week-4/Gr. 6 Weekly Outline Term 1 Week 4.pdf"
+    "source": "grade-6/english/sources/weekly/week-4/Gr. 6 Weekly Outline Term 1 Week 4.pdf",
+    "textPath": "docs/text/grade-6/english/weekly/week-4/Gr. 6 Weekly Outline Term 1 Week 4.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/english/sources/weekly/week-5/Gr. 6 Weekly Outline Term 1 Week 5.pdf"
+    "source": "grade-6/english/sources/weekly/week-5/Gr. 6 Weekly Outline Term 1 Week 5.pdf",
+    "textPath": "docs/text/grade-6/english/weekly/week-5/Gr. 6 Weekly Outline Term 1 Week 5.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/english/sources/weekly/week-6/Gr. 6 Weekly Outline Term 1 Week 6.pdf"
+    "source": "grade-6/english/sources/weekly/week-6/Gr. 6 Weekly Outline Term 1 Week 6.pdf",
+    "textPath": "docs/text/grade-6/english/weekly/week-6/Gr. 6 Weekly Outline Term 1 Week 6.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/english/sources/weekly/week-7/Gr. 6 Weekly Outline Term 1 Week 7.pdf"
+    "source": "grade-6/english/sources/weekly/week-7/Gr. 6 Weekly Outline Term 1 Week 7.pdf",
+    "textPath": "docs/text/grade-6/english/weekly/week-7/Gr. 6 Weekly Outline Term 1 Week 7.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
     "source": "grade-6/english/sources/wonders/unit-1-week-1/Crossing the Creek.mp4"
   },
   {
-    "source": "grade-6/english/sources/wonders/unit-1-week-1/essential-question.pdf"
+    "source": "grade-6/english/sources/wonders/unit-1-week-1/essential-question.pdf",
+    "textPath": "docs/text/grade-6/english/wonders/unit-1-week-1/essential-question.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/mathematics/sources/Prim6_Homework_Binder_Term1_2026-2027.pdf"
+    "source": "grade-6/mathematics/sources/Prim6_Homework_Binder_Term1_2026-2027.pdf",
+    "textPath": "docs/text/grade-6/mathematics/Prim6_Homework_Binder_Term1_2026-2027.pdf.md",
+    "quality": "check",
+    "pageMap": null
   },
   {
-    "source": "grade-6/mathematics/sources/activities/Integers - Activity Sheet.pdf"
+    "source": "grade-6/mathematics/sources/activities/Integers - Activity Sheet.pdf",
+    "textPath": "docs/text/grade-6/mathematics/activities/Integers - Activity Sheet.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/mathematics/sources/booklets/Prim 6 Classwork Binder 1st term 2026-2027.pdf"
+    "source": "grade-6/mathematics/sources/booklets/Prim 6 Classwork Binder 1st term 2026-2027.pdf",
+    "textPath": "docs/text/grade-6/mathematics/booklets/Prim 6 Classwork Binder 1st term 2026-2027.pdf.md",
+    "quality": "check",
+    "pageMap": null
   },
   {
-    "source": "grade-6/mathematics/sources/booklets/Primary 6 - Math - Term 1 Assessments Booklet.pdf"
+    "source": "grade-6/mathematics/sources/booklets/Primary 6 - Math - Term 1 Assessments Booklet.pdf",
+    "textPath": "docs/text/grade-6/mathematics/booklets/Primary 6 - Math - Term 1 Assessments Booklet.pdf.md",
+    "quality": "failed",
+    "pageMap": null
   },
   {
-    "source": "grade-6/mathematics/sources/ministry/Math_EN_P6_T1.pdf"
+    "source": "grade-6/mathematics/sources/ministry/Math_EN_P6_T1.pdf",
+    "textPath": "docs/text/grade-6/mathematics/ministry/Math_EN_P6_T1.pdf.md",
+    "quality": "failed",
+    "pageMap": null
   },
   {
-    "source": "grade-6/mathematics/sources/ministry/Math_en_prim6_t1_Assmt.pdf"
+    "source": "grade-6/mathematics/sources/ministry/Math_en_prim6_t1_Assmt.pdf",
+    "textPath": "docs/text/grade-6/mathematics/ministry/Math_en_prim6_t1_Assmt.pdf.md",
+    "quality": "check",
+    "pageMap": null
   },
   {
-    "source": "grade-6/mathematics/sources/model-answers/Model Answer - Unit (1) - Lessons (1-3).pdf"
+    "source": "grade-6/mathematics/sources/model-answers/Model Answer - Unit (1) - Lessons (1-3).pdf",
+    "textPath": "docs/text/grade-6/mathematics/model-answers/Model Answer - Unit (1) - Lessons (1-3).pdf.md",
+    "quality": "failed",
+    "pageMap": null
   },
   {
-    "source": "grade-6/mathematics/sources/model-answers/Primary 6 - Math - Full Assessments Book Solved Term 1 2027.pdf"
+    "source": "grade-6/mathematics/sources/model-answers/Primary 6 - Math - Full Assessments Book Solved Term 1 2027.pdf",
+    "textPath": "docs/text/grade-6/mathematics/model-answers/Primary 6 - Math - Full Assessments Book Solved Term 1 2027.pdf.md",
+    "quality": "check",
+    "pageMap": null
   },
   {
-    "source": "grade-6/mathematics/sources/model-answers/Primary 6 - Math - Term 1 Assessments Model Answers (Teacher Hanan).pdf"
+    "source": "grade-6/mathematics/sources/model-answers/Primary 6 - Math - Term 1 Assessments Model Answers (Teacher Hanan).pdf",
+    "textPath": "docs/text/grade-6/mathematics/model-answers/Primary 6 - Math - Term 1 Assessments Model Answers (Teacher Hanan).pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/mathematics/sources/model-answers/october-revision-answers-modified.pdf"
+    "source": "grade-6/mathematics/sources/model-answers/october-revision-answers-modified.pdf",
+    "textPath": "docs/text/grade-6/mathematics/model-answers/october-revision-answers-modified.pdf.md",
+    "quality": "failed",
+    "pageMap": null
   },
   {
-    "source": "grade-6/mathematics/sources/revision/2026-10/Model Answer - October Revision Sheet.pdf"
+    "source": "grade-6/mathematics/sources/revision/2026-10/Model Answer - October Revision Sheet.pdf",
+    "textPath": "docs/text/grade-6/mathematics/revision/2026-10/Model Answer - October Revision Sheet.pdf.md",
+    "quality": "failed",
+    "pageMap": null
   },
   {
-    "source": "grade-6/mathematics/sources/revision/2026-10/October Revision Sheet.pdf"
+    "source": "grade-6/mathematics/sources/revision/2026-10/October Revision Sheet.pdf",
+    "textPath": "docs/text/grade-6/mathematics/revision/2026-10/October Revision Sheet.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/mathematics/sources/revision/2026-11/Primary 6 - Math - November Revision Model Answers.pdf"
+    "source": "grade-6/mathematics/sources/revision/2026-11/Primary 6 - Math - November Revision Model Answers.pdf",
+    "textPath": "docs/text/grade-6/mathematics/revision/2026-11/Primary 6 - Math - November Revision Model Answers.pdf.md",
+    "quality": "failed",
+    "pageMap": null
   },
   {
-    "source": "grade-6/mathematics/sources/revision/2026-11/Primary 6 - Math - November Revision Sheet.pdf"
+    "source": "grade-6/mathematics/sources/revision/2026-11/Primary 6 - Math - November Revision Sheet.pdf",
+    "textPath": "docs/text/grade-6/mathematics/revision/2026-11/Primary 6 - Math - November Revision Sheet.pdf.md",
+    "quality": "check",
+    "pageMap": null
   },
   {
-    "source": "grade-6/mathematics/sources/weekly/week-01/1st Day at School (Mona Gehad).pptx"
+    "source": "grade-6/mathematics/sources/weekly/week-01/1st Day at School (Mona Gehad).pptx",
+    "textPath": "docs/text/grade-6/mathematics/weekly/week-01/1st Day at School (Mona Gehad).pptx.md",
+    "quality": "check",
+    "pageMap": null
   },
   {
-    "source": "grade-6/mathematics/sources/weekly/week-01/Crosswords - General Revision - Week (1).pdf"
+    "source": "grade-6/mathematics/sources/weekly/week-01/Crosswords - General Revision - Week (1).pdf",
+    "textPath": "docs/text/grade-6/mathematics/weekly/week-01/Crosswords - General Revision - Week (1).pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/mathematics/sources/weekly/week-01/School is Cool Crosswords - Week (1).jpeg"
+    "source": "grade-6/mathematics/sources/weekly/week-01/School is Cool Crosswords - Week (1).jpeg",
+    "textPath": "docs/text/grade-6/mathematics/weekly/week-01/School is Cool Crosswords - Week (1).jpeg.md",
+    "quality": "failed",
+    "pageMap": null
   },
   {
-    "source": "grade-6/mathematics/sources/weekly/week-02/divisibility-extra-sheet.pdf"
+    "source": "grade-6/mathematics/sources/weekly/week-02/divisibility-extra-sheet.pdf",
+    "textPath": "docs/text/grade-6/mathematics/weekly/week-02/divisibility-extra-sheet.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/mathematics/sources/weekly/week-02/divisibility-rules-activity-sheet.pdf"
+    "source": "grade-6/mathematics/sources/weekly/week-02/divisibility-rules-activity-sheet.pdf",
+    "textPath": "docs/text/grade-6/mathematics/weekly/week-02/divisibility-rules-activity-sheet.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/mathematics/sources/weekly/week-02/divisibility-rules.docx"
+    "source": "grade-6/mathematics/sources/weekly/week-02/divisibility-rules.docx",
+    "textPath": "docs/text/grade-6/mathematics/weekly/week-02/divisibility-rules.docx.md",
+    "quality": "failed",
+    "pageMap": null
   },
   {
-    "source": "grade-6/mathematics/sources/weekly/week-02/divisibility-slides.pptx"
+    "source": "grade-6/mathematics/sources/weekly/week-02/divisibility-slides.pptx",
+    "textPath": "docs/text/grade-6/mathematics/weekly/week-02/divisibility-slides.pptx.md",
+    "quality": "check",
+    "pageMap": null
   },
   {
-    "source": "grade-6/mathematics/sources/weekly/week-07/Activity (1) - Monday (26-10-2026).pdf"
+    "source": "grade-6/mathematics/sources/weekly/week-07/Activity (1) - Monday (26-10-2026).pdf",
+    "textPath": "docs/text/grade-6/mathematics/weekly/week-07/Activity (1) - Monday (26-10-2026).pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/mathematics/sources/weekly/week-07/Activity (2) - Monday (26-10-2026).pdf"
+    "source": "grade-6/mathematics/sources/weekly/week-07/Activity (2) - Monday (26-10-2026).pdf",
+    "textPath": "docs/text/grade-6/mathematics/weekly/week-07/Activity (2) - Monday (26-10-2026).pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/mathematics/sources/worksheets/Primary 6 - Math - Divisibility Worksheet.pdf"
+    "source": "grade-6/mathematics/sources/worksheets/Primary 6 - Math - Divisibility Worksheet.pdf",
+    "textPath": "docs/text/grade-6/mathematics/worksheets/Primary 6 - Math - Divisibility Worksheet.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/mathematics/sources/worksheets/Revision Sheet (1) - Week (1).pdf"
+    "source": "grade-6/mathematics/sources/worksheets/Revision Sheet (1) - Week (1).pdf",
+    "textPath": "docs/text/grade-6/mathematics/worksheets/Revision Sheet (1) - Week (1).pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/mathematics/sources/worksheets/Revision Sheet (2) - Week (1).pdf"
+    "source": "grade-6/mathematics/sources/worksheets/Revision Sheet (2) - Week (1).pdf",
+    "textPath": "docs/text/grade-6/mathematics/worksheets/Revision Sheet (2) - Week (1).pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/mathematics/sources/worksheets/Worksheet (1) - Week (2).pdf"
+    "source": "grade-6/mathematics/sources/worksheets/Worksheet (1) - Week (2).pdf",
+    "textPath": "docs/text/grade-6/mathematics/worksheets/Worksheet (1) - Week (2).pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/religion/sources/Islamic_Education_Primary6_T1.pdf"
+    "source": "grade-6/religion/sources/Islamic_Education_Primary6_T1.pdf",
+    "textPath": "docs/text/grade-6/religion/Islamic_Education_Primary6_T1.pdf.md",
+    "quality": "check",
+    "pageMap": {
+      "type": "piecewise_ranges",
+      "ranges": [
+        {
+          "pdfPages": [
+            41,
+            81
+          ],
+          "printedPages": [
+            40,
+            80
+          ],
+          "verifiedBy": "image"
+        }
+      ]
+    }
   },
   {
-    "source": "grade-6/religion/sources/revision/2026-10/Religion_Unit1_Revision_Grade6.pdf"
+    "source": "grade-6/religion/sources/revision/2026-10/Religion_Unit1_Revision_Grade6.pdf",
+    "textPath": "docs/text/grade-6/religion/revision/2026-10/Religion_Unit1_Revision_Grade6.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/religion/sources/revision/2026-11/Primary 6 - Religion - November Revision (Al-Motafawek 2027).pdf"
+    "source": "grade-6/religion/sources/revision/2026-11/Primary 6 - Religion - November Revision (Al-Motafawek 2027).pdf",
+    "textPath": "docs/text/grade-6/religion/revision/2026-11/Primary 6 - Religion - November Revision (Al-Motafawek 2027).pdf.md",
+    "quality": "failed",
+    "pageMap": null
   },
   {
-    "source": "grade-6/religion/sources/revision/2026-11/Primary 6 - Religion - November Revision Essay Questions.pdf"
+    "source": "grade-6/religion/sources/revision/2026-11/Primary 6 - Religion - November Revision Essay Questions.pdf",
+    "textPath": "docs/text/grade-6/religion/revision/2026-11/Primary 6 - Religion - November Revision Essay Questions.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/schedules/sources/Primary6_Monthly_Tests_October_2026.pdf"
+    "source": "grade-6/schedules/sources/Primary6_Monthly_Tests_October_2026.pdf",
+    "textPath": "docs/text/grade-6/schedules/Primary6_Monthly_Tests_October_2026.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/schedules/sources/Weekly_Assessments_Primary6_Term1_2026.pdf"
+    "source": "grade-6/schedules/sources/Weekly_Assessments_Primary6_Term1_2026.pdf",
+    "textPath": "docs/text/grade-6/schedules/Weekly_Assessments_Primary6_Term1_2026.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/schedules/sources/toddle/Gr. 6- The Gratitude Jar_082901.pdf"
+    "source": "grade-6/schedules/sources/toddle/Gr. 6- The Gratitude Jar_082901.pdf",
+    "textPath": "docs/text/grade-6/schedules/toddle/Gr. 6- The Gratitude Jar_082901.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/schedules/sources/toddle/Items to be revised Primary 6 AL November Test 2026-2027- English (1)_236752.pdf"
+    "source": "grade-6/schedules/sources/toddle/Items to be revised Primary 6 AL November Test 2026-2027- English (1)_236752.pdf",
+    "textPath": "docs/text/grade-6/schedules/toddle/Items to be revised Primary 6 AL November Test 2026-2027- English (1)_236752.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/schedules/sources/toddle/Items to be revised for November 2026 Primary 6_484554.pdf"
+    "source": "grade-6/schedules/sources/toddle/Items to be revised for November 2026 Primary 6_484554.pdf",
+    "textPath": "docs/text/grade-6/schedules/toddle/Items to be revised for November 2026 Primary 6_484554.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/schedules/sources/toddle/Primary 6 Monthly Tests November 2026_050843.pdf"
+    "source": "grade-6/schedules/sources/toddle/Primary 6 Monthly Tests November 2026_050843.pdf",
+    "textPath": "docs/text/grade-6/schedules/toddle/Primary 6 Monthly Tests November 2026_050843.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf"
+    "source": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+    "textPath": "docs/text/grade-6/science/Science_Primary6_T1_MLS_Binder.pdf.md",
+    "quality": "check",
+    "pageMap": null
   },
   {
-    "source": "grade-6/science/sources/activities/investigating the effect of saliva on starch.pdf"
+    "source": "grade-6/science/sources/activities/investigating the effect of saliva on starch.pdf",
+    "textPath": "docs/text/grade-6/science/activities/investigating the effect of saliva on starch.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/science/sources/ministry/Science_EN_prim6_TR1.pdf"
+    "source": "grade-6/science/sources/ministry/Science_EN_prim6_TR1.pdf",
+    "textPath": "docs/text/grade-6/science/ministry/Science_EN_prim6_TR1.pdf.md",
+    "quality": "failed",
+    "pageMap": null
   },
   {
-    "source": "grade-6/science/sources/ministry/Science_en_prim6_t1_Assmt.pdf"
+    "source": "grade-6/science/sources/ministry/Science_en_prim6_t1_Assmt.pdf",
+    "textPath": "docs/text/grade-6/science/ministry/Science_en_prim6_t1_Assmt.pdf.md",
+    "quality": "failed",
+    "pageMap": null
   },
   {
-    "source": "grade-6/science/sources/model-answers/2nd_Week_Assessment_Model_Answers.pdf"
+    "source": "grade-6/science/sources/model-answers/2nd_Week_Assessment_Model_Answers.pdf",
+    "textPath": "docs/text/grade-6/science/model-answers/2nd_Week_Assessment_Model_Answers.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/science/sources/model-answers/4th_Week_Assessment_Model_Answers.pdf"
+    "source": "grade-6/science/sources/model-answers/4th_Week_Assessment_Model_Answers.pdf",
+    "textPath": "docs/text/grade-6/science/model-answers/4th_Week_Assessment_Model_Answers.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/science/sources/model-answers/Assessment book homework page 14 & 15.pdf"
+    "source": "grade-6/science/sources/model-answers/Assessment book homework page 14 & 15.pdf",
+    "textPath": "docs/text/grade-6/science/model-answers/Assessment book homework page 14 & 15.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/science/sources/model-answers/Assessment book model answers P. 4&5.pdf"
+    "source": "grade-6/science/sources/model-answers/Assessment book model answers P. 4&5.pdf",
+    "textPath": "docs/text/grade-6/science/model-answers/Assessment book model answers P. 4&5.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/science/sources/model-answers/Assessment_Book_Homework_p19_Model_Answers.pdf"
+    "source": "grade-6/science/sources/model-answers/Assessment_Book_Homework_p19_Model_Answers.pdf",
+    "textPath": "docs/text/grade-6/science/model-answers/Assessment_Book_Homework_p19_Model_Answers.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/science/sources/model-answers/Assessment_Book_Homework_p9_Model_Answers.pdf"
+    "source": "grade-6/science/sources/model-answers/Assessment_Book_Homework_p9_Model_Answers.pdf",
+    "textPath": "docs/text/grade-6/science/model-answers/Assessment_Book_Homework_p9_Model_Answers.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/science/sources/model-answers/Chapter1_Homework_Model_Answers.pdf"
+    "source": "grade-6/science/sources/model-answers/Chapter1_Homework_Model_Answers.pdf",
+    "textPath": "docs/text/grade-6/science/model-answers/Chapter1_Homework_Model_Answers.pdf.md",
+    "quality": "failed",
+    "pageMap": null
   },
   {
-    "source": "grade-6/science/sources/model-answers/Chapter2_Homework_Model_Answers.pdf"
+    "source": "grade-6/science/sources/model-answers/Chapter2_Homework_Model_Answers.pdf",
+    "textPath": "docs/text/grade-6/science/model-answers/Chapter2_Homework_Model_Answers.pdf.md",
+    "quality": "failed",
+    "pageMap": null
   },
   {
-    "source": "grade-6/science/sources/model-answers/Monthly_Exam_1_Model_Answers.pdf"
+    "source": "grade-6/science/sources/model-answers/Monthly_Exam_1_Model_Answers.pdf",
+    "textPath": "docs/text/grade-6/science/model-answers/Monthly_Exam_1_Model_Answers.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/science/sources/model-answers/Primary 6 - Science - El-Moasser Model Answers 2027.pdf"
+    "source": "grade-6/science/sources/model-answers/Primary 6 - Science - El-Moasser Model Answers 2027.pdf",
+    "textPath": "docs/text/grade-6/science/model-answers/Primary 6 - Science - El-Moasser Model Answers 2027.pdf.md",
+    "quality": "failed",
+    "pageMap": null
   },
   {
-    "source": "grade-6/science/sources/model-answers/chapter 3 homework model answers.pdf"
+    "source": "grade-6/science/sources/model-answers/chapter 3 homework model answers.pdf",
+    "textPath": "docs/text/grade-6/science/model-answers/chapter 3 homework model answers.pdf.md",
+    "quality": "failed",
+    "pageMap": null
   },
   {
-    "source": "grade-6/science/sources/model-answers/chapter 4 model answers.pdf"
+    "source": "grade-6/science/sources/model-answers/chapter 4 model answers.pdf",
+    "textPath": "docs/text/grade-6/science/model-answers/chapter 4 model answers.pdf.md",
+    "quality": "failed",
+    "pageMap": null
   },
   {
-    "source": "grade-6/science/sources/model-answers/model answers of the 3rd weekly assessment.pdf"
+    "source": "grade-6/science/sources/model-answers/model answers of the 3rd weekly assessment.pdf",
+    "textPath": "docs/text/grade-6/science/model-answers/model answers of the 3rd weekly assessment.pdf.md",
+    "quality": "ok",
+    "pageMap": null
   },
   {
-    "source": "grade-6/science/sources/performance-tasks-and-assessments.pdf"
+    "source": "grade-6/science/sources/performance-tasks-and-assessments.pdf",
+    "textPath": "docs/text/grade-6/science/performance-tasks-and-assessments.pdf.md",
+    "quality": "check",
+    "pageMap": null
   },
   {
-    "source": "grade-6/science/sources/toddle/chapter 5 model answers_927088.pdf"
+    "source": "grade-6/science/sources/toddle/chapter 5 model answers_927088.pdf",
+    "textPath": "docs/text/grade-6/science/toddle/chapter 5 model answers_927088.pdf.md",
+    "quality": "failed",
+    "pageMap": null
   },
   {
-    "source": "grade-6/social-studies/sources/atlases/atlas-lesson-1.pdf"
+    "source": "grade-6/social-studies/sources/atlases/atlas-lesson-1.pdf",
+    "textPath": "docs/text/grade-6/social-studies/atlases/atlas-lesson-1.pdf.md",
+    "quality": "check",
+    "pageMap": null
   },
   {
-    "source": "grade-6/social-studies/sources/atlases/atlas-lesson-2.pdf"
+    "source": "grade-6/social-studies/sources/atlases/atlas-lesson-2.pdf",
+    "textPath": "docs/text/grade-6/social-studies/atlases/atlas-lesson-2.pdf.md",
+    "quality": "check",
+    "pageMap": null
   },
   {
-    "source": "grade-6/social-studies/sources/ministry/Social_Studies_Primary6_T1.pdf"
+    "source": "grade-6/social-studies/sources/ministry/Social_Studies_Primary6_T1.pdf",
+    "textPath": "docs/text/grade-6/social-studies/ministry/Social_Studies_Primary6_T1.pdf.md",
+    "quality": "check",
+    "pageMap": null
   },
   {
-    "source": "grade-6/social-studies/sources/ministry/Social_studies_prim6_t1_Assmt.pdf"
+    "source": "grade-6/social-studies/sources/ministry/Social_studies_prim6_t1_Assmt.pdf",
+    "textPath": "docs/text/grade-6/social-studies/ministry/Social_studies_prim6_t1_Assmt.pdf.md",
+    "quality": "check",
+    "pageMap": null
   },
   {
-    "source": "grade-6/social-studies/sources/model-answers/lesson-1-location-answers.pdf"
+    "source": "grade-6/social-studies/sources/model-answers/lesson-1-location-answers.pdf",
+    "textPath": "docs/text/grade-6/social-studies/model-answers/lesson-1-location-answers.pdf.md",
+    "quality": "failed",
+    "pageMap": null
   },
   {
-    "source": "grade-6/social-studies/sources/model-answers/terrain-and-climate-answers.pdf"
+    "source": "grade-6/social-studies/sources/model-answers/terrain-and-climate-answers.pdf",
+    "textPath": "docs/text/grade-6/social-studies/model-answers/terrain-and-climate-answers.pdf.md",
+    "quality": "failed",
+    "pageMap": null
   },
   {
-    "source": "grade-6/social-studies/sources/weekly/Week3_Lesson2_Arab_World_Terrain.pdf"
+    "source": "grade-6/social-studies/sources/weekly/Week3_Lesson2_Arab_World_Terrain.pdf",
+    "textPath": "docs/text/grade-6/social-studies/weekly/Week3_Lesson2_Arab_World_Terrain.pdf.md",
+    "quality": "failed",
+    "pageMap": null
   },
   {
-    "source": "grade-6/social-studies/sources/weekly/week-02/assessment-1-location.pdf"
+    "source": "grade-6/social-studies/sources/weekly/week-02/assessment-1-location.pdf",
+    "textPath": "docs/text/grade-6/social-studies/weekly/week-02/assessment-1-location.pdf.md",
+    "quality": "check",
+    "pageMap": null
   },
   {
-    "source": "grade-6/social-studies/sources/weekly/week-02/lesson-1-location.pdf"
+    "source": "grade-6/social-studies/sources/weekly/week-02/lesson-1-location.pdf",
+    "textPath": "docs/text/grade-6/social-studies/weekly/week-02/lesson-1-location.pdf.md",
+    "quality": "failed",
+    "pageMap": null
   },
   {
-    "source": "grade-6/social-studies/sources/weekly/week-04/climate-and-vegetation.pdf"
+    "source": "grade-6/social-studies/sources/weekly/week-04/climate-and-vegetation.pdf",
+    "textPath": "docs/text/grade-6/social-studies/weekly/week-04/climate-and-vegetation.pdf.md",
+    "quality": "failed",
+    "pageMap": null
   },
   {
-    "source": "grade-6/social-studies/sources/weekly/week-05/environmental-challenges.pdf"
+    "source": "grade-6/social-studies/sources/weekly/week-05/environmental-challenges.pdf",
+    "textPath": "docs/text/grade-6/social-studies/weekly/week-05/environmental-challenges.pdf.md",
+    "quality": "failed",
+    "pageMap": null
   },
   {
-    "source": "grade-6/social-studies/sources/weekly/week-06/unit-2-lesson-1-arabian-peninsula.pdf"
+    "source": "grade-6/social-studies/sources/weekly/week-06/unit-2-lesson-1-arabian-peninsula.pdf",
+    "textPath": "docs/text/grade-6/social-studies/weekly/week-06/unit-2-lesson-1-arabian-peninsula.pdf.md",
+    "quality": "failed",
+    "pageMap": null
   },
   {
-    "source": "grade-6/social-studies/sources/weekly/week-07/hijra-and-universal-call.pdf"
+    "source": "grade-6/social-studies/sources/weekly/week-07/hijra-and-universal-call.pdf",
+    "textPath": "docs/text/grade-6/social-studies/weekly/week-07/hijra-and-universal-call.pdf.md",
+    "quality": "failed",
+    "pageMap": null
   },
   {
-    "source": "grade-6/social-studies/sources/weekly/week-08/rightly-guided-caliphs-achievements.pdf"
+    "source": "grade-6/social-studies/sources/weekly/week-08/rightly-guided-caliphs-achievements.pdf",
+    "textPath": "docs/text/grade-6/social-studies/weekly/week-08/rightly-guided-caliphs-achievements.pdf.md",
+    "quality": "failed",
+    "pageMap": null
   },
   {
-    "source": "grade-6/social-studies/sources/worksheets/Primary 6 - Social Studies - Umayyad State Homework.pdf"
+    "source": "grade-6/social-studies/sources/worksheets/Primary 6 - Social Studies - Umayyad State Homework.pdf",
+    "textPath": "docs/text/grade-6/social-studies/worksheets/Primary 6 - Social Studies - Umayyad State Homework.pdf.md",
+    "quality": "check",
+    "pageMap": null
   }
 ]
