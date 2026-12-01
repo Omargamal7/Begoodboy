@@ -39,7 +39,8 @@ function checkCite(c, where) {
   if (!fs.existsSync(path.join(root, c.file))) { fail(`${where}: file not found ${c.file}`); return; }
   const pdf = Number(c.pdf);
   if (!Number.isInteger(pdf) || pdf < 1 || pdf > pagesOf(c.file)) { fail(`${where}: PDF page ${c.pdf} outside ${c.file}`); return; }
-  const offset = Number(D.meta.pageOffset ?? 0);
+  // A cite may carry its own offset when its file (or a section of the binder) is numbered differently.
+  const offset = Number(c.offset ?? D.meta.pageOffset ?? 0);
   if (String(pdf + offset) !== String(c.printed)) fail(`${where}: printed ${c.printed} does not match PDF ${pdf} with offset ${offset}`);
 }
 

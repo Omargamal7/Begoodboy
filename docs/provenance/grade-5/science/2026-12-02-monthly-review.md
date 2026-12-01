@@ -108,3 +108,15 @@ New scored items, each key printed on the cited page (status: stated): g5-p1-07 
 Checks: `revision-sheet.mjs` passed (52 scored items, 5 thinking items); `revision-sheet-clicks.mjs` passed at 390 and 820 pixels (72 steps, 57 question screens).
 
 Still open: binder homework pages and Ministry assessment pages for these chapters need a printed answer key before they can be used.
+
+## Update: binder homework keyed to the school's Chapter 3 model answers
+
+A search of every Grade 5 science source in the repo found printed keys for three in-scope homework pages only: `grade-5/science/sources/model-answers/Primary 5 - Science - Chapter 3 Homework Model Answers.pdf`, PDF pages 9, 10 and 11. They answer binder homework PDF pages 53 (lesson 3-4), 55 and 56 (lesson 3-5). Each key page and each binder page was checked on its image; the questions match word for word.
+
+- Items g5-p1-hw01 to hw04 (binder PDF 53, key page 9), hw05 (binder PDF 55, key page 10), hw06 to hw13 (binder PDF 56, key page 11).
+- In the binder's homework section the printed page is PDF page + 26 (seen on PDF 57, 58, 63, 64 and 72). The numbers are cut off on PDF 53, 55 and 56, so their printed pages (79, 81, 82) follow from that offset. The model-answer file has no printed page numbers, so its PDF page is given. The checker now accepts an `offset` on a single citation for this.
+- Left out: question 5 on key page 10. Its marked answer, "They will not need water", contradicts the same key's page 11 (a seed with water and air at too low a temperature may not germinate). This needs the teacher to confirm.
+- Converted: four-option questions were cut to three by dropping one wrong option; "Give reasons" and "What happens" answers became multiple-choice questions with the key's wording as the right option and written wrong options. Two stems were reworded to avoid "not" (the sheet's rule): "Why may seeds in a refrigerator fail to germinate?" and "Why is sunlight left out of the three conditions?". Items already on the sheet were not repeated.
+- No printed key exists in the repo for the other homework pages (binder PDF 54 and 57 to 72, Chapters 4 to 6) or for any page of the Ministry assessment book; the two Ministry books are the same edition and contain no answers. These pages are not used.
+
+Scored total: 65. Checks: `revision-sheet.mjs` passed; `revision-sheet-clicks.mjs` passed at 390 and 820 pixels.
