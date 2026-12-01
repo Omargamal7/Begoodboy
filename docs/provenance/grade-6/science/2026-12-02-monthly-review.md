@@ -1,0 +1,90 @@
+# Grade 6 Science revision, Wednesday 2 December 2026 (2nd session): sources and checks
+
+Checked: 1 December 2026. Page: `grade-6/science/assessments/2026-12-02-monthly-review.html`. Content data: `tools/source/revision/grade-6-science-2026-12-02-monthly-review.json`.
+
+## Scope
+
+- School list: `grade-6/schedules/sources/toddle/Items to be revised for November 2026 Primary 6_484554.pdf`. Science: Chapter 4 Circulation and Excretion, Chapter 5 Photosynthesis, Chapter 6 Transpiration of water in plants, Chapter 7 Food Chain. Binder pages 27 to 52.
+- Timetable: `grade-6/schedules/sources/toddle/Primary 6 Monthly Tests November 2026_050843.pdf`. Wednesday 2/12/2026, Science, 2nd session.
+- Binder: `grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf`. Printed page = PDF page for this binder.
+
+## How the pages were checked
+
+- Every cited page was rendered with `pdftoppm` at 80 dpi and read as an image (`verifiedBy: image`). Pages cited: 27 to 33, 37 to 41, 43 to 48, 50 to 52.
+- Text was not taken from the PDF text layer alone. Each sentence on the sheet was compared with the page image. Corrections made during checking: the "Two loops" wording, the seeds and leaf-A sequence on page 39, the number of nodes in the page 28 figure, and the wording of the "turgid" and "wilted" definitions, which now follow the book.
+- Figures on the sheet (drawn in SVG) reproduce the book's steps or labels. None copies the book's artwork.
+
+## Answer key
+
+Each scored item is a multiple-choice or True/False question. Its answer is stated on the cited page. A False statement is one the page contradicts directly. The "thinking" items are not scored; their model answers are worked out from the cited sentences and are labelled as such on the sheet.
+
+| Item | Answer | Page (PDF = printed) | Status |
+|---|---|---|---|
+| g6-p1-01 | Heart | 27 | stated |
+| g6-p1-02 | The lungs | 27 | stated |
+| g6-p1-03 | True | 27 | stated |
+| g6-p1-04 | The lungs | 29 | stated |
+| g6-p1-05 | True | 30 | stated (activity result) |
+| g6-p1-06 | False | 29 | contradicted on the page |
+| g6-p1-think | model answer | 30 | not scored, worked out from the page |
+| g6-p2-01 | Removing harmful and unwanted substances | 31 | stated |
+| g6-p2-02 | Carbon dioxide | 31 | stated |
+| g6-p2-03 | Bladder | 31 and 32 | stated |
+| g6-p2-04 | True | 32 | stated |
+| g6-p2-05 | False | 32 | contradicted on the page |
+| g6-p2-06 | Stomach | 33 | stated |
+| g6-p2-think | model answer | 32 | not scored, worked out from the page |
+| g6-p3-01 | Sunlight, water and carbon dioxide | 37 | stated |
+| g6-p3-02 | Blue-black | 38 | stated |
+| g6-p3-03 | False | 39 | contradicted on the page |
+| g6-p3-04 | Carbon dioxide | 40 | stated |
+| g6-p3-05 | True | 40 | stated |
+| g6-p3-06 | It increases | 41 | stated (observation column) |
+| g6-p3-think | model answer | 39 | not scored, worked out from the page |
+| g6-p4-01 | Transpiration | 43 | stated |
+| g6-p4-02 | On the underside of leaves | 43 | stated |
+| g6-p4-03 | False | 43 | contradicted on the page |
+| g6-p4-04 | Plant A, with leaves | 44 | stated |
+| g6-p4-05 | True | 43 | stated |
+| g6-p4-06 | The roots | 43 | stated |
+| g6-p5-01 | Xylem vessels | 45 | stated |
+| g6-p5-02 | True | 45 | stated |
+| g6-p5-03 | The leaves and stems | 46 | stated |
+| g6-p5-04 | True | 45 | stated |
+| g6-p5-05 | Changes into vapour and leaves through stomata | 45 | stated |
+| g6-p5-06 | True | 48 | stated |
+| g6-p5-think | model answer | 44 | not scored, worked out from the page |
+| g6-p6-01 | A plant that makes its own food | 51 | stated |
+| g6-p6-02 | Grasshopper | 51 | stated |
+| g6-p6-03 | True | 51 | stated |
+| g6-p6-04 | Direction in which energy passes | 51 | stated |
+| g6-p6-05 | False | 51 | contradicted on the page |
+| g6-p6-06 | Oxygen | 52 | stated |
+| g6-p6-think | model answer | 52 | not scored, worked out from the page |
+
+Notes on the key:
+
+- Wrong options are distractors written for this sheet. Each correct option is stated on the page.
+- Grade 6 MCQ items have three options each. The school's option count is not confirmed (see open items).
+
+## Converted question types
+
+None. The school's books were not given as booklet questions, so no question was converted from another type. Every scored item is a multiple-choice or True/False statement drawn from the book's own sentences.
+
+## Parent-check items
+
+None. Every scored item has a stated answer on a cited page. Items that the book does not answer were left out.
+
+## Checks run on 1 December 2026
+
+- `node tools/check/revision-sheet.mjs`: passed (6 parts, 36 scored items, 5 thinking items).
+- `node tools/check/pack.mjs`: passed at 390 and 820 pixels. This check tests only the first screen of this engine, because it was written for a different page layout.
+- `node tools/check/revision-sheet-clicks.mjs`: passed at 390 and 820 pixels. It went through all 64 steps and all 41 question screens, answered each question wrong then right, found no sideways scrolling and no page or console errors, and confirmed that progress is saved and survives a reload.
+- A figure screen was screenshot at 390 pixels and read: the figure and its source line render correctly.
+
+## Open items
+
+- The school's number of options for multiple-choice questions is not recorded. Three options are used.
+- The inclusion team's session length, colour and read-aloud settings are not recorded. The defaults are used: no timer, a light theme that can be changed, and reading aloud only when asked.
+- No interest theme was added, because the team's agreement to one is not recorded.
+- The published GitHub Pages address was not checked through the GitHub API, which returned HTTP 403 for Pages settings. It is to be confirmed by opening the published link after the push.

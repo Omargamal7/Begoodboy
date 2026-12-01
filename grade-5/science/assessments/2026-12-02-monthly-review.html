@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Science revision: Chapters 3 to 6</title>
+<style>
+:root{--bg:#f7f6f1;--fg:#1d2326;--muted:#4a5358;--card:#ffffff;--line:#b9c1c5;--accent:#2e5b4e;--accent-fg:#ffffff;--ok:#1f5130;--note:#5b4a12;--focus:#0b57d0;--soft:#e9efec}
+html[data-theme="dark"]{--bg:#16191c;--fg:#eef1f3;--muted:#c3cbd0;--card:#1f2428;--line:#56616a;--accent:#9fd3c1;--accent-fg:#10201a;--ok:#b8e6c9;--note:#f3e3b0;--focus:#8ec5ff;--soft:#243029}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",Arial,sans-serif;color-scheme:light dark;overflow-wrap:anywhere}
+header,main,footer{max-width:760px;margin:0 auto;padding:0 16px}
+header{padding-top:14px}
+h1{font-size:1.5rem;line-height:1.25;margin:.2rem 0 .4rem}
+h2{font-size:1.3rem;margin:.8rem 0 .4rem}
+h3{font-size:1.1rem;margin:.9rem 0 .3rem}
+p{margin:.55rem 0}
+[tabindex="-1"]:focus{outline:none}
+.kicker,#progress{color:var(--muted);font-size:.95rem;margin:0}
+.progress{height:10px;border-radius:6px;background:var(--soft);overflow:hidden;margin:6px 0 4px}
+.progress span{display:block;height:100%;background:var(--accent);width:0}
+.card,.blk{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px;margin:12px 0}
+.blk p:first-child,.blk ul:first-child{margin-top:0}
+.cite{color:var(--muted);font-size:.9rem;margin:.4rem 0 0}
+ul,ol{padding-left:1.3rem}
+li{margin:.3rem 0}
+dt{font-weight:700;margin-top:.5rem}
+dd{margin:0 0 .3rem 0}
+button,select,input[type=range]{font:inherit}
+button{min-height:48px;padding:10px 16px;border-radius:10px;border:2px solid var(--accent);background:var(--card);color:var(--fg);cursor:pointer;margin:4px 4px 4px 0}
+button.primary{background:var(--accent);color:var(--accent-fg)}
+button:disabled{opacity:.55;cursor:not-allowed}
+button.readbtn{min-height:44px;font-size:.95rem;border-style:dashed}
+button:focus-visible,select:focus-visible,input:focus-visible,.opt:focus-within{outline:3px solid var(--focus);outline-offset:3px}
+.bar{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;padding:8px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:10px}
+.bar label{font-size:.95rem;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+select{min-height:44px;max-width:100%;padding:4px}
+.callout{border-left:6px solid var(--accent);background:var(--soft);padding:10px 14px;border-radius:8px;margin:12px 0}
+.callout strong{display:block}
+.callout .blk{margin:6px 0 0;background:transparent}
+.opt{display:flex;align-items:flex-start;gap:12px;min-height:52px;padding:10px 12px;margin:8px 0;border:2px solid var(--line);border-radius:12px;background:var(--card);cursor:pointer}
+.opt input{width:24px;height:24px;margin-top:4px;flex:none;accent-color:var(--accent)}
+.opt:has(input:checked){border-color:var(--accent);background:var(--soft)}
+.opt input:disabled+span{opacity:.85}
+legend.qstem{font-weight:700;font-size:1.1rem;padding:0 0 6px;max-width:100%}
+fieldset{border:0;margin:0;padding:0}
+.feedback{margin-top:12px;padding:12px 14px;border-radius:12px;border:2px solid var(--line);background:var(--card)}
+.feedback .tag{font-weight:700;margin:0 0 4px}
+.fb-ok{border-color:var(--ok)}
+.fb-try{border-color:var(--note)}
+.sp.reading{background:var(--note);color:var(--bg);border-radius:3px}
+figure{margin:14px 0}
+figcaption{color:var(--muted);font-size:.95rem;margin-top:4px}
+svg{width:100%;max-width:440px;height:auto;display:block;margin:0 auto}
+details{margin-top:8px}
+summary{min-height:44px;display:flex;align-items:center;cursor:pointer}
+table{width:100%;border-collapse:collapse}
+ul.review{list-style:none;padding-left:0}
+ul.review li{border-bottom:1px solid var(--line);padding:8px 0}
+.nav{display:flex;gap:10px;justify-content:space-between;position:sticky;bottom:0;background:var(--bg);padding:10px 0 16px;border-top:1px solid var(--line);margin-top:12px}
+.nav button{flex:1;margin:0}
+.sr-only{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <p class="kicker" id="kicker"></p>
+  <h1 id="title"></h1>
+  <p id="progress" aria-live="polite"></p>
+  <div class="progress" aria-hidden="true"><span id="bar"></span></div>
+</header>
+<main id="app" tabindex="-1"></main>
+<footer>
+  <div class="bar" role="group" aria-label="Settings for this page">
+    <button type="button" id="theme">Use dark colour theme</button>
+    <label>Read-aloud voice <select id="voice"></select></label>
+    <label>Read-aloud speed <input id="speed" type="range" min="0.6" max="1.2" step="0.1" value="0.9"></label>
+    <button type="button" id="stop">Stop reading aloud</button>
+  </div>
+  <nav class="nav" aria-label="Move through this page">
+    <button type="button" id="back">Back to previous screen</button>
+    <button type="button" id="next" class="primary">Next</button>
+  </nav>
+</footer>
+<noscript><p>This page needs JavaScript to show the lesson. Open it in a normal web browser.</p></noscript>
+<script type="application/json" id="sheet-data">{"meta":{"grade":"5","subject":"Science","kicker":"Grade 5 · Science · Test on Wednesday 2 December 2026 (2nd session)","title":"Science revision: Chapters 3 to 6","storageKey":"revision:grade-5/science/2026-12-02-monthly-review","testDate":"Wednesday 2 December 2026","testSession":"2nd session","testLine":"Test: Wednesday 2 December 2026, Science, 2nd session (school timetable, Primary 5 Monthly Tests November 2026).","scopeSummary":"This page covers the Science items on the school list for November 2026: Chapter 3 lessons 3-4 and 3-5 (conditions for germination), Chapter 4 Conditions for Growth, Chapter 5 From Flower to Fruit, and Chapter 6 Human Growth and Reproduction. The source is the Study Science Binder, pages 26 to 39.","howTo":["Press Next to move one idea or one question at a time.","Choose an answer, then press Check my answer. The feedback appears under the question.","Press Read this aloud only when you want the text read to you. Press Stop reading aloud to stop.","No timer is used. Your place and answers are saved on this device.","Press Use dark colour theme in the settings bar to switch between light and dark colours."],"sources":["Study Science Binder, Primary 5, pages 26 to 39 (school book)","Items to be revised for November 2026, Primary 5 (school list)","Primary 5 Monthly Tests November 2026 (timetable)"],"optionsPerMcq":3,"pageOffset":25},"parts":[{"id":"p1-germination","title":"Conditions for germination","lessonLabel":"Lessons 3-4 and 3-5, binder pages 26 and 27","words":[{"term":"Germinate","meaning":"The book's word for the start of a seed's growth. The book says seeds need water to begin germinating.","cite":{"book":"Science binder (Grade 5)","pdf":2,"printed":"27","verifiedBy":"image"}},{"term":"Appropriate temperature","meaning":"A suitable temperature, meaning warmth, that seeds need in order to germinate.","cite":{"book":"Science binder (Grade 5)","pdf":2,"printed":"27","verifiedBy":"image"}},{"term":"Temperature","meaning":"How warm or cold something is.","cite":{"book":"Science binder (Grade 5)","pdf":1,"printed":"26","verifiedBy":"image"}},{"term":"Condition to change","meaning":"The one thing we change on purpose in an experiment. In this experiment it is the temperature.","cite":{"book":"Science binder (Grade 5)","pdf":1,"printed":"26","verifiedBy":"image"}},{"term":"Conditions to keep the same","meaning":"The things we keep equal so that only one thing is different. In this experiment: water, air and brightness.","cite":{"book":"Science binder (Grade 5)","pdf":1,"printed":"26","verifiedBy":"image"}}],"sections":[{"heading":"Warm place or refrigerator (page 26)","blocks":[{"type":"p","text":"Warm Up: make the conditions for water and air the same, and check only the difference in temperature.","cite":{"book":"Science binder (Grade 5)","pdf":1,"printed":"26","verifiedBy":"image"}},{"type":"p","text":"Put cotton moistened with water in two cups, and place a few kidney beans on each. Place cup A in a warm place, and cup B in the refrigerator.","cite":{"book":"Science binder (Grade 5)","pdf":1,"printed":"26","verifiedBy":"image"}},{"type":"p","text":"The inside of the refrigerator is dark, so cup A is covered with a cardboard box to make it dark too. Wooden blocks make a gap so that air can enter.","cite":{"book":"Science binder (Grade 5)","pdf":1,"printed":"26","verifiedBy":"image"}},{"type":"figure","kind":"stack","alt":"Three steps of the temperature test: both cups have water and air, only the temperature changes, and the cups are checked after a few days.","caption":"Warm place or refrigerator, with only the temperature changed.","nodes":[{"label":"Same water and air","text":"Both cups have moistened cotton and air"},{"label":"Only temperature changes","text":"Cup A is warm; cup B is in the refrigerator"},{"label":"Compare after a few days","text":"Check which cup has germinated"}],"cite":{"book":"Science binder (Grade 5)","pdf":1,"printed":"26","verifiedBy":"image"}},{"type":"callout","label":"Key question","text":"What will happen if we put seeds in the refrigerator when they have both water and air?","cite":{"book":"Science binder (Grade 5)","pdf":1,"printed":"26","verifiedBy":"image"}},{"type":"p","text":"By comparing the results, we can find out if there is a proper temperature for seeds to germinate.","cite":{"book":"Science binder (Grade 5)","pdf":1,"printed":"26","verifiedBy":"image"}}]},{"heading":"The three conditions for germination (page 27)","blocks":[{"type":"p","text":"From the results of the experiments so far, three conditions are necessary for seeds to germinate.","cite":{"book":"Science binder (Grade 5)","pdf":2,"printed":"27","verifiedBy":"image"}},{"type":"list","items":["Water: seeds need water to begin germinating.","Air: seeds need air (exposure to air) to germinate.","Appropriate temperature: seeds need a suitable temperature (warmth) to germinate."],"cite":{"book":"Science binder (Grade 5)","pdf":2,"printed":"27","verifiedBy":"image"}},{"type":"callout","label":"Remember","text":"If even one of these conditions is missing, the seeds will not germinate.","cite":{"book":"Science binder (Grade 5)","pdf":2,"printed":"27","verifiedBy":"image"}},{"type":"callout","label":"After germination","text":"Sunlight and fertilizer are needed for growth after germination, but not for germination itself.","cite":{"book":"Science binder (Grade 5)","pdf":2,"printed":"27","verifiedBy":"image"}}]}],"items":[{"id":"g5-p1-01","type":"mcq","section":1,"stem":"Which three conditions does the book say seeds need to germinate?","options":["Sunlight, fertilizer and soil","Water, air and an appropriate temperature","Water, sunlight and fertilizer"],"answer":1,"reason":"Water, air and an appropriate temperature are the three conditions the book lists for germination (binder page 27).","cite":[{"book":"Science binder (Grade 5)","pdf":2,"printed":"27","verifiedBy":"image"}]},{"id":"g5-p1-02","type":"tf","section":1,"stem":"Seeds need sunlight to germinate.","options":["True","False"],"answer":1,"reason":"Sunlight is needed for growth after germination, but the book says it is not needed for germination itself (binder page 27).","cite":[{"book":"Science binder (Grade 5)","pdf":2,"printed":"27","verifiedBy":"image"}]},{"id":"g5-p1-03","type":"mcq","section":0,"stem":"In the temperature experiment, which condition is changed?","options":["The temperature","The water","The air"],"answer":0,"reason":"Only the temperature changes: cup A is in a warm place and cup B is in the refrigerator (binder page 26).","cite":[{"book":"Science binder (Grade 5)","pdf":1,"printed":"26","verifiedBy":"image"}]},{"id":"g5-p1-04","type":"mcq","section":1,"stem":"If even one of the three conditions is missing, what happens to the seeds?","options":["They will not germinate","They still germinate","They grow fruit"],"answer":0,"reason":"If even one condition is missing, the seeds will not germinate (binder page 27).","cite":[{"book":"Science binder (Grade 5)","pdf":2,"printed":"27","verifiedBy":"image"}]},{"id":"g5-p1-05","type":"tf","section":0,"stem":"Temperature means how much water something holds.","options":["True","False"],"answer":1,"reason":"The book defines temperature as how warm or cold something is (binder page 26).","cite":[{"book":"Science binder (Grade 5)","pdf":1,"printed":"26","verifiedBy":"image"}]},{"id":"g5-p1-06","type":"tf","section":1,"stem":"Sunlight and fertilizer are needed for growth after germination.","options":["True","False"],"answer":0,"reason":"The side note on binder page 27 says sunlight and fertilizer are needed for growth after germination.","cite":[{"book":"Science binder (Grade 5)","pdf":2,"printed":"27","verifiedBy":"image"}]},{"id":"g5-p1-think","type":"think","scored":false,"section":0,"stem":"Why does the book keep water and air the same in both cups?","modelAnswer":"So that the only difference between the two cups is the temperature. The book says to keep all the conditions the same except the one being compared (binder page 26).","cite":[{"book":"Science binder (Grade 5)","pdf":1,"printed":"26","verifiedBy":"image"}]}]},{"id":"p2-growth","title":"Sunlight, fertilizer and growth","lessonLabel":"Lessons 4-1 and 4-2 and the Chapter 3 and 4 column, binder pages 28 to 31","words":[{"term":"Nutrients","meaning":"Things plants take in from the soil so that they can grow bigger and stronger.","cite":{"book":"Science binder (Grade 5)","pdf":5,"printed":"30","verifiedBy":"image"}},{"term":"Fertilizer","meaning":"Something that provides nutrients to help plants grow bigger and stronger.","cite":{"book":"Science binder (Grade 5)","pdf":5,"printed":"30","verifiedBy":"image"}},{"term":"Silt","meaning":"Fine, nutrient-packed soil that floods brought from the high mountains of Ethiopia.","cite":{"book":"Science binder (Grade 5)","pdf":6,"printed":"31","verifiedBy":"image"}}],"sections":[{"heading":"Sunlight and growth (lesson 4-1)","blocks":[{"type":"p","text":"Sunlight is important because it helps plants make their own food, which they need for growth.","cite":{"book":"Science binder (Grade 5)","pdf":4,"printed":"29","verifiedBy":"image"}},{"type":"list","items":["Dark green leaves","Thick, strong stems","Healthy growth"],"cite":{"book":"Science binder (Grade 5)","pdf":4,"printed":"29","verifiedBy":"image"}},{"type":"p","text":"To test sunlight, we change only the presence or absence of sunlight. Water, air, temperature and fertilizer stay the same.","cite":{"book":"Science binder (Grade 5)","pdf":4,"printed":"29","verifiedBy":"image"}},{"type":"p","text":"Plant A is placed where it gets plenty of sunlight. Plant B is covered with a dark cardboard box to block the sunlight. Both plants are grown for about one week.","cite":{"book":"Science binder (Grade 5)","pdf":4,"printed":"29","verifiedBy":"image"}},{"type":"figure","kind":"stack","alt":"Two kidney bean plants: Plant A is in sunlight and Plant B is covered with a dark box. After about one week, compare the leaves, stems and growth.","caption":"Comparing growth with and without sunlight (binder page 29).","nodes":[{"label":"Plant A: in sunlight","text":"Plenty of sunlight to make food"},{"label":"Plant B: covered","text":"A dark cardboard box blocks the sunlight"},{"label":"After about one week","text":"Compare leaf colour, stem thickness, growth"}],"cite":{"book":"Science binder (Grade 5)","pdf":4,"printed":"29","verifiedBy":"image"}},{"type":"callout","label":"What we learn","text":"Sunlight helps plants make food and grow healthily after germination. Plants that receive sunlight develop greener leaves and stronger stems.","cite":{"book":"Science binder (Grade 5)","pdf":4,"printed":"29","verifiedBy":"image"}}]},{"heading":"Fertilizer and growth (lesson 4-2)","blocks":[{"type":"p","text":"To test fertilizer, we change only the fertilizer (with or without). Water, sunlight, air and temperature stay the same.","cite":{"book":"Science binder (Grade 5)","pdf":5,"printed":"30","verifiedBy":"image"}},{"type":"p","text":"Pot A gets water only. Pot B gets water mixed with a fixed amount of fertilizer.","cite":{"book":"Science binder (Grade 5)","pdf":5,"printed":"30","verifiedBy":"image"}},{"type":"p","text":"Measure the height of each plant every few days. Record plant height, leaf growth, stem strength and overall growth.","cite":{"book":"Science binder (Grade 5)","pdf":5,"printed":"30","verifiedBy":"image"}},{"type":"callout","label":"What we learn","text":"Fertilizer provides nutrients that help plants grow bigger and stronger. With the right amount, plants can develop larger leaves, stronger stems and greater height.","cite":{"book":"Science binder (Grade 5)","pdf":5,"printed":"30","verifiedBy":"image"}},{"type":"p","text":"Main idea: plants need nutrients, along with water and sunlight, to grow well.","cite":{"book":"Science binder (Grade 5)","pdf":5,"printed":"30","verifiedBy":"image"}}]},{"heading":"The Chapter 3 and 4 column: seeds and soil (page 31)","blocks":[{"type":"p","text":"Seeds can stay asleep for thousands of years when the three conditions for germination are not met.","cite":{"book":"Science binder (Grade 5)","pdf":6,"printed":"31","verifiedBy":"image"}},{"type":"p","text":"Wheat seeds from over 3,000 years ago are sometimes found in the tombs of ancient Egyptian kings. Starch, the energy source needed to germinate, is still inside them.","cite":{"book":"Science binder (Grade 5)","pdf":6,"printed":"31","verifiedBy":"image"}},{"type":"figure","kind":"stack","alt":"Four steps of the journey of stones: big stones travel down the river, change into fine mud, and form soft soil that plant roots can grow in.","caption":"The journey of stones (binder page 31).","nodes":[{"label":"Big, sharp stones","text":"From the upper part of the river"},{"label":"Long travel","text":"Thousands of kilometres down the river"},{"label":"Fine mud","text":"Formed in the lower part of the river"},{"label":"Soft, loose soil","text":"Makes it easy for plant roots to grow"}],"cite":{"book":"Science binder (Grade 5)","pdf":6,"printed":"31","verifiedBy":"image"}},{"type":"p","text":"Each year, floods brought silt, which is fine, nutrient-packed soil from the high mountains of Ethiopia.","cite":{"book":"Science binder (Grade 5)","pdf":6,"printed":"31","verifiedBy":"image"}}]}],"items":[{"id":"g5-p2-01","type":"mcq","section":0,"stem":"What does sunlight help a plant make, which it needs for growth?","options":["Stones","Food","Fertilizer"],"answer":1,"reason":"Sunlight helps plants make their own food, which they need for growth (binder page 29).","cite":[{"book":"Science binder (Grade 5)","pdf":4,"printed":"29","verifiedBy":"image"}]},{"id":"g5-p2-02","type":"tf","section":0,"stem":"Plants that get enough sunlight usually have thin, weak stems.","options":["True","False"],"answer":1,"reason":"Plants that receive enough sunlight usually have thick, strong stems (binder page 29).","cite":[{"book":"Science binder (Grade 5)","pdf":4,"printed":"29","verifiedBy":"image"}]},{"id":"g5-p2-03","type":"mcq","section":0,"stem":"In the sunlight experiment, which plant is covered with a dark cardboard box?","options":["Plant A","Both plants","Plant B"],"answer":2,"reason":"Plant B is covered with a dark cardboard box to block the sunlight (binder page 29).","cite":[{"book":"Science binder (Grade 5)","pdf":4,"printed":"29","verifiedBy":"image"}]},{"id":"g5-p2-04","type":"mcq","section":1,"stem":"In the fertilizer experiment, which pot gets water mixed with fertilizer?","options":["Pot B","Pot A","Both pots"],"answer":0,"reason":"Pot B gets water mixed with a fixed amount of fertilizer (binder page 30).","cite":[{"book":"Science binder (Grade 5)","pdf":5,"printed":"30","verifiedBy":"image"}]},{"id":"g5-p2-05","type":"tf","section":1,"stem":"Fertilizer provides nutrients that help plants grow bigger and stronger.","options":["True","False"],"answer":0,"reason":"The book says fertilizer provides nutrients that help plants grow bigger and stronger (binder page 30).","cite":[{"book":"Science binder (Grade 5)","pdf":5,"printed":"30","verifiedBy":"image"}]},{"id":"g5-p2-06","type":"mcq","section":2,"stem":"What is the name of the fine, nutrient-packed soil that floods brought from Ethiopia?","options":["Sand","Silt","Clay"],"answer":1,"reason":"Floods brought fine, nutrient-packed soil called silt (binder page 31).","cite":[{"book":"Science binder (Grade 5)","pdf":6,"printed":"31","verifiedBy":"image"}]},{"id":"g5-p2-think","type":"think","scored":false,"section":2,"stem":"Why can the wheat seeds in the tombs stay asleep for thousands of years?","modelAnswer":"The seeds stay asleep while the three germination conditions are not met, and the extremely dry air in Egypt stopped them from rotting (binder page 31).","cite":[{"book":"Science binder (Grade 5)","pdf":6,"printed":"31","verifiedBy":"image"}]}]},{"id":"p3-flowers","title":"Flowers and the microscope","lessonLabel":"Lessons 5-1 and 5-2, binder pages 33 and 34","words":[{"term":"Stamen","meaning":"The part in the centre of a male flower that makes yellow pollen.","cite":{"book":"Science binder (Grade 5)","pdf":8,"printed":"33","verifiedBy":"image"}},{"term":"Pistil","meaning":"The part in the centre of a female flower. Its base has a swelling that can become a fruit.","cite":{"book":"Science binder (Grade 5)","pdf":8,"printed":"33","verifiedBy":"image"}},{"term":"Pollen","meaning":"The yellow pollen that a male flower makes.","cite":{"book":"Science binder (Grade 5)","pdf":8,"printed":"33","verifiedBy":"image"}},{"term":"Microscope","meaning":"A tool that makes very tiny things bigger, so that we can see them clearly.","cite":{"book":"Science binder (Grade 5)","pdf":9,"printed":"34","verifiedBy":"image"}},{"term":"Objective lens","meaning":"The lens that magnifies the sample you are looking at.","cite":{"book":"Science binder (Grade 5)","pdf":9,"printed":"34","verifiedBy":"image"}},{"term":"Prepared slide","meaning":"The thing you want to observe, held between two pieces of glass to make it easy to look at.","cite":{"book":"Science binder (Grade 5)","pdf":9,"printed":"34","verifiedBy":"image"}}],"sections":[{"heading":"Male and female flowers (lesson 5-1)","blocks":[{"type":"p","text":"Flowers are important parts of flowering plants. They help plants reproduce and produce fruits and seeds.","cite":{"book":"Science binder (Grade 5)","pdf":8,"printed":"33","verifiedBy":"image"}},{"type":"p","text":"A flower can grow into a fruit, and the fruit contains seeds that can grow into new plants.","cite":{"book":"Science binder (Grade 5)","pdf":8,"printed":"33","verifiedBy":"image"}},{"type":"p","text":"Luffa and pumpkin plants have two types of flowers on one plant.","cite":{"book":"Science binder (Grade 5)","pdf":8,"printed":"33","verifiedBy":"image"}},{"type":"list","items":["Male flower: a stamen in the centre that makes yellow pollen.","Female flower: a pistil in the centre and a swelling at the base that will become a fruit."],"cite":{"book":"Science binder (Grade 5)","pdf":8,"printed":"33","verifiedBy":"image"}},{"type":"figure","kind":"stack","alt":"Three steps: the male flower has a stamen with pollen and no swelling, the female flower has a pistil and a swelling, and the swelling becomes the fruit.","caption":"Male and female luffa flowers (binder page 33).","nodes":[{"label":"Male flower","text":"Stamen makes yellow pollen; no swelling"},{"label":"Female flower","text":"Pistil, and a swelling at the base"},{"label":"The swelling","text":"Becomes the fruit, which contains seeds"}],"cite":{"book":"Science binder (Grade 5)","pdf":8,"printed":"33","verifiedBy":"image"}},{"type":"callout","label":"How to tell them apart","text":"Check for a small, fruit-like swelling just below the petals. The swelling shows a female flower.","cite":{"book":"Science binder (Grade 5)","pdf":8,"printed":"33","verifiedBy":"image"}}]},{"heading":"The microscope (lesson 5-2)","blocks":[{"type":"p","text":"A microscope is used to make very tiny things bigger or larger so that we can see them clearly.","cite":{"book":"Science binder (Grade 5)","pdf":9,"printed":"34","verifiedBy":"image"}},{"type":"list","items":["Put the thing you want to observe on a slide, and add one or two drops of water.","Slowly lower the cover glass from one side so that air bubbles do not get in.","Gently soak up the extra water with filter paper."],"cite":{"book":"Science binder (Grade 5)","pdf":9,"printed":"34","verifiedBy":"image"}},{"type":"callout","label":"Start low","text":"Start with the lowest magnification (the shortest objective lens) to find and focus on the specimen.","cite":{"book":"Science binder (Grade 5)","pdf":9,"printed":"34","verifiedBy":"image"}},{"type":"p","text":"High magnification uses a longer objective lens. The view is larger but darker, and you can see less of the object.","cite":{"book":"Science binder (Grade 5)","pdf":9,"printed":"34","verifiedBy":"image"}},{"type":"figure","kind":"stack","alt":"Two magnifications: low magnification gives a smaller, brighter view, and high magnification gives a larger, darker view of less of the object.","caption":"Low and high magnification (binder page 34).","nodes":[{"label":"Low magnification","text":"Smaller and brighter view; start here"},{"label":"High magnification","text":"Larger and darker view; less of the object"}],"cite":{"book":"Science binder (Grade 5)","pdf":9,"printed":"34","verifiedBy":"image"}}]}],"items":[{"id":"g5-p3-01","type":"mcq","section":0,"stem":"Which part of a male flower makes yellow pollen?","options":["Pistil","Stamen","Petal"],"answer":1,"reason":"The male flower has a stamen in the centre that makes yellow pollen (binder page 33).","cite":[{"book":"Science binder (Grade 5)","pdf":8,"printed":"33","verifiedBy":"image"}]},{"id":"g5-p3-02","type":"mcq","section":0,"stem":"Which part of a female flower grows into a fruit?","options":["The stamen","The yellow pollen","The swelling at the base"],"answer":2,"reason":"The swelling at the base of the female flower will become a fruit (binder page 33).","cite":[{"book":"Science binder (Grade 5)","pdf":8,"printed":"33","verifiedBy":"image"}]},{"id":"g5-p3-03","type":"tf","section":0,"stem":"A female luffa flower has a stamen that makes yellow pollen.","options":["True","False"],"answer":1,"reason":"The male flower has the stamen that makes pollen. The female flower has a pistil and a swelling (binder page 33).","cite":[{"book":"Science binder (Grade 5)","pdf":8,"printed":"33","verifiedBy":"image"}]},{"id":"g5-p3-04","type":"mcq","section":1,"stem":"What does a microscope do?","options":["Makes big things smaller","Carries pollen","Makes tiny things bigger"],"answer":2,"reason":"A microscope makes very tiny things bigger or larger so that we can see them clearly (binder page 34).","cite":[{"book":"Science binder (Grade 5)","pdf":9,"printed":"34","verifiedBy":"image"}]},{"id":"g5-p3-05","type":"mcq","section":1,"stem":"Which magnification should you start with to find and focus on the specimen?","options":["The highest magnification","The middle magnification","The lowest magnification"],"answer":2,"reason":"Start with the lowest magnification, the one with the shortest objective lens (binder page 34).","cite":[{"book":"Science binder (Grade 5)","pdf":9,"printed":"34","verifiedBy":"image"}]},{"id":"g5-p3-06","type":"tf","section":1,"stem":"At high magnification, the view is larger and darker, and you can see less of the object.","options":["True","False"],"answer":0,"reason":"High magnification gives a larger but darker view, and less of the object can be seen (binder page 34).","cite":[{"book":"Science binder (Grade 5)","pdf":9,"printed":"34","verifiedBy":"image"}]},{"id":"g5-p3-think","type":"think","scored":false,"section":1,"stem":"Why should the cover glass be lowered slowly from one side?","modelAnswer":"So that air bubbles do not get in under the glass (binder page 34).","cite":[{"book":"Science binder (Grade 5)","pdf":9,"printed":"34","verifiedBy":"image"}]}]},{"id":"p4-pollination","title":"Pollination and fruit","lessonLabel":"Lesson 5-3, binder page 35","words":[{"term":"Pollination","meaning":"When pollen from a male flower attaches to the tip of a pistil in a female flower.","cite":{"book":"Science binder (Grade 5)","pdf":10,"printed":"35","verifiedBy":"image"}},{"term":"Pollen carriers","meaning":"Bees and other insects, which carry pollen from one flower to another.","cite":{"book":"Science binder (Grade 5)","pdf":10,"printed":"35","verifiedBy":"image"}}],"sections":[{"heading":"What pollination is","blocks":[{"type":"p","text":"To become a fruit, a flower needs pollination.","cite":{"book":"Science binder (Grade 5)","pdf":10,"printed":"35","verifiedBy":"image"}},{"type":"p","text":"After pollination, the base of the pistil becomes a fruit, and seeds are made inside.","cite":{"book":"Science binder (Grade 5)","pdf":10,"printed":"35","verifiedBy":"image"}},{"type":"p","text":"Bees and other insects carry pollen from one flower to another and help with pollination.","cite":{"book":"Science binder (Grade 5)","pdf":10,"printed":"35","verifiedBy":"image"}},{"type":"figure","kind":"stack","alt":"Five steps: pollen reaches the pistil, pollination happens, the base of the pistil grows into a fruit, seeds develop inside, and seeds sprout into new plants.","caption":"How a fruit grows (binder page 35).","nodes":[{"label":"Pollen reaches the pistil","text":"Pollen from a male flower"},{"label":"Pollination happens","text":"Pollen attaches to the tip of the pistil"},{"label":"Base of the pistil grows","text":"It grows into a fruit"},{"label":"Seeds develop","text":"Seeds develop inside the fruit"},{"label":"Seeds sprout","text":"Seeds sprout and grow into new plants"}],"cite":{"book":"Science binder (Grade 5)","pdf":10,"printed":"35","verifiedBy":"image"}}]},{"heading":"The luffa experiment","blocks":[{"type":"p","text":"The materials are two female luffa flower buds that will bloom soon, one male luffa flower, two paper bags, and a small brush or cotton swab.","cite":{"book":"Science binder (Grade 5)","pdf":10,"printed":"35","verifiedBy":"image"}},{"type":"p","text":"Cover both female flowers, A and B, with paper bags.","cite":{"book":"Science binder (Grade 5)","pdf":10,"printed":"35","verifiedBy":"image"}},{"type":"p","text":"When the flowers bloom, remove the bag from Flower A. Use the brush or cotton swab to place pollen from the male flower onto its pistil. Put the bag back on Flower A.","cite":{"book":"Science binder (Grade 5)","pdf":10,"printed":"35","verifiedBy":"image"}},{"type":"p","text":"Keep Flower B covered, so that pollen cannot reach its pistil.","cite":{"book":"Science binder (Grade 5)","pdf":10,"printed":"35","verifiedBy":"image"}},{"type":"callout","label":"Result","text":"After a few days, when the flowers wither, Flower A has grown a fruit and Flower B has not.","cite":{"book":"Science binder (Grade 5)","pdf":10,"printed":"35","verifiedBy":"image"}},{"type":"callout","label":"What we learn","text":"Pollination helps a flower develop into a fruit with seeds inside.","cite":{"book":"Science binder (Grade 5)","pdf":10,"printed":"35","verifiedBy":"image"}}]}],"items":[{"id":"g5-p4-01","type":"mcq","section":0,"stem":"What is it called when pollen from a male flower attaches to the tip of a pistil?","options":["Germination","Transpiration","Pollination"],"answer":2,"reason":"The book calls this pollination (binder page 35).","cite":[{"book":"Science binder (Grade 5)","pdf":10,"printed":"35","verifiedBy":"image"}]},{"id":"g5-p4-02","type":"tf","section":0,"stem":"Pollination is necessary for a flower to become a fruit.","options":["True","False"],"answer":0,"reason":"The book says pollination is necessary for a flower to become a fruit (binder page 35).","cite":[{"book":"Science binder (Grade 5)","pdf":10,"printed":"35","verifiedBy":"image"}]},{"id":"g5-p4-03","type":"mcq","section":1,"stem":"In the luffa experiment, which flower grew a fruit?","options":["Flower B, which was covered","Flower A, which was pollinated","Both flowers equally"],"answer":1,"reason":"Flower A was pollinated and grew a fruit. Flower B was kept covered, so pollen could not reach it (binder page 35).","cite":[{"book":"Science binder (Grade 5)","pdf":10,"printed":"35","verifiedBy":"image"}]},{"id":"g5-p4-04","type":"tf","section":1,"stem":"Pollination makes the stamen grow into a fruit.","options":["True","False"],"answer":1,"reason":"After pollination, the base of the pistil becomes a fruit, not the stamen (binder page 35).","cite":[{"book":"Science binder (Grade 5)","pdf":10,"printed":"35","verifiedBy":"image"}]},{"id":"g5-p4-05","type":"mcq","section":0,"stem":"Which living things carry pollen from one flower to another, according to the book?","options":["Fish in the river","Bees and other insects","Cows and goats"],"answer":1,"reason":"The book says bees and other insects carry pollen from one flower to another (binder page 35).","cite":[{"book":"Science binder (Grade 5)","pdf":10,"printed":"35","verifiedBy":"image"}]},{"id":"g5-p4-think","type":"think","scored":false,"section":1,"stem":"Why was Flower B kept covered in the experiment?","modelAnswer":"To keep pollen from reaching the pistil of Flower B. The book says to keep it covered so that pollen cannot reach its pistil (binder page 35).","cite":[{"book":"Science binder (Grade 5)","pdf":10,"printed":"35","verifiedBy":"image"}]}]},{"id":"p5-human-growth","title":"Human growth and healthy growth","lessonLabel":"Chapter 6, lessons 6-1 to 6-3, binder pages 36 to 39","words":[{"term":"Growth","meaning":"A change that happens to living things. Their bodies become bigger, stronger and more complex as time passes.","cite":{"book":"Science binder (Grade 5)","pdf":12,"printed":"37","verifiedBy":"image"}},{"term":"Infancy","meaning":"The stage that starts at birth, after about 9 months inside the mother's body.","cite":{"book":"Science binder (Grade 5)","pdf":12,"printed":"37","verifiedBy":"image"}},{"term":"Childhood","meaning":"The stage when humans start walking, talking and going to school.","cite":{"book":"Science binder (Grade 5)","pdf":12,"printed":"37","verifiedBy":"image"}},{"term":"Inherit","meaning":"The book's word for getting features from your father and mother.","cite":{"book":"Science binder (Grade 5)","pdf":13,"printed":"38","verifiedBy":"image"}},{"term":"Healthy diet","meaning":"Eating a variety of healthy foods every day, to get the nutrients your body needs.","cite":{"book":"Science binder (Grade 5)","pdf":14,"printed":"39","verifiedBy":"image"}}],"sections":[{"heading":"Stages of human growth (lesson 6-1)","blocks":[{"type":"p","text":"Growth is a change that happens to living organisms like humans, animals and plants.","cite":{"book":"Science binder (Grade 5)","pdf":12,"printed":"37","verifiedBy":"image"}},{"type":"p","text":"As time passes, their bodies become bigger, stronger and more complex. The human body keeps changing through clearly defined stages.","cite":{"book":"Science binder (Grade 5)","pdf":12,"printed":"37","verifiedBy":"image"}},{"type":"list","items":["Infancy: starts at birth, after about 9 months inside the mother's body. Infants depend on their mothers for food, care and protection.","Childhood: humans start walking, talking and going to school. Bones and muscles get stronger.","After childhood: growth continues through youth, adulthood and old age."],"cite":{"book":"Science binder (Grade 5)","pdf":12,"printed":"37","verifiedBy":"image"}},{"type":"figure","kind":"stack","alt":"Four stages of human growth in order: infancy from birth, childhood, youth and adulthood, and old age.","caption":"Stages of human growth (binder page 37).","nodes":[{"label":"Infancy","text":"From birth, after about 9 months inside"},{"label":"Childhood","text":"Walking, talking and going to school"},{"label":"Youth and adulthood","text":"Growth continues after childhood"},{"label":"Old age","text":"Growth continues to old age"}],"cite":{"book":"Science binder (Grade 5)","pdf":12,"printed":"37","verifiedBy":"image"}}]},{"heading":"Parents and children (lesson 6-2)","blocks":[{"type":"p","text":"Every human life begins from a father and a mother.","cite":{"book":"Science binder (Grade 5)","pdf":13,"printed":"38","verifiedBy":"image"}},{"type":"p","text":"Parents take good care of and protect their children until they grow up.","cite":{"book":"Science binder (Grade 5)","pdf":13,"printed":"38","verifiedBy":"image"}},{"type":"p","text":"Children look like their parents because they inherit features from their father and mother.","cite":{"book":"Science binder (Grade 5)","pdf":13,"printed":"38","verifiedBy":"image"}},{"type":"callout","label":"Remember","text":"We inherit many features from our parents, so family members look alike.","cite":{"book":"Science binder (Grade 5)","pdf":13,"printed":"38","verifiedBy":"image"}}]},{"heading":"Conditions for healthy growth (lesson 6-3)","blocks":[{"type":"p","text":"To grow strong and healthy, we need to pay attention to three important conditions.","cite":{"book":"Science binder (Grade 5)","pdf":14,"printed":"39","verifiedBy":"image"}},{"type":"list","items":["Healthy diet: a variety of healthy foods every day, and plenty of water.","Enough sleep: while you sleep, your brain rests and your body is built.","Proper exercise: moving your body makes your heart and muscles stronger."],"cite":{"book":"Science binder (Grade 5)","pdf":14,"printed":"39","verifiedBy":"image"}},{"type":"p","text":"Sleep helps the body grow, improves memory and learning, and gives you energy for the next day.","cite":{"book":"Science binder (Grade 5)","pdf":14,"printed":"39","verifiedBy":"image"}},{"type":"p","text":"Exercise strengthens the heart and muscles, keeps bones strong, helps control weight, and makes you feel happy and active.","cite":{"book":"Science binder (Grade 5)","pdf":14,"printed":"39","verifiedBy":"image"}},{"type":"figure","kind":"stack","alt":"Three conditions for healthy growth: a healthy diet with water every day, enough sleep, and proper exercise.","caption":"Three conditions for healthy growth (binder page 39).","nodes":[{"label":"Healthy diet","text":"A variety of healthy foods, and water every day"},{"label":"Enough sleep","text":"Your brain rests and your body is built"},{"label":"Proper exercise","text":"Makes your heart and muscles stronger"}],"cite":{"book":"Science binder (Grade 5)","pdf":14,"printed":"39","verifiedBy":"image"}}]}],"items":[{"id":"g5-p5-01","type":"mcq","section":0,"stem":"According to the book, what is growth?","options":["Getting taller and nothing else","Bodies becoming bigger, stronger and more complex","Eating a lot of food every day"],"answer":1,"reason":"Growth is a change in which the body becomes bigger, stronger and more complex as time passes (binder page 37).","cite":[{"book":"Science binder (Grade 5)","pdf":12,"printed":"37","verifiedBy":"image"}]},{"id":"g5-p5-02","type":"tf","section":0,"stem":"Infancy starts at birth, after about 9 months inside the mother's body.","options":["True","False"],"answer":0,"reason":"The book gives this as the start of infancy (binder page 37).","cite":[{"book":"Science binder (Grade 5)","pdf":12,"printed":"37","verifiedBy":"image"}]},{"id":"g5-p5-03","type":"mcq","section":0,"stem":"Which stage is the time when humans start walking, talking and going to school?","options":["Infancy","Childhood","Old age"],"answer":1,"reason":"The book describes childhood as the stage when humans start walking, talking and going to school (binder page 37).","cite":[{"book":"Science binder (Grade 5)","pdf":12,"printed":"37","verifiedBy":"image"}]},{"id":"g5-p5-04","type":"tf","section":1,"stem":"Children look like their parents because they inherit features from their father and mother.","options":["True","False"],"answer":0,"reason":"This is the book's explanation of why children look like their parents (binder page 38).","cite":[{"book":"Science binder (Grade 5)","pdf":13,"printed":"38","verifiedBy":"image"}]},{"id":"g5-p5-05","type":"mcq","section":1,"stem":"What do parents do for their children, according to the book?","options":["Choose their school subjects","Take good care of and protect them","Stop them from growing"],"answer":1,"reason":"The book says parents take good care of and protect their children until they grow up (binder page 38).","cite":[{"book":"Science binder (Grade 5)","pdf":13,"printed":"38","verifiedBy":"image"}]},{"id":"g5-p5-06","type":"mcq","section":2,"stem":"Which of these is one of the three conditions for healthy growth?","options":["Watching television","Enough sleep","Sitting still"],"answer":1,"reason":"The three conditions are a healthy diet, enough sleep and proper exercise (binder page 39).","cite":[{"book":"Science binder (Grade 5)","pdf":14,"printed":"39","verifiedBy":"image"}]},{"id":"g5-p5-07","type":"tf","section":2,"stem":"Enough sleep helps the body grow.","options":["True","False"],"answer":0,"reason":"The book says sleep helps the body grow (binder page 39).","cite":[{"book":"Science binder (Grade 5)","pdf":14,"printed":"39","verifiedBy":"image"}]},{"id":"g5-p5-think","type":"think","scored":false,"section":2,"stem":"Name two ways that proper exercise helps the body.","modelAnswer":"It strengthens the heart and muscles, keeps bones strong, helps control weight, or makes you feel happy and active (binder page 39).","cite":[{"book":"Science binder (Grade 5)","pdf":14,"printed":"39","verifiedBy":"image"}]}]}]}</script>
+<script>
+(function(){
+'use strict';
+var D=JSON.parse(document.getElementById('sheet-data').textContent);
+var KEY=D.meta.storageKey;
+var st={screen:0,answers:{},theme:'light'};
+try{var saved=JSON.parse(localStorage.getItem(KEY)||'null');if(saved&&typeof saved==='object'){st.screen=saved.screen|0;st.answers=saved.answers||{};st.theme=saved.theme||'light';}}catch(e){}
+function persist(){try{localStorage.setItem(KEY,JSON.stringify(st));}catch(e){}}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');}
+function sentences(t){var out=[],re=/[^.!?]+[.!?]+["')]?\s*|[^.!?]+$/g,m;while((m=re.exec(t))!==null){if(m[0].trim())out.push(m[0]);}return out;}
+function sp(t){return sentences(t).map(function(s){return '<span class="sp">'+esc(s)+'</span>';}).join('');}
+function readBtn(){return '<button type="button" class="readbtn" data-act="read">Read this aloud</button>';}
+function srcText(c){return c.book+', printed page '+c.printed+' (PDF page '+c.pdf+')'+(c.verifiedBy==='image'?', checked on the page image':'');}
+
+var parts=D.parts,screens=[{type:'cover'}];
+parts.forEach(function(p,i){
+  p.sections.forEach(function(s,j){screens.push({type:'section',part:i,section:j});});
+  p.items.forEach(function(it,j){screens.push({type:'item',part:i,item:j});});
+});
+screens.push({type:'review'});
+screens.push({type:'done'});
+function findScreen(type,part,n){for(var i=0;i<screens.length;i++){var s=screens[i];if(s.type===type&&s.part===part&&(type==='section'?s.section:s.item)===n)return i;}return 0;}
+function partLabel(i){return 'Part '+(i+1)+' of '+parts.length;}
+
+document.getElementById('kicker').textContent=D.meta.kicker;
+document.getElementById('title').textContent=D.meta.title;
+var app=document.getElementById('app');
+
+function blk(inner,cite,withRead){return '<div class="blk">'+inner+(withRead?readBtn():'')+'<p class="cite">Source: '+esc(srcText(cite))+'</p></div>';}
+function renderWords(p){
+  if(!p.words||!p.words.length)return '';
+  var h='<div class="blk"><h3>Words to know</h3><dl>';
+  var seen={};
+  p.words.forEach(function(w){h+='<dt>'+sp(w.term)+'</dt><dd>'+sp(w.meaning)+'</dd>';seen[srcText(w.cite)]=true;});
+  return h+'</dl>'+readBtn()+'<p class="cite">Sources: '+esc(Object.keys(seen).join('; '))+'</p></div>';
+}
+var uid=0;
+function figure(f){
+  var n=f.nodes.length,nodeH=66,gap=f.kind==='stack'?26:12,W=420,pad=6;
+  var H=pad*2+n*nodeH+(n-1)*gap,id='fg'+(++uid);
+  var s='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-labelledby="'+id+'t"><title id="'+id+'t">'+esc(f.alt)+'</title>';
+  s+='<defs><marker id="'+id+'m" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--fg)"/></marker></defs>';
+  f.nodes.forEach(function(nd,i){
+    var y=pad+i*(nodeH+gap);
+    s+='<rect x="6" y="'+y+'" width="'+(W-12)+'" height="'+nodeH+'" rx="12" style="fill:var(--card);stroke:var(--accent);stroke-width:2"/>';
+    s+='<text x="20" y="'+(y+27)+'" font-size="17" font-weight="700" style="fill:var(--fg)">'+esc((i+1)+'. '+nd.label)+'</text>';
+    if(nd.text)s+='<text x="20" y="'+(y+50)+'" font-size="15" style="fill:var(--fg)">'+esc(nd.text)+'</text>';
+    if(f.kind==='stack'&&i<n-1){s+='<line x1="'+(W/2)+'" y1="'+(y+nodeH+2)+'" x2="'+(W/2)+'" y2="'+(y+nodeH+gap-2)+'" style="stroke:var(--fg);stroke-width:2.5" marker-end="url(#'+id+'m)"/>';}
+  });
+  s+='</svg>';
+  var list='<ol>'+f.nodes.map(function(nd){return '<li>'+sp((nd.label)+(nd.text?'. '+nd.text:''))+'</li>';}).join('')+'</ol>';
+  return '<figure>'+s+'<figcaption>'+esc(f.caption)+'</figcaption>'+
+    '<details><summary>Words in this picture</summary><div class="blk">'+list+readBtn()+'</div></details>'+
+    '<p class="cite">Source: '+esc(srcText(f.cite))+'</p></figure>';
+}
+function renderBlock(b){
+  if(b.type==='p')return blk('<p>'+sp(b.text)+'</p>',b.cite,true);
+  if(b.type==='list')return blk('<ul>'+b.items.map(function(t){return '<li>'+sp(t)+'</li>';}).join('')+'</ul>',b.cite,true);
+  if(b.type==='callout')return '<div class="callout"><strong>'+esc(b.label)+'</strong>'+blk('<p>'+sp(b.text)+'</p>',b.cite,true)+'</div>';
+  if(b.type==='figure')return figure(b);
+  return '';
+}
+function renderCover(){
+  var h='<h2 id="h" tabindex="-1">Before you start</h2>';
+  h+='<div class="card"><p>'+esc(D.meta.scopeSummary)+'</p><p>'+esc(D.meta.testLine)+'</p></div>';
+  h+='<h2>What is in this page</h2><ol>';
+  parts.forEach(function(p){h+='<li><strong>'+esc(p.title)+'</strong>: '+p.sections.length+' ideas and '+p.items.length+' questions. <span class="cite">'+esc(p.lessonLabel)+'</span></li>';});
+  h+='</ol><h2>How to use this page</h2><ul>'+D.meta.howTo.map(function(t){return '<li>'+esc(t)+'</li>';}).join('')+'</ul>';
+  h+='<h2>Sources used</h2><ul>'+D.meta.sources.map(function(t){return '<li>'+esc(t)+'</li>';}).join('')+'</ul>';
+  return h;
+}
+function renderSection(scr){
+  var p=parts[scr.part],s=p.sections[scr.section];
+  var h='<h2 id="h" tabindex="-1">'+esc(s.heading)+'</h2>';
+  if(scr.section===0)h+=renderWords(p);
+  s.blocks.forEach(function(b){h+=renderBlock(b);});
+  return h;
+}
+function answerText(it){var t=it.options[it.answer];return it.type==='mcq'?String.fromCharCode(65+it.answer)+'. '+t:t;}
+function renderItem(scr){
+  var p=parts[scr.part],it=p.items[scr.item],a=st.answers[it.id];
+  var h='<h2 id="h" tabindex="-1">'+(it.type==='think'?'Think about it (not scored)':'Check your understanding')+'</h2>';
+  h+='<div class="blk" id="qb"><fieldset><legend class="qstem">'+sp(it.stem)+'</legend>';
+  if(it.type==='think'){
+    h+='<div id="model"></div><button type="button" id="showmodel">Show the book\'s answer</button>';
+    h+=readBtn()+'</fieldset></div>';
+    return h;
+  }
+  var locked=!!(a&&!a.retry);
+  it.options.forEach(function(o,k){
+    var pre=(a&&a.choice===k)?' checked':'';
+    var label=(it.type==='mcq'?String.fromCharCode(65+k)+'. ':'');
+    h+='<label class="opt"><input type="radio" name="q" value="'+k+'"'+pre+(locked?' disabled':'')+'><span>'+esc(label)+sp(o)+'</span></label>';
+  });
+  h+='</fieldset>'+readBtn();
+  if(!locked){h+='<button type="button" class="primary" id="check" disabled>Check my answer</button>';}
+  h+='</div>';
+  if(locked){h+=feedback(it,a);}
+  return h;
+}
+function feedback(it,a){
+  var h='<div class="feedback '+(a.correct?'fb-ok':'fb-try')+'" role="status" tabindex="-1">';
+  if(a.correct){h+='<p class="tag"><span aria-hidden="true">✓</span> Correct.</p><p>'+esc(it.reason)+'</p></div>';return h+'<div class="blk"><button type="button" id="retry">Try this question again</button></div>';}
+  h+='<p class="tag"><span aria-hidden="true">△</span> Not yet.</p><p>The correct answer is <strong>'+esc(answerText(it))+'</strong>.</p><p>'+esc(it.reason)+'</p></div>';
+  return h+'<div class="blk"><button type="button" id="retry">Try this question again</button> <button type="button" id="gosec" data-sec="'+findScreen('section',screens[st.screen].part,it.section)+'">Go back to the explanation</button></div>';
+}
+function renderReview(){
+  var h='<h2 id="h" tabindex="-1">Review your answers</h2><p>Each row shows how your first try went. Press a button to open that question again.</p>';
+  var scored=0,right=0;
+  parts.forEach(function(p,pi){
+    h+='<h3>'+esc(partLabel(pi))+': '+esc(p.title)+'</h3><ul class="review">';
+    p.items.forEach(function(it,k){
+      var a=st.answers[it.id],status;
+      if(it.type==='think'){status='Thinking question, not scored';}
+      else{scored++;if(a){if(a.first)right++;status=a.first?'Correct on the first try':'Not correct on the first try';}else{status='Not answered yet';}}
+      h+='<li>Question '+(k+1)+': '+esc(it.stem)+'<br><span class="cite">'+esc(status)+'</span><br><button type="button" data-sec="'+findScreen('item',pi,k)+'">Open this question</button></li>';
+    });
+    h+='</ul>';
+  });
+  h+='<div class="card"><p><strong>First-try score: '+right+' of '+scored+' questions.</strong></p><p>Thinking questions are not scored.</p></div>';
+  return h;
+}
+function renderDone(){
+  return '<h2 id="h" tabindex="-1">You have reached the end</h2><p>Your answers are saved on this device. Open the review again, or start again from the beginning.</p><button type="button" id="restart">Start again from the beginning</button>';
+}
+function render(){
+  var cur=screens[st.screen],h;
+  if(cur.type==='cover')h=renderCover();
+  else if(cur.type==='section')h=renderSection(cur);
+  else if(cur.type==='item')h=renderItem(cur);
+  else if(cur.type==='review')h=renderReview();
+  else h=renderDone();
+  app.innerHTML=h;
+  var pl='';
+  if(cur.type==='cover')pl='Start here · '+parts.length+' parts';
+  else if(cur.type==='section')pl=partLabel(cur.part)+' · Idea '+(cur.section+1)+' of '+parts[cur.part].sections.length;
+  else if(cur.type==='item')pl=partLabel(cur.part)+' · Question '+(cur.item+1)+' of '+parts[cur.part].items.length;
+  else pl=cur.type==='review'?'Review':'Finished';
+  document.getElementById('progress').textContent=pl;
+  document.getElementById('bar').style.width=(100*st.screen/(screens.length-1))+'%';
+  setNav();
+  window.scrollTo(0,0);
+  var hd=app.querySelector('.feedback')||app.querySelector('#h');if(hd)hd.focus({preventScroll:true});
+}
+function nextLabel(){
+  var n=screens[st.screen+1];
+  if(!n)return null;
+  if(n.type==='section')return n.section===0?'Start '+partLabel(n.part).split(' of')[0]:'Next idea';
+  if(n.type==='item')return n.item===0?'Start the questions for '+partLabel(n.part).split(' of')[0]:'Next question';
+  if(n.type==='review')return 'Go to the review';
+  return 'Finish';
+}
+function setNav(){
+  var b=document.getElementById('back'),nx=document.getElementById('next');
+  b.disabled=st.screen===0;
+  var lbl=nextLabel();
+  nx.disabled=!lbl;
+  nx.textContent=lbl||'Finished';
+}
+function goTo(i){
+  st.screen=Math.max(0,Math.min(i,screens.length-1));
+  persist();stopSpeech();render();
+}
+
+var synth=('speechSynthesis' in window)?window.speechSynthesis:null;
+var voiceSel=document.getElementById('voice'),speed=document.getElementById('speed');
+function fillVoices(){
+  if(!synth)return;
+  var vs=synth.getVoices(),en=vs.filter(function(v){return /^en/i.test(v.lang);}),list=en.length?en:vs;
+  voiceSel.innerHTML='';
+  if(!list.length){var o0=document.createElement('option');o0.textContent='No voice on this device';voiceSel.appendChild(o0);voiceSel.disabled=true;return;}
+  list.forEach(function(v){var o=document.createElement('option');o.value=v.name;o.textContent=v.name+' ('+v.lang+')';voiceSel.appendChild(o);});
+}
+if(synth){fillVoices();synth.onvoiceschanged=fillVoices;}
+else{voiceSel.disabled=true;speed.disabled=true;document.getElementById('stop').disabled=true;}
+function clearMarks(){document.querySelectorAll('.sp.reading').forEach(function(s){s.classList.remove('reading');});}
+function stopSpeech(){if(synth)synth.cancel();clearMarks();}
+function readAloud(btn){
+  if(!synth)return;
+  var spans=btn.parentNode.querySelectorAll('.sp');
+  stopSpeech();
+  var name=voiceSel.value,voice=null,vs=synth.getVoices();
+  for(var i=0;i<vs.length;i++){if(vs[i].name===name){voice=vs[i];break;}}
+  var rate=parseFloat(speed.value)||0.9;
+  Array.prototype.forEach.call(spans,function(s){
+    var u=new SpeechSynthesisUtterance(s.textContent);
+    u.rate=rate;
+    if(voice){u.voice=voice;u.lang=voice.lang;}else{u.lang='en-GB';}
+    u.onstart=function(){clearMarks();s.classList.add('reading');};
+    u.onend=function(){s.classList.remove('reading');};
+    u.onerror=function(){s.classList.remove('reading');};
+    synth.speak(u);
+  });
+}
+document.getElementById('stop').addEventListener('click',stopSpeech);
+
+app.addEventListener('click',function(e){
+  var t=e.target.closest('button');if(!t)return;
+  var act=t.getAttribute('data-act');
+  if(act==='read'){readAloud(t);return;}
+  if(t.id==='check'){
+    var sel=app.querySelector('input[name="q"]:checked');if(!sel)return;
+    var cur=screens[st.screen],it=parts[cur.part].items[cur.item],prev=st.answers[it.id]||{};
+    var choice=parseInt(sel.value,10),ok=choice===it.answer;
+    var first=prev.first===undefined?ok:prev.first;
+    st.answers[it.id]={choice:choice,correct:ok,first:first,retry:false};
+    persist();render();return;
+  }
+  if(t.id==='retry'){
+    var cur2=screens[st.screen],it2=parts[cur2.part].items[cur2.item];
+    st.answers[it2.id]=Object.assign({},st.answers[it2.id],{retry:true});
+    persist();render();return;
+  }
+  if(t.id==='gosec'||t.hasAttribute('data-sec')){goTo(parseInt(t.getAttribute('data-sec'),10));return;}
+  if(t.id==='showmodel'){
+    var cur3=screens[st.screen],it3=parts[cur3.part].items[cur3.item];
+    var m=document.getElementById('model');
+    m.innerHTML='<div class="callout"><strong>Book answer (not scored)</strong><p>'+sp(it3.modelAnswer)+'</p><p class="cite">Source: '+esc(srcText(it3.cite[0]))+'</p></div>'+readBtn();
+    t.disabled=true;return;
+  }
+  if(t.id==='restart'){st={screen:0,answers:{},theme:st.theme};persist();stopSpeech();render();return;}
+});
+
+document.getElementById('back').addEventListener('click',function(){if(st.screen>0)goTo(st.screen-1);});
+document.getElementById('next').addEventListener('click',function(){if(st.screen<screens.length-1)goTo(st.screen+1);});
+document.getElementById('theme').addEventListener('click',function(){st.theme=st.theme==='dark'?'light':'dark';applyTheme();persist();});
+function applyTheme(){
+  document.documentElement.setAttribute('data-theme',st.theme==='dark'?'dark':'light');
+  document.getElementById('theme').textContent=st.theme==='dark'?'Use light colour theme':'Use dark colour theme';
+}
+app.addEventListener('change',function(e){
+  if(e.target&&e.target.name==='q'){var c=document.getElementById('check');if(c)c.disabled=false;}
+});
+if(st.screen>=screens.length)st.screen=0;
+applyTheme();
+render();
+})();
+</script>
+</body>
+</html>

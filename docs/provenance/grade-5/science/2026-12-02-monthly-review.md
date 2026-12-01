@@ -1,0 +1,86 @@
+# Grade 5 Science revision, Wednesday 2 December 2026 (2nd session): sources and checks
+
+Checked: 1 December 2026. Page: `grade-5/science/assessments/2026-12-02-monthly-review.html`. Content data: `tools/source/revision/grade-5-science-2026-12-02-monthly-review.json`.
+
+## Scope
+
+- School list: `grade-5/schedules/sources/toddle/Items to be revised for November 2026 Primary 5_789578.pdf`. Science: Chapter 3 lessons 3-4 and 3-5, Chapters 4 to 6. Binder pages 26 to 39.
+- Timetable: `grade-5/schedules/sources/toddle/Primary 5 Monthly Tests November 2026_749715.pdf`. Wednesday 2/12/2026, Science, 2nd session.
+- Binder: `grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf`. Printed page = PDF page + 25 (printed 26 is PDF page 1, printed 39 is PDF page 14).
+
+## How the pages were checked
+
+- Pages cited: printed 26, 27, 29, 30, 31, 33, 34, 35, 37, 38, 39. Each was rendered at 80 dpi and read as an image (`verifiedBy: image`).
+- The mapping from printed to PDF page was confirmed on the renders. The pollination result on printed page 35 was also checked at 150 dpi, because the flower result is small in the 80 dpi render.
+- The child's handwriting on printed pages 27 and 34 (ticks, table answers and notes) was not transcribed. The sheet uses only the printed text.
+- Figures on the sheet (drawn in SVG) reproduce the book's steps or labels. None copies the book's artwork.
+
+## Answer key
+
+Each scored item is a multiple-choice or True/False question. Its answer is stated on the cited page. A False statement is one the page contradicts directly. The "thinking" items are not scored; their model answers are worked out from the cited sentences and are labelled as such on the sheet.
+
+| Item | Answer | Printed page (PDF page) | Status |
+|---|---|---|---|
+| g5-p1-01 | Water, air and an appropriate temperature | 27 (2) | stated |
+| g5-p1-02 | False | 27 (2) | contradicted on the page |
+| g5-p1-03 | The temperature | 26 (1) | stated |
+| g5-p1-04 | They will not germinate | 27 (2) | stated |
+| g5-p1-05 | False | 26 (1) | contradicted on the page |
+| g5-p1-06 | True | 27 (2) | stated |
+| g5-p1-think | model answer | 26 (1) | not scored, worked out from the page |
+| g5-p2-01 | Food | 29 (4) | stated |
+| g5-p2-02 | False | 29 (4) | contradicted on the page |
+| g5-p2-03 | Plant B | 29 (4) | stated |
+| g5-p2-04 | Pot B | 30 (5) | stated |
+| g5-p2-05 | True | 30 (5) | stated |
+| g5-p2-06 | Silt | 31 (6) | stated |
+| g5-p2-think | model answer | 31 (6) | not scored, worked out from the page |
+| g5-p3-01 | Stamen | 33 (8) | stated |
+| g5-p3-02 | The swelling at the base | 33 (8) | stated |
+| g5-p3-03 | False | 33 (8) | contradicted on the page |
+| g5-p3-04 | Makes tiny things bigger | 34 (9) | stated |
+| g5-p3-05 | The lowest magnification | 34 (9) | stated |
+| g5-p3-06 | True | 34 (9) | stated |
+| g5-p3-think | model answer | 34 (9) | not scored, worked out from the page |
+| g5-p4-01 | Pollination | 35 (10) | stated |
+| g5-p4-02 | True | 35 (10) | stated |
+| g5-p4-03 | Flower A, which was pollinated | 35 (10) | stated (result shown on the page) |
+| g5-p4-04 | False | 35 (10) | contradicted on the page |
+| g5-p4-05 | Bees and other insects | 35 (10) | stated |
+| g5-p4-think | model answer | 35 (10) | not scored, worked out from the page |
+| g5-p5-01 | Bodies becoming bigger, stronger and more complex | 37 (12) | stated |
+| g5-p5-02 | True | 37 (12) | stated |
+| g5-p5-03 | Childhood | 37 (12) | stated |
+| g5-p5-04 | True | 38 (13) | stated |
+| g5-p5-05 | Take good care of and protect them | 38 (13) | stated |
+| g5-p5-06 | Enough sleep | 39 (14) | stated |
+| g5-p5-07 | True | 39 (14) | stated |
+| g5-p5-think | model answer | 39 (14) | not scored, worked out from the page |
+
+Notes on the key:
+
+- Wrong options are distractors written for this sheet. Each correct option is stated on the page.
+- Grade 5 MCQ items have three options each. The school's option count is not confirmed (see open items).
+- The sheet's "Germinate" entry follows the book's own use of the word on printed page 27. The book does not give a separate definition.
+
+## Converted question types
+
+None. Every scored item is a multiple-choice or True/False statement drawn from the book's own sentences. No booklet question was converted.
+
+## Parent-check items
+
+None. Every scored item has a stated answer on a cited page.
+
+## Checks run on 1 December 2026
+
+- `node tools/check/revision-sheet.mjs`: passed (5 parts, 30 scored items, 5 thinking items).
+- `node tools/check/pack.mjs`: passed at 390 and 820 pixels. This check tests only the first screen of this engine, because it was written for a different page layout.
+- `node tools/check/revision-sheet-clicks.mjs`: passed at 390 and 820 pixels. It went through all 50 steps and all 35 question screens, answered each question wrong then right, found no sideways scrolling and no page or console errors, and confirmed that progress is saved and survives a reload.
+- A figure screen was screenshot at 390 pixels and read: the figure and its source line render correctly.
+
+## Open items
+
+- The school's number of options for multiple-choice questions is not recorded. Three options are used.
+- The inclusion team's session length, colour and read-aloud settings are not recorded. The defaults are used: no timer, a light theme that can be changed, and reading aloud only when asked.
+- No interest theme was added, because the team's agreement to one is not recorded.
+- The published GitHub Pages address was not checked through the GitHub API, which returned HTTP 403 for Pages settings. It is to be confirmed by opening the published link after the push.

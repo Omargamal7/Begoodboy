@@ -2,6 +2,11 @@
 
 Each HTML file contains its own code. The English fieldbooks and older assessment packs also embed their original page images; the new October subject summaries link to original school source files instead of embedding the PDFs. Download the individual file and open it in a browser.
 
+## December test revision
+
+- Grade 5 · [Science revision: Chapters 3 to 6, test on Wednesday 2 December 2026](../grade-5/science/assessments/2026-12-02-monthly-review.html) ([sources and checks](provenance/grade-5/science/2026-12-02-monthly-review.md))
+- Grade 6 · [Science revision: Chapters 4 to 7, test on Wednesday 2 December 2026](../grade-6/science/assessments/2026-12-02-monthly-review.html) ([sources and checks](provenance/grade-6/science/2026-12-02-monthly-review.md))
+
 ## November practice
 
 - Grade 5 · [Arabic: Al-Maf'ul li-Ajlih (المفعول لأجله) interactive guide & practice](../grade-5/arabic/packs/maful-li-ajlih-practice.html)
