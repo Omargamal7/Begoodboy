@@ -111,4 +111,8 @@ Changes made to book wording (listed so they can be checked):
 - g6-p3-hw05 was reworded from the booklet's false statement ("should be tested immediately without any preparation") into a true statement, because the True/False rule bans words such as "without". The answer follows the booklet's preparation steps (binder page 101).
 - Two distractors were lengthened in g6-p3-hw10 so the correct option is not the longest.
 
-Not yet added (still to do): Chapter 6 homework (binder pages 106 to 110); Chapter 7 homework (binder pages 111 to 115); the Ministry assessment book; the monthly exam model answers; the El-Moasser guide answers for the chapter and exam items.
+Chapter 6 items added so far from binder page 107 (Try and Exercise): g6-p4-hw01 to hw04 (transpiration) and g6-p5-hw01 to hw02 (path of water). Their keys are the school answers on El-Moasser answer book PDF page 19 (printed page 17, section "Questions of the School Book, Lessons 1 and 2"), checked on the image. The scored total is now 106. The wording of each item follows the binder; the distractors are invented wrong statements.
+
+Chapter 6 binder pages 106 and 108 have no verified key yet (their questions are not in the school answer book pages checked so far), so they are not added.
+
+Not yet added (still to do): Chapter 6 binder pages 106 and 108 (keys still to find); Chapter 7 homework (binder pages 109 to 115); the Ministry assessment book; the monthly exam model answers; the El-Moasser guide answers for the chapter and exam items.
