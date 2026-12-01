@@ -52,6 +52,12 @@ if (!Array.isArray(D.meta.howTo) || !D.meta.howTo.length) fail('meta.howTo missi
 if (!Array.isArray(D.meta.sources) || !D.meta.sources.length) fail('meta.sources missing');
 if (D.meta.optionsPerMcq !== 3) fail('meta.optionsPerMcq must be 3 (guide default; school count not confirmed)');
 
+for (const t of D.meta.tabs || []) {
+  if (!t.label || t.label.length > 10) fail(`meta.tabs: label required, at most 10 characters (${t.label})`);
+  if (!t.name) fail(`meta.tabs ${t.label}: name required`);
+  if (!Array.isArray(t.parts) || !t.parts.length) fail(`meta.tabs ${t.label}: parts required`);
+  for (const id of t.parts || []) if (!(D.parts || []).some((p) => p.id === id && p.practice !== true)) fail(`meta.tabs ${t.label}: no lesson part ${id}`);
+}
 const ids = new Set();
 const stems = new Set();
 const answerIndex = [];

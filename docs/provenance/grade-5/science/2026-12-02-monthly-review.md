@@ -127,4 +127,4 @@ Scored total: 65. Checks: `revision-sheet.mjs` passed; `revision-sheet-clicks.mj
 - The binder homework items moved out of the lesson parts into separate "Homework practice" parts at the end, grouped by lesson. Their ids, wording and keys are unchanged. Each one keeps a link back to the lesson explanation it belongs to (`back` in the content data).
 - After each answer, the feedback now shows the source pages (book, printed page, PDF page), not only the reason.
 - The checker accepts these practice parts: they need an intro and a valid `back` link for every item, and they have no words, ideas or pictures of their own.
-- A tab row at the top of every screen (Contents, Lessons, Homework, Results) jumps straight to the menu, the lessons, the homework practice or the results, from any screen. It stays visible while scrolling and fits on one line at 320 and 390 pixels.
+- A tab row at the top of every screen follows the chapter tabs used on the other study pages: Start, one tab per chapter (from `meta.tabs`), Homework and Results. It jumps there from any screen, highlights the current chapter, and stays visible while scrolling; it fits at 320 and 390 pixels.

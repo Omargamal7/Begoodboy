@@ -61,9 +61,10 @@ ul.review li{border-bottom:1px solid var(--line);padding:8px 0}
 .nav button{flex:1;margin:0}
 .sr-only{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
-.tabs{position:sticky;top:0;z-index:3;background:var(--bg);max-width:760px;margin:0 auto;padding:6px 16px;display:flex;gap:6px;flex-wrap:wrap;border-bottom:1px solid var(--line)}
-.tabs button{flex:1 1 auto;min-width:0;min-height:44px;margin:0;padding:6px 4px;font-size:15px;white-space:nowrap;overflow-wrap:normal;word-break:keep-all}
+.tabs{position:sticky;top:0;z-index:3;background:var(--bg);max-width:760px;margin:0 auto;padding:6px 16px;display:grid;grid-template-columns:repeat(4,1fr);gap:6px;border-bottom:1px solid var(--line)}
+.tabs button{min-width:0;min-height:44px;margin:0;padding:6px 4px;font-size:15px;white-space:nowrap;overflow-wrap:normal;word-break:keep-all}
 .tabs button[aria-current="page"]{background:var(--accent);color:var(--accent-fg)}
+.tabs button[data-tab="homework"]{grid-column:span 2}
 @media (max-width:359px){.tabs{padding:6px 8px;gap:4px}.tabs button{font-size:14px;padding:6px 2px}}
 </style>
 </head>
@@ -74,12 +75,7 @@ ul.review li{border-bottom:1px solid var(--line);padding:8px 0}
   <p id="progress" aria-live="polite"></p>
   <div class="progress" aria-hidden="true"><span id="bar"></span></div>
 </header>
-<nav class="tabs" id="tabs" aria-label="Parts of this page">
-  <button type="button" data-tab="contents">Contents</button>
-  <button type="button" data-tab="lessons">Lessons</button>
-  <button type="button" data-tab="homework">Homework</button>
-  <button type="button" data-tab="results">Results</button>
-</nav>
+<nav class="tabs" id="tabs" aria-label="Chapters and sections of this page"></nav>
 <main id="app" tabindex="-1"></main>
 <footer>
   <div class="bar" role="group" aria-label="Settings for this page">
@@ -122,9 +118,16 @@ function firstScreen(pi){for(var i=0;i<screens.length;i++){var s=screens[i];if(s
 function partIndex(id){for(var i=0;i<parts.length;i++)if(parts[i].id===id)return i;return 0;}
 function partLabel(i){return 'Part '+(i+1)+' of '+parts.length;}
 var firstLesson=-1,firstPractice=-1;parts.forEach(function(p,i){if(p.practice){if(firstPractice<0)firstPractice=i;}else if(firstLesson<0)firstLesson=i;});
+var TABS=[{key:'contents',label:'Start',name:'Contents and how to use this page'}];
+(D.meta.tabs||[]).forEach(function(t,i){TABS.push({key:'ch'+i,label:t.label,name:t.name,parts:t.parts.map(partIndex)});});
+if(!(D.meta.tabs||[]).length)TABS.push({key:'lessons',label:'Lessons',name:'Lessons'});
+if(firstPractice>=0)TABS.push({key:'homework',label:'Homework',name:'Homework and assessment practice'});
+TABS.push({key:'results',label:'Results',name:'Review your answers'});
+document.getElementById('tabs').innerHTML=TABS.map(function(t){return '<button type="button" data-tab="'+t.key+'">'+esc(t.label)+(t.name&&t.name!==t.label?'<span class="sr-only">: '+esc(t.name)+'</span>':'')+'</button>';}).join('');
 var tabBtns=document.querySelectorAll('#tabs button');
-function tabTarget(t){if(t==='contents')return 0;if(t==='lessons')return firstScreen(firstLesson);if(t==='homework')return firstScreen(firstPractice);return screens.length-2;}
-function activeTab(){var c=screens[st.screen];if(c.type==='cover')return 'contents';if(c.type==='review'||c.type==='done')return 'results';return parts[c.part].practice?'homework':'lessons';}
+function tabByKey(k){for(var i=0;i<TABS.length;i++)if(TABS[i].key===k)return TABS[i];return TABS[0];}
+function tabTarget(k){var t=tabByKey(k);if(k==='contents')return 0;if(k==='results')return screens.length-2;if(k==='homework')return firstScreen(firstPractice);if(t.parts)return firstScreen(t.parts[0]);return firstScreen(firstLesson);}
+function activeTab(){var c=screens[st.screen];if(c.type==='cover')return 'contents';if(c.type==='review'||c.type==='done')return 'results';if(parts[c.part].practice)return 'homework';for(var i=0;i<TABS.length;i++)if(TABS[i].parts&&TABS[i].parts.indexOf(c.part)>=0)return TABS[i].key;return 'lessons';}
 function qButton(pi,label){return '<button type="button" data-sec="'+findScreen('item',pi,0)+'">'+esc(label||'Go to the questions for this part')+'</button>';}
 
 document.getElementById('kicker').textContent=D.meta.kicker;
@@ -344,7 +347,6 @@ app.addEventListener('click',function(e){
 });
 
 document.getElementById('tabs').addEventListener('click',function(e){var t=e.target.closest('button');if(t)goTo(tabTarget(t.getAttribute('data-tab')));});
-if(firstPractice<0)document.querySelector('#tabs [data-tab="homework"]').hidden=true;
 document.getElementById('back').addEventListener('click',function(){if(st.screen>0)goTo(st.screen-1);});
 document.getElementById('next').addEventListener('click',function(){if(st.screen<screens.length-1)goTo(st.screen+1);});
 document.getElementById('theme').addEventListener('click',function(){st.theme=st.theme==='dark'?'light':'dark';applyTheme();persist();});

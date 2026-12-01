@@ -11,7 +11,7 @@
     "scopeSummary": "This page covers the Science items on the school list for November 2026: Chapter 3 lessons 3-4 and 3-5 (conditions for germination), Chapter 4 Conditions for Growth, Chapter 5 From Flower to Fruit, and Chapter 6 Human Growth and Reproduction. The source is the Study Science Binder, pages 26 to 39.",
     "howTo": [
       "Press Next to move one idea or one question at a time.",
-      "On the first screen, press Go to the questions to jump straight to a lesson's questions, or start a Homework practice part.",
+      "Use the tabs at the top to jump to a chapter, the homework practice or your results from any screen. On the first screen, Go to the questions opens a lesson's questions straight away.",
       "Choose an answer, then press Check my answer. The feedback appears under the question.",
       "Press Read this aloud only when you want the text read to you. Press Stop reading aloud to stop.",
       "No timer is used. Your place and answers are saved on this device.",
@@ -23,7 +23,38 @@
       "Primary 5 Monthly Tests November 2026 (timetable): grade-5/schedules/sources/toddle/Primary 5 Monthly Tests November 2026_749715.pdf"
     ],
     "optionsPerMcq": 3,
-    "pageOffset": 25
+    "pageOffset": 25,
+    "tabs": [
+      {
+        "label": "Ch 3",
+        "name": "Chapter 3, lessons 3-4 and 3-5, germination",
+        "parts": [
+          "p1-germination"
+        ]
+      },
+      {
+        "label": "Ch 4",
+        "name": "Chapter 4, conditions for growth",
+        "parts": [
+          "p2-growth"
+        ]
+      },
+      {
+        "label": "Ch 5",
+        "name": "Chapter 5, from flower to fruit",
+        "parts": [
+          "p3-flowers",
+          "p4-pollination"
+        ]
+      },
+      {
+        "label": "Ch 6",
+        "name": "Chapter 6, human growth and reproduction",
+        "parts": [
+          "p5-human-growth"
+        ]
+      }
+    ]
   },
   "parts": [
     {
