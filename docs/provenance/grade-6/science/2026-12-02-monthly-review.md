@@ -88,3 +88,18 @@ None. Every scored item has a stated answer on a cited page. Items that the book
 - The inclusion team's session length, colour and read-aloud settings are not recorded. The defaults are used: no timer, a light theme that can be changed, and reading aloud only when asked.
 - No interest theme was added, because the team's agreement to one is not recorded.
 - The published GitHub Pages address was not checked through the GitHub API, which returned HTTP 403 for Pages settings. It is to be confirmed by opening the published link after the push.
+
+## Update: binder homework, chapters 4 and 5
+
+Added from the binder's homework pages (binder pages 94, 96, 98, 99 for Chapter 4; 101 and 103 for Chapter 5). Every new scored item cites the binder page and was checked on the page image.
+
+Answer keys: the school's model answers, chapter 4 model answers (pages 2, 4, 6, 7) and chapter 5 model answers (pages 2 and 4), each checked on its image.
+
+Changes made to book wording (listed so they can be checked):
+- Multiple-choice questions with four printed options were reduced to three by dropping a distractor (g6-p1-hw01, hw02, hw03, hw04, hw05 and g6-p2-hw09, hw10, g6-p3-hw02 and others). The key option is kept.
+- A multi-select question ("choose 2 organs inside the chest", binder page 98) was turned into a single-answer question: g6-p2-hw10.
+- g6-p1-hw07 and hw08 and g6-p3-hw08 and hw09 turn fill-in-the-blank sentences into multiple-choice questions, keeping the booklet wording.
+- g6-p3-hw05 was reworded from the booklet's false statement ("should be tested immediately without any preparation") into a true statement, because the True/False rule bans words such as "without". The answer follows the booklet's preparation steps (binder page 101).
+- Two distractors were lengthened in g6-p3-hw10 so the correct option is not the longest.
+
+Not yet added (still to do): binder homework for Chapter 5 pages 102 and 104 to 105; Chapter 6 homework (binder pages 106 to 110); Chapter 7 homework (binder pages 111 to 115); the Ministry assessment book; the monthly exam model answers; the El-Moasser guide answers for the chapter and exam items.
