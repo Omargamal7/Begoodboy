@@ -91,9 +91,18 @@ None. Every scored item has a stated answer on a cited page. Items that the book
 
 ## Update: binder homework, chapters 4 and 5
 
-Added from the binder's homework pages (binder pages 94, 96, 98, 99 for Chapter 4; 101 and 103 for Chapter 5). Every new scored item cites the binder page and was checked on the page image.
+Added from the binder's homework pages (binder pages 94, 96, 98, 99 for Chapter 4; 101 to 105 for Chapter 5). Every new scored item cites the binder page and was checked on the page image. The scored total is now 100 multiple-choice or True/False items, with 5 unscored thinking items.
 
-Answer keys: the school's model answers, chapter 4 model answers (pages 2, 4, 6, 7) and chapter 5 model answers (pages 2 and 4), each checked on its image.
+Answer keys: the school's model answers, chapter 4 model answers (`grade-6/science/sources/model-answers/chapter 4 model answers.pdf`, pages 2, 4, 6, 7) and chapter 5 model answers (`grade-6/science/sources/toddle/chapter 5 model answers_927088.pdf`, PDF pages 2 to 6), each checked on its image. The chapter 5 model file has no printed page numbers, so the PDF page is given in the citation.
+
+Chapter 5 items added from binder page 102 (starch test, sections D and E), page 104 (complete the following, True or False, scientific terms) and page 105 (what happens when, give reasons). Keys: model answers PDF pages 3, 5 and 6.
+
+Changes made to book wording in the Chapter 5 items (listed so they can be checked):
+- Items g6-p3-hw12 to hw21 (page 102), hw22 to hw36 (page 104) and hw37 to hw46 (page 105) keep the booklet's statement and add "Why?" or "Which term fits?" where the booklet asks for a reason or a term.
+- The True or False statement "Plants stop exchanging gases completely when there is no sunlight." was reworded to "when the sunlight is absent", because the True/False rule bans the word "no". The answer is False, as on the page.
+- The fill-in sentences on page 104 became multiple-choice questions with the booklet wording and the same key.
+- The scientific-term items on page 104 keep the booklet's definition and ask for the term as a choice.
+- Where the booklet's answer is a full sentence (page 102, sections D and E), the distractors are invented wrong statements. They are not taken from any book, so they are marked here as distractors only.
 
 Changes made to book wording (listed so they can be checked):
 - Multiple-choice questions with four printed options were reduced to three by dropping a distractor (g6-p1-hw01, hw02, hw03, hw04, hw05 and g6-p2-hw09, hw10, g6-p3-hw02 and others). The key option is kept.
@@ -102,4 +111,4 @@ Changes made to book wording (listed so they can be checked):
 - g6-p3-hw05 was reworded from the booklet's false statement ("should be tested immediately without any preparation") into a true statement, because the True/False rule bans words such as "without". The answer follows the booklet's preparation steps (binder page 101).
 - Two distractors were lengthened in g6-p3-hw10 so the correct option is not the longest.
 
-Not yet added (still to do): binder homework for Chapter 5 pages 102 and 104 to 105; Chapter 6 homework (binder pages 106 to 110); Chapter 7 homework (binder pages 111 to 115); the Ministry assessment book; the monthly exam model answers; the El-Moasser guide answers for the chapter and exam items.
+Not yet added (still to do): Chapter 6 homework (binder pages 106 to 110); Chapter 7 homework (binder pages 111 to 115); the Ministry assessment book; the monthly exam model answers; the El-Moasser guide answers for the chapter and exam items.
