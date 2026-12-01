@@ -120,3 +120,10 @@ Chapter 7 items added from binder page 111 (Try and Exercise): g6-p6-hw01 to hw0
 No printed key exists in the repo for binder pages 106, 108, 109, 110, 112 and 113 (no school model answers for Chapters 6 and 7, and the guide answers different questions). These pages are not added. Binder pages 114 and 115 are Chapter 8, outside the test scope. Monthly Exam 1 model answers and the 3rd weekly assessment model answers cover Chapters 1 to 3, outside the test scope.
 
 Not yet added (still to do): binder pages 106, 108, 109, 110, 112 and 113 (no printed key in the repo); the Ministry assessment book pages for Chapters 6 and 7 (no printed key).
+
+## Update: layout (questions easier to find)
+
+- The first screen now lists each lesson with two buttons, "Read the ideas" and "Go to the questions". Every idea screen also has a "Go to the questions for this part" button.
+- The binder homework items moved out of the lesson parts into separate "Homework practice" parts at the end, grouped by lesson. Their ids, wording and keys are unchanged. Each one keeps a link back to the lesson explanation it belongs to (`back` in the content data).
+- After each answer, the feedback now shows the source pages (book, printed page, PDF page), not only the reason.
+- The checker accepts these practice parts: they need an intro and a valid `back` link for every item, and they have no words, ideas or pictures of their own.

@@ -120,3 +120,10 @@ A search of every Grade 5 science source in the repo found printed keys for thre
 - No printed key exists in the repo for the other homework pages (binder PDF 54 and 57 to 72, Chapters 4 to 6) or for any page of the Ministry assessment book; the two Ministry books are the same edition and contain no answers. These pages are not used.
 
 Scored total: 65. Checks: `revision-sheet.mjs` passed; `revision-sheet-clicks.mjs` passed at 390 and 820 pixels.
+
+## Update: layout (questions easier to find)
+
+- The first screen now lists each lesson with two buttons, "Read the ideas" and "Go to the questions". Every idea screen also has a "Go to the questions for this part" button.
+- The binder homework items moved out of the lesson parts into separate "Homework practice" parts at the end, grouped by lesson. Their ids, wording and keys are unchanged. Each one keeps a link back to the lesson explanation it belongs to (`back` in the content data).
+- After each answer, the feedback now shows the source pages (book, printed page, PDF page), not only the reason.
+- The checker accepts these practice parts: they need an intro and a valid `back` link for every item, and they have no words, ideas or pictures of their own.

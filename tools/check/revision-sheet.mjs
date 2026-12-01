@@ -61,12 +61,15 @@ if (!Array.isArray(D.parts) || D.parts.length < 4) fail('need at least 4 parts')
 (D.parts || []).forEach((p, pi) => {
   const P = `part ${pi + 1} (${p.id})`;
   if (!p.id || !p.title || !p.lessonLabel) fail(`${P}: id, title and lessonLabel required`);
-  if (!Array.isArray(p.words) || !p.words.length) fail(`${P}: words to know required`);
+  const practice = p.practice === true; // homework practice part: no ideas of its own, each item points back to a lesson
+  if (practice && !p.intro) fail(`${P}: practice part needs an intro`);
+  if (!practice && (!Array.isArray(p.words) || !p.words.length)) fail(`${P}: words to know required`);
   (p.words || []).forEach((w) => {
     if (!w.term || !w.meaning) fail(`${P}: word entry needs term and meaning`);
     checkCite(w.cite, `${P} word "${w.term}"`);
   });
-  if (!Array.isArray(p.sections) || !p.sections.length) fail(`${P}: sections required`);
+  if (practice) p.sections = p.sections || [];
+  else if (!Array.isArray(p.sections) || !p.sections.length) fail(`${P}: sections required`);
   let figures = 0;
   (p.sections || []).forEach((s, si) => {
     const S = `${P} section ${si + 1}`;
@@ -99,7 +102,7 @@ if (!Array.isArray(D.parts) || D.parts.length < 4) fail('need at least 4 parts')
       if (b.type === 'p' || b.type === 'list' || b.type === 'callout') checkCite(b.cite, B);
     });
   });
-  if (figures < 1) fail(`${P}: needs at least one picture next to a key idea`);
+  if (!practice && figures < 1) fail(`${P}: needs at least one picture next to a key idea`);
   if (!Array.isArray(p.items) || p.items.length < 4) fail(`${P}: at least 4 items`);
   (p.items || []).forEach((it, k) => {
     const I = `${P} item ${k + 1} (${it.id})`;
@@ -110,7 +113,10 @@ if (!Array.isArray(D.parts) || D.parts.length < 4) fail('need at least 4 parts')
     const key = it.stem.toLowerCase().replace(/\s+/g, ' ').trim();
     if (stems.has(key)) fail(`${I}: duplicate stem`);
     stems.add(key);
-    if (!Number.isInteger(it.section) || it.section < 0 || it.section >= p.sections.length) fail(`${I}: section index invalid`);
+    if (practice) {
+      const home = (D.parts || []).find((q) => q.id === it.back?.part && q.practice !== true);
+      if (!home || !Number.isInteger(it.back.section) || it.back.section < 0 || it.back.section >= home.sections.length) fail(`${I}: back must name a lesson part and a valid section`);
+    } else if (!Number.isInteger(it.section) || it.section < 0 || it.section >= p.sections.length) fail(`${I}: section index invalid`);
     if (!Array.isArray(it.cite) || !it.cite.length) fail(`${I}: cite required`);
     (it.cite || []).forEach((c) => checkCite(c, I));
 

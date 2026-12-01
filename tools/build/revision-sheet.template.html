@@ -101,13 +101,17 @@ function srcText(c){return c.book+', printed page '+c.printed+' (PDF page '+c.pd
 
 var parts=D.parts,screens=[{type:'cover'}];
 parts.forEach(function(p,i){
-  p.sections.forEach(function(s,j){screens.push({type:'section',part:i,section:j});});
+  if(p.practice)screens.push({type:'pintro',part:i});
+  else p.sections.forEach(function(s,j){screens.push({type:'section',part:i,section:j});});
   p.items.forEach(function(it,j){screens.push({type:'item',part:i,item:j});});
 });
 screens.push({type:'review'});
 screens.push({type:'done'});
 function findScreen(type,part,n){for(var i=0;i<screens.length;i++){var s=screens[i];if(s.type===type&&s.part===part&&(type==='section'?s.section:s.item)===n)return i;}return 0;}
+function firstScreen(pi){for(var i=0;i<screens.length;i++){var s=screens[i];if(s.part===pi&&(s.type==='pintro'||s.type==='section'))return i;}return 0;}
+function partIndex(id){for(var i=0;i<parts.length;i++)if(parts[i].id===id)return i;return 0;}
 function partLabel(i){return 'Part '+(i+1)+' of '+parts.length;}
+function qButton(pi,label){return '<button type="button" data-sec="'+findScreen('item',pi,0)+'">'+esc(label||'Go to the questions for this part')+'</button>';}
 
 document.getElementById('kicker').textContent=D.meta.kicker;
 document.getElementById('title').textContent=D.meta.title;
@@ -150,9 +154,15 @@ function renderBlock(b){
 function renderCover(){
   var h='<h2 id="h" tabindex="-1">Before you start</h2>';
   h+='<div class="card"><p>'+esc(D.meta.scopeSummary)+'</p><p>'+esc(D.meta.testLine)+'</p></div>';
-  h+='<h2>What is in this page</h2><ol>';
-  parts.forEach(function(p){h+='<li><strong>'+esc(p.title)+'</strong>: '+p.sections.length+' ideas and '+p.items.length+' questions. <span class="cite">'+esc(p.lessonLabel)+'</span></li>';});
-  h+='</ol><h2>How to use this page</h2><ul>'+D.meta.howTo.map(function(t){return '<li>'+esc(t)+'</li>';}).join('')+'</ul>';
+  h+='<h2>Lessons: ideas, then questions</h2><ol>';
+  parts.forEach(function(p,pi){if(p.practice)return;h+='<li><strong>'+esc(p.title)+'</strong>: '+p.sections.length+' ideas and '+p.items.length+' questions. <span class="cite">'+esc(p.lessonLabel)+'</span><br><button type="button" data-sec="'+firstScreen(pi)+'">Read the ideas</button> '+qButton(pi,'Go to the questions')+'</li>';});
+  h+='</ol>';
+  if(parts.some(function(p){return p.practice;})){
+    h+='<h2>Homework and assessment practice</h2><p>Questions from the binder homework pages, checked with the school\'s answer pages.</p><ol>';
+    parts.forEach(function(p,pi){if(!p.practice)return;h+='<li><strong>'+esc(p.title)+'</strong>: '+p.items.length+' questions. <span class="cite">'+esc(p.lessonLabel)+'</span><br>'+qButton(pi,'Start these questions')+'</li>';});
+    h+='</ol>';
+  }
+  h+='<h2>How to use this page</h2><ul>'+D.meta.howTo.map(function(t){return '<li>'+esc(t)+'</li>';}).join('')+'</ul>';
   h+='<h2>Sources used</h2><ul>'+D.meta.sources.map(function(t){return '<li>'+esc(t)+'</li>';}).join('')+'</ul>';
   return h;
 }
@@ -161,7 +171,12 @@ function renderSection(scr){
   var h='<h2 id="h" tabindex="-1">'+esc(s.heading)+'</h2>';
   if(scr.section===0)h+=renderWords(p);
   s.blocks.forEach(function(b){h+=renderBlock(b);});
-  return h;
+  return h+'<div class="blk">'+qButton(scr.part)+'</div>';
+}
+function renderPintro(scr){
+  var p=parts[scr.part];
+  return '<h2 id="h" tabindex="-1">'+esc(p.title)+'</h2><div class="card"><p>'+sp(p.intro)+'</p><p class="cite">'+esc(p.lessonLabel)+'</p></div>'+
+    '<p>'+p.items.length+' questions. After each answer, the source page is shown, and you can go back to the lesson it comes from.</p><div class="blk">'+qButton(scr.part,'Start these questions')+'</div>';
 }
 function answerText(it){var t=it.options[it.answer];return it.type==='mcq'?String.fromCharCode(65+it.answer)+'. '+t:t;}
 function renderItem(scr){
@@ -185,11 +200,13 @@ function renderItem(scr){
   if(locked){h+=feedback(it,a);}
   return h;
 }
+function explainScreen(it){return it.back?findScreen('section',partIndex(it.back.part),it.back.section):findScreen('section',screens[st.screen].part,it.section);}
 function feedback(it,a){
+  var src='<p class="cite">Source: '+esc(it.cite.map(srcText).join('; '))+'</p>';
   var h='<div class="feedback '+(a.correct?'fb-ok':'fb-try')+'" role="status" tabindex="-1">';
-  if(a.correct){h+='<p class="tag"><span aria-hidden="true">✓</span> Correct.</p><p>'+esc(it.reason)+'</p></div>';return h+'<div class="blk"><button type="button" id="retry">Try this question again</button></div>';}
-  h+='<p class="tag"><span aria-hidden="true">△</span> Not yet.</p><p>The correct answer is <strong>'+esc(answerText(it))+'</strong>.</p><p>'+esc(it.reason)+'</p></div>';
-  return h+'<div class="blk"><button type="button" id="retry">Try this question again</button> <button type="button" id="gosec" data-sec="'+findScreen('section',screens[st.screen].part,it.section)+'">Go back to the explanation</button></div>';
+  if(a.correct){h+='<p class="tag"><span aria-hidden="true">✓</span> Correct.</p><p>'+esc(it.reason)+'</p>'+src+'</div>';return h+'<div class="blk"><button type="button" id="retry">Try this question again</button></div>';}
+  h+='<p class="tag"><span aria-hidden="true">△</span> Not yet.</p><p>The correct answer is <strong>'+esc(answerText(it))+'</strong>.</p><p>'+esc(it.reason)+'</p>'+src+'</div>';
+  return h+'<div class="blk"><button type="button" id="retry">Try this question again</button> <button type="button" id="gosec" data-sec="'+explainScreen(it)+'">Go back to the explanation</button></div>';
 }
 function renderReview(){
   var h='<h2 id="h" tabindex="-1">Review your answers</h2><p>Each row shows how your first try went. Press a button to open that question again.</p>';
@@ -214,6 +231,7 @@ function render(){
   var cur=screens[st.screen],h;
   if(cur.type==='cover')h=renderCover();
   else if(cur.type==='section')h=renderSection(cur);
+  else if(cur.type==='pintro')h=renderPintro(cur);
   else if(cur.type==='item')h=renderItem(cur);
   else if(cur.type==='review')h=renderReview();
   else h=renderDone();
@@ -221,6 +239,7 @@ function render(){
   var pl='';
   if(cur.type==='cover')pl='Start here · '+parts.length+' parts';
   else if(cur.type==='section')pl=partLabel(cur.part)+' · Idea '+(cur.section+1)+' of '+parts[cur.part].sections.length;
+  else if(cur.type==='pintro')pl=partLabel(cur.part)+' · Homework practice';
   else if(cur.type==='item')pl=partLabel(cur.part)+' · Question '+(cur.item+1)+' of '+parts[cur.part].items.length;
   else pl=cur.type==='review'?'Review':'Finished';
   document.getElementById('progress').textContent=pl;
@@ -233,6 +252,7 @@ function nextLabel(){
   var n=screens[st.screen+1];
   if(!n)return null;
   if(n.type==='section')return n.section===0?'Start '+partLabel(n.part).split(' of')[0]:'Next idea';
+  if(n.type==='pintro')return 'Start '+partLabel(n.part).split(' of')[0];
   if(n.type==='item')return n.item===0?'Start the questions for '+partLabel(n.part).split(' of')[0]:'Next question';
   if(n.type==='review')return 'Go to the review';
   return 'Finish';
