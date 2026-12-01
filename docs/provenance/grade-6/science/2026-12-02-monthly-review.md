@@ -127,3 +127,4 @@ Not yet added (still to do): binder pages 106, 108, 109, 110, 112 and 113 (no pr
 - The binder homework items moved out of the lesson parts into separate "Homework practice" parts at the end, grouped by lesson. Their ids, wording and keys are unchanged. Each one keeps a link back to the lesson explanation it belongs to (`back` in the content data).
 - After each answer, the feedback now shows the source pages (book, printed page, PDF page), not only the reason.
 - The checker accepts these practice parts: they need an intro and a valid `back` link for every item, and they have no words, ideas or pictures of their own.
+- A tab row at the top of every screen (Contents, Lessons, Homework, Results) jumps straight to the menu, the lessons, the homework practice or the results, from any screen. It stays visible while scrolling and fits on one line at 320 and 390 pixels.

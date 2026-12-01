@@ -61,6 +61,10 @@ ul.review li{border-bottom:1px solid var(--line);padding:8px 0}
 .nav button{flex:1;margin:0}
 .sr-only{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+.tabs{position:sticky;top:0;z-index:3;background:var(--bg);max-width:760px;margin:0 auto;padding:6px 16px;display:flex;gap:6px;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+.tabs button{flex:1 1 auto;min-width:0;min-height:44px;margin:0;padding:6px 4px;font-size:15px;white-space:nowrap;overflow-wrap:normal;word-break:keep-all}
+.tabs button[aria-current="page"]{background:var(--accent);color:var(--accent-fg)}
+@media (max-width:359px){.tabs{padding:6px 8px;gap:4px}.tabs button{font-size:14px;padding:6px 2px}}
 </style>
 </head>
 <body>
@@ -70,6 +74,12 @@ ul.review li{border-bottom:1px solid var(--line);padding:8px 0}
   <p id="progress" aria-live="polite"></p>
   <div class="progress" aria-hidden="true"><span id="bar"></span></div>
 </header>
+<nav class="tabs" id="tabs" aria-label="Parts of this page">
+  <button type="button" data-tab="contents">Contents</button>
+  <button type="button" data-tab="lessons">Lessons</button>
+  <button type="button" data-tab="homework">Homework</button>
+  <button type="button" data-tab="results">Results</button>
+</nav>
 <main id="app" tabindex="-1"></main>
 <footer>
   <div class="bar" role="group" aria-label="Settings for this page">
@@ -111,6 +121,10 @@ function findScreen(type,part,n){for(var i=0;i<screens.length;i++){var s=screens
 function firstScreen(pi){for(var i=0;i<screens.length;i++){var s=screens[i];if(s.part===pi&&(s.type==='pintro'||s.type==='section'))return i;}return 0;}
 function partIndex(id){for(var i=0;i<parts.length;i++)if(parts[i].id===id)return i;return 0;}
 function partLabel(i){return 'Part '+(i+1)+' of '+parts.length;}
+var firstLesson=-1,firstPractice=-1;parts.forEach(function(p,i){if(p.practice){if(firstPractice<0)firstPractice=i;}else if(firstLesson<0)firstLesson=i;});
+var tabBtns=document.querySelectorAll('#tabs button');
+function tabTarget(t){if(t==='contents')return 0;if(t==='lessons')return firstScreen(firstLesson);if(t==='homework')return firstScreen(firstPractice);return screens.length-2;}
+function activeTab(){var c=screens[st.screen];if(c.type==='cover')return 'contents';if(c.type==='review'||c.type==='done')return 'results';return parts[c.part].practice?'homework':'lessons';}
 function qButton(pi,label){return '<button type="button" data-sec="'+findScreen('item',pi,0)+'">'+esc(label||'Go to the questions for this part')+'</button>';}
 
 document.getElementById('kicker').textContent=D.meta.kicker;
@@ -243,6 +257,7 @@ function render(){
   else if(cur.type==='item')pl=partLabel(cur.part)+' · Question '+(cur.item+1)+' of '+parts[cur.part].items.length;
   else pl=cur.type==='review'?'Review':'Finished';
   document.getElementById('progress').textContent=pl;
+  var at=activeTab();Array.prototype.forEach.call(tabBtns,function(b){if(b.getAttribute('data-tab')===at)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');});
   document.getElementById('bar').style.width=(100*st.screen/(screens.length-1))+'%';
   setNav();
   window.scrollTo(0,0);
@@ -328,6 +343,8 @@ app.addEventListener('click',function(e){
   if(t.id==='restart'){st={screen:0,answers:{},theme:st.theme};persist();stopSpeech();render();return;}
 });
 
+document.getElementById('tabs').addEventListener('click',function(e){var t=e.target.closest('button');if(t)goTo(tabTarget(t.getAttribute('data-tab')));});
+if(firstPractice<0)document.querySelector('#tabs [data-tab="homework"]').hidden=true;
 document.getElementById('back').addEventListener('click',function(){if(st.screen>0)goTo(st.screen-1);});
 document.getElementById('next').addEventListener('click',function(){if(st.screen<screens.length-1)goTo(st.screen+1);});
 document.getElementById('theme').addEventListener('click',function(){st.theme=st.theme==='dark'?'light':'dark';applyTheme();persist();});
