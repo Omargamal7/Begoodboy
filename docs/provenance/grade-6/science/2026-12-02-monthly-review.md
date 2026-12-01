@@ -115,4 +115,8 @@ Chapter 6 items added so far from binder page 107 (Try and Exercise): g6-p4-hw01
 
 Chapter 6 binder pages 106 and 108 have no verified key yet (their questions are not in the school answer book pages checked so far), so they are not added.
 
-Not yet added (still to do): Chapter 6 binder pages 106 and 108 (keys still to find); Chapter 7 homework (binder pages 109 to 115); the Ministry assessment book; the monthly exam model answers; the El-Moasser guide answers for the chapter and exam items.
+Chapter 7 items added from binder page 111 (Try and Exercise): g6-p6-hw01 to hw06. Keys: El-Moasser answer guide PDF page 20 (printed page 18), section "Questions of the School Book, Lessons 1 and 2" of Chapter 7, checked on the image. The arrange-the-chain question became a choice of three orders; Exercise 2 (1) had two printed options, so one invented wrong option was added. Earlier El-Moasser citations are now labelled "El-Moasser answer guide (answers to the school book questions)". Scored total: 112.
+
+No printed key exists in the repo for binder pages 106, 108, 109, 110, 112 and 113 (no school model answers for Chapters 6 and 7, and the guide answers different questions). These pages are not added. Binder pages 114 and 115 are Chapter 8, outside the test scope. Monthly Exam 1 model answers and the 3rd weekly assessment model answers cover Chapters 1 to 3, outside the test scope.
+
+Not yet added (still to do): binder pages 106, 108, 109, 110, 112 and 113 (no printed key in the repo); the Ministry assessment book pages for Chapters 6 and 7 (no printed key).
