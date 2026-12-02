@@ -38,11 +38,11 @@ jobs:
           NEW_PDFS=$(python3 -c 'import json; print(json.load(open("/tmp/toddle_sync_out.json")).get("new_pdfs_count", 0))')
           echo "NEW_PDFS=$NEW_PDFS" >> "$GITHUB_ENV"
 
-      - name: Extract text (with OCR) and refresh indexes
+      - name: Extract native text (no OCR) and refresh indexes
         run: |
           git add grade-5 grade-6
-          sudo apt-get update && sudo apt-get install -y poppler-utils tesseract-ocr-ara tesseract-ocr-eng
-          python3 tools/text/extract.py --priority --ocr-all
+          sudo apt-get update && sudo apt-get install -y poppler-utils
+          python3 tools/text/extract.py
           node tools/index/build-indexes.mjs
           node tools/index/build-indexes.mjs --check
           node tools/check/validate-content.mjs --no-browser

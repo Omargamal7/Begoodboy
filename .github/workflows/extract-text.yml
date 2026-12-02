@@ -37,7 +37,7 @@ jobs:
         env:
           SUBJECT: ${{ inputs.subject }}
         run: |
-          opts=(--priority)
+          opts=()
           if [[ -n "$SUBJECT" ]]; then
             opts+=(--ocr-subject "$SUBJECT")
           else
