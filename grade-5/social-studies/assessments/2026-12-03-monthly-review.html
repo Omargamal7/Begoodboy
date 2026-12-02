@@ -612,6 +612,12 @@ body.mode-ar .teach-deep,body.mode-fr-ar .teach-deep{display:none !important}
       <button class="seg-btn" type="button" data-wm="MT">Monthly Training (pp. 39–43 · 18)</button>
       <button class="seg-btn" type="button" data-wm="ALL">All 72 Official</button>
     </div>
+    <div class="seg" id="writtenSubBtns" role="group" aria-label="Select Single Model A, B, or C" style="margin-top:8px">
+      <button class="seg-btn active" type="button" data-ws="A">Model A · نموذج (أ)</button>
+      <button class="seg-btn" type="button" data-ws="B">Model B · نموذج (ب)</button>
+      <button class="seg-btn" type="button" data-ws="C">Model C · نموذج (ج)</button>
+      <button class="seg-btn" type="button" data-ws="ALL">All 3 Models (A+B+C)</button>
+    </div>
     <div class="top-actions" style="margin-top:10px">
       <button class="btn small" id="wRevealAllBtn" type="button">👁 Show All Answers</button>
       <button class="btn ghost small" id="wHideAllBtn" type="button">🙈 Hide All Answers</button>
@@ -2885,6 +2891,7 @@ const WRITTEN_MODELS = [
 ];
 
 let curWrittenModel = "L1W";
+let curWrittenSub = "A";
 const writtenAns = JSON.parse(localStorage.getItem("ss5_written_ans") || "{}");
 const writtenMarks = JSON.parse(localStorage.getItem("ss5_written_marks") || "{}");
 const writtenOpen = {};
@@ -2897,7 +2904,14 @@ function updateWrittenBadge(){
 }
 
 function renderWritten(){
-  const list = curWrittenModel === "ALL" ? WRITTEN_MODELS : WRITTEN_MODELS.filter(w => w.model === curWrittenModel);
+  const isWeekly = ["L1W","L2W","L3W","L4W"].includes(curWrittenModel);
+  const subBar = $("#writtenSubBtns");
+  if(subBar) subBar.style.display = isWeekly ? "flex" : "none";
+  let list = curWrittenModel === "ALL" ? WRITTEN_MODELS : WRITTEN_MODELS.filter(w => w.model === curWrittenModel);
+  if(isWeekly && curWrittenSub !== "ALL"){
+    const prefix = curWrittenModel.slice(0,2) + curWrittenSub + "-";
+    list = list.filter(w => w.id.startsWith(prefix));
+  }
   $("#writtenStage").innerHTML = list.map((w, idx) => {
     const mk = writtenMarks[w.id] || "";
     const isOpen = !!writtenOpen[w.id];
@@ -2946,6 +2960,11 @@ function renderWritten(){
 $$("#writtenModelBtns .seg-btn").forEach(b => b.addEventListener("click", () => {
   $$("#writtenModelBtns .seg-btn").forEach(x => x.classList.toggle("active", x === b));
   curWrittenModel = b.dataset.wm;
+  renderWritten();
+}));
+$$("#writtenSubBtns .seg-btn").forEach(b => b.addEventListener("click", () => {
+  $$("#writtenSubBtns .seg-btn").forEach(x => x.classList.toggle("active", x === b));
+  curWrittenSub = b.dataset.ws;
   renderWritten();
 }));
 
