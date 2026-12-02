@@ -7,7 +7,7 @@
 <style>
 :root{
   --bg:#F3F7F7; --card:#FFFFFF; --ink:#13283A; --muted:#4E6374; --line:#D3DFE2; --soft:#E6EEF0;
-  --sea:#0B7A75; --sea-dark:#085D59; --sea-ink:#FFFFFF; --coral:#C94A29; --amber:#A66900;
+  --sea:#0B7A75; --sea-dark:#085D59; --sea-ink:#FFFFFF; --coral:#C94A29; --amber:#A66900; --fr:#5E4B8B;
   --good:#1E7E38; --good-bg:#E2F3E6; --bad:#B42626; --bad-bg:#FBE6E6; --hl:#FFF0A6; --hl-ink:#13283A;
   --f-display:"Trebuchet MS","Avenir Next","Segoe UI",system-ui,sans-serif;
   --f-body:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Arabic",Tahoma,Arial,sans-serif;
@@ -17,14 +17,14 @@
 @media (prefers-color-scheme:dark){
   :root:not([data-theme="light"]){
     --bg:#0D171E; --card:#15222B; --ink:#E4EEF2; --muted:#9AB0BC; --line:#284050; --soft:#1C2E39;
-    --sea:#3FC7BE; --sea-dark:#2AA69E; --sea-ink:#0D171E; --coral:#FF8A6B; --amber:#F2C464;
+    --sea:#3FC7BE; --sea-dark:#2AA69E; --sea-ink:#0D171E; --coral:#FF8A6B; --amber:#F2C464; --fr:#C5B3F0;
     --good:#6BD884; --good-bg:#15301E; --bad:#FF8C8C; --bad-bg:#3A1A1D; --hl:#5C4A00; --hl-ink:#FFF4C2;
     color-scheme:dark;
   }
 }
 :root[data-theme="dark"]{
   --bg:#0D171E; --card:#15222B; --ink:#E4EEF2; --muted:#9AB0BC; --line:#284050; --soft:#1C2E39;
-  --sea:#3FC7BE; --sea-dark:#2AA69E; --sea-ink:#0D171E; --coral:#FF8A6B; --amber:#F2C464;
+  --sea:#3FC7BE; --sea-dark:#2AA69E; --sea-ink:#0D171E; --coral:#FF8A6B; --amber:#F2C464; --fr:#C5B3F0;
   --good:#6BD884; --good-bg:#15301E; --bad:#FF8C8C; --bad-bg:#3A1A1D; --hl:#5C4A00; --hl-ink:#FFF4C2;
   color-scheme:dark;
 }
@@ -33,9 +33,9 @@ html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font-family:v
 body{padding-bottom:64px}
 .wrap{max-width:1040px;margin:0 auto;padding:0 16px}
 h1,h2,h3,h4{font-family:var(--f-display);margin:0;line-height:1.25;font-weight:700}
-h1{font-size:clamp(1.55rem,4.2vw,2.3rem)}
-h2{font-size:clamp(1.25rem,3.2vw,1.65rem)}
-h3{font-size:1.08rem}
+h1{font-size:clamp(1.5rem,4vw,2.2rem)}
+h2{font-size:clamp(1.22rem,3vw,1.6rem)}
+h3{font-size:1.06rem}
 p{margin:0}
 button,input,select,textarea{font:inherit;color:inherit}
 button{cursor:pointer}
@@ -45,7 +45,14 @@ button{cursor:pointer}
 .kicker{font-size:.76rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:var(--sea)}
 .ar{direction:rtl;unicode-bidi:isolate;font-weight:600;display:block;text-align:right;font-size:1.04em;line-height:1.65}
 .ar-inline{direction:rtl;unicode-bidi:isolate;font-weight:700}
-body.ar-only .en-txt{display:none !important}
+.fr-txt{display:block;color:var(--fr);font-weight:600;font-size:.95em}
+.fr-inline{color:var(--fr);font-weight:600;font-size:.92em}
+
+/* 4 Language Modes */
+body.mode-en-ar .fr-txt, body.mode-en-ar .fr-inline{display:none !important}
+body.mode-ar .en-txt, body.mode-ar .fr-txt, body.mode-ar .fr-inline{display:none !important}
+body.mode-fr-ar .en-txt{display:none !important}
+/* mode-all shows all 3: .en-txt, .fr-txt/.fr-inline, .ar/.ar-inline */
 
 /* Header */
 header.top{background:var(--card);border-bottom:1px solid var(--line);padding:16px 0 14px}
@@ -56,6 +63,7 @@ header.top{background:var(--card);border-bottom:1px solid var(--line);padding:16
 .pill.sea{background:var(--sea);color:var(--sea-ink);border-color:var(--sea)}
 .hub-link{text-decoration:none;color:var(--sea);font-weight:700;font-size:.9rem;border:1.5px solid var(--sea);border-radius:10px;padding:6px 12px;display:inline-flex;align-items:center;gap:6px}
 .hub-link:hover{background:var(--sea);color:var(--sea-ink)}
+.mode-select{border:1.5px solid var(--sea);background:var(--soft);color:var(--ink);border-radius:10px;padding:6px 10px;font-weight:700;font-size:.86rem}
 
 /* Sticky Tabs */
 nav.tabs{position:sticky;top:0;z-index:30;background:var(--card);border-bottom:2px solid var(--line);box-shadow:0 2px 10px rgba(0,0,0,.04)}
@@ -90,6 +98,8 @@ nav.tabs .wrap{display:flex;gap:6px;overflow-x:auto;padding-top:10px;padding-bot
 table.scope{width:100%;border-collapse:collapse;font-size:.92rem}
 table.scope th,table.scope td{border:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
 table.scope th{background:var(--soft);font-weight:700}
+.hook-pair{margin-bottom:6px;padding-bottom:6px;border-bottom:1px dashed var(--line)}
+.hook-pair:last-child{margin-bottom:0;padding-bottom:0;border-bottom:0}
 
 /* Flip Warm-Up Cards */
 .flip-card{border:1.5px solid var(--line);border-radius:14px;padding:14px;background:var(--bg);cursor:pointer;display:grid;gap:8px;transition:border-color .15s,background .15s;text-align:left;width:100%}
@@ -109,7 +119,7 @@ table.scope th{background:var(--soft);font-weight:700}
 .seg-bar{display:flex;flex-wrap:wrap;gap:8px}
 .seg-btn{border:1.5px solid var(--line);background:var(--bg);border-radius:10px;padding:8px 13px;font-weight:700;font-size:.88rem}
 .seg-btn.active{background:var(--sea);color:var(--sea-ink);border-color:var(--sea)}
-.kw-chip{display:inline-block;background:var(--hl);color:var(--hl-ink);padding:2px 8px;border-radius:8px;font-weight:700;font-size:.88rem;margin:2px 4px 2px 0}
+.kw-chip{display:inline-block;background:var(--hl);color:var(--hl-ink);padding:4px 9px;border-radius:8px;font-weight:700;font-size:.88rem;margin:3px 4px 3px 0}
 .kingdom-box{border-radius:14px;padding:14px;border:2px solid var(--line);background:var(--bg);display:grid;gap:6px}
 .kingdom-box.north{border-color:#C94A29}
 .kingdom-box.south{border-color:#0B7A75}
@@ -119,13 +129,14 @@ table.scope th{background:var(--soft);font-weight:700}
 .lesson-filter.active{border-color:var(--sea);background:var(--soft)}
 .q-card{background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:16px;display:grid;gap:10px}
 .q-head{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;font-size:.84rem;color:var(--muted)}
-.q-stem{font-size:1.05rem;font-weight:700;display:grid;gap:4px}
+.q-stem{font-size:1.04rem;font-weight:700;display:grid;gap:4px}
 .opts{display:grid;gap:8px}
 .opt{border:1.5px solid var(--line);border-radius:11px;padding:10px 13px;background:var(--bg);text-align:left;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;font-weight:600}
 .opt:hover:not(:disabled){border-color:var(--sea)}
 .opt.pick-ok{background:var(--good-bg);border-color:var(--good);color:var(--good)}
 .opt.pick-no{background:var(--bad-bg);border-color:var(--bad);color:var(--bad)}
 .opt.reveal-ok{border-color:var(--good);background:var(--good-bg)}
+.opt-left{display:grid;gap:2px;text-align:left}
 .hint-box{background:var(--soft);border-left:4px solid var(--amber);padding:9px 12px;border-radius:8px;font-size:.9rem;display:none}
 .hint-box.show{display:block}
 .fb{font-size:.92rem;border-radius:10px;padding:0;min-height:0}
@@ -140,18 +151,27 @@ textarea.export-box{width:100%;min-height:130px;border:1.5px solid var(--line);b
 }
 </style>
 </head>
-<body>
+<body class="mode-en-ar">
 
 <header class="top">
   <div class="wrap">
     <div class="top-row">
       <div>
         <div class="kicker">Primary 5 · Social Studies · November Monthly Exam</div>
-        <h1>Social Studies Study Lab <span class="ar-inline">مراجعة الدراسات الاجتماعية</span></h1>
+        <h1>
+          <span class="en-txt">Social Studies Study Lab</span>
+          <span class="fr-txt">Morag3et Al-Derasat Al-Egtema3eya</span>
+          <span class="ar-inline">مراجعة الدراسات الاجتماعية</span>
+        </h1>
       </div>
       <div class="top-actions">
         <a class="hub-link" href="../../../index.html">← Study Hub</a>
-        <button class="btn ghost small" id="langToggle" type="button" title="Switch between Bilingual and Arabic Exam Mode">Mode: Bilingual (EN+AR)</button>
+        <select class="mode-select" id="langSelect" aria-label="Language Mode">
+          <option value="en-ar">1. Bilingual (EN + AR)</option>
+          <option value="ar">2. Arabic Only (عربي)</option>
+          <option value="fr-ar">3. Franco + Arabic (فرانكو + عربي)</option>
+          <option value="all">4. All 3 (EN + AR + Franco)</option>
+        </select>
         <button class="btn ghost small" id="readAloudBtn" type="button" title="Offline Read-Aloud">🔊 Read Aloud</button>
         <button class="btn ghost small" id="themeToggle" type="button">🌓 Theme</button>
       </div>
@@ -160,7 +180,7 @@ textarea.export-box{width:100%;min-height:130px;border:1.5px solid var(--line);b
       <span class="pill sea">Exam: Thu 3 Dec 2026</span>
       <span class="pill">4 Lessons · Unit 1 L4 + Unit 2 L1–L3</span>
       <span class="pill">48 Bank Questions + 20-Item Mock Exam</span>
-      <span class="pill">100% Offline · Ministry Textbook Grounded</span>
+      <span class="pill">4 Language Modes · EN / AR / Franco</span>
     </div>
   </div>
 </header>
@@ -182,41 +202,120 @@ textarea.export-box{width:100%;min-height:130px;border:1.5px solid var(--line);b
 
     <div class="card accent">
       <div class="kicker">Exam Scope Map · خريطة المنهج</div>
-      <h2>What Is on Tomorrow’s Exam (4 Lessons)</h2>
+      <h2>
+        <span class="en-txt">What Is on Tomorrow’s Exam (4 Lessons)</span>
+        <span class="fr-txt">Elly fe Emte7an Bokra (4 Doroos)</span>
+        <span class="ar">محتوى امتحان الغد (٤ دروس)</span>
+      </h2>
       <div class="tbl-wrap">
         <table class="scope">
           <thead>
             <tr>
               <th>#</th>
-              <th>Lesson (EN / AR)</th>
-              <th>Textbook Pages</th>
-              <th>Must-Know Memory Hooks</th>
+              <th>Lesson (EN / Franco / AR)</th>
+              <th>Pages</th>
+              <th>Must-Know Memory Hooks (EN · Franco · AR Word-for-Word)</th>
             </tr>
           </thead>
           <tbody>
             <tr>
               <td class="mono">L1</td>
-              <td><span class="en-txt"><strong>Unit 1, Lesson 4:</strong> Natural Plants &amp; Wild Animals</span><span class="ar">النباتات الطبيعية والحيوانات البرية</span></td>
+              <td>
+                <span class="en-txt"><strong>Unit 1, Lesson 4:</strong> Natural Plants &amp; Wild Animals</span>
+                <span class="fr-txt"><strong>Al-We7da 1, Al-Dars 4:</strong> Al-Nabatat Al-Tabee3eya wal-7ayawanat Al-Barreeya</span>
+                <span class="ar">الوحدة ١، الدرس ٤: النباتات الطبيعية والحيوانات البرية</span>
+              </td>
               <td class="mono">pp. 30–35</td>
-              <td>Nile: Papyrus (paper), Reeds (mats), Cattle egret · Desert: Cactus, Prickly pear, Palms, Camels, Gazelles · Coastal: Figs, Olives, Mangrove, Seagull · Threats &amp; Reserves</td>
+              <td>
+                <div class="hook-pair">
+                  <span class="en-txt"><strong>Nile Valley:</strong> Papyrus (paper), Reeds (mats), Cattle egret, Mice, Wolves &amp; Foxes.</span>
+                  <span class="fr-txt"><strong>Wady Al-Neel:</strong> Al-Bardy (waraq), Al-Boos (7aseer), Abo Qerdan, Fe2ran, Ze2ab wa Tha3aleb.</span>
+                  <span class="ar"><strong>وادي النيل:</strong> البردي (الورق)، البوص (الحصير)، أبو قردان، الفئران، الذئاب والثعالب.</span>
+                </div>
+                <div class="hook-pair">
+                  <span class="en-txt"><strong>Deserts:</strong> Long roots → Cactus, Prickly pear, Palms · Camels, Reptiles, Gazelles.</span>
+                  <span class="fr-txt"><strong>Al-Sa7ary:</strong> Gozoor taweela → Al-Sabbar, Al-Teen Al-Shawky, Al-Nakheel · Ebel, Zawa7ef, Ghezlan.</span>
+                  <span class="ar"><strong>الصحاري:</strong> جذور طويلة ← الصبار، التين الشوكي، النخيل · الإبل، الزواحف، الغزلان.</span>
+                </div>
+                <div class="hook-pair">
+                  <span class="en-txt"><strong>Coastal:</strong> Figs, Olives, Mangrove · Foxes, Wild rabbits, Seagull · <strong>Protection:</strong> Laws, Awareness, Natural Reserves.</span>
+                  <span class="fr-txt"><strong>Al-Sa7eleya:</strong> Teen, Zaytoon, Mangrove · Tha3aleb, Araneb, Al-Nawras · <strong>Al-7emaya:</strong> Qawaneen, Wa3y, Ma7meyat Tabee3eya.</span>
+                  <span class="ar"><strong>الساحلية:</strong> التين، الزيتون، المانجروف · الثعالب، الأرانب البرية، النورس · <strong>الحماية:</strong> قوانين، وعي، محميات طبيعية.</span>
+                </div>
+              </td>
             </tr>
             <tr>
               <td class="mono">L2</td>
-              <td><span class="en-txt"><strong>Unit 2, Lesson 1:</strong> Factors of Ancient Egyptian Civilization</span><span class="ar">عوامل قيام الحضارة المصرية القديمة</span></td>
+              <td>
+                <span class="en-txt"><strong>Unit 2, Lesson 1:</strong> Factors of Ancient Egyptian Civilization</span>
+                <span class="fr-txt"><strong>Al-We7da 2, Al-Dars 1:</strong> 3awamel Qeyam Al-7adara Al-Masrya Al-Qadeema</span>
+                <span class="ar">الوحدة ٢، الدرس ١: عوامل قيام الحضارة المصرية القديمة</span>
+              </td>
               <td class="mono">pp. 40–45</td>
-              <td>5 Natural (Nile, Location, Borders, Moderate/Dry Climate, Minerals) · 3 Human (Struggle/Creativity, Strong Army, Central Gov) · Hieroglyphics &amp; Achievements</td>
+              <td>
+                <div class="hook-pair">
+                  <span class="en-txt"><strong>5 Natural Factors:</strong> Nile River, Geographic Location, Natural Borders, Moderate &amp; Dry Climate, Minerals &amp; Rocks.</span>
+                  <span class="fr-txt"><strong>5 3awamel Tabee3eya:</strong> Nahr Al-Neel, Al-Mawqe3 Al-Goghrafy, Al-7odood Al-Tabee3eya, Al-Monakh Al-Mo3tadel wal-Gaf, Al-Ma3aden wal-Sokhoor.</span>
+                  <span class="ar"><strong>٥ عوامل طبيعية:</strong> نهر النيل، الموقع الجغرافي، الحدود الطبيعية، المناخ المعتدل والجاف، المعادن والصخور.</span>
+                </div>
+                <div class="hook-pair">
+                  <span class="en-txt"><strong>3 Human Factors:</strong> Egyptian Struggle &amp; Creativity, Strong Army, Central Government.</span>
+                  <span class="fr-txt"><strong>3 3awamel Bashareya:</strong> Kefa7 wa Ebda3 Al-Masreyeen, Al-Gaysh Al-Qawy, Al-7okooma Al-Markazeya.</span>
+                  <span class="ar"><strong>٣ عوامل بشرية:</strong> كفاح وإبداع المصريين، الجيش القوي، الحكومة المركزية.</span>
+                </div>
+                <div class="hook-pair">
+                  <span class="en-txt"><strong>Fields &amp; Tools:</strong> Hieroglyphic writing, Nilometer (flood prediction).</span>
+                  <span class="fr-txt"><strong>Al-Magalat:</strong> Al-Ketaba Al-Hieroglypheya, Meqyas Al-Neel (liltanabo2 bil-fayadan).</span>
+                  <span class="ar"><strong>المجالات:</strong> الكتابة الهيروغليفية، مقياس النيل (للتنبؤ بالفيضان).</span>
+                </div>
+              </td>
             </tr>
             <tr>
               <td class="mono">L3</td>
-              <td><span class="en-txt"><strong>Unit 2, Lesson 2:</strong> Prehistoric Ages</span><span class="ar">حياة المصري القديم «عصور ما قبل التاريخ»</span></td>
+              <td>
+                <span class="en-txt"><strong>Unit 2, Lesson 2:</strong> Prehistoric Ages</span>
+                <span class="fr-txt"><strong>Al-We7da 2, Al-Dars 2:</strong> 7ayat Al-Masry Al-Qadeem (3osoor Ma Qabl Al-Tareekh)</span>
+                <span class="ar">الوحدة ٢، الدرس ٢: حياة المصري القديم «عصور ما قبل التاريخ»</span>
+              </td>
               <td class="mono">pp. 46–51</td>
-              <td>Old Stone (caves/fire) → New Stone (Nile/farming/mudbrick) → Metals (copper/iron) → Pre-dynastic (Village→City→Nome→2 Kingdoms) · 4242 BC (On) · 3200 BC (Mena, Men-Nefer)</td>
+              <td>
+                <div class="hook-pair">
+                  <span class="en-txt"><strong>4 Ages:</strong> Old Stone (plateaus, caves, fire) → New Stone (Nile, farming, mudbrick) → Metals (copper, iron, Turin Papyrus) → Pre-dynastic (Village → City → Nome → 2 Kingdoms).</span>
+                  <span class="fr-txt"><strong>4 3osoor:</strong> 7agary Qadeem (hedab, kehoof, nar) → 7agary 7adeeth (Neel, zera3a, toob laben) → Ma3aden (na7as, 7adeed, Bardeyat Turin) → Ma Qabl Al-Osrat (Qarya → Madeena → Eqleem → Mamlakatan).</span>
+                  <span class="ar"><strong>٤ عصور:</strong> حجري قديم (هضاب، كهوف، نار) ← حجري حديث (نيل، زراعة، طوب لبن) ← معادن (نحاس، حديد، بردية تورين) ← ما قبل الأسرات (قرية ← مدينة ← إقليم ← مملكتان).</span>
+                </div>
+                <div class="hook-pair">
+                  <span class="en-txt"><strong>Two Unities:</strong> 4242 BC (North, capital On) · 3200 BC (King Narmer/Mena, capital Men-Nefer).</span>
+                  <span class="fr-txt"><strong>Al-We7datan:</strong> 4242 Q.M (Al-Shamal, 3asema On) · 3200 Q.M (Al-Malek Narmer/Mena, 3asema Men-Nefer).</span>
+                  <span class="ar"><strong>الوحدتان:</strong> ٤٢٤٢ ق.م (الشمال، عاصمة أون) · ٣٢٠٠ ق.م (الملك نعرمر/مينا، عاصمة من – نفر).</span>
+                </div>
+              </td>
             </tr>
             <tr>
               <td class="mono">L4</td>
-              <td><span class="en-txt"><strong>Unit 2, Lesson 3:</strong> Historic Ages</span><span class="ar">حياة المصري القديم «العصور التاريخية»</span></td>
+              <td>
+                <span class="en-txt"><strong>Unit 2, Lesson 3:</strong> Historic Ages</span>
+                <span class="fr-txt"><strong>Al-We7da 2, Al-Dars 3:</strong> 7ayat Al-Masry Al-Qadeem (Al-3osoor Al-Tareekheya)</span>
+                <span class="ar">الوحدة ٢، الدرس ٣: حياة المصري القديم «العصور التاريخية»</span>
+              </td>
               <td class="mono">pp. 52–57</td>
-              <td>Manetho: 30 Dynasties · Archaic (Narmer Palette) · Old (Djoser, Khufu, Khafre) · Middle (Senusret III Canal, Amenemhat III Dam, Ahmose vs Hyksos) · New (Thutmose III Megiddo, Ramesses II Kadesh &amp; Peace Treaty)</td>
+              <td>
+                <div class="hook-pair">
+                  <span class="en-txt"><strong>Archaic (1–2):</strong> Manetho (30 dynasties), Narmer Palette · <strong>Old (3–6):</strong> Pyramid Builders (Djoser Step, Khufu Great, Khafre Middle &amp; Sphinx).</span>
+                  <span class="fr-txt"><strong>Al-3ateeq (1–2):</strong> Manethon (30 osra), Law7et Narmer · <strong>Al-Qadeema (3–6):</strong> Bonat Al-Ahramat (Zoser Modarag, Khofo Akbar, Khafra3 Awsat wa Abo El-Hol).</span>
+                  <span class="ar"><strong>العتيق (١–٢):</strong> مانيتون (٣٠ أسرة)، لوحة نعرمر · <strong>القديمة (٣–٦):</strong> بناة الأهرامات (زوسر المدرج، خوفو الأكبر، خفرع الأوسط وأبو الهول).</span>
+                </div>
+                <div class="hook-pair">
+                  <span class="en-txt"><strong>Middle (11–12):</strong> Economic Prosperity · Senusret III (Sesostris Canal), Amenemhat III (El-Lahun Dam), Queen Ahhotep &amp; Ahmose (expelled Hyksos from Avaris).</span>
+                  <span class="fr-txt"><strong>Al-Wosta (11–12):</strong> Al-Rakha2 Al-Eqtesady · Senusert III (Qanat Sesostris), Amenem7at III (Sad Al-Lahoon), Eya7 7otep wa A7mos (tard Al-Heksos men Awaris).</span>
+                  <span class="ar"><strong>الوسطى (١١–١٢):</strong> الرخاء الاقتصادي · سنوسرت الثالث (قناة سيزوستريس)، أمنمحات الثالث (سد اللاهون)، إياح حتب وأحمس (طرد الهكسوس من أواريس).</span>
+                </div>
+                <div class="hook-pair">
+                  <span class="en-txt"><strong>New (18–20):</strong> Military Glory · Thutmose III (Megiddo, Palestine), Ramesses II (Kadesh, Syria &amp; 1st Peace Treaty) → ended with Persians.</span>
+                  <span class="fr-txt"><strong>Al-7adeetha (18–20):</strong> Al-Magd Al-7arby · To7otmos III (Magedo, Falasteen), Ramses II (Qadesh, Sorya wa awwal mo3ahadet salam) → saytaret Al-Fors.</span>
+                  <span class="ar"><strong>الحديثة (١٨–٢٠):</strong> المجد الحربي · تحتمس الثالث (مجدو، فلسطين)، رمسيس الثاني (قادش، سوريا وأول معاهدة سلام) ← انتهت بسيطرة الفرس.</span>
+                </div>
+              </td>
             </tr>
           </tbody>
         </table>
@@ -227,36 +326,52 @@ textarea.export-box{width:100%;min-height:130px;border:1.5px solid var(--line);b
     <!-- 5 Flip-to-Check Cumulative Warm-Up Cards -->
     <div class="card">
       <div class="kicker">Quick Warm-Up · 5 Flip-to-Check Cards</div>
-      <h2>Tap Each Card to Test Recall First</h2>
+      <h2>
+        <span class="en-txt">Tap Each Card to Test Recall First</span>
+        <span class="fr-txt">Edghat 3ala Kol Kart 3ashan Tekhtebr Nafsak</span>
+        <span class="ar">اضغط على كل بطاقة لاختبار تذكّرك أولًا</span>
+      </h2>
       <div class="grid-3" id="warmupGrid"></div>
     </div>
 
     <!-- Modelled + Guided Worked Examples (Step-by-Step Reveal) -->
     <div class="card">
       <div class="kicker">Modelled &amp; Guided Examples · أمثلة محلولة خطوة بخطوة</div>
-      <h2>How to Answer “Give Reason (بم تفسر)” &amp; “What Resulted (ما النتائج)”</h2>
+      <h2>
+        <span class="en-txt">How to Answer “Give Reason (بم تفسر)” &amp; “What Resulted (ما النتائج)”</span>
+        <span class="fr-txt">Ezay Tegaweb “Bema Tofasser” wa “Ma Al-Nata2eg”</span>
+        <span class="ar">كيف تجيب على أسئلة «بم تفسر» و«ما النتائج المترتبة»</span>
+      </h2>
       <p class="muted en-txt">Reveal one step at a time—try saying the keyword aloud before clicking Next Step.</p>
+      <p class="muted fr-txt">Ezhir khatwa be-khatwa wa 7awel te2ool el-kelma el-mohemma be-sot 3aly abl ma tedoos Next.</p>
       <div class="grid-2" id="workedGrid"></div>
     </div>
 
     <!-- Unscored Spoken Recall Prompts -->
     <div class="card">
       <div class="kicker">2-Minute Spoken Check (Unscored) · أسئلة شفهية سريعة</div>
-      <h2>Say It Out Loud Before Testing</h2>
+      <h2>
+        <span class="en-txt">Say It Out Loud Before Testing</span>
+        <span class="fr-txt">Oolha Be-Sot 3aly Abl El-Emte7an</span>
+        <span class="ar">أجب شفهيًا بصوت عالٍ قبل الاختبار</span>
+      </h2>
       <div class="grid-3">
         <div class="step-item">
           <div class="step-num">Prompt 1 · Habitats</div>
           <p class="en-txt">Name 1 plant and 1 animal for each: Nile Valley, Desert, and Coastal areas.</p>
+          <p class="fr-txt">Ool nabat wa7ed wa 7ayawan wa7ed le-kol men: Wady Al-Neel, Al-Sa7ra2, wal-Manateq Al-Sa7eleya.</p>
           <p class="ar">اذكر نباتًا طبيعيًا وحيوانًا بريًا لكل من: الوادي والدلتا، الصحراء، والمناطق الساحلية.</p>
         </div>
         <div class="step-item">
           <div class="step-num">Prompt 2 · North vs South</div>
           <p class="en-txt">Compare Kingdom of the North and Kingdom of the South: Capital, Emblem, Crown color, and Deity.</p>
+          <p class="fr-txt">Qaren bein Mamlaket Al-Shamal wa Mamlaket Al-Ganoob: Al-3asema, Al-She3ar, Lown Al-Tag, wal-Ma3bood.</p>
           <p class="ar">قارن بين مملكة الشمال ومملكة الجنوب من حيث: العاصمة، الشعار، لون التاج، والمعبود.</p>
         </div>
         <div class="step-item">
           <div class="step-num">Prompt 3 · Kings &amp; Kingdoms</div>
           <p class="en-txt">Match each king to his famous work: Djoser, Khafre, Senusret III, Amenemhat III, Thutmose III, Ramesses II.</p>
+          <p class="fr-txt">Ool aham a3mal: Zoser, Khafra3, Senusert III, Amenem7at III, To7otmos III, Ramses II.</p>
           <p class="ar">اذكر أهم أعمال: زوسر، خفرع، سنوسرت الثالث، أمنمحات الثالث، تحتمس الثالث، رمسيس الثاني.</p>
         </div>
       </div>
@@ -269,52 +384,63 @@ textarea.export-box{width:100%;min-height:130px;border:1.5px solid var(--line);b
 <section class="panel" id="t-lab">
   <div class="stack">
 
-    <!-- Explorer 1: Habitat Sorter -->
     <div class="card">
       <div class="kicker">Tool 1 · Lesson 1 (pp. 30–35)</div>
-      <h2>Egypt’s 3 Natural Habitats Explorer <span class="ar-inline">البيئات الطبيعية في مصر</span></h2>
-      <p class="muted en-txt">Pick a habitat, then reveal each clue step by step.</p>
+      <h2>
+        <span class="en-txt">Egypt’s 3 Natural Habitats Explorer</span>
+        <span class="fr-txt">Al-Bee2at Al-Tabee3eya fe Masr</span>
+        <span class="ar-inline">البيئات الطبيعية في مصر</span>
+      </h2>
       <div class="seg-bar" id="habBtns">
-        <button class="seg-btn active" data-hab="nile" type="button">🌊 Nile Valley, Delta &amp; Fayoum</button>
-        <button class="seg-btn" data-hab="desert" type="button">🏜️ Egyptian Deserts</button>
-        <button class="seg-btn" data-hab="coastal" type="button">🏖️ Coastal Areas</button>
+        <button class="seg-btn active" data-hab="nile" type="button">🌊 Nile / Wady Al-Neel</button>
+        <button class="seg-btn" data-hab="desert" type="button">🏜️ Deserts / Al-Sa7ary</button>
+        <button class="seg-btn" data-hab="coastal" type="button">🏖️ Coastal / Al-Sa7eleya</button>
       </div>
       <div class="step-box" id="habStage"></div>
     </div>
 
-    <!-- Explorer 2: Natural vs Human Factors -->
     <div class="card">
       <div class="kicker">Tool 2 · Lesson 2 (pp. 40–45)</div>
-      <h2>Civilization Factors Stepper <span class="ar-inline">عوامل قيام الحضارة المصرية</span></h2>
+      <h2>
+        <span class="en-txt">Civilization Factors Stepper</span>
+        <span class="fr-txt">3awamel Qeyam Al-7adara Al-Masrya</span>
+        <span class="ar-inline">عوامل قيام الحضارة المصرية</span>
+      </h2>
       <div class="seg-bar" id="facBtns">
-        <button class="seg-btn active" data-fac="natural" type="button">🌿 5 Natural Factors (العوامل الطبيعية)</button>
-        <button class="seg-btn" data-fac="human" type="button">🛡️ 3 Human Factors (العوامل البشرية)</button>
-        <button class="seg-btn" data-fac="fields" type="button">🏛️ 5 Achievement Fields (مجالات الحضارة)</button>
+        <button class="seg-btn active" data-fac="natural" type="button">🌿 5 Natural (Tabee3eya)</button>
+        <button class="seg-btn" data-fac="human" type="button">🛡️ 3 Human (Bashareya)</button>
+        <button class="seg-btn" data-fac="fields" type="button">🏛️ 5 Fields (Magalat)</button>
       </div>
       <div class="step-box" id="facStage"></div>
     </div>
 
-    <!-- Explorer 3: Prehistoric Timeline & Two Kingdoms -->
     <div class="card">
       <div class="kicker">Tool 3 · Lesson 3 (pp. 46–51)</div>
-      <h2>Prehistoric Ages &amp; Two Kingdoms Comparator <span class="ar-inline">عصور ما قبل التاريخ والمملكتان</span></h2>
+      <h2>
+        <span class="en-txt">Prehistoric Ages &amp; Two Kingdoms Comparator</span>
+        <span class="fr-txt">3osoor Ma Qabl Al-Tareekh wal-Mamlakatan</span>
+        <span class="ar-inline">عصور ما قبل التاريخ والمملكتان</span>
+      </h2>
       <div class="seg-bar" id="preBtns">
-        <button class="seg-btn active" data-pre="ages" type="button">🪨 4 Prehistoric Ages in Order</button>
-        <button class="seg-btn" data-pre="kingdoms" type="button">👑 North vs. South Kingdoms</button>
-        <button class="seg-btn" data-pre="unity" type="button">🤝 1st Unity (4242 BC) vs 2nd Unity (3200 BC)</button>
+        <button class="seg-btn active" data-pre="ages" type="button">🪨 4 Prehistoric Ages</button>
+        <button class="seg-btn" data-pre="kingdoms" type="button">👑 North vs. South</button>
+        <button class="seg-btn" data-pre="unity" type="button">🤝 4242 BC vs 3200 BC</button>
       </div>
       <div class="step-box" id="preStage"></div>
     </div>
 
-    <!-- Explorer 4: Historic Ages & Kings -->
     <div class="card">
       <div class="kicker">Tool 4 · Lesson 4 (pp. 52–57)</div>
-      <h2>4 Historic Ages &amp; Kings Timeline <span class="ar-inline">العصور التاريخية وأشهر الملوك</span></h2>
+      <h2>
+        <span class="en-txt">4 Historic Ages &amp; Kings Timeline</span>
+        <span class="fr-txt">Al-3osoor Al-Tareekheya wa Ash-har Al-Molook</span>
+        <span class="ar-inline">العصور التاريخية وأشهر الملوك</span>
+      </h2>
       <div class="seg-bar" id="hisBtns">
-        <button class="seg-btn active" data-his="archaic" type="button">1. Archaic (1–2)</button>
-        <button class="seg-btn" data-his="old" type="button">2. Old Kingdom (3–6)</button>
-        <button class="seg-btn" data-his="middle" type="button">3. Middle Kingdom (11–12)</button>
-        <button class="seg-btn" data-his="new" type="button">4. New Kingdom (18–20)</button>
+        <button class="seg-btn active" data-his="archaic" type="button">1. Archaic / Al-3ateeq</button>
+        <button class="seg-btn" data-his="old" type="button">2. Old / Al-Qadeema</button>
+        <button class="seg-btn" data-his="middle" type="button">3. Middle / Al-Wosta</button>
+        <button class="seg-btn" data-his="new" type="button">4. New / Al-7adeetha</button>
       </div>
       <div class="step-box" id="hisStage"></div>
     </div>
@@ -329,7 +455,11 @@ textarea.export-box{width:100%;min-height:130px;border:1.5px solid var(--line);b
       <div class="top-row">
         <div>
           <div class="kicker">Practice Bank · بنك الأسئلة الشامل</div>
-          <h2>48 Verified MCQ &amp; True/False Questions</h2>
+          <h2>
+            <span class="en-txt">48 Verified MCQ &amp; True/False Questions</span>
+            <span class="fr-txt">48 So2al Ekhteyar wa Sa7/Ghalat</span>
+            <span class="ar">٤٨ سؤال اختيار من متعدد وصواب وخطأ</span>
+          </h2>
         </div>
         <div class="top-actions">
           <button class="btn ghost small" id="bankModeBtn" type="button">View: One-by-One</button>
@@ -348,9 +478,14 @@ textarea.export-box{width:100%;min-height:130px;border:1.5px solid var(--line);b
     <div class="card accent">
       <div class="top-row">
         <div>
-          <div class="kicker">Exam Simulation · اختبار تجريبي (اختيار من متعدد وصواب/خطأ)</div>
-          <h2>20-Question November Monthly Mock Exam</h2>
+          <div class="kicker">Exam Simulation · اختبار تجريبي</div>
+          <h2>
+            <span class="en-txt">20-Question November Monthly Mock Exam</span>
+            <span class="fr-txt">Emte7an Tagreeby: 20 So2al</span>
+            <span class="ar">اختبار تجريبي: ٢٠ سؤالًا على منهج نوفمبر</span>
+          </h2>
           <p class="muted en-txt">5 questions from each lesson. First-try score is locked; use Retry Missed Only after finishing.</p>
+          <p class="muted fr-txt">5 as2ela men kol dars. Awwal egaba betet-7eseb; esta3mel Retry Missed Only ba3d ma tekhallas.</p>
         </div>
         <div class="top-actions">
           <button class="btn small" id="examRetryMissedBtn" type="button" disabled>Retry Missed Only</button>
@@ -389,21 +524,29 @@ const $ = (s, r=document) => r.querySelector(s);
 const $$ = (s, r=document) => [...r.querySelectorAll(s)];
 const esc = s => String(s).replace(/[&<>"']/g, m => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
 
-/* ===== THEME & LANGUAGE & READ-ALOUD ===== */
+/* ===== THEME, 4-MODE LANGUAGE & READ-ALOUD ===== */
 (function initChrome(){
   const root = document.documentElement;
-  const saved = localStorage.getItem("ss5_theme");
-  if(saved) root.setAttribute("data-theme", saved);
+  const savedTheme = localStorage.getItem("ss5_theme");
+  if(savedTheme) root.setAttribute("data-theme", savedTheme);
   $("#themeToggle").addEventListener("click", () => {
     const cur = root.getAttribute("data-theme") || (matchMedia("(prefers-color-scheme:dark)").matches ? "dark" : "light");
     const next = cur === "dark" ? "light" : "dark";
     root.setAttribute("data-theme", next);
     localStorage.setItem("ss5_theme", next);
   });
-  $("#langToggle").addEventListener("click", () => {
-    const arOnly = document.body.classList.toggle("ar-only");
-    $("#langToggle").textContent = arOnly ? "Mode: Arabic Only (عربي)" : "Mode: Bilingual (EN+AR)";
-  });
+
+  const sel = $("#langSelect");
+  function applyMode(m){
+    document.body.classList.remove("mode-en-ar","mode-ar","mode-fr-ar","mode-all");
+    document.body.classList.add("mode-" + m);
+    sel.value = m;
+    localStorage.setItem("ss5_lang_mode", m);
+  }
+  const savedMode = localStorage.getItem("ss5_lang_mode");
+  if(["en-ar","ar","fr-ar","all"].includes(savedMode)) applyMode(savedMode);
+  sel.addEventListener("change", () => applyMode(sel.value));
+
   let speaking = false;
   $("#readAloudBtn").addEventListener("click", () => {
     if(!("speechSynthesis" in window)) return;
@@ -411,7 +554,7 @@ const esc = s => String(s).replace(/[&<>"']/g, m => ({"&":"&amp;","<":"&lt;",">"
     const active = $(".panel.active");
     const txt = (active ? active.innerText : document.body.innerText).replace(/\s+/g," ").slice(0, 1400);
     const u = new SpeechSynthesisUtterance(txt);
-    u.lang = document.body.classList.contains("ar-only") ? "ar-EG" : "en-US";
+    u.lang = sel.value === "ar" ? "ar-EG" : "en-US";
     u.rate = 0.95;
     u.onend = u.onerror = () => { speaking = false; $("#readAloudBtn").textContent = "🔊 Read Aloud"; };
     speaking = true;
@@ -431,20 +574,52 @@ $$(".tab-btn").forEach(btn => {
 
 /* ===== TAB 1: WARM-UP FLIP CARDS ===== */
 const WARMUPS = [
-  { tag:"L1 · Plants (p. 31–32)", qEn:"Where do Papyrus, Cactus, and Mangrove grow?", qAr:"أين ينمو كل من: البردي، الصبار، والمانجروف؟", aEn:"Papyrus → Nile Valley & swamps (paper). Cactus → Desert (long roots). Mangrove → Coastal areas (salty sandy soil).", aAr:"البردي ← الوادي والدلتا (الورق) · الصبار ← الصحراء (جذور طويلة) · المانجروف ← المناطق الساحلية (ملوحة وتربة رملية)." },
-  { tag:"L2 · Climate (p. 41)", qEn:"How did Egypt’s DRY climate help civilization?", qAr:"بم تفسر: أهمية المناخ الجاف للحضارة المصرية؟", aEn:"The dry climate preserved Ancient Egyptian monuments until today.", aAr:"ساعد المناخ الجاف على بقاء آثار المصريين القدماء خالدة حتى الآن." },
-  { tag:"L3 · Prehistoric Order (p. 47–48)", qEn:"Put the 4 Prehistoric Ages in order from oldest to newest.", qAr:"رتب عصور ما قبل التاريخ من الأقدم للأحدث:", aEn:"1) Old Stone Age → 2) New Stone Age → 3) Metals Age → 4) Pre-dynastic Age.", aAr:"١- العصر الحجري القديم ← ٢- العصر الحجري الحديث ← ٣- عصر المعادن ← ٤- عصر ما قبل الأسرات." },
-  { tag:"L3 · Two Kingdoms (p. 49)", qEn:"Capital & Crown of North vs. South Kingdom?", qAr:"ما عاصمة ولون تاج مملكة الشمال ومملكة الجنوب؟", aEn:"North (Lower Egypt): Buto · Red Crown · Papyrus · Cobra. South (Upper Egypt): Nekheb · White Crown · Lotus · Vulture.", aAr:"الشمال: بوتو · تاج أحمر · البردي · الكوبرا. | الجنوب: نخب · تاج أبيض · اللوتس · أنثى النسر." },
-  { tag:"L4 · 3 Kingdom Nicknames (p. 53–55)", qEn:"What are the nicknames of the Old, Middle, and New Kingdoms?", qAr:"بم لُقّب كل من: الدولة القديمة، الوسطى، والحديثة؟", aEn:"Old = Pyramid Builders (بناة الأهرامات) · Middle = Economic Prosperity (الرخاء الاقتصادي) · New = Military Glory (المجد الحربي).", aAr:"القديمة: بناة الأهرامات · الوسطى: الرخاء الاقتصادي · الحديثة: المجد الحربي." }
+  { tag:"L1 · Plants (p. 31–32)",
+    qEn:"Where do Papyrus, Cactus, and Mangrove grow?",
+    qFr:"Fen beyenmo kol men: Al-Bardy, Al-Sabbar, wal-Mangrove?",
+    qAr:"أين ينمو كل من: البردي، الصبار، والمانجروف؟",
+    aEn:"Papyrus → Nile Valley & swamps (paper). Cactus → Desert (long roots). Mangrove → Coastal areas (salty sandy soil).",
+    aFr:"Al-Bardy → Wady Al-Neel (waraq). Al-Sabbar → Al-Sa7ra2 (gozoor taweela). Al-Mangrove → Al-Sa7eleya (torba ramleya mal7a).",
+    aAr:"البردي ← الوادي والدلتا (الورق) · الصبار ← الصحراء (جذور طويلة) · المانجروف ← المناطق الساحلية (ملوحة وتربة رملية)." },
+  { tag:"L2 · Climate (p. 41)",
+    qEn:"How did Egypt’s DRY climate help civilization?",
+    qFr:"Bema tofasser: ahammeyet Al-Monakh Al-Gaf lel-7adara Al-Masrya?",
+    qAr:"بم تفسر: أهمية المناخ الجاف للحضارة المصرية؟",
+    aEn:"The dry climate preserved Ancient Egyptian monuments until today.",
+    aFr:"Sa3ad Al-Monakh Al-Gaf 3ala baqa2 athar Al-Masreyeen Al-Qodama2 khaleda 7atta el-an.",
+    aAr:"ساعد المناخ الجاف على بقاء آثار المصريين القدماء خالدة حتى الآن." },
+  { tag:"L3 · Prehistoric Order (p. 47–48)",
+    qEn:"Put the 4 Prehistoric Ages in order from oldest to newest.",
+    qFr:"Ratteb 3osoor ma qabl Al-tareekh men el-aqdam lel-a7dath:",
+    qAr:"رتب عصور ما قبل التاريخ من الأقدم للأحدث:",
+    aEn:"1) Old Stone Age → 2) New Stone Age → 3) Metals Age → 4) Pre-dynastic Age.",
+    aFr:"1) Al-3asr Al-7agary Al-Qadeem → 2) Al-7agary Al-7adeeth → 3) 3asr Al-Ma3aden → 4) 3asr Ma Qabl Al-Osrat.",
+    aAr:"١- العصر الحجري القديم ← ٢- العصر الحجري الحديث ← ٣- عصر المعادن ← ٤- عصر ما قبل الأسرات." },
+  { tag:"L3 · Two Kingdoms (p. 49)",
+    qEn:"Capital & Crown of North vs. South Kingdom?",
+    qFr:"Eh 3asema wa lown tag Mamlaket Al-Shamal wa Mamlaket Al-Ganoob?",
+    qAr:"ما عاصمة ولون تاج مملكة الشمال ومملكة الجنوب؟",
+    aEn:"North: Buto · Red Crown · Papyrus · Cobra. South: Nekheb · White Crown · Lotus · Vulture.",
+    aFr:"Al-Shamal: Buto · Tag A7mar · Bardy · Cobra. | Al-Ganoob: Nekheb · Tag Abyad · Lotus · Ontha Al-Nesr.",
+    aAr:"الشمال: بوتو · تاج أحمر · البردي · الكوبرا. | الجنوب: نخب · تاج أبيض · اللوتس · أنثى النسر." },
+  { tag:"L4 · 3 Kingdom Nicknames (p. 53–55)",
+    qEn:"What are the nicknames of the Old, Middle, and New Kingdoms?",
+    qFr:"Bema loqqeb kol men: Al-Dawla Al-Qadeema, Al-Wosta, wal-7adeetha?",
+    qAr:"بم لُقّب كل من: الدولة القديمة، الوسطى، والحديثة؟",
+    aEn:"Old = Pyramid Builders · Middle = Economic Prosperity · New = Military Glory.",
+    aFr:"Al-Qadeema: Bonat Al-Ahramat · Al-Wosta: Al-Rakha2 Al-Eqtesady · Al-7adeetha: Al-Magd Al-7arby.",
+    aAr:"القديمة: بناة الأهرامات · الوسطى: الرخاء الاقتصادي · الحديثة: المجد الحربي." }
 ];
 $("#warmupGrid").innerHTML = WARMUPS.map((w, i) => `
   <button class="flip-card" type="button" data-i="${i}">
     <span class="flip-tag">${esc(w.tag)}</span>
     <span class="en-txt"><strong>${esc(w.qEn)}</strong></span>
+    <span class="fr-txt">${esc(w.qFr)}</span>
     <span class="ar">${esc(w.qAr)}</span>
     <span class="muted" style="font-size:.82rem">Tap to flip ↻</span>
     <div class="flip-ans">
       <div class="en-txt">${esc(w.aEn)}</div>
+      <div class="fr-txt">${esc(w.aFr)}</div>
       <div class="ar" style="color:var(--sea);margin-top:4px">${esc(w.aAr)}</div>
     </div>
   </button>
@@ -455,42 +630,46 @@ $$(".flip-card").forEach(c => c.addEventListener("click", () => c.classList.togg
 const WORKED = [
   {
     titleEn:"L1 · Why do desert plants survive heat & scarce rain?",
+    titleFr:"Bema tofasser: qodret Al-nabatat Al-sa7raweya 3ala ta7ammol al-7arara wa qellet al-amtar?",
     titleAr:"بم تفسر: قدرة النباتات الصحراوية على تحمل الحرارة وقلة الأمطار؟",
     cite:"Textbook p. 31",
     steps:[
-      { en:"Step 1 — Spot the environment: Egyptian Deserts have high heat and scarce rain.", ar:"الخطوة ١: حدد البيئة ← الصحراء (حرارة مرتفعة وقلة أمطار)." },
-      { en:"Step 2 — Recall the plant adaptation: How do they reach water underground?", ar:"الخطوة ٢: كيف تصل للماء؟ ← عبر جذورها الطويلة." },
-      { en:"Final Answer: Through their long roots that reach groundwater (like cactus, prickly pear, and palms).", ar:"الإجابة النموذجية: من خلال جذورها الطويلة لتصل إلى المياه الجوفية (مثل الصبار والتين الشوكي والنخيل)." }
+      { en:"Step 1 — Spot the environment: Egyptian Deserts have high heat and scarce rain.", fr:"Khatwa 1: 7added al-bee2a → Al-Sa7ary (7arara mortafe3a wa qellet amtar).", ar:"الخطوة ١: حدد البيئة ← الصحراء (حرارة مرتفعة وقلة أمطار)." },
+      { en:"Step 2 — Recall the plant adaptation: How do they reach water underground?", fr:"Khatwa 2: Ezay betewsal lel-maya? → 3abr gozoorha al-taweela.", ar:"الخطوة ٢: كيف تصل للماء؟ ← عبر جذورها الطويلة." },
+      { en:"Final Answer: Through their long roots that reach groundwater (like cactus, prickly pear, and palms).", fr:"Al-Egaba: Men khelal gozoorha al-taweela letasel ela al-meyah al-gawfeya (methl al-sabbar wal-teen al-shawky wal-nakheel).", ar:"الإجابة النموذجية: من خلال جذورها الطويلة لتصل إلى المياه الجوفية (مثل الصبار والتين الشوكي والنخيل)." }
     ]
   },
   {
     titleEn:"L2 · What resulted from Egypt’s natural borders?",
+    titleFr:"Ma al-nata2eg al-motaratteba 3ala: tamatto3 Masr be-7odood tabee3eya amena?",
     titleAr:"ما النتائج المترتبة على: تمتع مصر بحدود طبيعية آمنة؟",
     cite:"Textbook p. 41",
     steps:[
-      { en:"Step 1 — Name the borders: Mediterranean Sea, Red Sea, and vast Egyptian deserts.", ar:"الخطوة ١: الحدود هي البحر المتوسط والأحمر والصحاري الشاسعة." },
-      { en:"Step 2 — Think of protection: What did they stop?", ar:"الخطوة ٢: منعت الغزاة من دخول مصر بسهولة." },
-      { en:"Final Answer: Helped protect Egypt from invaders and provided security and stability.", ar:"الإجابة النموذجية: ساعدت على حماية بلادهم من الغزاة، ووفرت لهم الأمن والاستقرار." }
+      { en:"Step 1 — Name the borders: Mediterranean Sea, Red Sea, and vast Egyptian deserts.", fr:"Khatwa 1: Al-7odood heya Al-Ba7r Al-Motawasset wal-A7mar wal-sa7ary.", ar:"الخطوة ١: الحدود هي البحر المتوسط والأحمر والصحاري الشاسعة." },
+      { en:"Step 2 — Think of protection: What did they stop?", fr:"Khatwa 2: Mana3et al-ghozat men dokhool Masr.", ar:"الخطوة ٢: منعت الغزاة من دخول مصر بسهولة." },
+      { en:"Final Answer: Helped protect Egypt from invaders and provided security and stability.", fr:"Al-Egaba: Sa3adet 3ala 7emayet beladahom men al-ghozat wa waffaret lahom al-amn wal-esteqrar.", ar:"الإجابة النموذجية: ساعدت على حماية بلادهم من الغزاة، ووفرت لهم الأمن والاستقرار." }
     ]
   },
   {
     titleEn:"L3 · Why did the Ancient Egyptian move from plateaus to the Nile?",
+    titleFr:"Bema tofasser: nozool Al-Masry Al-Qadeem men al-hedab ela Wady Al-Neel?",
     titleAr:"بم تفسر: نزول المصري القديم من الهضاب إلى وادي النيل؟",
     cite:"Textbook p. 47 & p. 51",
     steps:[
-      { en:"Step 1 — Identify the age: End of Old Stone Age → start of New Stone Age.", ar:"الخطوة ١: حدث ذلك في العصر الحجري الحديث." },
-      { en:"Step 2 — Recall the trigger: What happened to the plateaus?", ar:"الخطوة ٢: ماذا حدث للهضاب؟ ← حلّ بها الجفاف." },
-      { en:"Final Answer: Due to drought on the plateaus (جفاف الهضاب), so he settled on the Nile banks and learned farming.", ar:"الإجابة النموذجية: بسبب جفاف الهضاب، فاستقر على ضفاف النيل وعرف الزراعة وتربية الحيوانات." }
+      { en:"Step 1 — Identify the age: End of Old Stone Age → start of New Stone Age.", fr:"Khatwa 1: 7adath da fel-3asr Al-7agary Al-7adeeth.", ar:"الخطوة ١: حدث ذلك في العصر الحجري الحديث." },
+      { en:"Step 2 — Recall the trigger: What happened to the plateaus?", fr:"Khatwa 2: Eh elly 7asal lel-hedab? → 7all beha al-gafaf.", ar:"الخطوة ٢: ماذا حدث للهضاب؟ ← حلّ بها الجفاف." },
+      { en:"Final Answer: Due to drought on the plateaus, so he settled on the Nile banks and learned farming.", fr:"Al-Egaba: Be-sabab gafaf al-hedab, fa-estaqarr 3ala defaf Al-Neel wa 3eref al-zera3a wa tarbeyat al-7ayawanat.", ar:"الإجابة النموذجية: بسبب جفاف الهضاب، فاستقر على ضفاف النيل وعرف الزراعة وتربية الحيوانات." }
     ]
   },
   {
     titleEn:"L4 · Why did Senusret III dig Sesostris Canal & Amenemhat III build El-Lahun Dam?",
+    titleFr:"Bema tofasser: 7afr Qanat Sesostris wa bena2 Sad Al-Lahoon fel-Dawla Al-Wosta?",
     titleAr:"بم تفسر: حفر قناة سيزوستريس وبناء سد اللاهون في الدولة الوسطى؟",
     cite:"Textbook p. 54 & p. 57",
     steps:[
-      { en:"Step 1 — Sesostris Canal (Senusret III): Links the Red Sea and the Nile River.", ar:"الخطوة ١: قناة سيزوستريس (سنوسرت الثالث) تربط البحر الأحمر بنهر النيل." },
-      { en:"Step 2 — El-Lahun Dam (Amenemhat III): Built at the entrance of Lake Moeris (Qarun) in Fayoum.", ar:"الخطوة ٢: سد اللاهون (أمنمحات الثالث) عند مدخل بحيرة موريس (قارون) بالفيوم." },
-      { en:"Final Answer: Canal → facilitate trade between Red Sea & Mediterranean. Dam → protect farmlands from floods & store water.", ar:"الإجابة النموذجية: القناة لتسهيل التجارة بين البحرين الأحمر والمتوسط · السد لحماية الأراضي الزراعية من الفيضانات وتخزين المياه." }
+      { en:"Step 1 — Sesostris Canal (Senusret III): Links the Red Sea and the Nile River.", fr:"Khatwa 1: Qanat Sesostris (Senusert III) tarbet Al-Ba7r Al-A7mar be-Nahr Al-Neel.", ar:"الخطوة ١: قناة سيزوستريس (سنوسرت الثالث) تربط البحر الأحمر بنهر النيل." },
+      { en:"Step 2 — El-Lahun Dam (Amenemhat III): Built at the entrance of Lake Moeris (Qarun) in Fayoum.", fr:"Khatwa 2: Sad Al-Lahoon (Amenem7at III) 3and madkhal Bo7ayret Moeris (Qarun) bel-Fayoom.", ar:"الخطوة ٢: سد اللاهون (أمنمحات الثالث) عند مدخل بحيرة موريس (قارون) بالفيوم." },
+      { en:"Final Answer: Canal → facilitate trade between Red Sea & Mediterranean. Dam → protect farmlands from floods & store water.", fr:"Al-Egaba: Al-Qana le-tas-heel al-tegara bein Al-Ba7rein Al-A7mar wal-Motawasset · Al-Sad le-7emayet al-arady men al-fayadanat wa takhzeen al-meyah.", ar:"الإجابة النموذجية: القناة لتسهيل التجارة بين البحرين الأحمر والمتوسط · السد لحماية الأراضي الزراعية من الفيضانات وتخزين المياه." }
     ]
   }
 ];
@@ -502,6 +681,7 @@ function renderWorked(){
       <div class="step-item">
         <div class="step-num">${sIdx === w.steps.length - 1 ? "✓ Model Answer" : "Guided Clue"}</div>
         <div class="en-txt">${esc(st.en)}</div>
+        <div class="fr-txt">${esc(st.fr)}</div>
         <div class="ar">${esc(st.ar)}</div>
       </div>
     `).join("");
@@ -509,6 +689,7 @@ function renderWorked(){
       <div class="step-box">
         <div>
           <strong class="en-txt">${esc(w.titleEn)}</strong>
+          <span class="fr-txt">${esc(w.titleFr)}</span>
           <span class="ar" style="color:var(--sea)">${esc(w.titleAr)}</span>
           <div class="cite">${esc(w.cite)}</div>
         </div>
@@ -533,27 +714,33 @@ renderWorked();
 /* ===== TAB 2: VISUAL KEYWORD LAB ===== */
 const HAB_DATA = {
   nile: {
-    title:"Nile Valley, Delta & Fayoum Depression · وادي النيل والدلتا ومنخفض الفيوم (p. 31)",
+    titleEn:"Nile Valley, Delta & Fayoum Depression (p. 31)",
+    titleFr:"Wady Al-Neel wal-Delta wa Monkhaad Al-Fayoom (p. 31)",
+    titleAr:"وادي النيل والدلتا ومنخفض الفيوم (ص ٣١)",
     steps:[
-      { lbl:"Conditions · الظروف", en:"Fertile soil + Fresh water (التربة الخصبة والماء العذب).", ar:"وفرة التربة الخصبة والماء العذب." },
-      { lbl:"Natural Plants · النباتات الطبيعية", en:"Papyrus (نبات البردي: swamps & Nile banks → making paper) · Reeds (نبات البوص: canal banks → making mats).", ar:"نبات البردي (المستنقعات وضفاف النيل ← صناعة الورق) · نبات البوص (جوانب الترع ← صناعة الحصير)." },
-      { lbl:"Wild Animals & Birds · الحيوانات والطيور", en:"Cattle egret (أبو قردان), mice/rodents (الفئران), wolves & foxes (الذئاب والثعالب — harmed by farming activities).", ar:"طائر أبو قردان، القوارض (الفئران)، والذئاب والثعالب (تأثرت سلبًا بالأنشطة الزراعية)." }
+      { lbl:"Conditions · الظروف", en:"Fertile soil + Fresh water.", fr:"Wafrat al-torba al-khesba wal-ma2 al-3azb.", ar:"وفرة التربة الخصبة والماء العذب." },
+      { lbl:"Natural Plants · النباتات", en:"Papyrus (swamps & Nile banks → paper) · Reeds (canal banks → mats).", fr:"Nabat Al-Bardy (mostanqa3at wa defaf Al-Neel → waraq) · Nabat Al-Boos (gawaneb al-tera3 → 7aseer).", ar:"نبات البردي (المستنقعات وضفاف النيل ← الورق) · نبات البوص (جوانب الترع ← الحصير)." },
+      { lbl:"Wild Animals · الحيوانات", en:"Cattle egret, mice/rodents, wolves & foxes (harmed by farming).", fr:"Ta2er Abo Qerdan, al-qawared (al-fe2ran), wal-ze2ab wal-tha3aleb.", ar:"طائر أبو قردان، القوارض (الفئران)، والذئاب والثعالب (تأثرت سلبًا بالأنشطة الزراعية)." }
     ]
   },
   desert: {
-    title:"Egyptian Deserts · الصحاري المصرية (p. 31)",
+    titleEn:"Egyptian Deserts (p. 31)",
+    titleFr:"Al-Sa7ary Al-Masrya (p. 31)",
+    titleAr:"الصحاري المصرية (ص ٣١)",
     steps:[
-      { lbl:"Adaptation · التكيف", en:"High heat + scarce rain → plants have LONG ROOTS (جذور طويلة) to reach groundwater.", ar:"ارتفاع الحرارة وقلة الأمطار ← جذور طويلة لتصل إلى المياه الجوفية." },
-      { lbl:"Natural Plants · النباتات الطبيعية", en:"Cactus (الصبار), Prickly pear (التين الشوكي), Date palms (النخيل).", ar:"الصبار، التين الشوكي، والنخيل." },
-      { lbl:"Wild Animals · الحيوانات البرية", en:"Camels (الإبل), Reptiles (الزواحف), Gazelles (الغزلان) — all tolerate hunger and thirst.", ar:"الإبل، الزواحف، والغزلان (تتحمل الجوع والعطش)." }
+      { lbl:"Adaptation · التكيف", en:"High heat + scarce rain → LONG ROOTS reaching groundwater.", fr:"Ertefa3 al-7arara wa qellet al-amtar → gozoor taweela letasel lel-meyah al-gawfeya.", ar:"ارتفاع الحرارة وقلة الأمطار ← جذور طويلة لتصل إلى المياه الجوفية." },
+      { lbl:"Natural Plants · النباتات", en:"Cactus, Prickly pear, Date palms.", fr:"Al-Sabbar, Al-Teen Al-Shawky, wal-Nakheel.", ar:"الصبار، التين الشوكي، والنخيل." },
+      { lbl:"Wild Animals · الحيوانات", en:"Camels, Reptiles, Gazelles — tolerate hunger & thirst.", fr:"Al-Ebel, Al-Zawa7ef, wal-Ghezlan (tata7ammal al-goo3 wal-3atash).", ar:"الإبل، الزواحف، والغزلان (تتحمل الجوع والعطش)." }
     ]
   },
   coastal: {
-    title:"Coastal Areas · المناطق الساحلية (p. 32)",
+    titleEn:"Coastal Areas (p. 32)",
+    titleFr:"Al-Manateq Al-Sa7eleya (p. 32)",
+    titleAr:"المناطق الساحلية (ص ٣٢)",
     steps:[
-      { lbl:"Conditions · الظروف", en:"Plants tolerate high salinity (ارتفاع نسبة الأملاح) and sandy soil (التربة الرملية).", ar:"تتحمل ارتفاع نسبة الأملاح والتربة الرملية." },
-      { lbl:"Natural Plants · النباتات الطبيعية", en:"Fruit trees: Figs & Olives (التين والزيتون) · Grazing plants (النباتات الرعوية) · Shrubby trees: Mangrove (أشجار المانجروف).", ar:"نباتات مثمرة (التين والزيتون) · نباتات رعوية · أشجار المانجروف." },
-      { lbl:"Wild Animals & Birds · الحيوانات والطيور", en:"Foxes (الثعالب), Wild rabbits (الأرانب البرية), Seagulls (طائر النورس).", ar:"الثعالب، الأرانب البرية، وطائر النورس." }
+      { lbl:"Conditions · الظروف", en:"Plants tolerate high salinity and sandy soil.", fr:"Tata7ammal ertefa3 nesbet al-amla7 wal-torba al-ramleya.", ar:"تتحمل ارتفاع نسبة الأملاح والتربة الرملية." },
+      { lbl:"Natural Plants · النباتات", en:"Fruit trees: Figs & Olives · Grazing plants · Shrubby trees: Mangrove.", fr:"Nabatat mothmera (Al-Teen wal-Zaytoon) · Nabatat ra3aweya · Ashgar Al-Mangrove.", ar:"نباتات مثمرة (التين والزيتون) · نباتات رعوية · أشجار المانجروف." },
+      { lbl:"Wild Animals · الحيوانات", en:"Foxes, Wild rabbits, Seagulls.", fr:"Al-Tha3aleb, Al-Araneb Al-Barreeya, wa Ta2er Al-Nawras.", ar:"الثعالب، الأرانب البرية، وطائر النورس." }
     ]
   }
 };
@@ -561,8 +748,8 @@ let curHab = "nile", habStep = 0;
 function renderHab(){
   const d = HAB_DATA[curHab];
   $("#habStage").innerHTML = `
-    <strong>${esc(d.title)}</strong>
-    ${d.steps.slice(0, habStep + 1).map(s => `<div class="step-item"><div class="step-num">${esc(s.lbl)}</div><div class="en-txt">${esc(s.en)}</div><div class="ar">${esc(s.ar)}</div></div>`).join("")}
+    <div><strong class="en-txt">${esc(d.titleEn)}</strong><span class="fr-txt">${esc(d.titleFr)}</span><span class="ar" style="color:var(--sea)">${esc(d.titleAr)}</span></div>
+    ${d.steps.slice(0, habStep + 1).map(s => `<div class="step-item"><div class="step-num">${esc(s.lbl)}</div><div class="en-txt">${esc(s.en)}</div><div class="fr-txt">${esc(s.fr)}</div><div class="ar">${esc(s.ar)}</div></div>`).join("")}
     <div class="top-actions">
       <button class="btn small" id="habNext" type="button" ${habStep >= d.steps.length - 1 ? "disabled" : ""}>Reveal Next Clue (${habStep+1}/${d.steps.length})</button>
       <button class="btn ghost small" id="habAll" type="button">Show All</button>
@@ -579,30 +766,30 @@ renderHab();
 
 const FAC_DATA = {
   natural: [
-    { lbl:"1. Nile River · نهر النيل", en:"Farming, settlement, unity & cooperation (bridges/dams), North–South link.", ar:"الزراعة والاستقرار، والوحدة والتعاون، والتواصل بين الشمال والجنوب." },
-    { lbl:"2. Geographic Location · الموقع الجغرافي", en:"Crossroads of the 3 Old World continents → cultural exchange.", ar:"ملتقى قارات العالم القديم الثلاث ← التأثير والتأثر بالحضارات." },
-    { lbl:"3. Natural Borders · الحدود الطبيعية", en:"Mediterranean, Red Sea, vast deserts → protection from invaders, security & stability.", ar:"البحران المتوسط والأحمر والصحاري ← الحماية من الغزاة والأمن والاستقرار." },
-    { lbl:"4. Moderate & Dry Climate · المناخ المعتدل والجاف", en:"Moderate → innovation & work. Dry → preserved monuments until today.", ar:"المعتدل للابتكار والعمل · الجاف لبقاء الآثار خالدة حتى الآن." },
-    { lbl:"5. Natural Resources · الثروات الطبيعية", en:"Minerals & rocks → pyramids, statues, ornaments & jewelry.", ar:"المعادن والصخور ← بناء الأهرامات ونحت التماثيل وصناعة الحلي." }
+    { lbl:"1. Nile River · نهر النيل", en:"Farming, settlement, unity & cooperation (bridges/dams), North–South link.", fr:"Al-zera3a wal-esteqrar, wal-we7da wal-ta3awon, wal-tawasol bein al-shamal wal-ganoob.", ar:"الزراعة والاستقرار، والوحدة والتعاون، والتواصل بين الشمال والجنوب." },
+    { lbl:"2. Geographic Location · الموقع الجغرافي", en:"Crossroads of the 3 Old World continents → cultural exchange.", fr:"Moltaqa qarrat al-3alam al-qadeem al-thalath → al-ta2theer wal-ta2athor bil-7adarat.", ar:"ملتقى قارات العالم القديم الثلاث ← التأثير والتأثر بالحضارات." },
+    { lbl:"3. Natural Borders · الحدود الطبيعية", en:"Mediterranean, Red Sea, vast deserts → protection from invaders, security & stability.", fr:"Al-ba7ran al-motawasset wal-a7mar wal-sa7ary → al-7emaya men al-ghozat wal-amn wal-esteqrar.", ar:"البحران المتوسط والأحمر والصحاري ← الحماية من الغزاة والأمن والاستقرار." },
+    { lbl:"4. Moderate & Dry Climate · المناخ المعتدل والجاف", en:"Moderate → innovation & work. Dry → preserved monuments until today.", fr:"Al-mo3tadel lel-ebtekar wal-3amal · Al-gaf le-baqa2 al-athar khaleda 7atta el-an.", ar:"المعتدل للابتكار والعمل · الجاف لبقاء الآثار خالدة حتى الآن." },
+    { lbl:"5. Natural Resources · الثروات الطبيعية", en:"Minerals & rocks → pyramids, statues, ornaments & jewelry.", fr:"Al-ma3aden wal-sokhoor → bena2 al-ahramat wa na7t al-tamatheel wa sena3et al-7oly.", ar:"المعادن والصخور ← بناء الأهرامات ونحت التماثيل وصناعة الحلي." }
   ],
   human: [
-    { lbl:"1. Struggle & Creativity · كفاح وإبداع المصريين", en:"Invested natural resources with hard work, mastery & love of knowledge.", ar:"استثمروا الموارد بالإبداع وإتقان العمل وحب العلم والمعرفة." },
-    { lbl:"2. Strong Army · الجيش المصري", en:"One of the oldest armies → protected the country, ensured stability & unity.", ar:"من أقدم الجيوش ← حماية البلاد واستقرارها ووحدة أراضيها." },
-    { lbl:"3. Central Government · الحكومة المركزية", en:"Managed state affairs, cared for citizens’ interests & followed up projects.", ar:"إدارة شئون البلاد، ورعاية مصالح المواطنين، ومتابعة المشروعات." }
+    { lbl:"1. Struggle & Creativity · كفاح وإبداع المصريين", en:"Invested natural resources with hard work, mastery & love of knowledge.", fr:"Estathmaro al-mawared bil-ebda3 wa etqan al-3amal wa 7ob al-3elm wal-ma3refa.", ar:"استثمروا الموارد بالإبداع وإتقان العمل وحب العلم والمعرفة." },
+    { lbl:"2. Strong Army · الجيش المصري", en:"One of the oldest armies → protected the country, ensured stability & unity.", fr:"Men aqdam al-goyoosh → 7emayet al-belad wa esteqrarha wa we7det aradeeha.", ar:"من أقدم الجيوش ← حماية البلاد واستقرارها ووحدة أراضيها." },
+    { lbl:"3. Central Government · الحكومة المركزية", en:"Managed state affairs, cared for citizens’ interests & followed up projects.", fr:"Edaret she2oon al-belad, wa re3ayet masale7 al-mowateneen, wa motab3et al-mashroo3at.", ar:"إدارة شئون البلاد، ورعاية مصالح المواطنين، ومتابعة المشروعات." }
   ],
   fields: [
-    { lbl:"Political · سياسيًا", en:"First people in the world to know political unity.", ar:"أول شعوب العالم معرفة للوحدة السياسية." },
-    { lbl:"Social · اجتماعيًا", en:"Social cohesion from family ties & political stability.", ar:"الترابط الاجتماعي الناتج عن الترابط الأسري والاستقرار السياسي." },
-    { lbl:"Religious · دينيًا", en:"Moral values & belief in life after death.", ar:"التمسك بالقيم والأخلاق الحميدة، والإيمان بالحياة بعد الموت." },
-    { lbl:"Cultural · ثقافيًا", en:"Arts & sciences after knowing Hieroglyphic writing.", ar:"الفنون والعلوم بعد معرفتهم للكتابة الهيروغليفية." },
-    { lbl:"Economic · اقتصاديًا", en:"Irrigation systems, crafts (pottery, weaving, jewelry), thriving trade.", ar:"تطوير نظم الري، والصناعات (الفخار والنسيج والحلي)، وازدهار التجارة." }
+    { lbl:"Political · سياسيًا", en:"First people in the world to know political unity.", fr:"Awwal sho3oob al-3alam ma3refa lel-we7da al-seyaseya.", ar:"أول شعوب العالم معرفة للوحدة السياسية." },
+    { lbl:"Social · اجتماعيًا", en:"Social cohesion from family ties & political stability.", fr:"Al-tarabot al-egtema3y al-nateg 3an al-tarabot al-osary wal-esteqrar al-seyasy.", ar:"الترابط الاجتماعي الناتج عن الترابط الأسري والاستقرار السياسي." },
+    { lbl:"Religious · دينيًا", en:"Moral values & belief in life after death.", fr:"Al-tamassok bil-qeyam wal-akhlaq al-7ameeda, wal-eeman bil-7ayah ba3d al-mawt.", ar:"التمسك بالقيم والأخلاق الحميدة، والإيمان بالحياة بعد الموت." },
+    { lbl:"Cultural · ثقافيًا", en:"Arts & sciences after knowing Hieroglyphic writing.", fr:"Al-fonoon wal-3oloom ba3d ma3refathom lel-ketaba al-hieroglypheya.", ar:"الفنون والعلوم بعد معرفتهم للكتابة الهيروغليفية." },
+    { lbl:"Economic · اقتصاديًا", en:"Irrigation systems, crafts (pottery, weaving, jewelry), thriving trade.", fr:"Tatweer nozom al-ray, wal-sena3at (al-fokhar wal-naseeg wal-7oly), wazdehar al-tegara.", ar:"تطوير نظم الري، والصناعات (الفخار والنسيج والحلي)، وازدهار التجارة." }
   ]
 };
 let curFac = "natural", facStep = 0;
 function renderFac(){
   const arr = FAC_DATA[curFac];
   $("#facStage").innerHTML = `
-    ${arr.slice(0, facStep + 1).map(s => `<div class="step-item"><div class="step-num">${esc(s.lbl)}</div><div class="en-txt">${esc(s.en)}</div><div class="ar">${esc(s.ar)}</div></div>`).join("")}
+    ${arr.slice(0, facStep + 1).map(s => `<div class="step-item"><div class="step-num">${esc(s.lbl)}</div><div class="en-txt">${esc(s.en)}</div><div class="fr-txt">${esc(s.fr)}</div><div class="ar">${esc(s.ar)}</div></div>`).join("")}
     <div class="top-actions">
       <button class="btn small" id="facNext" type="button" ${facStep >= arr.length - 1 ? "disabled" : ""}>Reveal Next (${facStep+1}/${arr.length})</button>
       <button class="btn ghost small" id="facAll" type="button">Show All</button>
@@ -619,15 +806,15 @@ renderFac();
 
 let curPre = "ages", preStep = 0;
 const PRE_AGES = [
-  { lbl:"1. Old Stone Age · العصر الحجري القديم (p. 47)", en:"Lived on plateaus (الهضاب) & caves (الكهوف) · Roaming for hunting & fruit gathering · Stone tools · Discovered FIRE (النار).", ar:"عاش فوق الهضاب وسكن الكهوف · التنقل والترحال لصيد الحيوانات وجمع الثمار · أدوات من الحجارة · اكتشف النار." },
-  { lbl:"2. New Stone Age · العصر الحجري الحديث (p. 47)", en:"Descended to Nile banks after plateau drought · Learned FARMING & animal raising · Pottery & stone tools · Mudbrick houses (الطوب اللبن).", ar:"نزل لضفاف النيل بعد جفاف الهضاب · عرف الزراعة وتربية الحيوانات · أدوات من الفخار والحجارة · منازل من الطوب اللبن." },
-  { lbl:"3. Metals Age · عصر المعادن (p. 48)", en:"Life became MORE STABLE · Discovered IRON & COPPER (الحديد والنحاس) for tools · Note: Turin Papyrus = oldest map (Wadi Hammamat gold mines).", ar:"أصبحت حياته أكثر استقرارًا · اكتشف الحديد والنحاس لصناعة أدواته · (بردية تورين: أقدم خريطة لمناجم الذهب بوادي الحمامات)." },
-  { lbl:"4. Pre-dynastic Age · عصر ما قبل الأسرات (p. 48–49)", en:"Steps toward unity: Village (القرية) → City (المدينة: ruler, wall, army) → Nome/Region (الإقليم: deity, emblem, capital, ruler, army) → Two Kingdoms.", ar:"تدرج الوحدة: القرية ← المدينة (حاكم وسور وجيش) ← الإقليم (معبود وشعار وعاصمة وحاكم وجيش) ← مملكتان." }
+  { lbl:"1. Old Stone Age · العصر الحجري القديم (p. 47)", en:"Lived on plateaus & caves · Roaming for hunting & fruit gathering · Stone tools · Discovered FIRE.", fr:"3ash fawq al-hedab wa sakan al-kehoof · Al-tanaqqol wal-ter7al le-sayd al-7ayawanat wa gam3 al-themar · Adawat men al-7egara · Ektashaf al-nar.", ar:"عاش فوق الهضاب وسكن الكهوف · التنقل والترحال لصيد الحيوانات وجمع الثمار · أدوات من الحجارة · اكتشف النار." },
+  { lbl:"2. New Stone Age · العصر الحجري الحديث (p. 47)", en:"Descended to Nile banks after plateau drought · Learned FARMING & animal raising · Pottery & stone tools · Mudbrick houses.", fr:"Nazal le-defaf Al-Neel ba3d gafaf al-hedab · 3eref al-zera3a wa tarbeyat al-7ayawanat · Adawat men al-fokhar wal-7egara · Manazel men al-toob al-laben.", ar:"نزل لضفاف النيل بعد جفاف الهضاب · عرف الزراعة وتربية الحيوانات · أدوات من الفخار والحجارة · منازل من الطوب اللبن." },
+  { lbl:"3. Metals Age · عصر المعادن (p. 48)", en:"Life became MORE STABLE · Discovered IRON & COPPER for tools · Turin Papyrus = oldest map (Wadi Hammamat gold mines).", fr:"Asba7at 7ayato akthar esteqraran · Ektashaf al-7adeed wal-na7as le-sena3et adawato · Bardeyat Turin = aqdam khareeta le-managem al-zahab be-Wady Al-7ammamat.", ar:"أصبحت حياته أكثر استقرارًا · اكتشف الحديد والنحاس لصناعة أدواته · بردية تورين = أقدم خريطة لمناجم الذهب بوادي الحمامات." },
+  { lbl:"4. Pre-dynastic Age · عصر ما قبل الأسرات (p. 48–49)", en:"Steps toward unity: Village → City (ruler, wall, army) → Nome/Region (deity, emblem, capital, ruler, army) → Two Kingdoms.", fr:"Tadarrag al-we7da: Al-Qarya → Al-Madeena (7akem wa soor wa gaysh) → Al-Eqleem (ma3bood wa she3ar wa 3asema wa 7akem wa gaysh) → Mamlakatan.", ar:"تدرج الوحدة: القرية ← المدينة (حاكم وسور وجيش) ← الإقليم (معبود وشعار وعاصمة وحاكم وجيش) ← مملكتان." }
 ];
 function renderPre(){
   if(curPre === "ages"){
     $("#preStage").innerHTML = `
-      ${PRE_AGES.slice(0, preStep + 1).map(s => `<div class="step-item"><div class="step-num">${esc(s.lbl)}</div><div class="en-txt">${esc(s.en)}</div><div class="ar">${esc(s.ar)}</div></div>`).join("")}
+      ${PRE_AGES.slice(0, preStep + 1).map(s => `<div class="step-item"><div class="step-num">${esc(s.lbl)}</div><div class="en-txt">${esc(s.en)}</div><div class="fr-txt">${esc(s.fr)}</div><div class="ar">${esc(s.ar)}</div></div>`).join("")}
       <div class="top-actions">
         <button class="btn small" id="preNext" type="button" ${preStep >= PRE_AGES.length - 1 ? "disabled" : ""}>Reveal Next Age (${preStep+1}/4)</button>
         <button class="btn ghost small" id="preAll" type="button">Show All 4</button>
@@ -639,18 +826,18 @@ function renderPre(){
     $("#preStage").innerHTML = `
       <div class="grid-2">
         <div class="kingdom-box north">
-          <div class="step-num" style="color:var(--coral)">Kingdom of the North (Lower Egypt) · مملكة الشمال (الوجه البحري)</div>
-          <div><span class="kw-chip">Capital: Buto (بوتو)</span></div>
-          <div><span class="kw-chip">Emblem: Papyrus (نبات البردي)</span></div>
-          <div><span class="kw-chip">Crown: Red (أحمر)</span></div>
-          <div><span class="kw-chip">Deity: Cobra (ثعبان الكوبرا)</span></div>
+          <div class="step-num" style="color:var(--coral)">Kingdom of the North (Mamlaket Al-Shamal) · مملكة الشمال</div>
+          <div><span class="kw-chip">Capital: Buto · بوتو</span></div>
+          <div><span class="kw-chip">Emblem: Papyrus (Bardy) · نبات البردي</span></div>
+          <div><span class="kw-chip">Crown: Red (A7mar) · تاج أحمر</span></div>
+          <div><span class="kw-chip">Deity: Cobra (Tho3ban Al-Cobra) · ثعبان الكوبرا</span></div>
         </div>
         <div class="kingdom-box south">
-          <div class="step-num">Kingdom of the South (Upper Egypt) · مملكة الجنوب (الوجه القبلي)</div>
-          <div><span class="kw-chip">Capital: Nekheb (نخب)</span></div>
-          <div><span class="kw-chip">Emblem: Lotus Flower (زهرة اللوتس)</span></div>
-          <div><span class="kw-chip">Crown: White (أبيض)</span></div>
-          <div><span class="kw-chip">Deity: Vulture (أنثى النسر)</span></div>
+          <div class="step-num">Kingdom of the South (Mamlaket Al-Ganoob) · مملكة الجنوب</div>
+          <div><span class="kw-chip">Capital: Nekheb · نخب</span></div>
+          <div><span class="kw-chip">Emblem: Lotus (Zahret Al-Lotus) · زهرة اللوتس</span></div>
+          <div><span class="kw-chip">Crown: White (Abyad) · تاج أبيض</span></div>
+          <div><span class="kw-chip">Deity: Vulture (Ontha Al-Nesr) · أنثى النسر</span></div>
         </div>
       </div>
     `;
@@ -658,13 +845,15 @@ function renderPre(){
     $("#preStage").innerHTML = `
       <div class="grid-2">
         <div class="step-item">
-          <div class="step-num">First Unity · الوحدة الأولى (4242 BC)</div>
+          <div class="step-num">First Unity · Al-We7da Al-Oola · الوحدة الأولى (4242 BC)</div>
           <div class="en-txt">Led by <strong>Kingdom of the North</strong> · Capital: <strong>On / Heliopolis</strong> (Ain Shams today) · Soon failed and Egypt split again.</div>
+          <div class="fr-txt">Naga7et Mamlaket Al-Shamal 3am 4242 Q.M · Al-3asema: On Heliopolis (3ein Shams 7aleyan) · Fashalet saree3an wanqasamet al-belad.</div>
           <div class="ar">نجحت مملكة الشمال عام ٤٢٤٢ ق.م · العاصمة: أون هليوبوليس (عين شمس حاليًا) · فشلت سريعًا وانقسمت البلاد لمملكتين.</div>
         </div>
         <div class="step-item">
-          <div class="step-num">Second Unity · الوحدة الثانية (3200 BC)</div>
+          <div class="step-num">Second Unity · Al-We7da Al-Thaneya · الوحدة الثانية (3200 BC)</div>
           <div class="en-txt">Led by <strong>King Narmer (Mena)</strong>, ruler of <strong>Thebes (Luxor)</strong> · Built capital <strong>Men-Nefer</strong> (Memphis) · Lasted!</div>
+          <div class="fr-txt">Estata3 Al-Malek Narmer (Mena) 7akem Teba (Al-Oqsor 7aleyan) taw7eed al-belad 3am 3200 Q.M wa bana madeenet "Men – Nefer" 3asema lel-belad.</div>
           <div class="ar">استطاع الملك نعرمر (مينا) حاكم طيبة (الأقصر حاليًا) توحيد البلاد عام ٣٢٠٠ ق.م وبنى مدينة «من – نفر» عاصمة للبلاد.</div>
         </div>
       </div>
@@ -679,36 +868,44 @@ renderPre();
 
 const HIS_DATA = {
   archaic: {
-    title:"Archaic Period · العصر العتيق (Dynasties 1–2 · p. 52)",
+    titleEn:"Archaic Period (Dynasties 1–2 · p. 52)",
+    titleFr:"Al-3asr Al-3ateeq (Al-Osratan 1–2 · p. 52)",
+    titleAr:"العصر العتيق (الأسرتان ١–٢ · ص ٥٢)",
     items:[
-      { lbl:"Founder · المؤسس", en:"King Narmer (Mena) — Founder of Dynasty 1 & Unifier of the Two Lands.", ar:"الملك نعرمر (مينا) مؤسس الأسرة الأولى وموحد القطرين." },
-      { lbl:"Key Record · الأثر", en:"Recorded his victory over the North on the Narmer Palette (لوحة نعرمر).", ar:"سجّل انتصاراته على مملكة الشمال على لوحة نعرمر." },
-      { lbl:"State Building · بناء الدولة", en:"Oldest central government in history in Men-Nefer + strong army to protect Egypt.", ar:"أقدم حكومة مركزية في التاريخ بمدينة «من – نفر» + جيش قوي يحمي البلاد." }
+      { lbl:"Founder · المؤسس", en:"King Narmer (Mena) — Founder of Dynasty 1 & Unifier of the Two Lands.", fr:"Al-Malek Narmer (Mena) mo2asses al-osra al-oola wa mowa77ed al-qotrein.", ar:"الملك نعرمر (مينا) مؤسس الأسرة الأولى وموحد القطرين." },
+      { lbl:"Key Record · الأثر", en:"Recorded his victory over the North on the Narmer Palette.", fr:"Saggel entesarato 3ala Mamlaket Al-Shamal 3ala Law7et Narmer.", ar:"سجّل انتصاراته على مملكة الشمال على لوحة نعرمر." },
+      { lbl:"State Building · بناء الدولة", en:"Oldest central government in history in Men-Nefer + strong army to protect Egypt.", fr:"Aqdam 7okooma markazeya fel-tareekh be-Men-Nefer + gaysh qawy ya7my al-belad.", ar:"أقدم حكومة مركزية في التاريخ بمدينة «من – نفر» + جيش قوي يحمي البلاد." }
     ]
   },
   old: {
-    title:"Old Kingdom · عصر الدولة القديمة (Dynasties 3–6 · p. 53) — Age of Pyramid Builders",
+    titleEn:"Old Kingdom (Dynasties 3–6 · p. 53) — Age of Pyramid Builders",
+    titleFr:"3asr Al-Dawla Al-Qadeema (Al-Osrat 3–6) — 3asr Bonat Al-Ahramat",
+    titleAr:"عصر الدولة القديمة (الأسرات ٣–٦ · ص ٥٣) — عصر بناة الأهرامات",
     items:[
-      { lbl:"King Djoser · الملك زوسر", en:"Built the FIRST pyramid in history: Step Pyramid of Djoser (هرم زوسر المدرج).", ar:"صاحب أول هرم في التاريخ المعروف بهرم زوسر المدرج." },
-      { lbl:"King Khufu · الملك خوفو", en:"Owner of the Great Pyramid (الهرم الأكبر), one of the Seven Wonders of the Ancient World.", ar:"صاحب الهرم الأكبر الذي يُعد من عجائب الدنيا السبع القديمة." },
-      { lbl:"King Khafre · الملك خفرع", en:"Owner of the Middle Pyramid (الهرم الأوسط) and the Great Sphinx (تمثال أبو الهول).", ar:"صاحب الهرم الأوسط وتمثال أبو الهول." },
-      { lbl:"Why It Ended · نهاية العصر", en:"Weak central government, spread of chaos, and attacks from outside.", ar:"ضعف الحكومة المركزية وانتشار الفوضى وتعرضت البلاد لهجمات من الخارج." }
+      { lbl:"King Djoser · الملك زوسر", en:"Built the FIRST pyramid in history: Step Pyramid of Djoser.", fr:"Sa7eb awwal haram fel-tareekh al-ma3roof be-Haram Zoser Al-Modarag.", ar:"صاحب أول هرم في التاريخ المعروف بهرم زوسر المدرج." },
+      { lbl:"King Khufu · الملك خوفو", en:"Owner of the Great Pyramid, one of the Seven Wonders of the Ancient World.", fr:"Sa7eb Al-Haram Al-Akbar allazy yo3add men 3aga2eb al-donya al-sab3 al-qadeema.", ar:"صاحب الهرم الأكبر الذي يُعد من عجائب الدنيا السبع القديمة." },
+      { lbl:"King Khafre · الملك خفرع", en:"Owner of the Middle Pyramid and the Great Sphinx.", fr:"Sa7eb Al-Haram Al-Awsat wa Temthal Abo El-Hol.", ar:"صاحب الهرم الأوسط وتمثال أبو الهول." },
+      { lbl:"Why It Ended · نهاية العصر", en:"Weak central government, spread of chaos, and attacks from outside.", fr:"Da3f al-7okooma al-markazeya wanteshar al-fawda wa hagemat men al-khareg.", ar:"ضعف الحكومة المركزية وانتشار الفوضى وتعرضت البلاد لهجمات من الخارج." }
     ]
   },
   middle: {
-    title:"Middle Kingdom · عصر الدولة الوسطى (Dynasties 11–12 · p. 54) — Age of Economic Prosperity",
+    titleEn:"Middle Kingdom (Dynasties 11–12 · p. 54) — Age of Economic Prosperity",
+    titleFr:"3asr Al-Dawla Al-Wosta (Al-Osrat 11–12) — 3asr Al-Rakha2 Al-Eqtesady",
+    titleAr:"عصر الدولة الوسطى (الأسرات ١١–١٢ · ص ٥٤) — عصر الرخاء الاقتصادي",
     items:[
-      { lbl:"King Senusret III · الملك سنوسرت الثالث", en:"Dug Sesostris Canal (قناة سيزوستريس) linking the Red Sea & Nile to facilitate trade between Red Sea & Mediterranean.", ar:"حفر قناة سيزوستريس لتربط بين البحر الأحمر ونهر النيل لتسهيل التجارة." },
-      { lbl:"King Amenemhat III · الملك أمنمحات الثالث", en:"Built El-Lahun Dam (سد اللاهون) at Lake Moeris (Qarun) in Fayoum to protect farmlands from floods & store water.", ar:"شيّد سد اللاهون عند مدخل بحيرة موريس (قارون) بالفيوم لحماية الأراضي وتخزين المياه." },
-      { lbl:"Hyksos & Liberation · الهكسوس والتحرير", en:"Chaos → Hyksos invaded (capital: Avaris / أواريس). Princes of Thebes fought back: Queen Ahhotep encouraged her son Ahmose after Seqenenre & Kamose died → Ahmose expelled the Hyksos!", ar:"انتشار الفوضى ← غزو الهكسوس (عاصمتهم أواريس). شجعت الملكة إياح حتب ابنها أحمس بعد وفاة زوجها سقنن رع وابنها كامس فطرد أحمس الهكسوس." }
+      { lbl:"King Senusret III · سنوسرت الثالث", en:"Dug Sesostris Canal linking the Red Sea & Nile to facilitate trade between Red Sea & Mediterranean.", fr:"7afar Qanat Sesostris letarbet bein Al-Ba7r Al-A7mar wa Nahr Al-Neel le-tas-heel al-tegara.", ar:"حفر قناة سيزوستريس لتربط بين البحر الأحمر ونهر النيل لتسهيل التجارة." },
+      { lbl:"King Amenemhat III · أمنمحات الثالث", en:"Built El-Lahun Dam at Lake Moeris (Qarun) in Fayoum to protect farmlands from floods & store water.", fr:"Shayyad Sad Al-Lahoon 3and madkhal Bo7ayret Moeris (Qarun) bel-Fayoom le-7emayet al-arady wa takhzeen al-meyah.", ar:"شيّد سد اللاهون عند مدخل بحيرة موريس (قارون) بالفيوم لحماية الأراضي وتخزين المياه." },
+      { lbl:"Hyksos & Liberation · الهكسوس والتحرير", en:"Chaos → Hyksos invaded (Avaris). Queen Ahhotep encouraged her son Ahmose after Seqenenre & Kamose died → Ahmose expelled the Hyksos!", fr:"Enteshar al-fawda → ghazw Al-Heksos (Awaris). Shagga3et Al-Maleka Eya7 7otep ebnaha A7mos ba3d wafat Seqenen-Ra3 wa Kamos fa-tarad A7mos Al-Heksos.", ar:"انتشار الفوضى ← غزو الهكسوس (عاصمتهم أواريس). شجعت الملكة إياح حتب ابنها أحمس بعد وفاة سقنن رع وكامس فطرد أحمس الهكسوس." }
     ]
   },
   new: {
-    title:"New Kingdom · عصر الدولة الحديثة (Dynasties 18–20 · p. 55) — Age of Military Glory",
+    titleEn:"New Kingdom (Dynasties 18–20 · p. 55) — Age of Military Glory",
+    titleFr:"3asr Al-Dawla Al-7adeetha (Al-Osrat 18–20) — 3asr Al-Magd Al-7arby",
+    titleAr:"عصر الدولة الحديثة (الأسرات ١٨–٢٠ · ص ٥٥) — عصر المجد الحربي",
     items:[
-      { lbl:"King Thutmose III · الملك تحتمس الثالث", en:"Battle of Megiddo (معركة مجدو): defeated rebel Asian princes in Palestine (فلسطين).", ar:"قاد معركة مجدو ضد أمراء آسيا المتمردين وانتصر عليهم في فلسطين." },
-      { lbl:"King Ramesses II · الملك رمسيس الثاني", en:"Battle of Kadesh (معركة قادش) against the Hittites in Syria (سوريا) + signed the FIRST documented peace treaty in history (أول معاهدة سلام موثقة في التاريخ).", ar:"قاد معركة قادش ضد الحيثيين في سوريا، وعقد مع ملك الحيثيين أول معاهدة سلام موثقة في التاريخ." },
-      { lbl:"Why It Ended · نهاية العصر", en:"Weak rulers, foreign interference, economic decline, internal conflicts → Persian control (سيطرة الفرس).", ar:"حكام ضعفاء وتدخلات خارجية وتدهور اقتصادي وصراعات داخلية ← وقوع مصر تحت سيطرة الفرس." }
+      { lbl:"King Thutmose III · تحتمس الثالث", en:"Battle of Megiddo: defeated rebel Asian princes in Palestine.", fr:"Qad Ma3raket Magedo ded omara2 Asya al-motamarredeen wantasar 3aleihom fe Falasteen.", ar:"قاد معركة مجدو ضد أمراء آسيا المتمردين وانتصر عليهم في فلسطين." },
+      { lbl:"King Ramesses II · رمسيس الثاني", en:"Battle of Kadesh against the Hittites in Syria + signed the FIRST documented peace treaty in history.", fr:"Qad Ma3raket Qadesh ded Al-7eytheyeen fe Sorya, wa 3aqad awwal mo3ahadet salam mowathaqa fel-tareekh.", ar:"قاد معركة قادش ضد الحيثيين في سوريا، وعقد مع ملك الحيثيين أول معاهدة سلام موثقة في التاريخ." },
+      { lbl:"Why It Ended · نهاية العصر", en:"Weak rulers, foreign interference, economic decline, internal conflicts → Persian control.", fr:"7okkam do3afa2 wa tadakholat kharegeya wa tadahwor eqtesady → woqoo3 Masr ta7t saytaret Al-Fors.", ar:"حكام ضعفاء وتدخلات خارجية وتدهور اقتصادي وصراعات داخلية ← وقوع مصر تحت سيطرة الفرس." }
     ]
   }
 };
@@ -716,8 +913,8 @@ let curHis = "archaic", hisStep = 0;
 function renderHis(){
   const d = HIS_DATA[curHis];
   $("#hisStage").innerHTML = `
-    <strong>${esc(d.title)}</strong>
-    ${d.items.slice(0, hisStep + 1).map(s => `<div class="step-item"><div class="step-num">${esc(s.lbl)}</div><div class="en-txt">${esc(s.en)}</div><div class="ar">${esc(s.ar)}</div></div>`).join("")}
+    <div><strong class="en-txt">${esc(d.titleEn)}</strong><span class="fr-txt">${esc(d.titleFr)}</span><span class="ar" style="color:var(--sea)">${esc(d.titleAr)}</span></div>
+    ${d.items.slice(0, hisStep + 1).map(s => `<div class="step-item"><div class="step-num">${esc(s.lbl)}</div><div class="en-txt">${esc(s.en)}</div><div class="fr-txt">${esc(s.fr)}</div><div class="ar">${esc(s.ar)}</div></div>`).join("")}
     <div class="top-actions">
       <button class="btn small" id="hisNext" type="button" ${hisStep >= d.items.length - 1 ? "disabled" : ""}>Reveal Next (${hisStep+1}/${d.items.length})</button>
       <button class="btn ghost small" id="hisAll" type="button">Show All</button>
@@ -732,311 +929,359 @@ $$("#hisBtns .seg-btn").forEach(b => b.addEventListener("click", () => {
 }));
 renderHis();
 
-/* ===== FULL 48-QUESTION VERIFIED BANK (12 PER LESSON) ===== */
+/* ===== FULL 48-QUESTION VERIFIED BANK (12 PER LESSON, EN + FR + AR) ===== */
 const LESSONS = [
-  { id:"all", name:"All 4 Lessons", ar:"كل الدروس" },
-  { id:"L1", name:"L1: Plants & Animals", ar:"النباتات والحيوانات" },
-  { id:"L2", name:"L2: Civilization Factors", ar:"عوامل قيام الحضارة" },
-  { id:"L3", name:"L3: Prehistoric Ages", ar:"ما قبل التاريخ" },
-  { id:"L4", name:"L4: Historic Ages", ar:"العصور التاريخية" }
+  { id:"all", name:"All 4 Lessons", fr:"Kol Al-Doroos", ar:"كل الدروس" },
+  { id:"L1", name:"L1: Plants & Animals", fr:"Al-Nabatat wal-7ayawanat", ar:"النباتات والحيوانات" },
+  { id:"L2", name:"L2: Civilization Factors", fr:"3awamel Al-7adara", ar:"عوامل قيام الحضارة" },
+  { id:"L3", name:"L3: Prehistoric Ages", fr:"Ma Qabl Al-Tareekh", ar:"ما قبل التاريخ" },
+  { id:"L4", name:"L4: Historic Ages", fr:"Al-3osoor Al-Tareekheya", ar:"العصور التاريخية" }
 ];
 
 const BANK = [
-  /* ===== L1: Natural Plants & Wild Animals (12 items, pp. 30-35) ===== */
+  /* ===== L1 (12 items, pp. 30-35) ===== */
   { id:"L1-01", lesson:"L1", type:"TF", cite:"p. 30",
     en:"True or False: A natural plant grows without human intervention.",
+    fr:"Sa7 am Khata2: Al-nabat al-tabee3y howa al-nabat allazy yanmo doon tadakhol men al-ensan.",
     ar:"صواب أم خطأ: النبات الطبيعي هو النبات الذي ينمو دون تدخل من الإنسان.",
-    opts:[["True","صواب"],["False","خطأ"]], ans:0,
-    hint:"Check the definition box on p. 30 (مفاهيم أتعلمها).",
-    rule:"Natural plants grow naturally without human planting or care (p. 30)." },
+    opts:[["True","Sa7","صواب"],["False","Khata2","خطأ"]], ans:0,
+    hintEn:"Check the definition box on p. 30.", hintFr:"Rage3 ta3reef al-nabat al-tabee3y saf7et 30.", hintAr:"راجع تعريف النبات الطبيعي ص ٣٠.",
+    ruleEn:"Natural plants grow naturally without human intervention (p. 30).", ruleFr:"Al-nabat al-tabee3y yanmo doon tadakhol men al-ensan.", ruleAr:"النبات الطبيعي ينمو دون تدخل من الإنسان (ص ٣٠)." },
   { id:"L1-02", lesson:"L1", type:"TF", cite:"p. 31 & p. 35",
     en:"True or False: Papyrus grows in swamps and on the banks of the Nile.",
+    fr:"Sa7 am Khata2: Nabat al-bardy yanmo fel-mostanqa3at wa 3ala defaf Al-Neel.",
     ar:"صواب أم خطأ: نبات البردي ينمو في المستنقعات وعلى ضفاف النيل.",
-    opts:[["True","صواب"],["False","خطأ"]], ans:0,
-    hint:"Remember where Ancient Egyptians found Papyrus to make paper.",
-    rule:"Papyrus (البردي) is an aquatic plant growing in swamps and on Nile banks (p. 31)." },
+    opts:[["True","Sa7","صواب"],["False","Khata2","خطأ"]], ans:0,
+    hintEn:"Remember where Ancient Egyptians found Papyrus to make paper.", hintFr:"Efteker fen beyegebo al-bardy le-sena3et al-waraq.", hintAr:"تذكر أين ينمو البردي لصناعة الورق.",
+    ruleEn:"Papyrus grows in swamps and on Nile banks (p. 31).", ruleFr:"Nabat al-bardy yanmo fel-mostanqa3at wa 3ala defaf Al-Neel.", ruleAr:"نبات البردي ينمو في المستنقعات وعلى ضفاف النيل (ص ٣١)." },
   { id:"L1-03", lesson:"L1", type:"TF", cite:"p. 32 & p. 35",
     en:"True or False: Mangrove trees grow in the agricultural lands of the Nile Valley.",
+    fr:"Sa7 am Khata2: Tanmo ashgar al-mangrove fel-manateq al-zera3eya fe Wady Al-Neel.",
     ar:"صواب أم خطأ: تنمو أشجار المانجروف في المناطق الزراعية في وادي النيل.",
-    opts:[["True","صواب"],["False","خطأ"]], ans:1,
-    hint:"Which habitat has high salinity and sandy soil?",
-    rule:"Mangrove trees grow in COASTAL areas (المناطق الساحلية), not the Nile Valley (p. 32)." },
+    opts:[["True","Sa7","صواب"],["False","Khata2","خطأ"]], ans:1,
+    hintEn:"Which habitat has high salinity and sandy soil?", hintFr:"Ay bee2a feeha amla7 wa torba ramleya?", hintAr:"أي بيئة بها ملوحة وتربة رملية؟",
+    ruleEn:"Mangrove trees grow in COASTAL areas, not the Nile Valley (p. 32).", ruleFr:"Ashgar al-mangrove tanmo fel-manateq al-sa7eleya, mesh Wady Al-Neel.", ruleAr:"أشجار المانجروف تنمو في المناطق الساحلية وليس وادي النيل (ص ٣٢)." },
   { id:"L1-04", lesson:"L1", type:"TF", cite:"p. 32 & p. 35",
     en:"True or False: Some natural plants are used in making medicines and cosmetics.",
+    fr:"Sa7 am Khata2: Tostakhdam ba3d al-nabatat al-tabee3eya fe sena3et al-adweya wa mosta7darat al-tagmeel.",
     ar:"صواب أم خطأ: تُستخدم بعض النباتات الطبيعية في صناعة الأدوية ومستحضرات التجميل.",
-    opts:[["True","صواب"],["False","خطأ"]], ans:0,
-    hint:"Think about the 5 uses of natural plants on p. 32.",
-    rule:"Natural plants are used in medicines, perfumes, and cosmetics (p. 32)." },
+    opts:[["True","Sa7","صواب"],["False","Khata2","خطأ"]], ans:0,
+    hintEn:"Think about the 5 uses of natural plants on p. 32.", hintFr:"Efteker ahammeyet al-nabatat al-tabee3eya saf7et 32.", hintAr:"تذكر أهمية النباتات الطبيعية ص ٣٢.",
+    ruleEn:"Natural plants are used in medicines, perfumes, and cosmetics (p. 32).", ruleFr:"Tostakhdam al-nabatat al-tabee3eya fel-adweya wal-3otoor wa mosta7darat al-tagmeel.", ruleAr:"تُستخدم النباتات الطبيعية في الأدوية والعطور ومستحضرات التجميل (ص ٣٢)." },
   { id:"L1-05", lesson:"L1", type:"TF", cite:"p. 33 & p. 35",
     en:"True or False: The state seeks to remove natural plants to grow agricultural crops instead.",
+    fr:"Sa7 am Khata2: Tas3a al-dawla ela ezalet al-nabatat al-tabee3eya le-zera3et al-ma7aseel badalan menha.",
     ar:"صواب أم خطأ: تسعى الدولة إلى إزالة النباتات الطبيعية لزراعة المحاصيل الزراعية بدلًا منها.",
-    opts:[["True","صواب"],["False","خطأ"]], ans:1,
-    hint:"Removing natural plants is listed under THREATS, not state efforts!",
-    rule:"The state PROTECTS natural plants through laws, awareness, and natural reserves (p. 33)." },
+    opts:[["True","Sa7","صواب"],["False","Khata2","خطأ"]], ans:1,
+    hintEn:"Removing natural plants is a THREAT, not a state effort!", hintFr:"Ezalet al-nabatat men al-akhtar, mesh men gohood al-dawla!", hintAr:"إزالة النباتات من الأخطار وليس من جهود الدولة!",
+    ruleEn:"The state PROTECTS natural plants through laws, awareness, and natural reserves (p. 33).", ruleFr:"Al-dawla ta7my al-nabatat bil-qawaneen wal-wa3y wal-ma7meyat.", ruleAr:"الدولة تحمي النباتات بالقوانين والوعي والمحميات الطبيعية (ص ٣٣)." },
   { id:"L1-06", lesson:"L1", type:"TF", cite:"p. 31 & p. 35",
     en:"True or False: Reptiles are among the wild animals that live in desert areas.",
+    fr:"Sa7 am Khata2: Al-zawa7ef men al-7ayawanat al-barreeya allaty ta3eesh fel-manateq al-sa7raweya.",
     ar:"صواب أم خطأ: الزواحف من الحيوانات البرية التي تعيش في المناطق الصحراوية.",
-    opts:[["True","صواب"],["False","خطأ"]], ans:0,
-    hint:"Desert animals: camels, reptiles, gazelles.",
-    rule:"Camels, reptiles (الزواحف), and gazelles live in Egypt’s deserts (p. 31)." },
+    opts:[["True","Sa7","صواب"],["False","Khata2","خطأ"]], ans:0,
+    hintEn:"Desert animals: camels, reptiles, gazelles.", hintFr:"7ayawanat al-sa7ra2: al-ebel wal-zawa7ef wal-ghezlan.", hintAr:"حيوانات الصحراء: الإبل والزواحف والغزلان.",
+    ruleEn:"Camels, reptiles, and gazelles live in Egypt’s deserts (p. 31).", ruleFr:"Al-ebel wal-zawa7ef wal-ghezlan ta3eesh fel-sa7ary al-masrya.", ruleAr:"الإبل والزواحف والغزلان تعيش في الصحاري المصرية (ص ٣١)." },
   { id:"L1-07", lesson:"L1", type:"MCQ", cite:"p. 31",
-    en:"Which plant grows along canal banks and is used in making mats (الحصير)?",
+    en:"Which plant grows along canal banks and is used in making mats?",
+    fr:"Ay al-nabatat yanmo 3ala gawaneb al-tera3 wa yostakhdam fe sena3et al-7aseer?",
     ar:"أي النباتات ينمو على جوانب الترع ويُستخدم في صناعة الحصير؟",
-    opts:[["Papyrus","نبات البردي"],["Reeds","نبات البوص"],["Mangrove","أشجار المانجروف"],["Cactus","الصبار"]], ans:1,
-    hint:"Papyrus = paper (الورق); the other Nile plant = mats (الحصير).",
-    rule:"Reeds (نبات البوص) grow along canals and are used to make mats (p. 31)." },
+    opts:[["Papyrus","Nabat Al-Bardy","نبات البردي"],["Reeds","Nabat Al-Boos","نبات البوص"],["Mangrove","Ashgar Al-Mangrove","أشجار المانجروف"],["Cactus","Al-Sabbar","الصبار"]], ans:1,
+    hintEn:"Papyrus = paper; the other Nile plant = mats.", hintFr:"Al-bardy lel-waraq; elly gamba al-tera3 lel-7aseer eh?", hintAr:"البردي للورق، فما النبات الذي يُصنع منه الحصير؟",
+    ruleEn:"Reeds grow along canals and are used to make mats (p. 31).", ruleFr:"Nabat al-boos yanmo 3ala gawaneb al-tera3 wa yostakhdam fel-7aseer.", ruleAr:"نبات البوص ينمو على جوانب الترع ويُستخدم في صناعة الحصير (ص ٣١)." },
   { id:"L1-08", lesson:"L1", type:"MCQ", cite:"p. 31",
     en:"How do Egyptian desert plants adapt to high heat and scarce rain?",
+    fr:"Kayf tatakayyaf al-nabatat al-sa7raweya ma3 ertefa3 al-7arara wa qellet al-amtar?",
     ar:"كيف تتكيف النباتات الصحراوية مع ارتفاع الحرارة وقلة الأمطار؟",
-    opts:[["Floating on swamps","الطفو في المستنقعات"],["Long roots reaching groundwater","جذور طويلة تصل للمياه الجوفية"],["Growing in salty soil","النمو في تربة مالحة"],["Broad thin leaves","أوراق عريضة رقيقة"]], ans:1,
-    hint:"Water in the desert is deep underground.",
-    rule:"Desert plants (cactus, prickly pear, palms) have long roots to reach groundwater (p. 31)." },
+    opts:[["Floating on swamps","Al-tafw fel-mostanqa3at","الطفو في المستنقعات"],["Long roots reaching groundwater","Gozoor taweela tasel lel-meyah al-gawfeya","جذور طويلة تصل للمياه الجوفية"],["Growing in salty soil","Al-nomow fe torba mal7a","النمو في تربة مالحة"],["Broad thin leaves","Awraq 3areeda raqeeqa","أوراق عريضة رقيقة"]], ans:1,
+    hintEn:"Water in the desert is deep underground.", hintFr:"Al-maya fel-sa7ra2 ta7t al-ard (meyah gawfeya).", hintAr:"الماء في الصحراء موجود في الأعماق كمياه جوفية.",
+    ruleEn:"Desert plants have long roots to reach groundwater (p. 31).", ruleFr:"Laha gozoor taweela letasel ela al-meyah al-gawfeya.", ruleAr:"لها جذور طويلة لتصل إلى المياه الجوفية (ص ٣١)." },
   { id:"L1-09", lesson:"L1", type:"MCQ", cite:"p. 32",
     en:"Which wild bird is famous in Egypt’s coastal areas?",
+    fr:"Ay al-toyoor al-barreeya ya3eesh fel-manateq al-sa7eleya be-Masr?",
     ar:"أي الطيور البرية يعيش في المناطق الساحلية بمصر؟",
-    opts:[["Cattle egret","أبو قردان"],["Seagull","طائر النورس"],["Falcon","الصقر"],["Ostrich","النعام"]], ans:1,
-    hint:"Cattle egret is in the Nile Valley; which bird lives by the sea?",
-    rule:"Seagulls (طائر النورس), foxes, and wild rabbits live in coastal areas (p. 32)." },
+    opts:[["Cattle egret","Abo Qerdan","أبو قردان"],["Seagull","Ta2er Al-Nawras","طائر النورس"],["Falcon","Al-Saqr","الصقر"],["Ostrich","Al-Na3am","النعام"]], ans:1,
+    hintEn:"Cattle egret is in the Nile Valley; which bird lives by the sea?", hintFr:"Abo Qerdan fe Wady Al-Neel; eh el-ta2er elly 3al-ba7r?", hintAr:"أبو قردان في وادي النيل، فأي طائر يعيش على الساحل؟",
+    ruleEn:"Seagulls, foxes, and wild rabbits live in coastal areas (p. 32).", ruleFr:"Ta2er al-nawras wal-tha3aleb wal-araneb ta3eesh fel-manateq al-sa7eleya.", ruleAr:"طائر النورس والثعالب والأرانب البرية تعيش في المناطق الساحلية (ص ٣٢)." },
   { id:"L1-10", lesson:"L1", type:"MCQ", cite:"p. 32",
     en:"Which pair of fruit trees grows naturally in Egypt’s coastal areas?",
+    fr:"Ay al-nabatat al-mothmera tanmo fel-manateq al-sa7eleya be-Masr?",
     ar:"أي النباتات المثمرة تنمو في المناطق الساحلية بمصر؟",
-    opts:[["Figs and Olives","التين والزيتون"],["Papyrus and Reeds","البردي والبوص"],["Cactus and Palms","الصبار والنخيل"],["Wheat and Barley","القمح والشعير"]], ans:0,
-    hint:"Both tolerate sandy soil and salinity along the coast.",
-    rule:"Figs and olives (التين والزيتون) are fruit plants of coastal areas (p. 32)." },
+    opts:[["Figs and Olives","Al-Teen wal-Zaytoon","التين والزيتون"],["Papyrus and Reeds","Al-Bardy wal-Boos","البردي والبوص"],["Cactus and Palms","Al-Sabbar wal-Nakheel","الصبار والنخيل"],["Wheat and Barley","Al-Qam7 wal-Sha3eer","القمح والشعير"]], ans:0,
+    hintEn:"Both tolerate sandy soil and salinity along the coast.", hintFr:"Nabatat mothmera 3al-sa7el.", hintAr:"نباتات مثمرة تتحمل الملوحة على الساحل.",
+    ruleEn:"Figs and olives are fruit plants of coastal areas (p. 32).", ruleFr:"Al-teen wal-zaytoon men al-nabatat al-mothmera fel-manateq al-sa7eleya.", ruleAr:"التين والزيتون من النباتات المثمرة في المناطق الساحلية (ص ٣٢)." },
   { id:"L1-11", lesson:"L1", type:"MCQ", cite:"p. 33",
-    en:"What is the direct result of overhunting (الصيد الجائر)?",
+    en:"What is the direct result of overhunting?",
+    fr:"Ma al-nateega al-mobashera lel-sayd al-ga2er?",
     ar:"ما النتيجة المباشرة للصيد الجائر؟",
-    opts:[["Soil fertility","خصوبة التربة"],["Extinction of wild animals","انقراض الحيوانات البرية"],["More rainfall","زيادة الأمطار"],["Growth of papyrus","نمو البردي"]], ans:1,
-    hint:"Overgrazing degrades plants; overhunting threatens animals.",
-    rule:"Overhunting (الصيد الجائر) leads to the extinction/disappearance of wild animals (p. 33)." },
+    opts:[["Soil fertility","Khosobet al-torba","خصوبة التربة"],["Extinction of wild animals","Enqerad al-7ayawanat al-barreeya","انقراض الحيوانات البرية"],["More rainfall","Zeyadet al-amtar","زيادة الأمطار"],["Growth of papyrus","Nomow al-bardy","نمو البردي"]], ans:1,
+    hintEn:"Overgrazing degrades plants; overhunting threatens animals.", hintFr:"Al-ra3y al-ga2er yedahwer al-nabat; al-sayd al-ga2er yedarr al-7ayawanat.", hintAr:"الرعي الجائر يضر النبات، والصيد الجائر يهدد الحيوانات.",
+    ruleEn:"Overhunting leads to the extinction of wild animals (p. 33).", ruleFr:"Al-sayd al-ga2er yo2addy le-enqerad al-7ayawanat al-barreeya.", ruleAr:"الصيد الجائر يؤدي إلى انقراض الحيوانات البرية (ص ٣٣)." },
   { id:"L1-12", lesson:"L1", type:"MCQ", cite:"p. 33",
     en:"An area of land or water containing rare endangered plants, animals, or fish is called a:",
+    fr:"Mesa7a men al-ard aw al-meyah beha nabadat aw 7ayawanat nadera mohaddada bil-enqerad tosamma:",
     ar:"مساحة من الأرض أو المياه بها نباتات أو حيوانات أو أسماك نادرة مهددة بالانقراض تُسمى:",
-    opts:[["Natural reserve","المحمية الطبيعية"],["Climate region","الإقليم المناخي"],["Oasis","الواحة"],["Delta","الدلتا"]], ans:0,
-    hint:"The state creates these to protect endangered species.",
-    rule:"Natural reserve (المحمية الطبيعية) protects rare endangered organisms (p. 33)." },
+    opts:[["Natural reserve","Al-Ma7meya Al-Tabee3eya","المحمية الطبيعية"],["Climate region","Al-Eqleem Al-Monakhy","الإقليم المناخي"],["Oasis","Al-Wa7a","الواحة"],["Delta","Al-Delta","الدلتا"]], ans:0,
+    hintEn:"The state creates these to protect endangered species.", hintFr:"Al-dawla betebneeha le-7emayet al-ka2enat men al-enqerad.", hintAr:"تنشئها الدولة لحماية الكائنات النادرة من الانقراض.",
+    ruleEn:"A natural reserve protects rare endangered organisms (p. 33).", ruleFr:"Al-ma7meya al-tabee3eya ta7my al-ka2enat al-nadera men al-enqerad.", ruleAr:"المحمية الطبيعية تحمي النباتات والحيوانات النادرة من الانقراض (ص ٣٣)." },
 
-  /* ===== L2: Factors of Ancient Egyptian Civilization (12 items, pp. 40-45) ===== */
+  /* ===== L2 (12 items, pp. 40-45) ===== */
   { id:"L2-01", lesson:"L2", type:"TF", cite:"p. 41 & p. 45",
     en:"True or False: The Nile River played a major role in the rise of Ancient Egyptian civilization.",
+    fr:"Sa7 am Khata2: La3eb Nahr Al-Neel dawran kabeeran fe qeyam al-7adara al-masrya.",
     ar:"صواب أم خطأ: لعب نهر النيل دورًا كبيرًا في قيام الحضارة المصرية.",
-    opts:[["True","صواب"],["False","خطأ"]], ans:0,
-    hint:"Think of farming, settlement, unity, and cooperation.",
-    rule:"The Nile River was the primary natural factor for farming, settlement, and unity (p. 41)." },
+    opts:[["True","Sa7","صواب"],["False","Khata2","خطأ"]], ans:0,
+    hintEn:"Think of farming, settlement, unity, and cooperation.", hintFr:"Sa3ad fel-zera3a wal-esteqrar wal-we7da.", hintAr:"ساعد في الزراعة والاستقرار والوحدة.",
+    ruleEn:"The Nile River was the primary natural factor for farming, settlement, and unity (p. 41).", ruleFr:"Sa3ad Nahr Al-Neel fel-zera3a wal-esteqrar wal-we7da.", ruleAr:"لعب نهر النيل دورًا أساسيًا في الزراعة والاستقرار والوحدة (ص ٤١)." },
   { id:"L2-02", lesson:"L2", type:"TF", cite:"p. 41 & p. 45",
     en:"True or False: Ancient Egyptians used minerals and rocks to carve statues and make ornaments and jewelry.",
+    fr:"Sa7 am Khata2: Estakhdam al-masry al-qadeem al-ma3aden wal-sokhoor fe na7t al-tamatheel wa sena3et al-zeena wal-7oly.",
     ar:"صواب أم خطأ: استخدم المصري القديم المعادن والصخور في نحت التماثيل وصناعة أدوات الزينة والحلي.",
-    opts:[["True","صواب"],["False","خطأ"]], ans:0,
-    hint:"Natural resources (الثروات الطبيعية) on p. 41.",
-    rule:"Minerals and rocks were used for pyramids, statues, ornaments, and jewelry (p. 41)." },
+    opts:[["True","Sa7","صواب"],["False","Khata2","خطأ"]], ans:0,
+    hintEn:"Natural resources on p. 41.", hintFr:"Al-tharawat al-tabee3eya saf7et 41.", hintAr:"الثروات الطبيعية ص ٤١.",
+    ruleEn:"Minerals and rocks were used for pyramids, statues, ornaments, and jewelry (p. 41).", ruleFr:"Estakhdamo al-ma3aden wal-sokhoor fe bena2 al-ahramat wal-tamatheel wal-7oly.", ruleAr:"استخدم المصري القديم المعادن والصخور في بناء الأهرامات والتماثيل والحلي (ص ٤١)." },
   { id:"L2-03", lesson:"L2", type:"TF", cite:"p. 42 & p. 45",
     en:"True or False: The founding of the Egyptian army began in our modern era.",
+    fr:"Sa7 am Khata2: Bada2 ta2sees al-gaysh al-masry fe 3asrena al-7adeeth.",
     ar:"صواب أم خطأ: بدأ تأسيس الجيش المصري في عصرنا الحديث.",
-    opts:[["True","صواب"],["False","خطأ"]], ans:1,
-    hint:"Egypt is one of the OLDEST countries to build a strong army!",
-    rule:"Egypt is one of the OLDEST nations to build a strong army in ancient times (p. 42)." },
+    opts:[["True","Sa7","صواب"],["False","Khata2","خطأ"]], ans:1,
+    hintEn:"Egypt is one of the OLDEST countries to build a strong army!", hintFr:"Masr men AQDAM al-dowal elly banet gaysh qawy!", hintAr:"مصر من أقدم الدول التي اهتمت ببناء جيش قوي!",
+    ruleEn:"Egypt is one of the OLDEST nations to build a strong army in ancient times (p. 42).", ruleFr:"Masr men aqdam al-dowal allaty ehtammet be-bena2 gaysh qawy qadeeman.", ruleAr:"مصر من أقدم الدول التي اهتمت ببناء جيش قوي قديمًا (ص ٤٢)." },
   { id:"L2-04", lesson:"L2", type:"TF", cite:"p. 41",
     en:"True or False: Civilization includes only material buildings like pyramids, not science or arts.",
+    fr:"Sa7 am Khata2: Al-7adara heya kol ma antago al-ensan madeyan faqat kal-mabany doon al-3oloom wal-fonoon.",
     ar:"صواب أم خطأ: الحضارة هي كل ما أنتجه الإنسان ماديًا فقط كالمباني دون العلوم والفنون.",
-    opts:[["True","صواب"],["False","خطأ"]], ans:1,
-    hint:"Read the definition of الحضارة on p. 41 (material AND cultural).",
-    rule:"Civilization is everything produced by humans, both material (buildings) AND cultural (science & arts) (p. 41)." },
+    opts:[["True","Sa7","صواب"],["False","Khata2","خطأ"]], ans:1,
+    hintEn:"Read the definition of الحضارة on p. 41 (material AND cultural).", hintFr:"Al-7adara tashmal al-madeyan wal-thaqafeyan ma3an.", hintAr:"الحضارة تشمل المادي والثقافي معًا.",
+    ruleEn:"Civilization is everything produced by humans, both material AND cultural (p. 41).", ruleFr:"Al-7adara heya kol ma antago al-ensan madeyan kal-mabany aw thaqafeyan kal-3oloom wal-fonoon.", ruleAr:"الحضارة هي كل ما أنتجه الإنسان ماديًا كالمباني أو ثقافيًا كالعلوم والفنون (ص ٤١)." },
   { id:"L2-05", lesson:"L2", type:"MCQ", cite:"p. 42 & p. 45",
     en:"Which of the following is a HUMAN factor that helped Ancient Egyptian civilization rise?",
+    fr:"A7ad al-3awamel al-bashareya allaty sa3adet 3ala nash2et al-7adara al-masrya al-qadeema howa:",
     ar:"أحد العوامل البشرية التي ساعدت على نشأة الحضارة المصرية القديمة هو:",
-    opts:[["Moderate climate","توافر المناخ المعتدل"],["Geographic location","الموقع الجغرافي المتميز"],["Nile River","وجود نهر النيل"],["Central government","إقامة حكومة مركزية"]], ans:3,
-    hint:"Natural = given by God (nature); Human = created by people.",
-    rule:"Human factors: Egyptian struggle/creativity, strong army, and central government (p. 42)." },
+    opts:[["Moderate climate","Al-monakh al-mo3tadel","المناخ المعتدل"],["Geographic location","Al-mawqe3 al-goghrafy","الموقع الجغرافي"],["Nile River","Nahr Al-Neel","نهر النيل"],["Central government","Eqamet 7okooma markazeya","إقامة حكومة مركزية"]], ans:3,
+    hintEn:"Natural = given by nature; Human = created by people.", hintFr:"Al-3awamel al-bashareya men son3 al-ensan.", hintAr:"العوامل البشرية من صنع الإنسان.",
+    ruleEn:"Human factors: Egyptian struggle/creativity, strong army, and central government (p. 42).", ruleFr:"Al-3awamel al-bashareya: kefa7 al-masreyeen, al-gaysh, wal-7okooma al-markazeya.", ruleAr:"العوامل البشرية: كفاح المصريين، والجيش القوي، والحكومة المركزية (ص ٤٢)." },
   { id:"L2-06", lesson:"L2", type:"MCQ", cite:"p. 41 & p. 45",
     en:"What was the main reason Ancient Egyptians learned unity and cooperation?",
+    fr:"Al-sabab al-ra2eesy fe ma3refet al-masry al-qadeem lel-we7da wal-ta3awon howa:",
     ar:"السبب الرئيسي في معرفة المصري القديم للوحدة والتعاون هو:",
-    opts:[["Desert land","الأرض الصحراوية"],["Nile River","نهر النيل"],["Moderate climate","المناخ المعتدل"],["Mineral wealth","الثروات المعدنية"]], ans:1,
-    hint:"They had to unite to build bridges and dams along it.",
-    rule:"The Nile River taught unity and cooperation to build bridges and dams (p. 41)." },
+    opts:[["Desert land","Al-ard al-sa7raweya","الأرض الصحراوية"],["Nile River","Nahr Al-Neel","نهر النيل"],["Moderate climate","Al-monakh al-mo3tadel","المناخ المعتدل"],["Mineral wealth","Al-tharawat al-ma3daneya","الثروات المعدنية"]], ans:1,
+    hintEn:"They had to unite to build bridges and dams along it.", hintFr:"Et3allemo al-ta3awon le-bena2 al-gosoor wal-sodood.", hintAr:"تعاونوا لبناء الجسور والسدود على ضفافه.",
+    ruleEn:"The Nile River taught unity and cooperation to build bridges and dams (p. 41).", ruleFr:"Nahr Al-Neel sa3ad 3al-we7da wal-ta3awon le-bena2 al-gosoor wal-sodood.", ruleAr:"نهر النيل ساعد على الوحدة والتعاون لبناء الجسور والسدود (ص ٤١)." },
   { id:"L2-07", lesson:"L2", type:"MCQ", cite:"p. 41 & p. 45",
     en:"Which natural factor helped Ancient Egyptian monuments survive until today?",
+    fr:"A7ad al-3awamel al-tabee3eya allaty sa3adet 3ala baqa2 athar al-masreyeen al-qodama2 7atta el-an:",
     ar:"أحد العوامل الطبيعية التي ساعدت على بقاء آثار المصريين القدماء حتى يومنا الحاضر:",
-    opts:[["Central government","الحكومة المركزية"],["Dry climate","المناخ الجاف"],["Geographic location","الموقع الجغرافي"],["Nile River","نهر النيل"]], ans:1,
-    hint:"Moisture destroys stone; what kind of climate preserves it?",
-    rule:"Egypt’s dry climate (المناخ الجاف) preserved monuments until today (p. 41)." },
+    opts:[["Central government","Al-7okooma al-markazeya","الحكومة المركزية"],["Dry climate","Al-monakh al-gaf","المناخ الجاف"],["Geographic location","Al-mawqe3 al-goghrafy","الموقع الجغرافي"],["Nile River","Nahr Al-Neel","نهر النيل"]], ans:1,
+    hintEn:"Moisture destroys stone; what kind of climate preserves it?", hintFr:"Al-rotoba betbawwaz al-a7gar; eh elly beye7fazha?", hintAr:"أي نوع من المناخ يحفظ الآثار من التلف؟",
+    ruleEn:"Egypt’s dry climate preserved monuments until today (p. 41).", ruleFr:"Al-monakh al-gaf sa3ad 3ala baqa2 al-athar khaleda 7atta el-an.", ruleAr:"المناخ الجاف ساعد على بقاء الآثار خالدة حتى الآن (ص ٤١)." },
   { id:"L2-08", lesson:"L2", type:"MCQ", cite:"p. 41",
     en:"What helped protect Egypt from invaders and gave it security and stability?",
+    fr:"Ma al-3amel al-tabee3y allazy sa3ad 3ala 7emayet Masr men al-ghozat wa waffar al-amn wal-esteqrar?",
     ar:"ما العامل الطبيعي الذي ساعد على حماية مصر من الغزاة ووفر لها الأمن والاستقرار؟",
-    opts:[["Natural borders (seas & deserts)","الحدود الطبيعية (البحار والصحاري)"],["Hot summer winds","رياح الصيف"],["River islands","الجزر النهرية"],["High mountains only","الجبال فقط"]], ans:0,
-    hint:"Mediterranean Sea, Red Sea, and vast deserts.",
-    rule:"Safe natural borders (Mediterranean, Red Sea, deserts) protected Egypt from invaders (p. 41)." },
+    opts:[["Natural borders (seas & deserts)","Al-7odood al-tabee3eya (al-be7ar wal-sa7ary)","الحدود الطبيعية (البحار والصحاري)"],["Hot summer winds","Reya7 al-sayf","رياح الصيف"],["River islands","Al-gozor al-nahreya","الجزر النهرية"],["High mountains only","Al-gebal faqat","الجبال فقط"]], ans:0,
+    hintEn:"Mediterranean Sea, Red Sea, and vast deserts.", hintFr:"Al-ba7r al-motawasset wal-a7mar wal-sa7ary al-shase3a.", hintAr:"البحر المتوسط والأحمر والصحاري الشاسعة.",
+    ruleEn:"Safe natural borders protected Egypt from invaders (p. 41).", ruleFr:"Al-7odood al-tabee3eya al-amena 7amet Masr men al-ghozat.", ruleAr:"الحدود الطبيعية الآمنة حمت مصر من الغزاة ووفرت الأمن والاستقرار (ص ٤١)." },
   { id:"L2-09", lesson:"L2", type:"MCQ", cite:"p. 41",
     en:"Egypt’s geographic location made it the crossroads of the three Old World continents, which helped:",
+    fr:"Ga3al al-mawqe3 al-goghrafy Masr moltaqa qarrat al-3alam al-qadeem al-thalath, memma sa3ad 3ala:",
     ar:"جعل الموقع الجغرافي مصر ملتقى قارات العالم القديم الثلاث، مما ساعد على:",
-    opts:[["Isolation from neighbors","العزلة عن الجيران"],["Influencing & being influenced by ancient civilizations","التأثير والتأثر بالحضارات القديمة"],["Scarcity of trade","قلة التجارة"],["Drought on plateaus","جفاف الهضاب"]], ans:1,
-    hint:"Being at the center connects you with other civilizations.",
-    rule:"Egypt’s central location enabled cultural exchange with ancient civilizations (p. 41)." },
+    opts:[["Isolation from neighbors","Al-3ozla 3an al-geeran","العزلة عن الجيران"],["Influencing & being influenced by ancient civilizations","Al-ta2theer wal-ta2athor bil-7adarat","التأثير والتأثر بالحضارات القديمة"],["Scarcity of trade","Qellet al-tegara","قلة التجارة"],["Drought on plateaus","Gafaf al-hedab","جفاف الهضاب"]], ans:1,
+    hintEn:"Being at the center connects you with other civilizations.", hintFr:"Al-mawqe3 fel-nos beykhally fe tawasol ma3 al-7adarat.", hintAr:"الموقع المتوسط يسهل التواصل مع الحضارات.",
+    ruleEn:"Egypt’s central location enabled cultural exchange with ancient civilizations (p. 41).", ruleFr:"Sa3ad 3ala al-ta2theer wal-ta2athor bil-7adarat al-qadeema.", ruleAr:"ساعد على التأثير والتأثر بالحضارات القديمة (ص ٤١)." },
   { id:"L2-10", lesson:"L2", type:"MCQ", cite:"p. 42",
     en:"Which human factor was responsible for managing state affairs, caring for citizens, and following up on projects?",
+    fr:"Al-mas2oola 3an edaret she2oon al-belad wa re3ayet masale7 al-mowateneen wa motab3et al-mashroo3at heya:",
     ar:"المسئولة عن إدارة شئون البلاد ورعاية مصالح المواطنين ومتابعة المشروعات قديمًا هي:",
-    opts:[["Central government","الحكومة المركزية"],["Natural borders","الحدود الطبيعية"],["Nomads","البدو"],["Priests alone","الكهنة فقط"]], ans:0,
-    hint:"Think of the Vizier (الوزير) supervising projects on p. 42.",
-    rule:"The central government (الحكومة المركزية) managed state affairs and projects (p. 42)." },
+    opts:[["Central government","Al-7okooma Al-Markazeya","الحكومة المركزية"],["Natural borders","Al-7odood Al-Tabee3eya","الحدود الطبيعية"],["Nomads","Al-Badw","البدو"],["Priests alone","Al-Kahana faqat","الكهنة فقط"]], ans:0,
+    hintEn:"Think of the Vizier supervising projects on p. 42.", hintFr:"Efteker sooret al-wazeer wa motab3et al-mashroo3at saf7et 42.", hintAr:"تذكر صورة الوزير ومتابعة المشروعات ص ٤٢.",
+    ruleEn:"The central government managed state affairs and projects (p. 42).", ruleFr:"Al-7okooma al-markazeya adaret she2oon al-belad wal-mashroo3at.", ruleAr:"الحكومة المركزية أدارت شئون البلاد والمشروعات (ص ٤٢)." },
   { id:"L2-11", lesson:"L2", type:"MCQ", cite:"p. 43",
     en:"Ancient Egyptians excelled in sciences and arts after learning which writing system?",
+    fr:"Tamayyaz al-masreyoon al-qodama2 fel-fonoon wal-3oloom ba3d ma3refathom lel-ketaba:",
     ar:"تميّز المصريون القدماء في الفنون والعلوم بعد معرفتهم للكتابة:",
-    opts:[["Hieroglyphic","الهيروغليفية"],["Latin","اللاتينية"],["Greek","اليونانية"],["Cuneiform","المسمارية"]], ans:0,
-    hint:"Picture-based Ancient Egyptian script.",
-    rule:"Cultural achievements flourished after Hieroglyphic writing (الكتابة الهيروغليفية) (p. 43)." },
+    opts:[["Hieroglyphic","Al-Hieroglypheya","الهيروغليفية"],["Latin","Al-Lateeneya","اللاتينية"],["Greek","Al-Yonaneya","اليونانية"],["Cuneiform","Al-Mesmareya","المسمارية"]], ans:0,
+    hintEn:"Picture-based Ancient Egyptian script.", hintFr:"Al-ketaba al-masrya al-qadeema.", hintAr:"الكتابة المصرية القديمة.",
+    ruleEn:"Cultural achievements flourished after Hieroglyphic writing (p. 43).", ruleFr:"Ba3d ma3refathom lel-ketaba al-hieroglypheya.", ruleAr:"بعد معرفتهم للكتابة الهيروغليفية (ص ٤٣)." },
   { id:"L2-12", lesson:"L2", type:"MCQ", cite:"p. 44",
     en:"What did Ancient Egyptians invent to measure the Nile’s water level and predict floods?",
+    fr:"Maza ebtakar al-masreyoon al-qodama2 le-moraqabet mansoob meyah Al-Neel wal-tanabo2 bil-fayadan?",
     ar:"ماذا ابتكر المصريون القدماء لمراقبة ارتفاع منسوب مياه النيل والتنبؤ بحالة الفيضان؟",
-    opts:[["Nilometer","مقياس النيل"],["Compass","البوصلة"],["Windmill","طاحونة الهواء"],["Sundial","الساعة الشمسية"]], ans:0,
-    hint:"A well connected to the Nile with graduated columns.",
-    rule:"The Nilometer (مقياس النيل) measured water levels to organize irrigation and predict floods (p. 44)." },
+    opts:[["Nilometer","Meqyas Al-Neel","مقياس النيل"],["Compass","Al-Boosla","البوصلة"],["Windmill","Ta7oonet Al-Hawa2","طاحونة الهواء"],["Sundial","Al-Sa3a Al-Shamseya","الساعة الشمسية"]], ans:0,
+    hintEn:"A well connected to the Nile with graduated columns.", hintFr:"Be2r mottasel bil-Neel feeho a3meda modarraga.", hintAr:"بئر متصلة بالنهر تحتوي على أعمدة مدرجة.",
+    ruleEn:"The Nilometer measured water levels to organize irrigation and predict floods (p. 44).", ruleFr:"Meqyas Al-Neel le-moraqabet mansoob al-meyah wal-tanabo2 bil-fayadan.", ruleAr:"مقياس النيل لمراقبة منسوب المياه والتنبؤ بالفيضان (ص ٤٤)." },
 
-  /* ===== L3: Prehistoric Ages (12 items, pp. 46-51) ===== */
+  /* ===== L3 (12 items, pp. 46-51) ===== */
   { id:"L3-01", lesson:"L3", type:"TF", cite:"p. 47 & p. 51",
     en:"True or False: The Old Stone Age began when humans learned writing.",
+    fr:"Sa7 am Khata2: Bada2 al-3asr al-7agary al-qadeem 3and ma3refet al-ensan al-ketaba.",
     ar:"صواب أم خطأ: بدأ العصر الحجري القديم عند معرفة الإنسان الكتابة.",
-    opts:[["True","صواب"],["False","خطأ"]], ans:1,
-    hint:"Prehistoric ages = BEFORE writing!",
-    rule:"Prehistoric ages (including Old Stone Age) were BEFORE writing; Historic ages began after writing (p. 47, 52)." },
+    opts:[["True","Sa7","صواب"],["False","Khata2","خطأ"]], ans:1,
+    hintEn:"Prehistoric ages = BEFORE writing!", hintFr:"3osoor ma qabl al-tareekh = QABL al-ketaba!", hintAr:"عصور ما قبل التاريخ = قبل معرفة الكتابة!",
+    ruleEn:"Prehistoric ages were BEFORE writing; Historic ages began after writing (p. 47, 52).", ruleFr:"3osoor ma qabl al-tareekh qabl ma3refet al-ensan lel-ketaba.", ruleAr:"عصور ما قبل التاريخ سبقت معرفة الإنسان للكتابة (ص ٤٧، ٥٢)." },
   { id:"L3-02", lesson:"L3", type:"TF", cite:"p. 47 & p. 51",
     en:"True or False: The Ancient Egyptian moved from the plateaus to the Nile Valley in the New Stone Age.",
+    fr:"Sa7 am Khata2: Entaqal al-masry al-qadeem men al-hedab ela Wady Al-Neel fel-3asr al-7agary al-7adeeth.",
     ar:"صواب أم خطأ: انتقل المصري القديم من الهضاب إلى وادي النيل في العصر الحجري الحديث.",
-    opts:[["True","صواب"],["False","خطأ"]], ans:0,
-    hint:"Drought on the plateaus caused this move.",
-    rule:"In the New Stone Age, plateau drought drove humans down to the Nile banks (p. 47)." },
+    opts:[["True","Sa7","صواب"],["False","Khata2","خطأ"]], ans:0,
+    hintEn:"Drought on the plateaus caused this move.", hintFr:"Be-sabab gafaf al-hedab.", hintAr:"بسبب جفاف الهضاب.",
+    ruleEn:"In the New Stone Age, plateau drought drove humans down to the Nile banks (p. 47).", ruleFr:"Fel-3asr al-7agary al-7adeeth nazal le-defaf Al-Neel ba3d gafaf al-hedab.", ruleAr:"في العصر الحجري الحديث نزل لضفاف النيل بعد جفاف الهضاب (ص ٤٧)." },
   { id:"L3-03", lesson:"L3", type:"TF", cite:"p. 47 & p. 51",
     en:"True or False: Humans depended on agriculture as their main food source in the Old Stone Age.",
+    fr:"Sa7 am Khata2: E3tamad al-ensan 3al-zera3a ka-masdar ra2eesy lel-gheza2 fel-3asr al-7agary al-qadeem.",
     ar:"صواب أم خطأ: اعتمد الإنسان على الزراعة كمصدر رئيسي للغذاء في العصر الحجري القديم.",
-    opts:[["True","صواب"],["False","خطأ"]], ans:1,
-    hint:"In the Old Stone Age they roamed to hunt animals and gather fruits.",
-    rule:"In the Old Stone Age, humans hunted and gathered; agriculture began in the NEW Stone Age (p. 47)." },
+    opts:[["True","Sa7","صواب"],["False","Khata2","خطأ"]], ans:1,
+    hintEn:"In the Old Stone Age they roamed to hunt animals and gather fruits.", hintFr:"Fel-3asr al-7agary al-qadeem kan byes-tad wa yegma3 al-themar.", hintAr:"في العصر الحجري القديم اعتمد على الصيد وجمع الثمار.",
+    ruleEn:"In the Old Stone Age, humans hunted and gathered; agriculture began in the NEW Stone Age (p. 47).", ruleFr:"E3tamad 3al-sayd wa gam3 al-themar fel-3asr al-7agary al-qadeem.", ruleAr:"اعتمد على الصيد وجمع الثمار في العصر الحجري القديم، وعرف الزراعة في الحديث (ص ٤٧)." },
   { id:"L3-04", lesson:"L3", type:"TF", cite:"p. 48 & p. 51",
     en:"True or False: Ancient Egyptians discovered copper in the New Stone Age.",
+    fr:"Sa7 am Khata2: Ektashaf al-masry al-qadeem al-na7as fel-3asr al-7agary al-7adeeth.",
     ar:"صواب أم خطأ: اكتشف المصري القديم النحاس في العصر الحجري الحديث.",
-    opts:[["True","صواب"],["False","خطأ"]], ans:1,
-    hint:"Which age is named after metals?",
-    rule:"Copper and iron were discovered in the METALS Age (عصر المعادن) (p. 48)." },
+    opts:[["True","Sa7","صواب"],["False","Khata2","خطأ"]], ans:1,
+    hintEn:"Which age is named after metals?", hintFr:"Ektashaf al-ma3aden fe ay 3asr?", hintAr:"في أي عصر اكتُشف النحاس والحديد؟",
+    ruleEn:"Copper and iron were discovered in the METALS Age (p. 48).", ruleFr:"Ektashaf al-na7as wal-7adeed fe 3asr al-ma3aden.", ruleAr:"اكتشف النحاس والحديد في عصر المعادن (ص ٤٨)." },
   { id:"L3-05", lesson:"L3", type:"TF", cite:"p. 49 & p. 51",
     en:"True or False: Egypt was unified for the VERY FIRST time in its history under King Mena.",
+    fr:"Sa7 am Khata2: Tawa77adet Masr le-awwal marra fe tareekh-ha ta7t 7okm al-malek Mena.",
     ar:"صواب أم خطأ: توحدت مصر لأول مرة في تاريخها تحت حكم الملك مينا.",
-    opts:[["True","صواب"],["False","خطأ"]], ans:1,
-    hint:"Remember 4242 BC vs. 3200 BC!",
-    rule:"The FIRST unity was in 4242 BC (by the North, capital On); King Mena achieved the SECOND unity in 3200 BC (p. 49)." },
+    opts:[["True","Sa7","صواب"],["False","Khata2","خطأ"]], ans:1,
+    hintEn:"Remember 4242 BC vs. 3200 BC!", hintFr:"Efteker al-we7da al-oola 4242 Q.M!", hintAr:"تذكر الوحدة الأولى عام ٤٢٤٢ ق.م!",
+    ruleEn:"The FIRST unity was in 4242 BC (capital On); King Mena achieved the SECOND unity in 3200 BC (p. 49).", ruleFr:"Al-we7da al-oola kanet 4242 Q.M; al-malek Mena 7aqqaq al-we7da al-thaneya 3200 Q.M.", ruleAr:"الوحدة الأولى كانت ٤٢٤٢ ق.م، والملك مينا حقق الوحدة الثانية ٣٢٠٠ ق.م (ص ٤٩)." },
   { id:"L3-06", lesson:"L3", type:"MCQ", cite:"p. 47 & p. 51",
     en:"What was one of the most important discoveries in the Old Stone Age?",
+    fr:"Yo3add men aham ekteshafat al-ensan fel-3asr al-7agary al-qadeem:",
     ar:"يُعد من أهم اكتشافات الإنسان في العصر الحجري القديم:",
-    opts:[["Paper","الورق"],["Copper","النحاس"],["Fire","النار"],["Agriculture","الزراعة"]], ans:2,
-    hint:"Used for warmth, cooking, and protection in caves.",
-    rule:"Humans discovered fire (النار) in the Old Stone Age (p. 47)." },
+    opts:[["Paper","Al-Waraq","الورق"],["Copper","Al-Na7as","النحاس"],["Fire","Al-Nar","النار"],["Agriculture","Al-Zera3a","الزراعة"]], ans:2,
+    hintEn:"Used for warmth, cooking, and protection in caves.", hintFr:"Ektashafha fel-3asr al-7agary al-qadeem.", hintAr:"اكتشفها في العصر الحجري القديم.",
+    ruleEn:"Humans discovered fire in the Old Stone Age (p. 47).", ruleFr:"Ektashaf al-nar fel-3asr al-7agary al-qadeem.", ruleAr:"اكتشف الإنسان النار في العصر الحجري القديم (ص ٤٧)." },
   { id:"L3-07", lesson:"L3", type:"MCQ", cite:"p. 47 & p. 51",
     en:"What did Ancient Egyptians begin in the New Stone Age?",
+    fr:"Bada2 al-masreyoon al-qodama2 fel-3asr al-7agary al-7adeeth:",
     ar:"بدأ المصريون القدماء في العصر الحجري الحديث:",
-    opts:[["Constant roaming","الترحال المستمر"],["Living in caves","سكن الكهوف"],["Settling around the Nile Valley","الاستقرار حول وادي النيل"],["Using copper","استخدام النحاس"]], ans:2,
-    hint:"They built mudbrick houses and farmed.",
-    rule:"In the New Stone Age they settled around the Nile, farmed, made pottery, and built mudbrick houses (p. 47)." },
+    opts:[["Constant roaming","Al-ter7al al-mostamerr","الترحال المستمر"],["Living in caves","Sakan al-kehoof","سكن الكهوف"],["Settling around the Nile Valley","Al-esteqrar 7awl Wady Al-Neel","الاستقرار حول وادي النيل"],["Using copper","Estekhdam al-na7as","استخدام النحاس"]], ans:2,
+    hintEn:"They built mudbrick houses and farmed.", hintFr:"Nazzalo 3ala defaf Al-Neel wa 3erefo al-zera3a.", hintAr:"نزلوا لضفاف النيل وعرفوا الزراعة.",
+    ruleEn:"In the New Stone Age they settled around the Nile, farmed, and built mudbrick houses (p. 47).", ruleFr:"Al-esteqrar 7awl Wady Al-Neel wa bena2 manazel men al-toob al-laben.", ruleAr:"الاستقرار حول وادي النيل وبناء منازل من الطوب اللبن (ص ٤٧)." },
   { id:"L3-08", lesson:"L3", type:"MCQ", cite:"p. 48",
     en:"What is the world’s oldest map, showing gold mines in Wadi Hammamat?",
+    fr:"Ma esm aqdam khareeta fel-3alam qaddamaha al-masreyoon le-managem al-zahab fe Wady Al-7ammamat?",
     ar:"ما اسم أقدم خريطة في العالم قدمها المصريون القدماء لمناجم الذهب في وادي الحمامات؟",
-    opts:[["Turin Papyrus","بردية تورين"],["Narmer Palette","لوحة نعرمر"],["Rosetta Stone","حجر رشيد"],["Ebers Papyrus","بردية إيبرس"]], ans:0,
-    hint:"Check Historical Facts (حقائق تاريخية) on p. 48.",
-    rule:"Turin Papyrus (بردية تورين) is the oldest map in the world, showing Wadi Hammamat gold mines (p. 48)." },
+    opts:[["Turin Papyrus","Bardeyat Turin","بردية تورين"],["Narmer Palette","Law7et Narmer","لوحة نعرمر"],["Rosetta Stone","7agar Rasheed","حجر رشيد"],["Ebers Papyrus","Bardeyat Ebers","بردية إيبرس"]], ans:0,
+    hintEn:"Check Historical Facts on p. 48.", hintFr:"7aqa2eq tareekheya saf7et 48.", hintAr:"حقائق تاريخية ص ٤٨.",
+    ruleEn:"Turin Papyrus is the oldest map in the world, showing Wadi Hammamat gold mines (p. 48).", ruleFr:"Bardeyat Turin heya aqdam khareeta le-managem al-zahab be-Wady Al-7ammamat.", ruleAr:"بردية تورين أقدم خريطة لمناجم الذهب بوادي الحمامات (ص ٤٨)." },
   { id:"L3-09", lesson:"L3", type:"MCQ", cite:"p. 49",
     en:"Formed from a gathering of villages, each with a ruler, wall, and army — this is called a:",
+    fr:"Nasha2et men tagammo3 al-qora wa kan le-kol menha 7akem wa soor wa gaysh, yoqsad be-zalek:",
     ar:"نشأت من تجمّع القرى وكان لكل منها حاكم وسور وجيش لحمايتها، يُقصد بذلك:",
-    opts:[["Village","القرية"],["City","المدينة"],["Nome","الإقليم"],["Kingdom","المملكة"]], ans:1,
-    hint:"Order: Village → City → Nome → Kingdom.",
-    rule:"A City (المدينة) formed from villages and had a ruler, wall, and army (p. 49)." },
+    opts:[["Village","Al-Qarya","القرية"],["City","Al-Madeena","المدينة"],["Nome","Al-Eqleem","الإقليم"],["Kingdom","Al-Mamlaka","المملكة"]], ans:1,
+    hintEn:"Order: Village → City → Nome → Kingdom.", hintFr:"Al-tarteeb: Qarya → Madeena → Eqleem → Mamlaka.", hintAr:"الترتيب: قرية ← مدينة ← إقليم ← مملكة.",
+    ruleEn:"A City formed from villages and had a ruler, wall, and army (p. 49).", ruleFr:"Al-madeena nasha2et men tagammo3 al-qora wa laha 7akem wa soor wa gaysh.", ruleAr:"المدينة نشأت من تجمّع القرى ولها حاكم وسور وجيش (ص ٤٩)." },
   { id:"L3-10", lesson:"L3", type:"MCQ", cite:"p. 49",
     en:"What were the Capital and Crown color of the Kingdom of the North (Lower Egypt)?",
+    fr:"Ma 3asema wa lown tag Mamlaket Al-Shamal (aqaleem al-wagh al-ba7ary)?",
     ar:"ما عاصمة ولون تاج مملكة الشمال (أقاليم الوجه البحري)؟",
-    opts:[["Buto · Red Crown","بوتو · تاج أحمر"],["Nekheb · White Crown","نخب · تاج أبيض"],["On · Blue Crown","أون · تاج أزرق"],["Thebes · Red Crown","طيبة · تاج أحمر"]], ans:0,
-    hint:"North = Buto, Papyrus, Red, Cobra.",
-    rule:"Kingdom of the North: Capital Buto (بوتو), Red Crown, Papyrus emblem, Cobra deity (p. 49)." },
+    opts:[["Buto · Red Crown","Buto · Tag A7mar","بوتو · تاج أحمر"],["Nekheb · White Crown","Nekheb · Tag Abyad","نخب · تاج أبيض"],["On · Blue Crown","On · Tag Azraq","أون · تاج أزرق"],["Thebes · Red Crown","Teba · Tag A7mar","طيبة · تاج أحمر"]], ans:0,
+    hintEn:"North = Buto, Papyrus, Red, Cobra.", hintFr:"Al-shamal: Buto, Bardy, A7mar, Cobra.", hintAr:"الشمال: بوتو، البردي، أحمر، الكوبرا.",
+    ruleEn:"Kingdom of the North: Capital Buto, Red Crown, Papyrus emblem, Cobra deity (p. 49).", ruleFr:"Mamlaket Al-Shamal: al-3asema Buto, lown al-tag a7mar.", ruleAr:"مملكة الشمال: العاصمة بوتو ولون التاج أحمر (ص ٤٩)." },
   { id:"L3-11", lesson:"L3", type:"MCQ", cite:"p. 49",
     en:"What were the Emblem and Deity of the Kingdom of the South (Upper Egypt)?",
+    fr:"Ma she3ar wa ma3bood Mamlaket Al-Ganoob (aqaleem al-wagh al-qebly)?",
     ar:"ما شعار ومعبود مملكة الجنوب (أقاليم الوجه القبلي)؟",
-    opts:[["Papyrus & Cobra","البردي وثعبان الكوبرا"],["Lotus flower & Vulture","زهرة اللوتس وأنثى النسر"],["Palm & Falcon","النخيل والصقر"],["Wheat & Lion","القمح والأسد"]], ans:1,
-    hint:"South = Nekheb, Lotus, White, Vulture.",
-    rule:"Kingdom of the South: Capital Nekheb (نخب), White Crown, Lotus emblem, Vulture deity (p. 49)." },
+    opts:[["Papyrus & Cobra","Al-Bardy wa Tho3ban Al-Cobra","البردي وثعبان الكوبرا"],["Lotus flower & Vulture","Zahret Al-Lotus wa Ontha Al-Nesr","زهرة اللوتس وأنثى النسر"],["Palm & Falcon","Al-Nakheel wal-Saqr","النخيل والصقر"],["Wheat & Lion","Al-Qam7 wal-Asad","القمح والأسد"]], ans:1,
+    hintEn:"South = Nekheb, Lotus, White, Vulture.", hintFr:"Al-ganoob: Nekheb, Lotus, Abyad, Ontha Al-Nesr.", hintAr:"الجنوب: نخب، اللوتس، أبيض، أنثى النسر.",
+    ruleEn:"Kingdom of the South: Capital Nekheb, White Crown, Lotus emblem, Vulture deity (p. 49).", ruleFr:"Mamlaket Al-Ganoob: she3arha zahret al-lotus wa ma3boodha ontha al-nesr.", ruleAr:"مملكة الجنوب: شعارها زهرة اللوتس ومعبودها أنثى النسر (ص ٤٩)." },
   { id:"L3-12", lesson:"L3", type:"MCQ", cite:"p. 49",
     en:"Which city did King Narmer (Mena) build as the capital after unifying Egypt in 3200 BC?",
+    fr:"Ma al-madeena allaty banaha al-malek Narmer (Mena) le-takoon 3asema ba3d taw7eed Masr 3am 3200 Q.M?",
     ar:"ما المدينة التي بناها الملك نعرمر (مينا) لتكون عاصمة للبلاد بعد توحيد مصر عام ٣٢٠٠ ق.م؟",
-    opts:[["On (Heliopolis)","أون هليوبوليس"],["Buto","بوتو"],["Men-Nefer","من – نفر"],["Avaris","أواريس"]], ans:2,
-    hint:"On was 4242 BC; Mena came from Thebes and built a new capital.",
-    rule:"King Narmer (Mena) built Men-Nefer (من – نفر) as Egypt’s capital in 3200 BC (p. 49)." },
+    opts:[["On (Heliopolis)","On Heliopolis","أون هليوبوليس"],["Buto","Buto","بوتو"],["Men-Nefer","Men – Nefer","من – نفر"],["Avaris","Awaris","أواريس"]], ans:2,
+    hintEn:"On was 4242 BC; Mena built a new capital.", hintFr:"On kanet 4242 Q.M; Mena bana 3asema gedeeda.", hintAr:"أون كانت ٤٢٤٢ ق.م؛ مينا بنى عاصمة جديدة.",
+    ruleEn:"King Narmer (Mena) built Men-Nefer as Egypt’s capital in 3200 BC (p. 49).", ruleFr:"Bana al-malek Narmer madeenet Men-Nefer le-takoon 3asema lel-belad.", ruleAr:"بنى الملك نعرمر مدينة «من – نفر» لتكون عاصمة للبلاد (ص ٤٩)." },
 
-  /* ===== L4: Historic Ages (12 items, pp. 52-57) ===== */
+  /* ===== L4 (12 items, pp. 52-57) ===== */
   { id:"L4-01", lesson:"L4", type:"TF", cite:"p. 52 & p. 57",
     en:"True or False: Kings of the Archaic Period focused on building and securing the state.",
+    fr:"Sa7 am Khata2: Ehtamm molook al-3asr al-3ateeq be-bena2 al-dawla wa ta2meenha.",
     ar:"صواب أم خطأ: اهتم ملوك العصر العتيق ببناء الدولة وتأمينها.",
-    opts:[["True","صواب"],["False","خطأ"]], ans:0,
-    hint:"Oldest central government in Men-Nefer + strong army.",
-    rule:"Archaic Period (Dynasties 1–2) established central government in Men-Nefer and a strong army (p. 52)." },
+    opts:[["True","Sa7","صواب"],["False","Khata2","خطأ"]], ans:0,
+    hintEn:"Oldest central government in Men-Nefer + strong army.", hintFr:"Aqdam 7okooma markazeya + gaysh qawy.", hintAr:"أقدم حكومة مركزية + جيش قوي.",
+    ruleEn:"Archaic Period (Dynasties 1–2) established central government in Men-Nefer and a strong army (p. 52).", ruleFr:"Qamat beh aqdam 7okooma markazeya wa gaysh qawy ya7my al-belad.", ruleAr:"قامت فيه أقدم حكومة مركزية وبُني جيش قوي يحمي البلاد (ص ٥٢)." },
   { id:"L4-02", lesson:"L4", type:"TF", cite:"p. 53 & p. 57",
     en:"True or False: King Khufu built the first step pyramid in history.",
+    fr:"Sa7 am Khata2: Bana al-malek Khofo awwal haram modarag fel-tareekh.",
     ar:"صواب أم خطأ: بنى الملك خوفو أول هرم مدرج في التاريخ.",
-    opts:[["True","صواب"],["False","خطأ"]], ans:1,
-    hint:"Khufu = Great Pyramid; who built the STEP pyramid?",
-    rule:"King DJOSER (زوسر) built the first step pyramid; King Khufu built the Great Pyramid (p. 53)." },
+    opts:[["True","Sa7","صواب"],["False","Khata2","خطأ"]], ans:1,
+    hintEn:"Khufu = Great Pyramid; who built the STEP pyramid?", hintFr:"Khofo sa7eb Al-Haram Al-Akbar; meen bana al-haram al-modarag?", hintAr:"خوفو صاحب الهرم الأكبر؛ فمن بنى الهرم المدرج؟",
+    ruleEn:"King DJOSER built the first step pyramid; King Khufu built the Great Pyramid (p. 53).", ruleFr:"Al-malek ZOSER howa sa7eb awwal haram modarag fel-tareekh.", ruleAr:"الملك زوسر هو صاحب أول هرم مدرج في التاريخ (ص ٥٣)." },
   { id:"L4-03", lesson:"L4", type:"TF", cite:"p. 53 & p. 57",
     en:"True or False: The Great Sphinx stands in front of King Khafre’s pyramid.",
+    fr:"Sa7 am Khata2: Yaqa3 temthal Abo El-Hol amam haram Khafra3.",
     ar:"صواب أم خطأ: يقع تمثال أبو الهول أمام هرم خفرع.",
-    opts:[["True","صواب"],["False","خطأ"]], ans:0,
-    hint:"King Khafre = Middle Pyramid + Great Sphinx.",
-    rule:"King Khafre built the Middle Pyramid and the Great Sphinx (تمثال أبو الهول) (p. 53)." },
+    opts:[["True","Sa7","صواب"],["False","Khata2","خطأ"]], ans:0,
+    hintEn:"King Khafre = Middle Pyramid + Great Sphinx.", hintFr:"Al-malek Khafra3 = Al-Haram Al-Awsat + Abo El-Hol.", hintAr:"الملك خفرع = الهرم الأوسط + أبو الهول.",
+    ruleEn:"King Khafre built the Middle Pyramid and the Great Sphinx (p. 53).", ruleFr:"Al-malek Khafra3 sa7eb Al-Haram Al-Awsat wa temthal Abo El-Hol.", ruleAr:"الملك خفرع صاحب الهرم الأوسط وتمثال أبو الهول (ص ٥٣)." },
   { id:"L4-04", lesson:"L4", type:"TF", cite:"p. 54 & p. 57",
     en:"True or False: King Amenemhat III is one of the kings of the Old Kingdom.",
+    fr:"Sa7 am Khata2: Yo3add al-malek Amenem7at III men molook 3asr al-dawla al-qadeema.",
     ar:"صواب أم خطأ: يُعد الملك أمنمحات الثالث من ملوك عصر الدولة القديمة.",
-    opts:[["True","صواب"],["False","خطأ"]], ans:1,
-    hint:"He built El-Lahun Dam during the Age of Economic Prosperity.",
-    rule:"King Amenemhat III belongs to the MIDDLE Kingdom (الدولة الوسطى) (p. 54)." },
+    opts:[["True","Sa7","صواب"],["False","Khata2","خطأ"]], ans:1,
+    hintEn:"He built El-Lahun Dam during the Age of Economic Prosperity.", hintFr:"Shayyad Sad Al-Lahoon fe 3asr al-dawla al-wosta.", hintAr:"شيّد سد اللاهون في عصر الدولة الوسطى.",
+    ruleEn:"King Amenemhat III belongs to the MIDDLE Kingdom (p. 54).", ruleFr:"Al-malek Amenem7at III men molook 3asr al-dawla al-wosta.", ruleAr:"الملك أمنمحات الثالث من ملوك عصر الدولة الوسطى (ص ٥٤)." },
   { id:"L4-05", lesson:"L4", type:"TF", cite:"p. 54 & p. 57",
     en:"True or False: El-Lahun Dam was built in Fayoum during the Middle Kingdom.",
+    fr:"Sa7 am Khata2: Tamma bena2 Sad Al-Lahoon fel-Fayoom khelal 3asr al-dawla al-wosta.",
     ar:"صواب أم خطأ: تم بناء سد اللاهون في الفيوم خلال عصر الدولة الوسطى.",
-    opts:[["True","صواب"],["False","خطأ"]], ans:0,
-    hint:"Built by Amenemhat III at Lake Moeris (Qarun).",
-    rule:"Amenemhat III built El-Lahun Dam in Fayoum during the Middle Kingdom (p. 54)." },
+    opts:[["True","Sa7","صواب"],["False","Khata2","خطأ"]], ans:0,
+    hintEn:"Built by Amenemhat III at Lake Moeris (Qarun).", hintFr:"Shayyado Amenem7at III 3and Bo7ayret Qarun bel-Fayoom.", hintAr:"شيّده أمنمحات الثالث عند بحيرة قارون بالفيوم.",
+    ruleEn:"Amenemhat III built El-Lahun Dam in Fayoum during the Middle Kingdom (p. 54).", ruleFr:"Bana Amenem7at III Sad Al-Lahoon bel-Fayoom fel-dawla al-wosta.", ruleAr:"بنى أمنمحات الثالث سد اللاهون بالفيوم في الدولة الوسطى (ص ٥٤)." },
   { id:"L4-06", lesson:"L4", type:"TF", cite:"p. 55 & p. 57",
     en:"True or False: King Thutmose III won the Battle of Kadesh.",
+    fr:"Sa7 am Khata2: Estata3 al-malek To7otmos III al-entesar fe ma3raket Qadesh.",
     ar:"صواب أم خطأ: استطاع الملك تحتمس الثالث الانتصار في معركة قادش.",
-    opts:[["True","صواب"],["False","خطأ"]], ans:1,
-    hint:"Don’t mix up Megiddo and Kadesh!",
-    rule:"Thutmose III won the Battle of MEGIDDO (مجدو); Ramesses II led the Battle of Kadesh (قادش) (p. 55)." },
+    opts:[["True","Sa7","صواب"],["False","Khata2","خطأ"]], ans:1,
+    hintEn:"Don’t mix up Megiddo and Kadesh!", hintFr:"Ma tetlakhbatsh bein Magedo wa Qadesh!", hintAr:"لا تخلط بين معركة مجدو ومعركة قادش!",
+    ruleEn:"Thutmose III won the Battle of MEGIDDO; Ramesses II led the Battle of Kadesh (p. 55).", ruleFr:"To7otmos III entasar fe Magedo; Ramses II qad ma3raket Qadesh.", ruleAr:"تحتمس الثالث انتصر في مجدو، ورمسيس الثاني قاد معركة قادش (ص ٥٥)." },
   { id:"L4-07", lesson:"L4", type:"TF", cite:"p. 55 & p. 57",
     en:"True or False: King Ramesses II signed the first peace treaty in Ancient Egyptian history.",
+    fr:"Sa7 am Khata2: Waqqa3 al-malek Ramses II awwal mo3ahadet salam fel-tareekh al-masry al-qadeem.",
     ar:"صواب أم خطأ: وقّع الملك رمسيس الثاني أول معاهدة سلام في التاريخ المصري القديم.",
-    opts:[["True","صواب"],["False","خطأ"]], ans:0,
-    hint:"Signed with the Hittite king after Kadesh.",
-    rule:"Ramesses II signed the first documented peace treaty in history with the Hittites (p. 55)." },
+    opts:[["True","Sa7","صواب"],["False","Khata2","خطأ"]], ans:0,
+    hintEn:"Signed with the Hittite king after Kadesh.", hintFr:"Ma3 malek al-7eytheyeen ba3d Qadesh.", hintAr:"عقدها مع ملك الحيثيين.",
+    ruleEn:"Ramesses II signed the first documented peace treaty in history with the Hittites (p. 55).", ruleFr:"Ramses II 3aqad awwal mo3ahadet salam mowathaqa fel-tareekh.", ruleAr:"رمسيس الثاني عقد أول معاهدة سلام موثقة في التاريخ (ص ٥٥)." },
   { id:"L4-08", lesson:"L4", type:"MCQ", cite:"p. 52",
     en:"Which historian divided Ancient Egyptian history into 30 ruling dynasties?",
+    fr:"Men al-mo2arrekh allazy qassam al-tareekh al-masry al-qadeem ela 30 osra 7akema?",
     ar:"من المؤرخ الذي قسّم التاريخ المصري القديم إلى ٣٠ أسرة حاكمة؟",
-    opts:[["Manetho","مانيتون"],["Herodotus","هيرودوت"],["Jamal Hamdan","جمال حمدان"],["Weni","وني"]], ans:0,
-    hint:"Check the intro box on p. 52.",
-    rule:"Historian Manetho (مانيتون) divided Ancient Egyptian history into 30 dynasties (p. 52)." },
+    opts:[["Manetho","Manethon","مانيتون"],["Herodotus","Herodot","هيرودوت"],["Jamal Hamdan","Jamal Hamdan","جمال حمدان"],["Weni","Weny","وني"]], ans:0,
+    hintEn:"Check the intro box on p. 52.", hintFr:"Moqaddemet al-dars saf7et 52.", hintAr:"مقدمة الدرس ص ٥٢.",
+    ruleEn:"Historian Manetho divided Ancient Egyptian history into 30 dynasties (p. 52).", ruleFr:"Al-mo2arrekh Manethon qassam al-tareekh ela 30 osra.", ruleAr:"المؤرخ مانيتون قسّم التاريخ المصري القديم إلى ٣٠ أسرة (ص ٥٢)." },
   { id:"L4-09", lesson:"L4", type:"MCQ", cite:"p. 54",
     en:"Which king dug the Sesostris Canal linking the Red Sea and the Nile River?",
+    fr:"Men al-malek allazy 7afar Qanat Sesostris letarbet bein Al-Ba7r Al-A7mar wa Nahr Al-Neel?",
     ar:"من الملك الذي حفر قناة سيزوستريس لتربط بين البحر الأحمر ونهر النيل؟",
-    opts:[["Senusret III","سنوسرت الثالث"],["Amenemhat III","أمنمحات الثالث"],["Khufu","خوفو"],["Thutmose III","تحتمس الثالث"]], ans:0,
-    hint:"The canal is named after him!",
-    rule:"King Senusret III (سنوسرت الثالث) dug Sesostris Canal to boost trade (p. 54)." },
+    opts:[["Senusret III","Senusert III","سنوسرت الثالث"],["Amenemhat III","Amenem7at III","أمنمحات الثالث"],["Khufu","Khofo","خوفو"],["Thutmose III","To7otmos III","تحتمس الثالث"]], ans:0,
+    hintEn:"The canal is named after him!", hintFr:"Al-qana mesammeya 3ala esmo!", hintAr:"القناة مسماة باسمه!",
+    ruleEn:"King Senusret III dug Sesostris Canal to boost trade (p. 54).", ruleFr:"Al-malek Senusert III 7afar Qanat Sesostris.", ruleAr:"الملك سنوسرت الثالث حفر قناة سيزوستريس (ص ٥٤)." },
   { id:"L4-10", lesson:"L4", type:"MCQ", cite:"p. 54",
     en:"At the end of which kingdom did the Hyksos invade Egypt and make Avaris their capital?",
+    fr:"Ta3arradet Masr le-ghazw Al-Heksos wattakhazo men Awaris 3asema lahom fe nehayet 3asr:",
     ar:"تعرّضت مصر لغزو الهكسوس واتخذوا من أواريس عاصمة لهم في نهاية عصر:",
-    opts:[["Old Kingdom","الدولة القديمة"],["Middle Kingdom","الدولة الوسطى"],["New Kingdom","الدولة الحديثة"],["Archaic Period","العصر العتيق"]], ans:1,
-    hint:"Followed by the war of liberation led by Ahmose.",
-    rule:"The Hyksos invaded at the end of the Middle Kingdom; King Ahmose expelled them (p. 54)." },
+    opts:[["Old Kingdom","Al-Dawla Al-Qadeema","الدولة القديمة"],["Middle Kingdom","Al-Dawla Al-Wosta","الدولة الوسطى"],["New Kingdom","Al-Dawla Al-7adeetha","الدولة الحديثة"],["Archaic Period","Al-3asr Al-3ateeq","العصر العتيق"]], ans:1,
+    hintEn:"Followed by the war of liberation led by Ahmose.", hintFr:"Ba3daha 7arb al-ta7reer be-qeyadet A7mos.", hintAr:"تلتها حرب التحرير بقيادة أحمس.",
+    ruleEn:"The Hyksos invaded at the end of the Middle Kingdom; King Ahmose expelled them (p. 54).", ruleFr:"Ghazw Al-Heksos kan fe nehayet 3asr al-dawla al-wosta.", ruleAr:"غزو الهكسوس كان في نهاية عصر الدولة الوسطى (ص ٥٤)." },
   { id:"L4-11", lesson:"L4", type:"MCQ", cite:"p. 54",
     en:"Which Egyptian queen encouraged her son Ahmose to fight the Hyksos after her husband Seqenenre and son Kamose died?",
+    fr:"Men al-maleka allaty shagga3et ebnaha A7mos 3ala mowaghet Al-Heksos ba3d wafat Seqenen-Ra3 wa Kamos?",
     ar:"من الملكة المصرية التي شجعت ابنها أحمس على مواجهة الهكسوس بعد وفاة زوجها سقنن رع وابنها كامس؟",
-    opts:[["Queen Ahhotep","الملكة إياح حتب"],["Queen Hatshepsut","الملكة حتشبسوت"],["Queen Nefertiti","الملكة نفرتيتي"],["Queen Cleopatra","الملكة كليوباترا"]], ans:0,
-    hint:"Her role in the Hyksos liberation war is highlighted on p. 54.",
-    rule:"Queen Ahhotep (الملكة إياح حتب) encouraged Ahmose to defeat and expel the Hyksos (p. 54)." },
+    opts:[["Queen Ahhotep","Al-Maleka Eya7 7otep","الملكة إياح حتب"],["Queen Hatshepsut","Al-Maleka 7atshepsut","الملكة حتشبسوت"],["Queen Nefertiti","Al-Maleka Nefertiti","الملكة نفرتيتي"],["Queen Cleopatra","Al-Maleka Cleopatra","الملكة كليوباترا"]], ans:0,
+    hintEn:"Her role in the Hyksos liberation war is highlighted on p. 54.", hintFr:"Mazkoora fe 7arb Al-Heksos saf7et 54.", hintAr:"مذكورة في حرب الهكسوس ص ٥٤.",
+    ruleEn:"Queen Ahhotep encouraged Ahmose to defeat and expel the Hyksos (p. 54).", ruleFr:"Al-maleka Eya7 7otep shagga3et ebnaha A7mos 3ala tard Al-Heksos.", ruleAr:"الملكة إياح حتب شجعت ابنها أحمس على طرد الهكسوس (ص ٥٤)." },
   { id:"L4-12", lesson:"L4", type:"MCQ", cite:"p. 55",
     en:"At the end of the New Kingdom, weak rulers and conflicts led to Egypt falling under the control of:",
+    fr:"Natag 3an da3f al-7okkam fe nehayet 3asr al-dawla al-7adeetha woqoo3 Masr ta7t saytaret:",
     ar:"نتج عن ضعف الحكام وتدهور الأحوال في نهاية عصر الدولة الحديثة وقوع مصر تحت سيطرة:",
-    opts:[["The Persians","الفرس"],["The Hyksos","الهكسوس"],["The Hittites","الحيثيين"],["The Phoenicians","الفينيقيين"]], ans:0,
-    hint:"Check 'نهاية عصر الدولة الحديثة' at the bottom of p. 55.",
-    rule:"At the end of the New Kingdom, Egypt fell under Persian control (سيطرة الفرس) (p. 55)." }
+    opts:[["The Persians","Al-Fors","الفرس"],["The Hyksos","Al-Heksos","الهكسوس"],["The Hittites","Al-7eytheyeen","الحيثيين"],["The Phoenicians","Al-Feneeqeyeen","الفينيقيين"]], ans:0,
+    hintEn:"Check the bottom of p. 55.", hintFr:"Nehayet 3asr al-dawla al-7adeetha saf7et 55.", hintAr:"نهاية عصر الدولة الحديثة ص ٥٥.",
+    ruleEn:"At the end of the New Kingdom, Egypt fell under Persian control (p. 55).", ruleFr:"Waqa3et Masr ta7t saytaret Al-Fors.", ruleAr:"وقعت مصر تحت سيطرة الفرس (ص ٥٥)." }
 ];
 
 /* ===== TAB 3: FULL MCQ BANK LOGIC ===== */
@@ -1050,7 +1295,6 @@ function getFilteredBank(){
   return bankFilter === "all" ? BANK : BANK.filter(q => q.lesson === bankFilter);
 }
 function updateBankBadge(){
-  const answered = Object.keys(bankAns).length;
   const correct = BANK.filter(q => bankAns[q.id] === q.ans).length;
   $("#bankBadge").textContent = `${correct}/${BANK.length}`;
 }
@@ -1061,7 +1305,8 @@ function renderBankFilters(){
     const ok = qs.filter(q => bankAns[q.id] === q.ans).length;
     return `
       <button class="lesson-filter ${bankFilter === l.id ? "active" : ""}" data-l="${l.id}" type="button">
-        <strong>${esc(l.name)}</strong>
+        <strong class="en-txt">${esc(l.name)}</strong>
+        <span class="fr-txt" style="font-size:.88rem">${esc(l.fr)}</span>
         <span class="ar" style="font-size:.9rem;color:var(--sea)">${esc(l.ar)}</span>
         <span class="mono muted" style="font-size:.82rem">${ok}/${qs.length} right · ${done} done</span>
       </button>
@@ -1084,12 +1329,17 @@ function makeQuestionCard(q, idx, total, stateMap, onPick, showHintBtn){
     </div>
     <div class="q-stem">
       <span class="en-txt">${esc(q.en)}</span>
+      <span class="fr-txt">${esc(q.fr)}</span>
       <span class="ar">${esc(q.ar)}</span>
     </div>
     ${showHintBtn ? `
       <div>
         <button class="btn ghost small hint-toggle" type="button">💡 ${bankHintOpen[q.id] ? "Hide Hint" : "Step Hint"}</button>
-        <div class="hint-box ${bankHintOpen[q.id] ? "show" : ""}" style="margin-top:6px">${esc(q.hint)}</div>
+        <div class="hint-box ${bankHintOpen[q.id] ? "show" : ""}" style="margin-top:6px">
+          <div class="en-txt">${esc(q.hintEn)}</div>
+          <div class="fr-txt">${esc(q.hintFr)}</div>
+          <div class="ar">${esc(q.hintAr)}</div>
+        </div>
       </div>` : ""}
     <div class="opts">
       ${q.opts.map((o, oi) => {
@@ -1098,11 +1348,21 @@ function makeQuestionCard(q, idx, total, stateMap, onPick, showHintBtn){
           if(oi === pick) cls += ok ? " pick-ok" : " pick-no";
           else if(!ok && oi === q.ans) cls += " reveal-ok";
         }
-        return `<button class="${cls}" data-i="${oi}" type="button"><span class="en-txt">${esc(o[0])}</span><span class="ar-inline">${esc(o[1])}</span></button>`;
+        return `<button class="${cls}" data-i="${oi}" type="button">
+          <span class="opt-left">
+            <span class="en-txt">${esc(o[0])}</span>
+            <span class="fr-inline">${esc(o[1])}</span>
+          </span>
+          <span class="ar-inline">${esc(o[2])}</span>
+        </button>`;
       }).join("")}
     </div>
     <div class="fb ${answered ? (ok ? "ok" : "no") : ""}">
-      ${answered ? ((ok ? "✓ Correct! " : `✗ Missed — Correct: ${esc(q.opts[q.ans][0])} (${esc(q.opts[q.ans][1])}). `) + esc(q.rule)) : ""}
+      ${answered ? `
+        <div class="en-txt">${ok ? "✓ Correct! " : `✗ Missed — Correct: ${esc(q.opts[q.ans][0])}. `}${esc(q.ruleEn)}</div>
+        <div class="fr-txt">${ok ? "✓ Sa7! " : `✗ Khata2 — Al-Sa7: ${esc(q.opts[q.ans][1])}. `}${esc(q.ruleFr)}</div>
+        <div class="ar">${ok ? "✓ إجابة صحيحة! " : `✗ الصواب: ${esc(q.opts[q.ans][2])}. `}${esc(q.ruleAr)}</div>
+      ` : ""}
     </div>
   `;
   if(showHintBtn){
@@ -1196,18 +1456,16 @@ function renderExam(){
     }, false));
   });
 
-  /* Human-Readable Plain-Text Missed Questions List (Parent 2-min check) */
   if(missed.length === 0){
     $("#missedTextBox").value = answeredCount === EXAM.length
       ? "Perfect 20/20 on first try! Zero missed questions."
       : "No missed questions yet. Answer the Mock Exam above to generate your missed-questions review list.";
   } else {
     $("#missedTextBox").value = missed.map((q, i) =>
-      `${i+1}. [${q.lesson} · ${q.cite}] ${q.en}\n   AR: ${q.ar}\n   Your first answer: ${q.opts[examFirstTry[q.id]][0]} (${q.opts[examFirstTry[q.id]][1]})\n   Correct: ${q.opts[q.ans][0]} (${q.opts[q.ans][1]})\n   Rule: ${q.rule}`
+      `${i+1}. [${q.lesson} · ${q.cite}] ${q.en}\n   FR: ${q.fr}\n   AR: ${q.ar}\n   Your first answer: ${q.opts[examFirstTry[q.id]][0]} (${q.opts[examFirstTry[q.id]][2]})\n   Correct: ${q.opts[q.ans][0]} / ${q.opts[q.ans][1]} (${q.opts[q.ans][2]})\n   Rule: ${q.ruleEn}`
     ).join("\n\n");
   }
 
-  /* Missed Items JSON Export */
   const payload = {
     assessment: "Primary 5 Social Studies — November 2026 Monthly Exam",
     examDate: "2026-12-03",
@@ -1215,11 +1473,12 @@ function renderExam(){
     missedCount: missed.length,
     missedItems: missed.map(q => ({
       id: q.id, lesson: q.lesson, cite: q.cite,
-      questionEn: q.en, questionAr: q.ar,
+      questionEn: q.en, questionFr: q.fr, questionAr: q.ar,
       picked: q.opts[examFirstTry[q.id]][0],
       correct: q.opts[q.ans][0],
-      correctAr: q.opts[q.ans][1],
-      rule: q.rule
+      correctFr: q.opts[q.ans][1],
+      correctAr: q.opts[q.ans][2],
+      rule: q.ruleEn
     }))
   };
   $("#missedJsonBox").value = JSON.stringify(payload, null, 2);
