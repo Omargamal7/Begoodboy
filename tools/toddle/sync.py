@@ -197,7 +197,8 @@ class ToddleClient:
                 "authorization": f"Bearer {self.jwt}",
                 "content-type": "application/json",
                 "x-tod-lang": "en",
-                "x-tod-source": "WEB",
+                "x-tod-source": "MOBILE",
+                "user-agent": "okhttp/4.12.0",
             },
             method="POST",
         )
@@ -208,8 +209,16 @@ class ToddleClient:
                     raise RuntimeError(f"GraphQL error in {op_name}: {body['errors'][:1]}")
                 return body.get("data", {})
         except urllib.error.HTTPError as e:
-            if e.code == 401:
-                print("TODDLE_AUTH_EXPIRED=401", file=sys.stderr)
+            err_type = e.headers.get("x-amzn-ErrorType") or ""
+            req_id = e.headers.get("x-amzn-RequestId") or ""
+            body = ""
+            try:
+                body = e.read().decode("utf-8", "replace")[:200]
+            except Exception:
+                pass
+            print(f"TODDLE_HTTP_ERROR op={op_name} code={e.code} type={err_type} req_id={req_id} body={body}", file=sys.stderr)
+            if e.code in (401, 403):
+                print(f"TODDLE_AUTH_ERROR={e.code}", file=sys.stderr)
             raise
 
 
