@@ -8,12 +8,14 @@ under grade-{5,6}/<subject>/sources/toddle/<bucket>/ (deduplicated by SHA-256),
 and updates grade-{5,6}/updates.json + latest-summary.md.
 """
 
+import base64
 import hashlib
 import html
 import json
 import os
 import re
 import sys
+import time
 import urllib.error
 import urllib.request
 from pathlib import Path
@@ -178,6 +180,43 @@ def safe_filename(title, att_id, ext=".pdf"):
     return f"{clean}_{suffix}{ext}"
 
 
+def credential_shape_and_expiry(token):
+    """Diagnostic only: inspect shape and expiry without logging claims or verifying a signature."""
+    if token.lower().startswith("bearer "):
+        return "duplicate-bearer-prefix"
+    parts = token.split(".")
+    if len(parts) != 3 or any(not re.fullmatch(r"[A-Za-z0-9_-]+", part) for part in parts):
+        return "invalid-jwt-shape"
+    try:
+        payload = base64.urlsafe_b64decode(parts[1] + "=" * (-len(parts[1]) % 4))
+        claims = json.loads(payload)
+        exp = claims.get("exp") if isinstance(claims, dict) else None
+    except (ValueError, UnicodeDecodeError):
+        return "invalid-jwt-payload"
+    if type(exp) not in (int, float) or not (float("-inf") < exp < float("inf")):
+        return "expiry-unavailable"
+    return "expired" if exp <= time.time() else "expiry-in-future"
+
+
+def access_error_details(error, token):
+    headers = error.headers or {}
+    media_type = headers.get("Content-Type", "").split(";", 1)[0].strip().lower()
+    if media_type == "application/json" or media_type.endswith("+json"):
+        response_kind = "json"
+    elif media_type == "text/html":
+        response_kind = "html"
+    else:
+        response_kind = "other" if media_type else "unknown"
+    challenge = headers.get("CF-Mitigated", "").strip().lower() == "challenge"
+    request_id = any(headers.get(key) for key in ("X-Request-ID", "X-Correlation-ID", "X-Amzn-RequestId", "CF-Ray"))
+    return (
+        f"status={error.code} response={response_kind} "
+        f"edge_challenge={'yes' if challenge else 'no'} "
+        f"request_id_present={'yes' if request_id else 'no'} "
+        f"credential={credential_shape_and_expiry(token)}"
+    )
+
+
 class ToddleClient:
     def __init__(self, jwt):
         if not jwt:
@@ -209,16 +248,11 @@ class ToddleClient:
                     raise RuntimeError(f"GraphQL error in {op_name}: {body['errors'][:1]}")
                 return body.get("data", {})
         except urllib.error.HTTPError as e:
-            err_type = e.headers.get("x-amzn-ErrorType") or ""
-            req_id = e.headers.get("x-amzn-RequestId") or ""
-            body = ""
-            try:
-                body = e.read().decode("utf-8", "replace")[:200]
-            except Exception:
-                pass
-            print(f"TODDLE_HTTP_ERROR op={op_name} code={e.code} type={err_type} req_id={req_id} body={body}", file=sys.stderr)
             if e.code in (401, 403):
                 print(f"TODDLE_AUTH_ERROR={e.code}", file=sys.stderr)
+                print(f"TODDLE_ACCESS op={op_name} {access_error_details(e, self.jwt)}", file=sys.stderr)
+            else:
+                print(f"TODDLE_HTTP_ERROR op={op_name} code={e.code}", file=sys.stderr)
             raise
 
 
