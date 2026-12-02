@@ -153,6 +153,25 @@ textarea.export-box{width:100%;min-height:130px;border:1.5px solid var(--line);b
   .card,.q-card{padding:13px}
   .opt{flex-direction:column;align-items:stretch}
 }
+
+/* Per-Section 3-Option Read-Aloud Bar & Lesson Explanation Cards */
+.ra-bar{display:inline-flex;flex-wrap:wrap;gap:5px;align-items:center}
+.ra-btn{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:8px;padding:4px 9px;font-size:.78rem;font-weight:700;display:inline-flex;align-items:center;gap:4px}
+.ra-btn:hover{border-color:var(--sea);color:var(--sea)}
+.ra-btn.speaking{background:var(--coral);color:#fff;border-color:var(--coral)}
+.card-head{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap}
+.teach-part{background:var(--bg);border:1.5px solid var(--line);border-radius:13px;padding:13px 15px;display:grid;gap:8px}
+.teach-part h3{color:var(--sea);font-size:1.02rem;display:grid;gap:2px}
+.teach-list{margin:0;padding-left:18px;display:grid;gap:6px}
+.teach-list li{display:grid;gap:2px}
+.teach-tip{background:var(--soft);border-left:4px solid var(--amber);border-radius:8px;padding:8px 11px;font-size:.9rem;display:grid;gap:3px}
+body.mode-ar .teach-list{padding-left:0;padding-right:18px}
+.teach-intro{background:var(--soft);border:1.5px solid var(--line);border-left:4px solid var(--sea);border-radius:11px;padding:11px 14px;display:grid;gap:3px;font-size:.94rem}
+.teach-deep{background:#f0f9f8;border:1.5px solid #bfe3de;border-left:4px solid var(--sea);border-radius:10px;padding:10px 13px;display:grid;gap:5px;font-size:.92rem;color:#173a37}
+.teach-deep-head{font-weight:700;color:var(--sea);font-size:.86rem;letter-spacing:.02em;text-transform:uppercase}
+.teach-deep p{margin:0;line-height:1.58}
+body.mode-ar .teach-deep,body.mode-fr-ar .teach-deep{display:none !important}
+
 </style>
 </head>
 <body class="mode-en-ar">
@@ -176,7 +195,7 @@ textarea.export-box{width:100%;min-height:130px;border:1.5px solid var(--line);b
           <option value="fr-ar">3. Franco + Arabic (فرانكو + عربي)</option>
           <option value="all">4. All 3 (EN + AR + Franco)</option>
         </select>
-        <button class="btn ghost small" id="readAloudBtn" type="button" title="Offline Read-Aloud">🔊 Read Aloud</button>
+        <button class="btn ghost small" id="readAloudBtn" type="button" title="Stop Read-Aloud" disabled>⏹ Stop Audio</button>
         <button class="btn ghost small" id="themeToggle" type="button">🌓 Theme</button>
       </div>
     </div>
@@ -184,28 +203,54 @@ textarea.export-box{width:100%;min-height:130px;border:1.5px solid var(--line);b
       <span class="pill sea">Exam: Thu 3 Dec 2026</span>
       <span class="pill">4 Lessons · Unit 1 L4 + Unit 2 L1–L3</span>
       <span class="pill">60 Bank Questions + 20-Item Mock Exam</span>
-      <span class="pill">4 Language Modes · EN / AR / Franco</span>
+      <span class="pill">4 Language Modes · Per-Section 3-Mode Audio</span>
     </div>
   </div>
 </header>
 
 <nav class="tabs" aria-label="Study Lab Sections">
   <div class="wrap" role="tablist">
-    <button class="tab-btn" role="tab" aria-selected="true" data-tab="t-overview"><span class="en-txt">1. Overview &amp; Examples</span><span class="fr-inline">1. Morag3a wa Amthela</span><span class="ar-inline">١. الملخص والأمثلة</span></button>
-    <button class="tab-btn" role="tab" aria-selected="false" data-tab="t-lab"><span class="en-txt">2. Visual Keyword Lab</span><span class="fr-inline">2. Ma3mal Al-Kalemat</span><span class="ar-inline">٢. معمل الكلمات</span></button>
-    <button class="tab-btn" role="tab" aria-selected="false" data-tab="t-bank"><span class="en-txt">3. Full MCQ Bank</span><span class="fr-inline">3. Bank Al-As2ela</span><span class="ar-inline">٣. بنك الأسئلة</span> <span class="badge" id="bankBadge">0/60</span></button>
-    <button class="tab-btn" role="tab" aria-selected="false" data-tab="t-exam"><span class="en-txt">4. Mock Exam</span><span class="fr-inline">4. Emte7an Tagreeby</span><span class="ar-inline">٤. الامتحان التجريبي</span> <span class="badge" id="examBadge">0/20</span></button>
+    <button class="tab-btn" role="tab" aria-selected="true" data-tab="t-explain"><span class="en-txt">1. Explain First (4 Lessons)</span><span class="fr-inline">1. Al-Shar7 Awwalan (4 Doroos)</span><span class="ar-inline">١. الشرح أولًا (٤ دروس)</span></button>
+    <button class="tab-btn" role="tab" aria-selected="false" data-tab="t-overview"><span class="en-txt">2. Scope &amp; Examples</span><span class="fr-inline">2. Khareeta wa Amthela</span><span class="ar-inline">٢. الخريطة والأمثلة</span></button>
+    <button class="tab-btn" role="tab" aria-selected="false" data-tab="t-lab"><span class="en-txt">3. Visual Keyword Lab</span><span class="fr-inline">3. Ma3mal Al-Kalemat</span><span class="ar-inline">٣. معمل الكلمات</span></button>
+    <button class="tab-btn" role="tab" aria-selected="false" data-tab="t-bank"><span class="en-txt">4. Full MCQ Bank</span><span class="fr-inline">4. Bank Al-As2ela</span><span class="ar-inline">٤. بنك الأسئلة</span> <span class="badge" id="bankBadge">0/60</span></button>
+    <button class="tab-btn" role="tab" aria-selected="false" data-tab="t-exam"><span class="en-txt">5. Mock Exam</span><span class="fr-inline">5. Emte7an Tagreeby</span><span class="ar-inline">٥. الامتحان التجريبي</span> <span class="badge" id="examBadge">0/20</span></button>
   </div>
 </nav>
 
 <main class="wrap">
 
 <!-- ==================== TAB 1: OVERVIEW & EXAMPLES ==================== -->
-<section class="panel active" id="t-overview">
+<!-- ==================== TAB 1: EXPLAIN FIRST (4 LESSONS) ==================== -->
+<section class="panel active" id="t-explain">
+  <div class="stack">
+    <div class="card accent">
+      <div class="card-head">
+        <div>
+          <div class="kicker">Step 1 · Teach Before Testing · الشرح قبل الأسئلة</div>
+          <h2>
+            <span class="en-txt">Lesson-by-Lesson Explanation Guide (Read or Listen to Each Part)</span>
+            <span class="fr-txt">Shar7 Kol Dars Khatwa Be-Khatwa (Eqra2 aw Esma3 Kol Goz2)</span>
+            <span class="ar">شرح كل درس خطوة بخطوة (اقرأ أو استمع لكل جزء قبل الحل)</span>
+          </h2>
+        </div>
+      </div>
+      <div class="seg-bar" id="explainLessonBtns">
+        <button class="seg-btn active" data-el="L1" type="button"><span class="en-txt">L1: Plants &amp; Animals</span><span class="fr-inline">L1: Al-Nabatat wal-7ayawanat</span><span class="ar-inline">الدرس ١: النباتات والحيوانات</span></button>
+        <button class="seg-btn" data-el="L2" type="button"><span class="en-txt">L2: Civilization Factors</span><span class="fr-inline">L2: 3awamel Al-7adara</span><span class="ar-inline">الدرس ٢: عوامل قيام الحضارة</span></button>
+        <button class="seg-btn" data-el="L3" type="button"><span class="en-txt">L3: Prehistoric Ages</span><span class="fr-inline">L3: Ma Qabl Al-Tareekh</span><span class="ar-inline">الدرس ٣: ما قبل التاريخ</span></button>
+        <button class="seg-btn" data-el="L4" type="button"><span class="en-txt">L4: Historic Ages</span><span class="fr-inline">L4: Al-3osoor Al-Tareekheya</span><span class="ar-inline">الدرس ٤: العصور التاريخية</span></button>
+      </div>
+      <div id="explainStage" class="stack"></div>
+    </div>
+  </div>
+</section>
+
+<section class="panel" id="t-overview">
   <div class="stack">
 
     <div class="card accent">
-      <div class="kicker">Exam Scope Map · خريطة المنهج</div>
+      <div class="card-head"><div class="kicker">Exam Scope Map · خريطة المنهج</div><div class="ra-bar" data-ra-scope="card"><button class="ra-btn" type="button" data-ra="en">🔊 EN</button><button class="ra-btn" type="button" data-ra="ar">🔊 عربي</button><button class="ra-btn" type="button" data-ra="both">🔊 EN+AR</button></div></div>
       <h2>
         <span class="en-txt">What Is on Tomorrow’s Exam (4 Lessons)</span>
         <span class="fr-txt">Elly fe Emte7an Bokra (4 Doroos)</span>
@@ -329,7 +374,7 @@ textarea.export-box{width:100%;min-height:130px;border:1.5px solid var(--line);b
 
     <!-- 5 Flip-to-Check Cumulative Warm-Up Cards -->
     <div class="card">
-      <div class="kicker">Quick Warm-Up · 5 Flip-to-Check Cards</div>
+      <div class="card-head"><div class="kicker">Quick Warm-Up · 5 Flip-to-Check Cards</div><div class="ra-bar" data-ra-scope="card"><button class="ra-btn" type="button" data-ra="en">🔊 EN</button><button class="ra-btn" type="button" data-ra="ar">🔊 عربي</button><button class="ra-btn" type="button" data-ra="both">🔊 EN+AR</button></div></div>
       <h2>
         <span class="en-txt">Tap Each Card to Test Recall First</span>
         <span class="fr-txt">Edghat 3ala Kol Kart 3ashan Tekhtebr Nafsak</span>
@@ -340,7 +385,7 @@ textarea.export-box{width:100%;min-height:130px;border:1.5px solid var(--line);b
 
     <!-- Modelled + Guided Worked Examples (Step-by-Step Reveal) -->
     <div class="card">
-      <div class="kicker">Modelled &amp; Guided Examples · أمثلة محلولة خطوة بخطوة</div>
+      <div class="card-head"><div class="kicker">Modelled &amp; Guided Examples · أمثلة محلولة خطوة بخطوة</div><div class="ra-bar" data-ra-scope="card"><button class="ra-btn" type="button" data-ra="en">🔊 EN</button><button class="ra-btn" type="button" data-ra="ar">🔊 عربي</button><button class="ra-btn" type="button" data-ra="both">🔊 EN+AR</button></div></div>
       <h2>
         <span class="en-txt">How to Answer “Give Reason (بم تفسر)” &amp; “What Resulted (ما النتائج)”</span>
         <span class="fr-txt">Ezay Tegaweb “Bema Tofasser” wa “Ma Al-Nata2eg”</span>
@@ -353,7 +398,7 @@ textarea.export-box{width:100%;min-height:130px;border:1.5px solid var(--line);b
 
     <!-- Unscored Spoken Recall Prompts -->
     <div class="card">
-      <div class="kicker">2-Minute Spoken Check (Unscored) · أسئلة شفهية سريعة</div>
+      <div class="card-head"><div class="kicker">2-Minute Spoken Check (Unscored) · أسئلة شفهية سريعة</div><div class="ra-bar" data-ra-scope="card"><button class="ra-btn" type="button" data-ra="en">🔊 EN</button><button class="ra-btn" type="button" data-ra="ar">🔊 عربي</button><button class="ra-btn" type="button" data-ra="both">🔊 EN+AR</button></div></div>
       <h2>
         <span class="en-txt">Say It Out Loud Before Testing</span>
         <span class="fr-txt">Oolha Be-Sot 3aly Abl El-Emte7an</span>
@@ -389,7 +434,7 @@ textarea.export-box{width:100%;min-height:130px;border:1.5px solid var(--line);b
   <div class="stack">
 
     <div class="card">
-      <div class="kicker">Tool 1 · Lesson 1 (pp. 30–35)</div>
+      <div class="card-head"><div class="kicker">Tool 1 · Lesson 1 (pp. 30–35)</div><div class="ra-bar" data-ra-scope="card"><button class="ra-btn" type="button" data-ra="en">🔊 EN</button><button class="ra-btn" type="button" data-ra="ar">🔊 عربي</button><button class="ra-btn" type="button" data-ra="both">🔊 EN+AR</button></div></div>
       <h2>
         <span class="en-txt">Egypt’s 3 Natural Habitats Explorer</span>
         <span class="fr-txt">Al-Bee2at Al-Tabee3eya fe Masr</span>
@@ -404,7 +449,7 @@ textarea.export-box{width:100%;min-height:130px;border:1.5px solid var(--line);b
     </div>
 
     <div class="card">
-      <div class="kicker">Tool 2 · Lesson 2 (pp. 40–45)</div>
+      <div class="card-head"><div class="kicker">Tool 2 · Lesson 2 (pp. 40–45)</div><div class="ra-bar" data-ra-scope="card"><button class="ra-btn" type="button" data-ra="en">🔊 EN</button><button class="ra-btn" type="button" data-ra="ar">🔊 عربي</button><button class="ra-btn" type="button" data-ra="both">🔊 EN+AR</button></div></div>
       <h2>
         <span class="en-txt">Civilization Factors Stepper</span>
         <span class="fr-txt">3awamel Qeyam Al-7adara Al-Masrya</span>
@@ -419,7 +464,7 @@ textarea.export-box{width:100%;min-height:130px;border:1.5px solid var(--line);b
     </div>
 
     <div class="card">
-      <div class="kicker">Tool 3 · Lesson 3 (pp. 46–51)</div>
+      <div class="card-head"><div class="kicker">Tool 3 · Lesson 3 (pp. 46–51)</div><div class="ra-bar" data-ra-scope="card"><button class="ra-btn" type="button" data-ra="en">🔊 EN</button><button class="ra-btn" type="button" data-ra="ar">🔊 عربي</button><button class="ra-btn" type="button" data-ra="both">🔊 EN+AR</button></div></div>
       <h2>
         <span class="en-txt">Prehistoric Ages &amp; Two Kingdoms Comparator</span>
         <span class="fr-txt">3osoor Ma Qabl Al-Tareekh wal-Mamlakatan</span>
@@ -434,7 +479,7 @@ textarea.export-box{width:100%;min-height:130px;border:1.5px solid var(--line);b
     </div>
 
     <div class="card">
-      <div class="kicker">Tool 4 · Lesson 4 (pp. 52–57)</div>
+      <div class="card-head"><div class="kicker">Tool 4 · Lesson 4 (pp. 52–57)</div><div class="ra-bar" data-ra-scope="card"><button class="ra-btn" type="button" data-ra="en">🔊 EN</button><button class="ra-btn" type="button" data-ra="ar">🔊 عربي</button><button class="ra-btn" type="button" data-ra="both">🔊 EN+AR</button></div></div>
       <h2>
         <span class="en-txt">4 Historic Ages &amp; Kings Timeline</span>
         <span class="fr-txt">Al-3osoor Al-Tareekheya wa Ash-har Al-Molook</span>
@@ -551,22 +596,56 @@ const esc = s => String(s).replace(/[&<>"']/g, m => ({"&":"&amp;","<":"&lt;",">"
   if(["en-ar","ar","fr-ar","all"].includes(savedMode)) applyMode(savedMode);
   sel.addEventListener("change", () => applyMode(sel.value));
 
-  let speaking = false;
-  $("#readAloudBtn").addEventListener("click", () => {
+  const stopBtn = $("#readAloudBtn");
+  let activeRaBtn = null;
+  function stopSpeech(){
+    if("speechSynthesis" in window) window.speechSynthesis.cancel();
+    if(activeRaBtn){ activeRaBtn.classList.remove("speaking"); activeRaBtn = null; }
+    stopBtn.disabled = true;
+    stopBtn.classList.remove("coral");
+  }
+  stopBtn.addEventListener("click", stopSpeech);
+
+  function collectText(container, clsSelector){
+    const clone = container.cloneNode(true);
+    $$(".ra-bar, button.hint-toggle, .flip-tag", clone).forEach(x => x.remove());
+    const nodes = $$(clsSelector, clone);
+    const parts = nodes.map(n => n.textContent.trim()).filter(Boolean);
+    return parts.join(". ").replace(/\s+/g, " ").slice(0, 6500);
+  }
+
+  document.addEventListener("click", (e) => {
+    const btn = e.target.closest(".ra-btn");
+    if(!btn) return;
+    e.stopPropagation();
     if(!("speechSynthesis" in window)) return;
-    if(speaking){ window.speechSynthesis.cancel(); speaking = false; $("#readAloudBtn").textContent = "🔊 Read Aloud"; return; }
-    const active = $(".panel.active") || document.body;
-    const useAr = sel.value === "ar" || sel.value === "fr-ar";
-    const nodes = $$(useAr ? ".ar, .ar-inline" : ".en-txt", active).filter(el => el.offsetParent !== null);
-    const rawTxt = nodes.length ? nodes.map(el => el.textContent.trim()).join(" . ") : active.innerText;
-    const txt = rawTxt.replace(/\s+/g," ").slice(0, 3500);
-    const u = new SpeechSynthesisUtterance(txt);
-    u.lang = useAr ? "ar-EG" : "en-US";
-    u.rate = 0.95;
-    u.onend = u.onerror = () => { speaking = false; $("#readAloudBtn").textContent = "🔊 Read Aloud"; };
-    speaking = true;
-    $("#readAloudBtn").textContent = "⏹ Stop Reading";
-    window.speechSynthesis.speak(u);
+    if(activeRaBtn === btn){ stopSpeech(); return; }
+    stopSpeech();
+    const container = btn.closest(".teach-part, .q-card, .card") || $(".panel.active") || document.body;
+    const mode = btn.dataset.ra;
+    const enTxt = collectText(container, ".en-txt");
+    const arTxt = collectText(container, ".ar, .ar-inline");
+    const queue = [];
+    if((mode === "en" || mode === "both") && enTxt) queue.push({ text: enTxt, lang: "en-US" });
+    if((mode === "ar" || mode === "both") && arTxt) queue.push({ text: arTxt, lang: "ar-EG" });
+    if(!queue.length){
+      const fallback = container.innerText.replace(/\s+/g, " ").slice(0, 1500);
+      if(fallback) queue.push({ text: fallback, lang: mode === "ar" ? "ar-EG" : "en-US" });
+    }
+    if(!queue.length) return;
+    activeRaBtn = btn;
+    btn.classList.add("speaking");
+    stopBtn.disabled = false;
+    stopBtn.classList.add("coral");
+    queue.forEach((item, idx) => {
+      const u = new SpeechSynthesisUtterance(item.text);
+      u.lang = item.lang;
+      u.rate = 0.94;
+      if(idx === queue.length - 1){
+        u.onend = u.onerror = () => stopSpeech();
+      }
+      window.speechSynthesis.speak(u);
+    });
   });
 })();
 
@@ -578,6 +657,283 @@ $$(".tab-btn").forEach(btn => {
     window.scrollTo({ top: 0, behavior: "smooth" });
   });
 });
+
+
+/* ===== TAB 1: EXPLAIN FIRST (4 LESSONS, PARENT + KID GUIDE WITH 3-OPTION AUDIO PER PART) ===== */
+const EXPLAIN_DATA = {
+  L1: {
+    titleEn: "Lesson 1: Natural Plants & Wild Animals in Egypt (pp. 30–35 · Assmt pp. 16–20)",
+    titleFr: "Al-Dars 1: Al-Nabatat Al-Tabee3eya wal-7ayawanat Al-Barreeya fe Masr",
+    titleAr: "الدرس الأول: النباتات الطبيعية والحيوانات البرية في مصر (ص ٣٠–٣٥ · التقييمات ص ١٦–٢٠)",
+    introEn: "Big Picture: Egypt has 3 completely different natural environments — the green Nile Valley, the hot dry Deserts, and the salty Coasts. Each place has its own plants and wild animals that grew without human help, and the Egyptian state protects them from 5 human & climate dangers.",
+    introFr: "El-Fekra El-3amma: Masr feeha 3 bee2at mokhtalefa (Wady Al-Neel, Al-Sa7ary, wal-Sawa7el). Kol bee2a leeha nabatat wa 7ayawanat tabee3eya, wal-dawla bete7meehom men 5 akhtar.",
+    introAr: "الفكرة العامة: تضم مصر ٣ بيئات طبيعية مختلفة (وادي النيل والدلتا، الصحاري، والمناطق الساحلية)، ولكل بيئة نباتاتها الطبيعية وحيواناتها البرية التي تحميها الدولة من ٥ أخطار.",
+    parts: [
+      {
+        headEn: "Part 1 — The 4 Core Definitions (Start Here!)",
+        headFr: "Goz2 1 — Aham 4 Ta3reefat",
+        headAr: "الجزء ١ — أهم ٤ تعريفات (ابدأ من هنا)",
+        points: [
+          { en: "Natural Plant: A plant that grows naturally WITHOUT human intervention.", fr: "Al-Nabat Al-Tabee3y: Nabat yanmo doon tadakhol men al-ensan.", ar: "النبات الطبيعي: هو النبات الذي ينمو دون تدخل من الإنسان." },
+          { en: "Wild Animal: An animal that lives in a natural environment WITHOUT human care.", fr: "Al-7ayawan Al-Barry: 7ayawan ya3eesh fe bee2a tabee3eya doon re3aya men al-ensan.", ar: "الحيوان البري: هو الحيوان الذي يعيش في بيئة طبيعية دون رعاية من الإنسان." },
+          { en: "Biodiversity: The variety of plants and animals on planet Earth.", fr: "Al-Tanawo3 Al-Biologey: Tanawo3 al-nabatat wal-7ayawanat 3ala kawkab al-ard.", ar: "التنوع البيولوجي: هو تنوع النباتات والحيوانات على كوكب الأرض." },
+          { en: "Ecological Balance: Living organisms interacting with their environment in a way that preserves its continuity and stability.", fr: "Al-Tawazon Al-Bee2y: Tafa3ol al-ka2enat ma3 al-bee2a le-7efz estemrarha wa esteqrarha.", ar: "التوازن البيئي: تفاعل الكائنات الحية مع البيئة المحيطة بطريقة تحافظ على استمرارها واستقرارها." }
+        ],
+        deepDiveEn: "Think of a farm vs. a desert: if a farmer plants wheat and waters it every day, that is NOT a natural plant. A wild cactus growing by itself from rain is a natural plant! Same for animals: a pet cat or farm cow depends on humans, while a desert fox hunts on its own (wild animal). Now compare the two big words using a fish tank: Biodiversity means having MANY DIFFERENT kinds of fish and plants in the tank. Ecological Balance means every creature does its job so the tank stays clean and healthy — for example, birds eat harmful insects so crops don’t get eaten. If one group disappears, nature goes out of balance.",
+        tipEn: "Parent Tip: Ask him to contrast Biodiversity (variety of living things) vs. Ecological Balance (keeping nature stable).",
+        tipFr: "Nasiha: Farraq bein Al-Tanawo3 (el-katra wel-tanawo3) wel-Tawazon (el-esteqrar).",
+        tipAr: "تلميح للمذاكرة: فرّق بين التنوع البيولوجي (تنوع الكائنات) والتوازن البيئي (استمرار البيئة واستقرارها)."
+      },
+      {
+        headEn: "Part 2 — Egypt’s 3 Natural Habitats (Where Does Each Live?)",
+        headFr: "Goz2 2 — Al-Bee2at Al-3 fe Masr",
+        headAr: "الجزء ٢ — البيئات الطبيعية الثلاث في مصر (أين يعيش كل كائن؟)",
+        points: [
+          { en: "1) Nile Valley & Delta: Fertile soil + fresh water → Papyrus (swamps & Nile banks, used for paper) & Reeds (canal banks, used for mats). Animals: Cattle egret (Abu Qerdan), rodents/mice, wolves & foxes.", fr: "1) Wady Al-Neel wal-Delta: Al-Bardy (waraq) wal-Boos (7aseer). 7ayawanat: Abo Qerdan, qawared/fe2ran, ze2ab wa tha3aleb.", ar: "١) وادي النيل والدلتا: البردي (المستنقعات وضفاف النيل — صناعة الورق) والبوص (جوانب الترع — صناعة الحصير). الحيوانات: أبو قردان، القوارض/الفئران، الذئاب والثعالب." },
+          { en: "2) Egyptian Deserts: High heat & scarce rain → Plants have LONG ROOTS to reach groundwater: Cactus, Prickly pear, Palms. Animals endure hunger, thirst & harsh climate: Camels, Reptiles, Gazelles.", fr: "2) Al-Sa7ary: Gozoor taweela lel-meyah al-gawfeya (Sabbar, Teen Shawky, Nakheel). 7ayawanat tata7ammal al-goo3 wal-3atash (Ebel, Zawa7ef, Ghezlan).", ar: "٢) الصحاري المصرية: حرارة مرتفعة وقلة أمطار ← نباتات لها جذور طويلة تصل للمياه الجوفية (الصبار، التين الشوكي، النخيل). حيوانات تتحمل الجوع والعطش (الإبل، الزواحف، الغزلان)." },
+          { en: "3) Coastal Areas: Plants tolerate high salinity & sandy soil → Figs, Olives, Grazing plants, and Mangrove trees. Animals: Foxes, Wild rabbits, Seagull (Al-Nawras).", fr: "3) Al-Manateq Al-Sa7eleya: Tata7ammal al-molo7a wal-torba al-ramleya (Teen, Zaytoon, Nabatat ra3aweya, Mangrove). 7ayawanat: Tha3aleb, Araneb barreeya, Ta2er Al-Nawras.", ar: "٣) المناطق الساحلية: تتحمل الملوحة والتربة الرملية ← التين والزيتون، نباتات رعوية (لرعي الحيوانات)، وأشجار المانجروف. الحيوانات: الثعالب، الأرانب البرية، طائر النورس." }
+        ],
+        deepDiveEn: "Picture walking across Egypt in 3 stops: Stop 1 (Nile Valley & Delta) has rich wet mud and fresh river water, so soft water plants thrive — Ancient Egyptians sliced Papyrus stems and pressed them into sheets of paper, and wove Reeds into floor mats. You can still spot white Abu Qerdan birds standing in fields eating pests! Stop 2 (Deserts) is blazing hot with almost no rain. How does a palm tree or cactus drink? Its long roots act like deep underground straws reaching hidden groundwater under the sand! Stop 3 (Coasts) has salty sea air and sandy soil that would kill normal farm crops — so only salt-tough plants grow there, especially Mangrove trees that can literally grow right in salty seawater along the Red Sea.",
+        tipEn: "Trap Alert: Mangrove is COASTAL (not Nile Valley!). Seagull is COASTAL (not Desert!).",
+        tipFr: "Khally balak: Al-Mangrove wel-Nawras SA7ELEYA (mesh wady wala sa7ra2).",
+        tipAr: "تنبيه امتحان: المانجروف والنورس في المناطق الساحلية (وليس الوادي ولا الصحراء)."
+      },
+      {
+        headEn: "Part 3 — Importance, 5 Threats & How the State Protects Them",
+        headFr: "Goz2 3 — Al-Ahammeya, Al-Akhtar, wa Gohood Al-Dawla",
+        headAr: "الجزء ٣ — الأهمية الاقتصادية، الأخطار الخمسة، وجهود الدولة للحماية",
+        points: [
+          { en: "Importance: Food for humans & animals, wildlife shelter, making medicines, perfumes & cosmetics, attracting tourists, and wild animals help soil fertility.", fr: "Al-Ahammeya: Gheza2, ma2wa, adweya wa 3otoor wa tagmeel, gazb al-seya7a, khosoobet al-torba.", ar: "الأهمية: غذاء للإنسان والحيوان، مأوى للحيوانات البرية، صناعة الأدوية والعطور ومستحضرات التجميل، جذب السياح، ومساعدة الحيوانات البرية في خصوبة التربة." },
+          { en: "5 Threats: Overgrazing, Overhunting (causes extinction!), Climate change, Urban expansion (causes deterioration of agricultural soil!), and Removing natural plants.", fr: "5 Akhtar: Al-ra3y al-ga2er, Al-sayd al-ga2er (enqerad), Al-taghayor al-monakhy, Al-tawasso3 al-3omrany (tadahwor al-torba), Ezalet al-nabatat.", ar: "الأخطار الخمسة: الرعي الجائر، الصيد الجائر (يؤدي للانقراض)، التغير المناخي، التوسع العمراني (يؤدي لتدهور التربة الزراعية)، إزالة النباتات الطبيعية." },
+          { en: "3 State Efforts: 1) Issuing laws criminalizing overhunting & overgrazing, 2) Spreading awareness of biodiversity, 3) Creating Natural Reserves (land/water areas protecting rare endangered species).", fr: "Gohood Al-Dawla: 1) Qawaneen togarrem al-sayd wal-ra3y al-ga2er, 2) Nashr al-wa3y, 3) Ensha2 al-ma7meyat al-tabee3eya.", ar: "جهود الدولة: ١) إصدار القوانين التي تجرم الرعي والصيد الجائر، ٢) نشر الوعي بأهمية التنوع البيولوجي، ٣) إنشاء المحميات الطبيعية (مساحة من الأرض أو المياه تحمي الكائنات النادرة المهددة بالانقراض)." }
+        ],
+        deepDiveEn: "Here is what the tricky threat words mean in real life: Overgrazing happens when sheep or goats eat all the grass in one spot before it has time to regrow, turning green ground into bare dirt. Overhunting means hunting rare animals so fast that zero are left — that is Extinction (gone forever, like dinosaurs). Urban Expansion means pouring concrete for apartment buildings and roads right on top of fertile farmland — once covered in concrete, that farm soil is ruined (soil deterioration). To stop all this, Egypt creates Natural Reserves — think of them as VIP safe zones protected by law (like Ras Mohammed or Wadi Degla) where hunting, cutting plants, and building are banned so rare species can live safely.",
+        tipEn: "Quick Check: Overhunting → Extinction · Urban expansion → Soil deterioration.",
+        tipFr: "Efteker: Sayd ga2er → Enqerad · Tawasso3 3omrany → Tadahwor al-torba.",
+        tipAr: "ربط سريع: الصيد الجائر ← انقراض الحيوانات · التوسع العمراني ← تدهور التربة الزراعية."
+      }
+    ]
+  },
+  L2: {
+    titleEn: "Lesson 2: Factors of Ancient Egyptian Civilization (pp. 40–45 · Assmt pp. 25–29)",
+    titleFr: "Al-Dars 2: 3awamel Qeyam Al-7adara Al-Masrya Al-Qadeema",
+    titleAr: "الدرس الثاني: عوامل قيام الحضارة المصرية القديمة (ص ٤٠–٤٥ · التقييمات ص ٢٥–٢٩)",
+    introEn: "Big Picture: Why did one of the greatest civilizations in human history rise specifically in Egypt? Because of TWO halves working together: 5 Natural Gifts from God (river, location, borders, climate, rocks/minerals) + 3 Human Strengths (creative people, strong army, central government).",
+    introFr: "El-Fekra El-3amma: Leh qamet a3zam 7adara fe Masr? Be-sabab no3ein men al-3awamel ma3 ba3d: 5 3awamel tabee3eya + 3 3awamel bashareya.",
+    introAr: "الفكرة العامة: قامت الحضارة المصرية القديمة بفضل تكامل نوعين من العوامل: ٥ عوامل طبيعية وهبها الله لمصر، و٣ عوامل بشرية صنعها المصري القديم.",
+    parts: [
+      {
+        headEn: "Part 1 — What Is Civilization & Dr. Gamal Hamdan’s Quote",
+        headFr: "Goz2 1 — Ma3na Al-7adara wa Qawl Gamal 7amdan",
+        headAr: "الجزء ١ — معنى الحضارة وقول د. جمال حمدان",
+        points: [
+          { en: "Civilization (الحضارة): Everything humans produced — BOTH material (buildings, pyramids) AND cultural (sciences, arts). Never say 'material only'!", fr: "Al-7adara: Kol ma antago al-ensan madeyan (mabany wa ahramat) AW thaqafeyan (3oloom wa fonoon).", ar: "الحضارة: كل ما أنتجه الإنسان سواء كان ماديًا كالمباني والعمران والأهرامات أو ثقافيًا كالعلوم والفنون." },
+          { en: "Two Factor Groups: Civilization rose through BOTH Natural Factors (5) AND Human Factors (3) — never natural factors alone!", fr: "Qamet 3ala 3awamel tabee3eya (5) wa bashareya (3) ma3an.", ar: "قامت الحضارة المصرية القديمة على العوامل الطبيعية (٥) والعوامل البشرية (٣) معًا." },
+          { en: "Dr. Gamal Hamdan (in 'Personality of Egypt'): Egypt is the cornerstone and a shared gateway to AFRICA and ASIA.", fr: "Dr. Gamal 7amdan: Masr 7agar al-zaweya wa bawaba moshtaraka le-Efriqya wa Asya.", ar: "د. جمال حمدان (كتاب شخصية مصر): مصر هي حجر الزاوية، فهي بوابة مشتركة لإفريقيا وآسيا." }
+        ],
+        deepDiveEn: "Think of Material vs. Cultural like building a school vs. what you learn inside it: Material things are physical objects you can touch and see (pyramids, temples, statues, bridges). Cultural things are ideas and knowledge created by people’s minds (science, medicine, writing, arts). Civilization is ALWAYS both! And why did famous geographer Dr. Gamal Hamdan call Egypt the 'cornerstone and shared gateway to Africa and Asia'? Look at a map: Egypt sits right where Africa meets Asia (via Sinai), like the main doorway connecting two giant rooms — travelers and traders had to pass through Egypt.",
+        tipEn: "Trap Alert: Exam questions love adding 'ONLY' (material only / natural factors only) — always FALSE!",
+        tipFr: "Khally balak men kelmet 'faqat' (madeyan faqat / tabee3eya faqat) → dayman KHATA2!",
+        tipAr: "تنبيه امتحان: كلمة «فقط» في تعريف الحضارة أو عوامل قيامها تجعل العبارة خطأ دائمًا."
+      },
+      {
+        headEn: "Part 2 — The 5 Natural Factors (What God Gave Egypt)",
+        headFr: "Goz2 2 — Al-5 3awamel Al-Tabee3eya",
+        headAr: "الجزء ٢ — العوامل الطبيعية الخمسة (التي وهبها الله لمصر)",
+        points: [
+          { en: "1) Nile River: Taught farming, settlement, UNITY & COOPERATION (building bridges/dams), and linked North & South Egypt.", fr: "1) Nahr Al-Neel: Al-zera3a wal-esteqrar wal-we7da wal-ta3awon wal-tawasol bein al-shamal wal-ganoob.", ar: "١) نهر النيل: ساعد على معرفة الزراعة والاستقرار والوحدة والتعاون، والتواصل بين شمال مصر وجنوبها." },
+          { en: "2) Geographic Location: Crossroads of the 3 Old World continents (Africa, Asia, Europe) → influencing and being influenced by ancient civilizations.", fr: "2) Al-Mawqe3 Al-Goghrafy: Moltaqa qarrat al-3alam al-qadeem al-thalath → al-ta2theer wal-ta2athor bil-7adarat.", ar: "٢) الموقع الجغرافي: ملتقى قارات العالم القديم الثلاث ← ساعد على التأثير والتأثر بالحضارات القديمة." },
+          { en: "3) Natural Borders: Mediterranean Sea, Red Sea, and vast deserts → protected Egypt from invaders and brought security & stability.", fr: "3) Al-7odood Al-Tabee3eya: Al-ba7ran wal-sa7ary → 7emayet Masr men al-ghozat wal-amn wal-esteqrar.", ar: "٣) الحدود الطبيعية الآمنة: البحران الأحمر والمتوسط والصحاري الشاسعة ← حمت مصر من الغزاة ووفرت الأمن والاستقرار." },
+          { en: "4) Moderate & Dry Climate: Moderate climate helped work & innovation; DRY climate preserved monuments until today!", fr: "4) Al-Monakh Al-Mo3tadel wal-Gaf: Mo3tadel lel-3amal wal-ebtekar · Gaf le-baqa2 al-athar khaleda 7atta el-an.", ar: "٤) المناخ المعتدل والجاف: المعتدل ساعد على الابتكار والعمل، والجاف ساعد على بقاء الآثار خالدة حتى الآن." },
+          { en: "5) Natural Resources (Minerals & Rocks): Used to build pyramids, carve statues, make ornaments & jewelry, and diversify economic activities.", fr: "5) Al-Tharawat Al-Tabee3eya (Ma3aden wa Sokhoor): Bena2 al-ahramat wa na7t al-tamatheel wal-7oly wa tanawo3 al-ansheta al-eqtesadeya.", ar: "٥) الثروات الطبيعية (المعادن والصخور): استُخدمت في بناء الأهرامات ونحت التماثيل وصناعة أدوات الزينة والحلي، وتنوّع الأنشطة الاقتصادية." }
+        ],
+        deepDiveEn: "Three 'Why?' questions kids often wonder about: (1) How did a river teach UNITY and COOPERATION? One family alone could never dig huge canals or build dams to stop the Nile flood. Neighbors had to team up, share water, and plan together — that teamwork united Egypt! (2) Why did a DRY climate save the monuments? Imagine leaving a paper notebook or a piece of iron outside in heavy rain all year — it would rot and rust! Because Egypt’s desert air is super dry with very little rain, stone temples, painted walls, and papyrus scrolls survived for over 4,500 years. (3) How did Natural Borders act as a shield? Long before airplanes, any enemy army trying to invade Egypt had to march across scorching deserts or cross the sea, making attacks very hard.",
+        tipEn: "Memory Trick: Nile = Unity · Dry climate = Monuments survived · Borders = Safety.",
+        tipFr: "Efteker: Neel = We7da · Monakh gaf = Baqa2 al-athar · 7odood = Amn.",
+        tipAr: "مفتاح الحفظ: النيل ← الوحدة · المناخ الجاف ← بقاء الآثار · الحدود ← الأمن والحماية."
+      },
+      {
+        headEn: "Part 3 — The 3 Human Factors & 5 Fields of Greatness",
+        headFr: "Goz2 3 — Al-3 3awamel Al-Bashareya wal-Magalat",
+        headAr: "الجزء ٣ — العوامل البشرية الثلاثة ومجالات الحضارة",
+        points: [
+          { en: "1) Egyptian Struggle & Creativity: The Ancient Egyptian is the 'cornerstone' who invested natural resources with mastery and love of knowledge.", fr: "1) Kefa7 wa Ebda3 Al-Masreyeen: Estathmaro al-mawared be-ebda3 wa etqan.", ar: "١) كفاح وإبداع المصريين القدماء: المصري القديم حجر الزاوية الذي استثمر الموارد الطبيعية بإبداع وإتقان." },
+          { en: "2) Strong Egyptian Army: One of the OLDEST armies in history (not modern!) — protected the country, ensured stability and unity.", fr: "2) Al-Gaysh Al-Masry Al-Qawy: Men aqdam al-goyoosh — 7emayet al-belad wa esteqrarha.", ar: "٢) الجيش المصري القوي: من أقدم الجيوش في التاريخ — ساعد على حماية البلاد واستقرارها ووحدة أراضيها." },
+          { en: "3) Central Government: Managed state affairs, cared for citizens’ interests, and followed up on projects.", fr: "3) Al-7okooma Al-Markazeya: Edaret she2oon al-belad wa re3ayet al-mowateneen wa motab3et al-mashroo3at.", ar: "٣) الحكومة المركزية: مهمتها إدارة شئون البلاد، ورعاية مصالح المواطنين، ومتابعة المشروعات." },
+          { en: "5 Fields & Inventions: Political (1st political unity), Social (family cohesion + stability), Religious (moral values & afterlife), Cultural (Hieroglyphic writing — letters taken from nature!), Economic (irrigation, Nilometer to measure water & predict floods, crafts & trade).", fr: "Al-Magalat: Seyasy (we7da), Egtema3y (tarabot osary), Deeny (akhlaq), Thaqafy (Al-Ketaba Al-Hieroglypheya men al-bee2a), Eqtesady (Meqyas Al-Neel lel-tanabo2 bil-fayadan).", ar: "المجالات: سياسيًا (أول وحدة سياسية)، اجتماعيًا (ترابط أسري واستقرار سياسي)، دينيًا (القيم والأخلاق والحياة بعد الموت)، ثقافيًا (الكتابة الهيروغليفية التي استمدت حروفها من البيئة)، اقتصاديًا (الري ومقياس النيل للتنبؤ بالفيضان والصناعات والتجارة)." }
+        ],
+        deepDiveEn: "Having rocks and a river does NOT magically build a pyramid — humans had to do the work! Think of Central Government like a school principal and staff who organize schedules, fix problems, and make sure big projects get finished. Two cool inventions to picture: (1) The Nilometer was a giant stone ruler built down into the Nile with marks on the wall — checking how high the water rose let Egyptians predict whether the year would bring a flood or a drought, so they could store grain in time. (2) Hieroglyphic writing did not use A-B-C letters; instead, Egyptians drew pictures from nature around them (a bird, an eye, water waves, a reed) to stand for sounds and words.",
+        tipEn: "Parent Tip: Ask 'Why was Egypt safe & stable?' Answer = Army + Natural Borders!",
+        tipFr: "So2al mohem: Leh Masr kanet amena? → Al-Gaysh + Al-7odood Al-Tabee3eya.",
+        tipAr: "سؤال متكرر: بم تفسر حماية مصر واستقرارها؟ ← لوجود الجيش والحدود الطبيعية."
+      }
+    ]
+  },
+  L3: {
+    titleEn: "Lesson 3: Life of the Ancient Egyptian — Prehistoric Ages (pp. 46–51 · Assmt pp. 30–33)",
+    titleFr: "Al-Dars 3: 7ayat Al-Masry Al-Qadeem (3osoor Ma Qabl Al-Tareekh)",
+    titleAr: "الدرس الثالث: حياة المصري القديم «عصور ما قبل التاريخ» (ص ٤٦–٥١ · التقييمات ص ٣٠–٣٣)",
+    introEn: "Big Picture: Follow the journey of the Ancient Egyptian BEFORE writing was invented — from a cave-dwelling hunter chasing food on dry plateaus, down to a Nile Valley farmer building villages, cities, two kingdoms, and finally uniting Egypt into one country.",
+    introFr: "El-Fekra El-3amma: Re7let Al-Masry Al-Qadeem qabl al-ketaba — men al-kehoof wel-sayd 3al-hedab, lel-zera3a 3ala Wady Al-Neel, le-qora wa modon wa mamlakatein, 7atta ta7qeeq al-we7da.",
+    introAr: "الفكرة العامة: رحلة المصري القديم قبل معرفة الكتابة — من التنقل وسكن الكهوف فوق الهضاب، إلى النزول لوادي النيل ومعرفة الزراعة وبناء القرى والمدن والمملكتين حتى توحيد مصر.",
+    parts: [
+      {
+        headEn: "Part 1 — Key Terms & The 3 Early Ages in Order",
+        headFr: "Goz2 1 — Al-Ta3reefat wa Awwal 3 3osoor bel-Tarteeb",
+        headAr: "الجزء ١ — التعريفات وأول ٣ عصور بالترتيب",
+        points: [
+          { en: "Prehistoric Ages (عصور ما قبل التاريخ): Ages BEFORE humans learned writing (4 ages). BC (قبل الميلاد): Time period BEFORE the birth of Prophet Isa.", fr: "3osoor Ma Qabl Al-Tareekh: Qabl ma3refet al-ketaba (4 3osoor). Qabl Al-Meelad: Qabl meelad Sayedna 3eesa.", ar: "عصور ما قبل التاريخ: عصور قبل معرفة الإنسان للكتابة (٤ عصور). قبل الميلاد (ق.م): الفترة الزمنية التي سبقت ميلاد سيدنا عيسى." },
+          { en: "1) Old Stone Age: Lived on plateaus & in CAVES · Roamed for hunting animals & gathering fruits · Made stone tools · Discovered FIRE.", fr: "1) Al-7agary Al-Qadeem: 3ash fawq al-hedab wa sakan al-kehoof · Tanaqqol lel-sayd wa gam3 al-themar · Ektashaf AL-NAR.", ar: "١) العصر الحجري القديم: عاش فوق الهضاب وسكن الكهوف · حياة التنقل والترحال لصيد الحيوانات وجمع الثمار · أدوات من الحجارة · اكتشف النار." },
+          { en: "2) New Stone Age (Turning Point!): Drought hit the plateaus → descended to the Nile Valley · Learned FARMING & animal raising · Built MUDBRICK houses · Made pottery & stone tools.", fr: "2) Al-7agary Al-7adeeth: Gafaf al-hedab → nazal Wady Al-Neel · 3eref al-zera3a wa tarbeyat al-7ayawan · Bana manazel men al-toob al-laben wa adawat fokhar.", ar: "٢) العصر الحجري الحديث (نقطة تحوّل): بسبب الجفاف فوق الهضاب نزل لوادي النيل · عرف الزراعة وتربية الحيوان · بنى منازل من الطوب اللبن · صنع أدوات من الفخار والحجارة." },
+          { en: "3) Metals Age: Life became MORE STABLE · Discovered IRON & COPPER for tools · Drew the TURIN PAPYRUS — world’s oldest map of gold mines in Wadi Hammamat!", fr: "3) 3asr Al-Ma3aden: Akthar esteqraran · Ektashaf al-7adeed wal-na7as · Bardeyat Turin = aqdam khareeta le-managem al-zahab fe Wady Al-7ammamat.", ar: "٣) عصر المعادن: أصبحت حياته أكثر استقرارًا · اكتشف الحديد والنحاس لصناعة أدواته · قدّم المصريون أقدم خريطة في العالم (بردية تورين) لمناجم الذهب بوادي الحمامات." }
+        ],
+        deepDiveEn: "First, crack the BC number trick: BC counts BACKWARDS toward year 0 — just like a countdown (10, 9, 8...). That’s why 4242 BC happened BEFORE 3200 BC! Next, picture the giant life change between Old Stone and New Stone: In the Old Stone Age, humans were like campers moving every few days to follow animals and pick wild fruit, sleeping in caves, and using fire for cooking, warmth, and scaring wild beasts. Then DROUGHT hit — the rain stopped, the plateaus dried out, and food vanished! So they walked down to the green Nile River. Once they learned to plant seeds (farming), they couldn’t walk away from their crops — so they stayed in one spot, built mudbrick houses from Nile mud, and made pottery pots to store water and grain. Later, in the Metals Age, copper and iron replaced breakable stone tools, and Egyptians even drew the Turin Papyrus — like an ancient treasure map showing gold mines in Wadi Hammamat!",
+        tipEn: "Cause → Effect: Why did he leave the plateaus? Drought! Where did his house change? Caves (Old Stone) → Mudbrick by the Nile (New Stone).",
+        tipFr: "Sabab wa Nateega: Leh nazal men al-hedab? → Al-Gafaf! Sakan: Kehoof (Qadeem) → Toob laben (7adeeth).",
+        tipAr: "سبب ونتيجة: نزل من الهضاب بسبب الجفاف · تغيّر السكن من الكهوف (الحجري القديم) إلى الطوب اللبن على ضفاف النيل (الحديث)."
+      },
+      {
+        headEn: "Part 2 — Pre-dynastic Age, Two Kingdoms & Two Unities",
+        headFr: "Goz2 2 — 3asr Ma Qabl Al-Osrat, Al-Mamlakatan, wal-We7datan",
+        headAr: "الجزء ٢ — عصر ما قبل الأسرات، المملكتان، والوحدتان",
+        points: [
+          { en: "Steps to Unity: Village (houses around Nile) → City (gathering of villages + ruler, wall, army) → Nome/Region (villages & cities + deity, emblem, capital, ruler, army) → Two Kingdoms.", fr: "Al-Qarya (manazel 7awl Al-Neel) → Al-Madeena (tagammo3 qora) → Al-Eqleem (qora wa modon) → Mamlakatan.", ar: "تدرّج الوحدة: القرية (تجمّع المنازل حول نهر النيل) ← المدينة (تجمّع القرى، لها حاكم وسور وجيش) ← الإقليم (تجمّع القرى والمدن) ← مملكتان." },
+          { en: "Kingdom of the North (Lower Egypt): Capital = Buto · Crown = RED · Emblem = Papyrus · Deity = Cobra.", fr: "Mamlaket Al-Shamal: 3asema Buto · Tag A7mar · She3ar Al-Bardy · Ma3bood Tho3ban Al-Cobra.", ar: "مملكة الشمال (الوجه البحري): العاصمة بوتو · التاج أحمر · الشعار نبات البردي · المعبود ثعبان الكوبرا." },
+          { en: "Kingdom of the South (Upper Egypt): Capital = Nekheb · Crown = WHITE · Emblem = Lotus · Deity = Vulture.", fr: "Mamlaket Al-Ganoob: 3asema Nekheb · Tag Abyad · She3ar Zahret Al-Lotus · Ma3bood Ontha Al-Nesr.", ar: "مملكة الجنوب (الوجه القبلي): العاصمة نخب · التاج أبيض · الشعار زهرة اللوتس · المعبود أنثى النسر." },
+          { en: "First Unity (4242 BC): North unified Egypt, capital ON (Heliopolis / Ain Shams) → failed quickly! Second Unity (3200 BC): Because the 1st failed, King NARMER (MENA), ruler of Thebes, unified Egypt and built capital MEN-NEFER!", fr: "Al-We7da Al-Oola (4242 Q.M): Al-Shamal, 3asema On Heliopolis → fashalet! Al-Thaneya (3200 Q.M): Al-Malek Narmer (Mena) 7akem Teba wa77ad Masr wa bana 3asema Men-Nefer!", ar: "الوحدة الأولى (٤٢٤٢ ق.م): نجحت مملكة الشمال وعاصمتها أون هليوبوليس (عين شمس) لكنها فشلت سريعًا. الوحدة الثانية (٣٢٠٠ ق.م): بسبب فشل الأولى، وحّد الملك نعرمر (مينا) حاكم طيبة مصر وبنى مدينة «من – نفر» عاصمة للبلاد." }
+        ],
+        deepDiveEn: "Imagine zooming out on Google Maps to see how Egypt grew step by step: a cluster of mudbrick houses by the Nile = a Village → several villages joining together with a protective wall and a leader = a City → cities & villages in one area sharing a flag (emblem), capital, god, and army = a Nome (Region) → all northern nomes joined into the North Kingdom (Delta), and all southern nomes joined into the South Kingdom (Nile Valley). Why were there TWO unities? Think of gluing two pieces together: in 4242 BC the North glued Egypt together first (capital On / Heliopolis, near today’s Ain Shams in Cairo), but it didn’t stick and Egypt split back into two kingdoms. Over 1,000 years later, in 3200 BC, King Narmer (Mena) from Thebes (Luxor) united North and South for good — and built Men-Nefer right in the middle between North and South so he could rule both halves easily!",
+        tipEn: "Biggest Exam Trap: Did King Mena unify Egypt for the FIRST time? NO! Second time (3200 BC)! First time was 4242 BC.",
+        tipFr: "Akbar fakh fel-emte7an: Mena wa77ad Masr le-awwal marra? LA2! Al-marra al-thaneya (3200 Q.M)!",
+        tipAr: "أشهر فخ في الامتحان: الملك مينا حقق الوحدة الثانية (٣٢٠٠ ق.م) وليست الأولى (٤٢٤٢ ق.م)."
+      }
+    ]
+  },
+  L4: {
+    titleEn: "Lesson 4: Life of the Ancient Egyptian — Historic Ages (pp. 52–57 · Assmt pp. 33–37)",
+    titleFr: "Al-Dars 4: 7ayat Al-Masry Al-Qadeem (Al-3osoor Al-Tareekheya)",
+    titleAr: "الدرس الرابع: حياة المصري القديم «العصور التاريخية» (ص ٥٢–٥٧ · التقييمات ص ٣٣–٣٧)",
+    introEn: "Big Picture: Once Egyptians invented writing, the Historic Ages began — 30 ruling dynasties grouped into 4 famous eras: Archaic (uniting Egypt), Old Kingdom (building pyramids), Middle Kingdom (canals, dams & fighting the Hyksos), and New Kingdom (great battles & the world’s first peace treaty).",
+    introFr: "El-Fekra El-3amma: Ba3d ma3refet al-ketaba bada2et Al-3osoor Al-Tareekheya (30 osra fe 4 mar7alat: Al-3ateeq, Al-Dawla Al-Qadeema, Al-Wosta, wal-7adeetha).",
+    introAr: "الفكرة العامة: بعد معرفة الكتابة بدأت العصور التاريخية (٣٠ أسرة حاكمة) وتنقسم إلى ٤ فترات رئيسية: العصر العتيق، والدولة القديمة، والوسطى، والحديثة.",
+    parts: [
+      {
+        headEn: "Part 1 — Historic Ages, Manetho & Archaic Period (Dynasties 1–2)",
+        headFr: "Goz2 1 — Al-3osoor Al-Tareekheya, Manethon, wal-3asr Al-3ateeq",
+        headAr: "الجزء ١ — العصور التاريخية، مانيتون، والعصر العتيق (الأسرتان ١–٢)",
+        points: [
+          { en: "Historic Ages: Ages AFTER humans learned writing. Historian MANETHO divided Ancient Egyptian history into 30 ruling dynasties.", fr: "Al-3osoor Al-Tareekheya: 3osoor ba3d ma3refet al-ketaba. Al-mo2arrekh Manethon qassamha ela 30 osra.", ar: "العصور التاريخية: عصور بعد معرفة الإنسان للكتابة. قسّم المؤرخ مانيتون التاريخ المصري القديم إلى ٣٠ أسرة حاكمة." },
+          { en: "Archaic Period (Dynasties 1–2): King Narmer (Mena) founded Dynasty 1, unified the Two Lands, recorded his victory on the Narmer Palette, built Men-Nefer, and established the oldest central government & strong army.", fr: "Al-3asr Al-3ateeq: Narmer (Mena) assas al-osra al-oola, saggel entesarato 3ala Law7et Narmer, bana Men-Nefer, aqdam 7okooma markazeya wa gaysh qawy.", ar: "العصر العتيق (الأسرتان ١–٢): الملك نعرمر (مينا) مؤسس الأسرة الأولى وموحّد القطرين، سجّل انتصاراته على لوحة نعرمر، بنى «من – نفر»، وأسّس أقدم حكومة مركزية وجيش قوي." }
+        ],
+        deepDiveEn: "What is a 'Dynasty'? Think of it as one royal family ruling in a row (grandfather → father → son). When a new family takes the throne, a new dynasty starts. Because Ancient Egypt lasted 3,000 years, the Egyptian historian Manetho organized all those kings into 30 dynasties — like 30 chapters in a history book. And since there were no newspapers or cameras back then, King Narmer (Mena) carved his big victory onto a stone tablet called the Narmer Palette so everyone could see he united North and South!",
+        tipEn: "Order of Kings (Assmt p. 33): 1) Mena (Archaic) → 2) Khufu (Old) → 3) Senusret III (Middle).",
+        tipFr: "Tarteeb al-molook: 1) Mena (3ateeq) → 2) Khofo (Qadeema) → 3) Senusert III (Wosta).",
+        tipAr: "ترتيب الملوك من القديم للحديث: ١) مينا (العتيق) ← ٢) خوفو (القديمة) ← ٣) سنوسرت الثالث (الوسطى)."
+      },
+      {
+        headEn: "Part 2 — Old Kingdom (Dynasties 3–6: Age of Pyramid Builders)",
+        headFr: "Goz2 2 — 3asr Al-Dawla Al-Qadeema (Bonat Al-Ahramat)",
+        headAr: "الجزء ٢ — عصر الدولة القديمة (الأسرات ٣–٦: عصر بناة الأهرامات)",
+        points: [
+          { en: "King Djoser: Built the FIRST pyramid in history — the Step Pyramid of Djoser.", fr: "Al-Malek Zoser: Awwal haram fel-tareekh (Haram Zoser Al-Modarag).", ar: "الملك زوسر: صاحب أول هرم في التاريخ (هرم زوسر المدرج)." },
+          { en: "King Khufu: Built the Great Pyramid (one of the Seven Wonders of the Ancient World).", fr: "Al-Malek Khofo: Sa7eb Al-Haram Al-Akbar (men 3aga2eb al-donya al-sab3).", ar: "الملك خوفو: صاحب الهرم الأكبر (من عجائب الدنيا السبع القديمة)." },
+          { en: "King Khafre: Built the Middle Pyramid and the Great Sphinx (which stands in front of his pyramid).", fr: "Al-Malek Khafra3: Sa7eb Al-Haram Al-Awsat wa Temthal Abo El-Hol.", ar: "الملك خفرع: صاحب الهرم الأوسط وتمثال أبو الهول (يقع أمام هرمه)." },
+          { en: "Why it ended: Weak central government, spread of chaos, and attacks from outside.", fr: "Nehayet al-3asr: Da3f al-7okooma al-markazeya, fawda, wa hagemat kharegeya.", ar: "نهاية العصر: ضعف الحكومة المركزية وانتشار الفوضى والهجمات الخارجية." }
+        ],
+        deepDiveEn: "Picture how pyramids upgraded over time: First came King Djoser, who built the very first stone pyramid in the world — it looked like giant stacked steps (the Step Pyramid at Saqqara). Later, King Khufu built the tallest smooth-sided Great Pyramid at Giza, and his son King Khafre built the Middle Pyramid right next to it plus the Great Sphinx (a lion’s body for strength + a pharaoh’s head for wisdom) guarding the entrance. Also notice a repeating rule for ALL three kingdoms: Strong government + unity = Golden Age; Weak kings + chaos = the era collapses!",
+        tipEn: "Trap Alert: Step Pyramid = DJOSER (not Khufu!). Great Sphinx = KHAFRE!",
+        tipFr: "Khally balak: Al-Modarag = ZOSER (mesh Khofo!) · Abo El-Hol = KHAFRA3!",
+        tipAr: "تنبيه امتحان: الهرم المدرج ← زوسر (وليس خوفو!) · أبو الهول ← خفرع."
+      },
+      {
+        headEn: "Part 3 — Middle Kingdom (Dynasties 11–12: Economic Prosperity) & Hyksos",
+        headFr: "Goz2 3 — 3asr Al-Dawla Al-Wosta (Al-Rakha2 Al-Eqtesady) wal-Heksos",
+        headAr: "الجزء ٣ — عصر الدولة الوسطى (الأسرات ١١–١٢: الرخاء الاقتصادي) والهكسوس",
+        points: [
+          { en: "King Senusret III: Dug the SESOSTRIS CANAL linking the Red Sea and Nile River to facilitate trade between the Red Sea and Mediterranean.", fr: "Senusert III: 7afar Qanat Sesostris bein Al-Ba7r Al-A7mar wal-Neel le-tas-heel al-tegara.", ar: "الملك سنوسرت الثالث: حفر قناة سيزوستريس لتربط بين البحر الأحمر ونهر النيل لتسهيل التجارة بين البحرين الأحمر والمتوسط." },
+          { en: "King Amenemhat III: Built EL-LAHUN DAM at Lake Moeris (Qarun) in Fayoum to protect farmlands from floods and store water.", fr: "Amenem7at III: Bana Sad Al-Lahoon 3and Bo7ayret Moeris (Qarun) bel-Fayoom le-7emayet al-arady wa takhzeen al-meyah.", ar: "الملك أمنمحات الثالث: شيّد سد اللاهون عند مدخل بحيرة موريس (قارون) بالفيوم لحماية الأراضي الزراعية من الفيضان وتخزين المياه." },
+          { en: "Hyksos Invasion & Liberation: Conflicts among nome rulers & weak central government at the end of the Middle Kingdom led to the HYKSOS invading (capital: AVARIS). Queen AHHOTEP encouraged her son AHMOSE after Seqenenre & Kamose died → Ahmose expelled the Hyksos!", fr: "Al-Heksos: Sera3at 7okkam al-aqaleem wal-fawda → ghazw Al-Heksos (3asema Awaris). Al-Maleka Eya7 7otep shagga3et A7mos fa-tarad Al-Heksos!", ar: "الهكسوس والتحرير: بسبب صراعات حكام الأقاليم وضعف الحكومة المركزية في نهاية الدولة الوسطى غزا الهكسوس مصر (عاصمتهم أواريس). شجّعت الملكة إياح حتب ابنها أحمس بعد وفاة سقنن رع وكامس فطرد أحمس الهكسوس." }
+        ],
+        deepDiveEn: "Why is this era called 'Economic Prosperity'? Because instead of spending everything on giant tombs, kings built smart engineering projects that made Egypt rich! Picture the Sesostris Canal (Senusret III) as an ancient Suez Canal: trade ships sailed from the Red Sea → through the canal → into the Nile → up to the Mediterranean Sea! And picture El-Lahun Dam (Amenemhat III) like a giant water gate at Lake Moeris (Qarun) in Fayoum: when the Nile flooded too high, the dam caught the extra water so farms wouldn’t drown, and saved it for dry months. Later, when local rulers fought each other and Egypt grew weak, invaders called the Hyksos seized the north (capital Avaris). After King Seqenenre and his older son Kamose both died fighting them, brave Queen Ahhotep encouraged her younger son Ahmose to keep fighting — and Ahmose finally drove the Hyksos out!",
+        tipEn: "Memory Trick: Senusret = Sesostris (both start with S!) · Amenemhat = El-Lahun Dam.",
+        tipFr: "Efteker: Senusert = Sesostris (S ma3 S!) · Amenem7at = Sad Al-Lahoon.",
+        tipAr: "ربط سريع: سنوسرت ← سيزوستريس (س مع س) · أمنمحات الثالث ← سد اللاهون."
+      },
+      {
+        headEn: "Part 4 — New Kingdom (Dynasties 18–20: Age of Military Glory)",
+        headFr: "Goz2 4 — 3asr Al-Dawla Al-7adeetha (Al-Magd Al-7arby)",
+        headAr: "الجزء ٤ — عصر الدولة الحديثة (الأسرات ١٨–٢٠: عصر المجد الحربي)",
+        points: [
+          { en: "King Thutmose III: Led the BATTLE OF MEGIDDO in Palestine against rebel Asian princes (cause: rebellion of Asian princes against Egyptian rule) and won!", fr: "To7otmos III: Qad Ma3raket Magedo fe Falasteen ded omara2 Asya al-motamarredeen wantasar.", ar: "الملك تحتمس الثالث: قاد معركة مجدو في فلسطين ضد أمراء آسيا (السبب: تمرد أمراء آسيا على الحكم المصري) وانتصر عليهم." },
+          { en: "King Ramesses II ('Hero of War and Peace'): Led the BATTLE OF KADESH in Syria against the Hittites (cause: Hittites seizing areas under Egyptian rule) and signed the FIRST documented peace treaty in history!", fr: "Ramses II (Batal Al-7arb wal-Salam): Qad Ma3raket Qadesh fe Sorya ded Al-7eytheyeen (esteela2hom 3ala manateq khade3a le-Masr) wa 3aqad awwal mo3ahadet salam fel-tareekh.", ar: "الملك رمسيس الثاني (بطل الحرب والسلام): قاد معركة قادش في سوريا ضد الحيثيين (السبب: استيلاء الحيثيين على مناطق كانت خاضعة لمصر)، وعقد معهم أول معاهدة سلام موثقة في التاريخ." },
+          { en: "Why it ended: Weak rulers, decline of state power, foreign interference, economic decline & internal conflicts → Egypt fell under PERSIAN control.", fr: "Nehayet al-3asr: Da3f al-7okkam wa tadakholat kharegeya wa tadahwor eqtesady → saytaret Al-Fors.", ar: "نهاية العصر: ضعف الحكام وتراجع قوة الدولة وزيادة التدخلات الخارجية وتدهور الأحوال الاقتصادية ← وقوع مصر تحت سيطرة الفرس." }
+        ],
+        deepDiveEn: "After kicking out the Hyksos, Egypt learned a big lesson: build a super strong army so no invader can ever take over again! That is why this era is called the Age of Military Glory. Remember the two famous warrior kings as a pair: (1) Thutmose III marched to Megiddo (in Palestine) when Asian princes rebelled against Egyptian rule, and won a decisive victory. (2) Ramesses II fought the powerful Hittites at Kadesh (in Syria) after they seized Egyptian-ruled lands — and then showed smart leadership by signing the world’s VERY FIRST written peace treaty, earning the title 'Hero of War and Peace'. Just like before, centuries later weak rulers and internal fighting let foreign powers take over, ending with Persian control.",
+        tipEn: "Battle Pair: Thutmose III → Megiddo (Palestine / Asian princes) · Ramesses II → Kadesh (Syria / Hittites + Peace Treaty).",
+        tipFr: "Ma3rakatan: To7otmos → Magedo (Falasteen) · Ramses II → Qadesh (Sorya + Salam).",
+        tipAr: "مقارنة سريعة: تحتمس الثالث ← مجدو (أمراء آسيا) · رمسيس الثاني ← قادش (الحيثيون + معاهدة السلام)."
+      }
+    ]
+  }
+};
+let curExplain = "L1";
+
+function renderExplain(){
+  const d = EXPLAIN_DATA[curExplain];
+  $("#explainStage").innerHTML = `
+    <div style="display:grid;gap:3px">
+      <strong class="en-txt" style="font-size:1.08rem">${esc(d.titleEn)}</strong>
+      <span class="fr-txt">${esc(d.titleFr)}</span>
+      <span class="ar" style="color:var(--sea);font-size:1.08rem">${esc(d.titleAr)}</span>
+    </div>
+    <div class="teach-intro">
+      <span class="en-txt">${esc(d.introEn)}</span>
+      <span class="fr-txt">${esc(d.introFr)}</span>
+      <span class="ar">${esc(d.introAr)}</span>
+    </div>
+    ${d.parts.map(p => `
+      <div class="teach-part">
+        <div class="card-head">
+          <h3>
+            <span class="en-txt">${esc(p.headEn)}</span>
+            <span class="fr-txt">${esc(p.headFr)}</span>
+            <span class="ar">${esc(p.headAr)}</span>
+          </h3>
+          <div class="ra-bar" data-ra-scope="part">
+            <button class="ra-btn" type="button" data-ra="en">🔊 EN</button>
+            <button class="ra-btn" type="button" data-ra="ar">🔊 عربي</button>
+            <button class="ra-btn" type="button" data-ra="both">🔊 EN+AR</button>
+          </div>
+        </div>
+        <ul class="teach-list">
+          ${p.points.map(pt => `
+            <li>
+              <span class="en-txt">${esc(pt.en)}</span>
+              <span class="fr-txt">${esc(pt.fr)}</span>
+              <span class="ar">${esc(pt.ar)}</span>
+            </li>
+          `).join("")}
+        </ul>
+        ${p.deepDiveEn ? `
+        <div class="teach-deep">
+          <div class="teach-deep-head">🧭 Plain-English Deep Dive · How to Picture It</div>
+          <p class="en-txt">${esc(p.deepDiveEn)}</p>
+        </div>` : ""}
+        <div class="teach-tip">
+          <span class="en-txt">💡 ${esc(p.tipEn)}</span>
+          <span class="fr-txt">💡 ${esc(p.tipFr)}</span>
+          <span class="ar">💡 ${esc(p.tipAr)}</span>
+        </div>
+      </div>
+    `).join("")}
+  `;
+}
+$$("#explainLessonBtns .seg-btn").forEach(b => b.addEventListener("click", () => {
+  $$("#explainLessonBtns .seg-btn").forEach(x => x.classList.toggle("active", x === b));
+  curExplain = b.dataset.el;
+  renderExplain();
+}));
+renderExplain();
 
 /* ===== TAB 1: WARM-UP FLIP CARDS ===== */
 const WARMUPS = [
@@ -1542,8 +1898,8 @@ function makeQuestionCard(q, idx, total, stateMap, onPick, showHintBtn, lockOnAn
   card.className = "q-card";
   card.innerHTML = `
     <div class="q-head">
-      <span class="mono">Q${idx+1}/${total} · ${esc(q.lesson)} · ${esc(q.type)}</span>
-      <span class="cite">Textbook ${esc(q.cite)}</span>
+      <span class="mono">Q${idx+1}/${total} · ${esc(q.lesson)} · ${esc(q.type)} · <span class="cite">${esc(q.cite)}</span></span>
+      <div class="ra-bar" data-ra-scope="qcard"><button class="ra-btn" type="button" data-ra="en">🔊 EN</button><button class="ra-btn" type="button" data-ra="ar">🔊 عربي</button><button class="ra-btn" type="button" data-ra="both">🔊 EN+AR</button></div>
     </div>
     <div class="q-stem">
       <span class="en-txt">${esc(q.en)}</span>
