@@ -30,6 +30,7 @@ jobs:
           node-version: '22'
 
       - name: Pull Toddle updates and archive new PDFs
+        shell: bash
         env:
           TODDLE_JWT: ${{ secrets.TODDLE_JWT }}
         run: |
