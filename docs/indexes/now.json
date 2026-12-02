@@ -1,10 +1,10 @@
 {
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "weekStart": "2026-11-29",
   "grades": {
     "grade-5": {
       "lastFeedChange": "2026-11-29T16:49:43Z",
-      "staleWarning": false,
+      "staleWarning": true,
       "newestNote": {
         "title": "ICT November prim 5",
         "date": "2026-11-26T10:51:04.372Z",
@@ -36,69 +36,6 @@
       "pendingAssessmentNotices": [],
       "datingLimitation": "Legacy course items lack publication times. Digest order does not establish publication order.",
       "upcomingAssessments": [
-        {
-          "date": "2026-12-01",
-          "subject": "english",
-          "scheduleRef": "grade-5/updates.json",
-          "noticeRef": "grade-5/updates.json",
-          "noticeLineRange": [
-            38,
-            39
-          ],
-          "scopeSummary": "English Unit 3 Lessons 4 and 5 + Units 4 and 5 O.L. Main book + Assessment Book",
-          "needsVerification": true,
-          "scheduleNoticeId": "452326758201459527",
-          "noticeId": "451609800610984712",
-          "assessmentId": "2026-12-01-english",
-          "relatedPageCount": 6,
-          "relatedPages": [
-            "grade-5/english/assessments/2026-11-26-al-monthly-test/paper-2-exam.html",
-            "grade-5/english/assessments/2026-11-26-al-monthly-test/paper-2-study-mock.html",
-            "grade-5/english/assessments/2026-11-26-al-monthly-test/paper-2-study.html",
-            "grade-5/english/assessments/2026-12-01-english-ol-revision.html",
-            "grade-5/english/packs/class/october-arabic-help.html",
-            "grade-5/english/packs/october-revision.html"
-          ],
-          "sourceCatalog": "docs/indexes/sources.json",
-          "existingAssessmentPages": [
-            "grade-5/english/assessments/2026-12-01-english-ol-revision.html"
-          ],
-          "missingDeliverables": [
-            "Partial coverage exists (grade-5/english/assessments/2026-12-01-english-ol-revision.html); complete scope revision still missing after original notice verification"
-          ],
-          "recommendedRecipe": "docs/authoring/pipeline.md",
-          "recommendedInitCmd": "node tools/build/study-pack.mjs --init grade-5 english 2026-12-01 monthly-review",
-          "recommendedBuilderCmd": "node tools/build/study-pack.mjs tools/source/revision/grade-5-english-2026-12-01-monthly-review.json",
-          "recommendedCheckCmd": "node tools/check/pack.mjs grade-5/english/assessments/2026-12-01-monthly-review.html",
-          "recommendedTemplate": "scope-revision"
-        },
-        {
-          "date": "2026-12-01",
-          "subject": "second-language",
-          "scheduleRef": "grade-5/updates.json",
-          "noticeRef": "grade-5/updates.json",
-          "noticeLineRange": [
-            29,
-            37
-          ],
-          "scopeSummary": "French -Le livre : Unité 0 “ Vive la rentrée” p.4, 5, 6 ,7 Unité 1 : Bienvenue p.8-9 Cahier d’activités p. 2,3,4,5,6 Grammaire : Les verbes (déjà pris) - Les adjectifs possessifs / -Les prépositions - La négation simple (c’est--→ ce n’est pas…) - Le féminin et le pluriel. - La fiche : p.4,5,7,8,9,10,11,12,13,14,15,16 et 17 German Booklet from 1 to 38 & From 46 to 54",
-          "needsVerification": true,
-          "scheduleNoticeId": "452326758201459527",
-          "noticeId": "451609800610984712",
-          "assessmentId": "2026-12-01-second-language",
-          "relatedPageCount": 0,
-          "relatedPages": [],
-          "sourceCatalog": "docs/indexes/sources.json",
-          "existingAssessmentPages": [],
-          "missingDeliverables": [
-            "Complete scope revision after original notice verification"
-          ],
-          "recommendedRecipe": "docs/authoring/pipeline.md",
-          "recommendedInitCmd": "node tools/build/study-pack.mjs --init grade-5 second-language 2026-12-01 monthly-review",
-          "recommendedBuilderCmd": "node tools/build/study-pack.mjs tools/source/revision/grade-5-second-language-2026-12-01-monthly-review.json",
-          "recommendedCheckCmd": "node tools/check/pack.mjs grade-5/second-language/assessments/2026-12-01-monthly-review.html",
-          "recommendedTemplate": "scope-revision"
-        },
         {
           "date": "2026-12-02",
           "subject": "science",
@@ -231,7 +168,7 @@
     },
     "grade-6": {
       "lastFeedChange": "2026-11-29T16:49:43Z",
-      "staleWarning": false,
+      "staleWarning": true,
       "newestNote": {
         "title": "Important Announcement",
         "date": "2026-11-25T13:57:10.309Z",
@@ -263,65 +200,6 @@
       "pendingAssessmentNotices": [],
       "datingLimitation": "Legacy course items lack publication times. Digest order does not establish publication order.",
       "upcomingAssessments": [
-        {
-          "date": "2026-12-01",
-          "subject": "english",
-          "scheduleRef": "grade-6/schedules/sources/toddle/Primary 6 Monthly Tests November 2026_050843.pdf",
-          "noticeRef": "grade-6/schedules/sources/toddle/Items to be revised for November 2026 Primary 6_484554.pdf",
-          "noticeLineRange": [
-            35,
-            36
-          ],
-          "scopeSummary": "English Unit 3 Lessons 4 and 5 + Units 4 and 5 O.L. Main book + Assessment Book",
-          "needsVerification": true,
-          "assessmentId": "2026-12-01-english",
-          "relatedPageCount": 6,
-          "relatedPages": [
-            "grade-6/english/assessments/2026-11-17-vocabulary-quiz/summit-words.html",
-            "grade-6/english/assessments/2026-11-26-al-monthly-test/paper-1-study-mock.html",
-            "grade-6/english/assessments/2026-11-26-grammar-test/grammar-blocks.html",
-            "grade-6/english/assessments/2026-12-01-english-ol-revision.html",
-            "grade-6/english/packs/class/october-arabic-help.html",
-            "grade-6/english/packs/october-revision.html"
-          ],
-          "sourceCatalog": "docs/indexes/sources.json",
-          "existingAssessmentPages": [
-            "grade-6/english/assessments/2026-12-01-english-ol-revision.html"
-          ],
-          "missingDeliverables": [
-            "Partial coverage exists (grade-6/english/assessments/2026-12-01-english-ol-revision.html); complete scope revision still missing after original notice verification"
-          ],
-          "recommendedRecipe": "docs/authoring/pipeline.md",
-          "recommendedInitCmd": "node tools/build/study-pack.mjs --init grade-6 english 2026-12-01 monthly-review",
-          "recommendedBuilderCmd": "node tools/build/study-pack.mjs tools/source/revision/grade-6-english-2026-12-01-monthly-review.json",
-          "recommendedCheckCmd": "node tools/check/pack.mjs grade-6/english/assessments/2026-12-01-monthly-review.html",
-          "recommendedTemplate": "scope-revision"
-        },
-        {
-          "date": "2026-12-01",
-          "subject": "second-language",
-          "scheduleRef": "grade-6/schedules/sources/toddle/Primary 6 Monthly Tests November 2026_050843.pdf",
-          "noticeRef": "grade-6/schedules/sources/toddle/Items to be revised for November 2026 Primary 6_484554.pdf",
-          "noticeLineRange": [
-            27,
-            34
-          ],
-          "scopeSummary": "French Unité 4 “ Nos loisirs préférés” - Livre p. 46, 47 - Cahier d’activités : p.30 Fiche : p.4,5,6,8,9,10,11,12,13,14,15,16,17,18, 19 et 20 - Les articles partitifs - Les verbes (tous les verbes déjà pris) - La routine quotidienne German Booklet from page 3 to 63",
-          "needsVerification": true,
-          "assessmentId": "2026-12-01-second-language",
-          "relatedPageCount": 0,
-          "relatedPages": [],
-          "sourceCatalog": "docs/indexes/sources.json",
-          "existingAssessmentPages": [],
-          "missingDeliverables": [
-            "Complete scope revision after original notice verification"
-          ],
-          "recommendedRecipe": "docs/authoring/pipeline.md",
-          "recommendedInitCmd": "node tools/build/study-pack.mjs --init grade-6 second-language 2026-12-01 monthly-review",
-          "recommendedBuilderCmd": "node tools/build/study-pack.mjs tools/source/revision/grade-6-second-language-2026-12-01-monthly-review.json",
-          "recommendedCheckCmd": "node tools/check/pack.mjs grade-6/second-language/assessments/2026-12-01-monthly-review.html",
-          "recommendedTemplate": "scope-revision"
-        },
         {
           "date": "2026-12-02",
           "subject": "science",
