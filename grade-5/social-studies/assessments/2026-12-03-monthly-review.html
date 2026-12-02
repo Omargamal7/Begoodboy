@@ -52,6 +52,10 @@ button{cursor:pointer}
 body.mode-en-ar .fr-txt, body.mode-en-ar .fr-inline{display:none !important}
 body.mode-ar .en-txt, body.mode-ar .fr-txt, body.mode-ar .fr-inline{display:none !important}
 body.mode-fr-ar .en-txt{display:none !important}
+body.mode-ar .opt-left{display:none !important}
+body.mode-ar .opt{justify-content:flex-end;text-align:right}
+body.mode-ar .flip-card,body.mode-ar .lesson-filter{text-align:right}
+.opt:disabled{cursor:default;opacity:.92}
 /* mode-all shows all 3: .en-txt, .fr-txt/.fr-inline, .ar/.ar-inline */
 
 /* Header */
@@ -179,7 +183,7 @@ textarea.export-box{width:100%;min-height:130px;border:1.5px solid var(--line);b
     <div class="pill-meta">
       <span class="pill sea">Exam: Thu 3 Dec 2026</span>
       <span class="pill">4 Lessons · Unit 1 L4 + Unit 2 L1–L3</span>
-      <span class="pill">48 Bank Questions + 20-Item Mock Exam</span>
+      <span class="pill">60 Bank Questions + 20-Item Mock Exam</span>
       <span class="pill">4 Language Modes · EN / AR / Franco</span>
     </div>
   </div>
@@ -187,10 +191,10 @@ textarea.export-box{width:100%;min-height:130px;border:1.5px solid var(--line);b
 
 <nav class="tabs" aria-label="Study Lab Sections">
   <div class="wrap" role="tablist">
-    <button class="tab-btn" role="tab" aria-selected="true" data-tab="t-overview">1. Overview &amp; Examples</button>
-    <button class="tab-btn" role="tab" aria-selected="false" data-tab="t-lab">2. Visual Keyword Lab</button>
-    <button class="tab-btn" role="tab" aria-selected="false" data-tab="t-bank">3. Full MCQ Bank <span class="badge" id="bankBadge">0/48</span></button>
-    <button class="tab-btn" role="tab" aria-selected="false" data-tab="t-exam">4. Mock Exam <span class="badge" id="examBadge">0/20</span></button>
+    <button class="tab-btn" role="tab" aria-selected="true" data-tab="t-overview"><span class="en-txt">1. Overview &amp; Examples</span><span class="fr-inline">1. Morag3a wa Amthela</span><span class="ar-inline">١. الملخص والأمثلة</span></button>
+    <button class="tab-btn" role="tab" aria-selected="false" data-tab="t-lab"><span class="en-txt">2. Visual Keyword Lab</span><span class="fr-inline">2. Ma3mal Al-Kalemat</span><span class="ar-inline">٢. معمل الكلمات</span></button>
+    <button class="tab-btn" role="tab" aria-selected="false" data-tab="t-bank"><span class="en-txt">3. Full MCQ Bank</span><span class="fr-inline">3. Bank Al-As2ela</span><span class="ar-inline">٣. بنك الأسئلة</span> <span class="badge" id="bankBadge">0/60</span></button>
+    <button class="tab-btn" role="tab" aria-selected="false" data-tab="t-exam"><span class="en-txt">4. Mock Exam</span><span class="fr-inline">4. Emte7an Tagreeby</span><span class="ar-inline">٤. الامتحان التجريبي</span> <span class="badge" id="examBadge">0/20</span></button>
   </div>
 </nav>
 
@@ -212,9 +216,9 @@ textarea.export-box{width:100%;min-height:130px;border:1.5px solid var(--line);b
           <thead>
             <tr>
               <th>#</th>
-              <th>Lesson (EN / Franco / AR)</th>
-              <th>Pages</th>
-              <th>Must-Know Memory Hooks (EN · Franco · AR Word-for-Word)</th>
+              <th><span class="en-txt">Lesson</span><span class="fr-inline">Al-Dars</span><span class="ar-inline">الدرس</span></th>
+              <th><span class="en-txt">Pages</span><span class="fr-inline">Saf7at</span><span class="ar-inline">الصفحات</span></th>
+              <th><span class="en-txt">Must-Know Memory Hooks</span><span class="fr-inline">Aham Al-Noqat lel-7efz</span><span class="ar-inline">أهم النقاط للحفظ (كلمة بكلمة)</span></th>
             </tr>
           </thead>
           <tbody>
@@ -238,9 +242,9 @@ textarea.export-box{width:100%;min-height:130px;border:1.5px solid var(--line);b
                   <span class="ar"><strong>الصحاري:</strong> جذور طويلة ← الصبار، التين الشوكي، النخيل · الإبل، الزواحف، الغزلان.</span>
                 </div>
                 <div class="hook-pair">
-                  <span class="en-txt"><strong>Coastal:</strong> Figs, Olives, Mangrove · Foxes, Wild rabbits, Seagull · <strong>Protection:</strong> Laws, Awareness, Natural Reserves.</span>
-                  <span class="fr-txt"><strong>Al-Sa7eleya:</strong> Teen, Zaytoon, Mangrove · Tha3aleb, Araneb, Al-Nawras · <strong>Al-7emaya:</strong> Qawaneen, Wa3y, Ma7meyat Tabee3eya.</span>
-                  <span class="ar"><strong>الساحلية:</strong> التين، الزيتون، المانجروف · الثعالب، الأرانب البرية، النورس · <strong>الحماية:</strong> قوانين، وعي، محميات طبيعية.</span>
+                  <span class="en-txt"><strong>Coastal:</strong> Figs, Olives, Mangrove · Foxes, Wild rabbits, Seagull · <strong>Uses:</strong> Medicines, perfumes &amp; cosmetics · <strong>Terms:</strong> Biodiversity, Ecological Balance, Natural Reserve · <strong>Threats:</strong> Urban expansion → soil deterioration; Overhunting → extinction · <strong>Protection:</strong> Laws, Awareness, Reserves.</span>
+                  <span class="fr-txt"><strong>Al-Sa7eleya:</strong> Teen, Zaytoon, Mangrove · Tha3aleb, Araneb, Al-Nawras · <strong>Estekhdamat:</strong> Adweya, 3otoor wa tagmeel · <strong>Mostala7at:</strong> Al-Tanawo3 Al-Biologey, Al-Tawazon Al-Bee2y, Al-Ma7meya · <strong>Akhtar:</strong> Al-Tawasso3 Al-3omrany → tadahwor al-torba · <strong>Al-7emaya:</strong> Qawaneen, Wa3y, Ma7meyat.</span>
+                  <span class="ar"><strong>الساحلية:</strong> التين، الزيتون، المانجروف · الثعالب، الأرانب البرية، النورس · <strong>الاستخدامات:</strong> الأدوية والعطور والتجميل · <strong>مصطلحات:</strong> التنوع البيولوجي، التوازن البيئي، المحمية الطبيعية · <strong>أخطار:</strong> التوسع العمراني ← تدهور التربة · <strong>الحماية:</strong> قوانين، وعي، محميات طبيعية.</span>
                 </div>
               </td>
             </tr>
@@ -264,9 +268,9 @@ textarea.export-box{width:100%;min-height:130px;border:1.5px solid var(--line);b
                   <span class="ar"><strong>٣ عوامل بشرية:</strong> كفاح وإبداع المصريين، الجيش القوي، الحكومة المركزية.</span>
                 </div>
                 <div class="hook-pair">
-                  <span class="en-txt"><strong>Fields &amp; Tools:</strong> Hieroglyphic writing, Nilometer (flood prediction).</span>
-                  <span class="fr-txt"><strong>Al-Magalat:</strong> Al-Ketaba Al-Hieroglypheya, Meqyas Al-Neel (liltanabo2 bil-fayadan).</span>
-                  <span class="ar"><strong>المجالات:</strong> الكتابة الهيروغليفية، مقياس النيل (للتنبؤ بالفيضان).</span>
+                  <span class="en-txt"><strong>Fields &amp; Tools:</strong> Hieroglyphic writing (letters from nature), Nilometer (flood prediction), Egypt = gateway to Africa &amp; Asia (Gamal Hamdan).</span>
+                  <span class="fr-txt"><strong>Al-Magalat:</strong> Al-Ketaba Al-Hieroglypheya (7oroof men al-bee2a), Meqyas Al-Neel, Masr bawaba le-Efriqya wa Asya (Gamal 7amdan).</span>
+                  <span class="ar"><strong>المجالات:</strong> الكتابة الهيروغليفية (استمدت حروفها من البيئة)، مقياس النيل، مصر بوابة مشتركة لإفريقيا وآسيا (د. جمال حمدان).</span>
                 </div>
               </td>
             </tr>
@@ -311,9 +315,9 @@ textarea.export-box{width:100%;min-height:130px;border:1.5px solid var(--line);b
                   <span class="ar"><strong>الوسطى (١١–١٢):</strong> الرخاء الاقتصادي · سنوسرت الثالث (قناة سيزوستريس)، أمنمحات الثالث (سد اللاهون)، إياح حتب وأحمس (طرد الهكسوس من أواريس).</span>
                 </div>
                 <div class="hook-pair">
-                  <span class="en-txt"><strong>New (18–20):</strong> Military Glory · Thutmose III (Megiddo, Palestine), Ramesses II (Kadesh, Syria &amp; 1st Peace Treaty) → ended with Persians.</span>
-                  <span class="fr-txt"><strong>Al-7adeetha (18–20):</strong> Al-Magd Al-7arby · To7otmos III (Magedo, Falasteen), Ramses II (Qadesh, Sorya wa awwal mo3ahadet salam) → saytaret Al-Fors.</span>
-                  <span class="ar"><strong>الحديثة (١٨–٢٠):</strong> المجد الحربي · تحتمس الثالث (مجدو، فلسطين)، رمسيس الثاني (قادش، سوريا وأول معاهدة سلام) ← انتهت بسيطرة الفرس.</span>
+                  <span class="en-txt"><strong>New (18–20):</strong> Military Glory · Thutmose III (Megiddo, Asian princes), Ramesses II ("Hero of War &amp; Peace" — Kadesh vs Hittites &amp; 1st Peace Treaty) → ended with Persians.</span>
+                  <span class="fr-txt"><strong>Al-7adeetha (18–20):</strong> Al-Magd Al-7arby · To7otmos III (Magedo), Ramses II (Batal Al-7arb wal-Salam — Qadesh ded Al-7eytheyeen wa awwal mo3ahadet salam) → saytaret Al-Fors.</span>
+                  <span class="ar"><strong>الحديثة (١٨–٢٠):</strong> المجد الحربي · تحتمس الثالث (مجدو)، رمسيس الثاني (بطل الحرب والسلام — قادش ضد الحيثيين وأول معاهدة سلام) ← انتهت بسيطرة الفرس.</span>
                 </div>
               </td>
             </tr>
@@ -551,10 +555,13 @@ const esc = s => String(s).replace(/[&<>"']/g, m => ({"&":"&amp;","<":"&lt;",">"
   $("#readAloudBtn").addEventListener("click", () => {
     if(!("speechSynthesis" in window)) return;
     if(speaking){ window.speechSynthesis.cancel(); speaking = false; $("#readAloudBtn").textContent = "🔊 Read Aloud"; return; }
-    const active = $(".panel.active");
-    const txt = (active ? active.innerText : document.body.innerText).replace(/\s+/g," ").slice(0, 1400);
+    const active = $(".panel.active") || document.body;
+    const useAr = sel.value === "ar" || sel.value === "fr-ar";
+    const nodes = $$(useAr ? ".ar, .ar-inline" : ".en-txt", active).filter(el => el.offsetParent !== null);
+    const rawTxt = nodes.length ? nodes.map(el => el.textContent.trim()).join(" . ") : active.innerText;
+    const txt = rawTxt.replace(/\s+/g," ").slice(0, 3500);
     const u = new SpeechSynthesisUtterance(txt);
-    u.lang = sel.value === "ar" ? "ar-EG" : "en-US";
+    u.lang = useAr ? "ar-EG" : "en-US";
     u.rate = 0.95;
     u.onend = u.onerror = () => { speaking = false; $("#readAloudBtn").textContent = "🔊 Read Aloud"; };
     speaking = true;
@@ -616,7 +623,7 @@ $("#warmupGrid").innerHTML = WARMUPS.map((w, i) => `
     <span class="en-txt"><strong>${esc(w.qEn)}</strong></span>
     <span class="fr-txt">${esc(w.qFr)}</span>
     <span class="ar">${esc(w.qAr)}</span>
-    <span class="muted" style="font-size:.82rem">Tap to flip ↻</span>
+    <span class="muted" style="font-size:.82rem"><span class="en-txt">Tap to flip ↻</span><span class="fr-inline">Edghat lel-egaba ↻</span><span class="ar-inline">اضغط لعرض الإجابة ↻</span></span>
     <div class="flip-ans">
       <div class="en-txt">${esc(w.aEn)}</div>
       <div class="fr-txt">${esc(w.aFr)}</div>
@@ -827,17 +834,17 @@ function renderPre(){
       <div class="grid-2">
         <div class="kingdom-box north">
           <div class="step-num" style="color:var(--coral)">Kingdom of the North (Mamlaket Al-Shamal) · مملكة الشمال</div>
-          <div><span class="kw-chip">Capital: Buto · بوتو</span></div>
-          <div><span class="kw-chip">Emblem: Papyrus (Bardy) · نبات البردي</span></div>
-          <div><span class="kw-chip">Crown: Red (A7mar) · تاج أحمر</span></div>
-          <div><span class="kw-chip">Deity: Cobra (Tho3ban Al-Cobra) · ثعبان الكوبرا</span></div>
+          <div><span class="kw-chip"><span class="en-txt">Capital: Buto</span><span class="fr-inline">Al-3asema: Buto</span><span class="ar-inline">العاصمة: بوتو</span></span></div>
+          <div><span class="kw-chip"><span class="en-txt">Emblem: Papyrus</span><span class="fr-inline">Al-She3ar: Al-Bardy</span><span class="ar-inline">الشعار: نبات البردي</span></span></div>
+          <div><span class="kw-chip"><span class="en-txt">Crown: Red</span><span class="fr-inline">Al-Tag: A7mar</span><span class="ar-inline">التاج: أحمر</span></span></div>
+          <div><span class="kw-chip"><span class="en-txt">Deity: Cobra</span><span class="fr-inline">Al-Ma3bood: Tho3ban Al-Cobra</span><span class="ar-inline">المعبود: ثعبان الكوبرا</span></span></div>
         </div>
         <div class="kingdom-box south">
           <div class="step-num">Kingdom of the South (Mamlaket Al-Ganoob) · مملكة الجنوب</div>
-          <div><span class="kw-chip">Capital: Nekheb · نخب</span></div>
-          <div><span class="kw-chip">Emblem: Lotus (Zahret Al-Lotus) · زهرة اللوتس</span></div>
-          <div><span class="kw-chip">Crown: White (Abyad) · تاج أبيض</span></div>
-          <div><span class="kw-chip">Deity: Vulture (Ontha Al-Nesr) · أنثى النسر</span></div>
+          <div><span class="kw-chip"><span class="en-txt">Capital: Nekheb</span><span class="fr-inline">Al-3asema: Nekheb</span><span class="ar-inline">العاصمة: نخب</span></span></div>
+          <div><span class="kw-chip"><span class="en-txt">Emblem: Lotus</span><span class="fr-inline">Al-She3ar: Zahret Al-Lotus</span><span class="ar-inline">الشعار: زهرة اللوتس</span></span></div>
+          <div><span class="kw-chip"><span class="en-txt">Crown: White</span><span class="fr-inline">Al-Tag: Abyad</span><span class="ar-inline">التاج: أبيض</span></span></div>
+          <div><span class="kw-chip"><span class="en-txt">Deity: Vulture</span><span class="fr-inline">Al-Ma3bood: Ontha Al-Nesr</span><span class="ar-inline">المعبود: أنثى النسر</span></span></div>
         </div>
       </div>
     `;
@@ -1019,7 +1026,7 @@ const BANK = [
     ruleEn:"Overhunting leads to the extinction of wild animals (p. 33).", ruleFr:"Al-sayd al-ga2er yo2addy le-enqerad al-7ayawanat al-barreeya.", ruleAr:"الصيد الجائر يؤدي إلى انقراض الحيوانات البرية (ص ٣٣)." },
   { id:"L1-12", lesson:"L1", type:"MCQ", cite:"p. 33",
     en:"An area of land or water containing rare endangered plants, animals, or fish is called a:",
-    fr:"Mesa7a men al-ard aw al-meyah beha nabadat aw 7ayawanat nadera mohaddada bil-enqerad tosamma:",
+    fr:"Mesa7a men al-ard aw al-meyah beha nabatat aw 7ayawanat nadera mohaddada bil-enqerad tosamma:",
     ar:"مساحة من الأرض أو المياه بها نباتات أو حيوانات أو أسماك نادرة مهددة بالانقراض تُسمى:",
     opts:[["Natural reserve","Al-Ma7meya Al-Tabee3eya","المحمية الطبيعية"],["Climate region","Al-Eqleem Al-Monakhy","الإقليم المناخي"],["Oasis","Al-Wa7a","الواحة"],["Delta","Al-Delta","الدلتا"]], ans:0,
     hintEn:"The state creates these to protect endangered species.", hintFr:"Al-dawla betebneeha le-7emayet al-ka2enat men al-enqerad.", hintAr:"تنشئها الدولة لحماية الكائنات النادرة من الانقراض.",
@@ -1267,7 +1274,7 @@ const BANK = [
     ar:"تعرّضت مصر لغزو الهكسوس واتخذوا من أواريس عاصمة لهم في نهاية عصر:",
     opts:[["Old Kingdom","Al-Dawla Al-Qadeema","الدولة القديمة"],["Middle Kingdom","Al-Dawla Al-Wosta","الدولة الوسطى"],["New Kingdom","Al-Dawla Al-7adeetha","الدولة الحديثة"],["Archaic Period","Al-3asr Al-3ateeq","العصر العتيق"]], ans:1,
     hintEn:"Followed by the war of liberation led by Ahmose.", hintFr:"Ba3daha 7arb al-ta7reer be-qeyadet A7mos.", hintAr:"تلتها حرب التحرير بقيادة أحمس.",
-    ruleEn:"The Hyksos invaded at the end of the Middle Kingdom; King Ahmose expelled them (p. 54).", ruleFr:"Ghazw Al-Heksos kan fe nehayet 3asr al-dawla al-wosta.", ruleAr:"غزو الهكسوس كان في نهاية عصر الدولة الوسطى (ص ٥٤)." },
+    ruleEn:"The Hyksos invaded at the end of the Middle Kingdom; King Ahmose expelled them (p. 54).", ruleFr:"Ghazw Al-Heksos kan fe nehayet 3asr al-dawla al-wosta.", ruleAr:"غزو الهكسوس كان في نهاية عصر الدولة الوسطى / عصر الضعف الثاني (ص ٥٤)." },
   { id:"L4-11", lesson:"L4", type:"MCQ", cite:"p. 54",
     en:"Which Egyptian queen encouraged her son Ahmose to fight the Hyksos after her husband Seqenenre and son Kamose died?",
     fr:"Men al-maleka allaty shagga3et ebnaha A7mos 3ala mowaghet Al-Heksos ba3d wafat Seqenen-Ra3 wa Kamos?",
@@ -1282,13 +1289,224 @@ const BANK = [
     opts:[["The Persians","Al-Fors","الفرس"],["The Hyksos","Al-Heksos","الهكسوس"],["The Hittites","Al-7eytheyeen","الحيثيين"],["The Phoenicians","Al-Feneeqeyeen","الفينيقيين"]], ans:0,
     hintEn:"Check the bottom of p. 55.", hintFr:"Nehayet 3asr al-dawla al-7adeetha saf7et 55.", hintAr:"نهاية عصر الدولة الحديثة ص ٥٥.",
     ruleEn:"At the end of the New Kingdom, Egypt fell under Persian control (p. 55).", ruleFr:"Waqa3et Masr ta7t saytaret Al-Fors.", ruleAr:"وقعت مصر تحت سيطرة الفرس (ص ٥٥)." }
+,
+  /* ===== OFFICIAL ASSESSMENT BOOK MODEL ANSWERS ADDITIONS (pp. 16-37, 3 per lesson) ===== */
+  { id:"L1-13", lesson:"L1", type:"MCQ", cite:"Assmt p. 18",
+    en:"The interaction of living organisms with their surrounding environment in a way that preserves its continuity and stability is called:",
+    fr:"Tafa3ol al-ka2enat al-7ayya ma3 al-bee2a al-mo7eeta be-tareeqa to7afez 3ala estemrarha wa esteqrarha yosamma:",
+    ar:"تفاعل الكائنات الحية مع البيئة المحيطة بطريقة تحافظ على استمرارها واستقرارها يُسمى:",
+    opts:[
+      ["Ecological balance","Al-Tawazon Al-Bee2y","التوازن البيئي"],
+      ["Biodiversity","Al-Tanawo3 Al-Biologey","التنوع البيولوجي"],
+      ["Natural reserve","Al-Ma7meya Al-Tabee3eya","المحمية الطبيعية"],
+      ["Urban expansion","Al-Tawasso3 Al-3omrany","التوسع العمراني"]
+    ], ans:0,
+    hintEn:"Biodiversity = variety of plants & animals; balance = preserving continuity & stability.",
+    hintFr:"Al-tanawo3 al-biologey = tanawo3 al-nabatat wal-7ayawanat; al-tawazon = al-estemrar wal-esteqrar.",
+    hintAr:"التنوع البيولوجي = تنوع النباتات والحيوانات؛ أما التوازن البيئي = استمرار البيئة واستقرارها.",
+    ruleEn:"Ecological balance (التوازن البيئي) preserves continuity and stability; Biodiversity (التنوع البيولوجي) is the variety of plants and animals on Earth (Assmt p. 18).",
+    ruleFr:"Al-Tawazon Al-Bee2y yo7afez 3ala estemrar al-bee2a wa esteqrarha (Assmt p. 18).",
+    ruleAr:"التوازن البيئي هو تفاعل الكائنات الحية مع البيئة بما يحافظ على استمرارها واستقرارها (التقييمات ص ١٨)." },
+  { id:"L1-14", lesson:"L1", type:"MCQ", cite:"Assmt p. 17",
+    en:"What is a direct result of urban expansion (building) on agricultural land?",
+    fr:"Ma al-nateega al-motaratteba 3ala al-tawasso3 al-3omrany 3ala al-ard al-zera3eya?",
+    ar:"ما النتيجة المترتبة على التوسع العمراني على الأراضي الزراعية؟",
+    opts:[
+      ["Increased rainfall","Zeyadet al-amtar","زيادة الأمطار"],
+      ["Deterioration of agricultural soil","Tadahwor al-torba al-zera3eya","تدهور التربة الزراعية"],
+      ["Growth of mangrove trees","Nomow ashgar al-mangrove","نمو أشجار المانجروف"],
+      ["More natural reserves","Zeyadet al-ma7meyat","زيادة المحميات الطبيعية"]
+    ], ans:1,
+    hintEn:"Check the photo question on Assessment Book p. 17.",
+    hintFr:"Rage3 so2al al-soora fe ketab al-taqyeemat saf7et 17.",
+    hintAr:"راجع سؤال الصورة في كتاب التقييمات ص ١٧.",
+    ruleEn:"Urban expansion on farmland leads to deterioration of agricultural soil (Assmt p. 17).",
+    ruleFr:"Al-tawasso3 al-3omrany yo2addy ela tadahwor al-torba al-zera3eya (Assmt p. 17).",
+    ruleAr:"التوسع العمراني يؤدي إلى تدهور التربة الزراعية (التقييمات ص ١٧)." },
+  { id:"L1-15", lesson:"L1", type:"MCQ", cite:"Assmt pp. 19–20",
+    en:"How do desert wild animals like gazelles and camels adapt to their harsh desert habitat?",
+    fr:"Kayf tatakayyaf al-7ayawanat al-sa7raweya kal-ghezlan wal-ebel ma3 bee2etha?",
+    ar:"كيف تتكيف الحيوانات البرية الصحراوية مثل الغزلان والإبل مع بيئتها؟",
+    opts:[
+      ["By living in swamps","Bel-3aysh fel-mostanqa3at","بالعيش في المستنقعات"],
+      ["By tolerating salty coastal soil","Be-ta7ammol al-torba al-mal7a","بتحمل التربة المالحة"],
+      ["By enduring hunger, thirst, and harsh climate","Be-ta7ammol al-goo3 wal-3atash wal-zoroof al-sa3ba","بتحمل الجوع والعطش والظروف المناخية الصعبة"],
+      ["By migrating to the Nile Delta","Bel-hegra lel-Delta","بالهجرة إلى الدلتا"]
+    ], ans:2,
+    hintEn:"Think of what desert animals must survive without frequent food or water.",
+    hintFr:"Fakkar ezay al-gamal wal-ghazal beyesta7melo al-sa7ra2.",
+    hintAr:"تذكر كيف يتحمل الجمل والغزال العيش في الصحراء.",
+    ruleEn:"Desert wild animals (gazelles, camels) can endure hunger, thirst, and harsh climate conditions (Assmt pp. 19–20).",
+    ruleFr:"Qadera 3ala ta7ammol al-goo3 wal-3atash wal-zoroof al-monakheya al-sa3ba (Assmt pp. 19–20).",
+    ruleAr:"الحيوانات الصحراوية قادرة على تحمل الجوع والعطش والظروف المناخية الصعبة (التقييمات ص ١٩–٢٠)." },
+  { id:"L2-13", lesson:"L2", type:"MCQ", cite:"Assmt pp. 25 & 28",
+    en:"According to Dr. Gamal Hamdan, Egypt is the cornerstone and a shared gateway to which two continents?",
+    fr:"To3add Masr al-bawaba al-moshtaraka le-qarratay:",
+    ar:"وفقًا لقول د. جمال حمدان، تُعد مصر البوابة المشتركة لقارتي:",
+    opts:[
+      ["Australia and Europe","Ostralya wa Oroba","أستراليا وأوروبا"],
+      ["Asia and Australia","Asya wa Ostralya","آسيا وأستراليا"],
+      ["Africa and Europe","Efriqya wa Oroba","إفريقيا وأوروبا"],
+      ["Africa and Asia","Efriqya wa Asya","إفريقيا وآسيا"]
+    ], ans:3,
+    hintEn:"Remember Egypt sits in northeast Africa and connects directly to Sinai in Asia.",
+    hintFr:"Masr fe Efriqya wa motassela be-Sina2 fe Asya.",
+    hintAr:"تذكر موقع مصر بين قارتي إفريقيا وآسيا (كتاب شخصية مصر).",
+    ruleEn:"Dr. Gamal Hamdan described Egypt as a shared gateway to Africa and Asia (Assmt pp. 25, 28).",
+    ruleFr:"Masr heya al-bawaba al-moshtaraka le-qarratay Efriqya wa Asya (Assmt p. 28).",
+    ruleAr:"تُعد مصر البوابة المشتركة لقارتي إفريقيا وآسيا (التقييمات ص ٢٥، ٢٨)." },
+  { id:"L2-14", lesson:"L2", type:"MCQ", cite:"Assmt p. 27",
+    en:"Why did economic activities diversify in Ancient Egypt?",
+    fr:"Bema tofasser: tanawo3 al-ansheta al-eqtesadeya fe Masr qadeeman?",
+    ar:"بم تفسر: تنوّع الأنشطة الاقتصادية في مصر قديمًا؟",
+    opts:[
+      ["Due to the diversity of natural resources","Le-tanawo3 al-mawared al-tabee3eya","لتنوّع الموارد الطبيعية"],
+      ["Because of plateau drought","Be-sabab gafaf al-hedab","بسبب جفاف الهضاب"],
+      ["Because of foreign invasions","Be-sabab al-ghazw al-kharegy","بسبب الغزو الخارجي"],
+      ["Because of scarce rain","Be-sabab qellet al-amtar","بسبب قلة الأمطار"]
+    ], ans:0,
+    hintEn:"Agriculture, crafts, mining, and trade all grew from what Egypt had in nature.",
+    hintFr:"Al-zera3a wal-sena3a wal-tegara qamet 3ala eh?",
+    hintAr:"تذكر ما الذي ساعد على تعدد الزراعة والصناعة والتجارة.",
+    ruleEn:"Economic activities diversified in Ancient Egypt due to the diversity of natural resources (Assmt p. 27).",
+    ruleFr:"Tanawwa3et al-ansheta al-eqtesadeya le-tanawo3 al-mawared al-tabee3eya (Assmt p. 27).",
+    ruleAr:"تنوّعت الأنشطة الاقتصادية في مصر قديمًا لتنوّع الموارد الطبيعية (التقييمات ص ٢٧)." },
+  { id:"L2-15", lesson:"L2", type:"TF", cite:"Assmt p. 26",
+    en:"True or False: Ancient Egyptian civilization was built ONLY on the natural factors God granted it.",
+    fr:"Sa7 am Khata2: Qamet al-7adara al-masrya al-qadeema 3ala al-3awamel al-tabee3eya faqat.",
+    ar:"صواب أم خطأ: قامت الحضارة المصرية القديمة على العوامل الطبيعية التي منحها الله لها فقط.",
+    opts:[["True","Sa7","صواب"],["False","Khata2","خطأ"]], ans:1,
+    hintEn:"Watch the trap word 'ONLY' — what about Egyptian struggle, army, and government?",
+    hintFr:"Khally balak men kelmet 'faqat' — fen al-3awamel al-bashareya?",
+    hintAr:"انتبه لكلمة «فقط» — أين العوامل البشرية؟",
+    ruleEn:"False — Ancient Egyptian civilization was built on BOTH natural factors and human factors (Assmt p. 26).",
+    ruleFr:"Khata2: Qamet 3ala al-3awamel al-tabee3eya wal-3awamel al-bashareya ma3an (Assmt p. 26).",
+    ruleAr:"خطأ: قامت الحضارة المصرية القديمة على العوامل الطبيعية والعوامل البشرية معًا (التقييمات ص ٢٦)." },
+  { id:"L3-13", lesson:"L3", type:"MCQ", cite:"Assmt p. 32",
+    en:"What is meant by the term 'BC' (قبل الميلاد / ق.م)?",
+    fr:"Ma al-maqsood be-mostala7 'Qabl Al-Meelad' (Q.M)?",
+    ar:"ما المقصود بمصطلح «قبل الميلاد» (ق.م)؟",
+    opts:[
+      ["After humans learned writing","Ba3d ma3refet al-ketaba","بعد معرفة الإنسان للكتابة"],
+      ["The time period before the birth of Prophet Isa","Al-fatra al-zamaneya allaty sabaqet meelad Sayedna 3eesa","الفترة الزمنية التي سبقت ميلاد سيدنا عيسى"],
+      ["The time of the New Kingdom","3asr Al-Dawla Al-7adeetha","عصر الدولة الحديثة"],
+      ["The time before farming","Al-fatra qabl al-zera3a","الفترة قبل معرفة الزراعة"]
+    ], ans:1,
+    hintEn:"Model B Q5 on Assessment Book p. 32.",
+    hintFr:"So2al namoozag B saf7et 32 fe ketab al-taqyeemat.",
+    hintAr:"سؤال نموذج (ب) ص ٣٢ في كتاب التقييمات.",
+    ruleEn:"BC (قبل الميلاد) means the time period before the birth of Prophet Isa (Assmt p. 32).",
+    ruleFr:"Al-fatra al-zamaneya allaty sabaqet meelad Sayedna 3eesa (Assmt p. 32).",
+    ruleAr:"قبل الميلاد: الفترة الزمنية التي سبقت ميلاد سيدنا عيسى (التقييمات ص ٣٢)." },
+  { id:"L3-14", lesson:"L3", type:"MCQ", cite:"Assmt pp. 31–32",
+    en:"How did Villages (القرى) first emerge in Pre-dynastic Egypt?",
+    fr:"Nasha2et al-qora men tagammo3 al-manazel 7awl:",
+    ar:"نشأت القرى في مصر قديمًا من تجمّع المنازل حول:",
+    opts:[
+      ["The Mediterranean coast","Shate2 Al-Ba7r Al-Motawasset","شاطئ البحر المتوسط"],
+      ["The desert plateaus","Al-hedab al-sa7raweya","الهضاب الصحراوية"],
+      ["The Nile River","Nahr Al-Neel","نهر النيل"],
+      ["The Red Sea mountains","Gebal Al-Ba7r Al-A7mar","جبال البحر الأحمر"]
+    ], ans:2,
+    hintEn:"Village = houses around the Nile → City = villages → Nome = villages + cities.",
+    hintFr:"Al-qarya = manazel 7awl Al-Neel → Al-madeena = qora → Al-eqleem = qora wa modon.",
+    hintAr:"القرية = تجمع المنازل حول النيل ← المدينة = تجمع القرى ← الإقليم = تجمع القرى والمدن.",
+    ruleEn:"Villages emerged from the gathering of houses around the Nile River (Assmt pp. 31–32).",
+    ruleFr:"Nasha2et al-qora men tagammo3 al-manazel 7awl Nahr Al-Neel (Assmt pp. 31–32).",
+    ruleAr:"نشأت القرى من تجمّع المنازل حول نهر النيل (التقييمات ص ٣١–٣٢)." },
+  { id:"L3-15", lesson:"L3", type:"MCQ", cite:"Assmt p. 32",
+    en:"Why did the Second Unity take place in 3200 BC?",
+    fr:"Bema tofasser: qeyam Al-We7da Al-Thaneya 3am 3200 Q.M?",
+    ar:"بم تفسر: قيام الوحدة الثانية عام ٣٢٠٠ ق.م؟",
+    opts:[
+      ["Because of the Hyksos invasion","Be-sabab ghazw Al-Heksos","بسبب غزو الهكسوس"],
+      ["Because the Nile dried up","Be-sabab gafaf Al-Neel","بسبب جفاف النيل"],
+      ["Because of Persian control","Be-sabab saytaret Al-Fors","بسبب سيطرة الفرس"],
+      ["Because the First Unity failed","Be-sabab fashal Al-We7da Al-Oola","بسبب فشل الوحدة الأولى"]
+    ], ans:3,
+    hintEn:"Model C Q2 on Assessment Book p. 32.",
+    hintFr:"Namoozag C so2al 2 saf7et 32 fe ketab al-taqyeemat.",
+    hintAr:"نموذج (ج) سؤال ٢ ص ٣٢ في كتاب التقييمات.",
+    ruleEn:"The Second Unity (3200 BC) occurred because the First Unity (4242 BC) failed and Egypt split again (Assmt p. 32).",
+    ruleFr:"Qamet Al-We7da Al-Thaneya be-sabab fashal Al-We7da Al-Oola (Assmt p. 32).",
+    ruleAr:"قامت الوحدة الثانية عام ٣٢٠٠ ق.م بسبب فشل الوحدة الأولى (التقييمات ص ٣٢)." },
+  { id:"L4-13", lesson:"L4", type:"MCQ", cite:"Assmt p. 35",
+    en:"Which king is called the 'Hero of War and Peace' (بطل الحرب والسلام) for winning Kadesh and signing the oldest peace treaty?",
+    fr:"Men al-malek allazy yotlaq 3aleih 'Batal Al-7arb wal-Salam'?",
+    ar:"من الملك الذي يُطلق عليه «بطل الحرب والسلام» لانتصاره في قادش وعقده أقدم معاهدة سلام؟",
+    opts:[
+      ["King Ramesses II","Al-Malek Ramses Al-Thany","الملك رمسيس الثاني"],
+      ["King Thutmose III","Al-Malek To7otmos Al-Thaleth","الملك تحتمس الثالث"],
+      ["King Senusret III","Al-Malek Senusert Al-Thaleth","الملك سنوسرت الثالث"],
+      ["King Djoser","Al-Malek Zoser","الملك زوسر"]
+    ], ans:0,
+    hintEn:"Battle of Kadesh + oldest peace treaty in history.",
+    hintFr:"Ma3raket Qadesh + aqdam mo3ahadet salam fel-tareekh.",
+    hintAr:"انتصر في قادش وعقد أقدم معاهدة سلام في التاريخ.",
+    ruleEn:"King Ramesses II is nicknamed 'Hero of War and Peace' (بطل الحرب والسلام) (Assmt p. 35).",
+    ruleFr:"Al-Malek Ramses Al-Thany howa Batal Al-7arb wal-Salam (Assmt p. 35).",
+    ruleAr:"الملك رمسيس الثاني هو بطل الحرب والسلام (التقييمات ص ٣٥)." },
+  { id:"L4-14", lesson:"L4", type:"MCQ", cite:"Assmt p. 35",
+    en:"What was the direct cause of the Battle of Kadesh led by King Ramesses II?",
+    fr:"Ma sabab Ma3raket Qadesh be-qeyadet Al-Malek Ramses Al-Thany?",
+    ar:"ما سبب قيام معركة قادش بقيادة الملك رمسيس الثاني؟",
+    opts:[
+      ["Rebellion of Asian princes","Tamarrod omara2 Asya","تمرد أمراء آسيا على الحكم المصري"],
+      ["The Hittites seizing areas under Egyptian rule","Esteela2 Al-7eytheyeen 3ala manateq khade3a le-Masr","استيلاء الحيثيين على مناطق كانت خاضعة لمصر"],
+      ["The Hyksos occupying Avaris","E7telal Al-Heksos le-Awaris","احتلال الهكسوس لأواريس"],
+      ["Persian interference in Egypt","Tadakhol Al-Fors","تدخل الفرس في شئون مصر"]
+    ], ans:1,
+    hintEn:"Megiddo = rebellion of Asian princes; Kadesh = Hittites taking Egyptian-ruled lands.",
+    hintFr:"Magedo = tamarrod omara2 Asya; Qadesh = esteela2 Al-7eytheyeen 3ala manateq khade3a le-Masr.",
+    hintAr:"مجدو = تمرد أمراء آسيا؛ قادش = استيلاء الحيثيين على مناطق خاضعة لمصر.",
+    ruleEn:"The Battle of Kadesh happened because the Hittites seized areas that were under Egyptian rule (Assmt p. 35).",
+    ruleFr:"Sabab Ma3raket Qadesh howa esteela2 Al-7eytheyeen 3ala manateq kanet khade3a le-Masr (Assmt p. 35).",
+    ruleAr:"سبب معركة قادش استيلاء الحيثيين على مناطق كانت خاضعة لمصر (التقييمات ص ٣٥)." },
+  { id:"L4-15", lesson:"L4", type:"MCQ", cite:"Assmt p. 36",
+    en:"What is meant by the term 'Historic Ages' (العصور التاريخية)?",
+    fr:"Ma al-maqsood be-mostala7 'Al-3osoor Al-Tareekheya'?",
+    ar:"ما المقصود بمصطلح «العصور التاريخية»؟",
+    opts:[
+      ["Ages before humans learned writing","3osoor qabl ma3refet al-ketaba","عصور قبل معرفة الكتابة"],
+      ["The Old and New Stone Ages","Al-3asran Al-7agareyan","العصران الحجريان القديم والحديث"],
+      ["Ages after humans learned writing","3osoor ba3d ma3refet al-ketaba","عصور بعد معرفة الكتابة"],
+      ["Only the age of the Hyksos","3asr Al-Heksos faqat","عصر الهكسوس فقط"]
+    ], ans:2,
+    hintEn:"Prehistoric = before writing; Historic = after writing.",
+    hintFr:"Ma qabl al-tareekh = qabl al-ketaba; Al-3osoor al-tareekheya = ba3d al-ketaba.",
+    hintAr:"عصور ما قبل التاريخ = قبل الكتابة؛ العصور التاريخية = بعد معرفة الكتابة.",
+    ruleEn:"Historic Ages (العصور التاريخية) are the ages after humans learned writing (Assmt p. 36).",
+    ruleFr:"Al-3osoor Al-Tareekheya heya 3osoor ba3d ma3refet al-ketaba (Assmt p. 36).",
+    ruleAr:"العصور التاريخية هي عصور بعد معرفة الكتابة (التقييمات ص ٣٦)." }
 ];
 
 /* ===== TAB 3: FULL MCQ BANK LOGIC ===== */
-let bankFilter = "all";
+// Deterministic option rebalancing so MCQ answers are evenly spread across A/B/C/D
+(function balanceMcqPositions(){
+  const examMcqTargets = {
+    "L1-07":0,"L1-08":1,"L1-11":2,
+    "L2-05":3,"L2-06":0,"L2-07":1,"L2-11":2,
+    "L3-06":3,"L3-10":0,"L3-12":1,
+    "L4-09":2,"L4-10":3
+  };
+  let nonExamIdx = 0;
+  for(const q of BANK){
+    if(q.type !== "MCQ" || q.opts.length !== 4) continue;
+    const target = (q.id in examMcqTargets) ? examMcqTargets[q.id] : (nonExamIdx++ % 4);
+    if(q.ans !== target){
+      const tmp = q.opts[target];
+      q.opts[target] = q.opts[q.ans];
+      q.opts[q.ans] = tmp;
+      q.ans = target;
+    }
+  }
+})();
+const loadStore = (k, fb) => { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : fb; } catch { return fb; } };
+const saveStore = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
+let bankFilter = loadStore("ss5_bank_filter", "all");
 let bankOneByOne = true;
 let bankCursor = 0;
-const bankAns = {};
+const bankAns = loadStore("ss5_bank_ans", {});
 const bankHintOpen = {};
 
 function getFilteredBank(){
@@ -1313,10 +1531,10 @@ function renderBankFilters(){
     `;
   }).join("");
   $$(".lesson-filter", $("#bankFilters")).forEach(b => b.addEventListener("click", () => {
-    bankFilter = b.dataset.l; bankCursor = 0; renderBank();
+    bankFilter = b.dataset.l; saveStore("ss5_bank_filter", bankFilter); bankCursor = 0; renderBank();
   }));
 }
-function makeQuestionCard(q, idx, total, stateMap, onPick, showHintBtn){
+function makeQuestionCard(q, idx, total, stateMap, onPick, showHintBtn, lockOnAnswer=false){
   const pick = stateMap[q.id];
   const answered = pick !== undefined;
   const ok = pick === q.ans;
@@ -1348,7 +1566,7 @@ function makeQuestionCard(q, idx, total, stateMap, onPick, showHintBtn){
           if(oi === pick) cls += ok ? " pick-ok" : " pick-no";
           else if(!ok && oi === q.ans) cls += " reveal-ok";
         }
-        return `<button class="${cls}" data-i="${oi}" type="button">
+        return `<button class="${cls}" data-i="${oi}" type="button" ${lockOnAnswer && answered ? "disabled" : ""}>
           <span class="opt-left">
             <span class="en-txt">${esc(o[0])}</span>
             <span class="fr-inline">${esc(o[1])}</span>
@@ -1384,7 +1602,7 @@ function renderBank(){
     if(bankCursor >= list.length) bankCursor = 0;
     const q = list[bankCursor];
     body.appendChild(makeQuestionCard(q, bankCursor, list.length, bankAns, (pick) => {
-      bankAns[q.id] = pick; renderBank();
+      bankAns[q.id] = pick; saveStore("ss5_bank_ans", bankAns); renderBank();
     }, true));
     const nav = document.createElement("div");
     nav.className = "top-actions";
@@ -1400,7 +1618,7 @@ function renderBank(){
   } else {
     list.forEach((q, idx) => {
       body.appendChild(makeQuestionCard(q, idx, list.length, bankAns, (pick) => {
-        bankAns[q.id] = pick; renderBank();
+        bankAns[q.id] = pick; saveStore("ss5_bank_ans", bankAns); renderBank();
       }, true));
     });
   }
@@ -1413,6 +1631,7 @@ $("#bankModeBtn").addEventListener("click", () => {
 $("#bankResetBtn").addEventListener("click", () => {
   Object.keys(bankAns).forEach(k => delete bankAns[k]);
   Object.keys(bankHintOpen).forEach(k => delete bankHintOpen[k]);
+  saveStore("ss5_bank_ans", bankAns);
   bankCursor = 0; renderBank();
 });
 renderBank();
@@ -1421,12 +1640,12 @@ renderBank();
 const EXAM_IDS = [
   "L1-02","L1-03","L1-07","L1-08","L1-11",
   "L2-03","L2-05","L2-06","L2-07","L2-11",
-  "L3-01","L3-05","L3-06","L3-10","L3-12",
-  "L4-02","L4-04","L4-06","L4-09","L4-10"
+  "L3-02","L3-05","L3-06","L3-10","L3-12",
+  "L4-03","L4-04","L4-07","L4-09","L4-10"
 ];
 const EXAM = EXAM_IDS.map(id => BANK.find(q => q.id === id));
-const examFirstTry = {};
-const examRetryAns = {};
+const examFirstTry = loadStore("ss5_exam_first", {});
+const examRetryAns = loadStore("ss5_exam_retry", {});
 let examRetryOnly = false;
 
 function renderExam(){
@@ -1436,9 +1655,10 @@ function renderExam(){
   $("#examBadge").textContent = `${firstRight}/${EXAM.length}`;
   $("#examRetryMissedBtn").disabled = missed.length === 0;
 
+  const retryFixed = missed.filter(q => examRetryAns[q.id] === q.ans).length;
   $("#examScoreBar").innerHTML = `
     <div><strong>First-Try Score:</strong> <span class="mono">${firstRight} / ${EXAM.length}</span> (${answeredCount} answered)</div>
-    <div><strong>Missed:</strong> <span class="mono" style="color:${missed.length ? 'var(--bad)' : 'var(--good)'}">${missed.length}</span> ${examRetryOnly ? "· <span class='pill sea'>Retrying Missed Only</span>" : ""}</div>
+    <div><strong>Missed:</strong> <span class="mono" style="color:${missed.length ? 'var(--bad)' : 'var(--good)'}">${missed.length}</span> ${examRetryOnly ? `· <span class="pill sea">Retrying Missed · Fixed ${retryFixed}/${missed.length}</span>` : ""}</div>
   `;
 
   const list = examRetryOnly ? missed : EXAM;
@@ -1449,11 +1669,13 @@ function renderExam(){
     body.appendChild(makeQuestionCard(q, idx, list.length, map, (pick) => {
       if(examRetryOnly){
         examRetryAns[q.id] = pick;
+        saveStore("ss5_exam_retry", examRetryAns);
       } else if(examFirstTry[q.id] === undefined){
         examFirstTry[q.id] = pick;
+        saveStore("ss5_exam_first", examFirstTry);
       }
       renderExam();
-    }, false));
+    }, false, !examRetryOnly));
   });
 
   if(missed.length === 0){
@@ -1486,12 +1708,15 @@ function renderExam(){
 
 $("#examRetryMissedBtn").addEventListener("click", () => {
   Object.keys(examRetryAns).forEach(k => delete examRetryAns[k]);
+  saveStore("ss5_exam_retry", examRetryAns);
   examRetryOnly = true; renderExam(); window.scrollTo({ top: 0, behavior: "smooth" });
 });
 $("#examShowAllBtn").addEventListener("click", () => { examRetryOnly = false; renderExam(); });
 $("#examResetBtn").addEventListener("click", () => {
   Object.keys(examFirstTry).forEach(k => delete examFirstTry[k]);
   Object.keys(examRetryAns).forEach(k => delete examRetryAns[k]);
+  saveStore("ss5_exam_first", examFirstTry);
+  saveStore("ss5_exam_retry", examRetryAns);
   examRetryOnly = false; renderExam();
 });
 $("#copyTextBtn").addEventListener("click", async () => {
