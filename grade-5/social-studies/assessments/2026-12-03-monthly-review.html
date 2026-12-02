@@ -1,0 +1,1259 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Primary 5 Social Studies · November Monthly Exam Study Lab</title>
+<style>
+:root{
+  --bg:#F3F7F7; --card:#FFFFFF; --ink:#13283A; --muted:#4E6374; --line:#D3DFE2; --soft:#E6EEF0;
+  --sea:#0B7A75; --sea-dark:#085D59; --sea-ink:#FFFFFF; --coral:#C94A29; --amber:#A66900;
+  --good:#1E7E38; --good-bg:#E2F3E6; --bad:#B42626; --bad-bg:#FBE6E6; --hl:#FFF0A6; --hl-ink:#13283A;
+  --f-display:"Trebuchet MS","Avenir Next","Segoe UI",system-ui,sans-serif;
+  --f-body:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Arabic",Tahoma,Arial,sans-serif;
+  --f-mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --r:16px;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0D171E; --card:#15222B; --ink:#E4EEF2; --muted:#9AB0BC; --line:#284050; --soft:#1C2E39;
+    --sea:#3FC7BE; --sea-dark:#2AA69E; --sea-ink:#0D171E; --coral:#FF8A6B; --amber:#F2C464;
+    --good:#6BD884; --good-bg:#15301E; --bad:#FF8C8C; --bad-bg:#3A1A1D; --hl:#5C4A00; --hl-ink:#FFF4C2;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0D171E; --card:#15222B; --ink:#E4EEF2; --muted:#9AB0BC; --line:#284050; --soft:#1C2E39;
+  --sea:#3FC7BE; --sea-dark:#2AA69E; --sea-ink:#0D171E; --coral:#FF8A6B; --amber:#F2C464;
+  --good:#6BD884; --good-bg:#15301E; --bad:#FF8C8C; --bad-bg:#3A1A1D; --hl:#5C4A00; --hl-ink:#FFF4C2;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.6}
+body{padding-bottom:64px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 16px}
+h1,h2,h3,h4{font-family:var(--f-display);margin:0;line-height:1.25;font-weight:700}
+h1{font-size:clamp(1.55rem,4.2vw,2.3rem)}
+h2{font-size:clamp(1.25rem,3.2vw,1.65rem)}
+h3{font-size:1.08rem}
+p{margin:0}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--sea);outline-offset:2px}
+.mono{font-family:var(--f-mono);font-variant-numeric:tabular-nums;font-weight:700}
+.muted{color:var(--muted)}
+.kicker{font-size:.76rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:var(--sea)}
+.ar{direction:rtl;unicode-bidi:isolate;font-weight:600;display:block;text-align:right;font-size:1.04em;line-height:1.65}
+.ar-inline{direction:rtl;unicode-bidi:isolate;font-weight:700}
+body.ar-only .en-txt{display:none !important}
+
+/* Header */
+header.top{background:var(--card);border-bottom:1px solid var(--line);padding:16px 0 14px}
+.top-row{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
+.top-actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.pill-meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.pill{background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:3px 10px;font-size:.82rem;font-weight:600}
+.pill.sea{background:var(--sea);color:var(--sea-ink);border-color:var(--sea)}
+.hub-link{text-decoration:none;color:var(--sea);font-weight:700;font-size:.9rem;border:1.5px solid var(--sea);border-radius:10px;padding:6px 12px;display:inline-flex;align-items:center;gap:6px}
+.hub-link:hover{background:var(--sea);color:var(--sea-ink)}
+
+/* Sticky Tabs */
+nav.tabs{position:sticky;top:0;z-index:30;background:var(--card);border-bottom:2px solid var(--line);box-shadow:0 2px 10px rgba(0,0,0,.04)}
+nav.tabs .wrap{display:flex;gap:6px;overflow-x:auto;padding-top:10px;padding-bottom:10px;scrollbar-width:thin}
+.tab-btn{flex:0 0 auto;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:8px 14px;font-weight:700;font-size:.88rem;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.tab-btn:hover{border-color:var(--sea)}
+.tab-btn[aria-selected="true"]{background:var(--sea);color:var(--sea-ink);border-color:var(--sea)}
+.tab-btn .badge{font-family:var(--f-mono);font-size:.75rem;padding:1px 6px;border-radius:999px;background:rgba(0,0,0,.12)}
+.tab-btn[aria-selected="true"] .badge{background:rgba(255,255,255,.22)}
+
+/* Layout */
+.panel{display:none;padding-top:20px}
+.panel.active{display:block}
+.stack{display:grid;gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px;display:grid;gap:10px;min-width:0}
+.card.accent{border:2px solid var(--sea)}
+.grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:14px}
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.grid-4{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px}
+
+/* Buttons */
+.btn{border:0;border-radius:10px;padding:8px 14px;font-weight:700;font-size:.9rem;background:var(--sea);color:var(--sea-ink);display:inline-flex;align-items:center;gap:6px;justify-content:center}
+.btn:hover:not(:disabled){opacity:.92}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.btn.coral{background:var(--coral);color:#fff}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.btn.ghost:hover:not(:disabled){border-color:var(--sea)}
+.btn.small{padding:6px 11px;font-size:.83rem}
+
+/* Tables */
+.tbl-wrap{overflow-x:auto}
+table.scope{width:100%;border-collapse:collapse;font-size:.92rem}
+table.scope th,table.scope td{border:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+table.scope th{background:var(--soft);font-weight:700}
+
+/* Flip Warm-Up Cards */
+.flip-card{border:1.5px solid var(--line);border-radius:14px;padding:14px;background:var(--bg);cursor:pointer;display:grid;gap:8px;transition:border-color .15s,background .15s;text-align:left;width:100%}
+.flip-card:hover{border-color:var(--sea)}
+.flip-card.flipped{background:var(--soft);border-color:var(--sea)}
+.flip-tag{font-size:.75rem;font-weight:700;text-transform:uppercase;color:var(--sea);letter-spacing:.06em}
+.flip-ans{display:none;border-top:1px dashed var(--line);padding-top:8px;margin-top:4px}
+.flip-card.flipped .flip-ans{display:block}
+
+/* Stepper / Worked Examples */
+.step-box{border-left:4px solid var(--sea);background:var(--soft);border-radius:10px;padding:12px 14px;display:grid;gap:8px}
+.step-item{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.step-num{font-size:.78rem;font-weight:700;color:var(--sea);text-transform:uppercase;letter-spacing:.06em}
+.cite{font-size:.82rem;color:var(--muted)}
+
+/* Interactive Visual Explorers */
+.seg-bar{display:flex;flex-wrap:wrap;gap:8px}
+.seg-btn{border:1.5px solid var(--line);background:var(--bg);border-radius:10px;padding:8px 13px;font-weight:700;font-size:.88rem}
+.seg-btn.active{background:var(--sea);color:var(--sea-ink);border-color:var(--sea)}
+.kw-chip{display:inline-block;background:var(--hl);color:var(--hl-ink);padding:2px 8px;border-radius:8px;font-weight:700;font-size:.88rem;margin:2px 4px 2px 0}
+.kingdom-box{border-radius:14px;padding:14px;border:2px solid var(--line);background:var(--bg);display:grid;gap:6px}
+.kingdom-box.north{border-color:#C94A29}
+.kingdom-box.south{border-color:#0B7A75}
+
+/* MCQ & Exam */
+.lesson-filter{border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;background:var(--bg);text-align:left;display:grid;gap:4px}
+.lesson-filter.active{border-color:var(--sea);background:var(--soft)}
+.q-card{background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:16px;display:grid;gap:10px}
+.q-head{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;font-size:.84rem;color:var(--muted)}
+.q-stem{font-size:1.05rem;font-weight:700;display:grid;gap:4px}
+.opts{display:grid;gap:8px}
+.opt{border:1.5px solid var(--line);border-radius:11px;padding:10px 13px;background:var(--bg);text-align:left;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;font-weight:600}
+.opt:hover:not(:disabled){border-color:var(--sea)}
+.opt.pick-ok{background:var(--good-bg);border-color:var(--good);color:var(--good)}
+.opt.pick-no{background:var(--bad-bg);border-color:var(--bad);color:var(--bad)}
+.opt.reveal-ok{border-color:var(--good);background:var(--good-bg)}
+.hint-box{background:var(--soft);border-left:4px solid var(--amber);padding:9px 12px;border-radius:8px;font-size:.9rem;display:none}
+.hint-box.show{display:block}
+.fb{font-size:.92rem;border-radius:10px;padding:0;min-height:0}
+.fb.ok{background:var(--good-bg);color:var(--good);padding:10px 12px;border:1px solid var(--good)}
+.fb.no{background:var(--bad-bg);color:var(--bad);padding:10px 12px;border:1px solid var(--bad)}
+textarea.export-box{width:100%;min-height:130px;border:1.5px solid var(--line);border-radius:10px;padding:10px;background:var(--bg);font-family:var(--f-mono);font-size:.82rem;resize:vertical}
+.score-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;background:var(--soft);border-radius:12px;padding:12px 14px}
+@media (max-width:520px){
+  .wrap{padding:0 12px}
+  .card,.q-card{padding:13px}
+  .opt{flex-direction:column;align-items:stretch}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="top-row">
+      <div>
+        <div class="kicker">Primary 5 · Social Studies · November Monthly Exam</div>
+        <h1>Social Studies Study Lab <span class="ar-inline">مراجعة الدراسات الاجتماعية</span></h1>
+      </div>
+      <div class="top-actions">
+        <a class="hub-link" href="../../../index.html">← Study Hub</a>
+        <button class="btn ghost small" id="langToggle" type="button" title="Switch between Bilingual and Arabic Exam Mode">Mode: Bilingual (EN+AR)</button>
+        <button class="btn ghost small" id="readAloudBtn" type="button" title="Offline Read-Aloud">🔊 Read Aloud</button>
+        <button class="btn ghost small" id="themeToggle" type="button">🌓 Theme</button>
+      </div>
+    </div>
+    <div class="pill-meta">
+      <span class="pill sea">Exam: Thu 3 Dec 2026</span>
+      <span class="pill">4 Lessons · Unit 1 L4 + Unit 2 L1–L3</span>
+      <span class="pill">48 Bank Questions + 20-Item Mock Exam</span>
+      <span class="pill">100% Offline · Ministry Textbook Grounded</span>
+    </div>
+  </div>
+</header>
+
+<nav class="tabs" aria-label="Study Lab Sections">
+  <div class="wrap" role="tablist">
+    <button class="tab-btn" role="tab" aria-selected="true" data-tab="t-overview">1. Overview &amp; Examples</button>
+    <button class="tab-btn" role="tab" aria-selected="false" data-tab="t-lab">2. Visual Keyword Lab</button>
+    <button class="tab-btn" role="tab" aria-selected="false" data-tab="t-bank">3. Full MCQ Bank <span class="badge" id="bankBadge">0/48</span></button>
+    <button class="tab-btn" role="tab" aria-selected="false" data-tab="t-exam">4. Mock Exam <span class="badge" id="examBadge">0/20</span></button>
+  </div>
+</nav>
+
+<main class="wrap">
+
+<!-- ==================== TAB 1: OVERVIEW & EXAMPLES ==================== -->
+<section class="panel active" id="t-overview">
+  <div class="stack">
+
+    <div class="card accent">
+      <div class="kicker">Exam Scope Map · خريطة المنهج</div>
+      <h2>What Is on Tomorrow’s Exam (4 Lessons)</h2>
+      <div class="tbl-wrap">
+        <table class="scope">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Lesson (EN / AR)</th>
+              <th>Textbook Pages</th>
+              <th>Must-Know Memory Hooks</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="mono">L1</td>
+              <td><span class="en-txt"><strong>Unit 1, Lesson 4:</strong> Natural Plants &amp; Wild Animals</span><span class="ar">النباتات الطبيعية والحيوانات البرية</span></td>
+              <td class="mono">pp. 30–35</td>
+              <td>Nile: Papyrus (paper), Reeds (mats), Cattle egret · Desert: Cactus, Prickly pear, Palms, Camels, Gazelles · Coastal: Figs, Olives, Mangrove, Seagull · Threats &amp; Reserves</td>
+            </tr>
+            <tr>
+              <td class="mono">L2</td>
+              <td><span class="en-txt"><strong>Unit 2, Lesson 1:</strong> Factors of Ancient Egyptian Civilization</span><span class="ar">عوامل قيام الحضارة المصرية القديمة</span></td>
+              <td class="mono">pp. 40–45</td>
+              <td>5 Natural (Nile, Location, Borders, Moderate/Dry Climate, Minerals) · 3 Human (Struggle/Creativity, Strong Army, Central Gov) · Hieroglyphics &amp; Achievements</td>
+            </tr>
+            <tr>
+              <td class="mono">L3</td>
+              <td><span class="en-txt"><strong>Unit 2, Lesson 2:</strong> Prehistoric Ages</span><span class="ar">حياة المصري القديم «عصور ما قبل التاريخ»</span></td>
+              <td class="mono">pp. 46–51</td>
+              <td>Old Stone (caves/fire) → New Stone (Nile/farming/mudbrick) → Metals (copper/iron) → Pre-dynastic (Village→City→Nome→2 Kingdoms) · 4242 BC (On) · 3200 BC (Mena, Men-Nefer)</td>
+            </tr>
+            <tr>
+              <td class="mono">L4</td>
+              <td><span class="en-txt"><strong>Unit 2, Lesson 3:</strong> Historic Ages</span><span class="ar">حياة المصري القديم «العصور التاريخية»</span></td>
+              <td class="mono">pp. 52–57</td>
+              <td>Manetho: 30 Dynasties · Archaic (Narmer Palette) · Old (Djoser, Khufu, Khafre) · Middle (Senusret III Canal, Amenemhat III Dam, Ahmose vs Hyksos) · New (Thutmose III Megiddo, Ramesses II Kadesh &amp; Peace Treaty)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="cite">Source: <code>grade-5/social-studies/sources/ministry/Social_studies_prim5_t1.pdf</code> (verified by page image inspection) &amp; <code>Social_studies_prim5_t1_Assmt.pdf</code>.</p>
+    </div>
+
+    <!-- 5 Flip-to-Check Cumulative Warm-Up Cards -->
+    <div class="card">
+      <div class="kicker">Quick Warm-Up · 5 Flip-to-Check Cards</div>
+      <h2>Tap Each Card to Test Recall First</h2>
+      <div class="grid-3" id="warmupGrid"></div>
+    </div>
+
+    <!-- Modelled + Guided Worked Examples (Step-by-Step Reveal) -->
+    <div class="card">
+      <div class="kicker">Modelled &amp; Guided Examples · أمثلة محلولة خطوة بخطوة</div>
+      <h2>How to Answer “Give Reason (بم تفسر)” &amp; “What Resulted (ما النتائج)”</h2>
+      <p class="muted en-txt">Reveal one step at a time—try saying the keyword aloud before clicking Next Step.</p>
+      <div class="grid-2" id="workedGrid"></div>
+    </div>
+
+    <!-- Unscored Spoken Recall Prompts -->
+    <div class="card">
+      <div class="kicker">2-Minute Spoken Check (Unscored) · أسئلة شفهية سريعة</div>
+      <h2>Say It Out Loud Before Testing</h2>
+      <div class="grid-3">
+        <div class="step-item">
+          <div class="step-num">Prompt 1 · Habitats</div>
+          <p class="en-txt">Name 1 plant and 1 animal for each: Nile Valley, Desert, and Coastal areas.</p>
+          <p class="ar">اذكر نباتًا طبيعيًا وحيوانًا بريًا لكل من: الوادي والدلتا، الصحراء، والمناطق الساحلية.</p>
+        </div>
+        <div class="step-item">
+          <div class="step-num">Prompt 2 · North vs South</div>
+          <p class="en-txt">Compare Kingdom of the North and Kingdom of the South: Capital, Emblem, Crown color, and Deity.</p>
+          <p class="ar">قارن بين مملكة الشمال ومملكة الجنوب من حيث: العاصمة، الشعار، لون التاج، والمعبود.</p>
+        </div>
+        <div class="step-item">
+          <div class="step-num">Prompt 3 · Kings &amp; Kingdoms</div>
+          <p class="en-txt">Match each king to his famous work: Djoser, Khafre, Senusret III, Amenemhat III, Thutmose III, Ramesses II.</p>
+          <p class="ar">اذكر أهم أعمال: زوسر، خفرع، سنوسرت الثالث، أمنمحات الثالث، تحتمس الثالث، رمسيس الثاني.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ==================== TAB 2: VISUAL KEYWORD LAB ==================== -->
+<section class="panel" id="t-lab">
+  <div class="stack">
+
+    <!-- Explorer 1: Habitat Sorter -->
+    <div class="card">
+      <div class="kicker">Tool 1 · Lesson 1 (pp. 30–35)</div>
+      <h2>Egypt’s 3 Natural Habitats Explorer <span class="ar-inline">البيئات الطبيعية في مصر</span></h2>
+      <p class="muted en-txt">Pick a habitat, then reveal each clue step by step.</p>
+      <div class="seg-bar" id="habBtns">
+        <button class="seg-btn active" data-hab="nile" type="button">🌊 Nile Valley, Delta &amp; Fayoum</button>
+        <button class="seg-btn" data-hab="desert" type="button">🏜️ Egyptian Deserts</button>
+        <button class="seg-btn" data-hab="coastal" type="button">🏖️ Coastal Areas</button>
+      </div>
+      <div class="step-box" id="habStage"></div>
+    </div>
+
+    <!-- Explorer 2: Natural vs Human Factors -->
+    <div class="card">
+      <div class="kicker">Tool 2 · Lesson 2 (pp. 40–45)</div>
+      <h2>Civilization Factors Stepper <span class="ar-inline">عوامل قيام الحضارة المصرية</span></h2>
+      <div class="seg-bar" id="facBtns">
+        <button class="seg-btn active" data-fac="natural" type="button">🌿 5 Natural Factors (العوامل الطبيعية)</button>
+        <button class="seg-btn" data-fac="human" type="button">🛡️ 3 Human Factors (العوامل البشرية)</button>
+        <button class="seg-btn" data-fac="fields" type="button">🏛️ 5 Achievement Fields (مجالات الحضارة)</button>
+      </div>
+      <div class="step-box" id="facStage"></div>
+    </div>
+
+    <!-- Explorer 3: Prehistoric Timeline & Two Kingdoms -->
+    <div class="card">
+      <div class="kicker">Tool 3 · Lesson 3 (pp. 46–51)</div>
+      <h2>Prehistoric Ages &amp; Two Kingdoms Comparator <span class="ar-inline">عصور ما قبل التاريخ والمملكتان</span></h2>
+      <div class="seg-bar" id="preBtns">
+        <button class="seg-btn active" data-pre="ages" type="button">🪨 4 Prehistoric Ages in Order</button>
+        <button class="seg-btn" data-pre="kingdoms" type="button">👑 North vs. South Kingdoms</button>
+        <button class="seg-btn" data-pre="unity" type="button">🤝 1st Unity (4242 BC) vs 2nd Unity (3200 BC)</button>
+      </div>
+      <div class="step-box" id="preStage"></div>
+    </div>
+
+    <!-- Explorer 4: Historic Ages & Kings -->
+    <div class="card">
+      <div class="kicker">Tool 4 · Lesson 4 (pp. 52–57)</div>
+      <h2>4 Historic Ages &amp; Kings Timeline <span class="ar-inline">العصور التاريخية وأشهر الملوك</span></h2>
+      <div class="seg-bar" id="hisBtns">
+        <button class="seg-btn active" data-his="archaic" type="button">1. Archaic (1–2)</button>
+        <button class="seg-btn" data-his="old" type="button">2. Old Kingdom (3–6)</button>
+        <button class="seg-btn" data-his="middle" type="button">3. Middle Kingdom (11–12)</button>
+        <button class="seg-btn" data-his="new" type="button">4. New Kingdom (18–20)</button>
+      </div>
+      <div class="step-box" id="hisStage"></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ==================== TAB 3: FULL MCQ BANK ==================== -->
+<section class="panel" id="t-bank">
+  <div class="stack">
+    <div class="card">
+      <div class="top-row">
+        <div>
+          <div class="kicker">Practice Bank · بنك الأسئلة الشامل</div>
+          <h2>48 Verified MCQ &amp; True/False Questions</h2>
+        </div>
+        <div class="top-actions">
+          <button class="btn ghost small" id="bankModeBtn" type="button">View: One-by-One</button>
+          <button class="btn ghost small" id="bankResetBtn" type="button">Reset Bank</button>
+        </div>
+      </div>
+      <div class="grid-4" id="bankFilters"></div>
+    </div>
+    <div id="bankBody" class="stack"></div>
+  </div>
+</section>
+
+<!-- ==================== TAB 4: MOCK EXAM ==================== -->
+<section class="panel" id="t-exam">
+  <div class="stack">
+    <div class="card accent">
+      <div class="top-row">
+        <div>
+          <div class="kicker">Exam Simulation · اختبار تجريبي (اختيار من متعدد وصواب/خطأ)</div>
+          <h2>20-Question November Monthly Mock Exam</h2>
+          <p class="muted en-txt">5 questions from each lesson. First-try score is locked; use Retry Missed Only after finishing.</p>
+        </div>
+        <div class="top-actions">
+          <button class="btn small" id="examRetryMissedBtn" type="button" disabled>Retry Missed Only</button>
+          <button class="btn ghost small" id="examShowAllBtn" type="button">Show All 20</button>
+          <button class="btn ghost small" id="examResetBtn" type="button">Reset Exam</button>
+        </div>
+      </div>
+      <div class="score-bar" id="examScoreBar"></div>
+    </div>
+
+    <div id="examBody" class="stack"></div>
+
+    <div class="card" id="missedReviewCard">
+      <div class="kicker">Parent 2-Minute Verbal Check · مراجعة الأخطاء</div>
+      <h3>Missed Questions + Short Correct Rules (Plain Text)</h3>
+      <textarea class="export-box" id="missedTextBox" readonly></textarea>
+      <div class="top-actions">
+        <button class="btn small" id="copyTextBtn" type="button">Copy Plain-Text List</button>
+        <span id="textCopyFb" class="muted"></span>
+      </div>
+      <h3 style="margin-top:8px">Missed Items JSON (for AI Follow-Up Drills)</h3>
+      <textarea class="export-box" id="missedJsonBox" readonly></textarea>
+      <div class="top-actions">
+        <button class="btn ghost small" id="copyJsonBtn" type="button">Copy JSON</button>
+        <button class="btn ghost small" id="dlJsonBtn" type="button">Download .json</button>
+        <span id="jsonCopyFb" class="muted"></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<script>
+const $ = (s, r=document) => r.querySelector(s);
+const $$ = (s, r=document) => [...r.querySelectorAll(s)];
+const esc = s => String(s).replace(/[&<>"']/g, m => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
+
+/* ===== THEME & LANGUAGE & READ-ALOUD ===== */
+(function initChrome(){
+  const root = document.documentElement;
+  const saved = localStorage.getItem("ss5_theme");
+  if(saved) root.setAttribute("data-theme", saved);
+  $("#themeToggle").addEventListener("click", () => {
+    const cur = root.getAttribute("data-theme") || (matchMedia("(prefers-color-scheme:dark)").matches ? "dark" : "light");
+    const next = cur === "dark" ? "light" : "dark";
+    root.setAttribute("data-theme", next);
+    localStorage.setItem("ss5_theme", next);
+  });
+  $("#langToggle").addEventListener("click", () => {
+    const arOnly = document.body.classList.toggle("ar-only");
+    $("#langToggle").textContent = arOnly ? "Mode: Arabic Only (عربي)" : "Mode: Bilingual (EN+AR)";
+  });
+  let speaking = false;
+  $("#readAloudBtn").addEventListener("click", () => {
+    if(!("speechSynthesis" in window)) return;
+    if(speaking){ window.speechSynthesis.cancel(); speaking = false; $("#readAloudBtn").textContent = "🔊 Read Aloud"; return; }
+    const active = $(".panel.active");
+    const txt = (active ? active.innerText : document.body.innerText).replace(/\s+/g," ").slice(0, 1400);
+    const u = new SpeechSynthesisUtterance(txt);
+    u.lang = document.body.classList.contains("ar-only") ? "ar-EG" : "en-US";
+    u.rate = 0.95;
+    u.onend = u.onerror = () => { speaking = false; $("#readAloudBtn").textContent = "🔊 Read Aloud"; };
+    speaking = true;
+    $("#readAloudBtn").textContent = "⏹ Stop Reading";
+    window.speechSynthesis.speak(u);
+  });
+})();
+
+/* ===== TABS ===== */
+$$(".tab-btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    $$(".tab-btn").forEach(b => b.setAttribute("aria-selected", b === btn ? "true" : "false"));
+    $$(".panel").forEach(p => p.classList.toggle("active", p.id === btn.dataset.tab));
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+});
+
+/* ===== TAB 1: WARM-UP FLIP CARDS ===== */
+const WARMUPS = [
+  { tag:"L1 · Plants (p. 31–32)", qEn:"Where do Papyrus, Cactus, and Mangrove grow?", qAr:"أين ينمو كل من: البردي، الصبار، والمانجروف؟", aEn:"Papyrus → Nile Valley & swamps (paper). Cactus → Desert (long roots). Mangrove → Coastal areas (salty sandy soil).", aAr:"البردي ← الوادي والدلتا (الورق) · الصبار ← الصحراء (جذور طويلة) · المانجروف ← المناطق الساحلية (ملوحة وتربة رملية)." },
+  { tag:"L2 · Climate (p. 41)", qEn:"How did Egypt’s DRY climate help civilization?", qAr:"بم تفسر: أهمية المناخ الجاف للحضارة المصرية؟", aEn:"The dry climate preserved Ancient Egyptian monuments until today.", aAr:"ساعد المناخ الجاف على بقاء آثار المصريين القدماء خالدة حتى الآن." },
+  { tag:"L3 · Prehistoric Order (p. 47–48)", qEn:"Put the 4 Prehistoric Ages in order from oldest to newest.", qAr:"رتب عصور ما قبل التاريخ من الأقدم للأحدث:", aEn:"1) Old Stone Age → 2) New Stone Age → 3) Metals Age → 4) Pre-dynastic Age.", aAr:"١- العصر الحجري القديم ← ٢- العصر الحجري الحديث ← ٣- عصر المعادن ← ٤- عصر ما قبل الأسرات." },
+  { tag:"L3 · Two Kingdoms (p. 49)", qEn:"Capital & Crown of North vs. South Kingdom?", qAr:"ما عاصمة ولون تاج مملكة الشمال ومملكة الجنوب؟", aEn:"North (Lower Egypt): Buto · Red Crown · Papyrus · Cobra. South (Upper Egypt): Nekheb · White Crown · Lotus · Vulture.", aAr:"الشمال: بوتو · تاج أحمر · البردي · الكوبرا. | الجنوب: نخب · تاج أبيض · اللوتس · أنثى النسر." },
+  { tag:"L4 · 3 Kingdom Nicknames (p. 53–55)", qEn:"What are the nicknames of the Old, Middle, and New Kingdoms?", qAr:"بم لُقّب كل من: الدولة القديمة، الوسطى، والحديثة؟", aEn:"Old = Pyramid Builders (بناة الأهرامات) · Middle = Economic Prosperity (الرخاء الاقتصادي) · New = Military Glory (المجد الحربي).", aAr:"القديمة: بناة الأهرامات · الوسطى: الرخاء الاقتصادي · الحديثة: المجد الحربي." }
+];
+$("#warmupGrid").innerHTML = WARMUPS.map((w, i) => `
+  <button class="flip-card" type="button" data-i="${i}">
+    <span class="flip-tag">${esc(w.tag)}</span>
+    <span class="en-txt"><strong>${esc(w.qEn)}</strong></span>
+    <span class="ar">${esc(w.qAr)}</span>
+    <span class="muted" style="font-size:.82rem">Tap to flip ↻</span>
+    <div class="flip-ans">
+      <div class="en-txt">${esc(w.aEn)}</div>
+      <div class="ar" style="color:var(--sea);margin-top:4px">${esc(w.aAr)}</div>
+    </div>
+  </button>
+`).join("");
+$$(".flip-card").forEach(c => c.addEventListener("click", () => c.classList.toggle("flipped")));
+
+/* ===== TAB 1: WORKED EXAMPLES (STEP-BY-STEP, NO SPOILERS) ===== */
+const WORKED = [
+  {
+    titleEn:"L1 · Why do desert plants survive heat & scarce rain?",
+    titleAr:"بم تفسر: قدرة النباتات الصحراوية على تحمل الحرارة وقلة الأمطار؟",
+    cite:"Textbook p. 31",
+    steps:[
+      { en:"Step 1 — Spot the environment: Egyptian Deserts have high heat and scarce rain.", ar:"الخطوة ١: حدد البيئة ← الصحراء (حرارة مرتفعة وقلة أمطار)." },
+      { en:"Step 2 — Recall the plant adaptation: How do they reach water underground?", ar:"الخطوة ٢: كيف تصل للماء؟ ← عبر جذورها الطويلة." },
+      { en:"Final Answer: Through their long roots that reach groundwater (like cactus, prickly pear, and palms).", ar:"الإجابة النموذجية: من خلال جذورها الطويلة لتصل إلى المياه الجوفية (مثل الصبار والتين الشوكي والنخيل)." }
+    ]
+  },
+  {
+    titleEn:"L2 · What resulted from Egypt’s natural borders?",
+    titleAr:"ما النتائج المترتبة على: تمتع مصر بحدود طبيعية آمنة؟",
+    cite:"Textbook p. 41",
+    steps:[
+      { en:"Step 1 — Name the borders: Mediterranean Sea, Red Sea, and vast Egyptian deserts.", ar:"الخطوة ١: الحدود هي البحر المتوسط والأحمر والصحاري الشاسعة." },
+      { en:"Step 2 — Think of protection: What did they stop?", ar:"الخطوة ٢: منعت الغزاة من دخول مصر بسهولة." },
+      { en:"Final Answer: Helped protect Egypt from invaders and provided security and stability.", ar:"الإجابة النموذجية: ساعدت على حماية بلادهم من الغزاة، ووفرت لهم الأمن والاستقرار." }
+    ]
+  },
+  {
+    titleEn:"L3 · Why did the Ancient Egyptian move from plateaus to the Nile?",
+    titleAr:"بم تفسر: نزول المصري القديم من الهضاب إلى وادي النيل؟",
+    cite:"Textbook p. 47 & p. 51",
+    steps:[
+      { en:"Step 1 — Identify the age: End of Old Stone Age → start of New Stone Age.", ar:"الخطوة ١: حدث ذلك في العصر الحجري الحديث." },
+      { en:"Step 2 — Recall the trigger: What happened to the plateaus?", ar:"الخطوة ٢: ماذا حدث للهضاب؟ ← حلّ بها الجفاف." },
+      { en:"Final Answer: Due to drought on the plateaus (جفاف الهضاب), so he settled on the Nile banks and learned farming.", ar:"الإجابة النموذجية: بسبب جفاف الهضاب، فاستقر على ضفاف النيل وعرف الزراعة وتربية الحيوانات." }
+    ]
+  },
+  {
+    titleEn:"L4 · Why did Senusret III dig Sesostris Canal & Amenemhat III build El-Lahun Dam?",
+    titleAr:"بم تفسر: حفر قناة سيزوستريس وبناء سد اللاهون في الدولة الوسطى؟",
+    cite:"Textbook p. 54 & p. 57",
+    steps:[
+      { en:"Step 1 — Sesostris Canal (Senusret III): Links the Red Sea and the Nile River.", ar:"الخطوة ١: قناة سيزوستريس (سنوسرت الثالث) تربط البحر الأحمر بنهر النيل." },
+      { en:"Step 2 — El-Lahun Dam (Amenemhat III): Built at the entrance of Lake Moeris (Qarun) in Fayoum.", ar:"الخطوة ٢: سد اللاهون (أمنمحات الثالث) عند مدخل بحيرة موريس (قارون) بالفيوم." },
+      { en:"Final Answer: Canal → facilitate trade between Red Sea & Mediterranean. Dam → protect farmlands from floods & store water.", ar:"الإجابة النموذجية: القناة لتسهيل التجارة بين البحرين الأحمر والمتوسط · السد لحماية الأراضي الزراعية من الفيضانات وتخزين المياه." }
+    ]
+  }
+];
+const workedState = WORKED.map(() => 0);
+function renderWorked(){
+  $("#workedGrid").innerHTML = WORKED.map((w, idx) => {
+    const shown = workedState[idx];
+    const items = w.steps.slice(0, shown + 1).map((st, sIdx) => `
+      <div class="step-item">
+        <div class="step-num">${sIdx === w.steps.length - 1 ? "✓ Model Answer" : "Guided Clue"}</div>
+        <div class="en-txt">${esc(st.en)}</div>
+        <div class="ar">${esc(st.ar)}</div>
+      </div>
+    `).join("");
+    return `
+      <div class="step-box">
+        <div>
+          <strong class="en-txt">${esc(w.titleEn)}</strong>
+          <span class="ar" style="color:var(--sea)">${esc(w.titleAr)}</span>
+          <div class="cite">${esc(w.cite)}</div>
+        </div>
+        ${items}
+        <div class="top-actions">
+          <button class="btn small" type="button" data-w="${idx}" data-act="next" ${shown >= w.steps.length - 1 ? "disabled" : ""}>Reveal Next Step (${shown+1}/${w.steps.length})</button>
+          <button class="btn ghost small" type="button" data-w="${idx}" data-act="reset">Reset</button>
+        </div>
+      </div>
+    `;
+  }).join("");
+  $$("[data-w]", $("#workedGrid")).forEach(b => {
+    b.addEventListener("click", () => {
+      const i = Number(b.dataset.w);
+      workedState[i] = b.dataset.act === "next" ? Math.min(WORKED[i].steps.length - 1, workedState[i] + 1) : 0;
+      renderWorked();
+    });
+  });
+}
+renderWorked();
+
+/* ===== TAB 2: VISUAL KEYWORD LAB ===== */
+const HAB_DATA = {
+  nile: {
+    title:"Nile Valley, Delta & Fayoum Depression · وادي النيل والدلتا ومنخفض الفيوم (p. 31)",
+    steps:[
+      { lbl:"Conditions · الظروف", en:"Fertile soil + Fresh water (التربة الخصبة والماء العذب).", ar:"وفرة التربة الخصبة والماء العذب." },
+      { lbl:"Natural Plants · النباتات الطبيعية", en:"Papyrus (نبات البردي: swamps & Nile banks → making paper) · Reeds (نبات البوص: canal banks → making mats).", ar:"نبات البردي (المستنقعات وضفاف النيل ← صناعة الورق) · نبات البوص (جوانب الترع ← صناعة الحصير)." },
+      { lbl:"Wild Animals & Birds · الحيوانات والطيور", en:"Cattle egret (أبو قردان), mice/rodents (الفئران), wolves & foxes (الذئاب والثعالب — harmed by farming activities).", ar:"طائر أبو قردان، القوارض (الفئران)، والذئاب والثعالب (تأثرت سلبًا بالأنشطة الزراعية)." }
+    ]
+  },
+  desert: {
+    title:"Egyptian Deserts · الصحاري المصرية (p. 31)",
+    steps:[
+      { lbl:"Adaptation · التكيف", en:"High heat + scarce rain → plants have LONG ROOTS (جذور طويلة) to reach groundwater.", ar:"ارتفاع الحرارة وقلة الأمطار ← جذور طويلة لتصل إلى المياه الجوفية." },
+      { lbl:"Natural Plants · النباتات الطبيعية", en:"Cactus (الصبار), Prickly pear (التين الشوكي), Date palms (النخيل).", ar:"الصبار، التين الشوكي، والنخيل." },
+      { lbl:"Wild Animals · الحيوانات البرية", en:"Camels (الإبل), Reptiles (الزواحف), Gazelles (الغزلان) — all tolerate hunger and thirst.", ar:"الإبل، الزواحف، والغزلان (تتحمل الجوع والعطش)." }
+    ]
+  },
+  coastal: {
+    title:"Coastal Areas · المناطق الساحلية (p. 32)",
+    steps:[
+      { lbl:"Conditions · الظروف", en:"Plants tolerate high salinity (ارتفاع نسبة الأملاح) and sandy soil (التربة الرملية).", ar:"تتحمل ارتفاع نسبة الأملاح والتربة الرملية." },
+      { lbl:"Natural Plants · النباتات الطبيعية", en:"Fruit trees: Figs & Olives (التين والزيتون) · Grazing plants (النباتات الرعوية) · Shrubby trees: Mangrove (أشجار المانجروف).", ar:"نباتات مثمرة (التين والزيتون) · نباتات رعوية · أشجار المانجروف." },
+      { lbl:"Wild Animals & Birds · الحيوانات والطيور", en:"Foxes (الثعالب), Wild rabbits (الأرانب البرية), Seagulls (طائر النورس).", ar:"الثعالب، الأرانب البرية، وطائر النورس." }
+    ]
+  }
+};
+let curHab = "nile", habStep = 0;
+function renderHab(){
+  const d = HAB_DATA[curHab];
+  $("#habStage").innerHTML = `
+    <strong>${esc(d.title)}</strong>
+    ${d.steps.slice(0, habStep + 1).map(s => `<div class="step-item"><div class="step-num">${esc(s.lbl)}</div><div class="en-txt">${esc(s.en)}</div><div class="ar">${esc(s.ar)}</div></div>`).join("")}
+    <div class="top-actions">
+      <button class="btn small" id="habNext" type="button" ${habStep >= d.steps.length - 1 ? "disabled" : ""}>Reveal Next Clue (${habStep+1}/${d.steps.length})</button>
+      <button class="btn ghost small" id="habAll" type="button">Show All</button>
+    </div>
+  `;
+  $("#habNext").onclick = () => { habStep++; renderHab(); };
+  $("#habAll").onclick = () => { habStep = d.steps.length - 1; renderHab(); };
+}
+$$("#habBtns .seg-btn").forEach(b => b.addEventListener("click", () => {
+  $$("#habBtns .seg-btn").forEach(x => x.classList.toggle("active", x === b));
+  curHab = b.dataset.hab; habStep = 0; renderHab();
+}));
+renderHab();
+
+const FAC_DATA = {
+  natural: [
+    { lbl:"1. Nile River · نهر النيل", en:"Farming, settlement, unity & cooperation (bridges/dams), North–South link.", ar:"الزراعة والاستقرار، والوحدة والتعاون، والتواصل بين الشمال والجنوب." },
+    { lbl:"2. Geographic Location · الموقع الجغرافي", en:"Crossroads of the 3 Old World continents → cultural exchange.", ar:"ملتقى قارات العالم القديم الثلاث ← التأثير والتأثر بالحضارات." },
+    { lbl:"3. Natural Borders · الحدود الطبيعية", en:"Mediterranean, Red Sea, vast deserts → protection from invaders, security & stability.", ar:"البحران المتوسط والأحمر والصحاري ← الحماية من الغزاة والأمن والاستقرار." },
+    { lbl:"4. Moderate & Dry Climate · المناخ المعتدل والجاف", en:"Moderate → innovation & work. Dry → preserved monuments until today.", ar:"المعتدل للابتكار والعمل · الجاف لبقاء الآثار خالدة حتى الآن." },
+    { lbl:"5. Natural Resources · الثروات الطبيعية", en:"Minerals & rocks → pyramids, statues, ornaments & jewelry.", ar:"المعادن والصخور ← بناء الأهرامات ونحت التماثيل وصناعة الحلي." }
+  ],
+  human: [
+    { lbl:"1. Struggle & Creativity · كفاح وإبداع المصريين", en:"Invested natural resources with hard work, mastery & love of knowledge.", ar:"استثمروا الموارد بالإبداع وإتقان العمل وحب العلم والمعرفة." },
+    { lbl:"2. Strong Army · الجيش المصري", en:"One of the oldest armies → protected the country, ensured stability & unity.", ar:"من أقدم الجيوش ← حماية البلاد واستقرارها ووحدة أراضيها." },
+    { lbl:"3. Central Government · الحكومة المركزية", en:"Managed state affairs, cared for citizens’ interests & followed up projects.", ar:"إدارة شئون البلاد، ورعاية مصالح المواطنين، ومتابعة المشروعات." }
+  ],
+  fields: [
+    { lbl:"Political · سياسيًا", en:"First people in the world to know political unity.", ar:"أول شعوب العالم معرفة للوحدة السياسية." },
+    { lbl:"Social · اجتماعيًا", en:"Social cohesion from family ties & political stability.", ar:"الترابط الاجتماعي الناتج عن الترابط الأسري والاستقرار السياسي." },
+    { lbl:"Religious · دينيًا", en:"Moral values & belief in life after death.", ar:"التمسك بالقيم والأخلاق الحميدة، والإيمان بالحياة بعد الموت." },
+    { lbl:"Cultural · ثقافيًا", en:"Arts & sciences after knowing Hieroglyphic writing.", ar:"الفنون والعلوم بعد معرفتهم للكتابة الهيروغليفية." },
+    { lbl:"Economic · اقتصاديًا", en:"Irrigation systems, crafts (pottery, weaving, jewelry), thriving trade.", ar:"تطوير نظم الري، والصناعات (الفخار والنسيج والحلي)، وازدهار التجارة." }
+  ]
+};
+let curFac = "natural", facStep = 0;
+function renderFac(){
+  const arr = FAC_DATA[curFac];
+  $("#facStage").innerHTML = `
+    ${arr.slice(0, facStep + 1).map(s => `<div class="step-item"><div class="step-num">${esc(s.lbl)}</div><div class="en-txt">${esc(s.en)}</div><div class="ar">${esc(s.ar)}</div></div>`).join("")}
+    <div class="top-actions">
+      <button class="btn small" id="facNext" type="button" ${facStep >= arr.length - 1 ? "disabled" : ""}>Reveal Next (${facStep+1}/${arr.length})</button>
+      <button class="btn ghost small" id="facAll" type="button">Show All</button>
+    </div>
+  `;
+  $("#facNext").onclick = () => { facStep++; renderFac(); };
+  $("#facAll").onclick = () => { facStep = arr.length - 1; renderFac(); };
+}
+$$("#facBtns .seg-btn").forEach(b => b.addEventListener("click", () => {
+  $$("#facBtns .seg-btn").forEach(x => x.classList.toggle("active", x === b));
+  curFac = b.dataset.fac; facStep = 0; renderFac();
+}));
+renderFac();
+
+let curPre = "ages", preStep = 0;
+const PRE_AGES = [
+  { lbl:"1. Old Stone Age · العصر الحجري القديم (p. 47)", en:"Lived on plateaus (الهضاب) & caves (الكهوف) · Roaming for hunting & fruit gathering · Stone tools · Discovered FIRE (النار).", ar:"عاش فوق الهضاب وسكن الكهوف · التنقل والترحال لصيد الحيوانات وجمع الثمار · أدوات من الحجارة · اكتشف النار." },
+  { lbl:"2. New Stone Age · العصر الحجري الحديث (p. 47)", en:"Descended to Nile banks after plateau drought · Learned FARMING & animal raising · Pottery & stone tools · Mudbrick houses (الطوب اللبن).", ar:"نزل لضفاف النيل بعد جفاف الهضاب · عرف الزراعة وتربية الحيوانات · أدوات من الفخار والحجارة · منازل من الطوب اللبن." },
+  { lbl:"3. Metals Age · عصر المعادن (p. 48)", en:"Life became MORE STABLE · Discovered IRON & COPPER (الحديد والنحاس) for tools · Note: Turin Papyrus = oldest map (Wadi Hammamat gold mines).", ar:"أصبحت حياته أكثر استقرارًا · اكتشف الحديد والنحاس لصناعة أدواته · (بردية تورين: أقدم خريطة لمناجم الذهب بوادي الحمامات)." },
+  { lbl:"4. Pre-dynastic Age · عصر ما قبل الأسرات (p. 48–49)", en:"Steps toward unity: Village (القرية) → City (المدينة: ruler, wall, army) → Nome/Region (الإقليم: deity, emblem, capital, ruler, army) → Two Kingdoms.", ar:"تدرج الوحدة: القرية ← المدينة (حاكم وسور وجيش) ← الإقليم (معبود وشعار وعاصمة وحاكم وجيش) ← مملكتان." }
+];
+function renderPre(){
+  if(curPre === "ages"){
+    $("#preStage").innerHTML = `
+      ${PRE_AGES.slice(0, preStep + 1).map(s => `<div class="step-item"><div class="step-num">${esc(s.lbl)}</div><div class="en-txt">${esc(s.en)}</div><div class="ar">${esc(s.ar)}</div></div>`).join("")}
+      <div class="top-actions">
+        <button class="btn small" id="preNext" type="button" ${preStep >= PRE_AGES.length - 1 ? "disabled" : ""}>Reveal Next Age (${preStep+1}/4)</button>
+        <button class="btn ghost small" id="preAll" type="button">Show All 4</button>
+      </div>
+    `;
+    $("#preNext").onclick = () => { preStep++; renderPre(); };
+    $("#preAll").onclick = () => { preStep = PRE_AGES.length - 1; renderPre(); };
+  } else if(curPre === "kingdoms"){
+    $("#preStage").innerHTML = `
+      <div class="grid-2">
+        <div class="kingdom-box north">
+          <div class="step-num" style="color:var(--coral)">Kingdom of the North (Lower Egypt) · مملكة الشمال (الوجه البحري)</div>
+          <div><span class="kw-chip">Capital: Buto (بوتو)</span></div>
+          <div><span class="kw-chip">Emblem: Papyrus (نبات البردي)</span></div>
+          <div><span class="kw-chip">Crown: Red (أحمر)</span></div>
+          <div><span class="kw-chip">Deity: Cobra (ثعبان الكوبرا)</span></div>
+        </div>
+        <div class="kingdom-box south">
+          <div class="step-num">Kingdom of the South (Upper Egypt) · مملكة الجنوب (الوجه القبلي)</div>
+          <div><span class="kw-chip">Capital: Nekheb (نخب)</span></div>
+          <div><span class="kw-chip">Emblem: Lotus Flower (زهرة اللوتس)</span></div>
+          <div><span class="kw-chip">Crown: White (أبيض)</span></div>
+          <div><span class="kw-chip">Deity: Vulture (أنثى النسر)</span></div>
+        </div>
+      </div>
+    `;
+  } else {
+    $("#preStage").innerHTML = `
+      <div class="grid-2">
+        <div class="step-item">
+          <div class="step-num">First Unity · الوحدة الأولى (4242 BC)</div>
+          <div class="en-txt">Led by <strong>Kingdom of the North</strong> · Capital: <strong>On / Heliopolis</strong> (Ain Shams today) · Soon failed and Egypt split again.</div>
+          <div class="ar">نجحت مملكة الشمال عام ٤٢٤٢ ق.م · العاصمة: أون هليوبوليس (عين شمس حاليًا) · فشلت سريعًا وانقسمت البلاد لمملكتين.</div>
+        </div>
+        <div class="step-item">
+          <div class="step-num">Second Unity · الوحدة الثانية (3200 BC)</div>
+          <div class="en-txt">Led by <strong>King Narmer (Mena)</strong>, ruler of <strong>Thebes (Luxor)</strong> · Built capital <strong>Men-Nefer</strong> (Memphis) · Lasted!</div>
+          <div class="ar">استطاع الملك نعرمر (مينا) حاكم طيبة (الأقصر حاليًا) توحيد البلاد عام ٣٢٠٠ ق.م وبنى مدينة «من – نفر» عاصمة للبلاد.</div>
+        </div>
+      </div>
+    `;
+  }
+}
+$$("#preBtns .seg-btn").forEach(b => b.addEventListener("click", () => {
+  $$("#preBtns .seg-btn").forEach(x => x.classList.toggle("active", x === b));
+  curPre = b.dataset.pre; preStep = 0; renderPre();
+}));
+renderPre();
+
+const HIS_DATA = {
+  archaic: {
+    title:"Archaic Period · العصر العتيق (Dynasties 1–2 · p. 52)",
+    items:[
+      { lbl:"Founder · المؤسس", en:"King Narmer (Mena) — Founder of Dynasty 1 & Unifier of the Two Lands.", ar:"الملك نعرمر (مينا) مؤسس الأسرة الأولى وموحد القطرين." },
+      { lbl:"Key Record · الأثر", en:"Recorded his victory over the North on the Narmer Palette (لوحة نعرمر).", ar:"سجّل انتصاراته على مملكة الشمال على لوحة نعرمر." },
+      { lbl:"State Building · بناء الدولة", en:"Oldest central government in history in Men-Nefer + strong army to protect Egypt.", ar:"أقدم حكومة مركزية في التاريخ بمدينة «من – نفر» + جيش قوي يحمي البلاد." }
+    ]
+  },
+  old: {
+    title:"Old Kingdom · عصر الدولة القديمة (Dynasties 3–6 · p. 53) — Age of Pyramid Builders",
+    items:[
+      { lbl:"King Djoser · الملك زوسر", en:"Built the FIRST pyramid in history: Step Pyramid of Djoser (هرم زوسر المدرج).", ar:"صاحب أول هرم في التاريخ المعروف بهرم زوسر المدرج." },
+      { lbl:"King Khufu · الملك خوفو", en:"Owner of the Great Pyramid (الهرم الأكبر), one of the Seven Wonders of the Ancient World.", ar:"صاحب الهرم الأكبر الذي يُعد من عجائب الدنيا السبع القديمة." },
+      { lbl:"King Khafre · الملك خفرع", en:"Owner of the Middle Pyramid (الهرم الأوسط) and the Great Sphinx (تمثال أبو الهول).", ar:"صاحب الهرم الأوسط وتمثال أبو الهول." },
+      { lbl:"Why It Ended · نهاية العصر", en:"Weak central government, spread of chaos, and attacks from outside.", ar:"ضعف الحكومة المركزية وانتشار الفوضى وتعرضت البلاد لهجمات من الخارج." }
+    ]
+  },
+  middle: {
+    title:"Middle Kingdom · عصر الدولة الوسطى (Dynasties 11–12 · p. 54) — Age of Economic Prosperity",
+    items:[
+      { lbl:"King Senusret III · الملك سنوسرت الثالث", en:"Dug Sesostris Canal (قناة سيزوستريس) linking the Red Sea & Nile to facilitate trade between Red Sea & Mediterranean.", ar:"حفر قناة سيزوستريس لتربط بين البحر الأحمر ونهر النيل لتسهيل التجارة." },
+      { lbl:"King Amenemhat III · الملك أمنمحات الثالث", en:"Built El-Lahun Dam (سد اللاهون) at Lake Moeris (Qarun) in Fayoum to protect farmlands from floods & store water.", ar:"شيّد سد اللاهون عند مدخل بحيرة موريس (قارون) بالفيوم لحماية الأراضي وتخزين المياه." },
+      { lbl:"Hyksos & Liberation · الهكسوس والتحرير", en:"Chaos → Hyksos invaded (capital: Avaris / أواريس). Princes of Thebes fought back: Queen Ahhotep encouraged her son Ahmose after Seqenenre & Kamose died → Ahmose expelled the Hyksos!", ar:"انتشار الفوضى ← غزو الهكسوس (عاصمتهم أواريس). شجعت الملكة إياح حتب ابنها أحمس بعد وفاة زوجها سقنن رع وابنها كامس فطرد أحمس الهكسوس." }
+    ]
+  },
+  new: {
+    title:"New Kingdom · عصر الدولة الحديثة (Dynasties 18–20 · p. 55) — Age of Military Glory",
+    items:[
+      { lbl:"King Thutmose III · الملك تحتمس الثالث", en:"Battle of Megiddo (معركة مجدو): defeated rebel Asian princes in Palestine (فلسطين).", ar:"قاد معركة مجدو ضد أمراء آسيا المتمردين وانتصر عليهم في فلسطين." },
+      { lbl:"King Ramesses II · الملك رمسيس الثاني", en:"Battle of Kadesh (معركة قادش) against the Hittites in Syria (سوريا) + signed the FIRST documented peace treaty in history (أول معاهدة سلام موثقة في التاريخ).", ar:"قاد معركة قادش ضد الحيثيين في سوريا، وعقد مع ملك الحيثيين أول معاهدة سلام موثقة في التاريخ." },
+      { lbl:"Why It Ended · نهاية العصر", en:"Weak rulers, foreign interference, economic decline, internal conflicts → Persian control (سيطرة الفرس).", ar:"حكام ضعفاء وتدخلات خارجية وتدهور اقتصادي وصراعات داخلية ← وقوع مصر تحت سيطرة الفرس." }
+    ]
+  }
+};
+let curHis = "archaic", hisStep = 0;
+function renderHis(){
+  const d = HIS_DATA[curHis];
+  $("#hisStage").innerHTML = `
+    <strong>${esc(d.title)}</strong>
+    ${d.items.slice(0, hisStep + 1).map(s => `<div class="step-item"><div class="step-num">${esc(s.lbl)}</div><div class="en-txt">${esc(s.en)}</div><div class="ar">${esc(s.ar)}</div></div>`).join("")}
+    <div class="top-actions">
+      <button class="btn small" id="hisNext" type="button" ${hisStep >= d.items.length - 1 ? "disabled" : ""}>Reveal Next (${hisStep+1}/${d.items.length})</button>
+      <button class="btn ghost small" id="hisAll" type="button">Show All</button>
+    </div>
+  `;
+  $("#hisNext").onclick = () => { hisStep++; renderHis(); };
+  $("#hisAll").onclick = () => { hisStep = d.items.length - 1; renderHis(); };
+}
+$$("#hisBtns .seg-btn").forEach(b => b.addEventListener("click", () => {
+  $$("#hisBtns .seg-btn").forEach(x => x.classList.toggle("active", x === b));
+  curHis = b.dataset.his; hisStep = 0; renderHis();
+}));
+renderHis();
+
+/* ===== FULL 48-QUESTION VERIFIED BANK (12 PER LESSON) ===== */
+const LESSONS = [
+  { id:"all", name:"All 4 Lessons", ar:"كل الدروس" },
+  { id:"L1", name:"L1: Plants & Animals", ar:"النباتات والحيوانات" },
+  { id:"L2", name:"L2: Civilization Factors", ar:"عوامل قيام الحضارة" },
+  { id:"L3", name:"L3: Prehistoric Ages", ar:"ما قبل التاريخ" },
+  { id:"L4", name:"L4: Historic Ages", ar:"العصور التاريخية" }
+];
+
+const BANK = [
+  /* ===== L1: Natural Plants & Wild Animals (12 items, pp. 30-35) ===== */
+  { id:"L1-01", lesson:"L1", type:"TF", cite:"p. 30",
+    en:"True or False: A natural plant grows without human intervention.",
+    ar:"صواب أم خطأ: النبات الطبيعي هو النبات الذي ينمو دون تدخل من الإنسان.",
+    opts:[["True","صواب"],["False","خطأ"]], ans:0,
+    hint:"Check the definition box on p. 30 (مفاهيم أتعلمها).",
+    rule:"Natural plants grow naturally without human planting or care (p. 30)." },
+  { id:"L1-02", lesson:"L1", type:"TF", cite:"p. 31 & p. 35",
+    en:"True or False: Papyrus grows in swamps and on the banks of the Nile.",
+    ar:"صواب أم خطأ: نبات البردي ينمو في المستنقعات وعلى ضفاف النيل.",
+    opts:[["True","صواب"],["False","خطأ"]], ans:0,
+    hint:"Remember where Ancient Egyptians found Papyrus to make paper.",
+    rule:"Papyrus (البردي) is an aquatic plant growing in swamps and on Nile banks (p. 31)." },
+  { id:"L1-03", lesson:"L1", type:"TF", cite:"p. 32 & p. 35",
+    en:"True or False: Mangrove trees grow in the agricultural lands of the Nile Valley.",
+    ar:"صواب أم خطأ: تنمو أشجار المانجروف في المناطق الزراعية في وادي النيل.",
+    opts:[["True","صواب"],["False","خطأ"]], ans:1,
+    hint:"Which habitat has high salinity and sandy soil?",
+    rule:"Mangrove trees grow in COASTAL areas (المناطق الساحلية), not the Nile Valley (p. 32)." },
+  { id:"L1-04", lesson:"L1", type:"TF", cite:"p. 32 & p. 35",
+    en:"True or False: Some natural plants are used in making medicines and cosmetics.",
+    ar:"صواب أم خطأ: تُستخدم بعض النباتات الطبيعية في صناعة الأدوية ومستحضرات التجميل.",
+    opts:[["True","صواب"],["False","خطأ"]], ans:0,
+    hint:"Think about the 5 uses of natural plants on p. 32.",
+    rule:"Natural plants are used in medicines, perfumes, and cosmetics (p. 32)." },
+  { id:"L1-05", lesson:"L1", type:"TF", cite:"p. 33 & p. 35",
+    en:"True or False: The state seeks to remove natural plants to grow agricultural crops instead.",
+    ar:"صواب أم خطأ: تسعى الدولة إلى إزالة النباتات الطبيعية لزراعة المحاصيل الزراعية بدلًا منها.",
+    opts:[["True","صواب"],["False","خطأ"]], ans:1,
+    hint:"Removing natural plants is listed under THREATS, not state efforts!",
+    rule:"The state PROTECTS natural plants through laws, awareness, and natural reserves (p. 33)." },
+  { id:"L1-06", lesson:"L1", type:"TF", cite:"p. 31 & p. 35",
+    en:"True or False: Reptiles are among the wild animals that live in desert areas.",
+    ar:"صواب أم خطأ: الزواحف من الحيوانات البرية التي تعيش في المناطق الصحراوية.",
+    opts:[["True","صواب"],["False","خطأ"]], ans:0,
+    hint:"Desert animals: camels, reptiles, gazelles.",
+    rule:"Camels, reptiles (الزواحف), and gazelles live in Egypt’s deserts (p. 31)." },
+  { id:"L1-07", lesson:"L1", type:"MCQ", cite:"p. 31",
+    en:"Which plant grows along canal banks and is used in making mats (الحصير)?",
+    ar:"أي النباتات ينمو على جوانب الترع ويُستخدم في صناعة الحصير؟",
+    opts:[["Papyrus","نبات البردي"],["Reeds","نبات البوص"],["Mangrove","أشجار المانجروف"],["Cactus","الصبار"]], ans:1,
+    hint:"Papyrus = paper (الورق); the other Nile plant = mats (الحصير).",
+    rule:"Reeds (نبات البوص) grow along canals and are used to make mats (p. 31)." },
+  { id:"L1-08", lesson:"L1", type:"MCQ", cite:"p. 31",
+    en:"How do Egyptian desert plants adapt to high heat and scarce rain?",
+    ar:"كيف تتكيف النباتات الصحراوية مع ارتفاع الحرارة وقلة الأمطار؟",
+    opts:[["Floating on swamps","الطفو في المستنقعات"],["Long roots reaching groundwater","جذور طويلة تصل للمياه الجوفية"],["Growing in salty soil","النمو في تربة مالحة"],["Broad thin leaves","أوراق عريضة رقيقة"]], ans:1,
+    hint:"Water in the desert is deep underground.",
+    rule:"Desert plants (cactus, prickly pear, palms) have long roots to reach groundwater (p. 31)." },
+  { id:"L1-09", lesson:"L1", type:"MCQ", cite:"p. 32",
+    en:"Which wild bird is famous in Egypt’s coastal areas?",
+    ar:"أي الطيور البرية يعيش في المناطق الساحلية بمصر؟",
+    opts:[["Cattle egret","أبو قردان"],["Seagull","طائر النورس"],["Falcon","الصقر"],["Ostrich","النعام"]], ans:1,
+    hint:"Cattle egret is in the Nile Valley; which bird lives by the sea?",
+    rule:"Seagulls (طائر النورس), foxes, and wild rabbits live in coastal areas (p. 32)." },
+  { id:"L1-10", lesson:"L1", type:"MCQ", cite:"p. 32",
+    en:"Which pair of fruit trees grows naturally in Egypt’s coastal areas?",
+    ar:"أي النباتات المثمرة تنمو في المناطق الساحلية بمصر؟",
+    opts:[["Figs and Olives","التين والزيتون"],["Papyrus and Reeds","البردي والبوص"],["Cactus and Palms","الصبار والنخيل"],["Wheat and Barley","القمح والشعير"]], ans:0,
+    hint:"Both tolerate sandy soil and salinity along the coast.",
+    rule:"Figs and olives (التين والزيتون) are fruit plants of coastal areas (p. 32)." },
+  { id:"L1-11", lesson:"L1", type:"MCQ", cite:"p. 33",
+    en:"What is the direct result of overhunting (الصيد الجائر)?",
+    ar:"ما النتيجة المباشرة للصيد الجائر؟",
+    opts:[["Soil fertility","خصوبة التربة"],["Extinction of wild animals","انقراض الحيوانات البرية"],["More rainfall","زيادة الأمطار"],["Growth of papyrus","نمو البردي"]], ans:1,
+    hint:"Overgrazing degrades plants; overhunting threatens animals.",
+    rule:"Overhunting (الصيد الجائر) leads to the extinction/disappearance of wild animals (p. 33)." },
+  { id:"L1-12", lesson:"L1", type:"MCQ", cite:"p. 33",
+    en:"An area of land or water containing rare endangered plants, animals, or fish is called a:",
+    ar:"مساحة من الأرض أو المياه بها نباتات أو حيوانات أو أسماك نادرة مهددة بالانقراض تُسمى:",
+    opts:[["Natural reserve","المحمية الطبيعية"],["Climate region","الإقليم المناخي"],["Oasis","الواحة"],["Delta","الدلتا"]], ans:0,
+    hint:"The state creates these to protect endangered species.",
+    rule:"Natural reserve (المحمية الطبيعية) protects rare endangered organisms (p. 33)." },
+
+  /* ===== L2: Factors of Ancient Egyptian Civilization (12 items, pp. 40-45) ===== */
+  { id:"L2-01", lesson:"L2", type:"TF", cite:"p. 41 & p. 45",
+    en:"True or False: The Nile River played a major role in the rise of Ancient Egyptian civilization.",
+    ar:"صواب أم خطأ: لعب نهر النيل دورًا كبيرًا في قيام الحضارة المصرية.",
+    opts:[["True","صواب"],["False","خطأ"]], ans:0,
+    hint:"Think of farming, settlement, unity, and cooperation.",
+    rule:"The Nile River was the primary natural factor for farming, settlement, and unity (p. 41)." },
+  { id:"L2-02", lesson:"L2", type:"TF", cite:"p. 41 & p. 45",
+    en:"True or False: Ancient Egyptians used minerals and rocks to carve statues and make ornaments and jewelry.",
+    ar:"صواب أم خطأ: استخدم المصري القديم المعادن والصخور في نحت التماثيل وصناعة أدوات الزينة والحلي.",
+    opts:[["True","صواب"],["False","خطأ"]], ans:0,
+    hint:"Natural resources (الثروات الطبيعية) on p. 41.",
+    rule:"Minerals and rocks were used for pyramids, statues, ornaments, and jewelry (p. 41)." },
+  { id:"L2-03", lesson:"L2", type:"TF", cite:"p. 42 & p. 45",
+    en:"True or False: The founding of the Egyptian army began in our modern era.",
+    ar:"صواب أم خطأ: بدأ تأسيس الجيش المصري في عصرنا الحديث.",
+    opts:[["True","صواب"],["False","خطأ"]], ans:1,
+    hint:"Egypt is one of the OLDEST countries to build a strong army!",
+    rule:"Egypt is one of the OLDEST nations to build a strong army in ancient times (p. 42)." },
+  { id:"L2-04", lesson:"L2", type:"TF", cite:"p. 41",
+    en:"True or False: Civilization includes only material buildings like pyramids, not science or arts.",
+    ar:"صواب أم خطأ: الحضارة هي كل ما أنتجه الإنسان ماديًا فقط كالمباني دون العلوم والفنون.",
+    opts:[["True","صواب"],["False","خطأ"]], ans:1,
+    hint:"Read the definition of الحضارة on p. 41 (material AND cultural).",
+    rule:"Civilization is everything produced by humans, both material (buildings) AND cultural (science & arts) (p. 41)." },
+  { id:"L2-05", lesson:"L2", type:"MCQ", cite:"p. 42 & p. 45",
+    en:"Which of the following is a HUMAN factor that helped Ancient Egyptian civilization rise?",
+    ar:"أحد العوامل البشرية التي ساعدت على نشأة الحضارة المصرية القديمة هو:",
+    opts:[["Moderate climate","توافر المناخ المعتدل"],["Geographic location","الموقع الجغرافي المتميز"],["Nile River","وجود نهر النيل"],["Central government","إقامة حكومة مركزية"]], ans:3,
+    hint:"Natural = given by God (nature); Human = created by people.",
+    rule:"Human factors: Egyptian struggle/creativity, strong army, and central government (p. 42)." },
+  { id:"L2-06", lesson:"L2", type:"MCQ", cite:"p. 41 & p. 45",
+    en:"What was the main reason Ancient Egyptians learned unity and cooperation?",
+    ar:"السبب الرئيسي في معرفة المصري القديم للوحدة والتعاون هو:",
+    opts:[["Desert land","الأرض الصحراوية"],["Nile River","نهر النيل"],["Moderate climate","المناخ المعتدل"],["Mineral wealth","الثروات المعدنية"]], ans:1,
+    hint:"They had to unite to build bridges and dams along it.",
+    rule:"The Nile River taught unity and cooperation to build bridges and dams (p. 41)." },
+  { id:"L2-07", lesson:"L2", type:"MCQ", cite:"p. 41 & p. 45",
+    en:"Which natural factor helped Ancient Egyptian monuments survive until today?",
+    ar:"أحد العوامل الطبيعية التي ساعدت على بقاء آثار المصريين القدماء حتى يومنا الحاضر:",
+    opts:[["Central government","الحكومة المركزية"],["Dry climate","المناخ الجاف"],["Geographic location","الموقع الجغرافي"],["Nile River","نهر النيل"]], ans:1,
+    hint:"Moisture destroys stone; what kind of climate preserves it?",
+    rule:"Egypt’s dry climate (المناخ الجاف) preserved monuments until today (p. 41)." },
+  { id:"L2-08", lesson:"L2", type:"MCQ", cite:"p. 41",
+    en:"What helped protect Egypt from invaders and gave it security and stability?",
+    ar:"ما العامل الطبيعي الذي ساعد على حماية مصر من الغزاة ووفر لها الأمن والاستقرار؟",
+    opts:[["Natural borders (seas & deserts)","الحدود الطبيعية (البحار والصحاري)"],["Hot summer winds","رياح الصيف"],["River islands","الجزر النهرية"],["High mountains only","الجبال فقط"]], ans:0,
+    hint:"Mediterranean Sea, Red Sea, and vast deserts.",
+    rule:"Safe natural borders (Mediterranean, Red Sea, deserts) protected Egypt from invaders (p. 41)." },
+  { id:"L2-09", lesson:"L2", type:"MCQ", cite:"p. 41",
+    en:"Egypt’s geographic location made it the crossroads of the three Old World continents, which helped:",
+    ar:"جعل الموقع الجغرافي مصر ملتقى قارات العالم القديم الثلاث، مما ساعد على:",
+    opts:[["Isolation from neighbors","العزلة عن الجيران"],["Influencing & being influenced by ancient civilizations","التأثير والتأثر بالحضارات القديمة"],["Scarcity of trade","قلة التجارة"],["Drought on plateaus","جفاف الهضاب"]], ans:1,
+    hint:"Being at the center connects you with other civilizations.",
+    rule:"Egypt’s central location enabled cultural exchange with ancient civilizations (p. 41)." },
+  { id:"L2-10", lesson:"L2", type:"MCQ", cite:"p. 42",
+    en:"Which human factor was responsible for managing state affairs, caring for citizens, and following up on projects?",
+    ar:"المسئولة عن إدارة شئون البلاد ورعاية مصالح المواطنين ومتابعة المشروعات قديمًا هي:",
+    opts:[["Central government","الحكومة المركزية"],["Natural borders","الحدود الطبيعية"],["Nomads","البدو"],["Priests alone","الكهنة فقط"]], ans:0,
+    hint:"Think of the Vizier (الوزير) supervising projects on p. 42.",
+    rule:"The central government (الحكومة المركزية) managed state affairs and projects (p. 42)." },
+  { id:"L2-11", lesson:"L2", type:"MCQ", cite:"p. 43",
+    en:"Ancient Egyptians excelled in sciences and arts after learning which writing system?",
+    ar:"تميّز المصريون القدماء في الفنون والعلوم بعد معرفتهم للكتابة:",
+    opts:[["Hieroglyphic","الهيروغليفية"],["Latin","اللاتينية"],["Greek","اليونانية"],["Cuneiform","المسمارية"]], ans:0,
+    hint:"Picture-based Ancient Egyptian script.",
+    rule:"Cultural achievements flourished after Hieroglyphic writing (الكتابة الهيروغليفية) (p. 43)." },
+  { id:"L2-12", lesson:"L2", type:"MCQ", cite:"p. 44",
+    en:"What did Ancient Egyptians invent to measure the Nile’s water level and predict floods?",
+    ar:"ماذا ابتكر المصريون القدماء لمراقبة ارتفاع منسوب مياه النيل والتنبؤ بحالة الفيضان؟",
+    opts:[["Nilometer","مقياس النيل"],["Compass","البوصلة"],["Windmill","طاحونة الهواء"],["Sundial","الساعة الشمسية"]], ans:0,
+    hint:"A well connected to the Nile with graduated columns.",
+    rule:"The Nilometer (مقياس النيل) measured water levels to organize irrigation and predict floods (p. 44)." },
+
+  /* ===== L3: Prehistoric Ages (12 items, pp. 46-51) ===== */
+  { id:"L3-01", lesson:"L3", type:"TF", cite:"p. 47 & p. 51",
+    en:"True or False: The Old Stone Age began when humans learned writing.",
+    ar:"صواب أم خطأ: بدأ العصر الحجري القديم عند معرفة الإنسان الكتابة.",
+    opts:[["True","صواب"],["False","خطأ"]], ans:1,
+    hint:"Prehistoric ages = BEFORE writing!",
+    rule:"Prehistoric ages (including Old Stone Age) were BEFORE writing; Historic ages began after writing (p. 47, 52)." },
+  { id:"L3-02", lesson:"L3", type:"TF", cite:"p. 47 & p. 51",
+    en:"True or False: The Ancient Egyptian moved from the plateaus to the Nile Valley in the New Stone Age.",
+    ar:"صواب أم خطأ: انتقل المصري القديم من الهضاب إلى وادي النيل في العصر الحجري الحديث.",
+    opts:[["True","صواب"],["False","خطأ"]], ans:0,
+    hint:"Drought on the plateaus caused this move.",
+    rule:"In the New Stone Age, plateau drought drove humans down to the Nile banks (p. 47)." },
+  { id:"L3-03", lesson:"L3", type:"TF", cite:"p. 47 & p. 51",
+    en:"True or False: Humans depended on agriculture as their main food source in the Old Stone Age.",
+    ar:"صواب أم خطأ: اعتمد الإنسان على الزراعة كمصدر رئيسي للغذاء في العصر الحجري القديم.",
+    opts:[["True","صواب"],["False","خطأ"]], ans:1,
+    hint:"In the Old Stone Age they roamed to hunt animals and gather fruits.",
+    rule:"In the Old Stone Age, humans hunted and gathered; agriculture began in the NEW Stone Age (p. 47)." },
+  { id:"L3-04", lesson:"L3", type:"TF", cite:"p. 48 & p. 51",
+    en:"True or False: Ancient Egyptians discovered copper in the New Stone Age.",
+    ar:"صواب أم خطأ: اكتشف المصري القديم النحاس في العصر الحجري الحديث.",
+    opts:[["True","صواب"],["False","خطأ"]], ans:1,
+    hint:"Which age is named after metals?",
+    rule:"Copper and iron were discovered in the METALS Age (عصر المعادن) (p. 48)." },
+  { id:"L3-05", lesson:"L3", type:"TF", cite:"p. 49 & p. 51",
+    en:"True or False: Egypt was unified for the VERY FIRST time in its history under King Mena.",
+    ar:"صواب أم خطأ: توحدت مصر لأول مرة في تاريخها تحت حكم الملك مينا.",
+    opts:[["True","صواب"],["False","خطأ"]], ans:1,
+    hint:"Remember 4242 BC vs. 3200 BC!",
+    rule:"The FIRST unity was in 4242 BC (by the North, capital On); King Mena achieved the SECOND unity in 3200 BC (p. 49)." },
+  { id:"L3-06", lesson:"L3", type:"MCQ", cite:"p. 47 & p. 51",
+    en:"What was one of the most important discoveries in the Old Stone Age?",
+    ar:"يُعد من أهم اكتشافات الإنسان في العصر الحجري القديم:",
+    opts:[["Paper","الورق"],["Copper","النحاس"],["Fire","النار"],["Agriculture","الزراعة"]], ans:2,
+    hint:"Used for warmth, cooking, and protection in caves.",
+    rule:"Humans discovered fire (النار) in the Old Stone Age (p. 47)." },
+  { id:"L3-07", lesson:"L3", type:"MCQ", cite:"p. 47 & p. 51",
+    en:"What did Ancient Egyptians begin in the New Stone Age?",
+    ar:"بدأ المصريون القدماء في العصر الحجري الحديث:",
+    opts:[["Constant roaming","الترحال المستمر"],["Living in caves","سكن الكهوف"],["Settling around the Nile Valley","الاستقرار حول وادي النيل"],["Using copper","استخدام النحاس"]], ans:2,
+    hint:"They built mudbrick houses and farmed.",
+    rule:"In the New Stone Age they settled around the Nile, farmed, made pottery, and built mudbrick houses (p. 47)." },
+  { id:"L3-08", lesson:"L3", type:"MCQ", cite:"p. 48",
+    en:"What is the world’s oldest map, showing gold mines in Wadi Hammamat?",
+    ar:"ما اسم أقدم خريطة في العالم قدمها المصريون القدماء لمناجم الذهب في وادي الحمامات؟",
+    opts:[["Turin Papyrus","بردية تورين"],["Narmer Palette","لوحة نعرمر"],["Rosetta Stone","حجر رشيد"],["Ebers Papyrus","بردية إيبرس"]], ans:0,
+    hint:"Check Historical Facts (حقائق تاريخية) on p. 48.",
+    rule:"Turin Papyrus (بردية تورين) is the oldest map in the world, showing Wadi Hammamat gold mines (p. 48)." },
+  { id:"L3-09", lesson:"L3", type:"MCQ", cite:"p. 49",
+    en:"Formed from a gathering of villages, each with a ruler, wall, and army — this is called a:",
+    ar:"نشأت من تجمّع القرى وكان لكل منها حاكم وسور وجيش لحمايتها، يُقصد بذلك:",
+    opts:[["Village","القرية"],["City","المدينة"],["Nome","الإقليم"],["Kingdom","المملكة"]], ans:1,
+    hint:"Order: Village → City → Nome → Kingdom.",
+    rule:"A City (المدينة) formed from villages and had a ruler, wall, and army (p. 49)." },
+  { id:"L3-10", lesson:"L3", type:"MCQ", cite:"p. 49",
+    en:"What were the Capital and Crown color of the Kingdom of the North (Lower Egypt)?",
+    ar:"ما عاصمة ولون تاج مملكة الشمال (أقاليم الوجه البحري)؟",
+    opts:[["Buto · Red Crown","بوتو · تاج أحمر"],["Nekheb · White Crown","نخب · تاج أبيض"],["On · Blue Crown","أون · تاج أزرق"],["Thebes · Red Crown","طيبة · تاج أحمر"]], ans:0,
+    hint:"North = Buto, Papyrus, Red, Cobra.",
+    rule:"Kingdom of the North: Capital Buto (بوتو), Red Crown, Papyrus emblem, Cobra deity (p. 49)." },
+  { id:"L3-11", lesson:"L3", type:"MCQ", cite:"p. 49",
+    en:"What were the Emblem and Deity of the Kingdom of the South (Upper Egypt)?",
+    ar:"ما شعار ومعبود مملكة الجنوب (أقاليم الوجه القبلي)؟",
+    opts:[["Papyrus & Cobra","البردي وثعبان الكوبرا"],["Lotus flower & Vulture","زهرة اللوتس وأنثى النسر"],["Palm & Falcon","النخيل والصقر"],["Wheat & Lion","القمح والأسد"]], ans:1,
+    hint:"South = Nekheb, Lotus, White, Vulture.",
+    rule:"Kingdom of the South: Capital Nekheb (نخب), White Crown, Lotus emblem, Vulture deity (p. 49)." },
+  { id:"L3-12", lesson:"L3", type:"MCQ", cite:"p. 49",
+    en:"Which city did King Narmer (Mena) build as the capital after unifying Egypt in 3200 BC?",
+    ar:"ما المدينة التي بناها الملك نعرمر (مينا) لتكون عاصمة للبلاد بعد توحيد مصر عام ٣٢٠٠ ق.م؟",
+    opts:[["On (Heliopolis)","أون هليوبوليس"],["Buto","بوتو"],["Men-Nefer","من – نفر"],["Avaris","أواريس"]], ans:2,
+    hint:"On was 4242 BC; Mena came from Thebes and built a new capital.",
+    rule:"King Narmer (Mena) built Men-Nefer (من – نفر) as Egypt’s capital in 3200 BC (p. 49)." },
+
+  /* ===== L4: Historic Ages (12 items, pp. 52-57) ===== */
+  { id:"L4-01", lesson:"L4", type:"TF", cite:"p. 52 & p. 57",
+    en:"True or False: Kings of the Archaic Period focused on building and securing the state.",
+    ar:"صواب أم خطأ: اهتم ملوك العصر العتيق ببناء الدولة وتأمينها.",
+    opts:[["True","صواب"],["False","خطأ"]], ans:0,
+    hint:"Oldest central government in Men-Nefer + strong army.",
+    rule:"Archaic Period (Dynasties 1–2) established central government in Men-Nefer and a strong army (p. 52)." },
+  { id:"L4-02", lesson:"L4", type:"TF", cite:"p. 53 & p. 57",
+    en:"True or False: King Khufu built the first step pyramid in history.",
+    ar:"صواب أم خطأ: بنى الملك خوفو أول هرم مدرج في التاريخ.",
+    opts:[["True","صواب"],["False","خطأ"]], ans:1,
+    hint:"Khufu = Great Pyramid; who built the STEP pyramid?",
+    rule:"King DJOSER (زوسر) built the first step pyramid; King Khufu built the Great Pyramid (p. 53)." },
+  { id:"L4-03", lesson:"L4", type:"TF", cite:"p. 53 & p. 57",
+    en:"True or False: The Great Sphinx stands in front of King Khafre’s pyramid.",
+    ar:"صواب أم خطأ: يقع تمثال أبو الهول أمام هرم خفرع.",
+    opts:[["True","صواب"],["False","خطأ"]], ans:0,
+    hint:"King Khafre = Middle Pyramid + Great Sphinx.",
+    rule:"King Khafre built the Middle Pyramid and the Great Sphinx (تمثال أبو الهول) (p. 53)." },
+  { id:"L4-04", lesson:"L4", type:"TF", cite:"p. 54 & p. 57",
+    en:"True or False: King Amenemhat III is one of the kings of the Old Kingdom.",
+    ar:"صواب أم خطأ: يُعد الملك أمنمحات الثالث من ملوك عصر الدولة القديمة.",
+    opts:[["True","صواب"],["False","خطأ"]], ans:1,
+    hint:"He built El-Lahun Dam during the Age of Economic Prosperity.",
+    rule:"King Amenemhat III belongs to the MIDDLE Kingdom (الدولة الوسطى) (p. 54)." },
+  { id:"L4-05", lesson:"L4", type:"TF", cite:"p. 54 & p. 57",
+    en:"True or False: El-Lahun Dam was built in Fayoum during the Middle Kingdom.",
+    ar:"صواب أم خطأ: تم بناء سد اللاهون في الفيوم خلال عصر الدولة الوسطى.",
+    opts:[["True","صواب"],["False","خطأ"]], ans:0,
+    hint:"Built by Amenemhat III at Lake Moeris (Qarun).",
+    rule:"Amenemhat III built El-Lahun Dam in Fayoum during the Middle Kingdom (p. 54)." },
+  { id:"L4-06", lesson:"L4", type:"TF", cite:"p. 55 & p. 57",
+    en:"True or False: King Thutmose III won the Battle of Kadesh.",
+    ar:"صواب أم خطأ: استطاع الملك تحتمس الثالث الانتصار في معركة قادش.",
+    opts:[["True","صواب"],["False","خطأ"]], ans:1,
+    hint:"Don’t mix up Megiddo and Kadesh!",
+    rule:"Thutmose III won the Battle of MEGIDDO (مجدو); Ramesses II led the Battle of Kadesh (قادش) (p. 55)." },
+  { id:"L4-07", lesson:"L4", type:"TF", cite:"p. 55 & p. 57",
+    en:"True or False: King Ramesses II signed the first peace treaty in Ancient Egyptian history.",
+    ar:"صواب أم خطأ: وقّع الملك رمسيس الثاني أول معاهدة سلام في التاريخ المصري القديم.",
+    opts:[["True","صواب"],["False","خطأ"]], ans:0,
+    hint:"Signed with the Hittite king after Kadesh.",
+    rule:"Ramesses II signed the first documented peace treaty in history with the Hittites (p. 55)." },
+  { id:"L4-08", lesson:"L4", type:"MCQ", cite:"p. 52",
+    en:"Which historian divided Ancient Egyptian history into 30 ruling dynasties?",
+    ar:"من المؤرخ الذي قسّم التاريخ المصري القديم إلى ٣٠ أسرة حاكمة؟",
+    opts:[["Manetho","مانيتون"],["Herodotus","هيرودوت"],["Jamal Hamdan","جمال حمدان"],["Weni","وني"]], ans:0,
+    hint:"Check the intro box on p. 52.",
+    rule:"Historian Manetho (مانيتون) divided Ancient Egyptian history into 30 dynasties (p. 52)." },
+  { id:"L4-09", lesson:"L4", type:"MCQ", cite:"p. 54",
+    en:"Which king dug the Sesostris Canal linking the Red Sea and the Nile River?",
+    ar:"من الملك الذي حفر قناة سيزوستريس لتربط بين البحر الأحمر ونهر النيل؟",
+    opts:[["Senusret III","سنوسرت الثالث"],["Amenemhat III","أمنمحات الثالث"],["Khufu","خوفو"],["Thutmose III","تحتمس الثالث"]], ans:0,
+    hint:"The canal is named after him!",
+    rule:"King Senusret III (سنوسرت الثالث) dug Sesostris Canal to boost trade (p. 54)." },
+  { id:"L4-10", lesson:"L4", type:"MCQ", cite:"p. 54",
+    en:"At the end of which kingdom did the Hyksos invade Egypt and make Avaris their capital?",
+    ar:"تعرّضت مصر لغزو الهكسوس واتخذوا من أواريس عاصمة لهم في نهاية عصر:",
+    opts:[["Old Kingdom","الدولة القديمة"],["Middle Kingdom","الدولة الوسطى"],["New Kingdom","الدولة الحديثة"],["Archaic Period","العصر العتيق"]], ans:1,
+    hint:"Followed by the war of liberation led by Ahmose.",
+    rule:"The Hyksos invaded at the end of the Middle Kingdom; King Ahmose expelled them (p. 54)." },
+  { id:"L4-11", lesson:"L4", type:"MCQ", cite:"p. 54",
+    en:"Which Egyptian queen encouraged her son Ahmose to fight the Hyksos after her husband Seqenenre and son Kamose died?",
+    ar:"من الملكة المصرية التي شجعت ابنها أحمس على مواجهة الهكسوس بعد وفاة زوجها سقنن رع وابنها كامس؟",
+    opts:[["Queen Ahhotep","الملكة إياح حتب"],["Queen Hatshepsut","الملكة حتشبسوت"],["Queen Nefertiti","الملكة نفرتيتي"],["Queen Cleopatra","الملكة كليوباترا"]], ans:0,
+    hint:"Her role in the Hyksos liberation war is highlighted on p. 54.",
+    rule:"Queen Ahhotep (الملكة إياح حتب) encouraged Ahmose to defeat and expel the Hyksos (p. 54)." },
+  { id:"L4-12", lesson:"L4", type:"MCQ", cite:"p. 55",
+    en:"At the end of the New Kingdom, weak rulers and conflicts led to Egypt falling under the control of:",
+    ar:"نتج عن ضعف الحكام وتدهور الأحوال في نهاية عصر الدولة الحديثة وقوع مصر تحت سيطرة:",
+    opts:[["The Persians","الفرس"],["The Hyksos","الهكسوس"],["The Hittites","الحيثيين"],["The Phoenicians","الفينيقيين"]], ans:0,
+    hint:"Check 'نهاية عصر الدولة الحديثة' at the bottom of p. 55.",
+    rule:"At the end of the New Kingdom, Egypt fell under Persian control (سيطرة الفرس) (p. 55)." }
+];
+
+/* ===== TAB 3: FULL MCQ BANK LOGIC ===== */
+let bankFilter = "all";
+let bankOneByOne = true;
+let bankCursor = 0;
+const bankAns = {};
+const bankHintOpen = {};
+
+function getFilteredBank(){
+  return bankFilter === "all" ? BANK : BANK.filter(q => q.lesson === bankFilter);
+}
+function updateBankBadge(){
+  const answered = Object.keys(bankAns).length;
+  const correct = BANK.filter(q => bankAns[q.id] === q.ans).length;
+  $("#bankBadge").textContent = `${correct}/${BANK.length}`;
+}
+function renderBankFilters(){
+  $("#bankFilters").innerHTML = LESSONS.map(l => {
+    const qs = l.id === "all" ? BANK : BANK.filter(q => q.lesson === l.id);
+    const done = qs.filter(q => bankAns[q.id] !== undefined).length;
+    const ok = qs.filter(q => bankAns[q.id] === q.ans).length;
+    return `
+      <button class="lesson-filter ${bankFilter === l.id ? "active" : ""}" data-l="${l.id}" type="button">
+        <strong>${esc(l.name)}</strong>
+        <span class="ar" style="font-size:.9rem;color:var(--sea)">${esc(l.ar)}</span>
+        <span class="mono muted" style="font-size:.82rem">${ok}/${qs.length} right · ${done} done</span>
+      </button>
+    `;
+  }).join("");
+  $$(".lesson-filter", $("#bankFilters")).forEach(b => b.addEventListener("click", () => {
+    bankFilter = b.dataset.l; bankCursor = 0; renderBank();
+  }));
+}
+function makeQuestionCard(q, idx, total, stateMap, onPick, showHintBtn){
+  const pick = stateMap[q.id];
+  const answered = pick !== undefined;
+  const ok = pick === q.ans;
+  const card = document.createElement("div");
+  card.className = "q-card";
+  card.innerHTML = `
+    <div class="q-head">
+      <span class="mono">Q${idx+1}/${total} · ${esc(q.lesson)} · ${esc(q.type)}</span>
+      <span class="cite">Textbook ${esc(q.cite)}</span>
+    </div>
+    <div class="q-stem">
+      <span class="en-txt">${esc(q.en)}</span>
+      <span class="ar">${esc(q.ar)}</span>
+    </div>
+    ${showHintBtn ? `
+      <div>
+        <button class="btn ghost small hint-toggle" type="button">💡 ${bankHintOpen[q.id] ? "Hide Hint" : "Step Hint"}</button>
+        <div class="hint-box ${bankHintOpen[q.id] ? "show" : ""}" style="margin-top:6px">${esc(q.hint)}</div>
+      </div>` : ""}
+    <div class="opts">
+      ${q.opts.map((o, oi) => {
+        let cls = "opt";
+        if(answered){
+          if(oi === pick) cls += ok ? " pick-ok" : " pick-no";
+          else if(!ok && oi === q.ans) cls += " reveal-ok";
+        }
+        return `<button class="${cls}" data-i="${oi}" type="button"><span class="en-txt">${esc(o[0])}</span><span class="ar-inline">${esc(o[1])}</span></button>`;
+      }).join("")}
+    </div>
+    <div class="fb ${answered ? (ok ? "ok" : "no") : ""}">
+      ${answered ? ((ok ? "✓ Correct! " : `✗ Missed — Correct: ${esc(q.opts[q.ans][0])} (${esc(q.opts[q.ans][1])}). `) + esc(q.rule)) : ""}
+    </div>
+  `;
+  if(showHintBtn){
+    $(".hint-toggle", card).addEventListener("click", () => {
+      bankHintOpen[q.id] = !bankHintOpen[q.id];
+      renderBank();
+    });
+  }
+  $$(".opt", card).forEach(btn => btn.addEventListener("click", () => onPick(Number(btn.dataset.i))));
+  return card;
+}
+function renderBank(){
+  renderBankFilters();
+  updateBankBadge();
+  const list = getFilteredBank();
+  const body = $("#bankBody");
+  body.innerHTML = "";
+  if(bankOneByOne){
+    if(bankCursor >= list.length) bankCursor = 0;
+    const q = list[bankCursor];
+    body.appendChild(makeQuestionCard(q, bankCursor, list.length, bankAns, (pick) => {
+      bankAns[q.id] = pick; renderBank();
+    }, true));
+    const nav = document.createElement("div");
+    nav.className = "top-actions";
+    nav.style.justifyContent = "space-between";
+    nav.innerHTML = `
+      <button class="btn ghost" id="prevQ" type="button" ${bankCursor === 0 ? "disabled" : ""}>← Previous</button>
+      <span class="mono muted">${bankCursor + 1} / ${list.length}</span>
+      <button class="btn" id="nextQ" type="button" ${bankCursor >= list.length - 1 ? "disabled" : ""}>Next →</button>
+    `;
+    body.appendChild(nav);
+    $("#prevQ", nav).onclick = () => { bankCursor = Math.max(0, bankCursor - 1); renderBank(); };
+    $("#nextQ", nav).onclick = () => { bankCursor = Math.min(list.length - 1, bankCursor + 1); renderBank(); };
+  } else {
+    list.forEach((q, idx) => {
+      body.appendChild(makeQuestionCard(q, idx, list.length, bankAns, (pick) => {
+        bankAns[q.id] = pick; renderBank();
+      }, true));
+    });
+  }
+}
+$("#bankModeBtn").addEventListener("click", () => {
+  bankOneByOne = !bankOneByOne;
+  $("#bankModeBtn").textContent = bankOneByOne ? "View: One-by-One" : "View: Full List";
+  renderBank();
+});
+$("#bankResetBtn").addEventListener("click", () => {
+  Object.keys(bankAns).forEach(k => delete bankAns[k]);
+  Object.keys(bankHintOpen).forEach(k => delete bankHintOpen[k]);
+  bankCursor = 0; renderBank();
+});
+renderBank();
+
+/* ===== TAB 4: 20-QUESTION MOCK EXAM (5 PER LESSON, MCQ & TF ONLY) ===== */
+const EXAM_IDS = [
+  "L1-02","L1-03","L1-07","L1-08","L1-11",
+  "L2-03","L2-05","L2-06","L2-07","L2-11",
+  "L3-01","L3-05","L3-06","L3-10","L3-12",
+  "L4-02","L4-04","L4-06","L4-09","L4-10"
+];
+const EXAM = EXAM_IDS.map(id => BANK.find(q => q.id === id));
+const examFirstTry = {};
+const examRetryAns = {};
+let examRetryOnly = false;
+
+function renderExam(){
+  const answeredCount = Object.keys(examFirstTry).length;
+  const firstRight = EXAM.filter(q => examFirstTry[q.id] === q.ans).length;
+  const missed = EXAM.filter(q => examFirstTry[q.id] !== undefined && examFirstTry[q.id] !== q.ans);
+  $("#examBadge").textContent = `${firstRight}/${EXAM.length}`;
+  $("#examRetryMissedBtn").disabled = missed.length === 0;
+
+  $("#examScoreBar").innerHTML = `
+    <div><strong>First-Try Score:</strong> <span class="mono">${firstRight} / ${EXAM.length}</span> (${answeredCount} answered)</div>
+    <div><strong>Missed:</strong> <span class="mono" style="color:${missed.length ? 'var(--bad)' : 'var(--good)'}">${missed.length}</span> ${examRetryOnly ? "· <span class='pill sea'>Retrying Missed Only</span>" : ""}</div>
+  `;
+
+  const list = examRetryOnly ? missed : EXAM;
+  const body = $("#examBody");
+  body.innerHTML = "";
+  list.forEach((q, idx) => {
+    const map = examRetryOnly ? examRetryAns : examFirstTry;
+    body.appendChild(makeQuestionCard(q, idx, list.length, map, (pick) => {
+      if(examRetryOnly){
+        examRetryAns[q.id] = pick;
+      } else if(examFirstTry[q.id] === undefined){
+        examFirstTry[q.id] = pick;
+      }
+      renderExam();
+    }, false));
+  });
+
+  /* Human-Readable Plain-Text Missed Questions List (Parent 2-min check) */
+  if(missed.length === 0){
+    $("#missedTextBox").value = answeredCount === EXAM.length
+      ? "Perfect 20/20 on first try! Zero missed questions."
+      : "No missed questions yet. Answer the Mock Exam above to generate your missed-questions review list.";
+  } else {
+    $("#missedTextBox").value = missed.map((q, i) =>
+      `${i+1}. [${q.lesson} · ${q.cite}] ${q.en}\n   AR: ${q.ar}\n   Your first answer: ${q.opts[examFirstTry[q.id]][0]} (${q.opts[examFirstTry[q.id]][1]})\n   Correct: ${q.opts[q.ans][0]} (${q.opts[q.ans][1]})\n   Rule: ${q.rule}`
+    ).join("\n\n");
+  }
+
+  /* Missed Items JSON Export */
+  const payload = {
+    assessment: "Primary 5 Social Studies — November 2026 Monthly Exam",
+    examDate: "2026-12-03",
+    firstTryScore: `${firstRight}/${EXAM.length}`,
+    missedCount: missed.length,
+    missedItems: missed.map(q => ({
+      id: q.id, lesson: q.lesson, cite: q.cite,
+      questionEn: q.en, questionAr: q.ar,
+      picked: q.opts[examFirstTry[q.id]][0],
+      correct: q.opts[q.ans][0],
+      correctAr: q.opts[q.ans][1],
+      rule: q.rule
+    }))
+  };
+  $("#missedJsonBox").value = JSON.stringify(payload, null, 2);
+}
+
+$("#examRetryMissedBtn").addEventListener("click", () => {
+  Object.keys(examRetryAns).forEach(k => delete examRetryAns[k]);
+  examRetryOnly = true; renderExam(); window.scrollTo({ top: 0, behavior: "smooth" });
+});
+$("#examShowAllBtn").addEventListener("click", () => { examRetryOnly = false; renderExam(); });
+$("#examResetBtn").addEventListener("click", () => {
+  Object.keys(examFirstTry).forEach(k => delete examFirstTry[k]);
+  Object.keys(examRetryAns).forEach(k => delete examRetryAns[k]);
+  examRetryOnly = false; renderExam();
+});
+$("#copyTextBtn").addEventListener("click", async () => {
+  const txt = $("#missedTextBox").value;
+  try { await navigator.clipboard.writeText(txt); } catch { $("#missedTextBox").select(); document.execCommand("copy"); }
+  $("#textCopyFb").textContent = "Copied plain-text list!";
+});
+$("#copyJsonBtn").addEventListener("click", async () => {
+  const txt = $("#missedJsonBox").value;
+  try { await navigator.clipboard.writeText(txt); } catch { $("#missedJsonBox").select(); document.execCommand("copy"); }
+  $("#jsonCopyFb").textContent = "Copied JSON!";
+});
+$("#dlJsonBtn").addEventListener("click", () => {
+  const blob = new Blob([$("#missedJsonBox").value], { type: "application/json" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "p5-november-social-studies-missed-items.json";
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+});
+renderExam();
+</script>
+</body>
+</html>

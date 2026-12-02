@@ -79,12 +79,14 @@
           "scheduleNoticeId": "452326758201459527",
           "noticeId": "451609800610984712",
           "assessmentId": "2026-12-03-social-studies",
-          "relatedPageCount": 9,
+          "relatedPageCount": 10,
           "relatedPages": "See docs/indexes/catalog.json",
           "sourceCatalog": "docs/indexes/sources.json",
-          "existingAssessmentPages": [],
+          "existingAssessmentPages": [
+            "grade-5/social-studies/assessments/2026-12-03-monthly-review.html"
+          ],
           "missingDeliverables": [
-            "Complete scope revision after original notice verification"
+            "Partial coverage exists (grade-5/social-studies/assessments/2026-12-03-monthly-review.html); complete scope revision still missing after original notice verification"
           ],
           "recommendedRecipe": "docs/authoring/pipeline.md",
           "recommendedInitCmd": "node tools/build/study-pack.mjs --init grade-5 social-studies 2026-12-03 monthly-review",
