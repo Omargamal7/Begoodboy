@@ -6,6 +6,9 @@ import subprocess
 
 from extract import FORMATS, ROOT, DEST
 
+VALID_METHODS = ("native", "ocr", "vision-llm")
+
+
 def main():
     manifest = json.loads((DEST / "manifest.json").read_text(encoding="utf-8"))
     tracked = subprocess.check_output(["git", "ls-files", "-z", "--", "grade-*/**/sources/**"], cwd=ROOT).decode().split("\0")
@@ -27,8 +30,12 @@ def main():
         pages = record["pages"]
         if [p["page"] for p in pages] != list(range(1, len(pages)+1)):
             raise ValueError("Noncontiguous page indices: " + name)
-        if any(p["quality"] not in ("ok", "check", "failed") or p["method"] not in ("native", "ocr") for p in pages):
-            raise ValueError("Invalid page metadata: " + name)
+        for p in pages:
+            if p["quality"] not in ("ok", "check", "failed") or p["method"] not in VALID_METHODS:
+                raise ValueError("Invalid page metadata: " + name)
+            for field in ("engine", "model"):
+                if field in p and (not isinstance(p[field], str) or not p[field].strip()):
+                    raise ValueError(f"Invalid page {field}: {name}")
         count += len(pages)
     print(f"Verified {len(manifest)} source hashes and text paths; {count} indexed pages/sections. OCR quality flags are preserved.")
 

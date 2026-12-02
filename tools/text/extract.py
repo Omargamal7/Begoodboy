@@ -1,8 +1,9 @@
-"""Build a local page locator for tracked school materials using Poppler and Tesseract."""
+"""Build a local page locator for tracked school materials using Poppler and optional Tesseract."""
 import argparse
 import hashlib
 import json
 from pathlib import Path
+import re
 import subprocess
 import tempfile
 import xml.etree.ElementTree as ET
@@ -13,7 +14,10 @@ from arabic_qa import inspect_page
 ROOT = Path(__file__).resolve().parents[2]
 DEST = ROOT / "docs/text"
 FORMATS = {".pdf", ".docx", ".pptx", ".doc", ".jpg", ".jpeg", ".png", ".webp"}
-VERSION = 1
+VERSION = 2
+LARGE_IMAGE_MIN_DIM = 500
+LARGE_IMAGE_MIN_AREA = 350_000
+SECTION_RE = re.compile(r"^## (?:PDF page|Section) (\d+)\n\n", re.M)
 
 
 def output(*args):
@@ -27,6 +31,45 @@ def atomic(path, content):
     with tempfile.NamedTemporaryFile(dir=path.parent, delete=False) as f:
         f.write(content.encode())
     Path(f.name).replace(path)
+
+
+def parse_sections(md_path):
+    """Parse existing page-numbered markdown into {page_num: text}."""
+    if not md_path.is_file():
+        return {}
+    raw = md_path.read_text(encoding="utf-8", errors="replace")
+    matches = list(SECTION_RE.finditer(raw))
+    out = {}
+    for i, m in enumerate(matches):
+        num = int(m.group(1))
+        start = m.end()
+        end = matches[i + 1].start() if i + 1 < len(matches) else len(raw)
+        out[num] = raw[start:end].strip()
+    return out
+
+
+def pdf_large_image_pages(path):
+    """Return set of 1-based PDF page numbers containing a large embedded raster image."""
+    if path.suffix.lower() != ".pdf":
+        return set()
+    try:
+        listing = output("pdfimages", "-list", path)
+    except Exception:
+        return set()
+    pages = set()
+    for line in listing.splitlines()[2:]:
+        parts = line.split()
+        if len(parts) < 5 or parts[2] != "image":
+            continue
+        try:
+            page_num = int(parts[0])
+            width = int(parts[3])
+            height = int(parts[4])
+        except ValueError:
+            continue
+        if width >= LARGE_IMAGE_MIN_DIM and height >= LARGE_IMAGE_MIN_DIM and (width * height) >= LARGE_IMAGE_MIN_AREA:
+            pages.add(page_num)
+    return pages
 
 
 def native_pages(path):
@@ -56,20 +99,39 @@ def ocr(path, number):
         return output("tesseract", image, "stdout", "-l", "ara+eng", "--psm", "3")
 
 
-def extract(path, digest, ocr_pages):
+def extract(path, digest, ocr_pages, prior_entry=None, run_ocr=False):
     sections, metadata = [], []
     relative = path.relative_to(ROOT)
     target = DEST / relative.parts[0] / relative.parts[1] / Path(*relative.parts[3:]).with_suffix(path.suffix.lower() + ".md")
+
+    # Preserve already-OCR'd pages when sha256 matches
+    preserved_meta = {}
+    preserved_text = {}
+    if prior_entry and prior_entry.get("sha256") == digest:
+        preserved_text = parse_sections(target)
+        for p in prior_entry.get("pages", []):
+            if p.get("method") in ("ocr", "vision-llm") and p.get("page") in preserved_text:
+                preserved_meta[p["page"]] = dict(p)
+
+    large_img_pages = pdf_large_image_pages(path)
+    label = "PDF page" if path.suffix.lower() == ".pdf" else "Section"
+
     for number, raw in enumerate(native_pages(path), 1):
-        text, quality, reasons = inspect_page(raw)
+        if number in preserved_meta:
+            text = preserved_text[number]
+            sections.append(f"## {label} {number}\n\n{text}\n")
+            metadata.append(preserved_meta[number])
+            continue
+
+        text, quality, reasons = inspect_page(raw, has_large_image=(number in large_img_pages))
         method = "native"
-        if (ocr_pages == "all" or number in ocr_pages) and quality != "ok" and path.suffix.lower() in {".pdf", ".png", ".jpeg", ".jpg", ".webp"}:
+        if run_ocr and (ocr_pages == "all" or number in ocr_pages) and quality != "ok" and path.suffix.lower() in {".pdf", ".png", ".jpeg", ".jpg", ".webp"}:
             candidate, status, flags = inspect_page(ocr(path, number))
             if candidate and (status == "ok" or quality == "failed"):
                 text, quality, reasons, method = candidate, "check", flags + ["verify-ocr"], "ocr"
-        label = "PDF page" if path.suffix.lower() == ".pdf" else "Section"
         sections.append(f"## {label} {number}\n\n{text}\n")
         metadata.append(dict(page=number, quality=quality, method=method, reasons=reasons))
+
     atomic(target, f"# {relative.as_posix()}\n\n" + "\n".join(sections))
     qualities = {p["quality"] for p in metadata}
     quality = "ok" if qualities == {"ok"} else "failed" if not qualities or qualities == {"failed"} else "check"
@@ -125,11 +187,11 @@ def main():
             selected = sorted(set(selected + requested))
         if (entry.get("sha256") != digest or entry.get("version") != VERSION or
                 not (ROOT / entry.get("textPath", "")).is_file() or selected != prior):
-            entry = extract(path, digest, selected)
+            run_ocr = bool(args.priority or args.ocr_all or args.ocr_subject or args.ocr_source)
+            entry = extract(path, digest, selected, prior_entry=entry, run_ocr=run_ocr)
         current[filename] = entry
     if args.ocr_source and args.ocr_source not in current:
         parser.error("source not found in tracked materials")
-    overrides = ROOT / "docs/indexes/overrides.json"
     ranges = {}
     for grade, entries in scopes.items():
         if grade not in {"grade-5", "grade-6"}:

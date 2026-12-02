@@ -10,9 +10,14 @@ on:
   workflow_dispatch:
     inputs:
       subject:
-        description: Optional subject for on-demand OCR; blank runs all subjects
+        description: Optional subject for on-demand legacy Tesseract OCR; blank runs native extraction only
         required: false
         type: string
+      legacy_ocr:
+        description: Opt-in legacy Tesseract OCR across all subjects (workflow_dispatch only)
+        required: false
+        default: false
+        type: boolean
 permissions:
   contents: write
 concurrency:
@@ -32,16 +37,30 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: sudo apt-get update && sudo apt-get install -y poppler-utils tesseract-ocr-ara tesseract-ocr-eng
+      - name: Install extraction tools
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          SUBJECT: ${{ inputs.subject }}
+          LEGACY_OCR: ${{ inputs.legacy_ocr }}
+        run: |
+          pkgs=(poppler-utils)
+          if [[ "$EVENT_NAME" == "workflow_dispatch" && ( -n "$SUBJECT" || "$LEGACY_OCR" == "true" ) ]]; then
+            pkgs+=(tesseract-ocr-ara tesseract-ocr-eng)
+          fi
+          sudo apt-get update && sudo apt-get install -y "${pkgs[@]}"
       - name: Extract and validate source text
         env:
+          EVENT_NAME: ${{ github.event_name }}
           SUBJECT: ${{ inputs.subject }}
+          LEGACY_OCR: ${{ inputs.legacy_ocr }}
         run: |
           opts=()
-          if [[ -n "$SUBJECT" ]]; then
-            opts+=(--ocr-subject "$SUBJECT")
-          else
-            opts+=(--ocr-all)
+          if [[ "$EVENT_NAME" == "workflow_dispatch" ]]; then
+            if [[ -n "$SUBJECT" ]]; then
+              opts+=(--ocr-subject "$SUBJECT")
+            elif [[ "$LEGACY_OCR" == "true" ]]; then
+              opts+=(--ocr-all)
+            fi
           fi
           python3 tools/text/extract.py "${opts[@]}"
           python3 tools/text/validate_extraction.py
