@@ -171,6 +171,22 @@ body.mode-ar .teach-list{padding-left:0;padding-right:18px}
 .teach-deep-head{font-weight:700;color:var(--sea);font-size:.86rem;letter-spacing:.02em;text-transform:uppercase}
 .teach-deep p{margin:0;line-height:1.58}
 body.mode-ar .teach-deep,body.mode-fr-ar .teach-deep{display:none !important}
+/* Written Models Tab */
+.w-card{background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:14px 16px;display:grid;gap:10px}
+.w-card.mastered{border-color:#2a9d8f;background:#f5fbf9}
+.w-card.retry{border-color:#e76f51;background:#fff8f5}
+.w-meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.w-type{font-size:.76rem;font-weight:700;padding:3px 9px;border-radius:999px;background:#e6f4f1;color:var(--sea);border:1px solid #bfe3de}
+.w-src{font-size:.75rem;color:var(--muted)}
+.w-input{width:100%;min-height:66px;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;font-family:inherit;font-size:.94rem;background:var(--bg);color:var(--ink);resize:vertical}
+.w-input:focus{outline:none;border-color:var(--sea);background:#fff}
+.w-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
+.w-ans{display:none;background:#f0f9f8;border:1.5px solid #bfe3de;border-left:4px solid var(--sea);border-radius:10px;padding:11px 13px;gap:6px}
+.w-ans.open{display:grid}
+.w-kw-row{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.w-kw{font-size:.78rem;font-weight:700;padding:3px 9px;border-radius:999px;background:#fff;border:1px solid #9fd3cc;color:#145a53}
+.w-mark-btn.active-ok{background:#2a9d8f;color:#fff;border-color:#2a9d8f}
+.w-mark-btn.active-retry{background:#e76f51;color:#fff;border-color:#e76f51}
 
 </style>
 </head>
@@ -215,6 +231,7 @@ body.mode-ar .teach-deep,body.mode-fr-ar .teach-deep{display:none !important}
     <button class="tab-btn" role="tab" aria-selected="false" data-tab="t-lab"><span class="en-txt">3. Visual Keyword Lab</span><span class="fr-inline">3. Ma3mal Al-Kalemat</span><span class="ar-inline">٣. معمل الكلمات</span></button>
     <button class="tab-btn" role="tab" aria-selected="false" data-tab="t-bank"><span class="en-txt">4. Full MCQ Bank</span><span class="fr-inline">4. Bank Al-As2ela</span><span class="ar-inline">٤. بنك الأسئلة</span> <span class="badge" id="bankBadge">0/60</span></button>
     <button class="tab-btn" role="tab" aria-selected="false" data-tab="t-exam"><span class="en-txt">5. Mock Exam</span><span class="fr-inline">5. Emte7an Tagreeby</span><span class="ar-inline">٥. الامتحان التجريبي</span> <span class="badge" id="examBadge">0/20</span></button>
+    <button class="tab-btn" role="tab" aria-selected="false" data-tab="t-written"><span class="en-txt">6. Written Models (Nov)</span><span class="fr-inline">6. Namazeg Ta7reery (Nov)</span><span class="ar-inline">٦. نماذج التحريري (نوفمبر)</span> <span class="badge" id="writtenBadge">0/72</span></button>
   </div>
 </nav>
 
@@ -566,6 +583,45 @@ body.mode-ar .teach-deep,body.mode-fr-ar .teach-deep{display:none !important}
   </div>
 </section>
 
+<!-- ==================== TAB 6: OFFICIAL ASSESSMENT BOOK WRITTEN MODELS ==================== -->
+<section class="panel" id="t-written">
+  <div class="card accent">
+    <div class="card-head">
+      <div class="kicker">Official Ministry Assessment Book · نماذج التقييمات الأسبوعية والتدريب الشهري</div>
+      <div class="ra-bar" data-ra-scope="card">
+        <button class="ra-btn" type="button" data-ra="en">🔊 EN</button>
+        <button class="ra-btn" type="button" data-ra="ar">🔊 عربي</button>
+        <button class="ra-btn" type="button" data-ra="both">🔊 EN+AR</button>
+      </div>
+    </div>
+    <h2>
+      <span class="en-txt">Official Written Assessment Models (72 Verbatim Book Questions)</span>
+      <span class="fr-txt">Namazeg Ketab Al-Taqyeemat Al-Rasmeya (72 So2al 7arfeyan)</span>
+      <span class="ar">نماذج كتاب التقييمات الرسمية — التحريري (٧٢ سؤالًا نصيًا من الكتاب)</span>
+    </h2>
+    <p class="muted">
+      <span class="en-txt">100% verbatim questions &amp; official answers from the Ministry Assessment Book: Weekly Models A, B &amp; C for all 4 lessons (pp. 19–20, 28–29, 32–33, 36–37) plus the Monthly Training (pp. 39–43, in-scope only — out-of-scope Alexander/Ptolemies/Romans items excluded). Zero invented questions.</span>
+      <span class="fr-txt">Kol al-as2ela 7arfeyan men ketab al-taqyeemat al-rasmy (Namozag A, B, C lel-4 doroos + Al-Tadreeb Al-Shahry s 39–43 bedoon al-Batalema wal-Roman).</span>
+      <span class="ar">جميع الأسئلة والإجابات منقولة نصيًا من كتاب التقييمات الرسمي: نماذج التقييم الأسبوعي (أ، ب، ج) للدروس الأربعة (ص ١٩–٢٠، ٢٨–٢٩، ٣٢–٣٣، ٣٦–٣٧) + التدريب الشهري (ص ٣٩–٤٣ المقرر فقط، مع استبعاد البطالمة والرومان).</span>
+    </p>
+    <div class="seg" id="writtenModelBtns" role="group" aria-label="Select Official Assessment Model">
+      <button class="seg-btn active" type="button" data-wm="L1W">L1 Models A/B/C (pp. 19–20 · 9)</button>
+      <button class="seg-btn" type="button" data-wm="L2W">L2 Models A/B/C (pp. 28–29 · 15)</button>
+      <button class="seg-btn" type="button" data-wm="L3W">L3 Models A/B/C (pp. 32–33 · 15)</button>
+      <button class="seg-btn" type="button" data-wm="L4W">L4 Models A/B/C (pp. 36–37 · 15)</button>
+      <button class="seg-btn" type="button" data-wm="MT">Monthly Training (pp. 39–43 · 18)</button>
+      <button class="seg-btn" type="button" data-wm="ALL">All 72 Official</button>
+    </div>
+    <div class="top-actions" style="margin-top:10px">
+      <button class="btn small" id="wRevealAllBtn" type="button">👁 Show All Answers</button>
+      <button class="btn ghost small" id="wHideAllBtn" type="button">🙈 Hide All Answers</button>
+      <button class="btn ghost small" id="wResetBtn" type="button">↺ Reset Written Progress</button>
+      <span class="muted" id="writtenStats" style="font-size:.86rem"></span>
+    </div>
+  </div>
+  <div id="writtenStage" style="display:grid;gap:12px"></div>
+</section>
+
 </main>
 
 <script>
@@ -608,7 +664,7 @@ const esc = s => String(s).replace(/[&<>"']/g, m => ({"&":"&amp;","<":"&lt;",">"
 
   function collectText(container, clsSelector){
     const clone = container.cloneNode(true);
-    $$(".ra-bar, button.hint-toggle, .flip-tag", clone).forEach(x => x.remove());
+    $$(".ra-bar, button.hint-toggle, .flip-tag, .w-ans:not(.open), .w-actions, textarea", clone).forEach(x => x.remove());
     const nodes = $$(clsSelector, clone);
     const parts = nodes.map(n => n.textContent.trim()).filter(Boolean);
     return parts.join(". ").replace(/\s+/g, " ").slice(0, 6500);
@@ -621,7 +677,7 @@ const esc = s => String(s).replace(/[&<>"']/g, m => ({"&":"&amp;","<":"&lt;",">"
     if(!("speechSynthesis" in window)) return;
     if(activeRaBtn === btn){ stopSpeech(); return; }
     stopSpeech();
-    const container = btn.closest(".teach-part, .q-card, .card") || $(".panel.active") || document.body;
+    const container = btn.closest(".teach-part, .w-card, .q-card, .card") || $(".panel.active") || document.body;
     const mode = btn.dataset.ra;
     const enTxt = collectText(container, ".en-txt");
     const arTxt = collectText(container, ".ar, .ar-inline");
@@ -2094,6 +2150,847 @@ $("#dlJsonBtn").addEventListener("click", () => {
   setTimeout(() => URL.revokeObjectURL(a.href), 1000);
 });
 renderExam();
+
+/* ===== TAB 6: OFFICIAL ASSESSMENT BOOK WRITTEN MODELS (72 VERBATIM ITEMS) ===== */
+const WRITTEN_MODELS = [
+  /* ===== L1 WEEKLY MODELS A, B, C (BOOK pp. 19–20 · 9 ITEMS) ===== */
+  {
+    id:"L1A-1", model:"L1W", typeEn:"Model A · Q1 (Gazelle Photo)", typeAr:"نموذج (أ) · س١ (صورة الغزال)", src:"Book p. 19",
+    qEn:"Look at the picture (Gazelle): (a) Where does the wild animal shown live? (b) Complete: Natural plants growing in its environment include ________.",
+    qFr:"La7ez al-soora (Al-Ghazal): (a) Ayna ya3eesh al-7ayawan al-barry? (b) Akmel: Men al-nabatat al-tabee3eya fe bee2ato ________.",
+    qAr:"١- لاحظ الصورة (الغزال) ثم أجب: أ) أين يعيش الحيوان البري الموضح بالصورة المقابلة؟ ب) أكمل: من النباتات الطبيعية التي تنمو في بيئة الحيوان البري الذي أمامك ________.",
+    aEn:"(a) Egyptian Deserts. (b) Cactus, Prickly pear, Palms.",
+    aFr:"(a) Al-Sa7ary Al-Masrya. (b) Al-Sabbar – Al-Teen Al-Shawky – Al-Nakheel.",
+    aAr:"أ) الصحاري المصرية. ب) الصبار – التين الشوكي – النخيل.",
+    kw:["الصحاري المصرية / Egyptian Deserts", "الصبار والتين الشوكي والنخيل / Cactus, Prickly pear, Palms"]
+  },
+  {
+    id:"L1A-2", model:"L1W", typeEn:"Model A · Q2 (Define)", typeAr:"نموذج (أ) · س٢ (ما المقصود)", src:"Book p. 19",
+    qEn:"What is meant by the term: Natural Plant (النبات الطبيعي)?",
+    qFr:"Ma al-maqsood be-mostala7: Al-Nabat Al-Tabee3y?",
+    qAr:"٢- ما المقصود بمصطلح النبات الطبيعي؟",
+    aEn:"The plant that grows naturally without human intervention.",
+    aFr:"Al-nabat al-lazy yanmo doon tadakhol al-ensan.",
+    aAr:"النبات الذي ينمو دون تدخل الإنسان.",
+    kw:["دون تدخل الإنسان / Without human intervention"]
+  },
+  {
+    id:"L1A-3", model:"L1W", typeEn:"Model A · Q3 (Give Evidence)", typeAr:"نموذج (أ) · س٣ (دلل)", src:"Book p. 19",
+    qEn:"Give Evidence: (a) The wild animal in the picture (Gazelle) can adapt greatly to its environment. (b) Reeds (نبات البوص) contribute to the Egyptian economy.",
+    qFr:"Dallel: (a) Al-ghazal qader 3ala al-takayyof ma3 bee2ato. (b) Yos-hem nabat al-boos fel-eqtesad al-Masry.",
+    qAr:"٣- دلل على صحة العبارات التالية: أ- الحيوان البري بالصورة (الغزال) قادر على التكيف بشكل كبير مع البيئة التي يعيش بها. ب- يسهم نبات البوص في الاقتصاد المصري.",
+    aEn:"(a) Because it can endure hunger, thirst, and harsh climatic conditions. (b) It is used in making mats (الحصير).",
+    aFr:"(a) 7ayth annaho qader 3ala ta7ammol al-goo3 wal-3atash wal-zoroof al-monakheya al-sa3ba. (b) Yostakhdam fe sena3et al-7aseer.",
+    aAr:"أ- حيث أنه قادر على تحمل الجوع والعطش والظروف المناخية الصعبة. ب- يستخدم في صناعة الحصير.",
+    kw:["تحمل الجوع والعطش / Endure hunger & thirst", "صناعة الحصير / Making mats"]
+  },
+  {
+    id:"L1B-1", model:"L1W", typeEn:"Model B · Q1 (Fig Photo)", typeAr:"نموذج (ب) · س١ (صورة التين)", src:"Book p. 19",
+    qEn:"Look at the picture (Fig plant): (a) Where does this natural plant grow? (b) Complete: Wild animals living in its environment include ________.",
+    qFr:"La7ez al-soora (Al-Teen): (a) Ayna yanmo haza al-nabat? (b) Akmel: Men al-7ayawanat al-barreeya fe bee2ato ________.",
+    qAr:"١- لاحظ الصورة (التين) ثم أجب: أ) أين ينمو النبات الطبيعي بالصورة التي أمامك؟ ب) أكمل: من الحيوانات البرية التي تعيش في بيئة النبات الطبيعي الذي أمامك ________.",
+    aEn:"(a) Coastal Areas. (b) Foxes, Wild rabbit, Seagull (Al-Nawras).",
+    aFr:"(a) Al-Manateq Al-Sa7eleya. (b) Al-Tha3aleb – Al-Arnab Al-Barry – Ta2er Al-Nawras.",
+    aAr:"أ) المناطق الساحلية. ب) الثعالب – الأرنب البري – طائر النورس.",
+    kw:["المناطق الساحلية / Coastal Areas", "الثعالب والأرنب البري والنورس / Foxes, Wild rabbit, Seagull"]
+  },
+  {
+    id:"L1B-2", model:"L1W", typeEn:"Model B · Q2 (Define)", typeAr:"نموذج (ب) · س٢ (ما المقصود)", src:"Book p. 19",
+    qEn:"What is meant by the term: Natural Reserve (المحمية الطبيعية)?",
+    qFr:"Ma al-maqsood be-mostala7: Al-Ma7meya Al-Tabee3eya?",
+    qAr:"٢- ما المقصود بمصطلح المحمية الطبيعية؟",
+    aEn:"An area of land or water containing rare plants, animals, or fish threatened with extinction, requiring their protection.",
+    aFr:"Mesa7a men al-ard aw al-meyah beha nabatat aw 7ayawanat aw asmak nadera mohaddada bel-enqerad memma yastalzem 7emayetha.",
+    aAr:"مساحة من الأرض أو المياه بها نباتات أو حيوانات أو أسماك نادرة مهددة بالانقراض مما يستلزم حمايتها.",
+    kw:["مساحة من الأرض أو المياه / Land or water area", "نادرة مهددة بالانقراض / Rare & endangered"]
+  },
+  {
+    id:"L1B-3", model:"L1W", typeEn:"Model B · Q3 (Give Evidence)", typeAr:"نموذج (ب) · س٣ (دلل)", src:"Book p. 19",
+    qEn:"Give Evidence: (a) The natural plant in the picture (Fig) adapts greatly to its environment. (b) Papyrus (نبات البردي) contributes to the Egyptian economy.",
+    qFr:"Dallel: (a) Al-teen qader 3ala al-takayyof ma3 bee2ato. (b) Yosahem nabat al-bardy fel-eqtesad al-Masry.",
+    qAr:"٣- دلل على صحة العبارات التالية: أ- النبات الطبيعي بالصورة (التين) قادر على التكيف بشكل كبير مع البيئة التي ينمو بها. ب- يساهم نبات البردي في الاقتصاد المصري.",
+    aEn:"(a) Because it can tolerate high salinity (saltiness) and sandy soil. (b) Ancient Egyptians used it in making paper (الورق).",
+    aFr:"(a) 7ayth annaho qader 3ala ta7ammol ertefa3 nesbet al-amla7 wal-torba al-ramleya. (b) Estakhdamo al-Masreyoon al-qodama2 fe sena3et al-waraq.",
+    aAr:"أ- حيث أنه قادر على تحمل ارتفاع نسبة الأملاح والتربة الرملية. ب- استخدمه المصريون القدماء في صناعة الورق.",
+    kw:["ارتفاع الأملاح والتربة الرملية / High salinity & sandy soil", "صناعة الورق / Making paper"]
+  },
+  {
+    id:"L1C-1", model:"L1W", typeEn:"Model C · Q1 (Camel Photo)", typeAr:"نموذج (ج) · س١ (صورة الإبل)", src:"Book p. 20",
+    qEn:"Look at the picture (Camel): (a) Where does the wild animal shown live? (b) Complete: Natural plants growing in its environment include ________.",
+    qFr:"La7ez al-soora (Al-Ebel): (a) Ayna ya3eesh al-7ayawan al-barry? (b) Akmel: Men al-nabatat al-tabee3eya fe bee2ato ________.",
+    qAr:"١- لاحظ الصورة (الإبل) ثم أجب: أ) أين يعيش الحيوان البري بالصورة التي أمامك؟ ب) أكمل: من النباتات الطبيعية التي تنمو في بيئة الحيوان البري الذي أمامك ________.",
+    aEn:"(a) Egyptian Deserts. (b) Cactus, Prickly pear, Palms.",
+    aFr:"(a) Al-Sa7ary Al-Masrya. (b) Al-Sabbar – Al-Teen Al-Shawky – Al-Nakheel.",
+    aAr:"أ) الصحاري المصرية. ب) الصبار – التين الشوكي – النخيل.",
+    kw:["الصحاري المصرية / Egyptian Deserts", "الصبار والتين الشوكي والنخيل"]
+  },
+  {
+    id:"L1C-2", model:"L1W", typeEn:"Model C · Q2 (Define)", typeAr:"نموذج (ج) · س٢ (ما المقصود)", src:"Book p. 20",
+    qEn:"What is meant by the term: Biodiversity (التنوع البيولوجي)?",
+    qFr:"Ma al-maqsood be-mostala7: Al-Tanawo3 Al-Biologey?",
+    qAr:"٢- ما المقصود بمصطلح التنوع البيولوجي؟",
+    aEn:"The variety of plants and animals on planet Earth.",
+    aFr:"Tanawo3 al-nabatat wal-7ayawanat 3ala kawkab al-ard.",
+    aAr:"تنوع النباتات والحيوانات على كوكب الأرض.",
+    kw:["تنوع النباتات والحيوانات / Variety of plants & animals"]
+  },
+  {
+    id:"L1C-3", model:"L1W", typeEn:"Model C · Q3 (Give Evidence)", typeAr:"نموذج (ج) · س٣ (دلل)", src:"Book p. 20",
+    qEn:"Give Evidence: (a) The wild animal in the picture (Camel) adapts greatly to its environment. (b) The state makes great efforts to protect natural plants and wild animals.",
+    qFr:"Dallel: (a) Al-ebel qader 3ala al-takayyof ma3 bee2ato. (b) Tabzol al-dawla gohoodan kabeera le-7emayet al-nabatat wal-7ayawanat.",
+    qAr:"٣- دلل على صحة العبارات التالية: أ- الحيوان البري بالصورة (الإبل) قادر على التكيف بشكل كبير مع البيئة التي يعيش بها. ب- تبذل الدولة جهودًا كبيرة لحماية النباتات الطبيعية والحيوانات البرية.",
+    aEn:"(a) Because it can endure hunger, thirst, and harsh climatic conditions. (b) By issuing laws criminalizing overgrazing & overhunting, spreading awareness of biodiversity, and establishing Natural Reserves.",
+    aFr:"(a) Qader 3ala ta7ammol al-goo3 wal-3atash wal-zoroof al-sa3ba. (b) Esdar qawaneen togarrem al-ra3y wal-sayd al-ga2er, nashr al-wa3y, wa ensha2 al-ma7meyat al-tabee3eya.",
+    aAr:"أ- حيث أنه قادر على تحمل الجوع والعطش والظروف المناخية الصعبة. ب- حيث تقوم بإصدار القوانين التي تجرم الرعي أو الصيد الجائر، ونشر الوعي بأهمية التنوع البيولوجي، وإنشاء المحميات الطبيعية.",
+    kw:["إصدار القوانين / Issuing laws", "نشر الوعي / Awareness", "المحميات الطبيعية / Natural Reserves"]
+  },
+
+  /* ===== L2 WEEKLY MODELS A, B, C (BOOK pp. 28–29 · 15 ITEMS) ===== */
+  {
+    id:"L2A-1", model:"L2W", typeEn:"Model A · Q1 (Complete)", typeAr:"نموذج (أ) · س١ (أكمل)", src:"Book p. 28",
+    qEn:"Complete: The body responsible for caring for citizens and following up on projects in Ancient Egypt is ________.",
+    qFr:"Akmel: Al-mas2oola 3an re3ayet al-mowateneen wa motab3et al-mashroo3at fe Masr qadeeman heya ________.",
+    qAr:"١- أكمل: المسئولة عن رعاية المواطنين ومتابعة المشروعات في مصر قديمًا هي ________.",
+    aEn:"The Central Government (الحكومة المركزية).",
+    aFr:"Al-7okooma Al-Markazeya.",
+    aAr:"الحكومة المركزية.",
+    kw:["الحكومة المركزية / Central Government"]
+  },
+  {
+    id:"L2A-2", model:"L2W", typeEn:"Model A · Q2 (Give Reason)", typeAr:"نموذج (أ) · س٢ (بم تفسر)", src:"Book p. 28",
+    qEn:"Give Reason: Carving statues and building pyramids in Ancient Egypt.",
+    qFr:"Bema tofasser: Na7t al-tamatheel wa bena2 al-ahramat fe Masr qadeeman?",
+    qAr:"٢- بم تفسر: نحت التماثيل وبناء الأهرامات في مصر قديمًا؟",
+    aEn:"Due to the presence of natural resources such as rocks and minerals, in addition to the creativity of the Ancient Egyptian.",
+    aFr:"Le-wogood al-tharawat al-tabee3eya methl al-sokhoor wal-ma3aden bel-edafa ela ebda3 al-Masry al-qadeem.",
+    aAr:"لوجود الثروات الطبيعية مثل الصخور والمعادن بالإضافة إلى إبداع المصري القديم.",
+    kw:["الصخور والمعادن / Rocks & minerals", "إبداع المصري القديم / Egyptian creativity"]
+  },
+  {
+    id:"L2A-3", model:"L2W", typeEn:"Model A · Q3 (Give Evidence)", typeAr:"نموذج (أ) · س٣ (دلل)", src:"Book p. 28",
+    qEn:"Give Evidence: 'Ancient Egyptians were characterized by social cohesion.'",
+    qFr:"Dallel: 'Tamayyaz al-Masreyoon al-qodama2 bel-tarabot al-egtema3y.'",
+    qAr:"٣- دلل على صحة العبارة التالية: «تميّز المصريون القدماء بالترابط الاجتماعي».",
+    aEn:"Because of family cohesion and political stability.",
+    aFr:"Wogood al-tarabot al-osary wal-esteqrar al-seyasy.",
+    aAr:"وجود الترابط الأسري والاستقرار السياسي.",
+    kw:["الترابط الأسري / Family cohesion", "الاستقرار السياسي / Political stability"]
+  },
+  {
+    id:"L2A-4", model:"L2W", typeEn:"Model A · Q4 (Define)", typeAr:"نموذج (أ) · س٤ (ما المقصود)", src:"Book p. 28",
+    qEn:"What is meant by the term: Civilization (الحضارة)?",
+    qFr:"Ma al-maqsood be-mostala7: Al-7adara?",
+    qAr:"٤- ما المقصود بمصطلح: الحضارة؟",
+    aEn:"Everything produced by humans, whether material like buildings & architecture or cultural like sciences & arts.",
+    aFr:"Kol ma antago al-ensan sawa2 kan madeyan kal-mabany wal-3omran aw thaqafeyan kal-3oloom wal-fonoon.",
+    aAr:"كل ما أنتجه الإنسان سواء كان ماديًا كالمباني والعمران أو ثقافيًا كالعلوم والفنون.",
+    kw:["ماديًا كالمباني / Material", "ثقافيًا كالعلوم والفنون / Cultural"]
+  },
+  {
+    id:"L2A-5", model:"L2W", typeEn:"Model A · Q5 (Relationship)", typeAr:"نموذج (أ) · س٥ (ما العلاقة)", src:"Book p. 28",
+    qEn:"What is the relationship between: The Nile River and Ancient Egyptian Civilization?",
+    qFr:"Ma al-3elaqa bein: Nahr Al-Neel wal-7adara Al-Masrya Al-Qadeema?",
+    qAr:"٥- ما العلاقة بين: نهر النيل والحضارة المصرية القديمة؟",
+    aEn:"The Nile River helped Ancient Egyptians learn agriculture and settlement, which led to the rise of Ancient Egyptian Civilization.",
+    aFr:"Sa3ad Nahr Al-Neel 3ala ma3refet al-zera3a wal-esteqrar memma adda ela qeyam al-7adara al-Masrya al-qadeema.",
+    aAr:"ساعد نهر النيل على معرفة الزراعة والاستقرار مما أدى إلى قيام الحضارة المصرية القديمة.",
+    kw:["الزراعة والاستقرار / Farming & settlement"]
+  },
+  {
+    id:"L2B-1", model:"L2W", typeEn:"Model B · Q1 (Choose)", typeAr:"نموذج (ب) · س١ (اختر)", src:"Book p. 28",
+    qEn:"Choose: Egypt is considered the shared gateway to the two continents of ________. (Australia & Europe – Asia & Australia – Africa & Europe – Africa & Asia)",
+    qFr:"Ekhtar: To3add Masr al-bawaba al-moshtaraka le-qarratay ________.",
+    qAr:"١- اختر الإجابة الصحيحة: تعد مصر البوابة المشتركة لقارتي ________ (أستراليا وأوروبا – آسيا وأستراليا – إفريقيا وأوروبا – إفريقيا وآسيا).",
+    aEn:"Africa and Asia (إفريقيا وآسيا).",
+    aFr:"Efriqya wa Asya.",
+    aAr:"إفريقيا وآسيا.",
+    kw:["إفريقيا وآسيا / Africa & Asia"]
+  },
+  {
+    id:"L2B-2", model:"L2W", typeEn:"Model B · Q2 (Give Reason)", typeAr:"نموذج (ب) · س٢ (بم تفسر)", src:"Book p. 28",
+    qEn:"Give Reason: The importance of natural borders in the rise of Ancient Egyptian Civilization.",
+    qFr:"Bema tofasser: Ahammeyet al-7odood al-tabee3eya fe qeyam al-7adara al-Masrya?",
+    qAr:"٢- بم تفسر: أهمية الحدود الطبيعية في قيام الحضارة المصرية القديمة؟",
+    aEn:"They helped Ancient Egyptians protect their country from invaders and provided security and stability.",
+    aFr:"Sa3adet al-Masreyeen al-qodama2 3ala 7emayet beladahom men al-ghozat wa waffaret al-amn wal-esteqrar.",
+    aAr:"ساعدت المصريين القدماء على حماية بلادهم من الغزاة ووفرت الأمن والاستقرار.",
+    kw:["حماية من الغزاة / Protect from invaders", "الأمن والاستقرار / Security & stability"]
+  },
+  {
+    id:"L2B-3", model:"L2W", typeEn:"Model B · Q3 (Give Evidence)", typeAr:"نموذج (ب) · س٣ (دلل)", src:"Book p. 28",
+    qEn:"Give Evidence: 'The Ancient Egyptian is the cornerstone in building Ancient Egyptian Civilization.'",
+    qFr:"Dallel: 'Al-Masry al-qadeem howa 7agar al-zaweya fe bena2 al-7adara al-Masrya.'",
+    qAr:"٣- دلل على صحة العبارة التالية: «المصري القديم هو حجر الزاوية في بناء الحضارة المصرية القديمة».",
+    aEn:"Because he invested natural resources with his creativity and mastery to build Ancient Egyptian Civilization.",
+    aFr:"7ayth estathmar al-mawared al-tabee3eya bema ladayhi men ebda3 wa etqan le-tashyeed al-7adara al-Masrya al-qadeema.",
+    aAr:"حيث استثمر الموارد الطبيعية بما لديه من إبداع وإتقان لتشييد الحضارة المصرية القديمة.",
+    kw:["استثمر الموارد الطبيعية / Invested natural resources", "إبداع وإتقان / Creativity & mastery"]
+  },
+  {
+    id:"L2B-4", model:"L2W", typeEn:"Model B · Q4 (Write the Term)", typeAr:"نموذج (ب) · س٤ (اكتب المصطلح)", src:"Book p. 28",
+    qEn:"Write the term: 'Its mission is managing state affairs, caring for citizens’ interests, and following up on projects.'",
+    qFr:"Ektob al-mostala7: 'Mohammat-ha edaret she2oon al-belad wa re3ayet masale7 al-mowateneen wa motab3et al-mashroo3at.'",
+    qAr:"٤- اكتب المصطلح الدال على العبارة الآتية: «مهمتها إدارة شئون البلاد ورعاية مصالح المواطنين ومتابعة المشروعات».",
+    aEn:"The Central Government (الحكومة المركزية).",
+    aFr:"Al-7okooma Al-Markazeya.",
+    aAr:"الحكومة المركزية.",
+    kw:["الحكومة المركزية / Central Government"]
+  },
+  {
+    id:"L2B-5", model:"L2W", typeEn:"Model B · Q5 (List 3)", typeAr:"نموذج (ب) · س٥ (اذكر ثلاثة)", src:"Book p. 28",
+    qEn:"Write THREE of the natural factors for the rise of Ancient Egyptian Civilization.",
+    qFr:"Ektob thalatha men al-3awamel al-tabee3eya le-qeyam al-7adara al-Masrya al-qadeema.",
+    qAr:"٥- اكتب ثلاثة من العوامل الطبيعية لقيام الحضارة المصرية القديمة.",
+    aEn:"Nile River – Moderate & dry climate – Geographic location – Natural borders – Natural resources (any 3).",
+    aFr:"Nahr al-Neel – Al-monakh al-mo3tadel – Al-mawqe3 al-goghrafy – Al-tharawat al-tabee3eya – Al-7odood al-tabee3eya.",
+    aAr:"نهر النيل – المناخ المعتدل – الموقع الجغرافي – الثروات الطبيعية – الحدود الطبيعية (أي ثلاثة).",
+    kw:["نهر النيل", "الموقع الجغرافي", "المناخ", "الثروات الطبيعية", "الحدود"]
+  },
+  {
+    id:"L2C-1", model:"L2W", typeEn:"Model C · Q1 (True / False)", typeAr:"نموذج (ج) · س١ (صواب أم خطأ)", src:"Book p. 29",
+    qEn:"Write (True) or (False): Ancient Egyptians knew Hieroglyphic writing in ancient times.",
+    qFr:"Sa7 aw Khata2: 3araf al-Masreyoon al-qodama2 al-ketaba al-hieroglypheya qadeeman.",
+    qAr:"١- اكتب كلمة (صواب) أو كلمة (خطأ): عرف المصريون القدماء الكتابة الهيروغليفية قديمًا.",
+    aEn:"True (صواب / صح).",
+    aFr:"Sa7 (Sawab).",
+    aAr:"صواب (صح).",
+    kw:["صواب / True"]
+  },
+  {
+    id:"L2C-2", model:"L2W", typeEn:"Model C · Q2 (Give Reason)", typeAr:"نموذج (ج) · س٢ (بم تفسر)", src:"Book p. 29",
+    qEn:"Give Reason: Egypt’s protection and stability in ancient times.",
+    qFr:"Bema tofasser: 7emayet Masr wa esteqrarha qadeeman?",
+    qAr:"٢- بم تفسر: حماية مصر واستقرارها قديمًا؟",
+    aEn:"Due to the presence of the strong Egyptian army and safe natural borders.",
+    aFr:"Le-wogood al-gaysh wal-7odood al-tabee3eya.",
+    aAr:"لوجود الجيش والحدود الطبيعية.",
+    kw:["الجيش / Army", "الحدود الطبيعية / Natural borders"]
+  },
+  {
+    id:"L2C-3", model:"L2W", typeEn:"Model C · Q3 (Prove True/False)", typeAr:"نموذج (ج) · س٣ (أثبت صحة أو خطأ)", src:"Book p. 29",
+    qEn:"Prove True or False: 'The main reason Ancient Egyptians learned unity and cooperation was the geographic location.'",
+    qFr:"Athbet se77a aw khata2: 'Al-sabab al-ra2eesy fe ma3refet al-Masry al-qadeem lel-we7da wal-ta3awon howa al-mawqe3 al-goghrafy.'",
+    qAr:"٣- أثبت صحة أو خطأ العبارة التالية: «السبب الرئيسي في معرفة المصري القديم للوحدة والتعاون هو الموقع الجغرافي».",
+    aEn:"FALSE → It was the NILE RIVER (نهر النيل), not the geographic location.",
+    aFr:"KHATA2: Nahr Al-Neel.",
+    aAr:"خطأ: نهر النيل.",
+    kw:["خطأ / False", "نهر النيل / Nile River"]
+  },
+  {
+    id:"L2C-4", model:"L2W", typeEn:"Model C · Q4 (Write the Term)", typeAr:"نموذج (ج) · س٤ (يُقصد بذلك)", src:"Book p. 29",
+    qEn:"'Everything produced by humans, whether material like buildings or cultural like sciences' — this refers to ________.",
+    qFr:"'Kol ma antago al-ensan sawa2 kan madeyan kal-mabany aw thaqafeyan kal-3oloom' yoqsad be-zalek ________.",
+    qAr:"٤- «كل ما أنتجه الإنسان سواء كان ماديًا كالمباني أو ثقافيًا كالعلوم» يُقصد بذلك ________.",
+    aEn:"Civilization (الحضارة).",
+    aFr:"Al-7adara.",
+    aAr:"الحضارة.",
+    kw:["الحضارة / Civilization"]
+  },
+  {
+    id:"L2C-5", model:"L2W", typeEn:"Model C · Q5 (List 3)", typeAr:"نموذج (ج) · س٥ (اذكر ثلاثة)", src:"Book p. 29",
+    qEn:"Write THREE human factors that helped the rise of Ancient Egyptian Civilization.",
+    qFr:"Ektob thalatha men al-3awamel al-bashareya allaty sa3adet 3ala qeyam al-7adara al-Masrya.",
+    qAr:"٥- اكتب ثلاثة من العوامل البشرية التي ساعدت على قيام الحضارة المصرية القديمة.",
+    aEn:"1) Struggle & creativity of Ancient Egyptians · 2) The Egyptian Army · 3) The Central Government.",
+    aFr:"Kefa7 wa ebda3 al-Masreyeen al-qodama2 – Al-Gaysh al-Masry – Al-7okooma al-Markazeya.",
+    aAr:"كفاح وإبداع المصريين القدماء – الجيش المصري – الحكومة المركزية.",
+    kw:["كفاح وإبداع المصريين", "الجيش المصري", "الحكومة المركزية"]
+  },
+
+  /* ===== L3 WEEKLY MODELS A, B, C (BOOK pp. 32–33 · 15 ITEMS) ===== */
+  {
+    id:"L3A-1", model:"L3W", typeEn:"Model A · Q1 (Complete)", typeAr:"نموذج (أ) · س١ (أكمل)", src:"Book p. 32",
+    qEn:"Complete: Villages arose from the gathering of houses around ________.",
+    qFr:"Akmel: Nasha2at al-qora men tagammo3 al-manazel 7awl ________.",
+    qAr:"١- أكمل: نشأت القرى من تجمع المنازل حول ________.",
+    aEn:"The Nile River (نهر النيل).",
+    aFr:"Nahr Al-Neel.",
+    aAr:"نهر النيل.",
+    kw:["نهر النيل / Nile River"]
+  },
+  {
+    id:"L3A-2", model:"L3W", typeEn:"Model A · Q2 (Give Reason)", typeAr:"نموذج (أ) · س٢ (بم تفسر)", src:"Book p. 32",
+    qEn:"Give Reason: King Mena built the city of 'Men-Nefer'.",
+    qFr:"Bema tofasser: Bena2 al-Malek Mena le-madeenet 'Men-Nefer'?",
+    qAr:"٢- بم تفسر: بناء الملك مينا لمدينة «من – نفر»؟",
+    aEn:"To be the capital of the country (Egypt).",
+    aFr:"Le-takoon 3asema lel-belad.",
+    aAr:"لتكون عاصمة للبلاد.",
+    kw:["عاصمة للبلاد / Capital of the country"]
+  },
+  {
+    id:"L3A-3", model:"L3W", typeEn:"Model A · Q3 (What Results)", typeAr:"نموذج (أ) · س٣ (ما النتائج)", src:"Book p. 32",
+    qEn:"What Results From: The Ancient Egyptian’s knowledge of metals?",
+    qFr:"Ma al-nata2eg al-motaratteba 3ala: Ma3refet al-Masry al-qadeem lel-ma3aden?",
+    qAr:"٣- ما النتائج المترتبة على: معرفة المصري القديم للمعادن؟",
+    aEn:"He used them (iron & copper) in making his tools.",
+    aFr:"Estakhdamha fe sena3et adawato.",
+    aAr:"استخدمها في صناعة أدواته.",
+    kw:["صناعة أدواته / Making his tools"]
+  },
+  {
+    id:"L3A-4", model:"L3W", typeEn:"Model A · Q4 (Give Evidence)", typeAr:"نموذج (أ) · س٤ (دلل)", src:"Book p. 32",
+    qEn:"'The New Stone Age is considered a turning point in the stability of the Ancient Egyptian.' Give Evidence.",
+    qFr:"'Yo3add al-3asr al-7agary al-7adeeth noqtet ta7awol fe esteqrar al-Masry al-qadeem.' Dallel.",
+    qAr:"٤- «يُعد العصر الحجري الحديث نقطة تحول في استقرار المصري القديم» دلل على صحة العبارة السابقة.",
+    aEn:"Because the Ancient Egyptian settled on the Nile banks, learned agriculture and animal raising, and built houses from mudbrick.",
+    aFr:"7ayth estaqarr al-Masry al-qadeem 3ala defaf al-Neel wa 3eref al-zera3a wa tarbeyat al-7ayawan wa bena2 al-manazel men al-toob al-laben.",
+    aAr:"حيث استقر المصري القديم على ضفاف النيل وعرف الزراعة وتربية الحيوان وبناء المنازل من الطوب اللبن.",
+    kw:["ضفاف النيل / Nile banks", "الزراعة وتربية الحيوان / Farming", "الطوب اللبن / Mudbrick"]
+  },
+  {
+    id:"L3A-5", model:"L3W", typeEn:"Model A · Q5 (Define)", typeAr:"نموذج (أ) · س٥ (ما المقصود)", src:"Book p. 32",
+    qEn:"What is meant by: Pre-dynastic Age (عصر ما قبل الأسرات)?",
+    qFr:"Ma al-maqsood be: 3asr ma qabl al-osrat?",
+    qAr:"٥- ما المقصود بـ (عصر ما قبل الأسرات)؟",
+    aEn:"The period that preceded the unification of Egypt under the rule of one king.",
+    aFr:"Al-fatra allaty sabaqat taw7eed Masr ta7t 7okm malek wa7ed.",
+    aAr:"الفترة التي سبقت توحيد مصر تحت حكم ملك واحد.",
+    kw:["سبقت توحيد مصر / Preceded Egypt’s unification"]
+  },
+  {
+    id:"L3B-1", model:"L3W", typeEn:"Model B · Q1 (Complete)", typeAr:"نموذج (ب) · س١ (أكمل)", src:"Book p. 32",
+    qEn:"Complete: After the First Unity in 4242 BC, Egypt took the city of ________ as its capital.",
+    qFr:"Akmel: Ettakhazat Masr ba3d al-We7da al-Oola 3am 4242 Q.M madeenet ________ 3asema laha.",
+    qAr:"١- أكمل: اتخذت مصر بعد الوحدة الأولى عام ٤٢٤٢ ق.م مدينة ________ عاصمة لها.",
+    aEn:"On (Heliopolis) (أون هليوبوليس).",
+    aFr:"On Heliopolis.",
+    aAr:"أون هليوبوليس.",
+    kw:["أون هليوبوليس / On (Heliopolis)"]
+  },
+  {
+    id:"L3B-2", model:"L3W", typeEn:"Model B · Q2 (Give Reason)", typeAr:"نموذج (ب) · س٢ (بم تفسر)", src:"Book p. 32",
+    qEn:"Give Reason: The Ancient Egyptian descended from the plateaus to the Nile River Valley.",
+    qFr:"Bema tofasser: Nozool al-Masry al-qadeem men al-hedab ela Wady Nahr Al-Neel?",
+    qAr:"٢- بم تفسر: نزول المصري القديم من الهضاب إلى وادي نهر النيل؟",
+    aEn:"Because of drought on the plateaus.",
+    aFr:"Be-sabab al-gafaf fawq al-hedab.",
+    aAr:"بسبب الجفاف فوق الهضاب.",
+    kw:["الجفاف فوق الهضاب / Drought on plateaus"]
+  },
+  {
+    id:"L3B-3", model:"L3W", typeEn:"Model B · Q3 (What Results)", typeAr:"نموذج (ب) · س٣ (ما النتائج)", src:"Book p. 32",
+    qEn:"What Results From: Building the city of 'Men-Nefer'?",
+    qFr:"Ma al-nata2eg al-motaratteba 3ala: Bena2 madeenet 'Men-Nefer'?",
+    qAr:"٣- ما النتائج المترتبة على: بناء مدينة «من – نفر»؟",
+    aEn:"It became the unified capital of the country.",
+    aFr:"Asba7at 3asema lel-belad.",
+    aAr:"أصبحت عاصمة للبلاد.",
+    kw:["أصبحت عاصمة للبلاد / Became capital"]
+  },
+  {
+    id:"L3B-4", model:"L3W", typeEn:"Model B · Q4 (Give Evidence)", typeAr:"نموذج (ب) · س٤ (دلل)", src:"Book p. 32",
+    qEn:"The deity differed in each of the Kingdom of the North and the Kingdom of the South. Give Evidence.",
+    qFr:"Ekhtalaf al-ma3bood fe kol men mamlaket al-Shamal wa mamlaket al-Ganoob. Dallel.",
+    qAr:"٤- اختلف المعبود في كل من مملكة الشمال ومملكة الجنوب، دلل على صحة العبارة السابقة.",
+    aEn:"The deity of the Kingdom of the North was the Cobra (ثعبان الكوبرا), while the deity of the Kingdom of the South was the Female Vulture (أنثى النسر).",
+    aFr:"Ma3bood mamlaket al-Shamal tho3ban al-Cobra amma mamlaket al-Ganoob ontha al-nesr.",
+    aAr:"معبود مملكة الشمال ثعبان الكوبرا أما مملكة الجنوب أنثى النسر.",
+    kw:["ثعبان الكوبرا / Cobra", "أنثى النسر / Female Vulture"]
+  },
+  {
+    id:"L3B-5", model:"L3W", typeEn:"Model B · Q5 (Define)", typeAr:"نموذج (ب) · س٥ (ما المقصود)", src:"Book p. 32",
+    qEn:"What is meant by: BC (قبل الميلاد)?",
+    qFr:"Ma al-maqsood be: Qabl al-Meelad?",
+    qAr:"٥- ما المقصود بـ (قبل الميلاد)؟",
+    aEn:"The time period that preceded the birth of Prophet Isa (peace be upon him).",
+    aFr:"Al-fatra al-zamaneya allaty sabaqat meelad Sayedna 3eesa.",
+    aAr:"الفترة الزمنية التي سبقت ميلاد سيدنا عيسى.",
+    kw:["سبقت ميلاد سيدنا عيسى / Before birth of Prophet Isa"]
+  },
+  {
+    id:"L3C-1", model:"L3W", typeEn:"Model C · Q1 (Crown Drawing)", typeAr:"نموذج (ج) · س١ (رسم التاج)", src:"Book p. 32",
+    qEn:"Complete: The drawing shown (White Crown / التاج الأبيض) represents the crown of the Kingdom of the ________.",
+    qFr:"Akmel: To3abber al-soora (Al-Tag Al-Abyad) 3an tag mamlaket ________.",
+    qAr:"١- أكمل: تعبّر الصورة التي أمامك (التاج الأبيض) عن تاج مملكة ________.",
+    aEn:"The South (الجنوب).",
+    aFr:"Al-Ganoob.",
+    aAr:"الجنوب.",
+    kw:["الجنوب / South"]
+  },
+  {
+    id:"L3C-2", model:"L3W", typeEn:"Model C · Q2 (Give Reason)", typeAr:"نموذج (ج) · س٢ (بم تفسر)", src:"Book p. 32",
+    qEn:"Give Reason: The Second Unity took place in 3200 BC.",
+    qFr:"Bema tofasser: Qeyam al-We7da al-Thaneya 3am 3200 Q.M?",
+    qAr:"٢- بم تفسر: قيام الوحدة الثانية عام ٣٢٠٠ ق.م؟",
+    aEn:"Because the First Unity (4242 BC) failed.",
+    aFr:"Be-sabab fashal al-We7da al-Oola.",
+    aAr:"بسبب فشل الوحدة الأولى.",
+    kw:["فشل الوحدة الأولى / Failure of First Unity"]
+  },
+  {
+    id:"L3C-3", model:"L3W", typeEn:"Model C · Q3 (What Results)", typeAr:"نموذج (ج) · س٣ (ما النتائج)", src:"Book p. 33",
+    qEn:"What Results From: Ancient Egyptians’ skill in drawing maps?",
+    qFr:"Ma al-nata2eg al-motaratteba 3ala: Bara3et al-Masreyeen al-qodama2 fe rasm al-khara2et?",
+    qAr:"٣- ما النتائج المترتبة على: براعة المصريين القدماء في رسم الخرائط؟",
+    aEn:"They presented the world’s oldest papyrus map known as the Turin Papyrus for gold mines in Wadi Hammamat, and other maps to locate building sites and water canals.",
+    aFr:"Qaddamo lel-3alam aqdam bardeya (Bardeyat Turin) le-managem al-zahab fe Wady al-7ammamat wa khara2et okhra le-ta7deed mawaqe3 al-bena2 wal-qanawat al-ma2eya.",
+    aAr:"قدّموا للعالم أقدم بردية تُعرف بـ (بردية تورين) لمناجم الذهب في وادي الحمامات، وخرائط أخرى لتحديد مواقع البناء والقنوات المائية.",
+    kw:["بردية تورين / Turin Papyrus", "مناجم الذهب بوادي الحمامات / Gold mines in Wadi Hammamat"]
+  },
+  {
+    id:"L3C-4", model:"L3W", typeEn:"Model C · Q4 (Give Evidence)", typeAr:"نموذج (ج) · س٤ (دلل)", src:"Book p. 33",
+    qEn:"Give Evidence: The Ancient Egyptian’s housing in the New Stone Age differed from his housing in the Old Stone Age.",
+    qFr:"Dallel: Taghayyar sakan al-Masry al-qadeem fel-3asr al-7agary al-7adeeth 3an sakano fel-3asr al-7agary al-qadeem.",
+    qAr:"٤- دلل على صحة العبارة التالية: تغيّر سكن المصري القديم في العصر الحجري الحديث عن سكنه في العصر الحجري القديم.",
+    aEn:"In the Old Stone Age he lived in caves; in the New Stone Age he built houses of mudbrick on the banks of the Nile.",
+    aFr:"Fel-7agary al-qadeem sakan al-kehoof amma fel-7agary al-7adeeth bana masaken men al-toob al-laben 3ala defaf al-Neel.",
+    aAr:"في العصر الحجري القديم سكن المصري القديم في الكهوف، أما في العصر الحجري الحديث بنى مساكن من الطوب اللبن على ضفاف النيل.",
+    kw:["الكهوف / Caves", "الطوب اللبن على ضفاف النيل / Mudbrick on Nile banks"]
+  },
+  {
+    id:"L3C-5", model:"L3W", typeEn:"Model C · Q5 (Define)", typeAr:"نموذج (ج) · س٥ (ما المقصود)", src:"Book p. 33",
+    qEn:"What is meant by: Prehistoric Ages (عصور ما قبل التاريخ)?",
+    qFr:"Ma al-maqsood be: 3osoor ma qabl al-tareekh?",
+    qAr:"٥- ما المقصود بـ (عصور ما قبل التاريخ)؟",
+    aEn:"Ages before humans learned writing.",
+    aFr:"3osoor qabl ma3refet al-ensan lel-ketaba.",
+    aAr:"عصور قبل معرفة الإنسان للكتابة.",
+    kw:["قبل معرفة الكتابة / Before writing"]
+  },
+
+  /* ===== L4 WEEKLY MODELS A, B, C (BOOK pp. 36–37 · 15 ITEMS) ===== */
+  {
+    id:"L4A-1", model:"L4W", typeEn:"Model A · Q1 (Sphinx Photo)", typeAr:"نموذج (أ) · س١ (صورة أبو الهول)", src:"Book p. 36",
+    qEn:"Complete: In front of you is a picture of an Old Kingdom achievement (the Great Sphinx). Identify during which Egyptian ruler’s reign it was built: ________.",
+    qFr:"Akmel: Amamak soora (Temthal Abo El-Hol) fel-Dawla al-Qadeema, 7added fe 3ahd ay 7akem tamm ensha2o: ________.",
+    qAr:"١- أكمل: أمامك صورة لأحد إنجازات المصريين القدماء في عصر الدولة القديمة (تمثال أبو الهول)، حدد في عهد أي من حكام مصر تم إنشاؤه: ________.",
+    aEn:"King Khafre (الملك خفرع).",
+    aFr:"Al-Malek Khafra3.",
+    aAr:"الملك خفرع.",
+    kw:["الملك خفرع / King Khafre"]
+  },
+  {
+    id:"L4A-2", model:"L4W", typeEn:"Model A · Q2 (Compare)", typeAr:"نموذج (أ) · س٢ (قارن)", src:"Book p. 36",
+    qEn:"Compare the achievements of: King Senusret III and King Amenemhat III.",
+    qFr:"Qaren bein a3mal kol men: Al-Malek Senusert al-thaleth wal-Malek Amenem7at al-thaleth.",
+    qAr:"٢- قارن بين أعمال كل من: الملك سنوسرت الثالث والملك أمنمحات الثالث.",
+    aEn:"King Senusret III: Dug the Sesostris Canal. | King Amenemhat III: Built El-Lahun Dam.",
+    aFr:"Senusert al-thaleth: 7afar Qanat Sesostris. | Amenem7at al-thaleth: Shayyad Sad al-Lahoon.",
+    aAr:"الملك سنوسرت الثالث: حفر قناة سيزوستريس. | الملك أمنمحات الثالث: شيّد سد اللاهون.",
+    kw:["قناة سيزوستريس / Sesostris Canal", "سد اللاهون / El-Lahun Dam"]
+  },
+  {
+    id:"L4A-3", model:"L4W", typeEn:"Model A · Q3 (Give Evidence)", typeAr:"نموذج (أ) · س٣ (دلل تاريخيًا)", src:"Book p. 36",
+    qEn:"Give Evidence Historically: The New Kingdom was known as the Age of Military Glory (عصر المجد الحربي).",
+    qFr:"Dallel tareekheyan: 3oref 3asr al-Dawla al-7adeetha be-3asr al-Magd al-7arby.",
+    qAr:"٣- دلل تاريخيًا: عُرف عصر الدولة الحديثة بعصر المجد الحربي.",
+    aEn:"Because the Egyptian army developed, fought many wars, and achieved great victories such as the Battle of Megiddo and the Battle of Kadesh.",
+    aFr:"7ayth tatawwar al-gaysh al-Masry wa khad al-3adeed men al-7oroob wa 7aqqaq entesarat 3azeema methl Magedo wa Qadesh.",
+    aAr:"حيث تطور الجيش المصري وخاض العديد من الحروب وحقق انتصارات عظيمة مثل معركة مجدو ومعركة قادش.",
+    kw:["تطور الجيش / Army developed", "مجدو وقادش / Megiddo & Kadesh"]
+  },
+  {
+    id:"L4A-4", model:"L4W", typeEn:"Model A · Q4 (Give Reason)", typeAr:"نموذج (أ) · س٤ (بم تفسر)", src:"Book p. 36",
+    qEn:"Give Reason: Egypt fell under Persian control at the end of the New Kingdom.",
+    qFr:"Bema tofasser: Woqoo3 Masr ta7t saytaret al-Fors fe nehayet 3asr al-Dawla al-7adeetha?",
+    qAr:"٤- بم تفسر: وقوع مصر تحت سيطرة الفرس في نهاية عصر الدولة الحديثة؟",
+    aEn:"Due to weak rulers, decline of state power, increased foreign interference, and deterioration of economic conditions.",
+    aFr:"Be-sabab da3f al-7okkam wa tarago3 qowwet al-dawla wa zeyadet al-tadakholat al-kharegeya wa tadahwor al-a7wal al-eqtesadeya.",
+    aAr:"بسبب ضعف الحكام وتراجع قوة الدولة وزيادة التدخلات الخارجية وتدهورت الأحوال الاقتصادية.",
+    kw:["ضعف الحكام / Weak rulers", "التدخلات الخارجية / Foreign interference", "تدهور الاقتصاد / Economic decline"]
+  },
+  {
+    id:"L4A-5", model:"L4W", typeEn:"Model A · Q5 (Define)", typeAr:"نموذج (أ) · س٥ (ما المقصود)", src:"Book p. 36",
+    qEn:"What is meant by: Historic Ages (العصور التاريخية)?",
+    qFr:"Ma al-maqsood be: Al-3osoor Al-Tareekheya?",
+    qAr:"٥- ما المقصود بـ (العصور التاريخية)؟",
+    aEn:"Ages after humans learned writing.",
+    aFr:"3osoor ba3d ma3refet al-ketaba.",
+    aAr:"عصور بعد معرفة الكتابة.",
+    kw:["بعد معرفة الكتابة / After writing"]
+  },
+  {
+    id:"L4B-1", model:"L4W", typeEn:"Model B · Q1 (Canal Map)", typeAr:"نموذج (ب) · س١ (خريطة القناة)", src:"Book p. 36",
+    qEn:"Choose: The map in front of you (Sesostris Canal) shows one of the achievements of King ________. (Amenemhat III – Senusret III – Thutmose III – Ramesses III)",
+    qFr:"Ekhtar: Towadde7 al-khareeta (Qanat Sesostris) a7ad engazat al-Malek ________.",
+    qAr:"١- اختر الإجابة الصحيحة: توضح الخريطة التي أمامك (قناة سيزوستريس) أحد إنجازات الملك ________ (أمنمحات الثالث – سنوسرت الثالث – تحتمس الثالث – رمسيس الثالث).",
+    aEn:"King Senusret III (سنوسرت الثالث).",
+    aFr:"Senusert al-thaleth.",
+    aAr:"سنوسرت الثالث.",
+    kw:["سنوسرت الثالث / Senusret III"]
+  },
+  {
+    id:"L4B-2", model:"L4W", typeEn:"Model B · Q2 (List 2)", typeAr:"نموذج (ب) · س٢ (اكتب اثنين)", src:"Book p. 36",
+    qEn:"Write TWO achievements of King Narmer (Mena).",
+    qFr:"Ektob ethnein men engazat al-Malek Narmer.",
+    qAr:"٢- اكتب اثنين من إنجازات الملك نعرمر.",
+    aEn:"1) Unified the Two Lands (North & South) · 2) Founded the First Ruling Dynasty · 3) Built the city of Men-Nefer (any 2).",
+    aFr:"Wa77ad al-qotrein – Assas awwal osra 7akema – Bana madeenet Men-Nefer.",
+    aAr:"وحّد القطرين – أسّس أول أسرة حاكمة – بنى مدينة من نفر (أي اثنين).",
+    kw:["وحّد القطرين", "أسس أول أسرة", "بنى من نفر"]
+  },
+  {
+    id:"L4B-3", model:"L4W", typeEn:"Model B · Q3 (Give Evidence)", typeAr:"نموذج (ب) · س٣ (دلل تاريخيًا)", src:"Book p. 36",
+    qEn:"Give Evidence Historically: 'The weakness of the Middle Kingdom played a role in its downfall.'",
+    qFr:"Dallel tareekheyan: 'Kan le-da3f al-Dawla al-Wosta dawroh fe soqoot-ha.'",
+    qAr:"٣- دلل تاريخيًا على صحة العبارة التالية: «كان لضعف الدولة الوسطى دوره في سقوطها».",
+    aEn:"Because conflicts among nome (regional) rulers increased, chaos spread, and the country was exposed to the Hyksos invasion.",
+    aFr:"7ayth zadet al-sera3at bein 7okkam al-aqaleem wantasharat al-fawda wa ta3arradat al-belad le-ghazw al-Heksos.",
+    aAr:"حيث زادت الصراعات بين حكام الأقاليم وانتشرت الفوضى وتعرضت البلاد لغزو الهكسوس.",
+    kw:["صراعات حكام الأقاليم / Nome conflicts", "غزو الهكسوس / Hyksos invasion"]
+  },
+  {
+    id:"L4B-4", model:"L4W", typeEn:"Model B · Q4 (Prove by Example)", typeAr:"نموذج (ب) · س٤ (أثبت بمثال)", src:"Book p. 36",
+    qEn:"Prove with an example: 'Egyptian women had a great role in liberating Egypt from occupation in ancient times.'",
+    qFr:"Athbet be-methal: 'Kan lel-mar2a al-Masrya dawr kabeer fe ta7reer Masr men al-e7telal qadeeman.'",
+    qAr:"٤- أثبت بمثال صحة العبارة التالية: «كان للمرأة المصرية دور كبير في تحرير مصر من الاحتلال قديمًا».",
+    aEn:"Queen Ahhotep encouraged her son Ahmose to expel the Hyksos from Egypt.",
+    aFr:"7ayth shagga3at al-Maleka Eya7 7otep ebnaha A7mos 3ala tard al-Heksos men Masr.",
+    aAr:"حيث شجّعت الملكة إياح حتب ابنها أحمس على طرد الهكسوس من مصر.",
+    kw:["الملكة إياح حتب / Queen Ahhotep", "أحمس طرد الهكسوس / Ahmose expelled Hyksos"]
+  },
+  {
+    id:"L4B-5", model:"L4W", typeEn:"Model B · Q5 (List 2)", typeAr:"نموذج (ب) · س٥ (اكتب اثنين)", src:"Book p. 36",
+    qEn:"Write TWO characteristics of the Middle Kingdom in Ancient Egyptian Civilization.",
+    qFr:"Ektob ethnein men khasa2es 3asr al-Dawla al-Wosta.",
+    qAr:"٥- اكتب اثنين من خصائص عصر الدولة الوسطى في الحضارة المصرية القديمة.",
+    aEn:"1) Middle Kingdom kings restored the unity of the country. 2) Established a strong central system (and major economic projects).",
+    aFr:"Estata3 molook al-Wosta e3adet we7det al-belad – Ta2sees nezam markazy qawy.",
+    aAr:"استطاع ملوك الدولة الوسطى إعادة وحدة البلاد – تأسيس نظام مركزي قوي.",
+    kw:["إعادة وحدة البلاد / Restored unity", "نظام مركزي قوي / Strong central system"]
+  },
+  {
+    id:"L4C-1", model:"L4W", typeEn:"Model C · Q1 (Complete)", typeAr:"نموذج (ج) · س١ (أكمل)", src:"Book p. 37",
+    qEn:"Complete: King Amenemhat III built a structure at the entrance of Lake Moeris in Fayoum called ________.",
+    qFr:"Akmel: Shayyad al-Malek Amenem7at al-thaleth 3and madkhal Bo7ayret Moeris bel-Fayoom bena2an otleq 3alayh ________.",
+    qAr:"١- أكمل: شيّد الملك أمنمحات الثالث عند مدخل بحيرة موريس بالفيوم بناءً أطلق عليه ________.",
+    aEn:"El-Lahun Dam (سد اللاهون).",
+    aFr:"Sad Al-Lahoon.",
+    aAr:"سد اللاهون.",
+    kw:["سد اللاهون / El-Lahun Dam"]
+  },
+  {
+    id:"L4C-2", model:"L4W", typeEn:"Model C · Q2 (Explain Cause)", typeAr:"نموذج (ج) · س٢ (وضح سبب)", src:"Book p. 37",
+    qEn:"Explain the reason for Persian control over Egypt at the end of the New Kingdom.",
+    qFr:"Wadde7 sabab saytaret al-Fors 3ala Masr fe nehayet 3asr al-Dawla al-7adeetha.",
+    qAr:"٢- وضح سبب سيطرة الفرس على مصر في نهاية عصر الدولة الحديثة.",
+    aEn:"Due to weak rulers at the end of the New Kingdom, decline of state power, increased internal conflicts, and foreign interference.",
+    aFr:"Le-da3f al-7okkam awakher 3asr al-Dawla al-7adeetha – tarago3 qowwet al-dawla – zeyadet al-sera3at al-dakheleya wal-tadakholat al-kharegeya.",
+    aAr:"لضعف الحكام أواخر عصر الدولة الحديثة – تراجع قوة الدولة – زيادة الصراعات الداخلية والتدخلات الخارجية.",
+    kw:["ضعف الحكام", "تراجع قوة الدولة", "صراعات وتدخلات خارجية"]
+  },
+  {
+    id:"L4C-3", model:"L4W", typeEn:"Model C · Q3 (Give Reason)", typeAr:"نموذج (ج) · س٣ (بم تفسر)", src:"Book p. 37",
+    qEn:"Give Reason: Egypt was exposed to invasion by the Hyksos.",
+    qFr:"Bema tofasser: Ta3arrod Masr lel-ghazw 3ala yad al-Heksos?",
+    qAr:"٣- بم تفسر: تعرض مصر للغزو على يد الهكسوس؟",
+    aEn:"Due to weak central government and the spread of chaos at the end of the Middle Kingdom.",
+    aFr:"Be-sabab da3f al-7okooma al-markazeya – enteshar al-fawda fe nehayet 3asr al-Dawla al-Wosta.",
+    aAr:"بسبب ضعف الحكومة المركزية – انتشار الفوضى في نهاية عصر الدولة الوسطى.",
+    kw:["ضعف الحكومة المركزية", "انتشار الفوضى"]
+  },
+  {
+    id:"L4C-4", model:"L4W", typeEn:"Model C · Q4 (Give Evidence)", typeAr:"نموذج (ج) · س٤ (دلل تاريخيًا)", src:"Book p. 37",
+    qEn:"Give Evidence Historically: King Senusret III’s interest in trade.",
+    qFr:"Dallel tareekheyan: Ehtemam al-Malek Senusert al-thaleth be-magal al-tegara.",
+    qAr:"٤- دلل تاريخيًا: اهتمام الملك سنوسرت الثالث بمجال التجارة.",
+    aEn:"He dug the Sesostris Canal to facilitate trade between the Red Sea and the Mediterranean Sea.",
+    aFr:"7ayth 7afar Qanat Sesostris le-tas-heel al-tegara bein al-Ba7rein al-A7mar wal-Motawasset.",
+    aAr:"حيث حفر قناة سيزوستريس لتسهيل التجارة بين البحرين الأحمر والمتوسط.",
+    kw:["حفر قناة سيزوستريس / Dug Sesostris Canal", "البحرين الأحمر والمتوسط"]
+  },
+  {
+    id:"L4C-5", model:"L4W", typeEn:"Model C · Q5 (List 2)", typeAr:"نموذج (ج) · س٥ (اكتب اثنين)", src:"Book p. 37",
+    qEn:"Write TWO characteristics of the Old Kingdom in Ancient Egyptian Civilization.",
+    qFr:"Ektob ethnein men khasa2es 3asr al-Dawla al-Qadeema.",
+    qAr:"٥- اكتب اثنين من خصائص عصر الدولة القديمة في الحضارة المصرية القديمة.",
+    aEn:"1) Building the pyramids · 2) Establishing a strong central government.",
+    aFr:"Tashyeed al-ahramat – Ta2sees 7okooma markazeya qaweya.",
+    aAr:"تشييد الأهرامات – تأسيس حكومة مركزية قوية.",
+    kw:["تشييد الأهرامات / Pyramids", "حكومة مركزية قوية / Strong central government"]
+  },
+
+  /* ===== MONTHLY TRAINING (BOOK pp. 39–43, IN-SCOPE ONLY · 18 ITEMS) ===== */
+  {
+    id:"MT-01", model:"MT", typeEn:"Q1 · Picture (Sesostris Canal)", typeAr:"س١ · صورة (قناة سيزوستريس)", src:"Book p. 39 Q1",
+    qEn:"Look at the picture (Sesostris Canal): (1) During which Egyptian king’s reign was this canal dug? (2) Write the reason for digging the canal.",
+    qFr:"La7ez al-soora (Qanat Sesostris): (1) Fe 3ahd ay malek tamm 7afr hazehi al-qana? (2) Ektob sabab 7afr al-qana.",
+    qAr:"السؤال الأول (صورة قناة سيزوستريس): ١- في عهد أي من ملوك مصر تم حفر هذه القناة؟ ٢- اكتب سبب حفر القناة.",
+    aEn:"(1) King Senusret III. (2) To facilitate trade between the Red Sea and the Mediterranean.",
+    aFr:"(1) Al-Malek Senusert al-thaleth. (2) Le-tas-heel al-tegara bein al-Ba7r al-A7mar wal-Motawasset.",
+    aAr:"١- الملك سنوسرت الثالث. ٢- لتسهيل التجارة بين البحر الأحمر والمتوسط.",
+    kw:["سنوسرت الثالث", "تسهيل التجارة"]
+  },
+  {
+    id:"MT-02", model:"MT", typeEn:"Q2 · Map (Two Kingdoms)", typeAr:"س٢ · خريطة (المملكتان والوحدتان)", src:"Book p. 39 Q2",
+    qEn:"Look at the map: (a) Name the capital of the North & South Kingdoms. (b) Prove historically: failure of Egypt’s 1st Unity (4242 BC). (c) Prove historically: King Mena’s role in unifying Egypt. (d) Name Egypt’s capital in the 1st Unity and 2nd Unity.",
+    qFr:"La7ez al-khareeta: (a) 3asemet al-Shamal wal-Ganoob. (b) Dallel: fashal al-We7da al-Oola. (c) Dallel: dawr Mena. (d) 3asemet al-We7da al-Oola wal-Thaneya.",
+    qAr:"السؤال الثاني (خريطة المملكتين): أ) حدد عاصمة مملكة الشمال ومملكة الجنوب. ب) دلل تاريخيًا على فشل الوحدة الأولى ٤٢٤٢ ق.م. ج) دلل تاريخيًا على دور الملك مينا في توحيد مصر. د) حدد عاصمة مصر في الوحدة الأولى وفي الوحدة الثانية.",
+    aEn:"(a) North: Buto · South: Nekheb. (b) The country split again into two kingdoms. (c) Unified Egypt in 3200 BC and built Men-Nefer as capital. (d) 1st Unity: On (Heliopolis) · 2nd Unity: Men-Nefer.",
+    aFr:"(a) Al-Shamal Buto · Al-Ganoob Nekheb. (b) Enqasamet al-belad marra okhra ela mamlakatein. (c) Wa77ad al-belad 3200 Q.M wa bana Men-Nefer. (d) Al-Oola On Heliopolis · Al-Thaneya Men-Nefer.",
+    aAr:"أ) الشمال: بوتو · الجنوب: نخب. ب) حيث انقسمت البلاد مرة أخرى إلى مملكتين. ج) استطاع توحيد البلاد عام ٣٢٠٠ ق.م وبنى مدينة «من – نفر» لتكون عاصمة للبلاد. د) الوحدة الأولى: أون هليوبوليس · الثانية: من – نفر.",
+    kw:["بوتو ونخب", "انقسمت لمملكتين", "٣٢٠٠ ق.م / من نفر", "أون هليوبوليس"]
+  },
+  {
+    id:"MT-03", model:"MT", typeEn:"Q3 · True/False + Correct", typeAr:"س٣ · صواب أم خطأ مع التصويب", src:"Book p. 39 Q3 (in-scope)",
+    qEn:"Write True or False WITH correction (in-scope items): (1) Nile helped settlement & farming. (2) Lived on Nile banks in Old Stone Age. (3) Djoser built Middle Pyramid & Sphinx. (7) El-Lahun Dam in New Kingdom. (8) South capital = Nekheb. (9) Central Gov. protected & stabilized Egypt.",
+    qFr:"Sawab aw Khata2 ma3 al-tasweeb: (1) Al-Neel lel-zera3a. (2) Al-7agary al-qadeem 3ala al-Neel. (3) Zoser = Al-Awsat wa Abo El-Hol. (7) Sad al-Lahoon fel-7adeetha. (8) 3asemet al-Ganoob Nekheb. (9) Al-7okooma al-markazeya 7amat al-belad.",
+    qAr:"السؤال الثالث (صواب أم خطأ مع التصويب — المقرر فقط): ١- ساعد نهر النيل على الاستقرار والزراعة. ٢- عاش المصري القديم في العصر الحجري القديم على ضفاف النيل. ٣- صاحب الهرم الأوسط وأبو الهول الملك زوسر. ٧- بناء سد اللاهون في الدولة الحديثة. ٨- عاصمة مملكة الجنوب نخب. ٩- لعبت الحكومة المركزية دورًا كبيرًا في حماية البلاد واستقرارها.",
+    aEn:"(1) True · (2) False → NEW Stone Age · (3) False → King KHAFRE · (7) False → MIDDLE Kingdom · (8) True · (9) False → The EGYPTIAN ARMY.",
+    aFr:"(1) Sa7 · (2) Khata2 (Al-7adeeth) · (3) Khata2 (Khafra3) · (7) Khata2 (Al-Wosta) · (8) Sa7 · (9) Khata2 (Al-Gaysh al-Masry).",
+    aAr:"١- صح · ٢- خطأ (الحديث) · ٣- خطأ (خفرع) · ٧- خطأ (الوسطى) · ٨- صح · ٩- خطأ (الجيش المصري).",
+    kw:["الحديث / New Stone", "خفرع / Khafre", "الوسطى / Middle", "الجيش المصري / Army"]
+  },
+  {
+    id:"MT-04", model:"MT", typeEn:"Q5 · Give Reason (3–6)", typeAr:"س٥ · بم تفسر (٢، ٣، ٥، ٦)", src:"Book p. 40 Q5",
+    qEn:"Give Reason: (2) Ancient Egyptian descended to Nile banks. (3) Battle of Kadesh. (5) Hyksos invasion at end of Middle Kingdom. (6) Battle of Megiddo.",
+    qFr:"Bema tofasser: (2) Nozool al-Masry lel-Neel. (3) Ma3raket Qadesh. (5) Ghazw al-Heksos. (6) Ma3raket Magedo.",
+    qAr:"السؤال الخامس (بم تفسر): ٢- نزول المصري القديم إلى ضفاف نهر النيل. ٣- قيام معركة قادش بين المصريين والحيثيين. ٥- تعرض مصر لغزو الهكسوس في نهاية الدولة الوسطى. ٦- قيام معركة مجدو بين المصريين وأمراء آسيا.",
+    aEn:"(2) Drought on plateaus. (3) Hittites seized lands under Egyptian rule. (5) Conflicts among nome rulers & spread of chaos. (6) Rebellion of Asian princes against Egyptian rule.",
+    aFr:"(2) Gafaf al-hedab. (3) Esteela2 al-7eytheyeen 3ala manateq khade3a le-Masr. (5) Sera3at 7okkam al-aqaleem wal-fawda. (6) Tamarod omara2 Asya 3ala al-7okm al-Masry.",
+    aAr:"٢- بسبب جفاف الهضاب. ٣- استيلاء الحيثيين على مناطق كانت خاضعة لمصر. ٥- بسبب الصراعات بين حكام الأقاليم وانتشار الفوضى في البلاد. ٦- بسبب تمرد أمراء آسيا على الحكم المصري.",
+    kw:["جفاف الهضاب", "استيلاء الحيثيين", "صراعات الأقاليم والفوضى", "تمرد أمراء آسيا"]
+  },
+  {
+    id:"MT-05", model:"MT", typeEn:"Q5 · Give Reason (7, 9, 10)", typeAr:"س٥ · بم تفسر (٧، ٩، ١٠)", src:"Book p. 41 Q5",
+    qEn:"Give Reason: (7) Digging Sesostris Canal in Middle Kingdom. (9) Amenemhat III building El-Lahun Dam in Fayoum. (10) King Mena building Men-Nefer.",
+    qFr:"Bema tofasser: (7) 7afr Qanat Sesostris. (9) Bena2 Sad al-Lahoon. (10) Bena2 Men-Nefer.",
+    qAr:"تابع السؤال الخامس (بم تفسر): ٧- حفر قناة سيزوستريس في عصر الدولة الوسطى. ٩- تشييد الملك أمنمحات الثالث لسد اللاهون بالفيوم. ١٠- بناء الملك مينا مدينة (من – نفر).",
+    aEn:"(7) Facilitate trade between Red Sea & Mediterranean. (9) Protect farmlands from floods & store water. (10) To be the capital of the country.",
+    aFr:"(7) Tas-heel al-tegara bein al-Ba7rein. (9) 7emayet al-arady men al-fayadanat wa takhzeen al-meyah. (10) Le-takoon 3asema lel-belad.",
+    aAr:"٧- لتسهيل التجارة بين البحر الأحمر والمتوسط. ٩- لحماية الأراضي الزراعية من خطر الفيضانات وتخزين المياه. ١٠- لتكون عاصمة للبلاد.",
+    kw:["تسهيل التجارة", "حماية وتخزين المياه", "عاصمة للبلاد"]
+  },
+  {
+    id:"MT-06", model:"MT", typeEn:"Q6 · What Results (1, 3, 4, 5)", typeAr:"س٦ · ما النتائج (١، ٣، ٤، ٥)", src:"Book p. 41 Q6",
+    qEn:"What Results From: (1) Battle of Megiddo led by Thutmose III. (3) Unifying Egypt by King Mena in 3200 BC. (4) Family cohesion. (5) Safe natural borders.",
+    qFr:"Ma al-nata2eg: (1) Ma3raket Magedo. (3) Taw7eed Masr 3200 Q.M. (4) Al-tarabot al-osary. (5) Al-7odood al-tabee3eya al-amena.",
+    qAr:"السؤال السادس (ما النتائج المترتبة على): ١- معركة مجدو بقيادة الملك تحتمس الثالث. ٣- توحيد مصر على يد الملك مينا عام ٣٢٠٠ ق.م. ٤- الترابط الأسري في المجتمع المصري القديم. ٥- تمتع مصر بحدود طبيعية آمنة.",
+    aEn:"(1) Thutmose III defeated them in Palestine & extended Egypt’s influence. (3) Ended North-South conflicts & built Men-Nefer as capital. (4) Social cohesion. (5) Protected Egypt from invaders & provided security & stability.",
+    aFr:"(1) Hazeemet-hom fe Falasteen wa madd nofooz Masr. (3) Enteha2 al-sera3at wa bena2 Men-Nefer 3asema. (4) Al-tarabot al-egtema3y. (5) 7emayet beladahom men al-ghozat wal-amn wal-esteqrar.",
+    aAr:"١- نجح تحتمس الثالث في هزيمتهم بفلسطين ومدّ نفوذ مصر إليها. ٣- انتهاء الصراعات بين مملكة الشمال والجنوب وبنى مدينة من – نفر عاصمة للبلاد. ٤- تميّز المصريون القدماء بالترابط الاجتماعي. ٥- حماية بلادهم من الغزاة ووفرت لهم الأمن والاستقرار.",
+    kw:["هزيمتهم ومد نفوذ مصر", "انتهاء الصراعات ومن نفر", "الترابط الاجتماعي", "حماية وأمن واستقرار"]
+  },
+  {
+    id:"MT-07", model:"MT", typeEn:"Q7 · Give Evidence (1–4)", typeAr:"س٧ · دلل (١ إلى ٤)", src:"Book pp. 41–42 Q7",
+    qEn:"Give Evidence: (1) Nile helped unity & cooperation. (2) Mastered many industries. (3) Knew use of metals. (4) First Unity was not completed.",
+    qFr:"Dallel: (1) Al-Neel sa3ad 3ala al-we7da. (2) Atqano al-sena3at. (3) Estekhdam al-ma3aden. (4) Al-We7da al-Oola lam taktamal.",
+    qAr:"السؤال السابع (دلل على صحة العبارات): ١- ساعد نهر النيل المصريين على الوحدة والتعاون. ٢- أتقن المصريون القدماء الكثير من الصناعات. ٣- عرف المصري القديم استخدام المعادن. ٤- الوحدة الأولى لمصر لم تكتمل.",
+    aEn:"(1) United & cooperated to build bridges & dams. (2) Pottery, textiles & jewelry. (3) Made tools from iron & copper. (4) Country split again into two kingdoms.",
+    aFr:"(1) Al-we7da wal-ta3awon le-bena2 al-gosoor wal-sodood. (2) Al-fokhar wal-naseeg wal-7oly. (3) Sana3 adawato men al-7adeed wal-na7as. (4) Enqasamet al-belad marra okhra ela mamlakatein.",
+    aAr:"١- ساعد المصري القديم على الوحدة والتعاون لبناء الجسور والسدود. ٢- أتقنوا صناعة الفخار والنسيج والحلي. ٣- صنع أدواته من المعادن مثل الحديد والنحاس. ٤- حيث انقسمت البلاد مرة أخرى إلى مملكتين.",
+    kw:["الجسور والسدود", "الفخار والنسيج والحلي", "الحديد والنحاس", "انقسمت لمملكتين"]
+  },
+  {
+    id:"MT-08", model:"MT", typeEn:"Q7 · Give Evidence (6–11)", typeAr:"س٧ · دلل (٦ إلى ١١)", src:"Book p. 42 Q7",
+    qEn:"Give Evidence: (6) Middle Kingdom = Economic Prosperity. (7) New Kingdom = Military Glory. (8) Old Kingdom = Age of Building. (9) Knew map-drawing. (10) New vs. Old Stone Age life differed. (11) Struggle & creativity of Ancient Egyptians.",
+    qFr:"Dallel: (6) Al-Wosta = Rakha2 eqtesady. (7) Al-7adeetha = Magd 7arby. (8) Al-Qadeema = Bena2. (9) Rasm al-khara2et. (10) Al-7agary al-7adeeth vs al-qadeem. (11) Kefa7 wa ebda3.",
+    qAr:"تابع السؤال السابع (دلل): ٦- يُطلق على الدولة الوسطى عصر الرخاء الاقتصادي. ٧- عُرفت الدولة الحديثة بعصر المجد الحربي. ٨- تُعرف الدولة القديمة بعصر البناء والتشييد. ٩- عرف المصريون رسم الخرائط. ١٠- اختلفت حياة الحجري الحديث عن القديم. ١١- كفاح وإبداع المصريين القدماء.",
+    aEn:"(6) Major renaissance in farming, industry, trade & architecture. (7) Fought many wars defending Egypt winning great victories. (8) Many pyramids built (Djoser, Khufu, Sphinx). (9) Turin Papyrus for gold mines in Wadi Hammamat. (10) Caves on plateaus vs. mudbrick houses on Nile banks. (11) Invested natural resources with mastery to build a great civilization.",
+    aFr:"(6) Nahda eqtesadeya fel-zera3a wal-sena3a wal-tegara. (7) 7oroob wa entesarat 3azeema. (8) Kathret al-ahramat (Zoser, Khofo, Abo El-Hol). (9) Bardeyat Turin. (10) Kehoof vs toob laben. (11) Estathmaro al-mawared be-ebda3.",
+    aAr:"٦- حققوا نهضة اقتصادية كبيرة في الزراعة والصناعة والتجارة والعمارة. ٧- خاضوا حروبًا دفاعًا عن مصر محققين انتصارات عظيمة. ٨- لكثرة ما شُيّد من أهرامات (زوسر وخوفو وأبو الهول). ٩- بردية تورين لمناجم الذهب بوادي الحمامات. ١٠- القديم: الهضاب والكهوف · الحديث: ضفاف النيل والطوب اللبن. ١١- استثمروا الموارد الطبيعية بإبداع وإتقان لتشييد حضارة عظيمة.",
+    kw:["نهضة اقتصادية", "انتصارات حربية", "أهرامات", "بردية تورين", "الكهوف vs الطوب اللبن"]
+  },
+  {
+    id:"MT-09", model:"MT", typeEn:"Q8-1 · What If? (Ahmose)", typeAr:"س٨ (١) · ماذا كان يحدث إذا", src:"Book p. 42 Q8-1",
+    qEn:"What Would Happen If: King Ahmose had failed to defeat the Hyksos?",
+    qFr:"Maza kan ya7doth eza: Fashal al-Malek A7mos fe hazeemet al-Heksos?",
+    qAr:"السؤال الثامن (١) ماذا كان يحدث إذا: فشل الملك أحمس في هزيمة الهكسوس؟",
+    aEn:"Chaos and weakness of the country would have continued.",
+    aFr:"Estamarret al-fawda wa da3f al-belad.",
+    aAr:"استمرت الفوضى وضعف البلاد.",
+    kw:["استمرت الفوضى / Chaos continued", "ضعف البلاد / Weakness"]
+  },
+  {
+    id:"MT-10", model:"MT", typeEn:"Q8-4 · What If? (New Kingdom)", typeAr:"س٨ (٤) · ماذا كان يحدث إذا", src:"Book p. 42 Q8-4",
+    qEn:"What Would Happen If: The rulers at the end of the New Kingdom were like King Thutmose III?",
+    qFr:"Maza kan ya7doth eza: Kan 7okkam nehayet al-Dawla al-7adeetha methl To7otmos al-thaleth?",
+    qAr:"السؤال الثامن (٤) ماذا كان يحدث إذا: كان حكام نهاية عصر الدولة الحديثة مثل الملك تحتمس الثالث؟",
+    aEn:"Egypt would have become stronger and expanded, with a strong army defending Egypt (and would not have fallen to Persia).",
+    aFr:"Asba7at Masr akthar qowwa wa tawassa3at wa asba7 al-gaysh qawyan modafe3an 3an Masr.",
+    aAr:"أصبحت مصر أكثر قوة وتوسعت وأصبح الجيش قويًا مدافعًا عن مصر.",
+    kw:["أكثر قوة وتوسعت / Stronger & expanded", "جيش قوي / Strong army"]
+  },
+  {
+    id:"MT-11", model:"MT", typeEn:"Q8-5 · What If? (El-Lahun Dam)", typeAr:"س٨ (٥) · ماذا كان يحدث إذا", src:"Book p. 43 Q8-5",
+    qEn:"What Would Happen If: El-Lahun Dam had NOT been built in Fayoum?",
+    qFr:"Maza kan ya7doth eza: Lam yoshayyad Sad al-Lahoon bel-Fayoom?",
+    qAr:"السؤال الثامن (٥) ماذا كان يحدث إذا: لم يُشيّد سد اللاهون بالفيوم؟",
+    aEn:"Flooding would occur and water would not be stored.",
+    aFr:"7odooth fayadan wa 3adam takhzeen al-meyah.",
+    aAr:"حدوث فيضان وعدم تخزين المياه.",
+    kw:["حدوث فيضان / Flooding", "عدم تخزين المياه / No water storage"]
+  },
+  {
+    id:"MT-12", model:"MT", typeEn:"Q8-6 · What If? (King Mena)", typeAr:"س٨ (٦) · ماذا كان يحدث إذا", src:"Book p. 43 Q8-6",
+    qEn:"What Would Happen If: King Mena failed to unify Egypt?",
+    qFr:"Maza kan ya7doth eza: Fashal al-Malek Mena fe taw7eed Masr?",
+    qAr:"السؤال الثامن (٦) ماذا كان يحدث إذا: فشل الملك مينا في توحيد مصر؟",
+    aEn:"Conflicts between the Kingdom of the North and the South would have continued, and the country would not have united.",
+    aFr:"Estamarret al-sera3at bein mamlaket al-Shamal wal-Ganoob wa lam tatawa77ad al-belad.",
+    aAr:"استمرت الصراعات بين مملكة الشمال والجنوب ولم تتوحد البلاد.",
+    kw:["استمرت الصراعات", "لم تتوحد البلاد"]
+  },
+  {
+    id:"MT-13", model:"MT", typeEn:"Q8-7 · What If? (Resources)", typeAr:"س٨ (٧) · ماذا كان يحدث إذا", src:"Book p. 43 Q8-7",
+    qEn:"What Would Happen If: Egypt’s natural resources were identical (not diverse)?",
+    qFr:"Maza kan ya7doth eza: Tashabahat al-tharawat al-tabee3eya le-Masr?",
+    qAr:"السؤال الثامن (٧) ماذا كان يحدث إذا: تشابهت الثروات الطبيعية لمصر؟",
+    aEn:"There would be no pyramids or statues (and no diversity in industries).",
+    aFr:"Lam yogad ahramat wala tamatheel.",
+    aAr:"لم توجد أهرامات ولا تماثيل.",
+    kw:["لم توجد أهرامات ولا تماثيل / No pyramids or statues"]
+  },
+  {
+    id:"MT-14", model:"MT", typeEn:"Q9-1 & 2 · Compare", typeAr:"س٩ (١ و ٢) · قارن", src:"Book p. 43 Q9-1 & 2",
+    qEn:"Compare: (1) Natural vs. Human factors of Ancient Egyptian Civilization. (2) Housing in Old Stone Age vs. New Stone Age.",
+    qFr:"Qaren: (1) Al-3awamel al-tabee3eya wal-bashareya. (2) Sakan al-7agary al-qadeem wal-7adeeth.",
+    qAr:"السؤال التاسع (قارن): ١- العوامل الطبيعية والعوامل البشرية لقيام الحضارة المصرية. ٢- سكن المصري القديم في العصر الحجري القديم والعصر الحجري الحديث.",
+    aEn:"(1) Natural: Nile, location, natural borders, climate, natural resources. Human: Army, central government, Egyptian struggle & creativity. (2) Old Stone: Caves · New Stone: Mudbrick houses.",
+    aFr:"(1) Tabee3eya: Al-Neel, al-mawqe3, al-7odood, al-monakh, al-tharawat · Bashareya: Al-gaysh, al-7okooma, kefa7 wa ebda3. (2) Kehoof vs Manazel men al-toob al-laben.",
+    aAr:"١- الطبيعية: نهر النيل والموقع والحدود والمناخ والثروات الطبيعية · البشرية: الجيش والحكومة المركزية وكفاح وإبداع المصريين. ٢- الحجري القديم: سكن الكهوف · الحديث: سكن المنازل من الطوب اللبن.",
+    kw:["٥ طبيعية vs ٣ بشرية", "الكهوف vs الطوب اللبن"]
+  },
+  {
+    id:"MT-15", model:"MT", typeEn:"Q9-3 · Compare (Two Kingdoms)", typeAr:"س٩ (٣) · قارن (المملكتان)", src:"Book p. 43 Q9-3",
+    qEn:"Compare: Kingdom of the North vs. Kingdom of the South (Capital – Emblem – Crown – Deity).",
+    qFr:"Qaren: Mamlaket al-Shamal wa Mamlaket al-Ganoob (Al-3asema – Al-she3ar – Al-tag – Al-ma3bood).",
+    qAr:"السؤال التاسع (٣) قارن بين: مملكة الشمال ومملكة الجنوب من حيث (العاصمة – الشعار – لون التاج – المعبود).",
+    aEn:"North: Buto · Papyrus · Red · Cobra. | South: Nekheb · Lotus flower · White · Female Vulture.",
+    aFr:"Al-Shamal: Buto · Al-Bardy · A7mar · Al-Cobra. | Al-Ganoob: Nekheb · Zahret al-Lotus · Abyad · Ontha al-nesr.",
+    aAr:"الشمال: بوتو · نبات البردي · أحمر · ثعبان الكوبرا. | الجنوب: نخب · زهرة اللوتس · أبيض · أنثى النسر.",
+    kw:["بوتو/بردي/أحمر/كوبرا", "نخب/لوتس/أبيض/أنثى النسر"]
+  },
+  {
+    id:"MT-16", model:"MT", typeEn:"Q9-4 · Compare (Two Unities)", typeAr:"س٩ (٤) · قارن (الوحدتان)", src:"Book p. 43 Q9-4",
+    qEn:"Compare: First Unity vs. Second Unity of Egypt (Date – Capital).",
+    qFr:"Qaren: Al-We7da al-Oola wal-Thaneya le-Masr (Al-tareekh – Al-3asema).",
+    qAr:"السؤال التاسع (٤) قارن بين: الوحدة الأولى والوحدة الثانية لمصر من حيث (التاريخ – العاصمة).",
+    aEn:"First Unity: 4242 BC · Capital = On (Heliopolis). | Second Unity: 3200 BC · Capital = Men-Nefer.",
+    aFr:"Al-Oola: 4242 Q.M · On Heliopolis. | Al-Thaneya: 3200 Q.M · Men-Nefer.",
+    aAr:"الأولى: ٤٢٤٢ ق.م · العاصمة أون هليوبوليس. | الثانية: ٣٢٠٠ ق.م · العاصمة من – نفر.",
+    kw:["٤٢٤٢ ق.م / أون هليوبوليس", "٣٢٠٠ ق.م / من – نفر"]
+  },
+  {
+    id:"MT-17", model:"MT", typeEn:"Q9-5 · Compare (Two Battles)", typeAr:"س٩ (٥) · قارن (المعركتان)", src:"Book p. 43 Q9-5",
+    qEn:"Compare: Battle of Megiddo vs. Battle of Kadesh (Parties – Results).",
+    qFr:"Qaren: Ma3raket Magedo wa Ma3raket Qadesh (Atraf al-ma3raka – Al-nata2eg).",
+    qAr:"السؤال التاسع (٥) قارن بين: معركة مجدو ومعركة قادش من حيث (أطراف المعركة – النتائج).",
+    aEn:"Megiddo: Thutmose III vs. Asian princes → Victory in Palestine & extended Egyptian influence. | Kadesh: Ramesses II vs. Hittites → Victory & signed the world’s first peace treaty.",
+    aFr:"Magedo: To7otmos III ded omara2 Asya → Entesar wa madd al-nofooz. | Qadesh: Ramses II ded al-7eytheyeen → Entesar wa awwal mo3ahadet salam.",
+    aAr:"مجدو: تحتمس الثالث ضد أمراء آسيا ← انتصار ومدّ نفوذ مصر. | قادش: رمسيس الثاني ضد الحيثيين ← انتصار وعقد أول معاهدة سلام في التاريخ.",
+    kw:["مجدو / تحتمس / أمراء آسيا", "قادش / رمسيس / الحيثيون / معاهدة سلام"]
+  },
+  {
+    id:"MT-18", model:"MT", typeEn:"Q10 · Define 5 Historical Terms", typeAr:"س١٠ · ما المقصود بـ ٥ مصطلحات", src:"Book p. 43 Q10",
+    qEn:"What is meant by the following historical terms: (1) Civilization, (2) Prehistoric Ages, (3) Pre-dynastic Age, (4) Historic Ages, (5) Empire (الإمبراطورية)?",
+    qFr:"Ma al-maqsood bel-mostala7at: (1) Al-7adara, (2) 3osoor ma qabl al-tareekh, (3) 3asr ma qabl al-osrat, (4) Al-3osoor al-tareekheya, (5) Al-Embratoreya?",
+    qAr:"السؤال العاشر (ما المقصود بالمصطلحات التاريخية الآتية): ١- الحضارة. ٢- عصور ما قبل التاريخ. ٣- عصر ما قبل الأسرات. ٤- العصور التاريخية. ٥- الإمبراطورية.",
+    aEn:"(1) Everything humans produced, material or cultural. (2) Ages before humans learned writing. (3) Period preceding Egypt’s unification under one king. (4) Ages that began when humans learned writing and used it to record daily life. (5) A vast state containing several regions and peoples under one rule.",
+    aFr:"(1) Kol ma antago al-ensan madeyan aw thaqafeyan. (2) Qabl ma3refet al-ketaba. (3) Fatra sabaqat taw7eed Masr ta7t 7okm malek wa7ed. (4) Bada2at be-ma3refet al-ketaba le-tasgeel a7dath 7ayathom. (5) Dawla wase3at al-atraf tadom 3eddat aqaleem wa sho3oob ta7t 7okm wa7ed.",
+    aAr:"١- كل ما أنتجه الإنسان سواء كان ماديًا أو ثقافيًا. ٢- عصور ما قبل معرفة الإنسان للكتابة. ٣- فترة سبقت توحيد مصر تحت حكم ملك واحد. ٤- عصور بدأت بمعرفة الإنسان للكتابة واستخدامها لتسجيل أحداث حياتهم اليومية. ٥- دولة واسعة الأطراف تضم عدة أقاليم وشعوب تحت حكم واحد.",
+    kw:["ماديًا أو ثقافيًا", "قبل الكتابة", "سبقت توحيد مصر", "بعد الكتابة", "دولة واسعة الأطراف"]
+  }
+];
+
+let curWrittenModel = "L1W";
+const writtenAns = JSON.parse(localStorage.getItem("ss5_written_ans") || "{}");
+const writtenMarks = JSON.parse(localStorage.getItem("ss5_written_marks") || "{}");
+const writtenOpen = {};
+
+function updateWrittenBadge(){
+  const mastered = Object.values(writtenMarks).filter(v => v === "ok").length;
+  const retry = Object.values(writtenMarks).filter(v => v === "retry").length;
+  $("#writtenBadge").textContent = `${mastered}/${WRITTEN_MODELS.length}`;
+  $("#writtenStats").textContent = `Mastered: ${mastered}/${WRITTEN_MODELS.length} · Practice Again: ${retry}`;
+}
+
+function renderWritten(){
+  const list = curWrittenModel === "ALL" ? WRITTEN_MODELS : WRITTEN_MODELS.filter(w => w.model === curWrittenModel);
+  $("#writtenStage").innerHTML = list.map((w, idx) => {
+    const mk = writtenMarks[w.id] || "";
+    const isOpen = !!writtenOpen[w.id];
+    const savedTxt = writtenAns[w.id] || "";
+    return `
+      <div class="w-card ${mk === "ok" ? "mastered" : mk === "retry" ? "retry" : ""}" data-wid="${w.id}">
+        <div class="card-head">
+          <div class="w-meta">
+            <span class="w-type">${idx + 1}. <span class="en-txt">${esc(w.typeEn)}</span><span class="ar-inline">${esc(w.typeAr)}</span></span>
+            <span class="w-src">${esc(w.src)}</span>
+          </div>
+          <div class="ra-bar" data-ra-scope="written">
+            <button class="ra-btn" type="button" data-ra="en">🔊 EN</button>
+            <button class="ra-btn" type="button" data-ra="ar">🔊 عربي</button>
+            <button class="ra-btn" type="button" data-ra="both">🔊 EN+AR</button>
+          </div>
+        </div>
+        <div style="display:grid;gap:3px">
+          <strong class="en-txt" style="font-size:1.01rem">${esc(w.qEn)}</strong>
+          <span class="fr-txt">${esc(w.qFr)}</span>
+          <span class="ar" style="font-size:1.03rem;color:var(--sea)">${esc(w.qAr)}</span>
+        </div>
+        <textarea class="w-input" data-winput="${w.id}" placeholder="Type his written answer here (optional — or answer out loud, then reveal the model answer)...">${esc(savedTxt)}</textarea>
+        <div class="w-actions">
+          <button class="btn small" type="button" data-wtoggle="${w.id}">${isOpen ? "🙈 Hide Model Answer" : "👁 Show Model Answer"}</button>
+          <div style="display:flex;gap:6px;flex-wrap:wrap">
+            <button class="btn ghost small w-mark-btn ${mk === "ok" ? "active-ok" : ""}" type="button" data-wmark="${w.id}" data-val="ok">✓ Got It</button>
+            <button class="btn ghost small w-mark-btn ${mk === "retry" ? "active-retry" : ""}" type="button" data-wmark="${w.id}" data-val="retry">↻ Practice Again</button>
+          </div>
+        </div>
+        <div class="w-ans ${isOpen ? "open" : ""}" id="wans-${w.id}">
+          <div style="font-weight:700;font-size:.82rem;color:var(--sea);text-transform:uppercase">✓ Model Answer · الإجابة النموذجية</div>
+          <div class="en-txt">${esc(w.aEn)}</div>
+          <div class="fr-txt">${esc(w.aFr)}</div>
+          <div class="ar" style="color:#145a53">${esc(w.aAr)}</div>
+          <div class="w-kw-row">
+            ${w.kw.map(k => `<span class="w-kw">🔑 ${esc(k)}</span>`).join("")}
+          </div>
+        </div>
+      </div>
+    `;
+  }).join("");
+  updateWrittenBadge();
+}
+
+$$("#writtenModelBtns .seg-btn").forEach(b => b.addEventListener("click", () => {
+  $$("#writtenModelBtns .seg-btn").forEach(x => x.classList.toggle("active", x === b));
+  curWrittenModel = b.dataset.wm;
+  renderWritten();
+}));
+
+$("#writtenStage").addEventListener("input", (e) => {
+  const ta = e.target.closest("[data-winput]");
+  if(!ta) return;
+  writtenAns[ta.dataset.winput] = ta.value;
+  localStorage.setItem("ss5_written_ans", JSON.stringify(writtenAns));
+});
+
+$("#writtenStage").addEventListener("click", (e) => {
+  const tBtn = e.target.closest("[data-wtoggle]");
+  if(tBtn){
+    const id = tBtn.dataset.wtoggle;
+    writtenOpen[id] = !writtenOpen[id];
+    renderWritten();
+    return;
+  }
+  const mBtn = e.target.closest("[data-wmark]");
+  if(mBtn){
+    const id = mBtn.dataset.wmark;
+    const val = mBtn.dataset.val;
+    writtenMarks[id] = writtenMarks[id] === val ? "" : val;
+    localStorage.setItem("ss5_written_marks", JSON.stringify(writtenMarks));
+    renderWritten();
+  }
+});
+
+$("#wRevealAllBtn").addEventListener("click", () => {
+  WRITTEN_MODELS.forEach(w => { writtenOpen[w.id] = true; });
+  renderWritten();
+});
+$("#wHideAllBtn").addEventListener("click", () => {
+  WRITTEN_MODELS.forEach(w => { writtenOpen[w.id] = false; });
+  renderWritten();
+});
+$("#wResetBtn").addEventListener("click", () => {
+  Object.keys(writtenAns).forEach(k => delete writtenAns[k]);
+  Object.keys(writtenMarks).forEach(k => delete writtenMarks[k]);
+  Object.keys(writtenOpen).forEach(k => delete writtenOpen[k]);
+  localStorage.removeItem("ss5_written_ans");
+  localStorage.removeItem("ss5_written_marks");
+  renderWritten();
+});
+renderWritten();
 </script>
 </body>
 </html>
