@@ -26,60 +26,55 @@ ASSESSMENTS [illegible]
 
 ## PDF page 3
 
-Date: ...............................
+Date:
 
 # Lesson 1
 
-**1) Write each of the following in word form:**
+1) **Write each of the following in word form:**
 
-a) 504.21 ......5: five hundred four and Twenty one Thousand th [handwritten; runs off the page edge]
-......................................................
+a) 504.21 5 five hundred Four and Twenty one Thousand th[cut off]
 
-b) 4.231 Four and two hundred Thirty one Thousandth [handwritten]
-......................................................
+b) 4.231 Four and two hundred Thirty one Thousandth
 
-c) 17.107 Seventeen and one hundred Seven Thousandths [handwritten]
-......................................................
+c) 17.107 Seventeen and one hundred Seven Thousandths
 
-d) 4,030.931 Four thousand thirty and nine hundred Thirty one Thousandth [handwritten]
-......................................................
+d) 4,030.931 Four thousand thirty and nine hundred Thirty one Thousandth
 
-e) 0.608 Six hundred eight Thousandths [handwritten]
-......................................................
+e) 0.608 Six hundred eight Thousandths
 
-**2) Write each of the following in standard form:**
+2) **Write each of the following in standard form:**
 
-a) 9 and 700 thousandths ...9.700 [handwritten]......
+a) 9 and 700 thousandths 9.700
 
-b) Four and three hundredths ...4.03 [handwritten]......
+b) Four and three hundredths 4.03
 
-c) 4 tenths, 8 thousandths ...0.408 [handwritten]......
+c) 4 tenths, 8 thousandths 0.408
 
-d) 5 ones, 2 thousandths ...5.002 [handwritten]......
+d) 5 ones, 2 thousandths 5.002
 
-e) Two hundred thirty five thousandths ..0.235 [handwritten]......
+e) Two hundred thirty five thousandths 0.235
 
-**3) Complete:**
+3) **Complete:**
 
-a) 5 tenths = ...5.0.... hundredths [handwritten]
+a) 5 tenths = 5.0 hundredths
 
-b) The value of the digit 6 in the number 2.612 is .0.6....... [handwritten]
+b) The value of the digit 6 in the number 2.612 is 0.6
 
-c) The place value of the digit 5 in the number 3.514 is ..tenths.. [handwritten]
+c) The place value of the digit 5 in the number 3.514 is tenths
 
-d) In 35.627, the digit 7 represents ....0.007 [handwritten]
+d) In 35.627, the digit 7 represents 0.007
 
-e) The place value of the digit 4 in 61.24 is ..hundredth [handwritten]
+e) The place value of the digit 4 in 61.24 is hundredth
 
-f) The value of the digit 5 in 3.215 is 0.005 [handwritten]......
+f) The value of the digit 5 in 3.215 is 0.005
 
-g) The value of the digit 0 in the number 16.205 is ....0.......... [handwritten]
+g) The value of the digit 0 in the number 16.205 is 0
 
-h) The value of the digit 2 in the number 5.264 is ...0.2......... [handwritten]
+h) The value of the digit 2 in the number 5.264 is 0.2
 
-i) The value of the digit 9 in the decimal number 91.85 is equal to .9.0........ [handwritten]
+i) The value of the digit 9 in the decimal number 91.85 is equal to 9.0
 
-PRIMARY 6 FIRST TERM [faint footer text, partially legible]
+PRIMARY 5 FIRST TERM [faint footer, partially legible]
 
 ## PDF page 4
 
