@@ -68,11 +68,7 @@ def parse_page_spec(spec):
 
 
 def extract_page_image(source_path, page_num, dpi=200):
-    """Return (image_bytes, mime_type) for a PDF page or standalone image.
-
-    For single full-page JPEG scans inside a PDF, extracts the embedded JPEG
-    losslessly via `pdfimages -j`; otherwise renders via `pdftoppm -png`.
-    """
+    """Return the complete rendered PDF page or the original standalone image."""
     ext = source_path.suffix.lower()
     if ext in IMAGE_EXTS:
         return source_path.read_bytes(), IMAGE_EXTS[ext]
@@ -80,34 +76,9 @@ def extract_page_image(source_path, page_num, dpi=200):
     if ext != ".pdf":
         raise ValueError(f"Unsupported OCR file type: {ext}")
 
+    # Render the whole page so visible text and annotations over images survive.
     with tempfile.TemporaryDirectory() as tmp:
         tmp_dir = Path(tmp)
-        # Check if the page is a single full-page JPEG scan
-        try:
-            listing = subprocess.check_output(
-                ["pdfimages", "-list", "-f", str(page_num), "-l", str(page_num), str(source_path)],
-                cwd=ROOT,
-            ).decode("utf-8", "replace")
-            imgs = []
-            for line in listing.splitlines()[2:]:
-                parts = line.split()
-                if len(parts) >= 8 and parts[2] == "image":
-                    imgs.append((int(parts[3]), int(parts[4]), parts[7].lower()))
-            if len(imgs) == 1 and imgs[0][2] == "jpeg" and imgs[0][0] >= 800 and imgs[0][1] >= 800:
-                prefix = tmp_dir / "img"
-                subprocess.run(
-                    ["pdfimages", "-f", str(page_num), "-l", str(page_num), "-j", str(source_path), str(prefix)],
-                    check=True,
-                    stdout=subprocess.DEVNULL,
-                    stderr=subprocess.DEVNULL,
-                )
-                jpegs = sorted(tmp_dir.glob("img-*.jpg"))
-                if len(jpegs) == 1:
-                    return jpegs[0].read_bytes(), "image/jpeg"
-        except Exception:
-            pass
-
-        # Fallback: render page cleanly with pdftoppm
         prefix = tmp_dir / "page"
         subprocess.run(
             ["pdftoppm", "-f", str(page_num), "-l", str(page_num), "-r", str(dpi),
@@ -206,18 +177,31 @@ def call_claude_cli(img_bytes, mime_type, model):
         cmd = [
             "claude", "-p",
             "--model", model,
-            "--output-format", "text",
+            "--output-format", "json",
             "--no-session-persistence",
+            "--tools", "Read",
             "--allowedTools", "Read",
-            "--add-dir", str(tmp),
-            "--dangerously-skip-permissions",
+            "--strict-mcp-config",
             prompt,
         ]
-        res = subprocess.run(cmd, capture_output=True, text=True, timeout=150)
+        res = subprocess.run(cmd, cwd=tmp, capture_output=True, text=True, timeout=150)
         if res.returncode != 0:
             err = (res.stderr or res.stdout or "").strip()[:300]
             raise RuntimeError(f"claude-cli exit {res.returncode}: {err}")
-        return strip_code_fences(res.stdout)
+        try:
+            response = json.loads(res.stdout)
+        except json.JSONDecodeError as exc:
+            raise RuntimeError("claude-cli returned invalid JSON") from exc
+        if not isinstance(response, dict) or response.get("type") != "result":
+            raise RuntimeError("claude-cli returned an unexpected JSON response")
+        result = response.get("result")
+        if response.get("is_error") is not False or response.get("subtype") != "success":
+            detail = result.strip()[:300] if isinstance(result, str) else ""
+            raise RuntimeError(f"claude-cli reported {response.get('subtype')}: {detail}")
+        transcription = strip_code_fences(result) if isinstance(result, str) else ""
+        if not transcription:
+            raise RuntimeError("claude-cli returned an empty transcription")
+        return transcription
 
 
 def strip_code_fences(text):
@@ -258,6 +242,7 @@ def main():
     parser.add_argument("--limit", type=int, help="Maximum number of pages to OCR in this run")
     parser.add_argument("--dpi", type=int, default=200, help="Render DPI for pdftoppm fallback (default: 200)")
     parser.add_argument("--force", action="store_true", help="Re-OCR pages even if already processed by vision-llm")
+    parser.add_argument("--artifact-dir", type=Path, help="Save exact OCR input images for review")
     parser.add_argument("--dry-run", action="store_true", help="Report queued page counts by grade/subject without calling APIs")
     args = parser.parse_args()
 
@@ -343,6 +328,11 @@ def main():
                     break
                 print(f"[{processed + 1}] {source_rel} p.{pnum} ({args.provider}/{model})...", flush=True)
                 img_bytes, mime_type = extract_page_image(src_path, pnum, dpi=args.dpi)
+                if args.artifact_dir:
+                    suffix = next(ext for ext, media in IMAGE_EXTS.items() if media == mime_type)
+                    image_path = args.artifact_dir / source_rel / f"page-{pnum:04d}{suffix}"
+                    image_path.parent.mkdir(parents=True, exist_ok=True)
+                    image_path.write_bytes(img_bytes)
                 if args.provider == "gemini":
                     raw_text = call_gemini(img_bytes, mime_type, model, api_key)
                 elif args.provider == "claude":
@@ -351,6 +341,8 @@ def main():
                     raw_text = call_claude_cli(img_bytes, mime_type, model)
 
                 cleaned, _, flags = inspect_page(raw_text)
+                if args.provider == "claude-cli" and not cleaned:
+                    raise RuntimeError("claude-cli transcription was empty after cleanup")
                 reasons = sorted(set(flags) | {"verify-ocr"})
                 sections[pnum] = cleaned
                 pm = pages_by_num[pnum]
@@ -365,17 +357,19 @@ def main():
                 processed += 1
         except KeyboardInterrupt:
             print("\nInterrupted — saving checkpoint...", file=sys.stderr)
-            if file_dirty:
-                _checkpoint(source_rel, src_path, md_path, rec, sections, manifest, manifest_path)
             sys.exit(130)
         except Exception as e:
             failed_pages += 1
             print(f"  ERROR on {source_rel} p.{pnum}: {e}", file=sys.stderr)
+            if args.provider == "claude-cli":
+                break
         finally:
             if file_dirty:
                 _checkpoint(source_rel, src_path, md_path, rec, sections, manifest, manifest_path)
 
     print(f"Done: processed={processed} pages, errors={failed_pages}")
+    if args.provider == "claude-cli" and failed_pages:
+        sys.exit(1)
 
 
 def _checkpoint(source_rel, src_path, md_path, rec, sections, manifest, manifest_path):
