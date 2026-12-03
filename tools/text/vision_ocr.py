@@ -43,6 +43,7 @@ OCR_PROMPT = (
     "- Keep Arabic, English, and German text exactly as written without translating or correcting grammar.\n"
     "- Preserve math expressions, fractions, exponents, and symbols clearly (e.g., 3/4, x^2, 3.45 x 10).\n"
     "- Do NOT invent, guess, or hallucinate missing or cut-off text; mark truly unreadable spans as [illegible].\n"
+    "- Dotted answer lines are not text: omit the dots and write only what is handwritten on them. Keep a decimal point only if it is clearly part of the handwritten number; if unsure, write [illegible]. Never correct an answer using the math.\n"
     "- Output ONLY the transcribed page content (no preamble, no ```markdown wrapper fences)."
 )
 
