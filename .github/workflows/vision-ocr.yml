@@ -1,5 +1,8 @@
 name: Vision OCR batch (Claude Code)
 on:
+  push:
+    branches: [vision-ocr]
+    paths: [.github/workflows/vision-ocr.yml]
   workflow_dispatch:
     inputs:
       grade:
@@ -88,12 +91,12 @@ jobs:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           GRADE: ${{ inputs.grade }}
           SUBJECT: ${{ inputs.subject }}
-          SOURCE: ${{ inputs.source }}
-          PAGES: ${{ inputs.pages }}
+          SOURCE: ${{ inputs.source || (github.event_name == 'push' && 'grade-6/science/sources/activities/investigating the effect of saliva on starch.pdf') || '' }}
+          PAGES: ${{ inputs.pages || (github.event_name == 'push' && '1') || '' }}
           ONLY_REASONS: ${{ inputs.only_reasons }}
-          LIMIT: ${{ inputs.limit }}
-          MODEL: ${{ inputs.model }}
-          FORCE: ${{ inputs.force }}
+          LIMIT: ${{ inputs.limit || '1' }}
+          MODEL: ${{ inputs.model || 'sonnet' }}
+          FORCE: ${{ github.event_name == 'push' || inputs.force }}
         run: |
           if [[ -z "$CLAUDE_CODE_OAUTH_TOKEN" ]]; then
             echo "::error::Missing CLAUDE_CODE_OAUTH_TOKEN secret. Run 'claude setup-token' locally and save it with 'gh secret set CLAUDE_CODE_OAUTH_TOKEN'."
