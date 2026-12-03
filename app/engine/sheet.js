@@ -194,6 +194,9 @@
   function open(id) {
     var x = window.LESSONS[id];
     if (!x) { home(); return; }
+    /* index.html keeps #app in a collapsed <details> drawer; open it so the lesson is visible. */
+    var drawer = app && app.closest && app.closest("details");
+    if (drawer) drawer.open = true;
     L = x;
     mem = load(L.id);
     mem.done = mem.done || {};
