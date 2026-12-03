@@ -12515,127 +12515,157 @@
     "sha256": "40b5ab4d69669571c4568f6d2a13115cfad8fae1ffc1e5f8a2b5dbfce355e7b9",
     "version": 2,
     "textPath": "docs/text/grade-5/mathematics/booklets/Primary 5 - Math - Unit 1 Decimals Solved Booklet.pdf.md",
-    "quality": "failed",
+    "quality": "check",
     "pages": [
       {
         "page": 1,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "verify-ocr"
+        ],
+        "engine": "claude-cli",
+        "model": "sonnet"
       },
       {
         "page": 2,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "verify-ocr"
+        ],
+        "engine": "claude-cli",
+        "model": "sonnet"
       },
       {
         "page": 3,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "verify-ocr"
+        ],
+        "engine": "claude-cli",
+        "model": "sonnet"
       },
       {
         "page": 4,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "verify-ocr"
+        ],
+        "engine": "claude-cli",
+        "model": "sonnet"
       },
       {
         "page": 5,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "verify-ocr"
+        ],
+        "engine": "claude-cli",
+        "model": "sonnet"
       },
       {
         "page": 6,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "verify-ocr"
+        ],
+        "engine": "claude-cli",
+        "model": "sonnet"
       },
       {
         "page": 7,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "verify-ocr"
+        ],
+        "engine": "claude-cli",
+        "model": "sonnet"
       },
       {
         "page": 8,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "verify-ocr"
+        ],
+        "engine": "claude-cli",
+        "model": "sonnet"
       },
       {
         "page": 9,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "verify-ocr"
+        ],
+        "engine": "claude-cli",
+        "model": "sonnet"
       },
       {
         "page": 10,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "verify-ocr"
+        ],
+        "engine": "claude-cli",
+        "model": "sonnet"
       },
       {
         "page": 11,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "verify-ocr"
+        ],
+        "engine": "claude-cli",
+        "model": "sonnet"
       },
       {
         "page": 12,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "verify-ocr"
+        ],
+        "engine": "claude-cli",
+        "model": "sonnet"
       },
       {
         "page": 13,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "verify-ocr"
+        ],
+        "engine": "claude-cli",
+        "model": "sonnet"
       },
       {
         "page": 14,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "verify-ocr"
+        ],
+        "engine": "claude-cli",
+        "model": "sonnet"
       },
       {
         "page": 15,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "verify-ocr"
+        ],
+        "engine": "claude-cli",
+        "model": "sonnet"
       },
       {
         "page": 16,
@@ -12647,7 +12677,23 @@
       }
     ],
     "pageMap": null,
-    "ocrPages": []
+    "ocrPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ]
   },
   "grade-5/mathematics/sources/ministry/Math_EN_prim5_t1.pdf": {
     "sha256": "35c0be21c6fd337b4fba2282754d587d11a8c9f9caf5e10614cd9979cb65b2fa",
