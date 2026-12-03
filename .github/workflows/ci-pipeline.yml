@@ -196,6 +196,7 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
+      actions: read
     concurrency:
       group: academic-generated-files
       cancel-in-progress: false
@@ -207,7 +208,9 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: |
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
           node tools/index/build-indexes.mjs
           node tools/index/build-indexes.mjs --check
           git add README.md docs/indexes
@@ -217,5 +220,12 @@ jobs:
             git push origin HEAD:main
           fi
           if [[ "$GITHUB_EVENT_NAME" == schedule ]]; then
-            node tools/index/build-indexes.mjs --check --fail-if-stale
+            LAST_OK=$(gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/toddle-sync.yml/runs?status=success&per_page=1" --jq '.workflow_runs[0].created_at // ""')
+            if [[ -z "$LAST_OK" ]]; then
+              echo "::error::No successful toddle-sync.yml run found."
+              exit 1
+            fi
+            AGE_H=$(node -e 'console.log(((Date.now() - Date.parse(process.argv[1])) / 3600000).toFixed(1))' "$LAST_OK")
+            echo "Last successful toddle-sync.yml run: $LAST_OK (${AGE_H}h ago)"
+            node -e 'if (Date.now() - Date.parse(process.argv[1]) > 72 * 3600000) { console.error("Toddle sync unhealthy (>72h since last successful run)"); process.exit(1); }' "$LAST_OK"
           fi

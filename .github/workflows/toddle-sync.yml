@@ -38,24 +38,30 @@ jobs:
           NEW_PDFS=$(python3 -c 'import json; print(json.load(open("/tmp/toddle_sync_out.json")).get("new_pdfs_count", 0))')
           echo "NEW_PDFS=$NEW_PDFS" >> "$GITHUB_ENV"
 
-      - name: Extract native text (no OCR) and refresh indexes
+      - name: Extract native text (no OCR)
         run: |
           git add grade-5 grade-6
           sudo apt-get update && sudo apt-get install -y poppler-utils
           python3 tools/text/extract.py
-          node tools/index/build-indexes.mjs
-          node tools/index/build-indexes.mjs --check
-          node tools/check/validate-content.mjs --no-browser
 
-      - name: Commit and push atomic update to main
+      - name: Commit, refresh indexes in same atomic commit, and push to main
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add grade-5 grade-6 latest-summary.md docs/text docs/indexes README.md
+          git add grade-5 grade-6 latest-summary.md docs/text
           if ! git diff --cached --quiet; then
             TS=$(date -u +"%Y-%m-%d %H:%M UTC")
             git commit -m "sync(toddle): automated updates ($TS)"
-            git push origin main
+            node tools/index/build-indexes.mjs
+            node tools/index/build-indexes.mjs --check
+            node tools/check/validate-content.mjs --no-browser
+            git add docs/indexes README.md
+            if ! git diff --cached --quiet; then
+              git commit --amend --no-edit
+            fi
+            git fetch origin main
+            git rebase origin/main
+            git push origin HEAD:main
           else
             echo "No changes to commit."
           fi
