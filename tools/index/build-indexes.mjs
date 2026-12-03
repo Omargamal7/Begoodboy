@@ -20,6 +20,20 @@ const sunday = new Date(asOf+'T12:00:00Z');
 sunday.setUTCDate(sunday.getUTCDate()-sunday.getUTCDay());
 const now = {asOf,weekStart:sunday.toISOString().slice(0,10),grades:{}};
 const overrides=JSON.parse(read('docs/indexes/overrides.json'));
+// noticeLineRange counts lines of noticeTextRef (the extracted notice in docs/text/). Every label in
+// noticeRowLabels must start a line inside the range, so a shifted or mistyped range fails the build.
+for(const [grade,list] of Object.entries(overrides)) for(const a of list){
+  if(a.noticeLineRange==null) continue;
+  const where=grade+' '+a.date+' '+a.subject+': ';
+  if(!a.noticeTextRef || !fs.existsSync(a.noticeTextRef)) throw Error(where+'noticeLineRange needs an existing noticeTextRef');
+  const [from,to]=a.noticeLineRange, lines=read(a.noticeTextRef).split('\n');
+  if(!Number.isInteger(from) || !Number.isInteger(to) || from<1 || to<from || to>lines.length) throw Error(where+'noticeLineRange '+JSON.stringify(a.noticeLineRange)+' is outside '+a.noticeTextRef);
+  if(!Array.isArray(a.noticeRowLabels) || !a.noticeRowLabels.length) throw Error(where+'noticeLineRange needs noticeRowLabels');
+  const slice=lines.slice(from-1,to);
+  for(const label of a.noticeRowLabels){
+    if(!slice.some(l=>l.trimStart().startsWith(label))) throw Error(where+'row "'+label+'" is not inside lines '+from+'-'+to+' of '+a.noticeTextRef);
+  }
+}
 const books=files.filter(p=>/^grade-[56]\/[^/]+\/sources\//.test(p)).sort();
 const pages=files.filter(p=>/^grade-[56]\/.*\.html$/.test(p)).sort();
 const catalog={learnerPages:pages,engineLessons:files.filter(p=>p.startsWith('app/lessons/') && p.endsWith('.js')).sort()};
@@ -30,7 +44,8 @@ function write(p,text){
 }
 for(const grade of ['grade-5','grade-6']){
   const feedPath=grade+'/updates.json', raw=read(feedPath), feed=JSON.parse(raw);
-  const latestFeed=feed.syncedAt || git('log','-1','--format=%cI','--',feedPath).trim();
+  // Normalise to UTC 'Z' form: git prints +00:00 or Z for %cI depending on version, which made --check machine-dependent.
+  const latestFeed=new Date(feed.syncedAt || git('log','-1','--format=%cI','--',feedPath).trim()).toISOString().replace('.000Z','Z');
   const toNote = note => ({
     title: note.title,
     date: note.publishedAt,
