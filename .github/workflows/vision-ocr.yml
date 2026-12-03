@@ -32,6 +32,11 @@ on:
         required: false
         type: string
         default: "15"
+      force:
+        description: Reprocess matching pages that already have Vision OCR
+        required: false
+        type: boolean
+        default: false
       model:
         description: Claude Code model alias (sonnet, haiku, opus)
         required: false
@@ -52,8 +57,16 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main
-          fetch-depth: 0
+          ref: ${{ github.ref }}
+
+      - name: Require a review branch
+        env:
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          if [[ "$GITHUB_REF_TYPE" != branch || "$GITHUB_REF_NAME" == "$DEFAULT_BRANCH" ]]; then
+            echo "::error::Select a review branch when dispatching Vision OCR."
+            exit 1
+          fi
 
       - uses: actions/setup-python@v5
         with:
@@ -69,6 +82,8 @@ jobs:
           npm install -g @anthropic-ai/claude-code
 
       - name: Run Claude Code Vision OCR batch
+        id: ocr
+        continue-on-error: true
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           GRADE: ${{ inputs.grade }}
@@ -78,41 +93,48 @@ jobs:
           ONLY_REASONS: ${{ inputs.only_reasons }}
           LIMIT: ${{ inputs.limit }}
           MODEL: ${{ inputs.model }}
+          FORCE: ${{ inputs.force }}
         run: |
           if [[ -z "$CLAUDE_CODE_OAUTH_TOKEN" ]]; then
             echo "::error::Missing CLAUDE_CODE_OAUTH_TOKEN secret. Run 'claude setup-token' locally and save it with 'gh secret set CLAUDE_CODE_OAUTH_TOKEN'."
             exit 1
           fi
-          opts=(--provider claude-cli --model "$MODEL")
+          opts=(--provider claude-cli --model "$MODEL" --artifact-dir "$RUNNER_TEMP/ocr-inputs")
           [[ -n "$GRADE" ]] && opts+=(--grade "$GRADE")
           [[ -n "$SUBJECT" ]] && opts+=(--subject "$SUBJECT")
           [[ -n "$SOURCE" ]] && opts+=(--source "$SOURCE")
           [[ -n "$PAGES" ]] && opts+=(--pages "$PAGES")
           [[ -n "$ONLY_REASONS" ]] && opts+=(--only-reasons "$ONLY_REASONS")
           [[ -n "$LIMIT" ]] && opts+=(--limit "$LIMIT")
+          [[ "$FORCE" == true ]] && opts+=(--force)
           python3 tools/text/vision_ocr.py "${opts[@]}"
+
+      - name: Upload OCR input images
+        if: ${{ !cancelled() && steps.ocr.outcome != 'skipped' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: ocr-input-images
+          path: ${{ runner.temp }}/ocr-inputs
+          if-no-files-found: ignore
+
+      - name: Validate OCR output and refresh indexes
+        run: |
           python3 tools/text/validate_extraction.py
-
-      - name: Commit and push validated OCR batch
-        run: |
-          git add docs/text
-          if ! git diff --cached --quiet; then
-            git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "ocr(vision): Claude Code batch (${{ inputs.subject || 'all' }}, limit=${{ inputs.limit }})"
-            git fetch origin main
-            git rebase origin/main
-            git push origin HEAD:main
-          else
-            echo "No OCR changes to commit."
-          fi
-
-      - name: Refresh indexes after OCR batch
-        run: |
           node tools/index/build-indexes.mjs
           node tools/index/build-indexes.mjs --check
-          git add docs/indexes README.md
-          if ! git diff --cached --quiet; then
-            git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Refresh academic indexes after Vision OCR batch"
-            git fetch origin main
-            git rebase origin/main
-            git push origin HEAD:main
+
+      - name: Commit and push validated OCR output
+        run: |
+          git add docs/text docs/indexes README.md
+          if git diff --cached --quiet; then
+            echo "No OCR changes to commit."
+            exit 0
           fi
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "ocr(vision): checkpoint Claude Code batch"
+          git push origin "HEAD:$GITHUB_REF"
+
+      - name: Report interrupted OCR batch
+        if: ${{ !cancelled() && steps.ocr.outcome == 'failure' }}
+        run: |
+          echo "::error::OCR stopped on a failed page. Any validated progress was eligible for the checkpoint step."
+          exit 1
