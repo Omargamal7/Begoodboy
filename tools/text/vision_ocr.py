@@ -32,6 +32,7 @@ SUPPORTED_OCR_EXTS = {".pdf", ".png", ".jpg", ".jpeg", ".webp"}
 DEFAULT_MODELS = {
     "gemini": "gemini-2.5-flash",
     "claude": "claude-sonnet-4-20250514",
+    "claude-cli": "sonnet",
 }
 
 OCR_PROMPT = (
@@ -193,6 +194,32 @@ def call_claude(img_bytes, mime_type, model, api_key):
     return strip_code_fences(text)
 
 
+def call_claude_cli(img_bytes, mime_type, model):
+    ext = ".jpg" if mime_type == "image/jpeg" else ".webp" if mime_type == "image/webp" else ".png"
+    with tempfile.TemporaryDirectory() as tmp:
+        img_path = Path(tmp) / f"page{ext}"
+        img_path.write_bytes(img_bytes)
+        prompt = (
+            f"Use the Read tool to inspect the image at {img_path}, then transcribe it faithfully.\n\n"
+            f"{OCR_PROMPT}"
+        )
+        cmd = [
+            "claude", "-p",
+            "--model", model,
+            "--output-format", "text",
+            "--no-session-persistence",
+            "--allowedTools", "Read",
+            "--add-dir", str(tmp),
+            "--dangerously-skip-permissions",
+            prompt,
+        ]
+        res = subprocess.run(cmd, capture_output=True, text=True, timeout=150)
+        if res.returncode != 0:
+            err = (res.stderr or res.stdout or "").strip()[:300]
+            raise RuntimeError(f"claude-cli exit {res.returncode}: {err}")
+        return strip_code_fences(res.stdout)
+
+
 def strip_code_fences(text):
     t = text.strip()
     m = re.match(r"^```(?:markdown|md)?\s*\n(.*?)\n```$", t, re.S)
@@ -210,8 +237,8 @@ def page_matches(page_meta, provider, only_reasons, force):
         return False
     if not force:
         if page_meta.get("method") == "vision-llm":
-            # Allow --provider claude as an explicit second-pass upgrade over gemini
-            if provider != "claude" or page_meta.get("engine") == "claude":
+            # Allow --provider claude / claude-cli as an explicit second-pass upgrade over gemini
+            if provider not in ("claude", "claude-cli") or page_meta.get("engine") in ("claude", "claude-cli"):
                 return False
     if only_reasons:
         if not (set(page_meta.get("reasons") or []) & only_reasons):
@@ -221,7 +248,7 @@ def page_matches(page_meta, provider, only_reasons, force):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--provider", choices=("gemini", "claude"), default="gemini", help="Vision LLM provider (default: gemini)")
+    parser.add_argument("--provider", choices=("gemini", "claude", "claude-cli"), default="gemini", help="Vision LLM provider (default: gemini; claude-cli uses Claude Code subscription)")
     parser.add_argument("--model", help="Override default model for selected provider")
     parser.add_argument("--grade", help="Filter by grade (e.g. grade-5, grade-6)")
     parser.add_argument("--subject", help="Filter by subject slug (e.g. mathematics, arabic, german)")
@@ -290,10 +317,12 @@ def main():
             print(f"  {r:20s}  {cnt:4d}")
         return
 
-    env_var = "GEMINI_API_KEY" if args.provider == "gemini" else "ANTHROPIC_API_KEY"
-    api_key = os.environ.get(env_var, "").strip()
-    if not api_key:
-        parser.error(f"Missing required environment variable: {env_var}")
+    api_key = ""
+    if args.provider in ("gemini", "claude"):
+        env_var = "GEMINI_API_KEY" if args.provider == "gemini" else "ANTHROPIC_API_KEY"
+        api_key = os.environ.get(env_var, "").strip()
+        if not api_key:
+            parser.error(f"Missing required environment variable: {env_var}")
 
     processed = 0
     failed_pages = 0
@@ -316,8 +345,10 @@ def main():
                 img_bytes, mime_type = extract_page_image(src_path, pnum, dpi=args.dpi)
                 if args.provider == "gemini":
                     raw_text = call_gemini(img_bytes, mime_type, model, api_key)
-                else:
+                elif args.provider == "claude":
                     raw_text = call_claude(img_bytes, mime_type, model, api_key)
+                else:
+                    raw_text = call_claude_cli(img_bytes, mime_type, model)
 
                 cleaned, _, flags = inspect_page(raw_text)
                 reasons = sorted(set(flags) | {"verify-ocr"})
