@@ -39303,14 +39303,18 @@
       {
         "page": 1,
         "quality": "check",
-        "method": "native",
+        "method": "vision-llm",
         "reasons": [
-          "hybrid-image"
-        ]
+          "verify-ocr"
+        ],
+        "engine": "claude-cli",
+        "model": "sonnet"
       }
     ],
     "pageMap": null,
-    "ocrPages": []
+    "ocrPages": [
+      1
+    ]
   },
   "grade-6/science/sources/ministry/Science_EN_prim6_TR1.pdf": {
     "sha256": "c8c5025f7f243ad4d3a736325b05d1e2b6c847a04a6afab99241fd8d1dbd8bf2",
