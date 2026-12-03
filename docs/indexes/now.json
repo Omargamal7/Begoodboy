@@ -6,34 +6,51 @@
       "lastFeedChange": "2026-11-29T16:49:43Z",
       "staleWarning": true,
       "newestNote": {
-        "title": "ICT November prim 5",
-        "date": "2026-11-26T10:51:04.372Z",
-        "dateSource": "publishedAt",
-        "subject": "computer",
-        "fullText": "Please be informed that the Primary 5 ICT exam has been postponed. The assessment will now take place during the regular class session Sunday, 6 December 2026 Please make sure to review the covered material and come prepared with all required materials.",
+        "title": "شيت الصف الخامس",
+        "subject": "prim5 A Arabic",
+        "date": "2026-11-26T19:38:15.000Z",
+        "dateSource": "first observed in Git",
         "docTextPath": "grade-5/updates.json",
-        "docTextLine": 8
+        "docTextLine": 772,
+        "needsManualSourceUpload": true,
+        "needsVerification": true,
+        "hasExtraction": false
       },
       "selectionRule": "Newest subject-specific dated academic announcement, otherwise newest observed course batch. Tied course items are listed together. Literal newest feed announcement is in newestDatedAnnouncement.",
       "newestDatedAnnouncement": {
-        "title": "ICT November prim 5",
-        "date": "2026-11-26T10:51:04.372Z",
+        "title": "A Level and O Level Make-Up Tests – Tuesday, December 8",
+        "date": "2026-12-02T08:25:04.912Z",
         "dateSource": "publishedAt",
-        "subject": "computer",
-        "fullText": "Please be informed that the Primary 5 ICT exam has been postponed. The assessment will now take place during the regular class session Sunday, 6 December 2026 Please make sure to review the covered material and come prepared with all required materials.",
+        "subject": "general",
+        "fullText": "Dear Parents of Primary 4, 5, and 6 Students, Kindly note that the make-up tests for students who were absent during the A Level and O Level tests will take place on Tuesday, December 8 . Please ensure that your child attends the make-up test on the scheduled date. Thank you for your cooperation and understanding.",
         "docTextPath": "grade-5/updates.json",
-        "docTextLine": 8
+        "docTextLine": 10
       },
       "newestDatedAcademicAnnouncement": {
-        "title": "ICT November prim 5",
-        "date": "2026-11-26T10:51:04.372Z",
+        "title": "A Level and O Level Make-Up Tests – Tuesday, December 8",
+        "date": "2026-12-02T08:25:04.912Z",
         "dateSource": "publishedAt",
-        "subject": "computer",
-        "fullText": "Please be informed that the Primary 5 ICT exam has been postponed. The assessment will now take place during the regular class session Sunday, 6 December 2026 Please make sure to review the covered material and come prepared with all required materials.",
+        "subject": "general",
+        "fullText": "Dear Parents of Primary 4, 5, and 6 Students, Kindly note that the make-up tests for students who were absent during the A Level and O Level tests will take place on Tuesday, December 8 . Please ensure that your child attends the make-up test on the scheduled date. Thank you for your cooperation and understanding.",
         "docTextPath": "grade-5/updates.json",
-        "docTextLine": 8
+        "docTextLine": 10
       },
-      "pendingAssessmentNotices": [],
+      "pendingAssessmentNotices": [
+        {
+          "noticeRef": "grade-5/updates.json",
+          "noticeId": "454815248738726387",
+          "title": "A Level and O Level Make-Up Tests – Tuesday, December 8",
+          "scopeSummary": "Dear Parents of Primary 4, 5, and 6 Students, Kindly note that the make-up tests for students who were absent during the A Level and O Level tests will take place on Tuesday, December 8 . Please ensure that your child attends the make-up test on the scheduled date. Thank you for your cooperation and understanding.",
+          "needsVerification": true
+        },
+        {
+          "noticeRef": "grade-5/updates.json",
+          "noticeId": "454212543666234921",
+          "title": "Units 4 and 5 Model Answers",
+          "scopeSummary": "Dear Parents, Kindly find attached the model answers of Units 4 and 5 of the Assessment book. The units were answered with the teachers in class. If you need to double check any answers, kindly refer to the attached copy.",
+          "needsVerification": true
+        }
+      ],
       "datingLimitation": "Legacy course items lack publication times. Digest order does not establish publication order.",
       "upcomingAssessments": [
         {
@@ -112,7 +129,7 @@
           "date": "2026-11-26T19:38:15.000Z",
           "dateSource": "first observed in Git",
           "docTextPath": "grade-5/updates.json",
-          "docTextLine": 499,
+          "docTextLine": 772,
           "needsManualSourceUpload": true,
           "needsVerification": true,
           "hasExtraction": false
@@ -123,7 +140,7 @@
           "date": "2026-11-26T19:38:15.000Z",
           "dateSource": "first observed in Git",
           "docTextPath": "grade-5/updates.json",
-          "docTextLine": 556,
+          "docTextLine": 831,
           "needsManualSourceUpload": false,
           "needsVerification": true,
           "hasExtraction": false
@@ -134,7 +151,7 @@
           "date": "2026-11-26T19:38:15.000Z",
           "dateSource": "first observed in Git",
           "docTextPath": "grade-5/updates.json",
-          "docTextLine": 899,
+          "docTextLine": 1267,
           "needsManualSourceUpload": true,
           "needsVerification": true,
           "hasExtraction": false
@@ -145,7 +162,7 @@
           "date": "2026-11-26T19:38:15.000Z",
           "dateSource": "first observed in Git",
           "docTextPath": "grade-5/updates.json",
-          "docTextLine": 1402,
+          "docTextLine": 1794,
           "needsManualSourceUpload": false,
           "needsVerification": true,
           "hasExtraction": false
@@ -157,34 +174,44 @@
       "lastFeedChange": "2026-11-29T16:49:43Z",
       "staleWarning": true,
       "newestNote": {
-        "title": "Important Announcement",
-        "date": "2026-11-25T13:57:10.309Z",
-        "dateSource": "publishedAt",
-        "subject": "english",
-        "fullText": "Dear Parents of Primary 4–6 Students, Kindly be informed that tomorrow’s A-Level monthly test will be conducted over three consecutive sessions: the 2nd, 3rd, and 4th sessions. Your cooperation and understanding are greatly appreciated. Best regards, English Language Arts Department Primary School Administration",
+        "title": "تدريبات على كان وأخواتها",
+        "subject": "prim6 G Arabic",
+        "date": "2026-11-26T19:38:15.000Z",
+        "dateSource": "first observed in Git",
         "docTextPath": "grade-6/updates.json",
-        "docTextLine": 17
+        "docTextLine": 844,
+        "needsManualSourceUpload": true,
+        "needsVerification": true,
+        "hasExtraction": false
       },
       "selectionRule": "Newest subject-specific dated academic announcement, otherwise newest observed course batch. Tied course items are listed together. Literal newest feed announcement is in newestDatedAnnouncement.",
       "newestDatedAnnouncement": {
-        "title": "Important Announcement",
-        "date": "2026-11-26T07:30:33.972Z",
+        "title": "English A Level and O Level Make-Up Tests – Tuesday, December 8",
+        "date": "2026-12-02T08:21:27.957Z",
         "dateSource": "publishedAt",
         "subject": "general",
-        "fullText": "السادة اولياء الامور الافاضل برجاء العلم انه قد تم توزيع كارنيهات التأمين الصحى على الطلاب بجميع المراحل (الذين قاموا بإرسال صورة لعمل الكارنية )",
+        "fullText": "Dear Parents of Primary 4, 5, and 6 Students, Kindly note that the make-up tests for students who were absent during the A Level and O Level tests will take place on Tuesday, December 8 . Please ensure that your child attends the make-up test on the scheduled date. Thank you for your cooperation and understanding. :::",
         "docTextPath": "grade-6/updates.json",
-        "docTextLine": 8
+        "docTextLine": 10
       },
       "newestDatedAcademicAnnouncement": {
-        "title": "Important Announcement",
-        "date": "2026-11-25T13:57:10.309Z",
+        "title": "English A Level and O Level Make-Up Tests – Tuesday, December 8",
+        "date": "2026-12-02T08:21:27.957Z",
         "dateSource": "publishedAt",
-        "subject": "english",
-        "fullText": "Dear Parents of Primary 4–6 Students, Kindly be informed that tomorrow’s A-Level monthly test will be conducted over three consecutive sessions: the 2nd, 3rd, and 4th sessions. Your cooperation and understanding are greatly appreciated. Best regards, English Language Arts Department Primary School Administration",
+        "subject": "general",
+        "fullText": "Dear Parents of Primary 4, 5, and 6 Students, Kindly note that the make-up tests for students who were absent during the A Level and O Level tests will take place on Tuesday, December 8 . Please ensure that your child attends the make-up test on the scheduled date. Thank you for your cooperation and understanding. :::",
         "docTextPath": "grade-6/updates.json",
-        "docTextLine": 17
+        "docTextLine": 10
       },
-      "pendingAssessmentNotices": [],
+      "pendingAssessmentNotices": [
+        {
+          "noticeRef": "grade-6/updates.json",
+          "noticeId": "454813705591370205",
+          "title": "English A Level and O Level Make-Up Tests – Tuesday, December 8",
+          "scopeSummary": "Dear Parents of Primary 4, 5, and 6 Students, Kindly note that the make-up tests for students who were absent during the A Level and O Level tests will take place on Tuesday, December 8 . Please ensure that your child attends the make-up test on the scheduled date. Thank you for your cooperation and understanding. :::",
+          "needsVerification": true
+        }
+      ],
       "datingLimitation": "Legacy course items lack publication times. Digest order does not establish publication order.",
       "upcomingAssessments": [
         {
@@ -266,7 +293,7 @@
           "date": "2026-11-26T19:38:15.000Z",
           "dateSource": "first observed in Git",
           "docTextPath": "grade-6/updates.json",
-          "docTextLine": 531,
+          "docTextLine": 844,
           "needsManualSourceUpload": true,
           "needsVerification": true,
           "hasExtraction": false
@@ -277,7 +304,7 @@
           "date": "2026-11-26T19:38:15.000Z",
           "dateSource": "first observed in Git",
           "docTextPath": "grade-6/updates.json",
-          "docTextLine": 543,
+          "docTextLine": 856,
           "needsManualSourceUpload": true,
           "needsVerification": true,
           "hasExtraction": false
@@ -288,7 +315,7 @@
           "date": "2026-11-26T19:38:15.000Z",
           "dateSource": "first observed in Git",
           "docTextPath": "grade-6/updates.json",
-          "docTextLine": 555,
+          "docTextLine": 868,
           "needsManualSourceUpload": true,
           "needsVerification": true,
           "hasExtraction": false
@@ -299,7 +326,7 @@
           "date": "2026-11-26T19:38:15.000Z",
           "dateSource": "first observed in Git",
           "docTextPath": "grade-6/updates.json",
-          "docTextLine": 603,
+          "docTextLine": 916,
           "needsManualSourceUpload": false,
           "needsVerification": true,
           "hasExtraction": false
@@ -310,7 +337,7 @@
           "date": "2026-11-26T19:38:15.000Z",
           "dateSource": "first observed in Git",
           "docTextPath": "grade-6/updates.json",
-          "docTextLine": 742,
+          "docTextLine": 1070,
           "needsManualSourceUpload": false,
           "needsVerification": true,
           "hasExtraction": false
@@ -321,7 +348,7 @@
           "date": "2026-11-26T19:38:15.000Z",
           "dateSource": "first observed in Git",
           "docTextPath": "grade-6/updates.json",
-          "docTextLine": 749,
+          "docTextLine": 1077,
           "needsManualSourceUpload": false,
           "needsVerification": true,
           "hasExtraction": false
@@ -332,7 +359,7 @@
           "date": "2026-11-26T19:38:15.000Z",
           "dateSource": "first observed in Git",
           "docTextPath": "grade-6/updates.json",
-          "docTextLine": 756,
+          "docTextLine": 1084,
           "needsManualSourceUpload": false,
           "needsVerification": true,
           "hasExtraction": false
@@ -343,7 +370,7 @@
           "date": "2026-11-26T19:38:15.000Z",
           "dateSource": "first observed in Git",
           "docTextPath": "grade-6/updates.json",
-          "docTextLine": 763,
+          "docTextLine": 1091,
           "needsManualSourceUpload": false,
           "needsVerification": true,
           "hasExtraction": false
@@ -354,7 +381,7 @@
           "date": "2026-11-26T19:38:15.000Z",
           "dateSource": "first observed in Git",
           "docTextPath": "grade-6/updates.json",
-          "docTextLine": 984,
+          "docTextLine": 1385,
           "needsManualSourceUpload": true,
           "needsVerification": true,
           "hasExtraction": false
@@ -365,7 +392,7 @@
           "date": "2026-11-26T19:38:15.000Z",
           "dateSource": "first observed in Git",
           "docTextPath": "grade-6/updates.json",
-          "docTextLine": 1906,
+          "docTextLine": 2539,
           "needsManualSourceUpload": true,
           "needsVerification": true,
           "hasExtraction": false
@@ -376,7 +403,7 @@
           "date": "2026-11-26T19:38:15.000Z",
           "dateSource": "first observed in Git",
           "docTextPath": "grade-6/updates.json",
-          "docTextLine": 1916,
+          "docTextLine": 2550,
           "needsManualSourceUpload": true,
           "needsVerification": true,
           "hasExtraction": false

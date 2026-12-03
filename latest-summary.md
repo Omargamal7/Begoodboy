@@ -1,58 +1,54 @@
 # Latest School Updates (Sanitized)
 
-Auto-synced from Toddle (Announcements, Primary Notices, and Course Plans).
+Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide circulars excluded).
 
 ## GRADE-6
-### Recent School Announcements
-- **2026-11-26** — Important Announcement
-- **2026-11-25** — Important Announcement
-- **2026-11-25** — Primary 6 Monthly Tests November 2026 ([PDF](grade-6/schedules/sources/toddle/Primary 6 Monthly Tests November 2026_050843.pdf))
-- **2026-11-25** — ICT November exam
-- **2026-11-23** — Items to be revised for November 2026 Primary 6 ([PDF](grade-6/schedules/sources/toddle/Items to be revised for November 2026 Primary 6_484554.pdf))
-- **2026-11-19** — اليوم العالمي للغة العربية
-- **2026-11-18** — Items to be revised Primary 6 AL November Test 2026-2027- English ([PDF](grade-6/schedules/sources/toddle/Items to be revised Primary 6 AL November Test 2026-2027- English (1)_236752.pdf))
-- **2026-11-18** — Important Announcement
+### Recent Class Announcements
+- **2026-12-02 · english** — English A Level and O Level Make-Up Tests – Tuesday, December 8
+- **2026-11-26 · social-studies** — الاسبوع الحادي عشر / الصف السادس / دراسات اجتماعية
+- **2026-11-24 · english** — Updated Grammar Revision Sheet Answers ([PDF](grade-6/english/sources/toddle/grammar/Gr. 6 November Test Grammar Revision- Model Answers_588008.pdf))
+- **2026-11-23 · arabic** — مراجعات شهر نوفمبر لغة عربية ودين
+- **2026-11-22 · mathematics** — Weekly Assessment
+- **2026-11-21 · mathematics** — Weekly quiz
+- **2026-11-19 · science** — Weekly material covered
+- **2026-11-19 · arabic** — تقييم الأحد 22/11 عربي ودين
+- **2026-11-19 · social-studies** — الاسبوع العاشر /الصف السادس / دراسات اجتماعية
+- **2026-11-18 · social-studies** — الاسبوع التاسع / الصف السادس / دراسات اجتماعية
+- **2026-11-14 · mathematics** — Weekly quiz
+- **2026-11-12 · science** — Science weekly assessment
 
 ### Course Plan Item Counts
 - **prim6 G Arabic**: 30 items
 - **prim6 G Computer**: 19 items
 - **Prim6 G English AL**: 61 items
 - **prim6 G English OL**: 3 items
-- **prim6 G Mathematics**: 49 items
+- **prim6 G Mathematics**: 51 items
 - **prim6 G Religion**: 4 items
-- **Prim6 G Science**: 25 items
-- **Prim6 G Social Studies**: 21 items
+- **Prim6 G Science**: 26 items
+- **Prim6 G Social Studies**: 30 items
 
 ## GRADE-5
-### Recent School Announcements
-- **2026-11-26** — ICT November prim 5
-- **2026-11-26** — Important Announcement
-- **2026-11-25** — Important Announcement
-- **2026-11-25** — Primary 5 Monthly Tests November 2026 ([PDF](grade-5/schedules/sources/toddle/Primary 5 Monthly Tests November 2026_749715.pdf))
-- **2026-11-25** — ICT November exam
-- **2026-11-23** — Items to be revised for November 2026 Primary 5 ([PDF](grade-5/schedules/sources/toddle/Items to be revised for November 2026 Primary 5_789578.pdf))
-- **2026-11-19** — اليوم العالمي للغة العربية
-- **2026-11-18** — Items to be revised Primary 5 AL November Test 2026-2027- English ([PDF](grade-5/schedules/sources/toddle/Items to be revised Primary 5 AL November Test 2026-2027- English (1)_345089.pdf))
+### Recent Class Announcements
+- **2026-12-02 · english** — A Level and O Level Make-Up Tests – Tuesday, December 8
+- **2026-11-30 · english** — Units 4 and 5 Model Answers ([PDF](grade-5/english/sources/toddle/model-answers/O-Level Assessment Book Model Answers (Units 4 & 5) - 2026-2027_038854.pdf))
+- **2026-11-29 · social-studies** — دراسات اجتماعية
+- **2026-11-28 · science** — Weekly Materials Covered
+- **2026-11-26 · social-studies** — دراسات اجتماعية
+- **2026-11-23 · arabic** — مراجعات شهر نوفمبر عربي ودين
+- **2026-11-21 · mathematics** — Weekly quiz 23/11
+- **2026-11-19 · science** — Weekly Materials Covered
+- **2026-11-19 · arabic** — تقييم الأحد 22/11 عربي ودين
+- **2026-11-19 · social-studies** — دراسات اجتماعية
+- **2026-11-15 · social-studies** — دراسات اجتماعية
+- **2026-11-14 · mathematics** — Weekly quiz
 
 ### Course Plan Item Counts
 - **prim5 A Arabic**: 26 items
 - **prim5 A Computer**: 16 items
 - **Prim5 A English AL**: 60 items
 - **prim5 A English OL**: 4 items
-- **prim5 A German**: 11 items
+- **prim5 A German**: 14 items
 - **prim5 A Mathematics**: 0 items
 - **prim5 A Religion**: 0 items
-- **Prim5 A Science**: 6 items
-- **Prim5 A Social Studies**: 6 items
-
-## Notification Center (Latest 10)
-- `ANNOUNCEMENTS` (2026-11-28 11:31): Nada El Laham — Weekly Materials Covered
-- `ANNOUNCEMENTS` (2026-11-26 10:52): Rasha Mostafa — الاسبوع الحادي عشر / الصف السادس / دراسات اجتماعية
-- `ANNOUNCEMENTS` (2026-11-26 10:51): Nesma Emad — ICT November prim 5
-- `ANNOUNCEMENTS` (2026-11-26 07:30): Amr ElSayed — Important Announcement
-- `ANNOUNCEMENTS` (2026-11-26 06:40): Aisha Zaky — دراسات اجتماعية
-- `CLASS_STREAM` (2026-11-29 07:38): 'واجبات شهر نوفمبر'
-- `CLASS_STREAM` (2026-11-29 07:38): notif_lock_student_assignment
-- `CLASS_STREAM` (2026-11-29 07:37): 'تقييم 22/11'
-- `CLASS_STREAM` (2026-11-29 07:37): notif_lock_student_assignment
-- `CLASS_STREAM` (2026-11-29 07:36): 'تقييم8/11'
+- **Prim5 A Science**: 8 items
+- **Prim5 A Social Studies**: 8 items
