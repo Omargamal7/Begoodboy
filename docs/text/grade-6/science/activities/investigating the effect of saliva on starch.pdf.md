@@ -2,8 +2,7 @@
 
 ## PDF page 1
 
-# Activity:
-# Investigating the Effect of Saliva on Starch
+# Activity: Investigating the Effect of Saliva on Starch
 
 Digestion begins in the mouth!
 
@@ -25,12 +24,12 @@ Digestion begins in the mouth!
 
 **1** Use a dropper to put the same amount of dilute starch solution into two test tubes.
 
-**2** [Diagram labels: Saliva, Water]
-Soak one cotton swab in **saliva** and place it in the first test tube. Soak another cotton swab in water and place it in the second test tube.
+**2** Soak one cotton swab in saliva and place it in the first test tube. Soak another cotton swab in water and place it in the second test tube.
+(Image labels: Saliva, Water)
 
-**3** [Diagram label: 40°C]
-Put both test tubes into a beaker of warm water at about 40°C for a few minutes.
+**3** Put both test tubes into a beaker of warm water at about 40°C for a few minutes.
 (The warm water provides a temperature similar to that inside our body.)
+(Image label: 40°C)
 
 **4** Add 1–2 drops of dilute iodine solution to each test tube.
 
@@ -46,16 +45,15 @@ Put both test tubes into a beaker of warm water at about 40°C for a few minutes
 - The solution turns dark blue/black.
 - This shows that starch is still present.
 
-**Remember:**
-Iodine solution gives dark blue/black color when starch is present.
+**Remember:** Iodine solution gives dark blue/black color when starch is present.
 
 ## Conclusion
 
-**Saliva helps break down starch into simpler sugars** during digestion.
+**Saliva helps break down starch into simpler sugars during digestion.**
 
 The iodine test shows that starch remains in the tube containing water, while much of it has been broken down in the tube containing saliva.
 
-Starch (complex) — Saliva → Simpler sugars (easier to absorb)
+Starch (complex) → Saliva → Simpler sugars (easier to absorb)
 
 ★ **Remember: Saliva helps break down starch into simpler sugars during digestion.**
 
