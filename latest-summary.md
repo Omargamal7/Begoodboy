@@ -4,6 +4,7 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 
 ## GRADE-6
 ### Recent Class Announcements
+- **2026-12-03 · social-studies** — الاسبوع الحادي عشر / الصف السادس / دراسات اجتماعية
 - **2026-12-02 · english** — English A Level and O Level Make-Up Tests – Tuesday, December 8
 - **2026-11-26 · social-studies** — الاسبوع الحادي عشر / الصف السادس / دراسات اجتماعية
 - **2026-11-24 · english** — Updated Grammar Revision Sheet Answers ([PDF](grade-6/english/sources/toddle/grammar/Gr. 6 November Test Grammar Revision- Model Answers_588008.pdf))
@@ -15,14 +16,13 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 - **2026-11-19 · social-studies** — الاسبوع العاشر /الصف السادس / دراسات اجتماعية
 - **2026-11-18 · social-studies** — الاسبوع التاسع / الصف السادس / دراسات اجتماعية
 - **2026-11-14 · mathematics** — Weekly quiz
-- **2026-11-12 · science** — Science weekly assessment
 
 ### Course Plan Item Counts
-- **prim6 G Arabic**: 30 items
+- **prim6 G Arabic**: 33 items
 - **prim6 G Computer**: 19 items
-- **Prim6 G English AL**: 61 items
+- **Prim6 G English AL**: 63 items
 - **prim6 G English OL**: 3 items
-- **prim6 G Mathematics**: 51 items
+- **prim6 G Mathematics**: 52 items
 - **prim6 G Religion**: 4 items
 - **Prim6 G Science**: 26 items
 - **Prim6 G Social Studies**: 30 items
@@ -43,9 +43,9 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 - **2026-11-14 · mathematics** — Weekly quiz
 
 ### Course Plan Item Counts
-- **prim5 A Arabic**: 26 items
+- **prim5 A Arabic**: 27 items
 - **prim5 A Computer**: 16 items
-- **Prim5 A English AL**: 60 items
+- **Prim5 A English AL**: 62 items
 - **prim5 A English OL**: 4 items
 - **prim5 A German**: 14 items
 - **prim5 A Mathematics**: 0 items

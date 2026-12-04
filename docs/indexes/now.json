@@ -1,18 +1,18 @@
 {
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-04",
   "weekStart": "2026-11-29",
   "grades": {
     "grade-5": {
-      "lastFeedChange": "2026-12-03T08:27:58Z",
+      "lastFeedChange": "2026-12-04T01:43:56Z",
       "staleWarning": false,
       "newestNote": {
-        "title": "Primary 5 November",
-        "subject": "prim5 A German",
-        "date": "2026-12-03T08:27:58.000Z",
+        "title": "ما تم تدريسه من 29/11 إلي 3/12 المفعول لأجله كيف يصبح العالم أجمل؟",
+        "subject": "prim5 A Arabic",
+        "date": "2026-12-04T01:43:56.000Z",
         "dateSource": "first observed in Git",
         "docTextPath": "grade-5/updates.json",
-        "docTextLine": 1809,
-        "needsManualSourceUpload": true,
+        "docTextLine": 839,
+        "needsManualSourceUpload": false,
         "needsVerification": true,
         "hasExtraction": false
       },
@@ -54,40 +54,6 @@
       "datingLimitation": "Legacy course items lack publication times. Digest order does not establish publication order.",
       "upcomingAssessments": [
         {
-          "date": "2026-12-03",
-          "subject": "social-studies",
-          "scheduleRef": "grade-5/updates.json",
-          "noticeRef": "grade-5/updates.json",
-          "noticeLineRange": [
-            19,
-            20
-          ],
-          "noticeTextRef": "docs/text/grade-5/schedules/toddle/Items to be revised for November 2026 Primary 5_789578.pdf.md",
-          "noticeRowLabels": [
-            "Social"
-          ],
-          "scopeSummary": "Social Studies النباتات الطبيعية والحيوانات البرية / عوامل قيام الحضارة / حياة المصري القديم ما قبل التاريخ والعصور التاريخية",
-          "needsVerification": true,
-          "scheduleNoticeId": "452326758201459527",
-          "noticeId": "451609800610984712",
-          "assessmentId": "2026-12-03-social-studies",
-          "relatedPageCount": 11,
-          "relatedPages": "See docs/indexes/catalog.json",
-          "sourceCatalog": "docs/indexes/sources.json",
-          "existingAssessmentPages": [
-            "grade-5/social-studies/assessments/2026-12-03-car-ride.html",
-            "grade-5/social-studies/assessments/2026-12-03-monthly-review.html"
-          ],
-          "missingDeliverables": [
-            "Partial coverage exists (grade-5/social-studies/assessments/2026-12-03-car-ride.html, grade-5/social-studies/assessments/2026-12-03-monthly-review.html); complete scope revision still missing after original notice verification"
-          ],
-          "recommendedRecipe": "docs/authoring/pipeline.md",
-          "recommendedInitCmd": "node tools/build/study-pack.mjs --init grade-5 social-studies 2026-12-03 monthly-review",
-          "recommendedBuilderCmd": "node tools/build/study-pack.mjs tools/source/revision/grade-5-social-studies-2026-12-03-monthly-review.json",
-          "recommendedCheckCmd": "node tools/check/pack.mjs grade-5/social-studies/assessments/2026-12-03-monthly-review.html",
-          "recommendedTemplate": "scope-revision"
-        },
-        {
           "date": "2026-12-06",
           "subject": "computer",
           "scheduleRef": "grade-5/updates.json",
@@ -124,56 +90,23 @@
       ],
       "newestObservedCourseNotes": [
         {
-          "title": "Primary 5 November",
-          "subject": "prim5 A German",
-          "date": "2026-12-03T08:27:58.000Z",
+          "title": "ما تم تدريسه من 29/11 إلي 3/12 المفعول لأجله كيف يصبح العالم أجمل؟",
+          "subject": "prim5 A Arabic",
+          "date": "2026-12-04T01:43:56.000Z",
           "dateSource": "first observed in Git",
           "docTextPath": "grade-5/updates.json",
-          "docTextLine": 1809,
-          "needsManualSourceUpload": true,
-          "needsVerification": true,
-          "hasExtraction": false
-        },
-        {
-          "title": "Primary 5 November - Model answer",
-          "subject": "prim5 A German",
-          "date": "2026-12-03T08:27:58.000Z",
-          "dateSource": "first observed in Git",
-          "docTextPath": "grade-5/updates.json",
-          "docTextLine": 1821,
-          "needsManualSourceUpload": true,
-          "needsVerification": true,
-          "hasExtraction": false
-        },
-        {
-          "title": "Weekly Assessment 6",
-          "subject": "Prim5 A Science",
-          "date": "2026-12-03T08:27:58.000Z",
-          "dateSource": "first observed in Git",
-          "docTextPath": "grade-5/updates.json",
-          "docTextLine": 2074,
+          "docTextLine": 839,
           "needsManualSourceUpload": false,
           "needsVerification": true,
           "hasExtraction": false
         },
         {
-          "title": "Weekly Assessment 7",
-          "subject": "Prim5 A Science",
-          "date": "2026-12-03T08:27:58.000Z",
+          "title": "Gr. 5 Weekly Outline Term 1 Week 11",
+          "subject": "Prim5 A English AL",
+          "date": "2026-12-04T01:43:56.000Z",
           "dateSource": "first observed in Git",
           "docTextPath": "grade-5/updates.json",
-          "docTextLine": 2081,
-          "needsManualSourceUpload": false,
-          "needsVerification": true,
-          "hasExtraction": false
-        },
-        {
-          "title": "اجابات مرادجعة شهر نوفمبر من كتاب التقييمات",
-          "subject": "Prim5 A Social Studies",
-          "date": "2026-12-03T08:27:58.000Z",
-          "dateSource": "first observed in Git",
-          "docTextPath": "grade-5/updates.json",
-          "docTextLine": 2275,
+          "docTextLine": 1275,
           "needsManualSourceUpload": true,
           "needsVerification": true,
           "hasExtraction": false
@@ -182,39 +115,46 @@
       "recentCourseNotes": []
     },
     "grade-6": {
-      "lastFeedChange": "2026-12-03T08:27:58Z",
+      "lastFeedChange": "2026-12-04T01:43:56Z",
       "staleWarning": false,
       "newestNote": {
-        "title": "Gr. 6 Assessment Book 26 27- Model Answers up to Unit 5",
-        "subject": "prim6 G English OL",
-        "date": "2026-12-03T08:27:58.000Z",
+        "title": "ما تم تدريسه من 29/11 إلي 3/12 رحلة إلي المستقبل إن وأخواتها أنواع خبر إن",
+        "subject": "prim6 G Arabic",
+        "date": "2026-12-04T01:43:56.000Z",
         "dateSource": "first observed in Git",
         "docTextPath": "grade-6/updates.json",
-        "docTextLine": 1787,
-        "needsManualSourceUpload": true,
+        "docTextLine": 933,
+        "needsManualSourceUpload": false,
         "needsVerification": true,
         "hasExtraction": false
       },
       "selectionRule": "Newest subject-specific dated academic announcement, otherwise newest observed course batch. Tied course items are listed together. Literal newest feed announcement is in newestDatedAnnouncement.",
       "newestDatedAnnouncement": {
-        "title": "English A Level and O Level Make-Up Tests – Tuesday, December 8",
-        "date": "2026-12-02T08:21:27.957Z",
+        "title": "الاسبوع الحادي عشر / الصف السادس / دراسات اجتماعية",
+        "date": "2026-12-03T10:55:21.982Z",
         "dateSource": "publishedAt",
         "subject": "general",
-        "fullText": "Dear Parents of Primary 4, 5, and 6 Students, Kindly note that the make-up tests for students who were absent during the A Level and O Level tests will take place on Tuesday, December 8 . Please ensure that your child attends the make-up test on the scheduled date. Thank you for your cooperation and understanding. :::",
+        "fullText": "الاسبوع الثاني عشر من شهر ٢٨ نوفمبر الي ٣ ديسمبر ٢٠٢٦ ما تم تدريسه : تم تكملة شرح الدرس الأول من الوحدة الثالثة (النشاط الزراعي في الوطن العربي) و شرح جزء من الدرس الثاني الثروة الحيوانية في الوطن العربي الواجب / حل ص ٨٢ - ٨٣ على درس النشاط الزراعي التقييم الاسبوعي العاشر تم حل التقييم التاسع مع الطلاب بالفصول كمراجعة على الامتحان لشهر نوفمبر التقييم العاشر علي درس الدولة الأموية و العباسية ص ٤٥ - ٤٦ من كتاب التقييمات دون الحل في الكتاب ​",
         "docTextPath": "grade-6/updates.json",
         "docTextLine": 10
       },
       "newestDatedAcademicAnnouncement": {
-        "title": "English A Level and O Level Make-Up Tests – Tuesday, December 8",
-        "date": "2026-12-02T08:21:27.957Z",
+        "title": "الاسبوع الحادي عشر / الصف السادس / دراسات اجتماعية",
+        "date": "2026-12-03T10:55:21.982Z",
         "dateSource": "publishedAt",
         "subject": "general",
-        "fullText": "Dear Parents of Primary 4, 5, and 6 Students, Kindly note that the make-up tests for students who were absent during the A Level and O Level tests will take place on Tuesday, December 8 . Please ensure that your child attends the make-up test on the scheduled date. Thank you for your cooperation and understanding. :::",
+        "fullText": "الاسبوع الثاني عشر من شهر ٢٨ نوفمبر الي ٣ ديسمبر ٢٠٢٦ ما تم تدريسه : تم تكملة شرح الدرس الأول من الوحدة الثالثة (النشاط الزراعي في الوطن العربي) و شرح جزء من الدرس الثاني الثروة الحيوانية في الوطن العربي الواجب / حل ص ٨٢ - ٨٣ على درس النشاط الزراعي التقييم الاسبوعي العاشر تم حل التقييم التاسع مع الطلاب بالفصول كمراجعة على الامتحان لشهر نوفمبر التقييم العاشر علي درس الدولة الأموية و العباسية ص ٤٥ - ٤٦ من كتاب التقييمات دون الحل في الكتاب ​",
         "docTextPath": "grade-6/updates.json",
         "docTextLine": 10
       },
       "pendingAssessmentNotices": [
+        {
+          "noticeRef": "grade-6/updates.json",
+          "noticeId": "455214439927429768",
+          "title": "الاسبوع الحادي عشر / الصف السادس / دراسات اجتماعية",
+          "scopeSummary": "الاسبوع الثاني عشر من شهر ٢٨ نوفمبر الي ٣ ديسمبر ٢٠٢٦ ما تم تدريسه : تم تكملة شرح الدرس الأول من الوحدة الثالثة (النشاط الزراعي في الوطن العربي) و شرح جزء من الدرس الثاني الثروة الحيوانية في الوطن العربي الواجب / حل ص ٨٢ - ٨٣ على درس النشاط الزراعي التقييم الاسبوعي العاشر تم حل التقييم التاسع مع الطلاب بالفصول كمراجعة على الامتحان لشهر نوفمبر التقييم العاشر علي درس الدولة الأموية و العباسية ص ٤٥ - ٤٦ من كتاب التقييمات دون الحل في الكتاب ​",
+          "needsVerification": true
+        },
         {
           "noticeRef": "grade-6/updates.json",
           "noticeId": "454813705591370205",
@@ -225,44 +165,6 @@
       ],
       "datingLimitation": "Legacy course items lack publication times. Digest order does not establish publication order.",
       "upcomingAssessments": [
-        {
-          "date": "2026-12-03",
-          "subject": "social-studies",
-          "scheduleRef": "grade-6/schedules/sources/toddle/Primary 6 Monthly Tests November 2026_050843.pdf",
-          "noticeRef": "grade-6/schedules/sources/toddle/Items to be revised for November 2026 Primary 6_484554.pdf",
-          "noticeLineRange": [
-            18,
-            19
-          ],
-          "noticeTextRef": "docs/text/grade-6/schedules/toddle/Items to be revised for November 2026 Primary 6_484554.pdf.md",
-          "noticeRowLabels": [
-            "Social Studies"
-          ],
-          "scopeSummary": "Social Studies التحديات البيئية فى الوطن العربي / شبه الجزيرة العربية قبل وبعد ظهور الاسلام / الهجرة وعالمية الدعوة / انجازات الخلفاء الراشدين",
-          "needsVerification": true,
-          "assessmentId": "2026-12-03-social-studies",
-          "relatedPageCount": 8,
-          "relatedPages": [
-            "grade-6/social-studies/packs/october-test-unit1-arabic.html",
-            "grade-6/social-studies/packs/october-test-unit1-english.html",
-            "grade-6/social-studies/packs/october-test-unit1-hybrid.html",
-            "grade-6/social-studies/packs/unit1-lesson1-location-importance-hybrid.html",
-            "grade-6/social-studies/packs/unit1-lesson2-landforms-hybrid.html",
-            "grade-6/social-studies/packs/unit1-lesson3-climate-plants-hybrid.html",
-            "grade-6/social-studies/packs/unit1-lesson4-environmental-challenges-hybrid.html",
-            "grade-6/social-studies/packs/unit1-lessons-hybrid.html"
-          ],
-          "sourceCatalog": "docs/indexes/sources.json",
-          "existingAssessmentPages": [],
-          "missingDeliverables": [
-            "Complete scope revision after original notice verification"
-          ],
-          "recommendedRecipe": "docs/authoring/pipeline.md",
-          "recommendedInitCmd": "node tools/build/study-pack.mjs --init grade-6 social-studies 2026-12-03 monthly-review",
-          "recommendedBuilderCmd": "node tools/build/study-pack.mjs tools/source/revision/grade-6-social-studies-2026-12-03-monthly-review.json",
-          "recommendedCheckCmd": "node tools/check/pack.mjs grade-6/social-studies/assessments/2026-12-03-monthly-review.html",
-          "recommendedTemplate": "scope-revision"
-        },
         {
           "date": "2026-12-06",
           "subject": "computer",
@@ -299,101 +201,57 @@
       ],
       "newestObservedCourseNotes": [
         {
-          "title": "Gr. 6 Assessment Book 26 27- Model Answers up to Unit 5",
-          "subject": "prim6 G English OL",
-          "date": "2026-12-03T08:27:58.000Z",
+          "title": "ما تم تدريسه من 29/11 إلي 3/12 رحلة إلي المستقبل إن وأخواتها أنواع خبر إن",
+          "subject": "prim6 G Arabic",
+          "date": "2026-12-04T01:43:56.000Z",
           "dateSource": "first observed in Git",
           "docTextPath": "grade-6/updates.json",
-          "docTextLine": 1787,
-          "needsManualSourceUpload": true,
-          "needsVerification": true,
-          "hasExtraction": false
-        },
-        {
-          "title": "Weekly Material Covered Week: Week (11) Dates: Sunday, November 22 – Thursday, November 26, 2026 Curriculum Focus: Unit 4, Concept 1: Write and Solve Equations and Inequalities (Continued) Unit 5, Concept 1: Exploring the Relationship Between Two Variables Lessons Covered: Unit 4, Concept 1: Complete Lesson 2: Exploring Inequalities Lesson 3: Solving Inequalities Unit 5, Concept 1: Lesson 1: The Relation Between Dependent and Independent Variables Lesson 2: Relation Between Dependent and Independent Variables (Applications) Lesson 3: Analyzing the Relationship Between Dependent and Independent Variables Lesson 4: Graph Representation for Dependent and Independent Variables Classwork & Binder Coverage Classwork Binder: Completed exercises covering Unit 4 (Concept 1) and Unit 5 (Concept 1, Lessons 1–4) Homework Binder: Pages 28, 29 and 33 Homework & Daily Routine Homework: Classwork Binder: Unit 4, Concept 1 Assessment Classwork Binder: Unit 5, Concept 1 Assessment General Routine Notes: Homework assignments are uploaded on Toddle under the Assignments section. Homework is corrected together interactively on the board with pupils in class the following day prior to starting any new lessons.",
-          "subject": "prim6 G Mathematics",
-          "date": "2026-12-03T08:27:58.000Z",
-          "dateSource": "first observed in Git",
-          "docTextPath": "grade-6/updates.json",
-          "docTextLine": 2234,
+          "docTextLine": 933,
           "needsManualSourceUpload": false,
           "needsVerification": true,
           "hasExtraction": false
         },
         {
-          "title": "November Test",
+          "title": "إجابة تدريبات إن وأخواتها",
+          "subject": "prim6 G Arabic",
+          "date": "2026-12-04T01:43:56.000Z",
+          "dateSource": "first observed in Git",
+          "docTextPath": "grade-6/updates.json",
+          "docTextLine": 941,
+          "needsManualSourceUpload": true,
+          "needsVerification": true,
+          "hasExtraction": false
+        },
+        {
+          "title": "تدريبات إن وأخواتها",
+          "subject": "prim6 G Arabic",
+          "date": "2026-12-04T01:43:56.000Z",
+          "dateSource": "first observed in Git",
+          "docTextPath": "grade-6/updates.json",
+          "docTextLine": 953,
+          "needsManualSourceUpload": true,
+          "needsVerification": true,
+          "hasExtraction": false
+        },
+        {
+          "title": "Gr. 6 Weekly Outline Term 1 Week 11",
+          "subject": "Prim6 G English AL",
+          "date": "2026-12-04T01:43:56.000Z",
+          "dateSource": "first observed in Git",
+          "docTextPath": "grade-6/updates.json",
+          "docTextLine": 1426,
+          "needsManualSourceUpload": true,
+          "needsVerification": true,
+          "hasExtraction": false
+        },
+        {
+          "title": "Weekly Material Covered Week: Week (12) Dates: Sunday, November 29 – Thursday, December 3, 2026 Curriculum Focus: November Test Review & Model Answers Unit 6, Concept 1: Data Distributions — Applications on Collecting and Representing Data Lessons Covered: Classes 6G & 6F: Unit 6, Concept 1, Lesson 1: Data and Statistical Questions Class 6C: Unit 6, Concept 1, Lesson 1: Data and Statistical Questions Unit 6, Concept 1, Lesson 2: Exploring the Histogram (Started with Bar Graph) Classwork & Copybook Coverage Corrected previous homework interactively with students. Monday, November 30, 2026: Administered the November Test. Recorded the November Test model answers in the math classwork copybook. Class 6C: Began Lesson 2: Exploring the Histogram in the classwork binder. Homework & Daily Routine Homework for Sunday: Homework Binder: Pages 34, 35, and 42 General Routine Notes: Homework assignments are uploaded on Toddle under the Assignments section. Homework is corrected together interactively on the board with pupils in class the following day prior to starting any new lessons.",
           "subject": "prim6 G Mathematics",
-          "date": "2026-12-03T08:27:58.000Z",
+          "date": "2026-12-04T01:43:56.000Z",
           "dateSource": "first observed in Git",
           "docTextPath": "grade-6/updates.json",
-          "docTextLine": 2337,
+          "docTextLine": 2301,
           "needsManualSourceUpload": false,
-          "needsVerification": true,
-          "hasExtraction": false
-        },
-        {
-          "title": "5th week homework and assessments model answers",
-          "subject": "Prim6 G Science",
-          "date": "2026-12-03T08:27:58.000Z",
-          "dateSource": "first observed in Git",
-          "docTextPath": "grade-6/updates.json",
-          "docTextLine": 2583,
-          "needsManualSourceUpload": true,
-          "needsVerification": true,
-          "hasExtraction": false
-        },
-        {
-          "title": "الدولة الاموية و العباسية",
-          "subject": "Prim6 G Social Studies",
-          "date": "2026-12-03T08:27:58.000Z",
-          "dateSource": "first observed in Git",
-          "docTextPath": "grade-6/updates.json",
-          "docTextLine": 3092,
-          "needsManualSourceUpload": true,
-          "needsVerification": true,
-          "hasExtraction": false
-        },
-        {
-          "title": "الدولة الاموية و العباسية",
-          "subject": "Prim6 G Social Studies",
-          "date": "2026-12-03T08:27:58.000Z",
-          "dateSource": "first observed in Git",
-          "docTextPath": "grade-6/updates.json",
-          "docTextLine": 3110,
-          "needsManualSourceUpload": true,
-          "needsVerification": true,
-          "hasExtraction": false
-        },
-        {
-          "title": "النشاط الزراعي في الوطن العربي",
-          "subject": "Prim6 G Social Studies",
-          "date": "2026-12-03T08:27:58.000Z",
-          "dateSource": "first observed in Git",
-          "docTextPath": "grade-6/updates.json",
-          "docTextLine": 3128,
-          "needsManualSourceUpload": true,
-          "needsVerification": true,
-          "hasExtraction": false
-        },
-        {
-          "title": "نسخة مراجعة شهر فبراير من كتاب التقييمات_202612021039_51353",
-          "subject": "Prim6 G Social Studies",
-          "date": "2026-12-03T08:27:58.000Z",
-          "dateSource": "first observed in Git",
-          "docTextPath": "grade-6/updates.json",
-          "docTextLine": 3146,
-          "needsManualSourceUpload": true,
-          "needsVerification": true,
-          "hasExtraction": false
-        },
-        {
-          "title": "اجابات مراجعة شهر نوفمبر من كتاب التقييمات",
-          "subject": "Prim6 G Social Studies",
-          "date": "2026-12-03T08:27:58.000Z",
-          "dateSource": "first observed in Git",
-          "docTextPath": "grade-6/updates.json",
-          "docTextLine": 3158,
-          "needsManualSourceUpload": true,
           "needsVerification": true,
           "hasExtraction": false
         }
