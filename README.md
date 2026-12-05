@@ -12,7 +12,7 @@ Centralized, privacy-sanitized study hub for **Grade 6** and **Grade 5** combini
 ---
 
 <!-- AUTO:NOW -->
-## School updates for 2026-12-04
+## School updates for 2026-12-05
 
 - **grade-5** · 2026-12-06 · computer.
 - **grade-6** · 2026-12-06 · computer.
