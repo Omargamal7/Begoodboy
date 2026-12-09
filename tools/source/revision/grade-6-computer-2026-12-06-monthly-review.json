@@ -1,0 +1,424 @@
+{
+  "grade": "grade-6",
+  "subject": "computer",
+  "assessment": "2026-12-06",
+  "slug": "monthly-review",
+  "title": "ICT November revision (Primary 6)",
+  "lang": "en",
+  "scope": "ICT monthly exam, regular class sessions starting the week of Sunday 6 December 2026. Exam topics from the school notice: Theme 1 Lessons 5 and 6, Theme 2 Lessons 1, 2, 3 and 4. Every question below comes from the school's revision sheet \"revision november prim 6\". The sheet has no printed page numbers, so \"printed\" repeats the sheet's page order.",
+  "source": "grade-6/computer/sources/toddle/revision november prim 6_387649.pdf",
+  "warmup": [],
+  "cards": [
+    {
+      "prompt": "Worked example: The tag ____ is used for the subheading. (a. <h1>  b. <h2>  c. <h6>)",
+      "answer": "b. <h2> is the tag for the subheading.",
+      "pdf": 2,
+      "printed": 2,
+      "verifiedBy": "image"
+    },
+    {
+      "prompt": "Together: True or false? Fingerprint authentication involves scanning your face using your camera.",
+      "answer": "False. The sheet marks this statement ✗. (Sheet page 3, Q2 item 9: facial recognition software scans your face using your device's camera.)",
+      "pdf": 2,
+      "printed": 2,
+      "verifiedBy": "image"
+    },
+    {
+      "prompt": "Your turn: What does MFA stand for, and how many ways does it use to identify you?",
+      "answer": "Multi-Factor Authentication. (Sheet page 2, item 14: \"Multi-factor authentication requires only one way to identify you\" is marked ✗.)",
+      "pdf": 3,
+      "printed": 3,
+      "verifiedBy": "image"
+    }
+  ],
+  "items": [
+    {
+      "type": "tf",
+      "prompt": "If you encounter risks in electronic games, you should tell your parents.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "pdf": 1,
+      "printed": 1,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "prompt": "To limit the dangers of electronic games, use personal information in the username.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "pdf": 1,
+      "printed": 1,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "prompt": "Hypertext Markup Language tags consists of three parts.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "pdf": 1,
+      "printed": 1,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "prompt": "In a web page, to create a paragraph, we use the tag <font size=\"1\">.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "pdf": 1,
+      "printed": 1,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "prompt": "Microsoft Windows is the standard programming language used to create web pages.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "pdf": 1,
+      "printed": 1,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "prompt": "To make the font bold on a web page, the tag <strong>.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "pdf": 1,
+      "printed": 1,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "prompt": "Apple computer device runs on Microsoft Windows.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "pdf": 1,
+      "printed": 1,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "prompt": "IOS considers an open source.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "pdf": 1,
+      "printed": 1,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "prompt": "An Operating System (OS) is the software that manages a computer's functions.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "pdf": 1,
+      "printed": 1,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "prompt": "Both Android and iOS perform the same basic functions.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "pdf": 1,
+      "printed": 1,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "prompt": "A Robot Operating System (ROS) is closed source.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "pdf": 1,
+      "printed": 1,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "prompt": "Most popular mobile operating system is Microsoft Windows.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "pdf": 1,
+      "printed": 1,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "prompt": "Fingerprint authentication involves scanning your face using your camera.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "pdf": 2,
+      "printed": 2,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "prompt": "Multi-factor authentication requires only one way to identify you.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "pdf": 2,
+      "printed": 2,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "prompt": "Passwords that consist of at least eight letters, numbers, and random symbols or more are the most secure.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "pdf": 2,
+      "printed": 2,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "____ is the standard programming language used to create web pages.",
+      "options": [
+        "HTML",
+        "Java",
+        "Visual basic"
+      ],
+      "answer": 0,
+      "pdf": 2,
+      "printed": 2,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "HTML consists of a series of elements such as ____.",
+      "options": [
+        "headings and paragraphs",
+        "links and images",
+        "all the previous"
+      ],
+      "answer": 2,
+      "pdf": 2,
+      "printed": 2,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Tags have ____ main parts.",
+      "options": [
+        "two",
+        "three",
+        "four"
+      ],
+      "answer": 1,
+      "pdf": 2,
+      "printed": 2,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "The tag ____ is used for the subheading.",
+      "options": [
+        "<h1>",
+        "<h2>",
+        "<h6>"
+      ],
+      "answer": 1,
+      "pdf": 2,
+      "printed": 2,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "To add a link use the following tag ____.",
+      "options": [
+        "p",
+        "a href",
+        "strong"
+      ],
+      "answer": 1,
+      "pdf": 2,
+      "printed": 2,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "One of the electronic games physical dangers is ____.",
+      "options": [
+        "headache",
+        "becoming anxious",
+        "viruses"
+      ],
+      "answer": 0,
+      "pdf": 3,
+      "printed": 3,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Affecting your sleep cycle is one of the dangers of the electronic ____.",
+      "options": [
+        "commerce",
+        "mail",
+        "gaming"
+      ],
+      "answer": 2,
+      "pdf": 3,
+      "printed": 3,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Electronic gaming may let you become ____ because you feel lonely in the real world.",
+      "options": [
+        "depressed",
+        "happy",
+        "aggressive"
+      ],
+      "answer": 0,
+      "pdf": 3,
+      "printed": 3,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Facial recognition software will scan your face using your device's ____.",
+      "options": [
+        "camera",
+        "microphone",
+        "screen"
+      ],
+      "answer": 0,
+      "pdf": 3,
+      "printed": 3,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Passwords with at least ____ random letters, numbers and symbols are the most secure.",
+      "options": [
+        "5",
+        "8",
+        "3"
+      ],
+      "answer": 1,
+      "pdf": 3,
+      "printed": 3,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "MFA stands for ____.",
+      "options": [
+        "Multi-Files Authentication",
+        "Multi-Factor Authentication",
+        "Many-Factor Authentication"
+      ],
+      "answer": 1,
+      "pdf": 3,
+      "printed": 3,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Use ____ passwords for your accounts.",
+      "options": [
+        "strong",
+        "weak",
+        "simple"
+      ],
+      "answer": 0,
+      "pdf": 3,
+      "printed": 3,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Change your passwords every three ____.",
+      "options": [
+        "days",
+        "months",
+        "years"
+      ],
+      "answer": 1,
+      "pdf": 3,
+      "printed": 3,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Verify information you find to make sure it is ____.",
+      "options": [
+        "wrong",
+        "accurate",
+        "old"
+      ],
+      "answer": 1,
+      "pdf": 4,
+      "printed": 4,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "____ means the protection of systems, networks, devices and data from electronic attacks.",
+      "options": [
+        "Cyber security",
+        "Buildings security",
+        "anti-virus"
+      ],
+      "answer": 0,
+      "pdf": 4,
+      "printed": 4,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "____ is a type of malware that pretends to be a virus alert.",
+      "options": [
+        "E-mail",
+        "Hacking",
+        "Scareware"
+      ],
+      "answer": 2,
+      "pdf": 4,
+      "printed": 4,
+      "verifiedBy": "image"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "description": "Declarative 4-tier just-in-time OCR policy for docs/text/manifest.json.",
+  "skipPathSubstrings": [
+    "/revision/2026-10/",
+    "/revision-2026-10/"
+  ],
+  "excludedSubjectsByGrade": {
+    "grade-5": ["french", "music", "art", "pe", "agriculture"],
+    "grade-6": ["french", "german", "music", "art", "pe", "agriculture"]
+  },
+  "tier2PrioritySubstrings": [
+    "/model-answers/",
+    "/revision-2026-12/",
+    "/revision-2027-01/",
+    "_Assmt.pdf",
+    "Assessment",
+    "Model_Answers"
+  ],
+  "tier3OnDemandSubstrings": [
+    "/ministry/"
+  ],
+  "tier3MinPages": 50,
+  "lowTextMinInkRatio": 0.003,
+  "reasonPriority": [
+    "failed",
+    "hybrid-image",
+    "reversed-words",
+    "split-lam-alef",
+    "unexpected-script",
+    "sparse",
+    "verify-ocr"
+  ],
+  "modelRouting": {
+    "haikuSubjects": ["english", "computer", "science"],
+    "sonnetSubjects": ["arabic", "religion", "social-studies", "german", "mathematics"]
+  }
+}

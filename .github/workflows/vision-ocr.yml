@@ -1,0 +1,138 @@
+name: Vision OCR batch (Claude Code)
+on:
+  workflow_dispatch:
+    inputs:
+      from_upcoming:
+        description: Tier-1 JIT mode (queue only active upcomingAssessments & recent course notes)
+        required: false
+        type: boolean
+        default: false
+      grade:
+        description: Optional grade filter (grade-5 or grade-6)
+        required: false
+        type: string
+        default: ""
+      subject:
+        description: Optional subject filter (e.g. mathematics, arabic, german, science)
+        required: false
+        type: string
+        default: ""
+      source:
+        description: Optional single canonical source path
+        required: false
+        type: string
+        default: ""
+      pages:
+        description: Optional page range (e.g. 1-5,8)
+        required: false
+        type: string
+        default: ""
+      only_reasons:
+        description: Optional comma-separated reason filter (e.g. hybrid-image,sparse)
+        required: false
+        type: string
+        default: ""
+      limit:
+        description: Max pages to OCR in this batch (start with 10-20)
+        required: false
+        type: string
+        default: "15"
+      force:
+        description: Reprocess matching pages that already have Vision OCR
+        required: false
+        type: boolean
+        default: false
+      model:
+        description: Claude Code model alias (sonnet, haiku, opus, or auto)
+        required: false
+        type: string
+        default: "auto"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: vision-ocr-batch
+  cancel-in-progress: false
+
+jobs:
+  vision-ocr:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: ${{ github.ref }}
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install poppler-utils and pinned Claude Code CLI
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+          npm install -g @anthropic-ai/claude-code@2.1.337
+
+      - name: Run Claude Code Vision OCR batch
+        id: ocr
+        continue-on-error: true
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          FROM_UPCOMING: ${{ inputs.from_upcoming }}
+          GRADE: ${{ inputs.grade }}
+          SUBJECT: ${{ inputs.subject }}
+          SOURCE: ${{ inputs.source }}
+          PAGES: ${{ inputs.pages }}
+          ONLY_REASONS: ${{ inputs.only_reasons }}
+          LIMIT: ${{ inputs.limit }}
+          MODEL: ${{ inputs.model }}
+          FORCE: ${{ inputs.force }}
+        run: |
+          if [[ -z "$CLAUDE_CODE_OAUTH_TOKEN" ]]; then
+            echo "::error::Missing CLAUDE_CODE_OAUTH_TOKEN secret. Run 'claude setup-token' locally and save it with 'gh secret set CLAUDE_CODE_OAUTH_TOKEN'."
+            exit 1
+          fi
+          opts=(--provider claude-cli --model "$MODEL" --max-minutes 35 --artifact-dir "$RUNNER_TEMP/ocr-inputs")
+          [[ "$FROM_UPCOMING" == true ]] && opts+=(--from-upcoming)
+          [[ -n "$GRADE" ]] && opts+=(--grade "$GRADE")
+          [[ -n "$SUBJECT" ]] && opts+=(--subject "$SUBJECT")
+          [[ -n "$SOURCE" ]] && opts+=(--source "$SOURCE")
+          [[ -n "$PAGES" ]] && opts+=(--pages "$PAGES")
+          [[ -n "$ONLY_REASONS" ]] && opts+=(--only-reasons "$ONLY_REASONS")
+          [[ -n "$LIMIT" ]] && opts+=(--limit "$LIMIT")
+          [[ "$FORCE" == true ]] && opts+=(--force)
+          python3 tools/text/vision_ocr.py "${opts[@]}"
+
+      - name: Upload OCR input images
+        if: ${{ !cancelled() && steps.ocr.outcome != 'skipped' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: ocr-input-images
+          path: ${{ runner.temp }}/ocr-inputs
+          if-no-files-found: ignore
+
+      - name: Validate OCR output
+        run: python3 tools/text/validate_extraction.py
+
+      - name: Commit and push validated docs/text/ output
+        run: |
+          git add docs/text
+          if git diff --cached --quiet; then
+            echo "No OCR changes to commit."
+            exit 0
+          fi
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "ocr(vision): checkpoint Claude Code batch"
+          git fetch origin "${GITHUB_REF_NAME}"
+          git rebase "origin/${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF}"
+
+      - name: Report interrupted OCR batch
+        if: ${{ !cancelled() && steps.ocr.outcome == 'failure' }}
+        run: |
+          echo "::error::OCR stopped on a failed page. Any validated progress was eligible for the checkpoint step."
+          exit 1

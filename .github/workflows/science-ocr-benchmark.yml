@@ -1,0 +1,67 @@
+name: Science OCR benchmark
+on:
+  workflow_dispatch:
+    inputs:
+      vision_model:
+        description: Optional fixed free OpenRouter vision model ID (requires secret; sends sampled public source pages)
+        type: string
+        default: ""
+      smoke:
+        description: Run first page only
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: science-ocr-benchmark
+  cancel-in-progress: false
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      OMP_NUM_THREADS: "4"
+      OMP_THREAD_LIMIT: "4"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            tools/text
+            docs/provenance
+      - uses: actions/checkout@v4
+        with:
+          ref: cfe62dfca44ba6c407cd073c188d4d5a7f66dbb0
+          path: source-snapshot
+          sparse-checkout: |
+            grade-5/science/sources
+            grade-6/science/sources
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update && sudo apt-get install -y poppler-utils tesseract-ocr-eng
+      - name: Install CPU document intelligence
+        run: |
+          python -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install "docling[rapidocr]==2.154.0"
+          python -m pip freeze > benchmark-dependencies.txt
+      - name: Compare fixed sample
+        env:
+          VISION_MODEL: ${{ inputs.vision_model }}
+          SMOKE: ${{ inputs.smoke }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: |
+          args=()
+          if [[ "$SMOKE" == true ]]; then args+=(--smoke); fi
+          python tools/text/science_benchmark.py --source-root source-snapshot --report docs/provenance/science-ocr-benchmark-2026-12-01.md --out benchmark-output --vision-model "$VISION_MODEL" "${args[@]}"
+      - name: Report summary
+        if: always()
+        run: |
+          if [[ -f benchmark-output/summary.md ]]; then cat benchmark-output/summary.md >> "$GITHUB_STEP_SUMMARY"; fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: science-ocr-comparison
+          path: |
+            benchmark-output/
+            benchmark-dependencies.txt
+          retention-days: 14

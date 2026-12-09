@@ -1,0 +1,3236 @@
+{
+  "meta": {
+    "grade": "6",
+    "subject": "science",
+    "created": "2026-12-03",
+    "title": "Grade 6 science question bank: Chapters 4 to 7, Term 1",
+    "sheet": "tools/source/revision/grade-6-science-2026-12-02-monthly-review.json",
+    "howMade": "Questions from the binder homework pages and the Ministry assessment book that have no printed answer key. Each answer is stated on a binder lesson page (or shown there in a labelled picture), cited with the question page; every cited page was checked on its image. Question types other than multiple choice and True/False were converted; convertedFrom says how.",
+    "check": "node tools/check/question-bank.mjs tools/source/revision/grade-6-science-question-bank.json"
+  },
+  "items": [
+    {
+      "type": "mcq",
+      "stem": "Water vapor leaves the plant mainly through tiny pores in the leaves called ___.",
+      "options": [
+        "stomata",
+        "roots",
+        "veins"
+      ],
+      "answer": 0,
+      "reason": "Water vapor goes out through tiny pores called stomata (binder page 43).",
+      "back": {
+        "part": "p4-transpiration",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 106,
+          "printed": "106",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 43,
+          "printed": "43",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "through tiny pores in the leaves called stomata",
+      "convertedFrom": "106 A2 choose, drop one wrong option",
+      "id": "g6-hb-01",
+      "group": "binder homework",
+      "chapter": "Chapter 6, water in plants",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "Which of the following describes transpiration?",
+      "options": [
+        "The absorption of sunlight by leaves",
+        "The release of water vapor from the leaves",
+        "The production of food by plants"
+      ],
+      "answer": 1,
+      "reason": "Transpiration is water in plants changing into water vapor released into the air (binder page 43).",
+      "back": {
+        "part": "p4-transpiration",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 106,
+          "printed": "106",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 43,
+          "printed": "43",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "released into the air",
+      "convertedFrom": "106 A3 choose, drop one wrong option",
+      "id": "g6-hb-02",
+      "group": "binder homework",
+      "chapter": "Chapter 6, water in plants",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "In the experiment, which plant will have more water droplets inside its plastic bag after being left in sunlight?",
+      "options": [
+        "Plant B without leaves",
+        "Both plants equally",
+        "Plant A with leaves"
+      ],
+      "answer": 2,
+      "reason": "Plant A with leaves has many drops; Plant B has none (binder page 44).",
+      "back": {
+        "part": "p4-transpiration",
+        "section": 2
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 106,
+          "printed": "106",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 44,
+          "printed": "44",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Many water drops are inside the bag on Plant A.",
+      "convertedFrom": "106 A4 choose, drop one wrong option",
+      "id": "g6-hb-03",
+      "group": "binder homework",
+      "chapter": "Chapter 6, water in plants",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "Which of the following is an important role of transpiration?",
+      "options": [
+        "It helps cool the plant.",
+        "It makes the roots grow longer.",
+        "It makes the stem thicker."
+      ],
+      "answer": 0,
+      "reason": "Transpiration helps in cooling the plant (binder page 43).",
+      "back": {
+        "part": "p4-transpiration",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 106,
+          "printed": "106",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 43,
+          "printed": "43",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Helps in cooling the plant.",
+      "convertedFrom": "106 A5 choose, drop one wrong option",
+      "id": "g6-hb-04",
+      "group": "binder homework",
+      "chapter": "Chapter 6, water in plants",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "A plant with leaves is covered with a clear plastic bag and left in sunlight for some time. What happens?",
+      "options": [
+        "The bag stays completely dry",
+        "Tiny water drops appear inside the bag",
+        "The leaves of the plant turn red"
+      ],
+      "answer": 1,
+      "reason": "Water drops appear inside the bag on the plant with leaves (binder page 44).",
+      "back": {
+        "part": "p4-transpiration",
+        "section": 2
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 106,
+          "printed": "106",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 44,
+          "printed": "44",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "tiny water drops start to appear inside the bag on Plant A",
+      "convertedFrom": "106 B1 what happens when, 3 options",
+      "id": "g6-hb-05",
+      "group": "binder homework",
+      "chapter": "Chapter 6, water in plants",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "What do the stomata do in the night?",
+      "options": [
+        "They open wide",
+        "They turn into roots",
+        "They close"
+      ],
+      "answer": 2,
+      "reason": "Stomata open in the daytime and close in the night (binder page 43).",
+      "back": {
+        "part": "p4-transpiration",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 106,
+          "printed": "106",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 43,
+          "printed": "43",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Stomata open in the daytime and close in the night.",
+      "convertedFrom": "106 B5 what happens when, 3 options",
+      "id": "g6-hb-06",
+      "group": "binder homework",
+      "chapter": "Chapter 6, water in plants",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "tf",
+      "stem": "Transpiration helps in the upward movement of water and minerals through the plant.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "reason": "Transpiration helps the upward movement of water and minerals (binder page 43).",
+      "back": {
+        "part": "p4-transpiration",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 106,
+          "printed": "106",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 43,
+          "printed": "43",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Helps in the upward movement of water and minerals.",
+      "convertedFrom": "106 C4 give reasons, restated as true/false",
+      "id": "g6-hb-07",
+      "group": "binder homework",
+      "chapter": "Chapter 6, water in plants",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "The roots of a plant are placed in colored water for a few hours. What happens?",
+      "options": [
+        "The roots turn white",
+        "The leaves and stems change to red",
+        "The leaves fall off"
+      ],
+      "answer": 1,
+      "reason": "The leaves and stems change to red after a few hours (binder page 46).",
+      "back": {
+        "part": "p5-water-path",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 108,
+          "printed": "108",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 46,
+          "printed": "46",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "The leaves and stems change to red.",
+      "convertedFrom": "108 A1 what happens when, 3 options",
+      "id": "g6-hb-08",
+      "group": "binder homework",
+      "chapter": "Chapter 6, water in plants",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "Which tiny tubes carry the absorbed water up through the stem to the leaves?",
+      "options": [
+        "Stomata",
+        "Root hairs",
+        "Xylem vessels"
+      ],
+      "answer": 2,
+      "reason": "Xylem vessels carry water up through the stem to the leaves (binder page 45).",
+      "back": {
+        "part": "p5-water-path",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 108,
+          "printed": "108",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 45,
+          "printed": "45",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "called xylem vessels",
+      "convertedFrom": "108 A2 what happens when, reworded as term question",
+      "id": "g6-hb-09",
+      "group": "binder homework",
+      "chapter": "Chapter 6, water in plants",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "The roots, stem and leaves are cut after the plant stood in colored water. What do the cut surfaces show?",
+      "options": [
+        "The inside parts are red",
+        "The inside parts are white",
+        "Only the outside is red"
+      ],
+      "answer": 0,
+      "reason": "The inside parts of the roots, stems and leaves are red (binder page 46).",
+      "back": {
+        "part": "p5-water-path",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 108,
+          "printed": "108",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 46,
+          "printed": "46",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "The inside parts of the roots, stems, and leaves are red.",
+      "convertedFrom": "108 A3 what happens when, 3 options",
+      "id": "g6-hb-10",
+      "group": "binder homework",
+      "chapter": "Chapter 6, water in plants",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "Why is colored water used instead of clear water in the experiment?",
+      "options": [
+        "To make the plant grow taller",
+        "To see where the water passes through",
+        "To clean the roots of soil"
+      ],
+      "answer": 1,
+      "reason": "Colored water makes the path of the water visible (binder page 46).",
+      "back": {
+        "part": "p5-water-path",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 108,
+          "printed": "108",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 46,
+          "printed": "46",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "use colored water to visualize where the water passes through",
+      "convertedFrom": "108 B2 give reasons, answer from lesson page 46",
+      "id": "g6-hb-11",
+      "group": "binder homework",
+      "chapter": "Chapter 6, water in plants",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "The cut surfaces of the roots, stem and leaves show colored parts. Why?",
+      "options": [
+        "Colored water stays on the outside",
+        "The plant makes its own dye",
+        "Colored water travels through xylem vessels"
+      ],
+      "answer": 2,
+      "reason": "Water absorbed by the roots travels through xylem vessels (binder page 46).",
+      "back": {
+        "part": "p5-water-path",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 108,
+          "printed": "108",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 46,
+          "printed": "46",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "water absorbed by the roots travels through tiny tubes",
+      "convertedFrom": "108 B3 give reasons, answer from conclusion on page 46",
+      "id": "g6-hb-12",
+      "group": "binder homework",
+      "chapter": "Chapter 6, water in plants",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "A series of living organisms connected by eating and being eaten is called a ___.",
+      "options": [
+        "food chain",
+        "water cycle",
+        "life cycle"
+      ],
+      "answer": 0,
+      "reason": "This is called a food chain (binder page 50).",
+      "back": {
+        "part": "p6-food-chain",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 109,
+          "printed": "109",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 50,
+          "printed": "50",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 51,
+          "printed": "51",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "A food chain is a series of living things",
+      "convertedFrom": "109 A1 complete, 3 options",
+      "id": "g6-hb-13",
+      "group": "binder homework",
+      "chapter": "Chapter 7, food chains",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "Green plants are called ___ because they make their own food.",
+      "options": [
+        "herbivores",
+        "producers",
+        "carnivores"
+      ],
+      "answer": 1,
+      "reason": "Plants are the producers of a food chain (binder page 51).",
+      "back": {
+        "part": "p6-food-chain",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 109,
+          "printed": "109",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 51,
+          "printed": "51",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Plants (Producers): Plants use sunlight, water, and air to make their own food.",
+      "convertedFrom": "109 A2 complete, 3 options",
+      "id": "g6-hb-14",
+      "group": "binder homework",
+      "chapter": "Chapter 7, food chains",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "Animals that eat plants are known as ___.",
+      "options": [
+        "carnivores",
+        "producers",
+        "herbivores"
+      ],
+      "answer": 2,
+      "reason": "Herbivores are animals that eat plants (binder page 51).",
+      "back": {
+        "part": "p6-food-chain",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 109,
+          "printed": "109",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 51,
+          "printed": "51",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Herbivores are animals that eat plants.",
+      "convertedFrom": "109 A3 complete, 3 options",
+      "id": "g6-hb-15",
+      "group": "binder homework",
+      "chapter": "Chapter 7, food chains",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "In a food chain, ___ passes from one organism to the next.",
+      "options": [
+        "energy",
+        "sunlight",
+        "soil"
+      ],
+      "answer": 0,
+      "reason": "Energy is passed from one organism to the next (binder page 50).",
+      "back": {
+        "part": "p6-food-chain",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 109,
+          "printed": "109",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 50,
+          "printed": "50",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "energy is passed from one to the next",
+      "convertedFrom": "109 A4 complete, 3 options",
+      "id": "g6-hb-16",
+      "group": "binder homework",
+      "chapter": "Chapter 7, food chains",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "The animal at the top of a food chain is called the ___ predator.",
+      "options": [
+        "primary",
+        "apex",
+        "producer"
+      ],
+      "answer": 1,
+      "reason": "The eagle at the top of the chain is the apex predator (binder page 51).",
+      "back": {
+        "part": "p6-food-chain",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 109,
+          "printed": "109",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 50,
+          "printed": "50",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 51,
+          "printed": "51",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Apex Predator",
+      "convertedFrom": "109 A5 complete, 3 options",
+      "id": "g6-hb-17",
+      "group": "binder homework",
+      "chapter": "Chapter 7, food chains",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "tf",
+      "stem": "Carnivores get their energy by eating plants.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "reason": "Carnivores eat other animals, not plants (binder page 51).",
+      "back": {
+        "part": "p6-food-chain",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 109,
+          "printed": "109",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 51,
+          "printed": "51",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Carnivores eat other animals.",
+      "convertedFrom": "109 B2 true/false, reworded minimally (same truth value)",
+      "id": "g6-hb-18",
+      "group": "binder homework",
+      "chapter": "Chapter 7, food chains",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "tf",
+      "stem": "A primary consumer comes after a producer in a food chain.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "reason": "The primary consumer follows the producer (binder page 50).",
+      "back": {
+        "part": "p6-food-chain",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 109,
+          "printed": "109",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 50,
+          "printed": "50",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 51,
+          "printed": "51",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Producer (Plant) -> Primary Consumer (Herbivore)",
+      "convertedFrom": "109 B3 true/false",
+      "id": "g6-hb-19",
+      "group": "binder homework",
+      "chapter": "Chapter 7, food chains",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "tf",
+      "stem": "A frog that eats a grasshopper can act as a secondary consumer.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "reason": "A frog is a secondary consumer (binder page 51).",
+      "back": {
+        "part": "p6-food-chain",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 109,
+          "printed": "109",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 51,
+          "printed": "51",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Frog (Secondary Consumer)",
+      "convertedFrom": "109 B5 true/false",
+      "id": "g6-hb-20",
+      "group": "binder homework",
+      "chapter": "Chapter 7, food chains",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "A rabbit eats a green plant in a food chain. What is passed from the plant to the rabbit?",
+      "options": [
+        "Soil",
+        "Sunlight",
+        "Energy"
+      ],
+      "answer": 2,
+      "reason": "Energy is passed from one organism to the next (binder page 50).",
+      "back": {
+        "part": "p6-food-chain",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 110,
+          "printed": "110",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 50,
+          "printed": "50",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "When one organism eats another, energy is passed from one to the next.",
+      "convertedFrom": "110 C1 what happens when, 3 options",
+      "id": "g6-hb-21",
+      "group": "binder homework",
+      "chapter": "Chapter 7, food chains",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "One organism disappears completely from a food chain. What can happen?",
+      "options": [
+        "The whole chain can be affected",
+        "Nothing changes in the chain",
+        "Only the producer is affected"
+      ],
+      "answer": 0,
+      "reason": "If one part is missing, it can affect the whole chain (binder page 50).",
+      "back": {
+        "part": "p6-food-chain",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 110,
+          "printed": "110",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 50,
+          "printed": "50",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "If one part is missing, it can affect the whole chain!",
+      "convertedFrom": "110 C4 what happens when, 3 options",
+      "id": "g6-hb-22",
+      "group": "binder homework",
+      "chapter": "Chapter 7, food chains",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "Why do arrows appear between organisms when drawing a food chain?",
+      "options": [
+        "They show which animal is bigger",
+        "They show the direction energy is passed",
+        "They show where each animal lives"
+      ],
+      "answer": 1,
+      "reason": "The arrows show the direction in which energy is passed (binder page 51).",
+      "back": {
+        "part": "p6-food-chain",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 110,
+          "printed": "110",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 51,
+          "printed": "51",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "The arrows show the direction in which energy is passed",
+      "convertedFrom": "110 D4 give reasons, 3 options",
+      "id": "g6-hb-23",
+      "group": "binder homework",
+      "chapter": "Chapter 7, food chains",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "Why do plants form the first part of most food chains?",
+      "options": [
+        "They eat small animals",
+        "They get energy from carnivores",
+        "They make their own food"
+      ],
+      "answer": 2,
+      "reason": "Plants make their own food, so they are first in the chain (binder page 51).",
+      "back": {
+        "part": "p6-food-chain",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 110,
+          "printed": "110",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 51,
+          "printed": "51",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Plants use sunlight, water, and air to make their own food.",
+      "convertedFrom": "110 D1 give reasons, 3 options",
+      "id": "g6-hb-24",
+      "group": "binder homework",
+      "chapter": "Chapter 7, food chains",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "Animals breathe in ___ released by plants.",
+      "options": [
+        "oxygen",
+        "carbon dioxide",
+        "water vapor"
+      ],
+      "answer": 0,
+      "reason": "Animals breathe in oxygen released by plants (binder page 52).",
+      "back": {
+        "part": "p6-food-chain",
+        "section": 2
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 112,
+          "printed": "112",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 52,
+          "printed": "52",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Animals breathe in oxygen released by plants",
+      "convertedFrom": "112 A1 complete, 3 options",
+      "id": "g6-hb-25",
+      "group": "binder homework",
+      "chapter": "Chapter 7, food chains",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "Plants release water vapor into the air through a process called ___.",
+      "options": [
+        "condensation",
+        "transpiration",
+        "precipitation"
+      ],
+      "answer": 1,
+      "reason": "Plants release water into the air through transpiration (binder page 52).",
+      "back": {
+        "part": "p6-food-chain",
+        "section": 2
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 112,
+          "printed": "112",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 52,
+          "printed": "52",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Plants release water into the air through transpiration.",
+      "convertedFrom": "112 A3 complete, 3 options",
+      "id": "g6-hb-26",
+      "group": "binder homework",
+      "chapter": "Chapter 7, food chains",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "The process in which water vapor changes into clouds is called ___.",
+      "options": [
+        "evaporation",
+        "transpiration",
+        "condensation"
+      ],
+      "answer": 2,
+      "reason": "Condensation is when clouds form (binder page 52).",
+      "back": {
+        "part": "p6-food-chain",
+        "section": 2
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 112,
+          "printed": "112",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 52,
+          "printed": "52",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Condensation (clouds form)",
+      "convertedFrom": "112 A4 complete, 3 options",
+      "id": "g6-hb-27",
+      "group": "binder homework",
+      "chapter": "Chapter 7, food chains",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "tf",
+      "stem": "Water disappears permanently after it evaporates from rivers and lakes.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "reason": "Evaporated water forms clouds and falls as rain (binder page 52).",
+      "back": {
+        "part": "p6-food-chain",
+        "section": 2
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 112,
+          "printed": "112",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 52,
+          "printed": "52",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "rises into the atmosphere, forms clouds, and falls as rain",
+      "convertedFrom": "112 B3 true/false",
+      "id": "g6-hb-28",
+      "group": "binder homework",
+      "chapter": "Chapter 7, food chains",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "An animal breathes out carbon dioxide near a green plant. What does the plant do with it?",
+      "options": [
+        "Uses it to make roots grow",
+        "Takes it in for photosynthesis",
+        "Sends it into the soil"
+      ],
+      "answer": 1,
+      "reason": "Plants take in carbon dioxide released by animals for photosynthesis (binder page 52).",
+      "back": {
+        "part": "p6-food-chain",
+        "section": 2
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 113,
+          "printed": "113",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 52,
+          "printed": "52",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "plants take in carbon dioxide released by animals for photosynthesis",
+      "convertedFrom": "113 C1 what happens when, 3 options",
+      "id": "g6-hb-29",
+      "group": "binder homework",
+      "chapter": "Chapter 7, food chains",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "Why is transpiration considered an important part of the water cycle?",
+      "options": [
+        "It stops rain from falling",
+        "It keeps water inside the leaves",
+        "It keeps water moving through the environment"
+      ],
+      "answer": 2,
+      "reason": "Transpiration keeps water moving between living organisms and the environment (binder page 52).",
+      "back": {
+        "part": "p6-food-chain",
+        "section": 2
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 113,
+          "printed": "113",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 52,
+          "printed": "52",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "keeps water moving between living organisms and the environment",
+      "convertedFrom": "113 D3 give reasons, 3 options",
+      "id": "g6-hb-30",
+      "group": "binder homework",
+      "chapter": "Chapter 7, food chains",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g6-ma45-01",
+      "type": "mcq",
+      "stem": "When you exercise, the pulse becomes ___.",
+      "options": [
+        "lower",
+        "higher",
+        "unchanged"
+      ],
+      "answer": 1,
+      "reason": "When you exercise, your heart beats faster and your pulse increases. (binder page 30)",
+      "back": {
+        "part": "p1-heart",
+        "section": 3
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 6)",
+          "file": "grade-6/science/sources/ministry/Science_en_prim6_t1_Assmt.pdf",
+          "pdf": 20,
+          "printed": "20",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 30,
+          "printed": "30",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "your heart beats faster and your pulse increases",
+      "convertedFrom": "p20 Weekly Group A Q1A, complete -> MCQ",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 4, circulation and excretion",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g6-ma45-02",
+      "type": "mcq",
+      "stem": "Digested food and oxygen are carried to all parts of the body through the ___.",
+      "options": [
+        "lungs",
+        "stomach",
+        "blood"
+      ],
+      "answer": 2,
+      "reason": "Nutrients and oxygen are carried by the blood to the body's cells. (binder page 27)",
+      "back": {
+        "part": "p1-heart",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 6)",
+          "file": "grade-6/science/sources/ministry/Science_en_prim6_t1_Assmt.pdf",
+          "pdf": 20,
+          "printed": "20",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 27,
+          "printed": "27",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Nutrients absorbed from the small intestine are carried by the blood",
+      "convertedFrom": "p20 Weekly Group A Q1B, complete -> MCQ",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 4, circulation and excretion",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g6-ma45-03",
+      "type": "mcq",
+      "stem": "The heart works to ___ the blood around the body.",
+      "options": [
+        "pump",
+        "filter",
+        "digest"
+      ],
+      "answer": 0,
+      "reason": "The heart is a strong muscle that pumps the blood around the body. (binder page 27)",
+      "back": {
+        "part": "p1-heart",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 6)",
+          "file": "grade-6/science/sources/ministry/Science_en_prim6_t1_Assmt.pdf",
+          "pdf": 20,
+          "printed": "20",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 27,
+          "printed": "27",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "A strong muscle that pumps the blood around the body",
+      "convertedFrom": "p20 Weekly Group A Q1C, complete -> MCQ",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 4, circulation and excretion",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g6-ma45-04",
+      "type": "mcq",
+      "stem": "In the circulatory diagram, the red colour shows blood rich in ___ and nutrients.",
+      "options": [
+        "carbon dioxide",
+        "oxygen",
+        "urine"
+      ],
+      "answer": 1,
+      "reason": "The heart pumps blood rich in oxygen and nutrients to all parts of the body. (binder page 28)",
+      "back": {
+        "part": "p1-heart",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 6)",
+          "file": "grade-6/science/sources/ministry/Science_en_prim6_t1_Assmt.pdf",
+          "pdf": 18,
+          "printed": "18",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 28,
+          "printed": "28",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "The heart pumps blood that is rich in oxygen (oxygenated blood)",
+      "convertedFrom": "p18 Activity 1 Q1, complete -> MCQ",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 4, circulation and excretion",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g6-ma45-05",
+      "type": "mcq",
+      "stem": "In the circulatory diagram, the blue colour shows blood that carries ___.",
+      "options": [
+        "oxygen and nutrients",
+        "water and salts",
+        "carbon dioxide and wastes"
+      ],
+      "answer": 2,
+      "reason": "Blood collects carbon dioxide (deoxygenated blood) and wastes produced by the cells. (binder page 28)",
+      "back": {
+        "part": "p1-heart",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 6)",
+          "file": "grade-6/science/sources/ministry/Science_en_prim6_t1_Assmt.pdf",
+          "pdf": 18,
+          "printed": "18",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 28,
+          "printed": "28",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Carbon dioxide and wastes are carried in the blood.",
+      "convertedFrom": "p18 Activity 1 Q2, complete -> MCQ",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 4, circulation and excretion",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g6-ma45-06",
+      "type": "mcq",
+      "stem": "The heartbeat travels through the blood vessels and can be felt as a pulse when touching the ___.",
+      "options": [
+        "wrist",
+        "knee",
+        "ear"
+      ],
+      "answer": 0,
+      "reason": "When the heartbeat travels through the blood vessels, it can be felt at the wrist as a pulse. (binder page 30)",
+      "back": {
+        "part": "p1-heart",
+        "section": 3
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 6)",
+          "file": "grade-6/science/sources/ministry/Science_en_prim6_t1_Assmt.pdf",
+          "pdf": 27,
+          "printed": "27",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 30,
+          "printed": "30",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "it can be felt at the wrist as a pulse",
+      "convertedFrom": "p27 Weekly Group A Q1, complete -> MCQ",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 4, circulation and excretion",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g6-ma45-07",
+      "type": "mcq",
+      "stem": "Why does the returning blood flow from the lungs to the heart?",
+      "options": [
+        "It has collected urine and must reach the kidneys",
+        "It has taken in fresh oxygen and returns to be pumped on",
+        "It has to be digested before it goes on"
+      ],
+      "answer": 1,
+      "reason": "Oxygen-rich blood returns to the heart and the cycle continues. (binder page 28)",
+      "back": {
+        "part": "p1-heart",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 6)",
+          "file": "grade-6/science/sources/ministry/Science_en_prim6_t1_Assmt.pdf",
+          "pdf": 27,
+          "printed": "27",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 28,
+          "printed": "28",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 29,
+          "printed": "29",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Oxygen-rich blood returns to the heart and the cycle continues.",
+      "convertedFrom": "p27 Homework 2a, give reason -> MCQ",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 4, circulation and excretion",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g6-ma45-08",
+      "type": "mcq",
+      "stem": "The liquid that the kidneys make to get rid of wastes and extra water is ___.",
+      "options": [
+        "saliva",
+        "bile",
+        "urine"
+      ],
+      "answer": 2,
+      "reason": "Urine is a yellow liquid made of wastes and extra water. (binder page 32)",
+      "back": {
+        "part": "p2-excretion",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 6)",
+          "file": "grade-6/science/sources/ministry/Science_en_prim6_t1_Assmt.pdf",
+          "pdf": 28,
+          "printed": "28",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 32,
+          "printed": "32",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Urine is a yellow liquid made of wastes and extra water.",
+      "convertedFrom": "p28 Weekly Group B Q1, complete -> MCQ",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 4, circulation and excretion",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g6-ma45-09",
+      "type": "mcq",
+      "stem": "What is the first step in making urine and removing it from the body?",
+      "options": [
+        "The kidneys filter the blood to take out wastes",
+        "Urine is stored in the bladder",
+        "Urine leaves the body"
+      ],
+      "answer": 0,
+      "reason": "Blood with wastes enters the kidney and the kidney filters the blood. (binder page 32)",
+      "back": {
+        "part": "p2-excretion",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 6)",
+          "file": "grade-6/science/sources/ministry/Science_en_prim6_t1_Assmt.pdf",
+          "pdf": 28,
+          "printed": "28",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 32,
+          "printed": "32",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Kidney filters the blood.",
+      "convertedFrom": "p28 Weekly Group A Q3, arrange steps -> first step MCQ",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 4, circulation and excretion",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g6-ma45-10",
+      "type": "mcq",
+      "stem": "The kidneys filter the blood to remove ___.",
+      "options": [
+        "oxygen and nutrients",
+        "wastes and extra water",
+        "fresh air"
+      ],
+      "answer": 1,
+      "reason": "They clean the blood by removing harmful wastes and extra water. (binder page 32)",
+      "back": {
+        "part": "p2-excretion",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 6)",
+          "file": "grade-6/science/sources/ministry/Science_en_prim6_t1_Assmt.pdf",
+          "pdf": 26,
+          "printed": "26",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 32,
+          "printed": "32",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "removing harmful wastes and extra water",
+      "convertedFrom": "p26 Activity 2 Q2, complete -> MCQ",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 4, circulation and excretion",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g6-ma45-11",
+      "type": "mcq",
+      "stem": "The body gets rid of carbon dioxide through the lungs. Why?",
+      "options": [
+        "The kidneys change carbon dioxide into urine",
+        "The bladder stores carbon dioxide until it leaves",
+        "The blood is sent to the lungs, where carbon dioxide is released"
+      ],
+      "answer": 2,
+      "reason": "The deoxygenated blood is sent to the lungs to release carbon dioxide. (binder page 28)",
+      "back": {
+        "part": "p1-heart",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 6)",
+          "file": "grade-6/science/sources/ministry/Science_en_prim6_t1_Assmt.pdf",
+          "pdf": 25,
+          "printed": "25",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 28,
+          "printed": "28",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "sent to the lungs to release carbon dioxide and take in fresh oxygen",
+      "convertedFrom": "p25 Q4.2, give reason -> MCQ",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 4, circulation and excretion",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g6-ma45-12",
+      "type": "mcq",
+      "stem": "In the filter-paper activity, the filter paper does the same job as which organ?",
+      "options": [
+        "kidney",
+        "heart",
+        "bladder"
+      ],
+      "answer": 0,
+      "reason": "The kidneys act like filters. (binder page 32)",
+      "back": {
+        "part": "p2-excretion",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 6)",
+          "file": "grade-6/science/sources/ministry/Science_en_prim6_t1_Assmt.pdf",
+          "pdf": 25,
+          "printed": "25",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 32,
+          "printed": "32",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "The kidneys act like filters.",
+      "convertedFrom": "p25 Activity 1 Complete -> MCQ (p24 shows the setup)",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 4, circulation and excretion",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g6-ma45-13",
+      "type": "mcq",
+      "stem": "The lungs take in ___ from the air.",
+      "options": [
+        "nutrients",
+        "oxygen",
+        "urine"
+      ],
+      "answer": 1,
+      "reason": "Oxygen taken in by the lungs is carried by the blood to all body parts. (binder page 27)",
+      "back": {
+        "part": "p1-heart",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 6)",
+          "file": "grade-6/science/sources/ministry/Science_en_prim6_t1_Assmt.pdf",
+          "pdf": 26,
+          "printed": "26",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 27,
+          "printed": "27",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Oxygen taken in by the lungs is carried by the blood",
+      "convertedFrom": "p26 Activity Complete 1, complete -> MCQ",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 4, circulation and excretion",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g6-ma45-14",
+      "type": "mcq",
+      "stem": "The heart pumps ___ to all parts of the body.",
+      "options": [
+        "waste water",
+        "digested starch",
+        "oxygen-rich blood"
+      ],
+      "answer": 2,
+      "reason": "It pumps oxygen-rich blood to all parts of the body. (binder page 27)",
+      "back": {
+        "part": "p1-heart",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 6)",
+          "file": "grade-6/science/sources/ministry/Science_en_prim6_t1_Assmt.pdf",
+          "pdf": 26,
+          "printed": "26",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 27,
+          "printed": "27",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "It pumps oxygen-rich blood to all parts of the body.",
+      "convertedFrom": "p26 Activity Complete 2, complete -> MCQ",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 4, circulation and excretion",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g6-ma45-15",
+      "type": "tf",
+      "stem": "Blood vessels carry blood between the heart and different parts of the body.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "reason": "Blood vessels are tubes that carry blood to every part of the body. (binder page 27)",
+      "back": {
+        "part": "p1-heart",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 6)",
+          "file": "grade-6/science/sources/ministry/Science_en_prim6_t1_Assmt.pdf",
+          "pdf": 22,
+          "printed": "22",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 27,
+          "printed": "27",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Tubes that carry blood to every part of the body.",
+      "convertedFrom": "p22 Monthly exam 1 Q2 item 5, TF kept",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 4, circulation and excretion",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g6-ma45-16",
+      "type": "mcq",
+      "stem": "Blood carries oxygen to the body cells and carries ___ back toward the lungs.",
+      "options": [
+        "carbon dioxide",
+        "nutrients",
+        "sunlight"
+      ],
+      "answer": 0,
+      "reason": "Blood collects carbon dioxide and wastes produced by the cells. (binder page 28)",
+      "back": {
+        "part": "p1-heart",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 6)",
+          "file": "grade-6/science/sources/ministry/Science_en_prim6_t1_Assmt.pdf",
+          "pdf": 24,
+          "printed": "24",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 28,
+          "printed": "28",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Blood collects carbon dioxide (deoxygenated blood) and wastes",
+      "convertedFrom": "p24 Q6, complete -> MCQ (printed on p23-24)",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 4, circulation and excretion",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g6-ma45-17",
+      "type": "mcq",
+      "stem": "Which tubes carry urine from the kidneys to the bladder?",
+      "options": [
+        "urethra",
+        "ureters",
+        "blood vessels"
+      ],
+      "answer": 1,
+      "reason": "Ureters: carry urine from the kidneys to the bladder. (binder page 31)",
+      "back": {
+        "part": "p2-excretion",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 6)",
+          "file": "grade-6/science/sources/ministry/Science_en_prim6_t1_Assmt.pdf",
+          "pdf": 25,
+          "printed": "25",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 31,
+          "printed": "31",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Ureters: carry urine from the kidneys to the bladder.",
+      "convertedFrom": "p25 Activity 2 organ No. 2, complete -> MCQ",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 4, circulation and excretion",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g6-ma45-18",
+      "type": "mcq",
+      "stem": "Which part carries urine out of the body?",
+      "options": [
+        "ureters",
+        "kidneys",
+        "urethra"
+      ],
+      "answer": 2,
+      "reason": "Urethra: carries urine out of the body. (binder page 31)",
+      "back": {
+        "part": "p2-excretion",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 6)",
+          "file": "grade-6/science/sources/ministry/Science_en_prim6_t1_Assmt.pdf",
+          "pdf": 25,
+          "printed": "25",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 31,
+          "printed": "31",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Urethra: carries urine out of the body.",
+      "convertedFrom": "p25 Activity 2 diagram labels, MCQ",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 4, circulation and excretion",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g6-ma45-19",
+      "type": "mcq",
+      "stem": "Why is part of a leaf covered with aluminum foil before the starch experiment?",
+      "options": [
+        "So that no sunlight can reach it",
+        "So that the leaf turns blue-black",
+        "So that the green colour is removed"
+      ],
+      "answer": 0,
+      "reason": "Cover them the day before so no sunlight can reach them. (binder page 38)",
+      "back": {
+        "part": "p3-photosynthesis",
+        "section": 2
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 6)",
+          "file": "grade-6/science/sources/ministry/Science_en_prim6_t1_Assmt.pdf",
+          "pdf": 31,
+          "printed": "31",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 38,
+          "printed": "38",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 39,
+          "printed": "39",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "cover them the day before so no sunlight can reach them",
+      "convertedFrom": "p31 Homework 2a, give reason -> MCQ",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 5, photosynthesis",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g6-ma45-20",
+      "type": "mcq",
+      "stem": "What is the importance of sunlight to plants?",
+      "options": [
+        "Plants use it to take in soil",
+        "Plants use it to make their food",
+        "Plants use it to make urine"
+      ],
+      "answer": 1,
+      "reason": "Plants use sunlight, water, and carbon dioxide to make food for themselves. (binder page 37)",
+      "back": {
+        "part": "p3-photosynthesis",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 6)",
+          "file": "grade-6/science/sources/ministry/Science_en_prim6_t1_Assmt.pdf",
+          "pdf": 31,
+          "printed": "31",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 37,
+          "printed": "37",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "They use sunlight, water, and carbon dioxide to make food",
+      "convertedFrom": "p31 Homework 3a -> MCQ",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 5, photosynthesis",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g6-ma45-21",
+      "type": "mcq",
+      "stem": "What happens if a plant is deprived of sunlight for several days?",
+      "options": [
+        "It makes more food",
+        "It turns sunlight into water",
+        "It cannot make food"
+      ],
+      "answer": 2,
+      "reason": "Plants cannot make food without light. (binder page 40)",
+      "back": {
+        "part": "p3-photosynthesis",
+        "section": 3
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 6)",
+          "file": "grade-6/science/sources/ministry/Science_en_prim6_t1_Assmt.pdf",
+          "pdf": 31,
+          "printed": "31",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 40,
+          "printed": "40",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Plants cannot make food without light.",
+      "convertedFrom": "p31 Homework 3b -> MCQ",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 5, photosynthesis",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g6-ma45-22",
+      "type": "tf",
+      "stem": "Sunlight is necessary for starch formation in leaves.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "reason": "Sunlight is necessary for plants to make starch during photosynthesis. (binder page 39)",
+      "back": {
+        "part": "p3-photosynthesis",
+        "section": 2
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 6)",
+          "file": "grade-6/science/sources/ministry/Science_en_prim6_t1_Assmt.pdf",
+          "pdf": 32,
+          "printed": "32",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 39,
+          "printed": "39",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "sunlight is necessary for plants to make starch during photosynthesis",
+      "convertedFrom": "p32 Weekly Group A Q3b, TF kept",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 5, photosynthesis",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g6-ma45-23",
+      "type": "mcq",
+      "stem": "Releasing oxygen is a result of which process in plants?",
+      "options": [
+        "photosynthesis",
+        "excretion",
+        "digestion"
+      ],
+      "answer": 0,
+      "reason": "In photosynthesis, plants make food and store it as starch. They also release oxygen. (binder page 37)",
+      "back": {
+        "part": "p3-photosynthesis",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 6)",
+          "file": "grade-6/science/sources/ministry/Science_en_prim6_t1_Assmt.pdf",
+          "pdf": 32,
+          "printed": "32",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 37,
+          "printed": "37",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "They also release oxygen, which we need to breathe!",
+      "convertedFrom": "p32 Weekly Group A Q2a, classify -> MCQ",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 5, photosynthesis",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g6-ma45-24",
+      "type": "tf",
+      "stem": "Plants take in oxygen and release carbon dioxide during photosynthesis.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "reason": "In the daytime, plants take in carbon dioxide and release oxygen. (binder page 40)",
+      "back": {
+        "part": "p3-photosynthesis",
+        "section": 3
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 6)",
+          "file": "grade-6/science/sources/ministry/Science_en_prim6_t1_Assmt.pdf",
+          "pdf": 32,
+          "printed": "32",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 40,
+          "printed": "40",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "In the daytime, they take in carbon dioxide and release oxygen.",
+      "convertedFrom": "p32 Weekly Group B Q3a, TF kept; False",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 5, photosynthesis",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g6-ma45-25",
+      "type": "tf",
+      "stem": "Plants take in carbon dioxide and release oxygen in the presence of sunlight.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "reason": "When sunlight shines on the leaves, plants take in carbon dioxide and give out oxygen. (binder page 40)",
+      "back": {
+        "part": "p3-photosynthesis",
+        "section": 3
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 6)",
+          "file": "grade-6/science/sources/ministry/Science_en_prim6_t1_Assmt.pdf",
+          "pdf": 32,
+          "printed": "32",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 40,
+          "printed": "40",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "plants take in carbon dioxide from the air and give out oxygen",
+      "convertedFrom": "p32 Weekly Group B Q3b, TF kept",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 5, photosynthesis",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g6-ma45-26",
+      "type": "mcq",
+      "stem": "In the starch test, which step comes first?",
+      "options": [
+        "Adding iodine solution",
+        "Placing the leaf in hot water",
+        "Placing the leaf in warm ethanol"
+      ],
+      "answer": 1,
+      "reason": "Step 1: Soften the leaf. Put the leaf in hot water. (binder page 38)",
+      "back": {
+        "part": "p3-photosynthesis",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 6)",
+          "file": "grade-6/science/sources/ministry/Science_en_prim6_t1_Assmt.pdf",
+          "pdf": 33,
+          "printed": "33",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 38,
+          "printed": "38",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Soften the leaf. Put the leaf in hot water",
+      "convertedFrom": "p33 Group C Q1, arrange steps -> first step MCQ",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 5, photosynthesis",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g6-ma45-27",
+      "type": "tf",
+      "stem": "A leaf kept in the dark forms starch normally.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "reason": "Sunlight is necessary for plants to make starch during photosynthesis. (binder page 39)",
+      "back": {
+        "part": "p3-photosynthesis",
+        "section": 2
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 6)",
+          "file": "grade-6/science/sources/ministry/Science_en_prim6_t1_Assmt.pdf",
+          "pdf": 33,
+          "printed": "33",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 39,
+          "printed": "39",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "not in the part that stayed covered (A)",
+      "convertedFrom": "p33 Group C Q3a, TF reworded (no 'not'); False",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 5, photosynthesis",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g6-ma45-28",
+      "type": "tf",
+      "stem": "A plant leaf containing starch stays brown after adding iodine solution.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "reason": "If starch is in the leaf, it will turn blue-black. (binder page 38)",
+      "back": {
+        "part": "p3-photosynthesis",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 6)",
+          "file": "grade-6/science/sources/ministry/Science_en_prim6_t1_Assmt.pdf",
+          "pdf": 33,
+          "printed": "33",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 38,
+          "printed": "38",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "If starch is in the leaf, it will turn blue-black.",
+      "convertedFrom": "p33 Group C Q3c, TF kept; False",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 5, photosynthesis",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g6-ma45-29",
+      "type": "mcq",
+      "stem": "Photosynthesis in plants takes place when there is ___.",
+      "options": [
+        "darkness",
+        "no air",
+        "light"
+      ],
+      "answer": 2,
+      "reason": "Plants make food using sunlight in the daytime. (binder page 40)",
+      "back": {
+        "part": "p3-photosynthesis",
+        "section": 3
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 6)",
+          "file": "grade-6/science/sources/ministry/Science_en_prim6_t1_Assmt.pdf",
+          "pdf": 33,
+          "printed": "33",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 40,
+          "printed": "40",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Plants make food using sunlight.",
+      "convertedFrom": "p33 Group C Q2 compare -> MCQ",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 5, photosynthesis",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g6-ma45-30",
+      "type": "tf",
+      "stem": "Plants need sunlight to make their food.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "reason": "Photosynthesis is how plants make their own food using sunlight. (binder page 37)",
+      "back": {
+        "part": "p3-photosynthesis",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 6)",
+          "file": "grade-6/science/sources/ministry/Science_en_prim6_t1_Assmt.pdf",
+          "pdf": 44,
+          "printed": "44",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 37,
+          "printed": "37",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Plants use sunlight, water, and carbon dioxide to make food",
+      "convertedFrom": "p44 Monthly Practice Test 2 Q2 item 4, TF kept",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 5, photosynthesis",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "Plants get rid of extra water through small pores on the leaves called ___ in a process called ___. Which pair fits?",
+      "options": [
+        "stomata, transpiration",
+        "xylem, photosynthesis",
+        "root hairs, respiration"
+      ],
+      "answer": 0,
+      "reason": "Water changes into water vapor and leaves through tiny pores called stomata (transpiration). (binder page 43)",
+      "back": {
+        "part": "p4-transpiration",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 6)",
+          "file": "grade-6/science/sources/ministry/Science_en_prim6_t1_Assmt.pdf",
+          "pdf": 34,
+          "printed": "34",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 43,
+          "printed": "43",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "goes out into the air through tiny pores in the leaves called stomata",
+      "convertedFrom": "Assessment p34 class performance Activity 1 q2, fill-in turned into pair MCQ",
+      "id": "g6-ma67-01",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 6, water in plants",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "Water travels from the soil to the ___, then to the ___, and finally to the ___ through the xylem.",
+      "options": [
+        "stem, roots, leaves",
+        "roots, stem, leaves",
+        "leaves, stem, roots"
+      ],
+      "answer": 1,
+      "reason": "It starts from the roots, travels up through the stem in the xylem, and reaches the leaves. (binder page 45)",
+      "back": {
+        "part": "p5-water-path",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 6)",
+          "file": "grade-6/science/sources/ministry/Science_en_prim6_t1_Assmt.pdf",
+          "pdf": 34,
+          "printed": "34",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 45,
+          "printed": "45",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "starts from the roots, travels up through the stem in the xylem, reaches the leaves",
+      "convertedFrom": "Assessment p34 Activity 2 q1-2, fill-in as MCQ",
+      "id": "g6-ma67-02",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 6, water in plants",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "Transpiration mainly happens through the stomata. Where are the stomata mostly found on a leaf?",
+      "options": [
+        "On the top of the leaf",
+        "On the roots of the plant",
+        "On the underside of the leaf"
+      ],
+      "answer": 2,
+      "reason": "Stomata are tiny pores mostly found on the underside of leaves. (binder page 43)",
+      "back": {
+        "part": "p4-transpiration",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 6)",
+          "file": "grade-6/science/sources/ministry/Science_en_prim6_t1_Assmt.pdf",
+          "pdf": 35,
+          "printed": "35",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 43,
+          "printed": "43",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Stomata are tiny pores mostly found on the underside of leaves",
+      "convertedFrom": "Assessment p35 homework 1b fill-in as MCQ",
+      "id": "g6-ma67-03",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 6, water in plants",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "Water and minerals are carried inside the stem in which direction?",
+      "options": [
+        "From the leaves down to the roots",
+        "From the flowers down to the roots",
+        "From the roots up to the leaves"
+      ],
+      "answer": 2,
+      "reason": "Xylem vessels carry water and minerals from the roots to all parts of the plant. (binder page 45)",
+      "back": {
+        "part": "p5-water-path",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 6)",
+          "file": "grade-6/science/sources/ministry/Science_en_prim6_t1_Assmt.pdf",
+          "pdf": 37,
+          "printed": "37",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 45,
+          "printed": "45",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "They carry water and minerals from the roots to all parts of the plant",
+      "convertedFrom": "Assessment p37 weekly Group C q1 choose, option set rebuilt",
+      "id": "g6-ma67-04",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 6, water in plants",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "A wilted plant looks fresh and upright after watering. Why?",
+      "options": [
+        "Its leaves make new roots",
+        "Water fills its cells and makes them firm",
+        "The stomata close completely"
+      ],
+      "answer": 1,
+      "reason": "Water fills the cells and makes them firm again. (binder page 45)",
+      "back": {
+        "part": "p5-water-path",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 6)",
+          "file": "grade-6/science/sources/ministry/Science_en_prim6_t1_Assmt.pdf",
+          "pdf": 35,
+          "printed": "35",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 45,
+          "printed": "45",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Water fills the cells, makes them firm again",
+      "convertedFrom": "Assessment p35 homework 2a give reason, as MCQ",
+      "id": "g6-ma67-05",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 6, water in plants",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "Which event is part of transpiration?",
+      "options": [
+        "The roots take in water from the soil",
+        "Water vapor leaves the plant through the leaves",
+        "The leaves make starch from sunlight"
+      ],
+      "answer": 1,
+      "reason": "Transpiration is the process by which water in plants changes into water vapor and is released into the air. (binder page 43)",
+      "back": {
+        "part": "p4-transpiration",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 6)",
+          "file": "grade-6/science/sources/ministry/Science_en_prim6_t1_Assmt.pdf",
+          "pdf": 36,
+          "printed": "36",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 43,
+          "printed": "43",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "changes into water vapor and is released into the air",
+      "convertedFrom": "Assessment p36 weekly Group A q4 identify statements, reduced to one MCQ",
+      "id": "g6-ma67-08",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 6, water in plants",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "A stem and leaves turn red after the plant is placed in red water. What does this show?",
+      "options": [
+        "Water only stays in the roots",
+        "The leaves make the red color",
+        "Water moves up through the stem to the leaves"
+      ],
+      "answer": 2,
+      "reason": "The water absorbed by the roots travels through tiny tubes called xylem vessels up the stem to the leaves. (binder page 46)",
+      "back": {
+        "part": "p5-water-path",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 6)",
+          "file": "grade-6/science/sources/ministry/Science_en_prim6_t1_Assmt.pdf",
+          "pdf": 36,
+          "printed": "36",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 46,
+          "printed": "46",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "carry water and minerals up through the stem to the leaves",
+      "convertedFrom": "Assessment p36 weekly Group B q2, open question as MCQ",
+      "id": "g6-ma67-09",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 6, water in plants",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "An herbivore (herbivorous animal) is an animal that ___.",
+      "options": [
+        "eats other animals",
+        "makes its own food",
+        "eats plants"
+      ],
+      "answer": 2,
+      "reason": "Herbivores are animals that eat plants. (binder page 51)",
+      "back": {
+        "part": "p6-food-chain",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 6)",
+          "file": "grade-6/science/sources/ministry/Science_en_prim6_t1_Assmt.pdf",
+          "pdf": 38,
+          "printed": "38",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 51,
+          "printed": "51",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Herbivores are animals that eat plants.",
+      "convertedFrom": "Assessment p38 class performance Activity 1 q2, fill-in as MCQ",
+      "id": "g6-ma67-10",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 7, food chains",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "A carnivore (carnivorous animal) is an animal that ___.",
+      "options": [
+        "eats plants",
+        "makes its own food",
+        "eats other animals"
+      ],
+      "answer": 2,
+      "reason": "Carnivores eat other animals. (binder page 51)",
+      "back": {
+        "part": "p6-food-chain",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 6)",
+          "file": "grade-6/science/sources/ministry/Science_en_prim6_t1_Assmt.pdf",
+          "pdf": 38,
+          "printed": "38",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 51,
+          "printed": "51",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Carnivores eat other animals.",
+      "convertedFrom": "Assessment p38 Activity 1 q3, fill-in as MCQ",
+      "id": "g6-ma67-11",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 7, food chains",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "Rabbits are herbivores in the food chain. Why?",
+      "options": [
+        "They eat other animals",
+        "They eat plants and get energy from them",
+        "They make their own food"
+      ],
+      "answer": 1,
+      "reason": "Herbivores are animals that eat plants. They get energy from plants. (binder page 51)",
+      "back": {
+        "part": "p6-food-chain",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 6)",
+          "file": "grade-6/science/sources/ministry/Science_en_prim6_t1_Assmt.pdf",
+          "pdf": 40,
+          "printed": "40",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 51,
+          "printed": "51",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Herbivores are animals that eat plants. They get energy from plants.",
+      "convertedFrom": "Assessment p40 homework 2b give reason, as MCQ",
+      "id": "g6-ma67-12",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 7, food chains",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "Plants are essential in food chains. Why?",
+      "options": [
+        "They eat small animals",
+        "They are the last part of the chain",
+        "They make food and start the chain"
+      ],
+      "answer": 2,
+      "reason": "Plants use sunlight, water and air to make their own food. They are the first part of the food chain. (binder page 51)",
+      "back": {
+        "part": "p6-food-chain",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 6)",
+          "file": "grade-6/science/sources/ministry/Science_en_prim6_t1_Assmt.pdf",
+          "pdf": 40,
+          "printed": "40",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 51,
+          "printed": "51",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "They are the first part of the food chain.",
+      "convertedFrom": "Assessment p40 homework 2a give reason, as MCQ",
+      "id": "g6-ma67-13",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 7, food chains",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "Which animals are called primary consumers?",
+      "options": [
+        "Carnivores",
+        "Herbivores",
+        "Apex predators"
+      ],
+      "answer": 1,
+      "reason": "Herbivores (Primary Consumers) are animals that eat plants. (binder page 51)",
+      "back": {
+        "part": "p6-food-chain",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 6)",
+          "file": "grade-6/science/sources/ministry/Science_en_prim6_t1_Assmt.pdf",
+          "pdf": 41,
+          "printed": "41",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 51,
+          "printed": "51",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Herbivores (Primary Consumers):",
+      "convertedFrom": "Assessment p41 weekly Group A q2A compare plants and herbivores, as MCQ",
+      "id": "g6-ma67-15",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 7, food chains",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "Which of these animals is a carnivore?",
+      "options": [
+        "Grasshopper",
+        "Lion",
+        "Rabbit"
+      ],
+      "answer": 1,
+      "reason": "Carnivores eat other animals; the lion is shown as a carnivore. (binder page 51)",
+      "back": {
+        "part": "p6-food-chain",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 6)",
+          "file": "grade-6/science/sources/ministry/Science_en_prim6_t1_Assmt.pdf",
+          "pdf": 41,
+          "printed": "41",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 51,
+          "printed": "51",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Carnivores eat other animals (the lion is pictured under Carnivores).",
+      "convertedFrom": "Assessment p41 weekly Group A q2B example of carnivore, as MCQ",
+      "id": "g6-ma67-16",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 7, food chains",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "Which food chain shows the correct direction of energy flow?",
+      "options": [
+        "Snake, frog, grasshopper, grass",
+        "Grasshopper, grass, frog, snake",
+        "Grass, grasshopper, frog, snake"
+      ],
+      "answer": 2,
+      "reason": "The chain is grass, grasshopper, frog, snake, eagle, with arrows showing energy passing to the next. (binder page 51)",
+      "back": {
+        "part": "p6-food-chain",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 6)",
+          "file": "grade-6/science/sources/ministry/Science_en_prim6_t1_Assmt.pdf",
+          "pdf": 41,
+          "printed": "41",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 51,
+          "printed": "51",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "The arrows show the direction in which energy is passed",
+      "convertedFrom": "Assessment p41 weekly Group A q3 arrange, as MCQ (owl dropped, not in the binder chain)",
+      "id": "g6-ma67-17",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 7, food chains",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "In the chain grass, grasshopper, frog, snake, eagle, the snake is a ___ consumer.",
+      "options": [
+        "secondary",
+        "tertiary",
+        "primary"
+      ],
+      "answer": 1,
+      "reason": "Snake is the tertiary consumer (carnivore) in the chain. (binder page 51)",
+      "back": {
+        "part": "p6-food-chain",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 6)",
+          "file": "grade-6/science/sources/ministry/Science_en_prim6_t1_Assmt.pdf",
+          "pdf": 42,
+          "printed": "42",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 51,
+          "printed": "51",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Snake (Tertiary Consumer)",
+      "convertedFrom": "Assessment p42 weekly Group B q2A classification, as MCQ about the snake",
+      "id": "g6-ma67-18",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 7, food chains",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "In a food chain, energy is passed from ___.",
+      "options": [
+        "a plant to an herbivore",
+        "an herbivore to a plant",
+        "a carnivore to a plant"
+      ],
+      "answer": 0,
+      "reason": "When one organism eats another, energy is passed from one to the next. (binder page 50)",
+      "back": {
+        "part": "p6-food-chain",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 6)",
+          "file": "grade-6/science/sources/ministry/Science_en_prim6_t1_Assmt.pdf",
+          "pdf": 43,
+          "printed": "43",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 50,
+          "printed": "50",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "energy is passed from one to the next",
+      "convertedFrom": "Assessment p43 monthly test Q1 item 2 choose, options rebuilt",
+      "id": "g6-ma67-19",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 7, food chains",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "tf",
+      "stem": "Green plants are the first part of a food chain.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "reason": "Plants use sunlight, water and air to make food and are the first part of the food chain. (binder page 51)",
+      "back": {
+        "part": "p6-food-chain",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 6)",
+          "file": "grade-6/science/sources/ministry/Science_en_prim6_t1_Assmt.pdf",
+          "pdf": 44,
+          "printed": "44",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 51,
+          "printed": "51",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "They are the first part of the food chain.",
+      "convertedFrom": "Assessment p44 monthly test Q2 item 1, reworded (Most chains start with green plants)",
+      "id": "g6-ma67-20",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 7, food chains",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "tf",
+      "stem": "Plants use sunlight to make their own food.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "reason": "Plants use sunlight, water and air to make their own food. (binder page 51)",
+      "back": {
+        "part": "p6-food-chain",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 6)",
+          "file": "grade-6/science/sources/ministry/Science_en_prim6_t1_Assmt.pdf",
+          "pdf": 44,
+          "printed": "44",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 51,
+          "printed": "51",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Plants use sunlight, water, and air to make their own food.",
+      "convertedFrom": "Assessment p44 monthly test Q2 item 4, kept as TF",
+      "id": "g6-ma67-21",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 7, food chains",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "tf",
+      "stem": "When one organism is eaten by another, energy moves to the next living thing.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "reason": "The energy moves to the next living thing. (binder page 51)",
+      "back": {
+        "part": "p6-food-chain",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 6)",
+          "file": "grade-6/science/sources/ministry/Science_en_prim6_t1_Assmt.pdf",
+          "pdf": 44,
+          "printed": "44",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 51,
+          "printed": "51",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "the energy moves to the next living thing.",
+      "convertedFrom": "Assessment p44 monthly test Q2 item 2, reworded",
+      "id": "g6-ma67-22",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 7, food chains",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "Why is increasing the planting of trees in streets useful?",
+      "options": [
+        "Plants take in oxygen and release carbon dioxide",
+        "Plants take in carbon dioxide and release oxygen",
+        "Plants stop water vapor from rising"
+      ],
+      "answer": 1,
+      "reason": "Green plants act as a natural air purifier that keeps the air clean. (binder page 47)",
+      "back": {
+        "part": "p5-water-path",
+        "section": 2
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 6)",
+          "file": "grade-6/science/sources/ministry/Science_en_prim6_t1_Assmt.pdf",
+          "pdf": 45,
+          "printed": "45",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 47,
+          "printed": "47",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "they take in the carbon dioxide that humans breathe out and release oxygen",
+      "convertedFrom": "Assessment p45 monthly test Q5 second item 3, give reason as MCQ",
+      "id": "g6-ma67-23",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 6, water in plants",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "Plants make their own food and depend on ___, which animals release when they breathe out.",
+      "options": [
+        "carbon dioxide",
+        "oxygen",
+        "nitrogen"
+      ],
+      "answer": 0,
+      "reason": "Plants take in carbon dioxide released by animals for photosynthesis. (binder page 52)",
+      "back": {
+        "part": "p6-food-chain",
+        "section": 2
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 6)",
+          "file": "grade-6/science/sources/ministry/Science_en_prim6_t1_Assmt.pdf",
+          "pdf": 45,
+          "printed": "45",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 52,
+          "printed": "52",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "plants take in carbon dioxide released by animals for photosynthesis",
+      "convertedFrom": "Assessment p45 lesson 7-2 first q2, fill-in as MCQ",
+      "id": "g6-ma67-24",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 7, food chains",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "Water vapor rises into the atmosphere, forms ___, and then falls as rain.",
+      "options": [
+        "rocks",
+        "soil",
+        "clouds"
+      ],
+      "answer": 2,
+      "reason": "Water rises into the atmosphere, forms clouds, and falls as rain. (binder page 52)",
+      "back": {
+        "part": "p6-food-chain",
+        "section": 2
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 6)",
+          "file": "grade-6/science/sources/ministry/Science_en_prim6_t1_Assmt.pdf",
+          "pdf": 45,
+          "printed": "45",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 6)",
+          "file": "grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf",
+          "pdf": 52,
+          "printed": "52",
+          "offset": 0,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "rises into the atmosphere, forms clouds, and falls as rain",
+      "convertedFrom": "Assessment p45 lesson 7-2 first q3, fill-in as MCQ",
+      "id": "g6-ma67-25",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 7, food chains",
+      "keyStatus": "stated on lesson page"
+    }
+  ]
+}

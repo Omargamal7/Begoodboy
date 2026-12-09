@@ -1,0 +1,363 @@
+{
+  "grade": "grade-5",
+  "subject": "computer",
+  "assessment": "2026-12-06",
+  "slug": "monthly-review",
+  "title": "ICT November revision (Primary 5)",
+  "lang": "en",
+  "scope": "ICT exam, regular class session on Sunday 6 December 2026 (postponed). Exam topics from the school notice: Theme 1 Lessons 5 and 6, Theme 2 Lessons 1, 2, 3 and 4. Every question below comes from the school's revision sheet \"revision november prim 5\". The sheet has no printed page numbers, so \"printed\" repeats the sheet's page order. Sheet Q2 item 9 is left out because its marked answer has no symbol on the sheet.",
+  "source": "grade-5/computer/sources/toddle/revision november prim 5_911228.pdf",
+  "warmup": [],
+  "cards": [
+    {
+      "prompt": "Worked example: To create a simple formula within Excel program, you must start by typing the ____ sign in the cell. (a. &  b. @  c. $  d. =)",
+      "answer": "d. = — a formula in Excel starts with the = sign.",
+      "pdf": 2,
+      "printed": 2,
+      "verifiedBy": "image"
+    },
+    {
+      "prompt": "Together: True or false? Multi-factor authentication is providing one way to identify you.",
+      "answer": "False. The sheet marks this statement ✗.",
+      "pdf": 2,
+      "printed": 2,
+      "verifiedBy": "image"
+    },
+    {
+      "prompt": "Your turn: All URLs are made up of how many main parts? What is the second part?",
+      "answer": "Three main parts. The second part is the resource name.",
+      "pdf": 3,
+      "printed": 3,
+      "verifiedBy": "image"
+    }
+  ],
+  "items": [
+    {
+      "type": "tf",
+      "prompt": "Scanner is used to scan pictures into the computer.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "pdf": 1,
+      "printed": 1,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "prompt": "To organize your different files you have to use folders.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "pdf": 1,
+      "printed": 1,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "prompt": "Flash memory is considered a way to store information.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "pdf": 1,
+      "printed": 1,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "prompt": "Using folders help you to organize your information.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "pdf": 1,
+      "printed": 1,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "prompt": "Hackers use your personal information such as your name, address, and date of birth to break into your computer system.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "pdf": 1,
+      "printed": 1,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "prompt": "It is preferable to subscribe to websites that ask you for a lot of personal information.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "pdf": 1,
+      "printed": 1,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "prompt": "Limit the personal information you share online.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "pdf": 1,
+      "printed": 1,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "prompt": "A hacker can use an adult's bank account number to steal their money.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "pdf": 1,
+      "printed": 1,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "prompt": "Use weak passwords to keep your personal identification information safe.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "pdf": 1,
+      "printed": 1,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "prompt": "You can use a flash memory to back up and save your files.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "pdf": 1,
+      "printed": 1,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "prompt": "An external hard drive is one of the Accessories devices used to store files securely.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "pdf": 1,
+      "printed": 1,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "prompt": "You must back up important files to prevent the possibility of losing them on your device.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "pdf": 2,
+      "printed": 2,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "prompt": "Phishing is one of the ways hackers get your password.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "pdf": 2,
+      "printed": 2,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "prompt": "Multi-factor authentication is providing one way to identify you.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "pdf": 2,
+      "printed": 2,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Sharing information over the intranet is considered ____.",
+      "options": [
+        "less secure",
+        "more secure",
+        "less reliable",
+        "less accurate"
+      ],
+      "answer": 0,
+      "pdf": 2,
+      "printed": 2,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "____ helps to perform mathematical operations.",
+      "options": [
+        "Paint program",
+        "Excel program",
+        "Virus program",
+        "Operating system program"
+      ],
+      "answer": 1,
+      "pdf": 2,
+      "printed": 2,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "To create a simple formula within Excel program, you must start by typing the ____ sign in the cell.",
+      "options": [
+        "&",
+        "@",
+        "$",
+        "="
+      ],
+      "answer": 3,
+      "pdf": 2,
+      "printed": 2,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "The ____ is used to enter pictures and files on the device.",
+      "options": [
+        "keyboard",
+        "printer",
+        "scanner"
+      ],
+      "answer": 2,
+      "pdf": 2,
+      "printed": 2,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Select ____ from the shortcut menu to create a new folder.",
+      "options": [
+        "Paste",
+        "New",
+        "Copy"
+      ],
+      "answer": 1,
+      "pdf": 3,
+      "printed": 3,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "To change the title of a folder, choose ____ command.",
+      "options": [
+        "Rename",
+        "New",
+        "Save"
+      ],
+      "answer": 0,
+      "pdf": 3,
+      "printed": 3,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "To open a folder, select ____.",
+      "options": [
+        "Open",
+        "Delete",
+        "New"
+      ],
+      "answer": 0,
+      "pdf": 3,
+      "printed": 3,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "____ program is used to prepare graphs.",
+      "options": [
+        "Excel",
+        "Word Processor",
+        "Zoom"
+      ],
+      "answer": 0,
+      "pdf": 3,
+      "printed": 3,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Using a data-storage device that you attach to your computer is called ____.",
+      "options": [
+        "hybrid backup",
+        "copying files",
+        "storing data"
+      ],
+      "answer": 0,
+      "pdf": 3,
+      "printed": 3,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "URL stands for ____.",
+      "options": [
+        "Uniform Reliable Locator",
+        "Uniform Resource Locator",
+        "United Resource Locator"
+      ],
+      "answer": 1,
+      "pdf": 3,
+      "printed": 3,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "All URLs are made up of ____ main parts.",
+      "options": [
+        "three",
+        "two",
+        "four"
+      ],
+      "answer": 0,
+      "pdf": 3,
+      "printed": 3,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "The second part of the URL is the ____.",
+      "options": [
+        "protocol",
+        "resource name",
+        "file path"
+      ],
+      "answer": 1,
+      "pdf": 3,
+      "printed": 3,
+      "verifiedBy": "image"
+    }
+  ]
+}

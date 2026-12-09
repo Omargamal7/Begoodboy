@@ -1,0 +1,606 @@
+{
+  "asOf": "2026-12-09",
+  "weekStart": "2026-12-06",
+  "grades": {
+    "grade-5": {
+      "lastFeedChange": "2026-12-09T11:14:29Z",
+      "staleWarning": false,
+      "newestNote": {
+        "title": "English Re-Exam Reminder (A Level and O Level)",
+        "date": "2026-12-07T12:40:49.253Z",
+        "dateSource": "publishedAt",
+        "subject": "english",
+        "fullText": "Dear Parents of Primary 4, 5, and 6 Students, Students who were absent for the November O Level and A Level tests will sit for their make-up tests tomorrow, Tuesday, December 8, 2026. Best regards, ELA Department",
+        "docTextPath": "grade-5/updates.json",
+        "docTextLine": 10
+      },
+      "selectionRule": "Newest subject-specific dated academic announcement, otherwise newest observed course batch. Tied course items are listed together. Literal newest feed announcement is in newestDatedAnnouncement.",
+      "newestDatedAnnouncement": {
+        "title": "English Re-Exam Reminder (A Level and O Level)",
+        "date": "2026-12-07T12:40:49.253Z",
+        "dateSource": "publishedAt",
+        "subject": "english",
+        "fullText": "Dear Parents of Primary 4, 5, and 6 Students, Students who were absent for the November O Level and A Level tests will sit for their make-up tests tomorrow, Tuesday, December 8, 2026. Best regards, ELA Department",
+        "docTextPath": "grade-5/updates.json",
+        "docTextLine": 10
+      },
+      "newestDatedAcademicAnnouncement": {
+        "title": "English Re-Exam Reminder (A Level and O Level)",
+        "date": "2026-12-07T12:40:49.253Z",
+        "dateSource": "publishedAt",
+        "subject": "english",
+        "fullText": "Dear Parents of Primary 4, 5, and 6 Students, Students who were absent for the November O Level and A Level tests will sit for their make-up tests tomorrow, Tuesday, December 8, 2026. Best regards, ELA Department",
+        "docTextPath": "grade-5/updates.json",
+        "docTextLine": 10
+      },
+      "pendingAssessmentNotices": [
+        {
+          "noticeRef": "grade-5/updates.json",
+          "noticeId": "456691842864418875",
+          "title": "English Re-Exam Reminder (A Level and O Level)",
+          "scopeSummary": "Dear Parents of Primary 4, 5, and 6 Students, Students who were absent for the November O Level and A Level tests will sit for their make-up tests tomorrow, Tuesday, December 8, 2026. Best regards, ELA Department",
+          "needsVerification": true
+        },
+        {
+          "noticeRef": "grade-5/updates.json",
+          "noticeId": "454815248738726387",
+          "title": "A Level and O Level Make-Up Tests – Tuesday, December 8",
+          "scopeSummary": "Dear Parents of Primary 4, 5, and 6 Students, Kindly note that the make-up tests for students who were absent during the A Level and O Level tests will take place on Tuesday, December 8 . Please ensure that your child attends the make-up test on the scheduled date. Thank you for your cooperation and understanding.",
+          "needsVerification": true
+        },
+        {
+          "noticeRef": "grade-5/updates.json",
+          "noticeId": "454212543666234921",
+          "title": "Units 4 and 5 Model Answers",
+          "scopeSummary": "Dear Parents, Kindly find attached the model answers of Units 4 and 5 of the Assessment book. The units were answered with the teachers in class. If you need to double check any answers, kindly refer to the attached copy.",
+          "needsVerification": true
+        }
+      ],
+      "skippedLargeAttachments": [
+        {
+          "source": "course-plan",
+          "course": "prim5 A English OL",
+          "title": "Gr. 5 O Level Book Term 1",
+          "date": "2026-11-23T19:10:17.000Z",
+          "needsManualSourceUpload": true,
+          "manualSourceUploadReason": "Exceeds 15 MB auto-archive limit (skipped_large)"
+        }
+      ],
+      "datingLimitation": "Legacy course items lack publication times. Digest order does not establish publication order.",
+      "upcomingAssessments": [
+        {
+          "date": "2026-12-06",
+          "subject": "computer",
+          "scheduleRef": "grade-5/updates.json",
+          "noticeRef": "grade-5/updates.json",
+          "noticeLineRange": [
+            36,
+            37
+          ],
+          "noticeTextRef": "docs/text/grade-5/schedules/toddle/Items to be revised for November 2026 Primary 5_789578.pdf.md",
+          "noticeRowLabels": [
+            "ICT"
+          ],
+          "scopeSummary": "Please be informed that the ICT November exam will take place next week during regular class sessions. 📚 Exam topics: Theme 1: Lessons 5 and 6 Theme 2: Lessons 1, 2, 3, and 4 📖 Revision materials: Revision resources have been uploaded. Please ensure you review them thoroughly ahead of your session.",
+          "needsVerification": true,
+          "noticeId": "452276493322584155",
+          "dateNoticeId": "452675862865677040",
+          "scheduleNoticeId": "452326758201459527",
+          "endDate": "2026-12-10",
+          "assessmentId": "2026-12-06-computer",
+          "relatedPageCount": 13,
+          "relatedPages": "See docs/indexes/catalog.json",
+          "sourceCatalog": "docs/indexes/sources.json",
+          "existingAssessmentPages": [
+            "grade-5/computer/assessments/2026-12-06-monthly-review.html"
+          ],
+          "missingDeliverables": [
+            "Partial coverage exists (grade-5/computer/assessments/2026-12-06-monthly-review.html); complete scope revision still missing after original notice verification"
+          ],
+          "recommendedRecipe": "docs/authoring/pipeline.md",
+          "recommendedInitCmd": "node tools/build/study-pack.mjs --init grade-5 computer 2026-12-06 monthly-review",
+          "recommendedBuilderCmd": "node tools/build/study-pack.mjs tools/source/revision/grade-5-computer-2026-12-06-monthly-review.json",
+          "recommendedCheckCmd": "node tools/check/pack.mjs grade-5/computer/assessments/2026-12-06-monthly-review.html",
+          "recommendedTemplate": "scope-revision"
+        }
+      ],
+      "newestObservedCourseNotes": [
+        {
+          "title": "التقييم التاسع",
+          "subject": "Prim5 A Social Studies",
+          "date": "2026-12-06T16:15:00.000Z",
+          "dateSource": "first observed in Git",
+          "docTextPath": "grade-5/updates.json",
+          "docTextLine": 2377,
+          "needsManualSourceUpload": false,
+          "needsVerification": true,
+          "hasExtraction": false
+        },
+        {
+          "title": "اختبار شهر نوفمبر",
+          "subject": "Prim5 A Social Studies",
+          "date": "2026-12-06T16:15:00.000Z",
+          "dateSource": "first observed in Git",
+          "docTextPath": "grade-5/updates.json",
+          "docTextLine": 2384,
+          "needsManualSourceUpload": false,
+          "needsVerification": true,
+          "hasExtraction": false
+        }
+      ],
+      "recentCourseNotes": [
+        {
+          "title": "التقييم التاسع",
+          "course": "Prim5 A Social Studies",
+          "date": "2026-12-06T16:15:00.000Z",
+          "docTextPath": "grade-5/updates.json",
+          "docTextLine": 2377,
+          "hasExtraction": false,
+          "needsManualSourceUpload": false,
+          "needsVerification": true
+        },
+        {
+          "title": "اختبار شهر نوفمبر",
+          "course": "Prim5 A Social Studies",
+          "date": "2026-12-06T16:15:00.000Z",
+          "docTextPath": "grade-5/updates.json",
+          "docTextLine": 2384,
+          "hasExtraction": false,
+          "needsManualSourceUpload": false,
+          "needsVerification": true
+        },
+        {
+          "title": "Gr. 5 Weekly Outline Term 1 Week 11",
+          "course": "Prim5 A English AL",
+          "date": "2026-12-04T01:43:58.000Z",
+          "sourcePath": "grade-5/english/sources/toddle/week-11/Gr. 5 Weekly Outline Term 1 Week 11_081486.pdf",
+          "docTextPath": "docs/text/grade-5/english/toddle/week-11/Gr. 5 Weekly Outline Term 1 Week 11_081486.pdf.md",
+          "docTextLine": 1,
+          "hasExtraction": true,
+          "needsManualSourceUpload": false,
+          "needsVerification": false
+        },
+        {
+          "title": "ما تم تدريسه من 29/11 إلي 3/12 المفعول لأجله كيف يصبح العالم أجمل؟",
+          "course": "prim5 A Arabic",
+          "date": "2026-12-04T01:43:58.000Z",
+          "docTextPath": "grade-5/updates.json",
+          "docTextLine": 860,
+          "hasExtraction": false,
+          "needsManualSourceUpload": false,
+          "needsVerification": true
+        },
+        {
+          "title": "Primary 5 November",
+          "course": "prim5 A German",
+          "date": "2026-12-03T08:27:58.000Z",
+          "sourcePath": "grade-5/german/sources/toddle/revision-2026-11/Primary 5 November_517579.pdf",
+          "docTextPath": "docs/text/grade-5/german/toddle/revision-2026-11/Primary 5 November_517579.pdf.md",
+          "docTextLine": 1,
+          "hasExtraction": true,
+          "needsManualSourceUpload": false,
+          "needsVerification": false
+        },
+        {
+          "title": "Primary 5 November - Model answer",
+          "course": "prim5 A German",
+          "date": "2026-12-03T08:27:58.000Z",
+          "sourcePath": "grade-5/german/sources/toddle/revision-2026-11/Primary 5 November - Model answer_951352.pdf",
+          "docTextPath": "docs/text/grade-5/german/toddle/revision-2026-11/Primary 5 November - Model answer_951352.pdf.md",
+          "docTextLine": 1,
+          "hasExtraction": true,
+          "needsManualSourceUpload": false,
+          "needsVerification": false
+        },
+        {
+          "title": "اجابات مرادجعة شهر نوفمبر من كتاب التقييمات",
+          "course": "Prim5 A Social Studies",
+          "date": "2026-12-03T08:27:58.000Z",
+          "sourcePath": "grade-5/social-studies/sources/toddle/model-answers/اجابات مرادجعة شهر نوفمبر من كتاب التقييمات_690248.pdf",
+          "docTextPath": "docs/text/grade-5/social-studies/toddle/model-answers/اجابات مرادجعة شهر نوفمبر من كتاب التقييمات_690248.pdf.md",
+          "docTextLine": 1,
+          "hasExtraction": true,
+          "needsManualSourceUpload": false,
+          "needsVerification": false
+        },
+        {
+          "title": "Weekly Assessment 6",
+          "course": "Prim5 A Science",
+          "date": "2026-12-03T08:27:58.000Z",
+          "docTextPath": "grade-5/updates.json",
+          "docTextLine": 2164,
+          "hasExtraction": false,
+          "needsManualSourceUpload": false,
+          "needsVerification": true
+        },
+        {
+          "title": "Weekly Assessment 7",
+          "course": "Prim5 A Science",
+          "date": "2026-12-03T08:27:58.000Z",
+          "docTextPath": "grade-5/updates.json",
+          "docTextLine": 2171,
+          "hasExtraction": false,
+          "needsManualSourceUpload": false,
+          "needsVerification": true
+        },
+        {
+          "title": "شيت الصف الخامس",
+          "course": "prim5 A Arabic",
+          "date": "2026-11-26T19:38:15.000Z",
+          "sourcePath": "grade-5/arabic/sources/toddle/شيت الصف الخامس_051596.pdf",
+          "docTextPath": "docs/text/grade-5/arabic/toddle/شيت الصف الخامس_051596.pdf.md",
+          "docTextLine": 1,
+          "hasExtraction": true,
+          "needsManualSourceUpload": false,
+          "needsVerification": true
+        }
+      ]
+    },
+    "grade-6": {
+      "lastFeedChange": "2026-12-09T11:14:47Z",
+      "staleWarning": false,
+      "newestNote": {
+        "title": "English Re-Exam Reminder (A Level and O Level)",
+        "date": "2026-12-07T12:43:31.446Z",
+        "dateSource": "publishedAt",
+        "subject": "english",
+        "fullText": "Dear Parents of Primary 4, 5, and 6 Students, Students who were absent for the November O Level and A Level tests will sit for their make-up tests tomorrow, Tuesday, December 8, 2026. Best regards, ELA Department",
+        "docTextPath": "grade-6/updates.json",
+        "docTextLine": 28
+      },
+      "selectionRule": "Newest subject-specific dated academic announcement, otherwise newest observed course batch. Tied course items are listed together. Literal newest feed announcement is in newestDatedAnnouncement.",
+      "newestDatedAnnouncement": {
+        "title": "Prompt 3- Classwork",
+        "date": "2026-12-08T09:05:07.028Z",
+        "dateSource": "publishedAt",
+        "subject": "english",
+        "fullText": "Prompt 3- Classwork",
+        "docTextPath": "grade-6/updates.json",
+        "docTextLine": 10
+      },
+      "newestDatedAcademicAnnouncement": {
+        "title": "English Re-Exam Reminder (A Level and O Level)",
+        "date": "2026-12-07T12:43:31.446Z",
+        "dateSource": "publishedAt",
+        "subject": "english",
+        "fullText": "Dear Parents of Primary 4, 5, and 6 Students, Students who were absent for the November O Level and A Level tests will sit for their make-up tests tomorrow, Tuesday, December 8, 2026. Best regards, ELA Department",
+        "docTextPath": "grade-6/updates.json",
+        "docTextLine": 28
+      },
+      "pendingAssessmentNotices": [
+        {
+          "noticeRef": "grade-6/updates.json",
+          "noticeId": "456692476116242498",
+          "title": "English Re-Exam Reminder (A Level and O Level)",
+          "scopeSummary": "Dear Parents of Primary 4, 5, and 6 Students, Students who were absent for the November O Level and A Level tests will sit for their make-up tests tomorrow, Tuesday, December 8, 2026. Best regards, ELA Department",
+          "needsVerification": true
+        },
+        {
+          "noticeRef": "grade-6/updates.json",
+          "noticeId": "455214439927429768",
+          "title": "الاسبوع الحادي عشر / الصف السادس / دراسات اجتماعية",
+          "scopeSummary": "الاسبوع الثاني عشر من شهر ٢٨ نوفمبر الي ٣ ديسمبر ٢٠٢٦ ما تم تدريسه : تم تكملة شرح الدرس الأول من الوحدة الثالثة (النشاط الزراعي في الوطن العربي) و شرح جزء من الدرس الثاني الثروة الحيوانية في الوطن العربي الواجب / حل ص ٨٢ - ٨٣ على درس النشاط الزراعي التقييم الاسبوعي العاشر تم حل التقييم التاسع مع الطلاب بالفصول كمراجعة على الامتحان لشهر نوفمبر التقييم العاشر علي درس الدولة الأموية و العباسية ص ٤٥ - ٤٦ من كتاب التقييمات دون الحل في الكتاب ​",
+          "needsVerification": true
+        },
+        {
+          "noticeRef": "grade-6/updates.json",
+          "noticeId": "454813705591370205",
+          "title": "English A Level and O Level Make-Up Tests – Tuesday, December 8",
+          "scopeSummary": "Dear Parents of Primary 4, 5, and 6 Students, Kindly note that the make-up tests for students who were absent during the A Level and O Level tests will take place on Tuesday, December 8 . Please ensure that your child attends the make-up test on the scheduled date. Thank you for your cooperation and understanding. :::",
+          "needsVerification": true
+        }
+      ],
+      "skippedLargeAttachments": [
+        {
+          "source": "course-plan",
+          "course": "prim6 G Arabic",
+          "title": "Arabic_Primary6_T1",
+          "date": "2026-11-23T19:10:17.000Z",
+          "needsManualSourceUpload": true,
+          "manualSourceUploadReason": "Exceeds 15 MB auto-archive limit (skipped_large)"
+        },
+        {
+          "source": "course-plan",
+          "course": "prim6 G Arabic",
+          "title": "Arabic_Primary6_T1",
+          "date": "2026-11-23T19:10:17.000Z",
+          "needsManualSourceUpload": true,
+          "manualSourceUploadReason": "Exceeds 15 MB auto-archive limit (skipped_large)"
+        },
+        {
+          "source": "course-plan",
+          "course": "prim6 G Arabic",
+          "title": "الاسم النكرة والاسم المعرفة 6 ب",
+          "date": "2026-11-23T19:10:17.000Z",
+          "needsManualSourceUpload": true,
+          "manualSourceUploadReason": "Exceeds 15 MB auto-archive limit (skipped_large)"
+        },
+        {
+          "source": "course-plan",
+          "course": "prim6 G English OL",
+          "title": "Gr. 6 O Level Book Term 1",
+          "date": "2026-11-23T19:10:17.000Z",
+          "needsManualSourceUpload": true,
+          "manualSourceUploadReason": "Exceeds 15 MB auto-archive limit (skipped_large)"
+        },
+        {
+          "source": "course-plan",
+          "course": "prim6 G Religion",
+          "title": "دين الصف السادس تيرم أول",
+          "date": "2026-11-24T06:18:42.000Z",
+          "needsManualSourceUpload": true,
+          "manualSourceUploadReason": "Exceeds 15 MB auto-archive limit (skipped_large)"
+        },
+        {
+          "source": "course-plan",
+          "course": "Prim6 G Science",
+          "title": "performance task and Assessments science g6 1st term 2027",
+          "date": "2026-11-23T19:10:17.000Z",
+          "needsManualSourceUpload": true,
+          "manualSourceUploadReason": "Exceeds 15 MB auto-archive limit (skipped_large)"
+        },
+        {
+          "source": "course-plan",
+          "course": "Prim6 G Science",
+          "title": "primary 6 first term binder",
+          "date": "2026-11-23T19:10:17.000Z",
+          "needsManualSourceUpload": true,
+          "manualSourceUploadReason": "Exceeds 15 MB auto-archive limit (skipped_large)"
+        },
+        {
+          "source": "course-plan",
+          "course": "Prim6 G Social Studies",
+          "title": "الدرس الثاني / تضاريس وطننا العربي",
+          "date": "2026-11-23T19:10:17.000Z",
+          "needsManualSourceUpload": true,
+          "manualSourceUploadReason": "Exceeds 15 MB auto-archive limit (skipped_large)"
+        },
+        {
+          "source": "course-plan",
+          "course": "Prim6 G Social Studies",
+          "title": "درس التحديات البيئية",
+          "date": "2026-11-23T19:10:17.000Z",
+          "needsManualSourceUpload": true,
+          "manualSourceUploadReason": "Exceeds 15 MB auto-archive limit (skipped_large)"
+        },
+        {
+          "source": "course-plan",
+          "course": "Prim6 G Social Studies",
+          "title": "الاول بالوحدة الثانية شبه الجزيرة العربية قبل و بعد ظهور الاسلام",
+          "date": "2026-11-23T19:10:17.000Z",
+          "needsManualSourceUpload": true,
+          "manualSourceUploadReason": "Exceeds 15 MB auto-archive limit (skipped_large)"
+        },
+        {
+          "source": "course-plan",
+          "course": "Prim6 G Social Studies",
+          "title": "الدولة الاموية و العباسية",
+          "date": "2026-12-03T08:27:58.000Z",
+          "needsManualSourceUpload": true,
+          "manualSourceUploadReason": "Exceeds 15 MB auto-archive limit (skipped_large)"
+        },
+        {
+          "source": "course-plan",
+          "course": "Prim6 G Social Studies",
+          "title": "الدولة الاموية و العباسية",
+          "date": "2026-12-03T08:27:58.000Z",
+          "needsManualSourceUpload": true,
+          "manualSourceUploadReason": "Exceeds 15 MB auto-archive limit (skipped_large)"
+        },
+        {
+          "source": "course-plan",
+          "course": "Prim6 G Social Studies",
+          "title": "النشاط الزراعي في الوطن العربي",
+          "date": "2026-12-03T08:27:58.000Z",
+          "needsManualSourceUpload": true,
+          "manualSourceUploadReason": "Exceeds 15 MB auto-archive limit (skipped_large)"
+        }
+      ],
+      "datingLimitation": "Legacy course items lack publication times. Digest order does not establish publication order.",
+      "upcomingAssessments": [
+        {
+          "date": "2026-12-06",
+          "subject": "computer",
+          "scheduleRef": "grade-6/schedules/sources/toddle/Primary 6 Monthly Tests November 2026_050843.pdf",
+          "noticeRef": "grade-6/updates.json",
+          "noticeLineRange": [
+            33,
+            34
+          ],
+          "noticeTextRef": "docs/text/grade-6/schedules/toddle/Items to be revised for November 2026 Primary 6_484554.pdf.md",
+          "noticeRowLabels": [
+            "ICT"
+          ],
+          "scopeSummary": "Please be informed that the ICT monthly exam will take place during regular class sessions starting the week of Sunday, 6 December 2026. 📚 Exam Topics: Theme 1: Lessons 5 and 6 Theme 2: Lessons 1, 2, 3, and 4 📝 Revision Material: The revision sheet has been uploaded to help with exam preparation. Please review all topics thoroughly",
+          "needsVerification": true,
+          "noticeId": "452286554988118230",
+          "endDate": "2026-12-10",
+          "assessmentId": "2026-12-06-computer",
+          "relatedPageCount": 13,
+          "relatedPages": "See docs/indexes/catalog.json",
+          "sourceCatalog": "docs/indexes/sources.json",
+          "existingAssessmentPages": [
+            "grade-6/computer/assessments/2026-12-06-monthly-review.html"
+          ],
+          "missingDeliverables": [
+            "Partial coverage exists (grade-6/computer/assessments/2026-12-06-monthly-review.html); complete scope revision still missing after original notice verification"
+          ],
+          "recommendedRecipe": "docs/authoring/pipeline.md",
+          "recommendedInitCmd": "node tools/build/study-pack.mjs --init grade-6 computer 2026-12-06 monthly-review",
+          "recommendedBuilderCmd": "node tools/build/study-pack.mjs tools/source/revision/grade-6-computer-2026-12-06-monthly-review.json",
+          "recommendedCheckCmd": "node tools/check/pack.mjs grade-6/computer/assessments/2026-12-06-monthly-review.html",
+          "recommendedTemplate": "scope-revision"
+        }
+      ],
+      "newestObservedCourseNotes": [
+        {
+          "title": "إجابة تدريبات إن وأخواتها",
+          "subject": "prim6 G Arabic",
+          "date": "2026-12-04T01:43:58.000Z",
+          "dateSource": "first observed in Git",
+          "sourcePath": "grade-6/arabic/sources/toddle/model-answers/إجابة تدريبات إن وأخواتها_653022.pdf",
+          "docTextPath": "docs/text/grade-6/arabic/toddle/model-answers/إجابة تدريبات إن وأخواتها_653022.pdf.md",
+          "docTextLine": 1,
+          "needsManualSourceUpload": false,
+          "needsVerification": true,
+          "hasExtraction": true
+        },
+        {
+          "title": "تدريبات إن وأخواتها",
+          "subject": "prim6 G Arabic",
+          "date": "2026-12-04T01:43:58.000Z",
+          "dateSource": "first observed in Git",
+          "sourcePath": "grade-6/arabic/sources/toddle/general/تدريبات إن وأخواتها_653023.pdf",
+          "docTextPath": "docs/text/grade-6/arabic/toddle/general/تدريبات إن وأخواتها_653023.pdf.md",
+          "docTextLine": 1,
+          "needsManualSourceUpload": false,
+          "needsVerification": true,
+          "hasExtraction": true
+        },
+        {
+          "title": "Gr. 6 Weekly Outline Term 1 Week 11",
+          "subject": "Prim6 G English AL",
+          "date": "2026-12-04T01:43:58.000Z",
+          "dateSource": "first observed in Git",
+          "sourcePath": "grade-6/english/sources/toddle/week-11/Gr. 6 Weekly Outline Term 1 Week 11_781236.pdf",
+          "docTextPath": "docs/text/grade-6/english/toddle/week-11/Gr. 6 Weekly Outline Term 1 Week 11_781236.pdf.md",
+          "docTextLine": 1,
+          "needsManualSourceUpload": false,
+          "needsVerification": false,
+          "hasExtraction": true
+        },
+        {
+          "title": "ما تم تدريسه من 29/11 إلي 3/12 رحلة إلي المستقبل إن وأخواتها أنواع خبر إن",
+          "subject": "prim6 G Arabic",
+          "date": "2026-12-04T01:43:58.000Z",
+          "dateSource": "first observed in Git",
+          "docTextPath": "grade-6/updates.json",
+          "docTextLine": 976,
+          "needsManualSourceUpload": false,
+          "needsVerification": true,
+          "hasExtraction": false
+        },
+        {
+          "title": "Weekly Material Covered Week: Week (12) Dates: Sunday, November 29 – Thursday, December 3, 2026 Curriculum Focus: November Test Review & Model Answers Unit 6, Concept 1: Data Distributions — Applications on Collecting and Representing Data Lessons Covered: Classes 6G & 6F: Unit 6, Concept 1, Lesson 1: Data and Statistical Questions Class 6C: Unit 6, Concept 1, Lesson 1: Data and Statistical Questions Unit 6, Concept 1, Lesson 2: Exploring the Histogram (Started with Bar Graph) Classwork & Copybook Coverage Corrected previous homework interactively with students. Monday, November 30, 2026: Administered the November Test. Recorded the November Test model answers in the math classwork copybook. Class 6C: Began Lesson 2: Exploring the Histogram in the classwork binder. Homework & Daily Routine Homework for Sunday: Homework Binder: Pages 34, 35, and 42 General Routine Notes: Homework assignments are uploaded on Toddle under the Assignments section. Homework is corrected together interactively on the board with pupils in class the following day prior to starting any new lessons.",
+          "subject": "prim6 G Mathematics",
+          "date": "2026-12-04T01:43:58.000Z",
+          "dateSource": "first observed in Git",
+          "docTextPath": "grade-6/updates.json",
+          "docTextLine": 2412,
+          "needsManualSourceUpload": false,
+          "needsVerification": true,
+          "hasExtraction": false
+        }
+      ],
+      "recentCourseNotes": [
+        {
+          "title": "إجابة تدريبات إن وأخواتها",
+          "course": "prim6 G Arabic",
+          "date": "2026-12-04T01:43:58.000Z",
+          "sourcePath": "grade-6/arabic/sources/toddle/model-answers/إجابة تدريبات إن وأخواتها_653022.pdf",
+          "docTextPath": "docs/text/grade-6/arabic/toddle/model-answers/إجابة تدريبات إن وأخواتها_653022.pdf.md",
+          "docTextLine": 1,
+          "hasExtraction": true,
+          "needsManualSourceUpload": false,
+          "needsVerification": true
+        },
+        {
+          "title": "تدريبات إن وأخواتها",
+          "course": "prim6 G Arabic",
+          "date": "2026-12-04T01:43:58.000Z",
+          "sourcePath": "grade-6/arabic/sources/toddle/general/تدريبات إن وأخواتها_653023.pdf",
+          "docTextPath": "docs/text/grade-6/arabic/toddle/general/تدريبات إن وأخواتها_653023.pdf.md",
+          "docTextLine": 1,
+          "hasExtraction": true,
+          "needsManualSourceUpload": false,
+          "needsVerification": true
+        },
+        {
+          "title": "Gr. 6 Weekly Outline Term 1 Week 11",
+          "course": "Prim6 G English AL",
+          "date": "2026-12-04T01:43:58.000Z",
+          "sourcePath": "grade-6/english/sources/toddle/week-11/Gr. 6 Weekly Outline Term 1 Week 11_781236.pdf",
+          "docTextPath": "docs/text/grade-6/english/toddle/week-11/Gr. 6 Weekly Outline Term 1 Week 11_781236.pdf.md",
+          "docTextLine": 1,
+          "hasExtraction": true,
+          "needsManualSourceUpload": false,
+          "needsVerification": false
+        },
+        {
+          "title": "ما تم تدريسه من 29/11 إلي 3/12 رحلة إلي المستقبل إن وأخواتها أنواع خبر إن",
+          "course": "prim6 G Arabic",
+          "date": "2026-12-04T01:43:58.000Z",
+          "docTextPath": "grade-6/updates.json",
+          "docTextLine": 976,
+          "hasExtraction": false,
+          "needsManualSourceUpload": false,
+          "needsVerification": true
+        },
+        {
+          "title": "Weekly Material Covered Week: Week (12) Dates: Sunday, November 29 – Thursday, December 3, 2026 Curriculum Focus: November Test Review & Model Answers Unit 6, Concept 1: Data Distributions — Applications on Collecting and Representing Data Lessons Covered: Classes 6G & 6F: Unit 6, Concept 1, Lesson 1: Data and Statistical Questions Class 6C: Unit 6, Concept 1, Lesson 1: Data and Statistical Questions Unit 6, Concept 1, Lesson 2: Exploring the Histogram (Started with Bar Graph) Classwork & Copybook Coverage Corrected previous homework interactively with students. Monday, November 30, 2026: Administered the November Test. Recorded the November Test model answers in the math classwork copybook. Class 6C: Began Lesson 2: Exploring the Histogram in the classwork binder. Homework & Daily Routine Homework for Sunday: Homework Binder: Pages 34, 35, and 42 General Routine Notes: Homework assignments are uploaded on Toddle under the Assignments section. Homework is corrected together interactively on the board with pupils in class the following day prior to starting any new lessons.",
+          "course": "prim6 G Mathematics",
+          "date": "2026-12-04T01:43:58.000Z",
+          "docTextPath": "grade-6/updates.json",
+          "docTextLine": 2412,
+          "hasExtraction": false,
+          "needsManualSourceUpload": false,
+          "needsVerification": true
+        },
+        {
+          "title": "Gr. 6 Assessment Book 26 27- Model Answers up to Unit 5",
+          "course": "prim6 G English OL",
+          "date": "2026-12-03T08:27:58.000Z",
+          "sourcePath": "grade-6/english/sources/toddle/model-answers/Gr. 6 Assessment Book 26 27- Model Answers up to Unit 5_551589.pdf",
+          "docTextPath": "docs/text/grade-6/english/toddle/model-answers/Gr. 6 Assessment Book 26 27- Model Answers up to Unit 5_551589.pdf.md",
+          "docTextLine": 1,
+          "hasExtraction": true,
+          "needsManualSourceUpload": false,
+          "needsVerification": false
+        },
+        {
+          "title": "5th week homework and assessments model answers",
+          "course": "Prim6 G Science",
+          "date": "2026-12-03T08:27:58.000Z",
+          "sourcePath": "grade-6/science/sources/toddle/model-answers/5th week homework and assessments model answers_431063.pdf",
+          "docTextPath": "docs/text/grade-6/science/toddle/model-answers/5th week homework and assessments model answers_431063.pdf.md",
+          "docTextLine": 1,
+          "hasExtraction": true,
+          "needsManualSourceUpload": false,
+          "needsVerification": false
+        },
+        {
+          "title": "نسخة مراجعة شهر فبراير من كتاب التقييمات_202612021039_51353",
+          "course": "Prim6 G Social Studies",
+          "date": "2026-12-03T08:27:58.000Z",
+          "sourcePath": "grade-6/social-studies/sources/toddle/revision-2026-11/نسخة مراجعة شهر فبراير من كتاب التقييمات_202612021039_51353_513671.pdf",
+          "docTextPath": "docs/text/grade-6/social-studies/toddle/revision-2026-11/نسخة مراجعة شهر فبراير من كتاب التقييمات_202612021039_51353_513671.pdf.md",
+          "docTextLine": 1,
+          "hasExtraction": true,
+          "needsManualSourceUpload": false,
+          "needsVerification": true
+        },
+        {
+          "title": "اجابات مراجعة شهر نوفمبر من كتاب التقييمات",
+          "course": "Prim6 G Social Studies",
+          "date": "2026-12-03T08:27:58.000Z",
+          "sourcePath": "grade-6/social-studies/sources/toddle/revision-2026-11/اجابات مراجعة شهر نوفمبر من كتاب التقييمات_471118.pdf",
+          "docTextPath": "docs/text/grade-6/social-studies/toddle/revision-2026-11/اجابات مراجعة شهر نوفمبر من كتاب التقييمات_471118.pdf.md",
+          "docTextLine": 1,
+          "hasExtraction": true,
+          "needsManualSourceUpload": false,
+          "needsVerification": true
+        },
+        {
+          "title": "Weekly Material Covered Week: Week (11) Dates: Sunday, November 22 – Thursday, November 26, 2026 Curriculum Focus: Unit 4, Concept 1: Write and Solve Equations and Inequalities (Continued) Unit 5, Concept 1: Exploring the Relationship Between Two Variables Lessons Covered: Unit 4, Concept 1: Complete Lesson 2: Exploring Inequalities Lesson 3: Solving Inequalities Unit 5, Concept 1: Lesson 1: The Relation Between Dependent and Independent Variables Lesson 2: Relation Between Dependent and Independent Variables (Applications) Lesson 3: Analyzing the Relationship Between Dependent and Independent Variables Lesson 4: Graph Representation for Dependent and Independent Variables Classwork & Binder Coverage Classwork Binder: Completed exercises covering Unit 4 (Concept 1) and Unit 5 (Concept 1, Lessons 1–4) Homework Binder: Pages 28, 29 and 33 Homework & Daily Routine Homework: Classwork Binder: Unit 4, Concept 1 Assessment Classwork Binder: Unit 5, Concept 1 Assessment General Routine Notes: Homework assignments are uploaded on Toddle under the Assignments section. Homework is corrected together interactively on the board with pupils in class the following day prior to starting any new lessons.",
+          "course": "prim6 G Mathematics",
+          "date": "2026-12-03T08:27:58.000Z",
+          "docTextPath": "grade-6/updates.json",
+          "docTextLine": 2404,
+          "hasExtraction": false,
+          "needsManualSourceUpload": false,
+          "needsVerification": true
+        }
+      ]
+    }
+  }
+}

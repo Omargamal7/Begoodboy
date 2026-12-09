@@ -1,0 +1,94 @@
+name: Extract school source text
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'grade-*/**/sources/**'
+      - 'tools/text/extract.py'
+      - 'tools/text/arabic_qa.py'
+      - 'docs/indexes/overrides.json'
+  workflow_dispatch:
+    inputs:
+      subject:
+        description: Optional subject for on-demand legacy Tesseract OCR; blank runs native extraction only
+        required: false
+        type: string
+      legacy_ocr:
+        description: Opt-in legacy Tesseract OCR across all subjects (workflow_dispatch only)
+        required: false
+        default: false
+        type: boolean
+permissions:
+  contents: write
+concurrency:
+  group: academic-generated-files
+  cancel-in-progress: false
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install extraction tools
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          SUBJECT: ${{ inputs.subject }}
+          LEGACY_OCR: ${{ inputs.legacy_ocr }}
+        run: |
+          pkgs=(poppler-utils)
+          if [[ "$EVENT_NAME" == "workflow_dispatch" && ( -n "$SUBJECT" || "$LEGACY_OCR" == "true" ) ]]; then
+            pkgs+=(tesseract-ocr-ara tesseract-ocr-eng)
+          fi
+          sudo apt-get update && sudo apt-get install -y "${pkgs[@]}"
+      - name: Extract and validate source text
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          SUBJECT: ${{ inputs.subject }}
+          LEGACY_OCR: ${{ inputs.legacy_ocr }}
+        run: |
+          opts=()
+          if [[ "$EVENT_NAME" == "workflow_dispatch" ]]; then
+            if [[ -n "$SUBJECT" ]]; then
+              opts+=(--ocr-subject "$SUBJECT")
+            elif [[ "$LEGACY_OCR" == "true" ]]; then
+              opts+=(--ocr-all)
+            fi
+          fi
+          python3 tools/text/extract.py "${opts[@]}"
+          python3 tools/text/validate_extraction.py
+      - name: Publish validated text independently
+        run: |
+          git add docs/text
+          if ! git diff --cached --quiet; then
+            git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -m "Refresh academic source text"
+            git fetch origin main
+            if ! git diff --quiet HEAD^ origin/main -- ':(glob)grade-*/**/sources/**' tools/text/extract.py tools/text/arabic_qa.py docs/indexes/overrides.json; then
+              echo "::error::Source inputs changed during extraction; rerun against current main instead of publishing stale text."
+              exit 1
+            fi
+            git rebase origin/main
+            git push origin HEAD:main
+          fi
+      - name: Refresh indexes after text publication
+        run: |
+          node tools/index/build-indexes.mjs
+          node tools/index/build-indexes.mjs --check
+          git add docs/indexes README.md
+          if ! git diff --cached --quiet; then
+            git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -m "Refresh academic indexes from source text"
+            git fetch origin main
+            if ! git diff --quiet HEAD^ origin/main -- grade-5 grade-6 docs/text docs/indexes tools/index README.md; then
+              echo "::error::Index inputs changed during generation; rerun indexes against current main."
+              exit 1
+            fi
+            git rebase origin/main
+            git push origin HEAD:main
+          fi

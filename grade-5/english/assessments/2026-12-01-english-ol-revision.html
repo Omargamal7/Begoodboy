@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grade 5 English O-Level</title>
+<style>
+:root{font:17px/1.55 system-ui,sans-serif;color:#182c24;background:#e8f2e9;--green:#173e30;--paper:#fff;--line:#cbdcd1}
+*{box-sizing:border-box}body{margin:0}header{background:var(--green);color:white;border-bottom:7px solid #c8e28b;padding:1.2rem max(1rem,calc((100% - 720px)/2))}h1{font-size:clamp(1.7rem,6vw,2.8rem);line-height:1.12;margin:.25rem 0}header p{margin:.55rem 0}main{max-width:752px;margin:auto;padding:1rem}nav,.actions{display:flex;flex-wrap:wrap;gap:.55rem}button{font:inherit;min-height:46px;border:1px solid #8fac9d;border-radius:.55rem;background:white;color:#142c22;padding:.55rem .8rem;text-align:left;cursor:pointer}button:focus-visible,h2:focus-visible,summary:focus-visible{outline:3px solid #805100;outline-offset:3px}button[aria-pressed=true],button.primary{background:var(--green);color:white;border-color:var(--green)}button:disabled{opacity:1;cursor:default}article,details{margin:1rem 0;background:white;border:1px solid var(--line);border-radius:1rem;padding:clamp(.8rem,4vw,1.6rem)}.options{display:grid;gap:.55rem}button.correct{background:#e0f4e4;border:2px solid #327643}button.wrong{background:#ffebe6;border:2px solid #a63528}progress{width:100%;accent-color:#2c7152;height:14px}.caption,small{color:#446253}h2{line-height:1.25;font-size:1.35rem;margin:.65rem 0 1rem}.caption,p.status{margin:.45rem 0}#feedback:empty{display:none}#feedback{background:#edf4ee;padding:.7rem;border-radius:.5rem}a{color:#1d6749}summary{cursor:pointer;font-weight:700}ol{padding-left:1.5rem}body[data-grade="6"]{--green:#254236;border-top:8px solid #608556}body[data-grade="6"] header{background:repeating-linear-gradient(90deg,#254236 0 32px,#294739 32px 64px)}
+#feedback h3{font-size:1.1rem;margin:.3rem 0}#feedback p{margin:.5rem 0}#feedback li{margin:.25rem 0}#speech{margin-block:.8rem}#feedback button{margin-top:.6rem}[hidden]{display:none!important}.modes{margin-bottom:1rem;border-bottom:1px solid var(--line);padding-bottom:.8rem}#lesson section{border-top:1px solid var(--line);padding:.2rem 0}#lesson h3{margin-bottom:.25rem}.quiz-actions{margin-top:1rem}button:disabled.primary{opacity:.5}#mockPanel details button{display:block;margin-top:.6rem}</style>
+<body data-grade="5">
+<header><p>November monthly revision · Tuesday, 1 December 2026</p><h1>Grade 5 English O-Level</h1><p>English O-Level · second session</p></header>
+<main>
+<nav class="modes" aria-label="Study mode"><button id="learnMode">Learn and practise</button><button id="mockMode">Mock quiz · 12 questions</button></nav>
+<nav id="sections" aria-label="Choose a revision section"></nav>
+<article id="learnPanel"><div id="lesson"></div><div class="actions" id="studyActions"></div></article>
+<div id="practicePanel" hidden>
+<div class="actions" id="speech" aria-label="Read aloud controls"></div>
+<article>
+<p class="caption" id="count"></p><progress id="progress" aria-label="Questions answered"></progress>
+<h2 id="question" tabindex="-1"></h2>
+<div class="options" id="options"></div>
+<div id="feedback" role="status"></div>
+<div class="actions" id="actions"></div>
+</article>
+</div><article id="mockPanel" hidden></article>
+<details><summary>Exam scope and school sources</summary><p>English O-Level · Unit 3 Lessons 4–5 and all of Units 4–5, from the main book and Assessment Book.</p><p>These practice questions sample the exam scope. Oral prompts in the lesson cards are unscored.</p><ul><li><a href="https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/schedules/sources/toddle/Items%20to%20be%20revised%20for%20November%202026%20Primary%205_789578.pdf">MLS November revision scope</a></li><li><a href="https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/schedules/sources/toddle/Primary%205%20Monthly%20Tests%20November%202026_749715.pdf">MLS monthly exam schedule</a></li><li><a href="https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/english/sources/ordinary-level/ministry/English_language_prim5_t1.pdf">English O-Level main book</a></li><li><a href="https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/english/sources/ordinary-level/ministry/English_prim5_t1_Assmt.pdf">English O-Level Assessment Book</a></li></ul></details>
+</main>
+<script>
+'use strict';
+const data = [{"section":"Unit 3 · Lessons 4–5","prompt":"In a story, what is the climax?","choices":["The most exciting part","The list of characters","The title","The setting"],"explanation":"The climax is the most exciting part of the plot.","citation":"Main book, printed p. 52 (PDF p. 52)","source":"grade-5/english/sources/ordinary-level/ministry/English_language_prim5_t1.pdf","url":"https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/english/sources/ordinary-level/ministry/English_language_prim5_t1.pdf#page=52","verifiedBy":"image","lang":"en","id":0,"skill":"Story structure and comprehension","strategy":"Separate the problem from the climax. The problem is what goes wrong. The climax is the most exciting point. If a question asks ‘why’, find the detail that explains the character’s reaction."},{"section":"Unit 3 · Lessons 4–5","prompt":"Why did Lily worry about the clouds?","choices":["Her flowers might lose their sunshine.","The flowers needed more wind.","Her house was too warm.","The clouds were too small."],"explanation":"Her worry begins when she sees clouds floating upside down.","citation":"Main book, printed p. 52 (PDF p. 52)","source":"grade-5/english/sources/ordinary-level/ministry/English_language_prim5_t1.pdf","url":"https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/english/sources/ordinary-level/ministry/English_language_prim5_t1.pdf#page=52","verifiedBy":"image","lang":"en","id":1,"skill":"Story structure and comprehension","strategy":"Separate the problem from the climax. The problem is what goes wrong. The climax is the most exciting point. If a question asks ‘why’, find the detail that explains the character’s reaction."},{"section":"Unit 3 · Lessons 4–5","prompt":"What do you do first when making the weather collage?","choices":["Find and cut out weather photos.","Glue the photos together.","Ask a friend what to change.","Write the ending of a story."],"explanation":"Choose and cut out the pictures before arranging and gluing them.","citation":"Main book, printed p. 54 (PDF p. 54)","source":"grade-5/english/sources/ordinary-level/ministry/English_language_prim5_t1.pdf","url":"https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/english/sources/ordinary-level/ministry/English_language_prim5_t1.pdf#page=54","verifiedBy":"image","lang":"en","id":2,"skill":"Reading and following instructions","strategy":"Find the step or instruction in the activity. When it says ‘first’, check the order. For a poster, check the title and instructions for what you are asked to include."},{"section":"Unit 4 · My Community","prompt":"Where would you buy bread and cakes?","choices":["A bakery","A theme park","A club","A coffee shop"],"explanation":"A bakery makes or sells baked goods.","citation":"Main book, printed p. 62 (PDF p. 62)","source":"grade-5/english/sources/ordinary-level/ministry/English_language_prim5_t1.pdf","url":"https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/english/sources/ordinary-level/ministry/English_language_prim5_t1.pdf#page=62","verifiedBy":"image","lang":"en","id":3,"skill":"Community places","strategy":"Match a place to what you can do there. Start with the action, such as buying bread or going on rides, and choose the place designed for that activity."},{"section":"Unit 4 · My Community","prompt":"You can go on rides at a theme park.","choices":["True","False"],"explanation":"Rides are an example of what you can find at a theme park.","citation":"Main book, printed p. 62 (PDF p. 62)","source":"grade-5/english/sources/ordinary-level/ministry/English_language_prim5_t1.pdf","url":"https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/english/sources/ordinary-level/ministry/English_language_prim5_t1.pdf#page=62","verifiedBy":"image","lang":"en","id":4,"skill":"Community places","strategy":"Match a place to what you can do there. Start with the action, such as buying bread or going on rides, and choose the place designed for that activity."},{"section":"Unit 4 · My Community","prompt":"We meet ___ 6 p.m. ___ Friday.","choices":["at / on","on / at","in / on","at / in"],"explanation":"Use at for a clock time and on for a day.","citation":"Main book, printed p. 67 (PDF p. 67)","source":"grade-5/english/sources/ordinary-level/ministry/English_language_prim5_t1.pdf","url":"https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/english/sources/ordinary-level/ministry/English_language_prim5_t1.pdf#page=67","verifiedBy":"image","lang":"en","id":5,"skill":"Prepositions of time","strategy":"Find what comes after the blank. A clock time takes at, a day or date takes on, and a month, season, or year takes in. Say the whole phrase once to check it."},{"section":"Unit 4 · My Community","prompt":"The weather is cold ___ December.","choices":["in","on","at","from"],"explanation":"Use in before a month.","citation":"Main book, printed p. 67 (PDF p. 67)","source":"grade-5/english/sources/ordinary-level/ministry/English_language_prim5_t1.pdf","url":"https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/english/sources/ordinary-level/ministry/English_language_prim5_t1.pdf#page=67","verifiedBy":"image","lang":"en","id":6,"skill":"Prepositions of time","strategy":"Find what comes after the blank. A clock time takes at, a day or date takes on, and a month, season, or year takes in. Say the whole phrase once to check it."},{"section":"Unit 4 · My Community","prompt":"Where is the New Administrative Capital, according to the reading?","choices":["East of Cairo","West of Cairo","South of Aswan","In Alexandria"],"explanation":"The reading places the city 45 km east of Cairo.","citation":"Main book, printed p. 70 (PDF p. 70)","source":"grade-5/english/sources/ordinary-level/ministry/English_language_prim5_t1.pdf","url":"https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/english/sources/ordinary-level/ministry/English_language_prim5_t1.pdf#page=70","verifiedBy":"image","lang":"en","id":7,"skill":"Reading for details","strategy":"Circle the question word in your head. ‘Where’ asks for a place, ‘why’ asks for a reason, and ‘which’ asks you to identify something. Return to the text and look for that kind of detail."},{"section":"Unit 4 · My Community","prompt":"Why does the reading say Egypt built the new city?","choices":["To help reduce crowding in Cairo","To replace the Nile","To remove government offices","To stop people travelling"],"explanation":"Reducing crowding is one reason given in the reading.","citation":"Main book, printed p. 70 (PDF p. 70)","source":"grade-5/english/sources/ordinary-level/ministry/English_language_prim5_t1.pdf","url":"https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/english/sources/ordinary-level/ministry/English_language_prim5_t1.pdf#page=70","verifiedBy":"image","lang":"en","id":8,"skill":"Reading for details","strategy":"Circle the question word in your head. ‘Where’ asks for a place, ‘why’ asks for a reason, and ‘which’ asks you to identify something. Return to the text and look for that kind of detail."},{"section":"Unit 4 · My Community","prompt":"Which group of three letters completes “bri___” to make “bridge”?","choices":["dge","tch","igh","ght"],"explanation":"The trigraph dge makes the sound at the end of bridge.","citation":"Main book, printed p. 69 (PDF p. 69)","source":"grade-5/english/sources/ordinary-level/ministry/English_language_prim5_t1.pdf","url":"https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/english/sources/ordinary-level/ministry/English_language_prim5_t1.pdf#page=69","verifiedBy":"image","lang":"en","id":9,"skill":"Trigraphs","strategy":"A trigraph is three letters that work together for one sound. Say the whole word, listen to the missing sound, then choose the three letters that represent it."},{"section":"Unit 4 · My Community","prompt":"The shop closes ___ 10 p.m.","choices":["at","on","in","for"],"explanation":"Use at before an exact time.","citation":"Assessment Book, printed p. 37 (PDF p. 38)","source":"grade-5/english/sources/ordinary-level/ministry/English_prim5_t1_Assmt.pdf","url":"https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/english/sources/ordinary-level/ministry/English_prim5_t1_Assmt.pdf#page=38","verifiedBy":"image","lang":"en","id":10,"skill":"Prepositions of time","strategy":"Find what comes after the blank. A clock time takes at, a day or date takes on, and a month, season, or year takes in. Say the whole phrase once to check it."},{"section":"Unit 5 · Our World, Our Resources","prompt":"Which resource provides water for drinking and farming in the dialogue?","choices":["The Nile River","Gold","Iron","Natural gas"],"explanation":"The dialogue identifies the Nile as an important water resource.","citation":"Main book, printed p. 79 (PDF p. 79)","source":"grade-5/english/sources/ordinary-level/ministry/English_language_prim5_t1.pdf","url":"https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/english/sources/ordinary-level/ministry/English_language_prim5_t1.pdf#page=79","verifiedBy":"image","lang":"en","id":11,"skill":"Reading for details","strategy":"Circle the question word in your head. ‘Where’ asks for a place, ‘why’ asks for a reason, and ‘which’ asks you to identify something. Return to the text and look for that kind of detail."},{"section":"Unit 5 · Our World, Our Resources","prompt":"Choose the correct comparative sentence.","choices":["Winter is colder than summer.","Winter is more colder than summer.","Winter is cold than summer.","Winter is coldest than summer."],"explanation":"For cold, add -er and use than when comparing two things.","citation":"Main book, printed p. 83 (PDF p. 83)","source":"grade-5/english/sources/ordinary-level/ministry/English_language_prim5_t1.pdf","url":"https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/english/sources/ordinary-level/ministry/English_language_prim5_t1.pdf#page=83","verifiedBy":"image","lang":"en","id":12,"skill":"Comparative adjectives","strategy":"To compare two things, use a comparative followed by than. Many short adjectives take -er, longer ones often use more, and irregular ones must be learned separately. Compare cold → colder, valuable → more valuable, and good → better."},{"section":"Unit 5 · Our World, Our Resources","prompt":"Choose the correct comparative of good.","choices":["better","gooder","best","more good"],"explanation":"Good has the irregular comparative better.","citation":"Main book, printed p. 83 (PDF p. 83)","source":"grade-5/english/sources/ordinary-level/ministry/English_language_prim5_t1.pdf","url":"https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/english/sources/ordinary-level/ministry/English_language_prim5_t1.pdf#page=83","verifiedBy":"image","lang":"en","id":13,"skill":"Comparative adjectives","strategy":"To compare two things, use a comparative followed by than. Many short adjectives take -er, longer ones often use more, and irregular ones must be learned separately. Compare cold → colder, valuable → more valuable, and good → better."},{"section":"Unit 5 · Our World, Our Resources","prompt":"Which correctly compares two minerals?","choices":["Diamond is more valuable than gold.","Diamond is valuabler than gold.","Diamond is most valuable than gold.","Diamond is more valuable gold."],"explanation":"With a longer adjective such as valuable, use more + adjective + than.","citation":"Main book, printed p. 83 (PDF p. 83)","source":"grade-5/english/sources/ordinary-level/ministry/English_language_prim5_t1.pdf","url":"https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/english/sources/ordinary-level/ministry/English_language_prim5_t1.pdf#page=83","verifiedBy":"image","lang":"en","id":14,"skill":"Comparative adjectives","strategy":"To compare two things, use a comparative followed by than. Many short adjectives take -er, longer ones often use more, and irregular ones must be learned separately. Compare cold → colder, valuable → more valuable, and good → better."},{"section":"Unit 5 · Our World, Our Resources","prompt":"How did the little digger free the ship?","choices":["It cleared mud and made a path.","It loaded more cargo.","It waited for a larger ship.","It pulled the ship with a rope."],"explanation":"The digger worked around the ship and cleared the thick mud.","citation":"Main book, printed p. 84 (PDF p. 84)","source":"grade-5/english/sources/ordinary-level/ministry/English_language_prim5_t1.pdf","url":"https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/english/sources/ordinary-level/ministry/English_language_prim5_t1.pdf#page=84","verifiedBy":"image","lang":"en","id":15,"skill":"Story structure and comprehension","strategy":"Separate the problem from the climax. The problem is what goes wrong. The climax is the most exciting point. If a question asks ‘why’, find the detail that explains the character’s reaction."},{"section":"Unit 5 · Our World, Our Resources","prompt":"Who is speaking in “I Am Water”?","choices":["Water","A miner","The ship","A cloud"],"explanation":"The speaker describes the places and forms in which water appears.","citation":"Main book, printed p. 87 (PDF p. 87)","source":"grade-5/english/sources/ordinary-level/ministry/English_language_prim5_t1.pdf","url":"https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/english/sources/ordinary-level/ministry/English_language_prim5_t1.pdf#page=87","verifiedBy":"image","lang":"en","id":16,"skill":"Point of view","strategy":"Find who says ‘I’ and read what that speaker can do. If the clues point to a thing speaking as if it were a person, name the thing the clues describe."},{"section":"Unit 5 · Our World, Our Resources","prompt":"In the “My Gold” poster activity, you can choose people who are valuable to you.","choices":["True","False"],"explanation":"The activity treats “gold” as a way to think about what matters to you.","citation":"Main book, printed p. 89 (PDF p. 89)","source":"grade-5/english/sources/ordinary-level/ministry/English_language_prim5_t1.pdf","url":"https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/english/sources/ordinary-level/ministry/English_language_prim5_t1.pdf#page=89","verifiedBy":"image","lang":"en","id":17,"skill":"Reading and following instructions","strategy":"Find the step or instruction in the activity. When it says ‘first’, check the order. For a poster, check the title and instructions for what you are asked to include."},{"section":"Unit 5 · Our World, Our Resources","prompt":"Copper helps carry ___ through wires.","choices":["electricity","rain","soil","light from the sun"],"explanation":"The assessment activity links copper to carrying electricity.","citation":"Assessment Book, printed p. 53 (PDF p. 54)","source":"grade-5/english/sources/ordinary-level/ministry/English_prim5_t1_Assmt.pdf","url":"https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/english/sources/ordinary-level/ministry/English_prim5_t1_Assmt.pdf#page=54","verifiedBy":"image","lang":"en","id":18,"skill":"Reading for details","strategy":"Circle the question word in your head. ‘Where’ asks for a place, ‘why’ asks for a reason, and ‘which’ asks you to identify something. Return to the text and look for that kind of detail."}];
+const intro = {"Unit 3 · Lessons 4–5": "<strong>Follow the plot</strong><p>A story begins by introducing characters and setting. The climax is the most exciting part.</p><p>If the clouds turn upside down and Lily worries about her flowers, which part has just appeared?</p><details><summary>Show the worked answer</summary><p>The problem. Something has gone wrong.</p><a href=\"https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/english/sources/ordinary-level/ministry/English_language_prim5_t1.pdf#page=52\">Book example</a></details><p><strong>Say it aloud.</strong> Retell Lily’s story in three sentences.</p>", "Unit 4 · My Community": "<strong>Use at, on, and in</strong><p>Use <b>at</b> for clock times, <b>on</b> for days and dates, and <b>in</b> for months, seasons, and years.</p><p>Fill the gaps. We’ll meet ___ noon ___ Sunday.</p><details><summary>Show the worked answer</summary><p>At noon, on Sunday.</p><a href=\"https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/english/sources/ordinary-level/ministry/English_language_prim5_t1.pdf#page=67\">Book example</a></details><p><strong>Say it aloud.</strong> Say where and when you want to meet a friend.</p>", "Unit 5 · Our World, Our Resources": "<strong>Compare two things</strong><p>Use <b>-er + than</b> with many short adjectives. Use <b>more + adjective + than</b> with longer adjectives such as valuable.</p><p>Complete the comparison. The blue bag is ___ than the red bag. Use the word heavy.</p><details><summary>Show the worked answer</summary><p>Heavier. Change y to i before adding -er.</p><a href=\"https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/english/sources/ordinary-level/ministry/English_language_prim5_t1.pdf#page=83\">Book example</a></details><p><strong>Say it aloud.</strong> Compare two objects near you.</p>", "Mixed review": "<strong>Read, tap, and check</strong><p>Start with one section for a short practice round, or work through the mixed review. After each answer, read the explanation. At the end you can retry just the questions you missed.</p>"};
+const get = id => document.getElementById(id);
+const sections = ['Mixed review', ...new Set(data.map(q => q.section))];
+let section, queue, position, answers, missed;
+const firstAttempts = new Map();
+function addResults(target) {
+  const heading = document.createElement('h3');
+  heading.textContent = 'First-attempt results by skill';
+  const list = document.createElement('ul');
+  const groups = new Map();
+  for (const q of data) {
+    if (!firstAttempts.has(q.id)) continue;
+    const result = groups.get(q.skill) ?? {correct: 0, total: 0};
+    result.total += 1;
+    if (firstAttempts.get(q.id)) result.correct += 1;
+    groups.set(q.skill, result);
+  }
+  for (const [skill, result] of groups) {
+    const item = document.createElement('li');
+    const remaining = result.total - result.correct;
+    item.textContent = skill + ' · ' + result.correct + '/' + result.total + (remaining ? ' · Review this skill' : ' · All sampled items correct');
+    list.append(item);
+  }
+  const note = document.createElement('p');
+  note.textContent = 'Only questions answered in this visit are shown. The breakdown helps plan the next practice round.';
+  target.append(heading, list, note);
+}
+
+
+const synthesis = 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window
+  ? window.speechSynthesis : null;
+function readText(parts) {
+  if (!synthesis) return;
+  synthesis.cancel();
+  const voices = synthesis.getVoices();
+  for (const {text, lang = 'en-GB'} of parts) {
+    if (!text.trim()) continue;
+    const utterance = new SpeechSynthesisUtterance(text);
+    utterance.lang = lang;
+    utterance.rate = 0.88;
+    const language = lang.split('-')[0];
+    const voice = voices.find(v => v.localService && v.lang === lang)
+      ?? voices.find(v => v.localService && v.lang.split('-')[0] === language)
+      ?? voices.find(v => v.lang === lang);
+    if (voice) utterance.voice = voice;
+    synthesis.speak(utterance);
+  }
+}
+function readLesson() {
+  const walker = document.createTreeWalker(get('lesson'), NodeFilter.SHOW_TEXT);
+  const parts = [];
+  while (walker.nextNode()) {
+    const node = walker.currentNode;
+    const parent = node.parentElement;
+    if (parent.closest('details:not([open])') && !parent.closest('summary')) continue;
+    const text = node.textContent.trim();
+    if (!text) continue;
+    const lang = parent.closest('[lang="de"]') ? 'de-DE' : 'en-GB';
+    if (parts.at(-1)?.lang === lang) parts.at(-1).text += ' ' + text;
+    else parts.push({text, lang});
+  }
+  readText(parts);
+}
+function updateSpeech(q) {
+  const controls = get('speech');
+  controls.replaceChildren();
+  if (!synthesis) {
+    controls.textContent = 'Read aloud is unavailable in this browser.';
+    return;
+  }
+  controls.append(button('Back to lesson', () => showLesson(section)));
+  if (q) {
+    const lang = q.lang === 'de' ? 'de-DE' : 'en-GB';
+    controls.append(button('Read question and choices', () => readText([
+      {text: q.prompt, lang},
+      ...Array.from(get('options').children, (choice, i) => ({
+        text: (i + 1) + '. ' + choice.textContent,
+        lang: (q.lang === 'de' && q.id !== 28) ? 'de-DE' : 'en-GB'
+      }))
+    ])));
+  }
+  const stop = button('Stop reading', () => synthesis.cancel());
+  controls.append(stop);
+}
+
+function button(label, handler) {
+  const control = document.createElement('button');
+  control.type = 'button';
+  control.textContent = label;
+  control.addEventListener('click', handler);
+  return control;
+}
+function start(label, questions, focus = true) {
+  section = label;
+  queue = questions;
+  position = 0;
+  answers = [];
+  missed = [];
+  render(focus);
+}
+function render(focus) {
+  synthesis?.cancel();
+  const question = get('question');
+  const options = get('options');
+  const actions = get('actions');
+  const feedback = get('feedback');
+  options.replaceChildren();
+  actions.replaceChildren();
+  feedback.textContent = '';
+  get('progress').max = queue.length;
+  get('progress').value = answers.length;
+  const q = queue[position];
+  updateSpeech(q);
+  const correctCount = answers.filter(Boolean).length;
+  get('count').textContent = q ? `${q.section} · Question ${position + 1} of ${queue.length}` : `${answers.length} questions checked`;
+  question.lang = q?.lang ?? 'en';
+  if (!q) {
+    question.textContent = `Score ${correctCount} / ${queue.length}`;
+    addResults(feedback);
+    if (missed.length) actions.append(button('Retry missed questions', () => start(section, [...missed])));
+    const nextTopic = topics[topics.indexOf(section) + 1];
+    if (nextTopic) actions.append(button('Study the next lesson', () => showLesson(nextTopic)));
+    else actions.append(button('Open mock quiz', () => showMock()));
+    actions.append(button('Restart section', () => start(section, data.filter(q => section === sections[0] || q.section === section))));
+  } else {
+    question.textContent = q.prompt;
+    const choices = q.choices.map((label, index) => ({label, correct:index === 0}));
+    if (choices.length === 2) choices.sort((a, b) => (a.label === 'True' ? -1 : 1) - (b.label === 'True' ? -1 : 1));
+    else choices.push(...choices.splice(0, (q.id * 3 + Math.floor(q.id / 3)) % choices.length));
+    for (const choice of choices) {
+      const option = button(choice.label, () => {
+        if (answers.length > position) return;
+        answers.push(choice.correct);
+        if (!firstAttempts.has(q.id)) firstAttempts.set(q.id, choice.correct);
+        if (!choice.correct) missed.push(q);
+        get('progress').value = answers.length;
+        for (const [index, control] of Array.from(options.children).entries()) {
+          control.disabled = true;
+          if (choices[index].correct) control.classList.add('correct');
+        }
+        if (!choice.correct) option.classList.add('wrong');
+        const title = document.createElement('h3');
+        title.textContent = 'Skill: ' + q.skill;
+        const answer = document.createElement('p');
+        answer.textContent = (choice.correct ? 'Correct: ' : 'Correct answer: ') + q.choices[0];
+        const reason = document.createElement('p');
+        reason.textContent = 'Why it works: ' + q.explanation;
+        const strategy = document.createElement('p');
+        strategy.textContent = 'How to solve a similar question: ' + q.strategy;
+        feedback.append(title, answer, reason, strategy);
+        const source = document.createElement('a');
+        source.href = q.url;
+        source.textContent = q.citation;
+        feedback.append(source);
+        if (synthesis) {
+          feedback.append(document.createElement('br'), button('Read explanation aloud', () => readText([
+            {text: title.textContent},
+            {text: 'Correct answer.'},
+            {text: q.choices[0], lang: q.lang === 'de' && q.id !== 28 ? 'de-DE' : 'en-GB'},
+            {text: reason.textContent + ' ' + strategy.textContent}
+          ])));
+        }
+        next.hidden = false;
+        feedback.setAttribute('tabindex', '-1');
+        feedback.focus();
+      });
+      option.lang = q.lang ?? 'en';
+      options.append(option);
+    }
+    const next = button(position + 1 === queue.length ? 'See score' : 'Next question', () => {
+      position += 1;
+      render(true);
+    });
+    next.className = 'primary';
+    next.hidden = true;
+    actions.append(next);
+  }
+  if (focus) question.focus();
+}
+window.addEventListener('pagehide', () => synthesis?.cancel());
+const readings = [["Lily and the clouds", "Lily notices the clouds hanging upside down. She worries that her flowers will lose the sunlight they need. She whispers to the clouds, they turn over, and sunlight reaches the flowers again. Follow the change: first identify what Lily wants, then what gets in the way, then how she responds. For the weather collage, find pictures of different weather, arrange them, and glue them together."], ["A visit to a new city", "Egypt’s New Administrative Capital lies east of Cairo. One reason for building it was to reduce crowding in Cairo. Keep the direction and the reason separate: ‘east’ answers where; ‘to reduce crowding’ answers why. At a bakery you can buy bread, at a club you can play sports, and at a theme park you can go on rides."], ["Resources and stories", "The Nile supplies water for drinking and farming. Copper carries electricity through wires. In the digger story, a ship is stuck in thick mud. The little digger clears a path for it after bigger machines give up. In “I Am Water,” water itself describes the many places it goes. In the “My Gold” poster, gold stands for things or people that are valuable to you."]];
+const mockData = [{"prompt": "A writer has introduced the characters. A storm knocks over their tent. Which part has the writer just introduced?", "choices": ["The problem", "The title", "The solution", "The ending"], "explanation": "The storm gives the characters something to fix. That is the problem in a story.", "section": "Unit 3 · Lessons 4–5", "lang": "en", "optionLang": "en", "url": "https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/english/sources/ordinary-level/ministry/English_language_prim5_t1.pdf#page=52", "citation": "Main book, printed p. 52 (PDF p. 52)"}, {"prompt": "Choose the words for both gaps. The club opens ___ nine o’clock ___ Saturday.", "choices": ["at / on", "on / at", "in / on", "at / in"], "explanation": "Nine o’clock is a clock time, so use at. Saturday is a day, so use on.", "section": "Unit 4 · My Community", "lang": "en", "optionLang": "en", "url": "https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/english/sources/ordinary-level/ministry/English_language_prim5_t1.pdf#page=67", "citation": "Main book, printed p. 67 (PDF p. 67)"}, {"prompt": "One tower is 30 metres tall. Another is 20 metres tall. Complete the comparison. The first tower is ___ the second.", "choices": ["taller than", "tall than", "more taller", "tallest than"], "explanation": "Tall is a short adjective. Add -er and use than to link the two towers.", "section": "Unit 5 · Our World, Our Resources", "lang": "en", "optionLang": "en", "url": "https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/english/sources/ordinary-level/ministry/English_language_prim5_t1.pdf#page=83", "citation": "Main book, printed p. 83 (PDF p. 83)"}, {"prompt": "Mona has cut out photographs of different kinds of weather. What is the next step in making her collage?", "choices": ["Arrange and glue the pictures together.", "Cut out the same pictures again.", "Write the last line of a story.", "List the months of the year."], "explanation": "A collage combines pictures on one surface. Once the pieces are cut, they can be arranged and glued.", "section": "Unit 3 · Lessons 4–5", "lang": "en", "optionLang": "en", "url": "https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/english/sources/ordinary-level/ministry/English_language_prim5_t1.pdf#page=54", "citation": "Main book, printed p. 54 (PDF p. 54)"}, {"prompt": "Youssef needs bread for breakfast. Which sign should he look for?", "choices": ["Bakery", "Theme park", "Sports club", "Museum"], "explanation": "Match the item to the place that sells it. Bread is a baked food.", "section": "Unit 4 · My Community", "lang": "en", "optionLang": "en", "url": "https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/english/sources/ordinary-level/ministry/English_language_prim5_t1.pdf#page=62", "citation": "Main book, printed p. 62 (PDF p. 62)"}, {"prompt": "A narrator says, “People drink me, and I flow through rivers.” Who is telling the story?", "choices": ["Water", "A farmer", "A cloud of dust", "A boat"], "explanation": "The clues drink and flow fit water. The word I tells you that water is speaking.", "section": "Unit 5 · Our World, Our Resources", "lang": "en", "optionLang": "en", "url": "https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/english/sources/ordinary-level/ministry/English_language_prim5_t1.pdf#page=87", "citation": "Main book, printed p. 87 (PDF p. 87)"}, {"prompt": "“We visit our grandparents on July” uses the correct preposition for a month.", "choices": ["False", "True"], "explanation": "July names a month. Say in July. On would fit a particular day, such as on Friday.", "section": "Unit 4 · My Community", "lang": "en", "optionLang": "en", "url": "https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/english/sources/ordinary-level/ministry/English_language_prim5_t1.pdf#page=67", "citation": "Main book, printed p. 67 (PDF p. 67)"}, {"prompt": "Complete the word for something you wear to tell time. wa___", "choices": ["tch", "dge", "igh", "ght"], "explanation": "The word is watch. Its last three letters, tch, work together for the final sound.", "section": "Unit 4 · My Community", "lang": "en", "optionLang": "en", "url": "https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/english/sources/ordinary-level/ministry/English_language_prim5_t1.pdf#page=69", "citation": "Main book, printed p. 69 (PDF p. 69)"}, {"prompt": "The little digger kept working after bigger machines gave up. Which detail best supports that idea?", "choices": ["It continued clearing the mud around the ship.", "The ship was proud before it got stuck.", "The ship came near the shore.", "The other machines were big."], "explanation": "The question asks for evidence of persistence. Continuing a difficult job shows persistence.", "section": "Unit 5 · Our World, Our Resources", "lang": "en", "optionLang": "en", "url": "https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/english/sources/ordinary-level/ministry/English_language_prim5_t1.pdf#page=84", "citation": "Main book, printed p. 84 (PDF p. 84)"}, {"prompt": "Read this sentence. “The new city gives people another place to live, helping Cairo feel less crowded.” Which words give the reason for building it?", "choices": ["helping Cairo feel less crowded", "the new city", "another place", "people"], "explanation": "The last phrase names the intended benefit. It answers why the city helps.", "section": "Unit 4 · My Community", "lang": "en", "optionLang": "en", "url": "https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/english/sources/ordinary-level/ministry/English_language_prim5_t1.pdf#page=70", "citation": "Main book, printed p. 70 (PDF p. 70)"}, {"prompt": "Which sentence uses the comparative form of good?", "choices": ["This plan is better than the first one.", "This plan is gooder than the first one.", "This plan is best than the first one.", "This plan is more better than the first one."], "explanation": "Good changes to better when comparing two things. Better already expresses the comparison.", "section": "Unit 5 · Our World, Our Resources", "lang": "en", "optionLang": "en", "url": "https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/english/sources/ordinary-level/ministry/English_language_prim5_t1.pdf#page=83", "citation": "Main book, printed p. 83 (PDF p. 83)"}, {"prompt": "Why would someone use copper in an electrical wire?", "choices": ["It carries electricity.", "It supplies drinking water.", "It makes a story exciting.", "It produces rain."], "explanation": "Copper can conduct electricity. The question asks what the material does in this use.", "section": "Unit 5 · Our World, Our Resources", "lang": "en", "optionLang": "en", "url": "https://github.com/Omargamal7/Begoodboy/blob/main/grade-5/english/sources/ordinary-level/ministry/English_prim5_t1_Assmt.pdf#page=54", "citation": "Assessment Book, printed p. 53 (PDF p. 54)"}];
+const examples = {"0": "Imagine a kite stuck in a tree. The kite getting stuck is the problem. The moment it nearly falls as a child reaches for it could be the climax. Getting it safely back is the ending.", "2": "If instructions say cut, arrange, then glue, picture what you have after each step. Loose pictures must exist before they can be glued to a page.", "3": "Imagine two errands: buying rolls and playing a match. Rolls point to a bakery. Playing a match points to a club. Start with the errand and then name the place.", "5": "Build a sentence one time phrase at a time: at four o’clock (clock time), on Monday (day), in November (month). The same event can take all three.", "7": "‘The family moved east of Cairo to find more space.’ Where did they move? East of Cairo. Why did they move? To find more space. The same sentence can answer two different questions.", "9": "In match, the final /ch/ sound is written with three letters, tch. In bridge, the final /j/ sound is written dge. Read the whole word before choosing the missing letters.", "11": "When the passage mentions several materials, look at the action in the question. A sentence about drinking or watering crops points to water. A sentence about wires carrying electricity points to copper.", "12": "Compare two bags: a lighter bag, a heavier bag. Heavy changes y to i before -er. With valuable, keep the adjective and add more. To link the two bags, use than.", "15": "To explain how a character solved a problem, name the action that changed the situation. In the digger story, clearing mud gives the stuck ship a path.", "16": "If a paragraph says ‘I run in rivers and people drink me’, I points to water. Use details about what the speaker can do to identify its point of view.", "17": "A poster called My Gold asks what you value. A picture of your family can fit because gold is being used to suggest something precious to you."};
+const topics = [...new Set(data.map(item => item.section))];
+let currentTopic = topics[0];
+let screen;
+const mockAnswers = Array(mockData.length).fill(null);
+let mockPosition = 0;
+let submitted = false;
+function element(tag, text) {
+  const el = document.createElement(tag);
+  el.textContent = text;
+  return el;
+}
+function switchScreen(next) {
+  synthesis?.cancel();
+  screen = next;
+  get('sections').hidden = next === 'mock';
+  get('learnPanel').hidden = next !== 'learn';
+  get('practicePanel').hidden = next !== 'practice';
+  get('mockPanel').hidden = next !== 'mock';
+  get('learnMode').setAttribute('aria-pressed', String(next !== 'mock'));
+  get('mockMode').setAttribute('aria-pressed', String(next === 'mock'));
+}
+function showLesson(topic, focus = true) {
+  currentTopic = topic;
+  switchScreen('learn');
+  get('sections').replaceChildren(...topics.map(label => {
+    const control = button(label, () => showLesson(label));
+    control.setAttribute('aria-pressed', String(label === topic));
+    return control;
+  }));
+  const lesson = get('lesson');
+  const title = element('h2',topic);
+  title.tabIndex = -1;
+  lesson.replaceChildren(title);
+  const [readingTitle, passage] = readings[topics.indexOf(topic)];
+  lesson.append(element('h3',readingTitle), element('p',passage));
+  const questions = data.filter(q => q.section === topic);
+  for (const q of questions) {
+    if (!examples[q.id]) continue;
+    const block = document.createElement('section');
+    const heading = element('h3',q.skill);
+    const worked = element('p',examples[q.id]);
+    block.append(heading, element('p',q.strategy), worked);
+    lesson.append(block);
+  }
+  const guided = document.createElement('section');
+  guided.innerHTML = intro[topic];
+  lesson.append(guided);
+  const studyActions = get('studyActions');
+  studyActions.replaceChildren();
+  if (synthesis) studyActions.append(button('Read lesson aloud',readLesson),button('Stop reading',()=>synthesis.cancel()));
+  const practise = button('Practise this lesson · ' + questions.length + ' questions', () => {
+    switchScreen('practice');
+    start(topic, questions);
+  });
+  practise.className = 'primary';
+  studyActions.append(practise);
+  if (focus) title.focus();
+}
+function showMock(focus = true) {
+  switchScreen('mock');
+  const panel = get('mockPanel');
+  const heading = element('h2',submitted ? 'Mock quiz results' : 'Mock quiz');
+  heading.tabIndex = -1;
+  panel.replaceChildren(heading);
+  if (submitted) {
+    let score = 0;
+    const totals = new Map();
+    mockData.forEach((q, i) => {
+      const correct = mockAnswers[i] === q.choices[0];
+      if (correct) score++;
+      const group = totals.get(q.section) || [0,0];
+      group[0] += Number(correct);
+      group[1]++;
+      totals.set(q.section,group);
+    });
+    panel.append(element('h3','Score ' + score + ' / ' + mockData.length));
+    for (const [section, [right,total]] of totals) {
+      panel.append(element('p',section + ' · ' + right + '/' + total));
+    }
+    panel.append(element('h3','Review your answers'));
+    mockData.forEach((q,i) => {
+      const row = document.createElement('details');
+      const right = mockAnswers[i] === q.choices[0];
+      const label = element('summary',(i+1) + '. ' + (right ? 'Correct' : 'Review') + ' · ' + q.prompt);
+      const source = element('a',q.citation);
+      source.href = q.url;
+      row.append(label,element('p','Your answer: ' + mockAnswers[i]));
+      if (!right) row.append(element('p','Correct answer: ' + q.choices[0]));
+      row.append(element('p',q.explanation),source);
+      if(synthesis) row.append(button('Read explanation aloud',()=>readText([{text:q.prompt,lang:q.lang},{text:q.choices[0],lang:q.optionLang},{text:q.explanation}])));
+      panel.append(row);
+    });
+    panel.append(button('Retake mock quiz',() => {
+      mockAnswers.fill(null);
+      mockPosition = 0;
+      submitted = false;
+      showMock();
+    }));
+  } else {
+    const q = mockData[mockPosition];
+    panel.append(element('p','12 new questions. Choose one answer each. You can go back and change it before submitting. Your score and explanations appear at the end.'));
+    panel.append(element('p','Question ' + (mockPosition+1) + ' of ' + mockData.length));
+    const prompt = element('h3',q.prompt);
+    prompt.lang = q.lang;
+    prompt.tabIndex = -1;
+    panel.append(prompt);
+    const choices = q.choices.map((label,index)=>({label,index}));
+    if (choices.length === 2) choices.sort((a,b)=>a.label === 'True' ? -1 : 1);
+    else choices.push(...choices.splice(0,(mockPosition*3 + 1) % choices.length));
+    const options = document.createElement('div');
+    options.className = 'options';
+    options.setAttribute('role','group');
+    options.setAttribute('aria-label','Answer choices');
+    const last = mockPosition === mockData.length-1;
+    const next = button(last ? 'Submit mock quiz' : 'Next question',() => {
+      if (mockAnswers[mockPosition] === null) return;
+      if (last) submitted = true;
+      else mockPosition++;
+      showMock();
+    });
+    next.className = 'primary';
+    next.disabled = mockAnswers[mockPosition] === null;
+    for (const choice of choices) {
+      const control = button(choice.label,() => {
+        mockAnswers[mockPosition] = choice.label;
+        for (const other of options.children) other.setAttribute('aria-pressed', String(other === control));
+        next.disabled = false;
+      });
+      control.setAttribute('aria-pressed',String(mockAnswers[mockPosition] === choice.label));
+      control.lang = q.optionLang;
+      options.append(control);
+    }
+    panel.append(options);
+    const controls = document.createElement('div');
+    controls.className = 'actions quiz-actions';
+    if (synthesis) controls.append(button('Read question and choices',() => readText([
+      {text:q.prompt,lang:q.lang}, ...choices.map((c,i)=>({text:(i+1)+'. '+c.label,lang:q.optionLang}))
+    ])),button('Stop reading',()=>synthesis.cancel()));
+    if (mockPosition) controls.append(button('Previous question',()=>{mockPosition--; showMock();}));
+    controls.append(next);
+    panel.append(controls);
+    if (focus) prompt.focus();
+    return;
+  }
+  if (focus) heading.focus();
+}
+get('learnMode').addEventListener('click',()=>showLesson(currentTopic));
+get('mockMode').addEventListener('click',()=>showMock());
+showLesson(currentTopic,false);
+
+</script>
+</body></html>

@@ -1,0 +1,85 @@
+name: Toddle school sync
+on:
+  schedule:
+    # Twice-daily UTC fallback safety net (primary hourly Africa/Cairo dispatch runs via Cloudflare Worker)
+    - cron: "13 7,15 * * 0-4"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: academic-generated-files
+  cancel-in-progress: false
+
+jobs:
+  sync-toddle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Pull Toddle updates and archive new attachments
+        shell: bash
+        env:
+          TODDLE_JWT: ${{ secrets.TODDLE_JWT }}
+          TODDLE_REDACT_TERMS: ${{ secrets.TODDLE_REDACT_TERMS }}
+        run: |
+          set +e
+          python3 tools/toddle/sync.py > /tmp/toddle_sync_out.json 2> /tmp/toddle_sync_err.log
+          rc=$?
+          set -e
+          cat /tmp/toddle_sync_err.log >&2
+          cat /tmp/toddle_sync_out.json
+          if grep -q "TODDLE_AUTH_ERROR=" /tmp/toddle_sync_err.log; then
+            echo "::error::TODDLE_JWT rejected (401/403). Run toddle_jwt_trigger.py on pong to refresh the GitHub Actions secret."
+          fi
+          if [[ $rc -ne 0 ]]; then
+            exit $rc
+          fi
+          NEW_PDFS=$(python3 -c 'import json; print(json.load(open("/tmp/toddle_sync_out.json")).get("new_pdfs_count", 0))')
+          CHANGED_SOURCES=$(git status --porcelain -- 'grade-*/**/sources/**' | wc -l | tr -d ' ')
+          echo "NEW_PDFS=$NEW_PDFS" >> "$GITHUB_ENV"
+          echo "CHANGED_SOURCES=$CHANGED_SOURCES" >> "$GITHUB_ENV"
+
+      - name: Extract native text for new/changed sources (no OCR)
+        if: env.CHANGED_SOURCES != '0'
+        run: |
+          git add grade-5 grade-6
+          sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils antiword
+          python3 tools/text/extract.py
+          python3 tools/text/validate_extraction.py
+
+      - name: Commit synced updates, rebase, refresh indexes, and push to main
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add grade-5 grade-6 latest-summary.md docs/text
+          if ! git diff --cached --quiet; then
+            TS=$(date -u +"%Y-%m-%d %H:%M UTC")
+            git commit -m "sync(toddle): automated updates ($TS)"
+            git fetch origin main
+            git rebase origin/main
+            node tools/index/build-indexes.mjs
+            node tools/index/build-indexes.mjs --check
+            node tools/check/academic-index.mjs
+            python3 -I tools/check/content-links.py
+            git add docs/indexes README.md index.html
+            if ! git diff --cached --quiet; then
+              git commit --amend --no-edit
+            fi
+            git push origin HEAD:main
+          else
+            echo "No changes to commit."
+          fi
+

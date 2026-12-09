@@ -1,0 +1,66 @@
+[
+  {
+    "file": "october-test-unit1-arabic.html",
+    "lang": "ar",
+    "dir": "rtl",
+    "title": "مراجعة الدراسات – وطننا العربي",
+    "h1": "🌍 مراجعة الدراسات – الوحدة الأولى: وطننا العربي",
+    "config": "const LANG=\"ar\",HY=false,MODE=\"test\",ONE=-1;"
+  },
+  {
+    "file": "october-test-unit1-english.html",
+    "lang": "en",
+    "dir": "ltr",
+    "title": "Grade 6 Social Studies Test (English)",
+    "h1": "🌍 Social Studies revision – Unit 1: Our Arab World",
+    "config": "const LANG=\"en\",HY=false,MODE=\"test\",ONE=-1;"
+  },
+  {
+    "file": "october-test-unit1-hybrid.html",
+    "lang": "ar",
+    "dir": "rtl",
+    "title": "Grade 6 Social Studies Test",
+    "h1": "🌍 مراجعة الدراسات – الوحدة الأولى: وطننا العربي<br><small>Grade 6 · Social Studies test revision – Arabic with English help</small>",
+    "config": "const LANG=\"ar\",HY=true,MODE=\"test\",ONE=-1;"
+  },
+  {
+    "file": "unit1-lesson1-location-importance-hybrid.html",
+    "lang": "ar",
+    "dir": "rtl",
+    "title": "Lesson 1 – Arab World Location",
+    "h1": "🌍 الدرس الأول: وطننا العربي (الموقع – الأهمية)<br><small>Lesson 1: location and importance – Arabic + English</small>",
+    "config": "const LANG=\"ar\",HY=true,MODE=\"one\",ONE=0;"
+  },
+  {
+    "file": "unit1-lesson2-landforms-hybrid.html",
+    "lang": "ar",
+    "dir": "rtl",
+    "title": "Lesson 2 – Arab World Landforms",
+    "h1": "⛰️ الدرس الثاني: تضاريس وطننا العربي<br><small>Lesson 2: landforms – Arabic + English</small>",
+    "config": "const LANG=\"ar\",HY=true,MODE=\"one\",ONE=1;"
+  },
+  {
+    "file": "unit1-lesson3-climate-plants-hybrid.html",
+    "lang": "ar",
+    "dir": "rtl",
+    "title": "Lesson 3 – Arab World Climate",
+    "h1": "🌦️ الدرس الثالث: المناخ والنبات الطبيعي<br><small>Lesson 3: climate and natural plants – Arabic + English</small>",
+    "config": "const LANG=\"ar\",HY=true,MODE=\"one\",ONE=2;"
+  },
+  {
+    "file": "unit1-lesson4-environmental-challenges-hybrid.html",
+    "lang": "ar",
+    "dir": "rtl",
+    "title": "Lesson 4 – Environmental Challenges",
+    "h1": "🌱 الدرس الرابع: التحديات البيئية في وطننا العربي<br><small>Lesson 4: environmental challenges – Arabic + English</small>",
+    "config": "const LANG=\"ar\",HY=true,MODE=\"one\",ONE=3;"
+  },
+  {
+    "file": "unit1-lessons-hybrid.html",
+    "lang": "ar",
+    "dir": "rtl",
+    "title": "Grade 6 Unit 1 Lessons",
+    "h1": "📚 الوحدة الأولى: وطننا العربي – الدروس الأربعة<br><small>Unit 1, all 4 lessons – explanation, then the 3-model test</small>",
+    "config": "const LANG=\"ar\",HY=true,MODE=\"lessons\",ONE=-1;"
+  }
+]

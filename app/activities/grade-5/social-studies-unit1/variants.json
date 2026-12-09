@@ -1,0 +1,58 @@
+[
+  {
+    "file": "october-test-unit1-arabic.html",
+    "lang": "ar",
+    "dir": "rtl",
+    "title": "مراجعة الدراسات – الوحدة الأولى",
+    "h1": "🇪🇬 مراجعة الدراسات الاجتماعية – الوحدة الأولى: مصر موقع متميز وطبيعة متنوعة",
+    "config": "const LANG=\"ar\",HY=false,MODE=\"test\",ONE=-1;"
+  },
+  {
+    "file": "october-test-unit1-english.html",
+    "lang": "en",
+    "dir": "ltr",
+    "title": "Social Studies Unit 1 Revision",
+    "h1": "🇪🇬 Social Studies revision – Unit 1: Egypt, a special place with varied nature",
+    "config": "const LANG=\"en\",HY=false,MODE=\"test\",ONE=-1;"
+  },
+  {
+    "file": "october-test-unit1-hybrid.html",
+    "lang": "ar",
+    "dir": "rtl",
+    "title": "Social Studies Test – Arabic + English",
+    "h1": "🇪🇬 مراجعة امتحان الدراسات – الوحدة الأولى<br><small>Social Studies test revision – Arabic with English help</small>",
+    "config": "const LANG=\"ar\",HY=true,MODE=\"test\",ONE=-1;"
+  },
+  {
+    "file": "unit1-lesson1-astronomical-location-hybrid.html",
+    "lang": "ar",
+    "dir": "rtl",
+    "title": "Lesson 1 – Egypt's Astronomical Location",
+    "h1": "🌍 الدرس الأول: موقع مصر الفلكي<br><small>Lesson 1: Egypt's astronomical location – Arabic + English</small>",
+    "config": "const LANG=\"ar\",HY=true,MODE=\"one\",ONE=0;"
+  },
+  {
+    "file": "unit1-lesson2-landforms-hybrid.html",
+    "lang": "ar",
+    "dir": "rtl",
+    "title": "Lesson 2 – Egypt's Landforms",
+    "h1": "🏜️ الدرس الثاني: مظاهر سطح مصر<br><small>Lesson 2: Egypt's landforms – Arabic + English</small>",
+    "config": "const LANG=\"ar\",HY=true,MODE=\"one\",ONE=1;"
+  },
+  {
+    "file": "unit1-lesson3-climate-hybrid.html",
+    "lang": "ar",
+    "dir": "rtl",
+    "title": "Lesson 3 – Egypt's Climate",
+    "h1": "⛅ الدرس الثالث: مناخ مصر<br><small>Lesson 3: Egypt's climate – Arabic + English</small>",
+    "config": "const LANG=\"ar\",HY=true,MODE=\"one\",ONE=2;"
+  },
+  {
+    "file": "unit1-lessons-hybrid.html",
+    "lang": "ar",
+    "dir": "rtl",
+    "title": "Unit 1 Lessons – Arabic + English",
+    "h1": "📚 دروس الوحدة الأولى: شرح ثم تقييم<br><small>Unit 1 lesson by lesson – explanation, then the 3-model test</small>",
+    "config": "const LANG=\"ar\",HY=true,MODE=\"lessons\",ONE=-1;"
+  }
+]

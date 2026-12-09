@@ -1,0 +1,635 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Grade 5 · Dec 1 Quick Drill: German &amp; English OL</title>
+<style>
+:root {
+  --bg: #f3f6f4;
+  --surface: #ffffff;
+  --surface-2: #f7faf8;
+  --ink: #132328;
+  --muted: #4c6269;
+  --line: #d4e0dd;
+  --teal: #0d7c74;
+  --teal-soft: #e3f5f2;
+  --teal-border: #a7d9d3;
+  --de: #1f5c8a;
+  --de-soft: #eaf3fa;
+  --de-border: #b6d3ea;
+  --en: #1b6b47;
+  --en-soft: #e4f4ec;
+  --en-border: #abd7c1;
+  --ok: #146c43;
+  --ok-bg: #e7f6ee;
+  --ok-border: #9ed4b8;
+  --warn: #8a4b08;
+  --warn-bg: #fff5e6;
+  --warn-border: #f0c987;
+  --radius: 14px;
+  --shadow: 0 2px 10px rgba(19, 35, 40, .06);
+}
+:root[data-theme="dark"] {
+  --bg: #0e1416;
+  --surface: #161f22;
+  --surface-2: #1d282c;
+  --ink: #e8f1f3;
+  --muted: #98aeb5;
+  --line: #2a3a40;
+  --teal: #2dd4bf;
+  --teal-soft: #103230;
+  --teal-border: #1e5954;
+  --de: #60a5fa;
+  --de-soft: #13253a;
+  --de-border: #254870;
+  --en: #34d399;
+  --en-soft: #113023;
+  --en-border: #205c43;
+  --ok: #4ade80;
+  --ok-bg: #0f2e1d;
+  --ok-border: #1f5c3a;
+  --warn: #fbbf24;
+  --warn-bg: #33230b;
+  --warn-border: #6b4a16;
+  --shadow: 0 2px 12px rgba(0, 0, 0, .38);
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; padding: 0;
+  background: var(--bg); color: var(--ink);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 16px; line-height: 1.55;
+}
+button, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 3px solid var(--teal); outline-offset: 2px; }
+
+.hero {
+  background: linear-gradient(135deg, #10353b 0%, #145447 60%, #19455c 100%);
+  color: #fff;
+  padding: 18px 16px 20px;
+}
+.wrap { max-width: 860px; margin: 0 auto; }
+.top-nav {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 10px; margin-bottom: 10px; flex-wrap: wrap;
+}
+.back-link {
+  display: inline-flex; align-items: center; gap: 6px;
+  color: #e3f5f2; text-decoration: none; font-weight: 700; font-size: .9rem;
+  padding: 5px 10px; border-radius: 9px;
+  background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.22);
+}
+.back-link:hover { background: rgba(255,255,255,.2); }
+.theme-btn {
+  background: rgba(255,255,255,.14); color: #fff;
+  border: 1px solid rgba(255,255,255,.28);
+  border-radius: 9px; padding: 6px 11px; font-size: .84rem; font-weight: 700;
+}
+.kicker {
+  font-size: .78rem; font-weight: 800; text-transform: uppercase;
+  letter-spacing: .06em; color: #9ee8dc;
+}
+h1 { margin: 4px 0 6px; font-size: clamp(1.32rem, 3.6vw, 1.85rem); line-height: 1.2; }
+.sub { margin: 0; font-size: .92rem; color: #d8ece9; }
+
+.sticky-bar {
+  position: sticky; top: 0; z-index: 20;
+  background: var(--surface); border-bottom: 1px solid var(--line);
+  padding: 10px 16px;
+}
+.bar-inner {
+  max-width: 860px; margin: 0 auto;
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
+}
+.tabs { display: flex; gap: 6px; flex-wrap: wrap; }
+.tab-btn {
+  border: 1px solid var(--line); background: var(--surface-2);
+  padding: 6px 12px; border-radius: 999px; font-size: .86rem; font-weight: 800;
+}
+.tab-btn.active { background: var(--teal); color: #fff; border-color: var(--teal); }
+:root[data-theme="dark"] .tab-btn.active { color: #091d1a; }
+
+.score-pill {
+  font-weight: 800; font-size: .9rem;
+  padding: 5px 12px; border-radius: 999px;
+  background: var(--teal-soft); color: var(--teal); border: 1px solid var(--teal-border);
+  margin: 0;
+}
+
+main.wrap { padding: 16px 16px 40px; }
+
+.card {
+  background: var(--surface); border: 1px solid var(--line);
+  border-radius: var(--radius); padding: 15px 16px;
+  box-shadow: var(--shadow); margin-bottom: 14px;
+}
+.card h2 { margin: 0 0 10px; font-size: 1.12rem; }
+
+.cheat-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 10px;
+}
+.rule-box {
+  background: var(--surface-2); border: 1px solid var(--line);
+  border-radius: 11px; padding: 11px 13px;
+}
+.rule-box.de { border-left: 4px solid var(--de); }
+.rule-box.en { border-left: 4px solid var(--en); }
+.rule-tag {
+  display: inline-block; font-size: .72rem; font-weight: 800;
+  text-transform: uppercase; letter-spacing: .04em; margin-bottom: 3px;
+}
+.rule-box.de .rule-tag { color: var(--de); }
+.rule-box.en .rule-tag { color: var(--en); }
+.rule-box h3 { margin: 0 0 5px; font-size: .98rem; }
+.rule-box ul { margin: 0; padding-left: 18px; font-size: .88rem; }
+.rule-box li { margin-bottom: 3px; }
+.ex-line {
+  margin-top: 6px; padding: 6px 8px; border-radius: 7px;
+  background: var(--surface); border: 1px dashed var(--line);
+  font-size: .84rem;
+}
+
+.section-title {
+  margin: 20px 0 10px; font-size: 1.15rem;
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+}
+
+fieldset.q-card {
+  background: var(--surface); border: 1.5px solid var(--line);
+  border-radius: var(--radius); padding: 14px 16px;
+  margin: 0 0 12px; box-shadow: var(--shadow);
+  min-width: 0;
+}
+fieldset.q-card.solved { border-color: var(--ok-border); }
+fieldset.q-card legend {
+  font-weight: 800; font-size: 1rem; padding: 0 4px;
+  line-height: 1.4;
+}
+.q-meta {
+  display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+  margin-bottom: 8px; font-size: .76rem; font-weight: 800;
+}
+.badge {
+  padding: 2px 8px; border-radius: 999px;
+}
+.badge.de { background: var(--de-soft); color: var(--de); border: 1px solid var(--de-border); }
+.badge.en { background: var(--en-soft); color: var(--en); border: 1px solid var(--en-border); }
+.topic-lbl { color: var(--muted); font-weight: 700; }
+
+.opts {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 8px; margin-top: 8px;
+}
+.opts button {
+  text-align: left; padding: 10px 12px; border-radius: 10px;
+  border: 1.5px solid var(--line); background: var(--surface-2);
+  font-weight: 700; font-size: .94rem; min-height: 44px;
+  transition: border-color .12s, background .12s;
+}
+.opts button:hover { border-color: var(--teal); }
+.opts button.is-right {
+  background: var(--ok-bg); border-color: var(--ok-border); color: var(--ok);
+}
+.opts button.is-wrong {
+  background: var(--warn-bg); border-color: var(--warn-border); color: var(--warn);
+}
+
+.fb-msg {
+  margin: 9px 0 4px; font-size: .9rem; font-weight: 700; min-height: 1.3em;
+}
+.fb-msg.ok { color: var(--ok); }
+.fb-msg.warn { color: var(--warn); }
+
+small.cite {
+  display: block; margin-top: 6px; font-size: .78rem; color: var(--muted);
+  overflow-wrap: anywhere;
+}
+small.cite a { color: var(--teal); text-decoration: none; font-weight: 700; }
+small.cite a:hover { text-decoration: underline; }
+
+.tools-row {
+  display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 12px;
+}
+.action-btn {
+  padding: 8px 13px; border-radius: 10px;
+  border: 1px solid var(--line); background: var(--surface);
+  font-weight: 700; font-size: .88rem;
+}
+.action-btn:hover { border-color: var(--teal); }
+.action-btn.danger { color: var(--warn); }
+
+details.misses {
+  background: var(--surface); border: 1px solid var(--line);
+  border-radius: 12px; padding: 10px 14px; margin-top: 12px;
+}
+details.misses summary { font-weight: 800; cursor: pointer; font-size: .92rem; }
+textarea {
+  width: 100%; height: 7.5rem; margin-top: 8px;
+  border-radius: 8px; border: 1px solid var(--line);
+  background: var(--surface-2); padding: 8px; font-family: ui-monospace, monospace; font-size: .82rem;
+}
+.hidden { display: none !important; }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="top-nav">
+      <a class="back-link" href="../../../index.html">← Study Hub</a>
+      <button class="theme-btn" id="theme-toggle" type="button">Dark Mode</button>
+    </div>
+    <div class="kicker">Grade 5 (Gamal) · Tuesday, 1 December 2026</div>
+    <h1>German &amp; English OL · Exam Quick Drill</h1>
+    <p class="sub">Concise rule cards + 18 source-verified practice questions (German Booklet pp. 1–38 &amp; 46–54 · English OL Unit 3 L4–5, Unit 4, Unit 5)</p>
+  </div>
+</header>
+
+<div class="sticky-bar">
+  <div class="bar-inner">
+    <div class="tabs" role="group" aria-label="Filter by subject">
+      <button class="tab-btn active" data-filter="all" type="button">All (18)</button>
+      <button class="tab-btn" data-filter="de" type="button">German (9)</button>
+      <button class="tab-btn" data-filter="en" type="button">English OL (9)</button>
+    </div>
+    <p class="score-pill" id="score" role="status">First try: 0 of 0</p>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <section class="card" aria-label="Quick Rule Cards">
+    <h2>1. Two-Minute Rule &amp; Example Review</h2>
+    <div class="cheat-grid">
+
+      <div class="rule-box de" data-subj="de">
+        <span class="rule-tag">German · pp. 1–17 &amp; 50–54</span>
+        <h3>Greetings, Names, Origin &amp; Residence</h3>
+        <ul>
+          <li><strong>Woher</strong> (from where) → <strong>aus</strong>: <em>Ich komme aus Ägypten / Italien.</em></li>
+          <li><strong>Wo</strong> (where) → <strong>in</strong>: <em>Ich wohne in Aswan / Giza.</em></li>
+          <li><strong>ich</strong> ends in <strong>-e</strong> (<em>heiße, komme, wohne</em>); <strong>du</strong> ends in <strong>-st / -t</strong> (<em>heißt, kommst, wohnst, bist</em>).</li>
+        </ul>
+        <div class="ex-line"><strong>Model (PDF 49 / Prt 50):</strong> A: Woher kommst du? — B: Ich komme aus Italien.</div>
+      </div>
+
+      <div class="rule-box de" data-subj="de">
+        <span class="rule-tag">German · pp. 18–38</span>
+        <h3>Numbers 0–20, Age &amp; mein / meine</h3>
+        <ul>
+          <li>Watch spelling: <strong>16 = sechzehn</strong> (no <em>s</em>), <strong>17 = siebzehn</strong> (no <em>en</em>).</li>
+          <li>Masculine (<em>der Vater, Bruder</em>) → <strong>mein / dein</strong>.</li>
+          <li>Feminine (<em>die Mutter, Schwester</em>) → <strong>meine / deine</strong>.</li>
+        </ul>
+        <div class="ex-line"><strong>Model (PDF 33 / Prt 34):</strong> Wie heißt dein Vater? — Mein Vater heißt Uwe.</div>
+      </div>
+
+      <div class="rule-box en" data-subj="en">
+        <span class="rule-tag">English OL · Unit 4 (PDF 67 &amp; 69)</span>
+        <h3>Prepositions of Time &amp; Trigraphs</h3>
+        <ul>
+          <li><strong>at</strong>: clock times (<em>at 6 a.m.</em>), <em>at lunchtime</em>, <em>at night</em>.</li>
+          <li><strong>in</strong>: <em>in the morning / evening</em>, months (<em>in March</em>), seasons (<em>in summer</em>), years (<em>in 2020</em>).</li>
+          <li><strong>on</strong>: days (<em>on Friday</em>) &amp; dates (<em>on August 14th</em>).</li>
+          <li>Trigraphs: <strong>dge</strong> (<em>bridge, fridge</em>), <strong>tch</strong> (<em>match, watch</em>), <strong>igh</strong> (<em>right, flight</em>).</li>
+        </ul>
+        <div class="ex-line"><strong>Model (PDF 67):</strong> I get up at 6 a.m. · In December, the weather is cold. · On Saturdays…</div>
+      </div>
+
+      <div class="rule-box en" data-subj="en">
+        <span class="rule-tag">English OL · Unit 3 L4–5 &amp; Unit 5 (PDF 52–91)</span>
+        <h3>Past Simple, Comparatives &amp; Prefixes</h3>
+        <ul>
+          <li>Short adj: <strong>-er + than</strong> (<em>cheaper than</em>); <strong>-y → -ier</strong> (<em>happier than</em>).</li>
+          <li>Long adj: <strong>more / less + adj + than</strong> (<em>more valuable than</em>).</li>
+          <li>Irregulars: <em>good → better than</em>, <em>bad → worse than</em>, <em>many/much → more than</em>.</li>
+          <li>Prefixes: <strong>dis-</strong> (<em>dislike</em>), <strong>bi-</strong> (<em>bicycle</em>), <strong>mis-</strong> (<em>mistake</em>).</li>
+        </ul>
+        <div class="ex-line"><strong>Model (PDF 83):</strong> Diamond is more valuable than gold. · This test is better than the last one.</div>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="section-title">
+    <h2 style="margin:0;font-size:1.15rem;">2. Quick Drill (First-Try Scored)</h2>
+    <button class="action-btn danger" id="reset-drill" type="button">Reset drill</button>
+  </div>
+
+  <div id="quiz-root"></div>
+
+  <div class="tools-row">
+    <button class="action-btn" id="read" type="button">Read questions aloud</button>
+    <button class="action-btn" id="stop" type="button">Stop reading</button>
+    <span id="speech" role="status" style="font-size:.86rem;color:var(--muted);"></span>
+  </div>
+
+  <details class="misses">
+    <summary>Missed items on first try (JSON)</summary>
+    <textarea readonly aria-label="Copy missed items"></textarea>
+  </details>
+
+</main>
+
+<script>
+// Theme sync with Study Hub
+(function(){
+  const KEY = "begoodboy-theme";
+  let t = "light";
+  try { t = localStorage.getItem(KEY) || "light"; } catch {}
+  const apply = () => {
+    document.documentElement.dataset.theme = t;
+    document.getElementById("theme-toggle").textContent = t === "dark" ? "Light Mode" : "Dark Mode";
+  };
+  document.getElementById("theme-toggle").onclick = () => {
+    t = t === "dark" ? "light" : "dark";
+    try { localStorage.setItem(KEY, t); } catch {}
+    apply();
+  };
+  apply();
+})();
+
+const SRC_DE = "grade-5/german/sources/booklet-term1.pdf";
+const SRC_EN = "grade-5/english/sources/ordinary-level/ministry/English_language_prim5_t1.pdf";
+const REF_DE = "../../german/sources/booklet-term1.pdf";
+const REF_EN = "../../english/sources/ordinary-level/ministry/English_language_prim5_t1.pdf";
+
+const items = [
+  // --- GERMAN (9 items: verified booklet-term1.pdf pp. 1-38 & 46-54) ---
+  {
+    subj: "de",
+    topic: "German · Sentence Order (Übung 3)",
+    prompt: "Ordne und bilde einen richtigen Satz: „du – heißt – Wie – ?“",
+    options: ["Wie heißt du?", "Du heißt wie?", "Heißt wie du?"],
+    answer: 0,
+    why: "Question word „Wie“ comes first, followed by the verb „heißt“ and „du“.",
+    source: SRC_DE, ref: REF_DE, pdf: 2, printed: 3
+  },
+  {
+    subj: "de",
+    topic: "German · Greetings & Well-being",
+    prompt: "A: „Wie geht's?“ — Welche Antwort passt?",
+    options: ["Danke, gut.", "Ich bin zehn.", "Ich komme aus Kairo."],
+    answer: 0,
+    why: "„Wie geht's?“ asks how you are → „Danke, gut.“",
+    source: SRC_DE, ref: REF_DE, pdf: 9, printed: 10
+  },
+  {
+    subj: "de",
+    topic: "German · Asking Names (Übung 13)",
+    prompt: "A: „Heißt du Julia?“ — B: „Nein, ich _______ Tom.“",
+    options: ["bin", "bist", "heißt"],
+    answer: 0,
+    why: "With „ich“, use „bin“ (or „heiße“): „Nein, ich bin Tom.“",
+    source: SRC_DE, ref: REF_DE, pdf: 12, printed: 13
+  },
+  {
+    subj: "de",
+    topic: "German · Asking Age",
+    prompt: "A: „Wie alt bist du?“ — B: „Ich bin 11 _______ alt.“",
+    options: ["Jahre", "Name", "Morgen"],
+    answer: 0,
+    why: "Age pattern: „Ich bin [number] Jahre alt.“",
+    source: SRC_DE, ref: REF_DE, pdf: 21, printed: 22
+  },
+  {
+    subj: "de",
+    topic: "German · Numbers 13–20",
+    prompt: "Wie schreibt man die Zahl 16 auf Deutsch?",
+    options: ["sechzehn", "sechszehn", "siebzehn"],
+    answer: 0,
+    why: "16 drops the „s“ from sechs → „sechzehn“ (and 17 is „siebzehn“).",
+    source: SRC_DE, ref: REF_DE, pdf: 26, printed: 27
+  },
+  {
+    subj: "de",
+    topic: "German · Possessives (mein / meine)",
+    prompt: "Wie heißt deine Mutter? — „_______ Mutter heißt Mona.“",
+    options: ["Meine", "Mein", "Dein"],
+    answer: 0,
+    why: "„die Mutter“ is feminine, so use „Meine Mutter“ (masculine „der Vater“ uses „Mein“).",
+    source: SRC_DE, ref: REF_DE, pdf: 33, printed: 34
+  },
+  {
+    subj: "de",
+    topic: "German · Colors",
+    prompt: "Welche Farbe hat das Zebra? — „Das Zebra ist weiß und _______ .“",
+    options: ["schwarz", "orange", "rosa"],
+    answer: 0,
+    why: "From the booklet color drill: „Das Zebra ist weiß und schwarz.“",
+    source: SRC_DE, ref: REF_DE, pdf: 36, printed: 37
+  },
+  {
+    subj: "de",
+    topic: "German · Origin (Woher … aus)",
+    prompt: "„_______ kommst du?“ — „Ich komme aus Italien.“",
+    options: ["Woher", "Wo", "Wie alt"],
+    answer: 0,
+    why: "„Woher“ asks where you come from and pairs with „aus“.",
+    source: SRC_DE, ref: REF_DE, pdf: 49, printed: 50
+  },
+  {
+    subj: "de",
+    topic: "German · Residence & Conjugation (Übung 33)",
+    prompt: "Wähle aus: „Wo _______ du?“ — „Ich _______ in Aswan.“",
+    options: ["wohnst / wohne", "wohne / wohnst", "wohnt / wohne"],
+    answer: 0,
+    why: "„du wohnst“ (-st) and „ich wohne“ (-e).",
+    source: SRC_DE, ref: REF_DE, pdf: 52, printed: 53
+  },
+
+  // --- ENGLISH O.L. (9 items: verified English_language_prim5_t1.pdf Units 3-5) ---
+  {
+    subj: "en",
+    topic: "English OL · Unit 3 Vocabulary",
+    prompt: "Extreme weather such as a flood or wildfire can _______ homes and farms.",
+    options: ["damage", "leap", "whisper"],
+    answer: 0,
+    why: "Unit 3 Review: Extreme weather can damage homes and farms.",
+    source: SRC_EN, ref: REF_EN, pdf: 59, printed: 59
+  },
+  {
+    subj: "en",
+    topic: "English OL · Unit 3 Past Simple",
+    prompt: "Yesterday, a big storm _______ our town, so we stayed safely indoors.",
+    options: ["hit", "hits", "hitting"],
+    answer: 0,
+    why: "„Yesterday“ signals Past Simple; the past tense of „hit“ is „hit“.",
+    source: SRC_EN, ref: REF_EN, pdf: 52, printed: 52
+  },
+  {
+    subj: "en",
+    topic: "English OL · Unit 4 Prepositions of Time",
+    prompt: "I was born _______ March, and my birthday is _______ August 14th.",
+    options: ["in / on", "on / in", "at / on"],
+    answer: 0,
+    why: "Use „in“ with months (in March) and „on“ with exact dates (on August 14th).",
+    source: SRC_EN, ref: REF_EN, pdf: 67, printed: 67
+  },
+  {
+    subj: "en",
+    topic: "English OL · Unit 4 Prepositions of Time",
+    prompt: "We meet our friends at the club _______ lunchtime and play football _______ 5 p.m.",
+    options: ["at / at", "in / on", "on / at"],
+    answer: 0,
+    why: "Use „at“ with mealtimes (at lunchtime) and clock times (at 5 p.m.).",
+    source: SRC_EN, ref: REF_EN, pdf: 67, printed: 67
+  },
+  {
+    subj: "en",
+    topic: "English OL · Unit 4 Trigraphs",
+    prompt: "Which word contains the trigraph that sounds like /j/ (as in „bridge“)?",
+    options: ["fridge", "flight", "watch"],
+    answer: 0,
+    why: "The trigraph „dge“ in „fridge“ and „bridge“ sounds like /j/.",
+    source: SRC_EN, ref: REF_EN, pdf: 69, printed: 69
+  },
+  {
+    subj: "en",
+    topic: "English OL · Unit 5 Comparative Adjectives",
+    prompt: "Diamond is _______ than gold.",
+    options: ["more valuable", "valuabler", "most valuable"],
+    answer: 0,
+    why: "For long adjectives (2+ syllables), use „more + adjective + than“.",
+    source: SRC_EN, ref: REF_EN, pdf: 83, printed: 83
+  },
+  {
+    subj: "en",
+    topic: "English OL · Unit 5 Irregular Comparatives",
+    prompt: "This test is _______ than the last one.",
+    options: ["better", "more good", "gooder"],
+    answer: 0,
+    why: "„good“ has an irregular comparative form: „better than“.",
+    source: SRC_EN, ref: REF_EN, pdf: 83, printed: 83
+  },
+  {
+    subj: "en",
+    topic: "English OL · Unit 5 Story Vocabulary",
+    prompt: "In „Just Watch!“, goods carried by a large ship are called _______ .",
+    options: ["cargo", "digger", "path"],
+    answer: 0,
+    why: "Lesson 3 vocabulary: cargo = goods which are carried by a large ship.",
+    source: SRC_EN, ref: REF_EN, pdf: 85, printed: 85
+  },
+  {
+    subj: "en",
+    topic: "English OL · Unit 5 Prefixes",
+    prompt: "True or False: Adding the prefix „mis-“ to „take“ forms „mistake“.",
+    options: ["True", "False"],
+    answer: 0,
+    why: "Unit 5 Self-Assessment prefixes: dis- (dislike), bi- (bicycle), mis- (mistake).",
+    source: SRC_EN, ref: REF_EN, pdf: 91, printed: 91
+  }
+];
+
+const STORE_KEY = "revision:grade-5/revision/2026-12-01/german-english-quick-drill";
+let first = {};
+try { first = JSON.parse(localStorage.getItem(STORE_KEY)) || {}; } catch {}
+
+const root = document.getElementById("quiz-root");
+const esc = s => String(s).replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;");
+
+root.innerHTML = items.map((q, i) => {
+  const badge = q.subj === "de" ? '<span class="badge de">German</span>' : '<span class="badge en">English OL</span>';
+  const btns = q.options.map((o, k) => `<button type="button" data-answer="${k}">${esc(o)}</button>`).join("");
+  return `<fieldset class="q-card" data-item="${i}" data-subj="${q.subj}">
+    <div class="q-meta">${badge}<span class="topic-lbl">Q${i+1} · ${esc(q.topic)}</span></div>
+    <legend>${esc(q.prompt)}</legend>
+    <div class="opts">${btns}</div>
+    <p class="fb-msg" aria-live="polite"></p>
+    <small class="cite"><a href="${q.ref}#page=${q.pdf}">${esc(q.source.split("/").pop())} · PDF ${q.pdf} · printed ${q.printed}</a></small>
+  </fieldset>`;
+}).join("");
+
+function refresh() {
+  const ids = Object.keys(first).filter(i => items[i] && items[i].prompt === first[i].prompt && items[i].type !== "recall");
+  document.querySelector("#score").textContent = "First try: " + ids.filter(i => first[i].right).length + " of " + ids.length;
+  document.querySelector("textarea").value = JSON.stringify(
+    ids.filter(i => !first[i].right).map(i => ({
+      prompt: items[i].prompt,
+      pdf: items[i].pdf,
+      printed: items[i].printed,
+      source: items[i].source
+    })),
+    null,
+    2
+  );
+}
+
+for (const group of document.querySelectorAll("fieldset[data-item]")) {
+  const i = group.dataset.item;
+  const q = items[i];
+  const msg = group.querySelector(".fb-msg");
+  group.onclick = e => {
+    if (!e.target.matches("button[data-answer]")) return;
+    const chosen = Number(e.target.dataset.answer);
+    const right = chosen === q.answer;
+    if (first[i]?.prompt !== q.prompt) {
+      first[i] = { prompt: q.prompt, right };
+      try { localStorage.setItem(STORE_KEY, JSON.stringify(first)); } catch {}
+    }
+    group.querySelectorAll("button[data-answer]").forEach(b => b.classList.remove("is-right", "is-wrong"));
+    if (right) {
+      e.target.classList.add("is-right");
+      group.classList.add("solved");
+      msg.className = "fb-msg ok";
+      msg.textContent = "Correct. " + q.why;
+    } else {
+      e.target.classList.add("is-wrong");
+      msg.className = "fb-msg warn";
+      msg.textContent = "Check the source page and try again.";
+    }
+    refresh();
+  };
+}
+
+// Subject filter tabs
+document.querySelectorAll(".tab-btn").forEach(btn => {
+  btn.onclick = () => {
+    const f = btn.dataset.filter;
+    document.querySelectorAll(".tab-btn").forEach(b => b.classList.toggle("active", b === btn));
+    document.querySelectorAll("[data-subj]").forEach(el => {
+      el.classList.toggle("hidden", f !== "all" && el.dataset.subj !== f);
+    });
+  };
+});
+
+// Reset drill
+document.getElementById("reset-drill").onclick = () => {
+  first = {};
+  try { localStorage.removeItem(STORE_KEY); } catch {}
+  document.querySelectorAll("fieldset[data-item]").forEach(g => {
+    g.classList.remove("solved");
+    g.querySelectorAll("button[data-answer]").forEach(b => b.classList.remove("is-right", "is-wrong"));
+    const m = g.querySelector(".fb-msg");
+    m.className = "fb-msg";
+    m.textContent = "";
+  });
+  refresh();
+};
+
+// Offline speech synthesis
+document.querySelector("#read").onclick = () => {
+  const synth = window.speechSynthesis;
+  const visible = Array.from(document.querySelectorAll("fieldset[data-item]:not(.hidden) legend")).map(e => e.textContent);
+  if (!synth || !visible.length) {
+    document.querySelector("#speech").textContent = "Offline speech is unavailable.";
+    return;
+  }
+  synth.cancel();
+  const u = new SpeechSynthesisUtterance(visible.join(". "));
+  u.lang = "en";
+  synth.speak(u);
+  document.querySelector("#speech").textContent = "Reading visible questions...";
+};
+document.querySelector("#stop").onclick = () => {
+  window.speechSynthesis?.cancel();
+  document.querySelector("#speech").textContent = "";
+};
+
+refresh();
+</script>
+</body>
+</html>

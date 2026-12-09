@@ -1,0 +1,3392 @@
+{
+  "meta": {
+    "grade": "5",
+    "subject": "science",
+    "created": "2026-12-03",
+    "title": "Grade 5 science question bank: lessons 3-4 to 6-3, Term 1",
+    "sheet": "tools/source/revision/grade-5-science-2026-12-02-monthly-review.json",
+    "howMade": "Questions from the binder homework pages and the Ministry assessment book that have no printed answer key. Each answer is stated on a binder lesson page (or shown there in a labelled picture), cited with the question page; every cited page was checked on its image. Question types other than multiple choice and True/False were converted; convertedFrom says how.",
+    "check": "node tools/check/question-bank.mjs tools/source/revision/grade-5-science-question-bank.json"
+  },
+  "items": [
+    {
+      "id": "g5-hb-01",
+      "type": "tf",
+      "stem": "Seeds need an appropriate temperature to germinate.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "reason": "Seeds need an appropriate temperature (warmth) to germinate. (binder page 26)",
+      "back": {
+        "part": "p1-germination",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 5), homework pages",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 54,
+          "printed": "80",
+          "offset": 26,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 1,
+          "printed": "26",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Seeds need an appropriate temperature (warmth) to germinate.",
+      "convertedFrom": "HW pdf 54 True/False 1, kept as TF",
+      "group": "binder homework",
+      "chapter": "Chapter 3, lessons 3-4 and 3-5, germination",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g5-hb-02",
+      "type": "mcq",
+      "stem": "Plants need ___ to grow healthy after germination.",
+      "options": [
+        "darkness",
+        "sunlight",
+        "stones"
+      ],
+      "answer": 1,
+      "reason": "Plants need sunlight to grow well after they germinate. (binder page 29)",
+      "back": {
+        "part": "p2-growth",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 5), homework pages",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 57,
+          "printed": "83",
+          "offset": 26,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 4,
+          "printed": "29",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Plants need sunlight to grow well after they germinate.",
+      "convertedFrom": "HW pdf 57 Choose 1, dropped one option",
+      "group": "binder homework",
+      "chapter": "Chapter 4, conditions for growth",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g5-hb-03",
+      "type": "mcq",
+      "stem": "Sunlight helps plants make their own ___ needed for growth.",
+      "options": [
+        "water",
+        "food",
+        "soil"
+      ],
+      "answer": 1,
+      "reason": "Sunlight helps plants make their own food, which they need for growth. (binder page 29)",
+      "back": {
+        "part": "p2-growth",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 5), homework pages",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 57,
+          "printed": "83",
+          "offset": 26,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 4,
+          "printed": "29",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "it helps plants make their own food, which they need for growth",
+      "convertedFrom": "HW pdf 57 Choose 2, dropped one option",
+      "group": "binder homework",
+      "chapter": "Chapter 4, conditions for growth",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g5-hb-04",
+      "type": "mcq",
+      "stem": "Plants that get enough sunlight usually have ___ leaves.",
+      "options": [
+        "white",
+        "colorless",
+        "dark green"
+      ],
+      "answer": 2,
+      "reason": "Plants that receive enough sunlight usually have dark green leaves. (binder page 29)",
+      "back": {
+        "part": "p2-growth",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 5), homework pages",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 57,
+          "printed": "83",
+          "offset": 26,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 4,
+          "printed": "29",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Plants that receive enough sunlight usually have: Dark green leaves",
+      "convertedFrom": "HW pdf 57 Choose 3, dropped one option",
+      "group": "binder homework",
+      "chapter": "Chapter 4, conditions for growth",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g5-hb-05",
+      "type": "mcq",
+      "stem": "Plants that get enough sunlight usually develop ___ stems.",
+      "options": [
+        "thin and weak",
+        "thick and strong",
+        "soft and yellow"
+      ],
+      "answer": 1,
+      "reason": "Plants with enough sunlight have thick, strong stems. (binder page 29)",
+      "back": {
+        "part": "p2-growth",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 5), homework pages",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 57,
+          "printed": "83",
+          "offset": 26,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 4,
+          "printed": "29",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Thick, strong stems",
+      "convertedFrom": "HW pdf 57 Choose 4, dropped one option",
+      "group": "binder homework",
+      "chapter": "Chapter 4, conditions for growth",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g5-hb-06",
+      "type": "mcq",
+      "stem": "Which plant is expected to grow healthier?",
+      "options": [
+        "A plant kept in complete darkness",
+        "A plant kept in a refrigerator",
+        "A plant that gets enough sunlight"
+      ],
+      "answer": 2,
+      "reason": "Sunlight helps plants make food and grow healthily after germination. (binder page 29)",
+      "back": {
+        "part": "p2-growth",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 5), homework pages",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 57,
+          "printed": "83",
+          "offset": 26,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 4,
+          "printed": "29",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Sunlight helps plants make food and grow healthily after germination.",
+      "convertedFrom": "HW pdf 57 Choose 5, dropped one option",
+      "group": "binder homework",
+      "chapter": "Chapter 4, conditions for growth",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g5-hb-07",
+      "type": "mcq",
+      "stem": "Plants use the food they make for ___.",
+      "options": [
+        "making sunlight",
+        "keeping warm",
+        "growth"
+      ],
+      "answer": 2,
+      "reason": "Sunlight helps plants make their own food, which they need for growth. (binder page 29)",
+      "back": {
+        "part": "p2-growth",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 5), homework pages",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 57,
+          "printed": "83",
+          "offset": 26,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 4,
+          "printed": "29",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "make their own food, which they need for growth",
+      "convertedFrom": "HW pdf 57 Complete 3, 3 options",
+      "group": "binder homework",
+      "chapter": "Chapter 4, conditions for growth",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g5-hb-08",
+      "type": "tf",
+      "stem": "Plants that receive enough sunlight usually have dark green leaves.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "reason": "Plants that receive enough sunlight usually have dark green leaves. (binder page 29)",
+      "back": {
+        "part": "p2-growth",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 5), homework pages",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 58,
+          "printed": "84",
+          "offset": 26,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 4,
+          "printed": "29",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Plants that receive enough sunlight usually have: Dark green leaves",
+      "convertedFrom": "HW pdf 58 True/False 3, kept as TF",
+      "group": "binder homework",
+      "chapter": "Chapter 4, conditions for growth",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g5-hb-09",
+      "type": "tf",
+      "stem": "Sunlight is important for healthy plant growth.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "reason": "Sunlight helps plants make food and grow healthily after germination. (binder page 29)",
+      "back": {
+        "part": "p2-growth",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 5), homework pages",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 58,
+          "printed": "84",
+          "offset": 26,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 4,
+          "printed": "29",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Sunlight helps plants make food and grow healthily after germination.",
+      "convertedFrom": "HW pdf 58 True/False 5, kept as TF",
+      "group": "binder homework",
+      "chapter": "Chapter 4, conditions for growth",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g5-hb-10",
+      "type": "mcq",
+      "stem": "What happens when a plant receives enough sunlight?",
+      "options": [
+        "It develops greener leaves and stronger stems",
+        "It develops paler leaves and weaker stems",
+        "It stops making its own food"
+      ],
+      "answer": 0,
+      "reason": "Plants that receive sunlight develop greener leaves and stronger stems. (binder page 29)",
+      "back": {
+        "part": "p2-growth",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 5), homework pages",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 58,
+          "printed": "84",
+          "offset": 26,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 4,
+          "printed": "29",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Plants that receive sunlight develop greener leaves and stronger stems.",
+      "convertedFrom": "HW pdf 58 What happens 1, MCQ",
+      "group": "binder homework",
+      "chapter": "Chapter 4, conditions for growth",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g5-hb-11",
+      "type": "mcq",
+      "stem": "Plants need ___ from the soil to grow bigger and stronger.",
+      "options": [
+        "darkness",
+        "nutrients",
+        "stones"
+      ],
+      "answer": 1,
+      "reason": "Plants need nutrients from the soil to grow bigger and stronger. (binder page 30)",
+      "back": {
+        "part": "p2-growth",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 5), homework pages",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 59,
+          "printed": "85",
+          "offset": 26,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 5,
+          "printed": "30",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Plants need nutrients from the soil to grow bigger and stronger.",
+      "convertedFrom": "HW pdf 59 Choose 1, dropped one option",
+      "group": "binder homework",
+      "chapter": "Chapter 4, conditions for growth",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g5-hb-12",
+      "type": "mcq",
+      "stem": "What does fertilizer help plants do?",
+      "options": [
+        "Stop growing",
+        "Become smaller",
+        "Grow bigger and stronger"
+      ],
+      "answer": 2,
+      "reason": "Fertilizer provides nutrients that help plants grow bigger and stronger. (binder page 30)",
+      "back": {
+        "part": "p2-growth",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 5), homework pages",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 59,
+          "printed": "85",
+          "offset": 26,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 5,
+          "printed": "30",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Fertilizer provides nutrients that help plants grow bigger and stronger.",
+      "convertedFrom": "HW pdf 59 Choose 3, dropped one option",
+      "group": "binder homework",
+      "chapter": "Chapter 4, conditions for growth",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g5-hb-13",
+      "type": "mcq",
+      "stem": "Plants grown with the right amount of fertilizer may develop ___ leaves.",
+      "options": [
+        "fewer",
+        "larger",
+        "smaller"
+      ],
+      "answer": 1,
+      "reason": "With the right amount of fertilizer plants can develop larger leaves. (binder page 30)",
+      "back": {
+        "part": "p2-growth",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 5), homework pages",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 59,
+          "printed": "85",
+          "offset": 26,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 5,
+          "printed": "30",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "they can develop larger leaves, stronger stems, and greater height.",
+      "convertedFrom": "HW pdf 59 Choose 4, dropped one option",
+      "group": "binder homework",
+      "chapter": "Chapter 4, conditions for growth",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g5-hb-14",
+      "type": "mcq",
+      "stem": "Plants grown with fertilizer may develop ___ stems.",
+      "options": [
+        "weaker",
+        "thinner",
+        "stronger"
+      ],
+      "answer": 2,
+      "reason": "With the right amount of fertilizer plants can develop stronger stems. (binder page 30)",
+      "back": {
+        "part": "p2-growth",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 5), homework pages",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 59,
+          "printed": "85",
+          "offset": 26,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 5,
+          "printed": "30",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "they can develop larger leaves, stronger stems, and greater height.",
+      "convertedFrom": "HW pdf 59 Choose 5, dropped one option",
+      "group": "binder homework",
+      "chapter": "Chapter 4, conditions for growth",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g5-hb-15",
+      "type": "mcq",
+      "stem": "Which plant is expected to grow bigger?",
+      "options": [
+        "A plant kept in a refrigerator",
+        "A plant kept without sunlight",
+        "A plant that gets the right amount of fertilizer"
+      ],
+      "answer": 2,
+      "reason": "Fertilizer provides nutrients that help plants grow bigger and stronger. (binder page 30)",
+      "back": {
+        "part": "p2-growth",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 5), homework pages",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 59,
+          "printed": "85",
+          "offset": 26,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 5,
+          "printed": "30",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Fertilizer provides nutrients that help plants grow bigger and stronger.",
+      "convertedFrom": "HW pdf 59 Choose 6, dropped one option",
+      "group": "binder homework",
+      "chapter": "Chapter 4, conditions for growth",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g5-hb-16",
+      "type": "mcq",
+      "stem": "Fertilizer provides plants with ___.",
+      "options": [
+        "darkness",
+        "shadows",
+        "nutrients"
+      ],
+      "answer": 2,
+      "reason": "Fertilizer provides nutrients that help plants grow bigger and stronger. (binder page 30)",
+      "back": {
+        "part": "p2-growth",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 5), homework pages",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 59,
+          "printed": "85",
+          "offset": 26,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 5,
+          "printed": "30",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Fertilizer provides nutrients that help plants grow bigger and stronger.",
+      "convertedFrom": "HW pdf 59 Complete 2, 3 options",
+      "group": "binder homework",
+      "chapter": "Chapter 4, conditions for growth",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g5-hb-17",
+      "type": "mcq",
+      "stem": "Which term fits: substances that plants need to grow bigger and stronger?",
+      "options": [
+        "nutrients",
+        "pollen",
+        "stamen"
+      ],
+      "answer": 0,
+      "reason": "Plants need nutrients from the soil to grow bigger and stronger. (binder page 30)",
+      "back": {
+        "part": "p2-growth",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 5), homework pages",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 59,
+          "printed": "85",
+          "offset": 26,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 5,
+          "printed": "30",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Plants need nutrients from the soil to grow bigger and stronger.",
+      "convertedFrom": "HW pdf 59 Scientific term 1, 3 terms",
+      "group": "binder homework",
+      "chapter": "Chapter 4, conditions for growth",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g5-hb-18",
+      "type": "tf",
+      "stem": "Fertilizer provides nutrients for plants.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "reason": "Fertilizer provides nutrients that help plants grow bigger and stronger. (binder page 30)",
+      "back": {
+        "part": "p2-growth",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 5), homework pages",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 60,
+          "printed": "86",
+          "offset": 26,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 5,
+          "printed": "30",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Fertilizer provides nutrients that help plants grow bigger and stronger.",
+      "convertedFrom": "HW pdf 60 True/False 2, kept as TF",
+      "group": "binder homework",
+      "chapter": "Chapter 4, conditions for growth",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g5-hb-19",
+      "type": "tf",
+      "stem": "Fertilizer can help plants develop larger leaves and stronger stems.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "reason": "Plants with the right amount of fertilizer can develop larger leaves, stronger stems and greater height. (binder page 30)",
+      "back": {
+        "part": "p2-growth",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 5), homework pages",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 60,
+          "printed": "86",
+          "offset": 26,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 5,
+          "printed": "30",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "they can develop larger leaves, stronger stems, and greater height.",
+      "convertedFrom": "HW pdf 60 True/False 3, kept as TF",
+      "group": "binder homework",
+      "chapter": "Chapter 4, conditions for growth",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g5-hb-20",
+      "type": "mcq",
+      "stem": "What happens when a plant receives the right amount of fertilizer along with water and sunlight?",
+      "options": [
+        "It develops smaller leaves and weaker stems",
+        "It develops larger leaves and stronger stems",
+        "It stops growing taller"
+      ],
+      "answer": 1,
+      "reason": "Plants can develop larger leaves, stronger stems and greater height. (binder page 30)",
+      "back": {
+        "part": "p2-growth",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 5), homework pages",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 60,
+          "printed": "86",
+          "offset": 26,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 5,
+          "printed": "30",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "they can develop larger leaves, stronger stems, and greater height.",
+      "convertedFrom": "HW pdf 60 What happens 1, MCQ",
+      "group": "binder homework",
+      "chapter": "Chapter 4, conditions for growth",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g5-hb-21",
+      "type": "mcq",
+      "stem": "The male flower has a ___ in its center.",
+      "options": [
+        "pistil",
+        "fruit",
+        "stamen"
+      ],
+      "answer": 2,
+      "reason": "Male flower: it has a stamen in the center and makes yellow pollen. (binder page 33)",
+      "back": {
+        "part": "p3-flowers",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 5), homework pages",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 61,
+          "printed": "87",
+          "offset": 26,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 8,
+          "printed": "33",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Male flower: It has a stamen in the center and makes yellow pollen.",
+      "convertedFrom": "HW pdf 61 Choose 2, dropped one option",
+      "group": "binder homework",
+      "chapter": "Chapter 5, from flower to fruit",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g5-hb-22",
+      "type": "mcq",
+      "stem": "The female flower has a ___ in its center.",
+      "options": [
+        "stamen",
+        "pollen",
+        "pistil"
+      ],
+      "answer": 2,
+      "reason": "Female flower: it has a pistil in the center and a swelling at the base. (binder page 33)",
+      "back": {
+        "part": "p3-flowers",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 5), homework pages",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 61,
+          "printed": "87",
+          "offset": 26,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 8,
+          "printed": "33",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Female flower: It has a pistil in the center and a swelling at the base",
+      "convertedFrom": "HW pdf 61 Choose 3, dropped one option",
+      "group": "binder homework",
+      "chapter": "Chapter 5, from flower to fruit",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g5-hb-23",
+      "type": "mcq",
+      "stem": "The yellow powder made by the male flower is called ___.",
+      "options": [
+        "nectar",
+        "pollen",
+        "soil"
+      ],
+      "answer": 1,
+      "reason": "The male flower has a stamen and makes yellow pollen. (binder page 33)",
+      "back": {
+        "part": "p3-flowers",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 5), homework pages",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 61,
+          "printed": "87",
+          "offset": 26,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 8,
+          "printed": "33",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "It has a stamen in the center and makes yellow pollen.",
+      "convertedFrom": "HW pdf 61 Choose 4, dropped one option",
+      "group": "binder homework",
+      "chapter": "Chapter 5, from flower to fruit",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g5-hb-24",
+      "type": "mcq",
+      "stem": "Which flower has a swelling at its base?",
+      "options": [
+        "Male flower",
+        "Both flowers",
+        "Female flower"
+      ],
+      "answer": 2,
+      "reason": "The female flower has a swelling at the base that will become a fruit. (binder page 33)",
+      "back": {
+        "part": "p3-flowers",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 5), homework pages",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 61,
+          "printed": "87",
+          "offset": 26,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 8,
+          "printed": "33",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "a swelling at the base of the flower that will become a fruit.",
+      "convertedFrom": "HW pdf 61 Choose 5, dropped one option",
+      "group": "binder homework",
+      "chapter": "Chapter 5, from flower to fruit",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g5-hb-25",
+      "type": "mcq",
+      "stem": "What will the swelling at the base of the female flower become?",
+      "options": [
+        "A fruit",
+        "A leaf",
+        "A root"
+      ],
+      "answer": 0,
+      "reason": "The swelling at the base of the female flower will become a fruit. (binder page 33)",
+      "back": {
+        "part": "p3-flowers",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 5), homework pages",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 61,
+          "printed": "87",
+          "offset": 26,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 8,
+          "printed": "33",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "a swelling at the base of the flower that will become a fruit.",
+      "convertedFrom": "HW pdf 61 Choose 6, dropped one option",
+      "group": "binder homework",
+      "chapter": "Chapter 5, from flower to fruit",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g5-hb-26",
+      "type": "mcq",
+      "stem": "A microscope is used to make very ___ things look bigger.",
+      "options": [
+        "heavy",
+        "tiny",
+        "loud"
+      ],
+      "answer": 1,
+      "reason": "A microscope is used to make very tiny things bigger or larger. (binder page 34)",
+      "back": {
+        "part": "p3-flowers",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 5), homework pages",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 63,
+          "printed": "89",
+          "offset": 26,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 9,
+          "printed": "34",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "A microscope is used to make very tiny things bigger or larger",
+      "convertedFrom": "HW pdf 63 Choose 1, dropped one option",
+      "group": "binder homework",
+      "chapter": "Chapter 5, from flower to fruit",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g5-hb-27",
+      "type": "mcq",
+      "stem": "The ___ lens magnifies the sample.",
+      "options": [
+        "reflector",
+        "objective",
+        "clips"
+      ],
+      "answer": 1,
+      "reason": "Objective lens - magnifies the sample. (binder page 34)",
+      "back": {
+        "part": "p3-flowers",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 5), homework pages",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 63,
+          "printed": "89",
+          "offset": 26,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 9,
+          "printed": "34",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Objective lens — magnifies the sample.",
+      "convertedFrom": "HW pdf 63 Complete 1, 3 options (book names objective lens)",
+      "group": "binder homework",
+      "chapter": "Chapter 5, from flower to fruit",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g5-hb-28",
+      "type": "mcq",
+      "stem": "Which microscope part supports the slide?",
+      "options": [
+        "Reflector",
+        "Adjustment knob",
+        "Stage"
+      ],
+      "answer": 2,
+      "reason": "Stage - supports the slide. (binder page 34)",
+      "back": {
+        "part": "p3-flowers",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 5), homework pages",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 63,
+          "printed": "89",
+          "offset": 26,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 9,
+          "printed": "34",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Stage — supports the slide.",
+      "convertedFrom": "HW pdf 63 Complete 3, 3 options",
+      "group": "binder homework",
+      "chapter": "Chapter 5, from flower to fruit",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g5-hb-29",
+      "type": "mcq",
+      "stem": "Which term fits: something to observe held between two pieces of glass?",
+      "options": [
+        "eyepiece lens",
+        "stage",
+        "prepared slide"
+      ],
+      "answer": 2,
+      "reason": "A prepared slide is something you want to observe, held between two pieces of glass. (binder page 34)",
+      "back": {
+        "part": "p3-flowers",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 5), homework pages",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 64,
+          "printed": "90",
+          "offset": 26,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 9,
+          "printed": "34",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "held between two pieces of glass to make it easy to look at.",
+      "convertedFrom": "HW pdf 64 Scientific term 2, 3 terms",
+      "group": "binder homework",
+      "chapter": "Chapter 5, from flower to fruit",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g5-hc-01",
+      "type": "mcq",
+      "stem": "Pollen comes from which kind of flower?",
+      "options": [
+        "The female flower",
+        "A young flower",
+        "The male flower"
+      ],
+      "answer": 2,
+      "reason": "Pollen from a male flower attaches to the tip of a pistil in a female flower. (binder page 35)",
+      "back": {
+        "part": "p4-pollination",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 5), homework pages",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 65,
+          "printed": "91",
+          "offset": 26,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 10,
+          "printed": "35",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "pollen from a male flower attaches to the tip of a pistil",
+      "convertedFrom": "PDF 65 Q2 choose, dropped one option",
+      "group": "binder homework",
+      "chapter": "Chapter 5, from flower to fruit",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g5-hc-02",
+      "type": "mcq",
+      "stem": "Pollen attaches to the ___ of the female flower.",
+      "options": [
+        "petal",
+        "pistil",
+        "sepal"
+      ],
+      "answer": 1,
+      "reason": "Pollen attaches to the tip of a pistil in a female flower. (binder page 35)",
+      "back": {
+        "part": "p4-pollination",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 5), homework pages",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 65,
+          "printed": "91",
+          "offset": 26,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 10,
+          "printed": "35",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "attaches to the tip of a pistil in a female flower",
+      "convertedFrom": "PDF 65 Q3 choose, dropped one option",
+      "group": "binder homework",
+      "chapter": "Chapter 5, from flower to fruit",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g5-hc-03",
+      "type": "mcq",
+      "stem": "What can carry pollen from one luffa flower to another?",
+      "options": [
+        "Bees",
+        "Rocks",
+        "Roots"
+      ],
+      "answer": 0,
+      "reason": "Bees and other insects carry pollen from one flower to another. (binder page 35)",
+      "back": {
+        "part": "p4-pollination",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 5), homework pages",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 65,
+          "printed": "91",
+          "offset": 26,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 10,
+          "printed": "35",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Bees and other insects carry pollen from one flower to another",
+      "convertedFrom": "PDF 65 Q4 choose, dropped one option",
+      "group": "binder homework",
+      "chapter": "Chapter 5, from flower to fruit",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g5-hc-04",
+      "type": "mcq",
+      "stem": "After pollination, the swelling at the base of the female flower develops into a ___.",
+      "options": [
+        "root",
+        "fruit",
+        "leaf"
+      ],
+      "answer": 1,
+      "reason": "After pollination, the base of the pistil becomes a fruit. (binder page 35)",
+      "back": {
+        "part": "p4-pollination",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 5), homework pages",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 65,
+          "printed": "91",
+          "offset": 26,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 10,
+          "printed": "35",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "the base of the pistil becomes a fruit",
+      "convertedFrom": "PDF 65 Q5 choose, dropped one option",
+      "group": "binder homework",
+      "chapter": "Chapter 5, from flower to fruit",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g5-hc-05",
+      "type": "mcq",
+      "stem": "What grows inside the fruit after pollination?",
+      "options": [
+        "Seeds",
+        "Roots",
+        "Flowers"
+      ],
+      "answer": 0,
+      "reason": "Seeds develop inside the fruit. (binder page 35)",
+      "back": {
+        "part": "p4-pollination",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 5), homework pages",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 65,
+          "printed": "91",
+          "offset": 26,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 10,
+          "printed": "35",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "4. Seeds develop inside the fruit",
+      "convertedFrom": "PDF 65 Q6 choose, dropped one option",
+      "group": "binder homework",
+      "chapter": "Chapter 5, from flower to fruit",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g5-hc-06",
+      "type": "mcq",
+      "stem": "Seeds can sprout and grow into new ___.",
+      "options": [
+        "fruits",
+        "plants",
+        "bags"
+      ],
+      "answer": 1,
+      "reason": "Seeds sprout and grow into new plants. (binder page 35)",
+      "back": {
+        "part": "p4-pollination",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 5), homework pages",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 66,
+          "printed": "92",
+          "offset": 26,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 10,
+          "printed": "35",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "5. Seeds sprout and grow into new plants",
+      "convertedFrom": "PDF 66 Complete Q5, 3 options",
+      "group": "binder homework",
+      "chapter": "Chapter 5, from flower to fruit",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g5-hc-07",
+      "type": "mcq",
+      "stem": "In the steps of how a fruit grows, which step comes first?",
+      "options": [
+        "Pollen reaches the pistil",
+        "Seeds develop inside the fruit",
+        "Seeds sprout and grow into new plants"
+      ],
+      "answer": 0,
+      "reason": "Step 1 is that pollen reaches the pistil. (binder page 35)",
+      "back": {
+        "part": "p4-pollination",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 5), homework pages",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 66,
+          "printed": "92",
+          "offset": 26,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 10,
+          "printed": "35",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "1. Pollen reaches the pistil",
+      "convertedFrom": "PDF 66 Arrange in order, asked as first step",
+      "group": "binder homework",
+      "chapter": "Chapter 5, from flower to fruit",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g5-hc-08",
+      "type": "mcq",
+      "stem": "Which step comes right before the base of the pistil grows into a fruit?",
+      "options": [
+        "Seeds develop inside the fruit",
+        "Pollen reaches the pistil",
+        "Pollination happens"
+      ],
+      "answer": 2,
+      "reason": "Step 2 is that pollination happens, then step 3 the base of the pistil grows into a fruit. (binder page 35)",
+      "back": {
+        "part": "p4-pollination",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 5), homework pages",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 66,
+          "printed": "92",
+          "offset": 26,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 10,
+          "printed": "35",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "2. Pollination happens 3. The base of the pistil grows into a fruit",
+      "convertedFrom": "PDF 66 Arrange in order, asked as the step before step 3",
+      "group": "binder homework",
+      "chapter": "Chapter 5, from flower to fruit",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g5-hc-09",
+      "type": "tf",
+      "stem": "Bees help with pollination.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "reason": "Bees and other insects carry pollen from one flower to another and help with pollination. (binder page 35)",
+      "back": {
+        "part": "p4-pollination",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 5), homework pages",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 66,
+          "printed": "92",
+          "offset": 26,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 10,
+          "printed": "35",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Bees and other insects carry pollen from one flower to another and help with pollination",
+      "convertedFrom": "PDF 66 Complete Q2 (bugs like bees), reworded as TF",
+      "group": "binder homework",
+      "chapter": "Chapter 5, from flower to fruit",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g5-hc-10",
+      "type": "mcq",
+      "stem": "As time passes, how do the bodies of living organisms change?",
+      "options": [
+        "They become bigger, stronger, and more complex",
+        "They become smaller and weaker",
+        "They stay unchanged"
+      ],
+      "answer": 0,
+      "reason": "As time passes, bodies become bigger, stronger, and more complex. (binder page 37)",
+      "back": {
+        "part": "p5-human-growth",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 5), homework pages",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 67,
+          "printed": "93",
+          "offset": 26,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 12,
+          "printed": "37",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "their bodies become bigger, stronger, and more complex",
+      "convertedFrom": "PDF 67 Choose Q1, dropped one option",
+      "group": "binder homework",
+      "chapter": "Chapter 6, human growth and reproduction",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g5-hc-11",
+      "type": "mcq",
+      "stem": "In which stage are humans very small and depend on their mothers for food, care, and protection?",
+      "options": [
+        "Infancy",
+        "Childhood",
+        "Adulthood"
+      ],
+      "answer": 0,
+      "reason": "Infants are very small and completely depend on their mothers for food, care, and protection. (binder page 37)",
+      "back": {
+        "part": "p5-human-growth",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 5), homework pages",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 67,
+          "printed": "93",
+          "offset": 26,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 12,
+          "printed": "37",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Infants are very small and completely depend on their mothers",
+      "convertedFrom": "PDF 67 Choose Q2, dropped one option",
+      "group": "binder homework",
+      "chapter": "Chapter 6, human growth and reproduction",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g5-hc-12",
+      "type": "mcq",
+      "stem": "What happens to bones and muscles during childhood?",
+      "options": [
+        "They stop growing",
+        "They get stronger",
+        "They get weaker"
+      ],
+      "answer": 1,
+      "reason": "In childhood, bones and muscles get stronger. (binder page 37)",
+      "back": {
+        "part": "p5-human-growth",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 5), homework pages",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 67,
+          "printed": "93",
+          "offset": 26,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 12,
+          "printed": "37",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Their bones and muscles get stronger",
+      "convertedFrom": "PDF 67 Complete Q2, 3 options",
+      "group": "binder homework",
+      "chapter": "Chapter 6, human growth and reproduction",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g5-hc-13",
+      "type": "mcq",
+      "stem": "Why is reproduction important?",
+      "options": [
+        "It makes humans younger",
+        "It keeps the body small",
+        "It helps life continue across generations"
+      ],
+      "answer": 2,
+      "reason": "Through reproduction, life continues across generations. (binder page 37)",
+      "back": {
+        "part": "p5-human-growth",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 5), homework pages",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 67,
+          "printed": "93",
+          "offset": 26,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 12,
+          "printed": "37",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "life continues across generations",
+      "convertedFrom": "PDF 67 Choose Q4, dropped one option",
+      "group": "binder homework",
+      "chapter": "Chapter 6, human growth and reproduction",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g5-hc-14",
+      "type": "tf",
+      "stem": "Growth happens to humans, animals, and plants.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "reason": "Growth is a change that happens to living organisms like humans, animals, and plants. (binder page 37)",
+      "back": {
+        "part": "p5-human-growth",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 5), homework pages",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 67,
+          "printed": "93",
+          "offset": 26,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 12,
+          "printed": "37",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "living organisms like humans, animals, and plants",
+      "convertedFrom": "PDF 67 True/False Q1",
+      "group": "binder homework",
+      "chapter": "Chapter 6, human growth and reproduction",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g5-hc-15",
+      "type": "tf",
+      "stem": "The human body stays the same throughout life.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "reason": "The human body continues to change through clearly defined stages. (binder page 37)",
+      "back": {
+        "part": "p5-human-growth",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 5), homework pages",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 67,
+          "printed": "93",
+          "offset": 26,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 12,
+          "printed": "37",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "continues to change through clearly defined stages",
+      "convertedFrom": "PDF 67 True/False Q3",
+      "group": "binder homework",
+      "chapter": "Chapter 6, human growth and reproduction",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g5-hc-16",
+      "type": "mcq",
+      "stem": "A change in living organisms as their bodies become bigger, stronger, and more complex. Which term fits?",
+      "options": [
+        "infancy",
+        "growth",
+        "reproduction"
+      ],
+      "answer": 1,
+      "reason": "Growth is a change that happens to living organisms as their bodies become bigger, stronger, and more complex. (binder page 37)",
+      "back": {
+        "part": "p5-human-growth",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 5), homework pages",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 68,
+          "printed": "94",
+          "offset": 26,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 12,
+          "printed": "37",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Growth is a change that happens to living organisms",
+      "convertedFrom": "PDF 68 Scientific term, 3 options",
+      "group": "binder homework",
+      "chapter": "Chapter 6, human growth and reproduction",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g5-hc-17",
+      "type": "mcq",
+      "stem": "Which stage comes right after childhood?",
+      "options": [
+        "Infancy",
+        "Youth",
+        "Old age"
+      ],
+      "answer": 1,
+      "reason": "After childhood, human growth continues through youth, adulthood, and old age. (binder page 37)",
+      "back": {
+        "part": "p5-human-growth",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 5), homework pages",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 68,
+          "printed": "94",
+          "offset": 26,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 12,
+          "printed": "37",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "continues through youth, adulthood, and old age",
+      "convertedFrom": "PDF 68 Arrange in order, asked as next stage",
+      "group": "binder homework",
+      "chapter": "Chapter 6, human growth and reproduction",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g5-hc-18",
+      "type": "mcq",
+      "stem": "Which is the last stage in the list of human growth stages?",
+      "options": [
+        "Childhood",
+        "Old age",
+        "Adulthood"
+      ],
+      "answer": 1,
+      "reason": "Human growth continues through youth, adulthood, and old age. (binder page 37)",
+      "back": {
+        "part": "p5-human-growth",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 5), homework pages",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 68,
+          "printed": "94",
+          "offset": 26,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 12,
+          "printed": "37",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "youth, adulthood, and old age",
+      "convertedFrom": "PDF 68 Arrange in order, asked as last stage",
+      "group": "binder homework",
+      "chapter": "Chapter 6, human growth and reproduction",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g5-hc-19",
+      "type": "mcq",
+      "stem": "The stage that starts at birth is called ___.",
+      "options": [
+        "infancy",
+        "childhood",
+        "youth"
+      ],
+      "answer": 0,
+      "reason": "Infancy starts at birth, after about 9 months inside the mother's body. (binder page 37)",
+      "back": {
+        "part": "p5-human-growth",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 5), homework pages",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 67,
+          "printed": "93",
+          "offset": 26,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 12,
+          "printed": "37",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "This stage starts at birth",
+      "convertedFrom": "PDF 67 Complete Q1, 3 options",
+      "group": "binder homework",
+      "chapter": "Chapter 6, human growth and reproduction",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g5-hc-20",
+      "type": "mcq",
+      "stem": "Why may family members look alike?",
+      "options": [
+        "They eat the same food",
+        "They inherit features from their parents",
+        "They wear the same clothes"
+      ],
+      "answer": 1,
+      "reason": "We inherit many features from our parents, so family members look alike. (binder page 38)",
+      "back": {
+        "part": "p5-human-growth",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 5), homework pages",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 70,
+          "printed": "96",
+          "offset": 26,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 13,
+          "printed": "38",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "We inherit many features from our parents, so family members look alike",
+      "convertedFrom": "PDF 70 Give reasons Q2, MCQ",
+      "group": "binder homework",
+      "chapter": "Chapter 6, human growth and reproduction",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g5-hc-21",
+      "type": "mcq",
+      "stem": "From whom do children inherit features?",
+      "options": [
+        "Their friends",
+        "Their teachers",
+        "Their father and mother"
+      ],
+      "answer": 2,
+      "reason": "Children inherit features from their father and mother. (binder page 38)",
+      "back": {
+        "part": "p5-human-growth",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 5), homework pages",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 70,
+          "printed": "96",
+          "offset": 26,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 13,
+          "printed": "38",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "inherit features from their father and mother",
+      "convertedFrom": "PDF 70 True/False Q2 reworded as MCQ",
+      "group": "binder homework",
+      "chapter": "Chapter 6, human growth and reproduction",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g5-hc-22",
+      "type": "tf",
+      "stem": "Parents care for and protect their children as they grow.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "reason": "Parents take good care of and protect their children until they grow up. (binder page 38)",
+      "back": {
+        "part": "p5-human-growth",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 5), homework pages",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 70,
+          "printed": "96",
+          "offset": 26,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 13,
+          "printed": "38",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Parents take good care of and protect their children until they grow up",
+      "convertedFrom": "PDF 70 True/False Q3",
+      "group": "binder homework",
+      "chapter": "Chapter 6, human growth and reproduction",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g5-hc-23",
+      "type": "mcq",
+      "stem": "Every human life begins from ___.",
+      "options": [
+        "a father and a mother",
+        "a seed and soil",
+        "a baby and a child"
+      ],
+      "answer": 0,
+      "reason": "Every human life begins from a father and a mother. (binder page 38)",
+      "back": {
+        "part": "p5-human-growth",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 5), homework pages",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 70,
+          "printed": "96",
+          "offset": 26,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 13,
+          "printed": "38",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Every human life begins from a father and a mother",
+      "convertedFrom": "PDF 70 Compare table, parents pass features to children",
+      "group": "binder homework",
+      "chapter": "Chapter 6, human growth and reproduction",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g5-hc-24",
+      "type": "mcq",
+      "stem": "Why do we need a healthy diet?",
+      "options": [
+        "To get the nutrients the body needs",
+        "To stay awake at night",
+        "To make the body tired"
+      ],
+      "answer": 0,
+      "reason": "A healthy diet gets the nutrients your body needs. (binder page 39)",
+      "back": {
+        "part": "p5-human-growth",
+        "section": 2
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 5), homework pages",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 71,
+          "printed": "97",
+          "offset": 26,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 14,
+          "printed": "39",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Get the nutrients your body needs by eating a variety",
+      "convertedFrom": "PDF 71 Choose Q2, dropped one option",
+      "group": "binder homework",
+      "chapter": "Chapter 6, human growth and reproduction",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g5-hc-25",
+      "type": "mcq",
+      "stem": "What happens in the body while we sleep?",
+      "options": [
+        "The body loses nutrients",
+        "The brain rests and the body is built",
+        "The body stops growing"
+      ],
+      "answer": 1,
+      "reason": "While you sleep, your brain rests and your body is built. (binder page 39)",
+      "back": {
+        "part": "p5-human-growth",
+        "section": 2
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 5), homework pages",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 71,
+          "printed": "97",
+          "offset": 26,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 14,
+          "printed": "39",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "your brain rests and your body is built",
+      "convertedFrom": "PDF 71 Choose Q3, dropped one option",
+      "group": "binder homework",
+      "chapter": "Chapter 6, human growth and reproduction",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g5-hc-26",
+      "type": "mcq",
+      "stem": "We need enough ___ to allow the brain to rest.",
+      "options": [
+        "sweets",
+        "television",
+        "sleep"
+      ],
+      "answer": 2,
+      "reason": "While you sleep, your brain rests. (binder page 39)",
+      "back": {
+        "part": "p5-human-growth",
+        "section": 2
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 5), homework pages",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 71,
+          "printed": "97",
+          "offset": 26,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 14,
+          "printed": "39",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "While you sleep, your brain rests",
+      "convertedFrom": "PDF 71 Complete Q3, 3 options",
+      "group": "binder homework",
+      "chapter": "Chapter 6, human growth and reproduction",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g5-hc-28",
+      "type": "mcq",
+      "stem": "Which condition for healthy growth includes eating different food groups, such as vegetables, fruits and dairy?",
+      "options": [
+        "Healthy diet",
+        "Enough sleep",
+        "Proper exercise"
+      ],
+      "answer": 0,
+      "reason": "A healthy diet includes different food groups such as vegetables, fruits and dairy. (binder page 39)",
+      "back": {
+        "part": "p5-human-growth",
+        "section": 2
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 5), homework pages",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 72,
+          "printed": "98",
+          "offset": 26,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 14,
+          "printed": "39",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "A healthy meal includes different food groups",
+      "convertedFrom": "PDF 72 Match item 1",
+      "group": "binder homework",
+      "chapter": "Chapter 6, human growth and reproduction",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "id": "g5-hc-29",
+      "type": "mcq",
+      "stem": "Which condition for healthy growth means moving your body?",
+      "options": [
+        "Proper exercise",
+        "Healthy diet",
+        "Enough sleep"
+      ],
+      "answer": 0,
+      "reason": "Proper exercise: moving your body makes your heart and muscles stronger. (binder page 39)",
+      "back": {
+        "part": "p5-human-growth",
+        "section": 2
+      },
+      "cite": [
+        {
+          "book": "Science binder (Grade 5), homework pages",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 72,
+          "printed": "98",
+          "offset": 26,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 14,
+          "printed": "39",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Moving your body makes your heart and muscles stronger",
+      "convertedFrom": "PDF 72 Match item 3",
+      "group": "binder homework",
+      "chapter": "Chapter 6, human growth and reproduction",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "Seeds on moist cotton are kept in a refrigerator with air around them. Which germination condition is missing?",
+      "options": [
+        "A suitable temperature",
+        "Water supply",
+        "Air supply"
+      ],
+      "answer": 0,
+      "reason": "Seeds need a suitable temperature (warmth) to germinate; a refrigerator is cold (binder page 27).",
+      "back": {
+        "part": "p1-germination",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 5)",
+          "file": "grade-5/science/sources/ministry/Science_en_prim5_t1_Assmt.pdf",
+          "pdf": 23,
+          "printed": "23",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 2,
+          "printed": "27",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Seeds need a suitable temperature (warmth) to germinate.",
+      "convertedFrom": "p23 Classroom c, cup (1) lack; completion to MCQ",
+      "id": "g5-ma-01",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 3, lessons 3-4 and 3-5, germination",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "For seeds to germinate they need water, air and ___.",
+      "options": [
+        "sunlight and soil",
+        "some fertilizer",
+        "appropriate temperature"
+      ],
+      "answer": 2,
+      "reason": "The three conditions are water, air and an appropriate temperature (binder page 27).",
+      "back": {
+        "part": "p1-germination",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 5)",
+          "file": "grade-5/science/sources/ministry/Science_en_prim5_t1_Assmt.pdf",
+          "pdf": 24,
+          "printed": "24",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 2,
+          "printed": "27",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "water, air, and an appropriate temperature are all needed for germination",
+      "convertedFrom": "p24 Monthly Exercise 1 Q5, complete",
+      "id": "g5-ma-02",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 3, lessons 3-4 and 3-5, germination",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "When comparing two cups in an experiment, what should stay the same?",
+      "options": [
+        "Every condition except the one being compared",
+        "Only the condition being compared",
+        "Nothing needs to stay the same"
+      ],
+      "answer": 0,
+      "reason": "Keep all conditions the same except the one you compare (binder page 26).",
+      "back": {
+        "part": "p1-germination",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 5)",
+          "file": "grade-5/science/sources/ministry/Science_en_prim5_t1_Assmt.pdf",
+          "pdf": 25,
+          "printed": "25",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 1,
+          "printed": "26",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "We should keep all the conditions the same except for the one we are comparing!",
+      "convertedFrom": "p25 Give reasons Q6, give reasons as MCQ",
+      "id": "g5-ma-03",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 3, lessons 3-4 and 3-5, germination",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "tf",
+      "stem": "Seeds need water alone to germinate.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "reason": "Seeds need water, air and an appropriate temperature (binder page 27).",
+      "back": {
+        "part": "p1-germination",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 5)",
+          "file": "grade-5/science/sources/ministry/Science_en_prim5_t1_Assmt.pdf",
+          "pdf": 27,
+          "printed": "27",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 2,
+          "printed": "27",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "water, air, and an appropriate temperature are all needed for germination",
+      "convertedFrom": "p27 Correct the error a, reworded as TF (false)",
+      "id": "g5-ma-04",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 3, lessons 3-4 and 3-5, germination",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "Bean seeds are placed in completely dry cotton with air and light. Which germination condition is missing?",
+      "options": [
+        "Air",
+        "Light",
+        "Water"
+      ],
+      "answer": 2,
+      "reason": "Seeds need water to begin germinating (binder page 27).",
+      "back": {
+        "part": "p1-germination",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 5)",
+          "file": "grade-5/science/sources/ministry/Science_en_prim5_t1_Assmt.pdf",
+          "pdf": 28,
+          "printed": "28",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 2,
+          "printed": "27",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Seeds need water to begin germinating.",
+      "convertedFrom": "p28 Observe and Answer cup (3), converted to MCQ",
+      "id": "g5-ma-05",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 3, lessons 3-4 and 3-5, germination",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "Bean seeds are completely submerged in water so that air access is blocked. Which condition is missing?",
+      "options": [
+        "Air",
+        "Water",
+        "Warmth"
+      ],
+      "answer": 0,
+      "reason": "Seeds need air (exposure to air) to germinate (binder page 27).",
+      "back": {
+        "part": "p1-germination",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 5)",
+          "file": "grade-5/science/sources/ministry/Science_en_prim5_t1_Assmt.pdf",
+          "pdf": 28,
+          "printed": "28",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 2,
+          "printed": "27",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Seeds need air (exposure to air) to germinate.",
+      "convertedFrom": "p28 cup (2) and p44 Q4 what happens, converted to MCQ",
+      "id": "g5-ma-06",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 3, lessons 3-4 and 3-5, germination",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "Plants that receive enough sunlight usually have what kind of leaves?",
+      "options": [
+        "Pale yellow leaves",
+        "Dark green leaves",
+        "Small brown leaves"
+      ],
+      "answer": 1,
+      "reason": "Plants that receive enough sunlight usually have dark green leaves (binder page 29).",
+      "back": {
+        "part": "p2-growth",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 5)",
+          "file": "grade-5/science/sources/ministry/Science_en_prim5_t1_Assmt.pdf",
+          "pdf": 29,
+          "printed": "29",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 4,
+          "printed": "29",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Dark green leaves",
+      "convertedFrom": "p29 Homework 1 and table: leaf colour, converted to MCQ",
+      "id": "g5-ma-07",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 4, conditions for growth",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "Which of these is like a nutrient boost for plants?",
+      "options": [
+        "Bright sunlight",
+        "Fresh air",
+        "Fertilizer"
+      ],
+      "answer": 2,
+      "reason": "Fertilizer is like a nutrient boost for plants (binder page 30).",
+      "back": {
+        "part": "p2-growth",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 5)",
+          "file": "grade-5/science/sources/ministry/Science_en_prim5_t1_Assmt.pdf",
+          "pdf": 29,
+          "printed": "29",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 5,
+          "printed": "30",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Fertilizer is like a nutrient boost for plants!",
+      "convertedFrom": "p29 Scientific Mystery a, riddle converted to MCQ",
+      "id": "g5-ma-08",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 4, conditions for growth",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "Which factor helps the plant make its own food?",
+      "options": [
+        "Sunlight",
+        "Water alone",
+        "Sandy soil"
+      ],
+      "answer": 0,
+      "reason": "Sunlight helps plants make their own food (binder page 29).",
+      "back": {
+        "part": "p2-growth",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 5)",
+          "file": "grade-5/science/sources/ministry/Science_en_prim5_t1_Assmt.pdf",
+          "pdf": 30,
+          "printed": "30",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 4,
+          "printed": "29",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "it helps plants make their own food, which they need for growth",
+      "convertedFrom": "p30 Homework 2 (1), choose, option c dropped",
+      "id": "g5-ma-09",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 4, conditions for growth",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "One plant gets water only and another gets water and fertilizer. The fertilized plant is expected to be:",
+      "options": [
+        "shorter and weaker",
+        "just the same",
+        "taller and stronger"
+      ],
+      "answer": 2,
+      "reason": "Fertilizer gives larger leaves, stronger stems and taller growth (binder page 30).",
+      "back": {
+        "part": "p2-growth",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 5)",
+          "file": "grade-5/science/sources/ministry/Science_en_prim5_t1_Assmt.pdf",
+          "pdf": 30,
+          "printed": "30",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 5,
+          "printed": "30",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Larger leaves, stronger stems, taller growth",
+      "convertedFrom": "p30 Homework 2 (2), choose",
+      "id": "g5-ma-10",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 4, conditions for growth",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "After germination a plant needs sunlight and ___.",
+      "options": [
+        "fertilizer",
+        "pollen",
+        "a refrigerator"
+      ],
+      "answer": 0,
+      "reason": "Sunlight and fertilizer are needed for growth after germination (binder page 27).",
+      "back": {
+        "part": "p2-growth",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 5)",
+          "file": "grade-5/science/sources/ministry/Science_en_prim5_t1_Assmt.pdf",
+          "pdf": 30,
+          "printed": "30",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 2,
+          "printed": "27",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Sunlight and fertilizer are needed for growth after germination",
+      "convertedFrom": "p30 Weekly Test 1 Q1, complete",
+      "id": "g5-ma-11",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 4, conditions for growth",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "What is in the center of a male luffa flower?",
+      "options": [
+        "A pistil",
+        "A sepal",
+        "A stamen"
+      ],
+      "answer": 2,
+      "reason": "The male flower has a stamen in the center (binder page 33).",
+      "back": {
+        "part": "p3-flowers",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 5)",
+          "file": "grade-5/science/sources/ministry/Science_en_prim5_t1_Assmt.pdf",
+          "pdf": 32,
+          "printed": "32",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 8,
+          "printed": "33",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Male flower: It has a stamen in the center and makes yellow pollen.",
+      "convertedFrom": "p32 Homework 3 and p35 Test 3 Q1, complete",
+      "id": "g5-ma-12",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 5, from flower to fruit",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "A luffa flower has a small fruit-like swelling just below the petals. Which flower is it?",
+      "options": [
+        "A male flower",
+        "A female flower",
+        "A wilted flower"
+      ],
+      "answer": 1,
+      "reason": "A flower with a swelling at the base is a female flower (binder page 33).",
+      "back": {
+        "part": "p3-flowers",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 5)",
+          "file": "grade-5/science/sources/ministry/Science_en_prim5_t1_Assmt.pdf",
+          "pdf": 34,
+          "printed": "34",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 8,
+          "printed": "33",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Female flower: It has a pistil in the center and a swelling",
+      "convertedFrom": "p34 Test 1 Q2, term to MCQ",
+      "id": "g5-ma-13",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 5, from flower to fruit",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "tf",
+      "stem": "The center of a male luffa flower has a pistil.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "reason": "The male flower has a stamen, not a pistil, in the center (binder page 33).",
+      "back": {
+        "part": "p3-flowers",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 5)",
+          "file": "grade-5/science/sources/ministry/Science_en_prim5_t1_Assmt.pdf",
+          "pdf": 34,
+          "printed": "34",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 8,
+          "printed": "33",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Male flower: It has a stamen in the center and makes yellow pollen.",
+      "convertedFrom": "p34 Test 2 Q5 correct the sentence, reworded as TF (false)",
+      "id": "g5-ma-14",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 5, from flower to fruit",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "tf",
+      "stem": "The objective lens is the part of the microscope where you look.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "reason": "The eyepiece lens is where you look (binder page 34).",
+      "back": {
+        "part": "p3-flowers",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 5)",
+          "file": "grade-5/science/sources/ministry/Science_en_prim5_t1_Assmt.pdf",
+          "pdf": 34,
+          "printed": "34",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 9,
+          "printed": "34",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Eyepiece lens — where you look.",
+      "convertedFrom": "p34 Test 1 Q5 correct the sentence, reworded as TF (false)",
+      "id": "g5-ma-15",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 5, from flower to fruit",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "What should you do with the extra water around the cover glass on a slide?",
+      "options": [
+        "Add more drops of water",
+        "Lift the cover glass up",
+        "Soak it up gently with filter paper"
+      ],
+      "answer": 2,
+      "reason": "Soak up the extra water around the edges with filter paper (binder page 34).",
+      "back": {
+        "part": "p3-flowers",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 5)",
+          "file": "grade-5/science/sources/ministry/Science_en_prim5_t1_Assmt.pdf",
+          "pdf": 34,
+          "printed": "34",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 9,
+          "printed": "34",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Gently soak up the extra water around the edges with filter paper",
+      "convertedFrom": "p34 Test 1 Q4 what happens if, converted to MCQ",
+      "id": "g5-ma-16",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 5, from flower to fruit",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "Which microscope part magnifies the sample?",
+      "options": [
+        "Eyepiece lens",
+        "Stage",
+        "Objective lens"
+      ],
+      "answer": 2,
+      "reason": "The objective lens magnifies the sample (binder page 34).",
+      "back": {
+        "part": "p3-flowers",
+        "section": 1
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 5)",
+          "file": "grade-5/science/sources/ministry/Science_en_prim5_t1_Assmt.pdf",
+          "pdf": 34,
+          "printed": "34",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 9,
+          "printed": "34",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Objective lens — magnifies the sample.",
+      "convertedFrom": "p34 Homework 4 two lenses, converted to MCQ",
+      "id": "g5-ma-17",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 5, from flower to fruit",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "Pollen grains from the male flower land on which part of the female flower?",
+      "options": [
+        "The pistil",
+        "The sepal",
+        "The petal"
+      ],
+      "answer": 0,
+      "reason": "Pollen attaches to the tip of a pistil in a female flower (binder page 35).",
+      "back": {
+        "part": "p4-pollination",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 5)",
+          "file": "grade-5/science/sources/ministry/Science_en_prim5_t1_Assmt.pdf",
+          "pdf": 35,
+          "printed": "35",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 10,
+          "printed": "35",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "attaches to the tip of a pistil in a female flower",
+      "convertedFrom": "p35 Observe Q2 organ that receives pollen, converted to MCQ",
+      "id": "g5-ma-18",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 5, from flower to fruit",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "After pollination, the base of the pistil becomes a ___.",
+      "options": [
+        "fruit",
+        "new flower",
+        "leaf"
+      ],
+      "answer": 0,
+      "reason": "After pollination the base of the pistil becomes a fruit (binder page 35).",
+      "back": {
+        "part": "p4-pollination",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 5)",
+          "file": "grade-5/science/sources/ministry/Science_en_prim5_t1_Assmt.pdf",
+          "pdf": 36,
+          "printed": "36",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 10,
+          "printed": "35",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "After pollination, the base of the pistil becomes a fruit",
+      "convertedFrom": "p36 Q4 (3), choose",
+      "id": "g5-ma-19",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 5, from flower to fruit",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "tf",
+      "stem": "After pollination, the pistil turns directly into seeds.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "reason": "The base of the pistil becomes a fruit, and seeds are made inside (binder page 35).",
+      "back": {
+        "part": "p4-pollination",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 5)",
+          "file": "grade-5/science/sources/ministry/Science_en_prim5_t1_Assmt.pdf",
+          "pdf": 38,
+          "printed": "38",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 10,
+          "printed": "35",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "After pollination, the base of the pistil becomes a fruit",
+      "convertedFrom": "p38 Test 2 Q5 correct the sentence, reworded as TF (false)",
+      "id": "g5-ma-20",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 5, from flower to fruit",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "A female luffa flower never receives pollen. What happens to it?",
+      "options": [
+        "It grows into a fruit anyway",
+        "It cannot become a fruit",
+        "It turns into a male flower"
+      ],
+      "answer": 1,
+      "reason": "To become a fruit, pollination is necessary (binder page 35).",
+      "back": {
+        "part": "p4-pollination",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 5)",
+          "file": "grade-5/science/sources/ministry/Science_en_prim5_t1_Assmt.pdf",
+          "pdf": 38,
+          "printed": "38",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 10,
+          "printed": "35",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "To become a fruit, pollination is necessary.",
+      "convertedFrom": "p38 Test 2 Q4 and p39 Test 3 Q4 what happens, converted to MCQ",
+      "id": "g5-ma-21",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 5, from flower to fruit",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "tf",
+      "stem": "A human passes through the old age stage before the youth stage.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "reason": "Growth goes on through youth, adulthood, then old age (binder page 37).",
+      "back": {
+        "part": "p5-human-growth",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 5)",
+          "file": "grade-5/science/sources/ministry/Science_en_prim5_t1_Assmt.pdf",
+          "pdf": 39,
+          "printed": "39",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 12,
+          "printed": "37",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "human growth continues through youth, adulthood, and old age.",
+      "convertedFrom": "p39 Test 3 Q5 correct the sentence, reworded as TF (false)",
+      "id": "g5-ma-22",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 6, human growth and reproduction",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "Which food group is shown as giving vitamins and minerals?",
+      "options": [
+        "Grains",
+        "Vegetables",
+        "Dairy"
+      ],
+      "answer": 1,
+      "reason": "Vegetables give vitamins and minerals in a healthy meal (binder page 39).",
+      "back": {
+        "part": "p5-human-growth",
+        "section": 2
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 5)",
+          "file": "grade-5/science/sources/ministry/Science_en_prim5_t1_Assmt.pdf",
+          "pdf": 40,
+          "printed": "40",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 14,
+          "printed": "39",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Vegetables (Vitamins and minerals)",
+      "convertedFrom": "p40 Test 1 Q2 healthy materials, converted to MCQ",
+      "id": "g5-ma-23",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 6, human growth and reproduction",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "Which food group is shown as giving energy?",
+      "options": [
+        "Dairy",
+        "Protein",
+        "Grains"
+      ],
+      "answer": 2,
+      "reason": "Grains give energy in a healthy meal (binder page 39).",
+      "back": {
+        "part": "p5-human-growth",
+        "section": 2
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 5)",
+          "file": "grade-5/science/sources/ministry/Science_en_prim5_t1_Assmt.pdf",
+          "pdf": 40,
+          "printed": "40",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 14,
+          "printed": "39",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Grains (Energy)",
+      "convertedFrom": "p40 Test 1 Q2 nutrients, converted to MCQ",
+      "id": "g5-ma-24",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 6, human growth and reproduction",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "Healthy growth needs a healthy diet, enough sleep and ___.",
+      "options": [
+        "more sugar",
+        "proper exercise",
+        "sunlight"
+      ],
+      "answer": 1,
+      "reason": "The third condition for healthy growth is proper exercise (binder page 39).",
+      "back": {
+        "part": "p5-human-growth",
+        "section": 2
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 5)",
+          "file": "grade-5/science/sources/ministry/Science_en_prim5_t1_Assmt.pdf",
+          "pdf": 41,
+          "printed": "41",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 14,
+          "printed": "39",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Proper Exercise: Moving your body makes your heart and muscles stronger.",
+      "convertedFrom": "p41 Test 2 Q1, complete",
+      "id": "g5-ma-25",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 6, human growth and reproduction",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "During ___, the human brain rests and the body builds itself.",
+      "options": [
+        "sleep",
+        "exercise",
+        "a meal"
+      ],
+      "answer": 0,
+      "reason": "While you sleep your brain rests and your body is built (binder page 39).",
+      "back": {
+        "part": "p5-human-growth",
+        "section": 2
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 5)",
+          "file": "grade-5/science/sources/ministry/Science_en_prim5_t1_Assmt.pdf",
+          "pdf": 43,
+          "printed": "43",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 14,
+          "printed": "39",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "While you sleep, your brain rests and your body is built.",
+      "convertedFrom": "p43 Q21, complete",
+      "id": "g5-ma-26",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 6, human growth and reproduction",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "The process of turning the flower into a fruit starts after ___.",
+      "options": [
+        "germination",
+        "pollination",
+        "exercise"
+      ],
+      "answer": 1,
+      "reason": "A flower needs pollination to become a fruit (binder page 35).",
+      "back": {
+        "part": "p4-pollination",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 5)",
+          "file": "grade-5/science/sources/ministry/Science_en_prim5_t1_Assmt.pdf",
+          "pdf": 42,
+          "printed": "42",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 10,
+          "printed": "35",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "To become a fruit, pollination is necessary.",
+      "convertedFrom": "p42 Q10, complete",
+      "id": "g5-ma-27",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 5, from flower to fruit",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "The flower that receives pollen grains is called the ___ flower.",
+      "options": [
+        "male",
+        "wilted",
+        "female"
+      ],
+      "answer": 2,
+      "reason": "Pollen attaches to the pistil of a female flower (binder page 35).",
+      "back": {
+        "part": "p4-pollination",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 5)",
+          "file": "grade-5/science/sources/ministry/Science_en_prim5_t1_Assmt.pdf",
+          "pdf": 42,
+          "printed": "42",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 10,
+          "printed": "35",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "attaches to the tip of a pistil in a female flower",
+      "convertedFrom": "p42 Q11, complete",
+      "id": "g5-ma-28",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 5, from flower to fruit",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "Reproduction is a way for life to continue and ___ to be preserved.",
+      "options": [
+        "the species",
+        "the weather",
+        "the soil"
+      ],
+      "answer": 0,
+      "reason": "Reproduction lets life continue and the species be preserved (binder page 37).",
+      "back": {
+        "part": "p5-human-growth",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 5)",
+          "file": "grade-5/science/sources/ministry/Science_en_prim5_t1_Assmt.pdf",
+          "pdf": 43,
+          "printed": "43",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 12,
+          "printed": "37",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "one of the ways for life to continue and for the species to be preserved",
+      "convertedFrom": "p43 Q23, complete",
+      "id": "g5-ma-29",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 6, human growth and reproduction",
+      "keyStatus": "stated on lesson page"
+    },
+    {
+      "type": "mcq",
+      "stem": "The swollen part at the bottom of the female flower grows larger to become a fruit. Which term fits?",
+      "options": [
+        "Stamen",
+        "Petal",
+        "Ovary"
+      ],
+      "answer": 2,
+      "reason": "The ovary has a swelling at the base of the female flower (binder page 33).",
+      "back": {
+        "part": "p3-flowers",
+        "section": 0
+      },
+      "cite": [
+        {
+          "book": "Ministry assessment book (Grade 5)",
+          "file": "grade-5/science/sources/ministry/Science_en_prim5_t1_Assmt.pdf",
+          "pdf": 43,
+          "printed": "43",
+          "offset": 0,
+          "verifiedBy": "image"
+        },
+        {
+          "book": "Science binder (Grade 5)",
+          "file": "grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf",
+          "pdf": 8,
+          "printed": "33",
+          "offset": 25,
+          "verifiedBy": "image"
+        }
+      ],
+      "evidence": "Ovary (It has a swelling)",
+      "convertedFrom": "p43 Second question Q6, term to MCQ",
+      "id": "g5-ma-30",
+      "group": "Ministry assessment book",
+      "chapter": "Chapter 5, from flower to fruit",
+      "keyStatus": "stated on lesson page"
+    }
+  ]
+}

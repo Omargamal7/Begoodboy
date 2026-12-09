@@ -1,0 +1,636 @@
+#!/usr/bin/env python3
+"""Resumable local Vision-LLM OCR CLI with 4-tier just-in-time queueing for docs/text/manifest.json.
+
+Targets pages with quality in ("failed", "check") using Gemini Flash (default, via
+GEMINI_API_KEY) or Claude (--provider claude / claude-cli) with policy-driven Tier 0-3
+filtering, --from-upcoming exam prioritization, --max-minutes soft checkpointing,
+local blank/divider pre-filtering, and post-OCR QA promotion to verified/ok status.
+
+Updates docs/text/<...>.md and docs/text/manifest.json atomically after each file
+(and on KeyboardInterrupt) so interrupted runs resume cleanly without re-processing
+completed pages.
+"""
+
+import argparse
+import base64
+from collections import defaultdict
+import json
+import os
+from pathlib import Path
+import re
+import struct
+import subprocess
+import sys
+import tempfile
+import time
+import urllib.error
+import urllib.request
+import zlib
+
+from arabic_qa import inspect_page
+from extract import DEST, ROOT, atomic, parse_sections
+
+IMAGE_EXTS = {".png": "image/png", ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".webp": "image/webp"}
+SUPPORTED_OCR_EXTS = {".pdf", ".png", ".jpg", ".jpeg", ".webp"}
+DEFAULT_MODELS = {
+    "gemini": "gemini-2.5-flash",
+    "claude": "claude-sonnet-4-20250514",
+    "claude-cli": "sonnet",
+}
+POLICY_PATH = DEST / "ocr-policy.json"
+ARABIC_MEDIUM_SUBJECTS = {"arabic", "religion", "social-studies"}
+
+REFUSAL_RE = re.compile(
+    r"\b(i cannot|i can't|i am unable to|unable to read|cannot transcribe|as an ai|i apologize,?\s+but)\b",
+    re.I,
+)
+ARABIC_CHAR_RE = re.compile(r"[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF]")
+
+OCR_PROMPT = (
+    "You are a faithful document OCR transcriber for school worksheets, textbooks, and model answers "
+    "(Arabic, English, German, Mathematics, Science, Social Studies, Religion, ICT).\n"
+    "Transcribe ALL visible text on this page into clean, reading-order-preserving Markdown:\n"
+    "- Preserve headings, numbered questions, multiple-choice options, handwritten answers, and tables (as Markdown tables).\n"
+    "- Keep Arabic, English, and German text exactly as written without translating or correcting grammar.\n"
+    "- Preserve math expressions, fractions, exponents, and symbols clearly (e.g., 3/4, x^2, 3.45 x 10).\n"
+    "- Do NOT invent, guess, or hallucinate missing or cut-off text; mark truly unreadable spans as [illegible].\n"
+    "- Dotted answer lines are not text: omit the dots and write only what is handwritten on them. Keep a decimal point only if it is clearly part of the handwritten number; if unsure, write [illegible]. Never correct an answer using the math.\n"
+    "- Output ONLY the transcribed page content (no preamble, no ```markdown wrapper fences)."
+)
+
+
+def load_policy():
+    if POLICY_PATH.is_file():
+        return json.loads(POLICY_PATH.read_text(encoding="utf-8"))
+    return {
+        "skipPathSubstrings": ["/revision/2026-10/", "/revision-2026-10/"],
+        "excludedSubjectsByGrade": {},
+        "tier2PrioritySubstrings": ["/model-answers/", "/revision-2026-12/", "/revision-2027-01/", "_Assmt.pdf"],
+        "tier3OnDemandSubstrings": ["/ministry/"],
+        "tier3MinPages": 50,
+        "lowTextMinInkRatio": 0.003,
+        "reasonPriority": ["failed", "hybrid-image", "reversed-words", "split-lam-alef", "unexpected-script", "sparse", "verify-ocr"],
+        "modelRouting": {"haikuSubjects": ["english", "computer", "science"], "sonnetSubjects": []},
+    }
+
+
+def parse_page_spec(spec):
+    pages = set()
+    for part in spec.split(","):
+        part = part.strip()
+        if not part:
+            continue
+        if "-" in part:
+            lo, hi = part.split("-", 1)
+            lo_i, hi_i = int(lo), int(hi)
+            if lo_i < 1 or hi_i < lo_i:
+                raise ValueError(f"Invalid page range: {part}")
+            pages.update(range(lo_i, hi_i + 1))
+        else:
+            p = int(part)
+            if p < 1:
+                raise ValueError(f"Invalid page number: {part}")
+            pages.add(p)
+    return pages
+
+
+def collect_upcoming_targets():
+    """Collect {source_rel: set(pdf_pages) | None} from docs/indexes/now.json & overrides.json."""
+    targets = {}
+    now_path = ROOT / "docs/indexes/now.json"
+    if not now_path.is_file():
+        return targets
+    now = json.loads(now_path.read_text(encoding="utf-8"))
+    for grade_data in (now.get("grades") or {}).values():
+        for assessment in grade_data.get("upcomingAssessments") or []:
+            for ref in assessment.get("sources") or []:
+                src = ref.get("source")
+                pdf_range = ref.get("pdfPages")
+                if src and isinstance(pdf_range, list) and len(pdf_range) == 2:
+                    lo, hi = pdf_range
+                    if isinstance(lo, int) and isinstance(hi, int) and lo <= hi:
+                        existing = targets.get(src)
+                        if existing is None and src in targets:
+                            continue
+                        targets.setdefault(src, set()).update(range(lo, hi + 1))
+        for note in grade_data.get("recentCourseNotes") or []:
+            src = note.get("sourcePath")
+            if src and src not in targets:
+                targets[src] = None
+    return targets
+
+
+def png_ink_ratio(png_bytes):
+    """Estimate fraction of non-white pixels in an 8-bit PNG without external deps (None if unsupported)."""
+    if len(png_bytes) < 33 or png_bytes[:8] != b"\x89PNG\r\n\x1a\n":
+        return None
+    pos = 8
+    width = height = bit_depth = color_type = None
+    idat = bytearray()
+    while pos + 8 <= len(png_bytes):
+        length = struct.unpack(">I", png_bytes[pos:pos + 4])[0]
+        ctype = png_bytes[pos + 4:pos + 8]
+        chunk = png_bytes[pos + 8:pos + 8 + length]
+        pos += 12 + length
+        if ctype == b"IHDR" and len(chunk) >= 13:
+            width, height, bit_depth, color_type = struct.unpack(">IIBB", chunk[:10])
+        elif ctype == b"IDAT":
+            idat.extend(chunk)
+        elif ctype == b"IEND":
+            break
+    if not width or not height or bit_depth != 8 or color_type not in (0, 2, 6):
+        return None
+    bpp = {0: 1, 2: 3, 6: 4}[color_type]
+    try:
+        raw = zlib.decompress(bytes(idat))
+    except Exception:
+        return None
+    stride = width * bpp
+    if len(raw) < height * (stride + 1):
+        return None
+    # Sample every 4th row and 4th pixel for speed; only handle filter 0/1/2 cleanly
+    dark = 0
+    sampled = 0
+    prev = bytearray(stride)
+    for y in range(height):
+        row_start = y * (stride + 1)
+        flt = raw[row_start]
+        row = bytearray(raw[row_start + 1:row_start + 1 + stride])
+        if flt == 1:
+            for i in range(bpp, stride):
+                row[i] = (row[i] + row[i - bpp]) & 0xFF
+        elif flt == 2:
+            for i in range(stride):
+                row[i] = (row[i] + prev[i]) & 0xFF
+        elif flt == 3:
+            for i in range(stride):
+                a = row[i - bpp] if i >= bpp else 0
+                row[i] = (row[i] + ((a + prev[i]) >> 1)) & 0xFF
+        elif flt == 4:
+            for i in range(stride):
+                a = row[i - bpp] if i >= bpp else 0
+                b = prev[i]
+                c = prev[i - bpp] if i >= bpp else 0
+                p = a + b - c
+                pa, pb, pc = abs(p - a), abs(p - b), abs(p - c)
+                pr = a if pa <= pb and pa <= pc else (b if pb <= pc else c)
+                row[i] = (row[i] + pr) & 0xFF
+        prev = row
+        if y % 4 != 0:
+            continue
+        for x in range(0, width, 4):
+            idx = x * bpp
+            if bpp == 1:
+                lum = row[idx]
+            else:
+                lum = (row[idx] * 299 + row[idx + 1] * 587 + row[idx + 2] * 114) // 1000
+            sampled += 1
+            if lum < 235:
+                dark += 1
+    return (dark / sampled) if sampled else None
+
+
+def extract_page_image(source_path, page_num, dpi=200):
+    """Return the complete rendered PDF page or the original standalone image."""
+    ext = source_path.suffix.lower()
+    if ext in IMAGE_EXTS:
+        return source_path.read_bytes(), IMAGE_EXTS[ext]
+
+    if ext != ".pdf":
+        raise ValueError(f"Unsupported OCR file type: {ext}")
+
+    # Render the whole page so visible text and annotations over images survive.
+    with tempfile.TemporaryDirectory() as tmp:
+        tmp_dir = Path(tmp)
+        prefix = tmp_dir / "page"
+        subprocess.run(
+            ["pdftoppm", "-f", str(page_num), "-l", str(page_num), "-r", str(dpi),
+             "-singlefile", "-png", str(source_path), str(prefix)],
+            check=True,
+            stdout=subprocess.DEVNULL,
+            stderr=subprocess.DEVNULL,
+        )
+        return prefix.with_suffix(".png").read_bytes(), "image/png"
+
+
+def _post_json_with_retry(url, headers, payload, retries=4):
+    data = json.dumps(payload).encode("utf-8")
+    delay = 2.0
+    for attempt in range(retries):
+        req = urllib.request.Request(url, data=data, headers=headers, method="POST")
+        try:
+            with urllib.request.urlopen(req, timeout=90) as resp:
+                return json.loads(resp.read().decode("utf-8"))
+        except urllib.error.HTTPError as e:
+            body = e.read().decode("utf-8", "replace")[:300]
+            if e.code in (429, 500, 502, 503, 504) and attempt + 1 < retries:
+                time.sleep(delay)
+                delay *= 2
+                continue
+            raise RuntimeError(f"HTTP {e.code} from {url.split('?')[0]}: {body}") from e
+        except urllib.error.URLError as e:
+            if attempt + 1 < retries:
+                time.sleep(delay)
+                delay *= 2
+                continue
+            raise RuntimeError(f"Network error calling {url.split('?')[0]}: {e}") from e
+
+
+def call_gemini(img_bytes, mime_type, model, api_key):
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
+    payload = {
+        "contents": [{
+            "parts": [
+                {"text": OCR_PROMPT},
+                {"inline_data": {"mime_type": mime_type, "data": base64.b64encode(img_bytes).decode("ascii")}},
+            ]
+        }],
+        "generationConfig": {"temperature": 0.0},
+    }
+    resp = _post_json_with_retry(url, {"Content-Type": "application/json"}, payload)
+    cands = resp.get("candidates") or []
+    if not cands:
+        raise RuntimeError(f"Gemini returned no candidates: {json.dumps(resp)[:200]}")
+    parts = (cands[0].get("content") or {}).get("parts") or []
+    text = "\n".join(p.get("text", "") for p in parts if isinstance(p, dict)).strip()
+    return strip_code_fences(text)
+
+
+def call_claude(img_bytes, mime_type, model, api_key):
+    url = "https://api.anthropic.com/v1/messages"
+    payload = {
+        "model": model,
+        "max_tokens": 4096,
+        "temperature": 0.0,
+        "messages": [{
+            "role": "user",
+            "content": [
+                {
+                    "type": "image",
+                    "source": {
+                        "type": "base64",
+                        "media_type": mime_type,
+                        "data": base64.b64encode(img_bytes).decode("ascii"),
+                    },
+                },
+                {"type": "text", "text": OCR_PROMPT},
+            ],
+        }],
+    }
+    headers = {
+        "Content-Type": "application/json",
+        "x-api-key": api_key,
+        "anthropic-version": "2023-06-01",
+    }
+    resp = _post_json_with_retry(url, headers, payload)
+    blocks = resp.get("content") or []
+    text = "\n".join(b.get("text", "") for b in blocks if isinstance(b, dict) and b.get("type") == "text").strip()
+    return strip_code_fences(text)
+
+
+def call_claude_cli(img_bytes, mime_type, model):
+    ext = ".jpg" if mime_type == "image/jpeg" else ".webp" if mime_type == "image/webp" else ".png"
+    with tempfile.TemporaryDirectory() as tmp:
+        img_path = Path(tmp) / f"page{ext}"
+        img_path.write_bytes(img_bytes)
+        prompt = (
+            f"Use the Read tool to inspect the image at {img_path}, then transcribe it faithfully.\n\n"
+            f"{OCR_PROMPT}"
+        )
+        cmd = [
+            "claude", "-p",
+            "--model", model,
+            "--output-format", "json",
+            "--no-session-persistence",
+            "--tools", "Read",
+            "--allowedTools", "Read",
+            "--strict-mcp-config",
+            prompt,
+        ]
+        res = subprocess.run(cmd, cwd=tmp, capture_output=True, text=True, timeout=150)
+        if res.returncode != 0:
+            err = (res.stderr or res.stdout or "").strip()[:300]
+            raise RuntimeError(f"claude-cli exit {res.returncode}: {err}")
+        try:
+            response = json.loads(res.stdout)
+        except json.JSONDecodeError as exc:
+            raise RuntimeError("claude-cli returned invalid JSON") from exc
+        if not isinstance(response, dict) or response.get("type") != "result":
+            raise RuntimeError("claude-cli returned an unexpected JSON response")
+        result = response.get("result")
+        if response.get("is_error") is not False or response.get("subtype") != "success":
+            detail = result.strip()[:300] if isinstance(result, str) else ""
+            raise RuntimeError(f"claude-cli reported {response.get('subtype')}: {detail}")
+        transcription = strip_code_fences(result) if isinstance(result, str) else ""
+        if not transcription:
+            raise RuntimeError("claude-cli returned an empty transcription")
+        return transcription
+
+
+def strip_code_fences(text):
+    t = text.strip()
+    m = re.match(r"^```(?:markdown|md)?\s*\n(.*?)\n```$", t, re.S)
+    return m.group(1).strip() if m else t
+
+
+def validate_ocr_output(text, subject):
+    """Post-OCR QA filter: returns (passed, extra_flags)."""
+    flags = []
+    if not text or not text.strip():
+        return False, ["empty-ocr"]
+    if REFUSAL_RE.search(text):
+        return False, ["refusal-boilerplate"]
+    tokens = text.split()
+    illegible_count = text.lower().count("[illegible]")
+    if tokens and (illegible_count / len(tokens) > 0.4 or (len(tokens) < 30 and illegible_count > 6)):
+        flags.append("high-illegible")
+    non_ws = re.sub(r"\s+", "", text)
+    if subject in ARABIC_MEDIUM_SUBJECTS and len(non_ws) >= 30:
+        ar_chars = len(ARABIC_CHAR_RE.findall(non_ws))
+        if (ar_chars / len(non_ws)) < 0.15:
+            flags.append("low-arabic-share")
+    return len(flags) == 0, flags
+
+
+def render_markdown(source_rel, is_pdf, page_count, sections_map):
+    label = "PDF page" if is_pdf else "Section"
+    chunks = [f"## {label} {n}\n\n{sections_map.get(n, '')}\n" for n in range(1, page_count + 1)]
+    return f"# {source_rel}\n\n" + "\n".join(chunks)
+
+
+def page_matches(page_meta, provider, only_reasons, force):
+    if page_meta.get("quality") not in ("failed", "check"):
+        return False
+    if not force:
+        if page_meta.get("ocrStatus") in ("verified", "low-text-skip"):
+            return False
+        if page_meta.get("method") == "vision-llm":
+            # Allow --provider claude / claude-cli as an explicit second-pass upgrade over gemini
+            if provider not in ("claude", "claude-cli") or page_meta.get("engine") in ("claude", "claude-cli"):
+                return False
+    if only_reasons:
+        if not (set(page_meta.get("reasons") or []) & only_reasons):
+            return False
+    return True
+
+
+def reason_rank(page_meta, priority_order):
+    if page_meta.get("quality") == "failed":
+        return 0
+    ranks = [priority_order.index(r) for r in (page_meta.get("reasons") or []) if r in priority_order]
+    return min(ranks) if ranks else len(priority_order)
+
+
+def source_tier(source_rel, rec, upcoming_targets, policy):
+    if source_rel in upcoming_targets:
+        return 1
+    if any(sub in source_rel for sub in policy.get("tier2PrioritySubstrings", [])):
+        return 2
+    if any(sub in source_rel for sub in policy.get("tier3OnDemandSubstrings", [])) and len(rec.get("pages", [])) >= policy.get("tier3MinPages", 50):
+        return 3
+    return 2
+
+
+def resolve_model_for_subject(provider, model_arg, subject, policy):
+    if model_arg and model_arg != "auto":
+        return model_arg
+    if model_arg == "auto" and provider == "claude-cli":
+        haiku_subjs = set((policy.get("modelRouting") or {}).get("haikuSubjects") or [])
+        return "haiku" if subject in haiku_subjs else "sonnet"
+    return DEFAULT_MODELS[provider]
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--provider", choices=("gemini", "claude", "claude-cli"), default="gemini", help="Vision LLM provider (default: gemini; claude-cli uses Claude Code subscription)")
+    parser.add_argument("--model", help="Override default model for selected provider (or 'auto' with claude-cli for subject-based haiku/sonnet routing)")
+    parser.add_argument("--grade", help="Filter by grade (e.g. grade-5, grade-6)")
+    parser.add_argument("--subject", help="Filter by subject slug (e.g. mathematics, arabic, german)")
+    parser.add_argument("--source", help="Filter to one canonical source path (or exact suffix)")
+    parser.add_argument("--pages", help="Comma-separated page numbers/ranges, e.g. 1-5,8")
+    parser.add_argument("--only-reasons", help="Comma-separated reason filter, e.g. sparse,hybrid-image,reversed-words")
+    parser.add_argument("--from-upcoming", action="store_true", help="Tier-1 JIT mode: queue only sources/pages for active upcomingAssessments and recent course notes")
+    parser.add_argument("--include-archived", action="store_true", help="Include past-exam directories skipped by Tier-0 policy (e.g. revision/2026-10)")
+    parser.add_argument("--include-textbooks", action="store_true", help="Include Tier-3 full Ministry textbooks (>50 pp) normally kept on-demand")
+    parser.add_argument("--limit", type=int, help="Maximum number of pages to OCR in this run")
+    parser.add_argument("--max-minutes", type=float, help="Soft wall-clock stop in minutes so batches checkpoint cleanly before CI timeouts (e.g. 35)")
+    parser.add_argument("--dpi", type=int, default=200, help="Render DPI for pdftoppm fallback (default: 200)")
+    parser.add_argument("--force", action="store_true", help="Re-OCR pages even if already processed by vision-llm")
+    parser.add_argument("--artifact-dir", type=Path, help="Save exact OCR input images for review")
+    parser.add_argument("--dry-run", action="store_true", help="Report queued page counts by tier and grade/subject without calling APIs")
+    args = parser.parse_args()
+
+    policy = load_policy()
+    reason_order = policy.get("reasonPriority") or ["failed", "hybrid-image", "reversed-words", "split-lam-alef", "unexpected-script", "sparse", "verify-ocr"]
+    page_filter = parse_page_spec(args.pages) if args.pages else None
+    only_reasons = {r.strip() for r in args.only_reasons.split(",") if r.strip()} if args.only_reasons else None
+    upcoming_targets = collect_upcoming_targets()
+
+    manifest_path = DEST / "manifest.json"
+    if not manifest_path.is_file():
+        parser.error(f"Manifest not found: {manifest_path}")
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+
+    # Build tiered queue
+    raw_queue = []  # list of (tier, source_rel, [page_nums])
+    by_grade_subject = defaultdict(lambda: {"files": 0, "pages": 0})
+    by_tier = defaultdict(lambda: {"files": 0, "pages": 0})
+    by_reason = defaultdict(int)
+    skipped_policy = {"archived": 0, "excluded": 0, "textbook_on_demand": 0}
+    total_pages = 0
+
+    for source_rel in sorted(manifest):
+        src_path = ROOT / source_rel
+        if src_path.suffix.lower() not in SUPPORTED_OCR_EXTS:
+            continue
+        parts = Path(source_rel).parts
+        grade, subject = parts[0], parts[1]
+        if args.grade and grade != args.grade:
+            continue
+        if args.subject and subject != args.subject:
+            continue
+        if args.source and source_rel != args.source and not source_rel.endswith(args.source):
+            continue
+
+        # Tier-0 auto-skip policy (bypassed when user explicitly targets --source)
+        if not args.source:
+            if not args.include_archived and any(sub in source_rel for sub in policy.get("skipPathSubstrings", [])):
+                skipped_policy["archived"] += 1
+                continue
+            excl = set((policy.get("excludedSubjectsByGrade") or {}).get(grade, []))
+            if subject in excl:
+                skipped_policy["excluded"] += 1
+                continue
+
+        rec = manifest[source_rel]
+        tier = source_tier(source_rel, rec, upcoming_targets, policy)
+        if args.from_upcoming and source_rel not in upcoming_targets:
+            continue
+        if not args.source and not args.from_upcoming and not args.include_textbooks and tier == 3:
+            skipped_policy["textbook_on_demand"] += 1
+            continue
+
+        upcoming_page_set = upcoming_targets.get(source_rel) if args.from_upcoming else None
+        matched_metas = []
+        for pm in rec.get("pages", []):
+            pnum = pm["page"]
+            if page_filter and pnum not in page_filter:
+                continue
+            if upcoming_page_set is not None and pnum not in upcoming_page_set:
+                continue
+            if page_matches(pm, args.provider, only_reasons, args.force):
+                matched_metas.append(pm)
+                for r in (pm.get("reasons") or ["none"]):
+                    by_reason[r] += 1
+
+        if matched_metas:
+            matched_metas.sort(key=lambda pm: (reason_rank(pm, reason_order), pm["page"]))
+            matched_pages = [pm["page"] for pm in matched_metas]
+            raw_queue.append((tier, source_rel, matched_pages))
+            by_grade_subject[(grade, subject)]["files"] += 1
+            by_grade_subject[(grade, subject)]["pages"] += len(matched_pages)
+            by_tier[tier]["files"] += 1
+            by_tier[tier]["pages"] += len(matched_pages)
+            total_pages += len(matched_pages)
+
+    raw_queue.sort(key=lambda item: (item[0], item[1]))
+    queue = [(src, pages) for _, src, pages in raw_queue]
+
+    if args.dry_run:
+        display_model = args.model or DEFAULT_MODELS[args.provider]
+        print(f"DRY RUN — provider={args.provider} model={display_model}" + (" (Tier-1 --from-upcoming)" if args.from_upcoming else ""))
+        print(f"Queued: {len(queue)} files, {total_pages} pages" + (f" (capped to --limit {args.limit})" if args.limit else ""))
+        print(f"Tier-0 policy skipped files: archived={skipped_policy['archived']}, excluded={skipped_policy['excluded']}, textbooks_on_demand={skipped_policy['textbook_on_demand']}")
+        print("\nBy tier:")
+        for t in sorted(by_tier):
+            print(f"  Tier {t}: {by_tier[t]['files']:3d} files  {by_tier[t]['pages']:4d} pages")
+        print("\nBy grade / subject:")
+        for (g, s), stats in sorted(by_grade_subject.items()):
+            print(f"  {g}/{s:16s}  {stats['files']:3d} files  {stats['pages']:4d} pages")
+        print("\nBy reason tag:")
+        for r, cnt in sorted(by_reason.items(), key=lambda kv: (-kv[1], kv[0])):
+            print(f"  {r:20s}  {cnt:4d}")
+        return
+
+    api_key = ""
+    if args.provider in ("gemini", "claude"):
+        env_var = "GEMINI_API_KEY" if args.provider == "gemini" else "ANTHROPIC_API_KEY"
+        api_key = os.environ.get(env_var, "").strip()
+        if not api_key:
+            parser.error(f"Missing required environment variable: {env_var}")
+
+    started_at = time.monotonic()
+    max_seconds = (args.max_minutes * 60.0) if args.max_minutes else None
+    low_ink_threshold = float(policy.get("lowTextMinInkRatio", 0.003))
+
+    processed = 0
+    skipped_blank = 0
+    failed_pages = 0
+    stopped_on_time = False
+
+    for source_rel, page_nums in queue:
+        if args.limit is not None and processed >= args.limit:
+            break
+        if max_seconds is not None and (time.monotonic() - started_at) >= max_seconds:
+            stopped_on_time = True
+            break
+        rec = manifest[source_rel]
+        src_path = ROOT / source_rel
+        subject = Path(source_rel).parts[1]
+        page_model = resolve_model_for_subject(args.provider, args.model, subject, policy)
+        md_path = ROOT / rec["textPath"]
+        sections = parse_sections(md_path)
+        pages_by_num = {pm["page"]: pm for pm in rec["pages"]}
+        file_dirty = False
+
+        try:
+            for pnum in page_nums:
+                if args.limit is not None and processed >= args.limit:
+                    break
+                if max_seconds is not None and (time.monotonic() - started_at) >= max_seconds:
+                    stopped_on_time = True
+                    print(f"Soft stop reached (--max-minutes {args.max_minutes}); checkpointing cleanly.", flush=True)
+                    break
+
+                img_bytes, mime_type = extract_page_image(src_path, pnum, dpi=args.dpi)
+
+                # Tier-0 zero-cost local blank/divider pre-check
+                if mime_type == "image/png" and not args.force:
+                    ink = png_ink_ratio(img_bytes)
+                    if ink is not None and ink < low_ink_threshold:
+                        pm = pages_by_num[pnum]
+                        pm["quality"] = "ok"
+                        pm["ocrStatus"] = "low-text-skip"
+                        pm["reasons"] = ["low-text-skip"]
+                        file_dirty = True
+                        skipped_blank += 1
+                        print(f"[skip-blank] {source_rel} p.{pnum} (ink={ink:.4f} < {low_ink_threshold})", flush=True)
+                        continue
+
+                print(f"[{processed + 1}] {source_rel} p.{pnum} ({args.provider}/{page_model})...", flush=True)
+                if args.artifact_dir:
+                    suffix = next(ext for ext, media in IMAGE_EXTS.items() if media == mime_type)
+                    image_path = args.artifact_dir / source_rel / f"page-{pnum:04d}{suffix}"
+                    image_path.parent.mkdir(parents=True, exist_ok=True)
+                    image_path.write_bytes(img_bytes)
+                if args.provider == "gemini":
+                    raw_text = call_gemini(img_bytes, mime_type, page_model, api_key)
+                elif args.provider == "claude":
+                    raw_text = call_claude(img_bytes, mime_type, page_model, api_key)
+                else:
+                    raw_text = call_claude_cli(img_bytes, mime_type, page_model)
+
+                cleaned, _, flags = inspect_page(raw_text)
+                qa_ok, qa_flags = validate_ocr_output(cleaned, subject)
+                if args.provider == "claude-cli" and ("empty-ocr" in qa_flags or "refusal-boilerplate" in qa_flags):
+                    raise RuntimeError(f"claude-cli post-OCR QA rejected page ({', '.join(qa_flags)})")
+
+                pm = pages_by_num[pnum]
+                sections[pnum] = cleaned
+                pm["method"] = "vision-llm"
+                pm["engine"] = args.provider
+                pm["model"] = page_model
+                all_flags = sorted(set(flags) | set(qa_flags))
+                if cleaned and qa_ok and not flags:
+                    pm["quality"] = "ok"
+                    pm["ocrStatus"] = "verified"
+                    pm["reasons"] = []
+                elif cleaned:
+                    pm["quality"] = "check"
+                    pm["ocrStatus"] = "needs-review"
+                    pm["reasons"] = sorted(set(all_flags) | {"verify-ocr"})
+                else:
+                    pm["quality"] = "failed"
+                    pm["ocrStatus"] = "failed"
+                    pm["reasons"] = sorted(set(all_flags) | {"empty-ocr"})
+                if rec.get("ocrPages") != "all":
+                    rec["ocrPages"] = sorted(set(rec.get("ocrPages") or []) | {pnum})
+                file_dirty = True
+                processed += 1
+        except KeyboardInterrupt:
+            print("\nInterrupted — saving checkpoint...", file=sys.stderr)
+            sys.exit(130)
+        except Exception as e:
+            failed_pages += 1
+            print(f"  ERROR on {source_rel} p.{pnum}: {e}", file=sys.stderr)
+            if args.provider == "claude-cli":
+                break
+        finally:
+            if file_dirty:
+                _checkpoint(source_rel, src_path, md_path, rec, sections, manifest, manifest_path)
+
+    print(f"Done: processed={processed} pages, skipped_blank={skipped_blank}, errors={failed_pages}, soft_stop={stopped_on_time}")
+    if args.provider == "claude-cli" and failed_pages:
+        sys.exit(1)
+
+
+def _checkpoint(source_rel, src_path, md_path, rec, sections, manifest, manifest_path):
+    md_out = render_markdown(source_rel, src_path.suffix.lower() == ".pdf", len(rec["pages"]), sections)
+    atomic(md_path, md_out)
+    qualities = {p["quality"] for p in rec["pages"]}
+    rec["quality"] = "ok" if qualities == {"ok"} else "failed" if not qualities or qualities == {"failed"} else "check"
+    atomic(manifest_path, json.dumps(manifest, ensure_ascii=False, indent=2) + "\n")
+
+
+if __name__ == "__main__":
+    main()

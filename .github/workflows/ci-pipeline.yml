@@ -1,0 +1,236 @@
+name: Study hub checks
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify-skills:
+    needs: content
+    if: github.event_name != 'schedule' && needs.content.outputs.browser == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository (sparse, skip large PDFs)
+        uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            .claude
+            .agents
+            tools
+          sparse-checkout-cone-mode: true
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run skill session bootstrap
+        run: |
+          npm ci --prefix .claude/skills/playwright-skill --no-audit --no-fund
+          export NODE_PATH="$PWD/.claude/skills/playwright-skill/node_modules"
+          echo "NODE_PATH=$NODE_PATH" >> "$GITHUB_ENV"
+          python3 -m pip install pypdfium2
+          source tools/setup-skills.sh
+          node tools/sync-skills.mjs --check
+          echo "CHROMIUM=$CHROMIUM" >> "$GITHUB_ENV"
+          echo "PW_EXECUTABLE_PATH=$PW_EXECUTABLE_PATH" >> "$GITHUB_ENV"
+          echo "PW_HEADLESS=$PW_HEADLESS" >> "$GITHUB_ENV"
+
+      - name: Verify skill manifests and licenses
+        run: |
+          python3 - <<'PY'
+          import pathlib, sys
+          skills_dir = pathlib.Path('.claude/skills')
+          expected = [
+              'a11y-core',
+              'cognitive-accessibility',
+              'dual-coding-designer',
+              'explicit-instruction-sequence-builder',
+              'kb-cognitive-accessibility',
+              'playwright-skill',
+              'study-page-pipeline',
+              'universal-exam-cram-coach',
+          ]
+          missing = []
+          for name in expected:
+              sd = skills_dir / name
+              if not (sd / 'SKILL.md').is_file():
+                  missing.append(f'{name}/SKILL.md')
+              if name != 'study-page-pipeline' and not (sd / 'LICENSE').is_file():
+                  missing.append(f'{name}/LICENSE')
+          if missing:
+              print('Missing files:', missing, file=sys.stderr)
+              sys.exit(1)
+          print(f'Verified all {len(expected)} skills and 7 third-party licenses.')
+          PY
+
+      - name: Verify a11y-core schemas and scripts
+        run: |
+          node -e "
+          const fs = require('fs');
+          JSON.parse(fs.readFileSync('.claude/skills/a11y-core/schemas/findings.schema.json', 'utf8'));
+          JSON.parse(fs.readFileSync('.claude/skills/a11y-core/schemas/wcag22-criteria.json', 'utf8'));
+          console.log('a11y-core JSON schemas valid');
+          "
+          for f in .claude/skills/a11y-core/scripts/*.mjs; do node --check "$f"; done
+          node .claude/skills/a11y-core/scripts/test-findings-contract.mjs
+          echo "a11y-core scripts and findings contract ok"
+
+      - name: Verify universal-exam-cram-coach CLI & pypdfium2
+        run: |
+          python3 -c "import pypdfium2; print('pypdfium2 ok')"
+          python3 .claude/skills/universal-exam-cram-coach/coach.py --help > /dev/null
+          echo "coach.py CLI ok"
+
+      - name: Verify playwright-skill headless Chromium launch
+        run: |
+          node -e "
+          const { chromium } = require('playwright');
+          (async () => {
+            const browser = await chromium.launch({
+              executablePath: process.env.PW_EXECUTABLE_PATH || undefined,
+              headless: true,
+            });
+            const page = await browser.newPage({ viewport: { width: 390, height: 844 } });
+            await page.setContent('<h1>Skill check ok</h1>');
+            const text = await page.textContent('h1');
+            await browser.close();
+            if (text !== 'Skill check ok') process.exit(1);
+            console.log('Playwright headless Chromium ok (390x844)');
+          })();
+          "
+
+      - name: Write verification receipt
+        run: |
+          cat <<RECEIPT > skill-verification-receipt.md
+          # Skill Verification Receipt
+          - Date (UTC): $(date -u +"%Y-%m-%dT%H:%M:%SZ")
+          - Commit: ${{ github.sha }}
+          - Bootstrap: \`tools/setup-skills.sh\` passed
+          - Manifests & Licenses: 8/8 SKILL.md, 7/7 LICENSE verified
+          - \`a11y-core\`: \`test-findings-contract.mjs\` passed
+          - \`universal-exam-cram-coach\`: \`pypdfium2\` + \`coach.py --help\` passed
+          - \`playwright-skill\`: headless Chromium 390x844 launch passed
+          RECEIPT
+          cat skill-verification-receipt.md
+
+      - name: Upload verification receipt
+        uses: actions/upload-artifact@v4
+        with:
+          name: skill-verification-receipt
+          path: skill-verification-receipt.md
+
+  content:
+    runs-on: ubuntu-latest
+    outputs:
+      browser: ${{ steps.changes.outputs.browser }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install poppler-utils for revision-sheet and question-bank checks
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+      - env:
+          OUTPUT_PRIVACY_TERMS: ${{ secrets.OUTPUT_PRIVACY_TERMS }}
+        run: node tools/check/validate-content.mjs --no-browser
+      - id: changes
+        env:
+          BASE: ${{ github.event.before }}
+        run: |
+          browser=true
+          if [[ "$GITHUB_EVENT_NAME" == push ]] && git cat-file -e "$BASE^{commit}" 2>/dev/null; then
+            if git diff --quiet "$BASE" HEAD -- app tools .claude .agents .github index.html ':(glob)grade-*/**/*.html'; then
+              browser=false
+            fi
+          fi
+          echo "browser=$browser" >> "$GITHUB_OUTPUT"
+
+  lessons:
+    needs: content
+    if: github.event_name != 'schedule' && needs.content.outputs.browser == 'true'
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        grade: [grade5, grade6]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci --prefix .claude/skills/playwright-skill --no-audit --no-fund
+      - env:
+          CHROMIUM: /usr/bin/google-chrome
+          NODE_PATH: ${{ github.workspace }}/.claude/skills/playwright-skill/node_modules
+        run: |
+          node tools/check/lessons.js "${{ matrix.grade }}"
+          if [[ "${{ matrix.grade }}" == grade5 ]]; then
+            node tools/check/german-revision.js
+            node tools/check/english-revision.js
+            node tools/check/english-interactions.js
+            node tools/check/english-class-interactions.js
+            node tools/check/climate-quiz.js
+            node tools/check/grade-5-coordinates.js
+            node tools/check/grade-5-science-ch2.js
+            node tools/check/pack.mjs --from-catalog --grade grade-5
+          else
+            node tools/check/grammar-blocks.js
+            node tools/check/digestion.js
+            node tools/build/science.js
+            git diff --exit-code -- grade-6/science/packs/
+            node tools/check/science.js
+            node tools/check/pack.mjs --from-catalog --grade grade-6
+          fi
+
+
+  indexes:
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      actions: read
+    concurrency:
+      group: academic-generated-files
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          node tools/index/build-indexes.mjs
+          node tools/index/build-indexes.mjs --check
+          git add README.md index.html docs/indexes
+          if ! git diff --cached --quiet; then
+            git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -m "Refresh academic indexes"
+            git pull --rebase --autostash origin main
+            git push origin HEAD:main
+          fi
+          if [[ "$GITHUB_EVENT_NAME" == schedule ]]; then
+            LAST_OK=$(gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/toddle-sync.yml/runs?status=success&per_page=1" --jq '.workflow_runs[0].created_at // ""')
+            if [[ -z "$LAST_OK" ]]; then
+              echo "::error::No successful toddle-sync.yml run found."
+              exit 1
+            fi
+            AGE_H=$(node -e 'console.log(((Date.now() - Date.parse(process.argv[1])) / 3600000).toFixed(1))' "$LAST_OK")
+            echo "Last successful toddle-sync.yml run: $LAST_OK (${AGE_H}h ago)"
+            node -e 'if (Date.now() - Date.parse(process.argv[1]) > 72 * 3600000) { console.error("Toddle sync unhealthy (>72h since last successful run)"); process.exit(1); }' "$LAST_OK"
+          fi
