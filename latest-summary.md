@@ -4,7 +4,7 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 
 ## GRADE-6
 ### Recent Class Announcements
-- **2026-12-10 · arabic** — امتحان تجربة لمادة اللغة العربية
+- **2026-12-10 · arabic** — امتحان تجربة لمادة اللغة العربية يوم الثلاثاء 15/12
 - **2026-12-10 · arabic** — مراجعات اللغة العربية والتربية الإسلامية للفصل الدراسي الأول
 - **2026-12-10 · social-studies** — الاسبوع الثالث عشر / الصف السادس / دراسات اجتماعية
 - **2026-12-10 · social-studies** — الاسبوع الثاني عشر / الصف السادس / دراسات اجتماعية
