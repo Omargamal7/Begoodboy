@@ -4,10 +4,11 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 
 ## GRADE-6
 ### Recent Class Announcements
+- **2026-12-10 · social-studies** — الاسبوع الثالث عشر / الصف السادس / دراسات اجتماعية
+- **2026-12-10 · social-studies** — الاسبوع الثاني عشر / الصف السادس / دراسات اجتماعية
 - **2026-12-08 · english** — Prompt 3- Classwork ([PDF](grade-6/english/sources/toddle/announcements/2026-12/Social Media- Argumentative_542878.pdf))
 - **2026-12-07 · english** — English Re-Exam Reminder (A Level and O Level)
 - **2026-12-07 · mathematics** — Final Reminder: Completing Missing Work for Final Grades
-- **2026-12-03 · social-studies** — الاسبوع الحادي عشر / الصف السادس / دراسات اجتماعية
 - **2026-12-02 · english** — English A Level and O Level Make-Up Tests – Tuesday, December 8
 - **2026-11-26 · social-studies** — الاسبوع الحادي عشر / الصف السادس / دراسات اجتماعية
 - **2026-11-24 · english** — Updated Grammar Revision Sheet Answers ([PDF](grade-6/english/sources/toddle/grammar/Gr. 6 November Test Grammar Revision- Model Answers_588008.pdf))
@@ -15,7 +16,6 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 - **2026-11-22 · mathematics** — Weekly Assessment
 - **2026-11-21 · mathematics** — Weekly quiz
 - **2026-11-19 · science** — Weekly material covered
-- **2026-11-19 · arabic** — تقييم الأحد 22/11 عربي ودين
 
 ### Large Attachments Skipped (>15 MB — Manual Upload Needed)
 - **arabic** — Arabic_Primary6_T1
