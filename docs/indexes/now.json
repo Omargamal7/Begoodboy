@@ -3,7 +3,7 @@
   "weekStart": "2026-12-06",
   "grades": {
     "grade-5": {
-      "lastFeedChange": "2026-12-10T13:14:18Z",
+      "lastFeedChange": "2026-12-10T15:14:18Z",
       "staleWarning": false,
       "newestNote": {
         "title": "English Re-Exam Reminder (A Level and O Level)",
@@ -12,15 +12,15 @@
         "subject": "english",
         "fullText": "Dear Parents of Primary 4, 5, and 6 Students, Students who were absent for the November O Level and A Level tests will sit for their make-up tests tomorrow, Tuesday, December 8, 2026. Best regards, ELA Department",
         "docTextPath": "grade-5/updates.json",
-        "docTextLine": 20
+        "docTextLine": 30
       },
       "selectionRule": "Newest subject-specific dated academic announcement, otherwise newest observed course batch. Tied course items are listed together. Literal newest feed announcement is in newestDatedAnnouncement.",
       "newestDatedAnnouncement": {
-        "title": "دراسات اجتماعية",
-        "date": "2026-12-10T12:43:57.404Z",
+        "title": "Weekly Materials Covered",
+        "date": "2026-12-10T14:15:53.134Z",
         "dateSource": "publishedAt",
-        "subject": "social-studies",
-        "fullText": "اعتذر عن عدم رفع ماتم دراسته الاسبوع الماضي فقد تم شرح درس / الثروة المعدنية ومصادر الطاقة اشكر اولادي انهم قاموا بحل الواجب هذا الاسبوع تم شرح درس / موارد المياه الواجب صفحة / 82 بكتاب الوزارة الاسبوع القادم التقييم على درس / موارد المياه",
+        "subject": "science",
+        "fullText": "Chapter 8: Changes in Weather Lesson 8.1: Clouds and Weather Lesson 8.2: Cloud Movement Lesson 8.3: Weather Forecast Homework: Science Binder, pages:( 106,107,108,109,110 & 111)",
         "docTextPath": "grade-5/updates.json",
         "docTextLine": 10
       },
@@ -31,7 +31,7 @@
         "subject": "english",
         "fullText": "Dear Parents of Primary 4, 5, and 6 Students, Students who were absent for the November O Level and A Level tests will sit for their make-up tests tomorrow, Tuesday, December 8, 2026. Best regards, ELA Department",
         "docTextPath": "grade-5/updates.json",
-        "docTextLine": 20
+        "docTextLine": 30
       },
       "pendingAssessmentNotices": [
         {
@@ -108,7 +108,7 @@
         {
           "title": "Gr. 5 Weekly Outline Term 1 Week 12",
           "subject": "Prim5 A English AL",
-          "date": "2026-12-10T13:14:49.000Z",
+          "date": "2026-12-10T13:14:51.000Z",
           "dateSource": "first observed in Git",
           "sourcePath": "grade-5/english/sources/toddle/week-12/Gr. 5 Weekly Outline Term 1 Week 12_924085.pdf",
           "docTextPath": "docs/text/grade-5/english/toddle/week-12/Gr. 5 Weekly Outline Term 1 Week 12_924085.pdf.md",
@@ -122,7 +122,7 @@
         {
           "title": "Gr. 5 Weekly Outline Term 1 Week 12",
           "course": "Prim5 A English AL",
-          "date": "2026-12-10T13:14:49.000Z",
+          "date": "2026-12-10T13:14:51.000Z",
           "sourcePath": "grade-5/english/sources/toddle/week-12/Gr. 5 Weekly Outline Term 1 Week 12_924085.pdf",
           "docTextPath": "docs/text/grade-5/english/toddle/week-12/Gr. 5 Weekly Outline Term 1 Week 12_924085.pdf.md",
           "docTextLine": 1,
@@ -135,7 +135,7 @@
           "course": "prim5 A Arabic",
           "date": "2026-12-10T12:14:47.000Z",
           "docTextPath": "grade-5/updates.json",
-          "docTextLine": 878,
+          "docTextLine": 888,
           "hasExtraction": false,
           "needsManualSourceUpload": false,
           "needsVerification": true
@@ -145,7 +145,7 @@
           "course": "Prim5 A Social Studies",
           "date": "2026-12-06T16:15:00.000Z",
           "docTextPath": "grade-5/updates.json",
-          "docTextLine": 2424,
+          "docTextLine": 2444,
           "hasExtraction": false,
           "needsManualSourceUpload": false,
           "needsVerification": true
@@ -155,7 +155,7 @@
           "course": "Prim5 A Social Studies",
           "date": "2026-12-06T16:15:00.000Z",
           "docTextPath": "grade-5/updates.json",
-          "docTextLine": 2431,
+          "docTextLine": 2451,
           "hasExtraction": false,
           "needsManualSourceUpload": false,
           "needsVerification": true
@@ -176,7 +176,7 @@
           "course": "prim5 A Arabic",
           "date": "2026-12-04T01:43:58.000Z",
           "docTextPath": "grade-5/updates.json",
-          "docTextLine": 870,
+          "docTextLine": 880,
           "hasExtraction": false,
           "needsManualSourceUpload": false,
           "needsVerification": true
@@ -219,7 +219,7 @@
           "course": "Prim5 A Science",
           "date": "2026-12-03T08:27:58.000Z",
           "docTextPath": "grade-5/updates.json",
-          "docTextLine": 2201,
+          "docTextLine": 2221,
           "hasExtraction": false,
           "needsManualSourceUpload": false,
           "needsVerification": true
