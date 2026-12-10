@@ -35,7 +35,7 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 ### Course Plan Item Counts
 - **prim6 G Arabic**: 38 items
 - **prim6 G Computer**: 19 items
-- **Prim6 G English AL**: 63 items
+- **Prim6 G English AL**: 65 items
 - **prim6 G English OL**: 3 items
 - **prim6 G Mathematics**: 52 items
 - **prim6 G Religion**: 4 items
@@ -61,9 +61,9 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 - **english** — Gr. 5 O Level Book Term 1
 
 ### Course Plan Item Counts
-- **prim5 A Arabic**: 27 items
+- **prim5 A Arabic**: 28 items
 - **prim5 A Computer**: 16 items
-- **Prim5 A English AL**: 62 items
+- **Prim5 A English AL**: 64 items
 - **prim5 A English OL**: 4 items
 - **prim5 A German**: 14 items
 - **prim5 A Mathematics**: 0 items

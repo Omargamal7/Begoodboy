@@ -3,7 +3,7 @@
   "weekStart": "2026-12-06",
   "grades": {
     "grade-5": {
-      "lastFeedChange": "2026-12-09T11:14:29Z",
+      "lastFeedChange": "2026-12-10T12:14:18Z",
       "staleWarning": false,
       "newestNote": {
         "title": "English Re-Exam Reminder (A Level and O Level)",
@@ -106,23 +106,24 @@
       ],
       "newestObservedCourseNotes": [
         {
-          "title": "التقييم التاسع",
-          "subject": "Prim5 A Social Studies",
-          "date": "2026-12-06T16:15:00.000Z",
+          "title": "Gr. 5 Weekly Outline Term 1 Week 12",
+          "subject": "Prim5 A English AL",
+          "date": "2026-12-10T12:14:46.000Z",
           "dateSource": "first observed in Git",
-          "docTextPath": "grade-5/updates.json",
-          "docTextLine": 2377,
+          "sourcePath": "grade-5/english/sources/toddle/week-12/Gr. 5 Weekly Outline Term 1 Week 12_528702.pdf",
+          "docTextPath": "docs/text/grade-5/english/toddle/week-12/Gr. 5 Weekly Outline Term 1 Week 12_528702.pdf.md",
+          "docTextLine": 1,
           "needsManualSourceUpload": false,
-          "needsVerification": true,
-          "hasExtraction": false
+          "needsVerification": false,
+          "hasExtraction": true
         },
         {
-          "title": "اختبار شهر نوفمبر",
-          "subject": "Prim5 A Social Studies",
-          "date": "2026-12-06T16:15:00.000Z",
+          "title": "ما تم تدريسه 6/12 إلي 10/12 تم الانتهاء من درس حائر أمام محل الزهور",
+          "subject": "prim5 A Arabic",
+          "date": "2026-12-10T12:14:46.000Z",
           "dateSource": "first observed in Git",
           "docTextPath": "grade-5/updates.json",
-          "docTextLine": 2384,
+          "docTextLine": 868,
           "needsManualSourceUpload": false,
           "needsVerification": true,
           "hasExtraction": false
@@ -130,11 +131,32 @@
       ],
       "recentCourseNotes": [
         {
+          "title": "Gr. 5 Weekly Outline Term 1 Week 12",
+          "course": "Prim5 A English AL",
+          "date": "2026-12-10T12:14:46.000Z",
+          "sourcePath": "grade-5/english/sources/toddle/week-12/Gr. 5 Weekly Outline Term 1 Week 12_528702.pdf",
+          "docTextPath": "docs/text/grade-5/english/toddle/week-12/Gr. 5 Weekly Outline Term 1 Week 12_528702.pdf.md",
+          "docTextLine": 1,
+          "hasExtraction": true,
+          "needsManualSourceUpload": false,
+          "needsVerification": false
+        },
+        {
+          "title": "ما تم تدريسه 6/12 إلي 10/12 تم الانتهاء من درس حائر أمام محل الزهور",
+          "course": "prim5 A Arabic",
+          "date": "2026-12-10T12:14:46.000Z",
+          "docTextPath": "grade-5/updates.json",
+          "docTextLine": 868,
+          "hasExtraction": false,
+          "needsManualSourceUpload": false,
+          "needsVerification": true
+        },
+        {
           "title": "التقييم التاسع",
           "course": "Prim5 A Social Studies",
           "date": "2026-12-06T16:15:00.000Z",
           "docTextPath": "grade-5/updates.json",
-          "docTextLine": 2377,
+          "docTextLine": 2404,
           "hasExtraction": false,
           "needsManualSourceUpload": false,
           "needsVerification": true
@@ -144,7 +166,7 @@
           "course": "Prim5 A Social Studies",
           "date": "2026-12-06T16:15:00.000Z",
           "docTextPath": "grade-5/updates.json",
-          "docTextLine": 2384,
+          "docTextLine": 2411,
           "hasExtraction": false,
           "needsManualSourceUpload": false,
           "needsVerification": true
@@ -208,36 +230,15 @@
           "course": "Prim5 A Science",
           "date": "2026-12-03T08:27:58.000Z",
           "docTextPath": "grade-5/updates.json",
-          "docTextLine": 2164,
+          "docTextLine": 2191,
           "hasExtraction": false,
-          "needsManualSourceUpload": false,
-          "needsVerification": true
-        },
-        {
-          "title": "Weekly Assessment 7",
-          "course": "Prim5 A Science",
-          "date": "2026-12-03T08:27:58.000Z",
-          "docTextPath": "grade-5/updates.json",
-          "docTextLine": 2171,
-          "hasExtraction": false,
-          "needsManualSourceUpload": false,
-          "needsVerification": true
-        },
-        {
-          "title": "شيت الصف الخامس",
-          "course": "prim5 A Arabic",
-          "date": "2026-11-26T19:38:15.000Z",
-          "sourcePath": "grade-5/arabic/sources/toddle/شيت الصف الخامس_051596.pdf",
-          "docTextPath": "docs/text/grade-5/arabic/toddle/شيت الصف الخامس_051596.pdf.md",
-          "docTextLine": 1,
-          "hasExtraction": true,
           "needsManualSourceUpload": false,
           "needsVerification": true
         }
       ]
     },
     "grade-6": {
-      "lastFeedChange": "2026-12-10T11:14:46Z",
+      "lastFeedChange": "2026-12-10T12:14:33Z",
       "staleWarning": false,
       "newestNote": {
         "title": "امتحان تجربة لمادة اللغة العربية يوم الثلاثاء 15/12",
@@ -441,54 +442,30 @@
       ],
       "newestObservedCourseNotes": [
         {
-          "title": "مراجعة الدين للترم الأول",
-          "subject": "prim6 G Arabic",
-          "date": "2026-12-10T10:14:50.000Z",
+          "title": "Gr. 6 Weekly Outline Term 1 Week 12",
+          "subject": "Prim6 G English AL",
+          "date": "2026-12-10T12:14:46.000Z",
           "dateSource": "first observed in Git",
-          "sourcePath": "grade-6/arabic/sources/toddle/general/مراجعة الدين للترم الأول_071799.pdf",
-          "docTextPath": "docs/text/grade-6/arabic/toddle/general/مراجعة الدين للترم الأول_071799.pdf.md",
+          "sourcePath": "grade-6/english/sources/toddle/week-12/Gr. 6 Weekly Outline Term 1 Week 12_081858.pdf",
+          "docTextPath": "docs/text/grade-6/english/toddle/week-12/Gr. 6 Weekly Outline Term 1 Week 12_081858.pdf.md",
           "docTextLine": 1,
           "needsManualSourceUpload": false,
-          "needsVerification": true,
+          "needsVerification": false,
           "hasExtraction": true
-        },
-        {
-          "title": "مراجعة نحو الصف السادس",
-          "subject": "prim6 G Arabic",
-          "date": "2026-12-10T10:14:50.000Z",
-          "dateSource": "first observed in Git",
-          "sourcePath": "grade-6/arabic/sources/toddle/grammar/مراجعة نحو الصف السادس_043320.pdf",
-          "docTextPath": "docs/text/grade-6/arabic/toddle/grammar/مراجعة نحو الصف السادس_043320.pdf.md",
-          "docTextLine": 1,
-          "needsManualSourceUpload": false,
-          "needsVerification": true,
-          "hasExtraction": true
-        },
-        {
-          "title": "أسئلة مراجعة الصف السادس الابتدائي التيرم الأول 2027",
-          "subject": "prim6 G Arabic",
-          "date": "2026-12-10T10:14:50.000Z",
-          "dateSource": "first observed in Git",
-          "sourcePath": "grade-6/arabic/sources/toddle/general/أسئلة مراجعة الصف السادس الابتدائي التيرم الأول 2027_034431.pdf",
-          "docTextPath": "docs/text/grade-6/arabic/toddle/general/أسئلة مراجعة الصف السادس الابتدائي التيرم الأول 2027_034431.pdf.md",
-          "docTextLine": 1,
-          "needsManualSourceUpload": false,
-          "needsVerification": true,
-          "hasExtraction": true
-        },
-        {
-          "title": "ماتم تدريسه من 6/12 إلي 10/12 تم الانتهاء من المنهج الدراسي لمادة اللغة العربية تم الانتهاء من مادة التربية الإسلامية",
-          "subject": "prim6 G Arabic",
-          "date": "2026-12-10T10:14:50.000Z",
-          "dateSource": "first observed in Git",
-          "docTextPath": "grade-6/updates.json",
-          "docTextLine": 1058,
-          "needsManualSourceUpload": false,
-          "needsVerification": true,
-          "hasExtraction": false
         }
       ],
       "recentCourseNotes": [
+        {
+          "title": "Gr. 6 Weekly Outline Term 1 Week 12",
+          "course": "Prim6 G English AL",
+          "date": "2026-12-10T12:14:46.000Z",
+          "sourcePath": "grade-6/english/sources/toddle/week-12/Gr. 6 Weekly Outline Term 1 Week 12_081858.pdf",
+          "docTextPath": "docs/text/grade-6/english/toddle/week-12/Gr. 6 Weekly Outline Term 1 Week 12_081858.pdf.md",
+          "docTextLine": 1,
+          "hasExtraction": true,
+          "needsManualSourceUpload": false,
+          "needsVerification": false
+        },
         {
           "title": "مراجعة الدين للترم الأول",
           "course": "prim6 G Arabic",
@@ -580,21 +557,10 @@
           "course": "prim6 G Mathematics",
           "date": "2026-12-04T01:43:58.000Z",
           "docTextPath": "grade-6/updates.json",
-          "docTextLine": 2513,
+          "docTextLine": 2532,
           "hasExtraction": false,
           "needsManualSourceUpload": false,
           "needsVerification": true
-        },
-        {
-          "title": "Gr. 6 Assessment Book 26 27- Model Answers up to Unit 5",
-          "course": "prim6 G English OL",
-          "date": "2026-12-03T08:27:58.000Z",
-          "sourcePath": "grade-6/english/sources/toddle/model-answers/Gr. 6 Assessment Book 26 27- Model Answers up to Unit 5_551589.pdf",
-          "docTextPath": "docs/text/grade-6/english/toddle/model-answers/Gr. 6 Assessment Book 26 27- Model Answers up to Unit 5_551589.pdf.md",
-          "docTextLine": 1,
-          "hasExtraction": true,
-          "needsManualSourceUpload": false,
-          "needsVerification": false
         }
       ]
     }
