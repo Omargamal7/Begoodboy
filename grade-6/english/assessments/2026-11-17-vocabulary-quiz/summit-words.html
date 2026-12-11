@@ -99,17 +99,6 @@ u{text-decoration-thickness:2px;text-underline-offset:3px;text-decoration-color:
 details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;font-size:.95rem}
 summary{cursor:pointer;font-family:var(--f-head);font-weight:700}
 details ul{padding-left:1.2em;display:flex;flex-direction:column;gap:6px}
-#rep{display:flex;flex-direction:column;gap:14px;margin-top:10px}
-#rep h4{margin:0;font-family:var(--f-head);font-size:1rem}
-.tbl{overflow-x:auto}
-.tbl table{border-collapse:collapse;width:100%;font-size:.9rem;font-variant-numeric:tabular-nums}
-.tbl th,.tbl td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line)}
-.tbl th{color:var(--soft);font-weight:700}
-.bar{display:block;height:8px;background:var(--grass);margin-bottom:3px;border-radius:1px}
-.tbl td{white-space:nowrap}
-.repbtns{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.repbtns .btn{font-size:.95rem;padding:8px 12px 10px}
-#repcopy{width:100%;min-height:120px;font:inherit;font-size:.8rem}
 details a{color:var(--accent)}
 @media (max-width:560px){
   .wcard{grid-template-columns:1fr}
@@ -203,7 +192,6 @@ h1,h2,h3,.count,.btn,.word,summary,.step b,.opt.tf,.big{font-family:var(--f-head
   <ul>
     <li><b>Words, book meanings, pictures and sentences:</b> <i>Gr. 6 Wonders Nonfiction Booklet 2026-2027 First Term</i>, pages 13, 14 and 15 (Unit 2 Week 4 on the weekly outline; the booklet contents page labels it "Unit 4 Week 2"). Weekly outline Term 1 Week 8 lists "Vocabulary page 15" and "Vocabulary quiz".</li>
     <li><b>Answer key:</b> the school model answers in the repository cover the Nonfiction booklet only up to page 8, so no school key exists here for page 15. The answers on this page were worked out from the page 13 meanings. Part C sentence 6 ("held a summit in the backyard") is marked False because neither book meaning fits (not the top of a mountain, and not a meeting of officials from countries); please check it with the teacher if unsure.</li>
-    <li><b>Progress tracking:</b> every answer in Step 2 and Step 3 is saved in this browser only (browser local storage). Nothing is sent to any website or company. The report is in the "progress saved on this device" section below.</li>
     <li><b>Theme:</b> a block-building look inspired by block-building games. All pictures, blocks and icons were drawn for this page; nothing is copied from the game. Colours stay muted, and nothing moves or makes sounds.</li>
     <li><b>Not from the book:</b> the "In simple words" lines, the coloured line drawings, the example sentences for <i>assess</i> and <i>implement</i> (page 14 has no picture or sentence for those two), and all of Step 3. Step 3 is practice only, not the school quiz.</li>
     <li><b>Design choices and their sources:</b>
@@ -215,10 +203,6 @@ h1,h2,h3,.count,.btn,.word,summary,.step b,.opt.tf,.big{font-family:var(--f-head
       </ul>
     </li>
   </ul>
-</details>
-<details id="report">
-  <summary>For parents: progress saved on this device</summary>
-  <div id="rep"></div>
 </details>
 </div>
 
@@ -329,61 +313,6 @@ const QUIZQ=[
 QUIZQ.forEach(q=>{if(!q.why){q.why=`${q.w[0].toUpperCase()+q.w.slice(1)} means: ${D(q.w)}.`}});
 
 function store(k,v){try{if(v===undefined)return JSON.parse(localStorage.getItem(k));localStorage.setItem(k,JSON.stringify(v))}catch(e){return null}}
-/* Progress log: kept only in this browser's localStorage. Nothing is sent anywhere. */
-const LOGKEY="grade-6-vocab-log";
-function logGet(){const l=store(LOGKEY);return Array.isArray(l)?l:[]}
-function logAdd(e){const l=logGet();l.push(e);store(LOGKEY,l.slice(-3000));renderReport()}
-const STEPNAME={"grade-6-vocab-book":"Step 2 (page 15)","grade-6-vocab-quiz":"Step 3 (practice quiz)"};
-function day(t){try{return new Date(t).toLocaleDateString([], {day:"numeric",month:"short"})}catch(e){return String(t)}}
-function fmt(t){try{return new Date(t).toLocaleString([], {dateStyle:"medium",timeStyle:"short"})}catch(e){return String(t)}}
-function reportData(){
-  const l=logGet(),ans=l.filter(e=>e.k==="a"),ses=l.filter(e=>e.k==="s");
-  const by={};W.forEach(x=>by[x.w]={w:x.w,n:0,ok:0,last:null});
-  ans.forEach(e=>{const r=by[e.w];if(!r)return;r.n++;if(e.ok)r.ok++;r.last=e.t});
-  const words=Object.values(by).sort((a,b)=>(a.n?a.ok/a.n:2)-(b.n?b.ok/b.n:2)||b.n-a.n);
-  return {ans,ses,words};
-}
-function reportText(){
-  const {ans,ses,words}=reportData();
-  let t="Block Words vocabulary - progress on this device\n\nSessions finished:\n";
-  t+=ses.length?ses.map(s=>`${fmt(s.t)} | ${STEPNAME[s.step]||s.step} | ${s.score} of ${s.total}`).join("\n"):"none yet";
-  t+="\n\nWords (first-try correct / times asked):\n";
-  t+=words.map(r=>`${r.w}: ${r.ok}/${r.n}${r.n?` (${Math.round(100*r.ok/r.n)}%)`:""}`).join("\n");
-  t+=`\n\nAnswers recorded: ${ans.length}`;
-  return t;
-}
-function reportCSV(){
-  const rows=[["time","step","word","correct_first_try"]];
-  logGet().filter(e=>e.k==="a").forEach(e=>rows.push([new Date(e.t).toISOString(),STEPNAME[e.step]||e.step,e.w,e.ok?"yes":"no"]));
-  return rows.map(r=>r.map(c=>`"${String(c).replace(/"/g,'""')}"`).join(",")).join("\n");
-}
-function renderReport(){
-  const el=document.getElementById("rep");if(!el)return;
-  const {ans,ses,words}=reportData();
-  if(!ans.length){el.innerHTML=`<p>No answers saved yet on this device. Each answer in Step 2 and Step 3 is saved here automatically.</p><p class="muted">Progress is kept only in this browser on this device. It is not sent anywhere. Another device, another browser or a private window starts empty.</p>`;return}
-  el.innerHTML=`
-   <p class="muted">Saved only in this browser on this device. Nothing is sent anywhere. ${ans.length} answers recorded since ${fmt(ans[0].t)}.</p>
-   <h4>Words, weakest first</h4>
-   <div class="tbl"><table><thead><tr><th>Word</th><th>First try</th><th>Last time</th></tr></thead><tbody>
-   ${words.map(r=>`<tr><td><b>${r.w}</b></td><td>${r.n?`<span class="bar" style="width:${Math.round(60*r.ok/r.n)}px"></span>${r.ok} of ${r.n} (${Math.round(100*r.ok/r.n)}%)`:"not asked yet"}</td><td>${r.last?day(r.last):"-"}</td></tr>`).join("")}
-   </tbody></table></div>
-   <h4>Finished sessions</h4>
-   ${ses.length?`<div class="tbl"><table><thead><tr><th>When</th><th>Step</th><th>Score</th></tr></thead><tbody>${ses.slice().reverse().map(s=>`<tr><td>${fmt(s.t)}</td><td>${STEPNAME[s.step]||s.step}</td><td>${s.score} of ${s.total}</td></tr>`).join("")}</tbody></table></div>`:`<p>No step finished yet.</p>`}
-   <div class="repbtns">
-     <button class="btn ghost" id="repCopyBtn">Copy report</button>
-     <button class="btn ghost" id="repCsvBtn">Download answers (.csv)</button>
-     <button class="btn ghost" id="repClearBtn">Clear saved progress</button>
-   </div>
-   <div id="repMsg" aria-live="polite"></div>`;
-  el.querySelector("#repCopyBtn").onclick=()=>{const t=reportText(),m=el.querySelector("#repMsg");
-    const fallback=()=>{m.innerHTML=`<p>Copying is blocked here. Select the text below and copy it.</p><textarea id="repcopy" readonly></textarea>`;const ta=m.querySelector("textarea");ta.value=t;ta.focus();ta.select()};
-    try{navigator.clipboard.writeText(t).then(()=>{m.innerHTML="<p>Report copied. You can paste it into a message.</p>"},fallback)}catch(e){fallback()}};
-  el.querySelector("#repCsvBtn").onclick=()=>{const m=el.querySelector("#repMsg");try{const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([reportCSV()],{type:"text/csv"}));a.download="block-words-answers.csv";document.body.appendChild(a);a.click();a.remove();m.innerHTML="<p>Download started. If nothing was saved, use Copy report instead.</p>"}catch(e){m.innerHTML="<p>Download is blocked here. Use Copy report instead.</p>"}};
-  el.querySelector("#repClearBtn").onclick=()=>{const m=el.querySelector("#repMsg");
-    m.innerHTML=`<p><b>Delete all saved answers on this device?</b> This cannot be undone.</p><div class="repbtns"><button class="btn" id="repYes">Yes, delete</button><button class="btn ghost" id="repNo">Keep them</button></div>`;
-    m.querySelector("#repNo").onclick=()=>{m.innerHTML=""};
-    m.querySelector("#repYes").onclick=()=>{store(LOGKEY,[]);renderReport()}};
-}
 
 function climbSVG(i,n,res){ /* block staircase: one column per question; gold top = correct first try, stone top = missed */
   res=res||[];const cw=20,W=cw*n,H=9,bh=20,top=26;
@@ -424,14 +353,14 @@ function makeQuiz(el,qs,opts){
     const v=q.t==="tf"?b.dataset.v==="true":+b.dataset.v;
     const right=v===q.a;const fb=el.querySelector("#fb");
     if(right){
-      b.classList.add("ok");answered=true;if(tries===0)score++;res.push(tries===0);if(tries===0)logAdd({k:"a",t:Date.now(),step:opts.key,w:q.w,ok:true});
+      b.classList.add("ok");answered=true;if(tries===0)score++;res.push(tries===0);
       fb.innerHTML=`<div class="fb ok">${ICON.ok}<div><b>Correct.</b> ${tries===0?"You mined a gem. ":""}${esc(q.why)}</div></div>`;
       done();
     }else if(opts.retry&&tries===0){
-      tries=1;b.classList.add("no");b.disabled=true;wrong.push(q);logAdd({k:"a",t:Date.now(),step:opts.key,w:q.w,ok:false});
+      tries=1;b.classList.add("no");b.disabled=true;wrong.push(q);
       fb.innerHTML=`<div class="fb hint">${ICON.hint}<div><b>Not this one. Try one more time.</b> Hint: ${esc(q.hint||"Read the book meaning again.")}</div></div>`;
     }else{
-      answered=true;b.classList.add("no");if(tries===0)wrong.push(q);res.push(false);if(tries===0)logAdd({k:"a",t:Date.now(),step:opts.key,w:q.w,ok:false});
+      answered=true;b.classList.add("no");wrong.push(q);res.push(false);
       el.querySelectorAll(".opt").forEach(o=>{const ov=q.t==="tf"?o.dataset.v==="true":+o.dataset.v;if(ov===q.a)o.classList.add("ok")});
       const ans=q.t==="tf"?(q.a?"True":"False"):q.o[q.a];
       fb.innerHTML=`<div class="fb no">${ICON.no}<div><b>The answer is: ${esc(ans)}.</b> ${esc(q.why)}</div></div>`;
@@ -446,7 +375,6 @@ function makeQuiz(el,qs,opts){
     const n=el.querySelector("#next");n.onclick=()=>{i++;render();el.scrollIntoView({block:"start"})};n.focus({preventScroll:true});
   }
   function finish(){
-    logAdd({k:"s",t:Date.now(),step:opts.key,score,total:qs.length});
     const best=Math.max(score,store(opts.key)||0);store(opts.key,best);
     const words=[...new Set(wrong.map(q=>q.w))];
     el.innerHTML=`${climbSVG(qs.length,qs.length,res)}<div class="done"><h3>You built the stairs to the summit.</h3>
@@ -470,5 +398,4 @@ function show(p){
 }
 document.addEventListener("click",e=>{const s=e.target.closest(".step,[data-go]");if(s)show(s.dataset.p||s.dataset.go)});
 const last=store("grade-6-vocab-step");if(last&&last!=="learn")show(last);
-renderReport();
 </script>
