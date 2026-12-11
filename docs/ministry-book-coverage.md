@@ -34,7 +34,7 @@ This is a repository/source audit, not a fresh School Portal (2026–2027) sync.
 
 - [Book manifest, source URLs, checksums, verification and reuse evidence](provenance/portal/2026-10-25-ministry-books/books.index.json).
 - [Official catalogue snapshots](provenance/portal/2026-10-25-ministry-books/catalogues.index.json): retrieved from the current Ministry textbook and assessment JSON endpoints. These establish what was listed on the retrieval date, not permanent absence of other publications.
-- The October audit included the former release assets. Their [current subject-folder locations](history/restructure/restructure-report-4.md) were recorded during the November move.
+- The October audit included the former release assets. Their [current subject-folder locations](archive/history/restructure/restructure-report-4.md) were recorded during the November move.
 - The [large-original inventory](provenance/large-originals.json) lists the files and checksums. The original PDFs open directly in their subject folders.
 - Every new PDF was parsed and rendered across all pages at low resolution to detect broken pages. Covers, opening/content pages, middle and final/imprint pages were sampled visually. Grade, language, first-term identity, official 2026–2027 catalogue provenance and printed edition/imprint were checked. Exact page counts and hashes are in the manifest.
 - An official full original replacing an older answered scan, stripped scan or previous-year book is a distinct source version, not a duplicate. Existing source files and lesson mappings remain unchanged.
