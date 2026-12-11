@@ -201,7 +201,7 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
-      actions: read
+      actions: write  # dispatch deploy-pages.yml after a site change
     concurrency:
       group: academic-generated-files
       cancel-in-progress: false
@@ -222,7 +222,9 @@ jobs:
           if ! git diff --cached --quiet; then
             git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -m "Refresh academic indexes"
             git pull --rebase --autostash origin main
+            BASE=$(git rev-parse HEAD~1)
             git push origin HEAD:main
+            bash tools/build/dispatch-pages-if-site-changed.sh "$BASE"
           fi
           if [[ "$GITHUB_EVENT_NAME" == schedule ]]; then
             LAST_OK=$(gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/toddle-sync.yml/runs?status=success&per_page=1" --jq '.workflow_runs[0].created_at // ""')
