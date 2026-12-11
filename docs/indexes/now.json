@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-11",
   "weekStart": "2026-12-06",
   "grades": {
     "grade-5": {
@@ -67,43 +67,7 @@
         }
       ],
       "datingLimitation": "Legacy course items lack publication times. Digest order does not establish publication order.",
-      "upcomingAssessments": [
-        {
-          "date": "2026-12-06",
-          "subject": "computer",
-          "scheduleRef": "grade-5/updates.json",
-          "noticeRef": "grade-5/updates.json",
-          "noticeLineRange": [
-            36,
-            37
-          ],
-          "noticeTextRef": "docs/text/grade-5/schedules/toddle/Items to be revised for November 2026 Primary 5_789578.pdf.md",
-          "noticeRowLabels": [
-            "ICT"
-          ],
-          "scopeSummary": "Please be informed that the ICT November exam will take place next week during regular class sessions. 📚 Exam topics: Theme 1: Lessons 5 and 6 Theme 2: Lessons 1, 2, 3, and 4 📖 Revision materials: Revision resources have been uploaded. Please ensure you review them thoroughly ahead of your session.",
-          "needsVerification": true,
-          "noticeId": "452276493322584155",
-          "dateNoticeId": "452675862865677040",
-          "scheduleNoticeId": "452326758201459527",
-          "endDate": "2026-12-10",
-          "assessmentId": "2026-12-06-computer",
-          "relatedPageCount": 13,
-          "relatedPages": "See docs/indexes/catalog.json",
-          "sourceCatalog": "docs/indexes/sources.json",
-          "existingAssessmentPages": [
-            "grade-5/computer/assessments/2026-12-06-monthly-review.html"
-          ],
-          "missingDeliverables": [
-            "Partial coverage exists (grade-5/computer/assessments/2026-12-06-monthly-review.html); complete scope revision still missing after original notice verification"
-          ],
-          "recommendedRecipe": "docs/authoring/pipeline.md",
-          "recommendedInitCmd": "node tools/build/study-pack.mjs --init grade-5 computer 2026-12-06 monthly-review",
-          "recommendedBuilderCmd": "node tools/build/study-pack.mjs tools/source/revision/grade-5-computer-2026-12-06-monthly-review.json",
-          "recommendedCheckCmd": "node tools/check/pack.mjs grade-5/computer/assessments/2026-12-06-monthly-review.html",
-          "recommendedTemplate": "scope-revision"
-        }
-      ],
+      "upcomingAssessments": [],
       "newestObservedCourseNotes": [
         {
           "title": "Gr. 5 Weekly Outline Term 1 Week 12",
@@ -394,41 +358,7 @@
         }
       ],
       "datingLimitation": "Legacy course items lack publication times. Digest order does not establish publication order.",
-      "upcomingAssessments": [
-        {
-          "date": "2026-12-06",
-          "subject": "computer",
-          "scheduleRef": "grade-6/schedules/sources/toddle/Primary 6 Monthly Tests November 2026_050843.pdf",
-          "noticeRef": "grade-6/updates.json",
-          "noticeLineRange": [
-            33,
-            34
-          ],
-          "noticeTextRef": "docs/text/grade-6/schedules/toddle/Items to be revised for November 2026 Primary 6_484554.pdf.md",
-          "noticeRowLabels": [
-            "ICT"
-          ],
-          "scopeSummary": "Please be informed that the ICT monthly exam will take place during regular class sessions starting the week of Sunday, 6 December 2026. 📚 Exam Topics: Theme 1: Lessons 5 and 6 Theme 2: Lessons 1, 2, 3, and 4 📝 Revision Material: The revision sheet has been uploaded to help with exam preparation. Please review all topics thoroughly",
-          "needsVerification": true,
-          "noticeId": "452286554988118230",
-          "endDate": "2026-12-10",
-          "assessmentId": "2026-12-06-computer",
-          "relatedPageCount": 13,
-          "relatedPages": "See docs/indexes/catalog.json",
-          "sourceCatalog": "docs/indexes/sources.json",
-          "existingAssessmentPages": [
-            "grade-6/computer/assessments/2026-12-06-monthly-review.html"
-          ],
-          "missingDeliverables": [
-            "Partial coverage exists (grade-6/computer/assessments/2026-12-06-monthly-review.html); complete scope revision still missing after original notice verification"
-          ],
-          "recommendedRecipe": "docs/authoring/pipeline.md",
-          "recommendedInitCmd": "node tools/build/study-pack.mjs --init grade-6 computer 2026-12-06 monthly-review",
-          "recommendedBuilderCmd": "node tools/build/study-pack.mjs tools/source/revision/grade-6-computer-2026-12-06-monthly-review.json",
-          "recommendedCheckCmd": "node tools/check/pack.mjs grade-6/computer/assessments/2026-12-06-monthly-review.html",
-          "recommendedTemplate": "scope-revision"
-        }
-      ],
+      "upcomingAssessments": [],
       "newestObservedCourseNotes": [
         {
           "title": "Gr. 6 Weekly Outline Term 1 Week 12",
