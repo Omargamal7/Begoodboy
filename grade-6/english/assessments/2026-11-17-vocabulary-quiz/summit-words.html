@@ -380,9 +380,9 @@ function renderReport(){
     try{navigator.clipboard.writeText(t).then(()=>{m.innerHTML="<p>Report copied. You can paste it into a message.</p>"},fallback)}catch(e){fallback()}};
   el.querySelector("#repCsvBtn").onclick=()=>{const m=el.querySelector("#repMsg");try{const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([reportCSV()],{type:"text/csv"}));a.download="block-words-answers.csv";document.body.appendChild(a);a.click();a.remove();m.innerHTML="<p>Download started. If nothing was saved, use Copy report instead.</p>"}catch(e){m.innerHTML="<p>Download is blocked here. Use Copy report instead.</p>"}};
   el.querySelector("#repClearBtn").onclick=()=>{const m=el.querySelector("#repMsg");
-    m.innerHTML=`<p><b>Delete all saved answers on this device?</b> This cannot be undone.</p><div class="repbtns"><button class="btn" id="repYes">Yes, delete</button><button class="btn ghost" id="repNo">Keep them</button></div>`;
+    m.innerHTML=`<p><b>Delete all saved answers and best scores on this device?</b> This cannot be undone.</p><div class="repbtns"><button class="btn" id="repYes">Yes, delete</button><button class="btn ghost" id="repNo">Keep them</button></div>`;
     m.querySelector("#repNo").onclick=()=>{m.innerHTML=""};
-    m.querySelector("#repYes").onclick=()=>{store(LOGKEY,[]);renderReport()}};
+    m.querySelector("#repYes").onclick=()=>{store(LOGKEY,[]);["grade-6-vocab-book","grade-6-vocab-quiz"].forEach(k=>{try{localStorage.removeItem(k)}catch(e){}});renderReport()}};
 }
 
 function climbSVG(i,n,res){ /* block staircase: one column per question; gold top = correct first try, stone top = missed */
