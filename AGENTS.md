@@ -43,6 +43,7 @@ Run relevant checks before committing:
 - `node tools/sync-skills.mjs --check` — `.agents/skills/` vs `.claude/skills/` parity
 - `node tools/check/lessons.js grade6` / `grade5` — Engine lessons in headless Chromium (pass `grade6`/`grade5`, not `grade-6`)
 - `node tools/check/validate-content.mjs` — Links, `#fragment` anchors, `index.html` reachability, citations, drift
+- `node tools/check/scored-citations.mjs` — every scored MCQ/TF item cites a source path and page (runs inside `validate-content.mjs`; old uncited items are listed in `tools/check/scored-citations-baseline.json` and only new ones fail; `--list` shows them)
 - `node tools/index/build-indexes.mjs --check` — `docs/indexes/*.json` and `README.md` freshness
 - `node tools/check/pack.mjs <html-path>` — Offline pack check
 - `node .claude/skills/a11y-core/scripts/test-findings-contract.mjs` — `a11y-core` findings contract

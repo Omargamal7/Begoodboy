@@ -17,6 +17,7 @@ run(python, ['-I', 'tools/check/content-links.py']);
 run(process.execPath, ['tools/check/academic-index.mjs']);
 run(process.execPath, ['tools/check/output-privacy.mjs']);
 run(process.execPath, ['tools/sync-skills.mjs', '--check']);
+run(process.execPath, ['tools/check/scored-citations.mjs']);
 for (const builder of ['climate-quiz', 'digestion', 'english-class', 'english-revision',
                        'german-revision', 'grade-5-coordinates', 'grade-5-science-ch2', 'science']) {
   run(process.execPath, [`tools/build/${builder}.js`, '--check']);
