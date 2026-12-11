@@ -424,14 +424,14 @@ function makeQuiz(el,qs,opts){
     const v=q.t==="tf"?b.dataset.v==="true":+b.dataset.v;
     const right=v===q.a;const fb=el.querySelector("#fb");
     if(right){
-      b.classList.add("ok");answered=true;if(tries===0)score++;res.push(tries===0);logAdd({k:"a",t:Date.now(),step:opts.key,w:q.w,ok:tries===0});
+      b.classList.add("ok");answered=true;if(tries===0)score++;res.push(tries===0);if(tries===0)logAdd({k:"a",t:Date.now(),step:opts.key,w:q.w,ok:true});
       fb.innerHTML=`<div class="fb ok">${ICON.ok}<div><b>Correct.</b> ${tries===0?"You mined a gem. ":""}${esc(q.why)}</div></div>`;
       done();
     }else if(opts.retry&&tries===0){
-      tries=1;b.classList.add("no");b.disabled=true;wrong.push(q);
+      tries=1;b.classList.add("no");b.disabled=true;wrong.push(q);logAdd({k:"a",t:Date.now(),step:opts.key,w:q.w,ok:false});
       fb.innerHTML=`<div class="fb hint">${ICON.hint}<div><b>Not this one. Try one more time.</b> Hint: ${esc(q.hint||"Read the book meaning again.")}</div></div>`;
     }else{
-      answered=true;b.classList.add("no");wrong.push(q);res.push(false);logAdd({k:"a",t:Date.now(),step:opts.key,w:q.w,ok:false});
+      answered=true;b.classList.add("no");if(tries===0)wrong.push(q);res.push(false);if(tries===0)logAdd({k:"a",t:Date.now(),step:opts.key,w:q.w,ok:false});
       el.querySelectorAll(".opt").forEach(o=>{const ov=q.t==="tf"?o.dataset.v==="true":+o.dataset.v;if(ov===q.a)o.classList.add("ok")});
       const ans=q.t==="tf"?(q.a?"True":"False"):q.o[q.a];
       fb.innerHTML=`<div class="fb no">${ICON.no}<div><b>The answer is: ${esc(ans)}.</b> ${esc(q.why)}</div></div>`;
