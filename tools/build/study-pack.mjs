@@ -45,9 +45,16 @@ if (!input) throw Error('Usage: node tools/build/study-pack.mjs <revision.json> 
 const isAudit = process.argv.includes('--audit');
 const d = JSON.parse(fs.readFileSync(path.resolve(input), 'utf8'));
 const slugRe = /^[a-z0-9-]+$/;
-if (!/^grade-[56]$/.test(d.grade) || !slugRe.test(d.subject) || !slugRe.test(d.slug) || !/^\d{4}-\d{2}-\d{2}$/.test(d.assessment)) {
-  throw Error('Invalid grade, subject, assessment or slug');
+// kind "lesson-practice": practice for lessons already taught, with no school assessment behind it.
+// It needs `taughtThrough` (last lesson day covered) instead of `assessment`, is not checked against
+// the scope index, and is written to <grade>/<subject>/packs/<slug>.html instead of assessments/.
+if (d.kind !== undefined && d.kind !== 'lesson-practice') throw Error('Unknown kind: ' + d.kind);
+const isLessonPractice = d.kind === 'lesson-practice';
+const dateRef = isLessonPractice ? d.taughtThrough : d.assessment;
+if (!/^grade-[56]$/.test(d.grade) || !slugRe.test(d.subject) || !slugRe.test(d.slug) || !/^\d{4}-\d{2}-\d{2}$/.test(dateRef)) {
+  throw Error(isLessonPractice ? 'Invalid grade, subject, taughtThrough or slug' : 'Invalid grade, subject, assessment or slug');
 }
+if (isLessonPractice && d.assessment !== undefined) throw Error('Lesson practice has no assessment date; use taughtThrough');
 
 const folder = `${d.grade}/${d.subject}`;
 const sourcesRoot = path.resolve(root, folder, 'sources') + path.sep;
@@ -80,7 +87,7 @@ for (const [k, rel] of Object.entries(sourceMap)) {
 }
 
 const exams = JSON.parse(fs.readFileSync(path.join(root, 'docs/indexes/overrides.json'), 'utf8'));
-if (!exams[d.grade].some(x => x.subject === d.subject && x.date === d.assessment)) {
+if (!isLessonPractice && !exams[d.grade].some(x => x.subject === d.subject && x.date === d.assessment)) {
   throw Error('Assessment missing from scope index');
 }
 if (!d.cards?.length || !d.items?.length) throw Error('Supply teaching cards and independent practice');
@@ -204,7 +211,9 @@ function renderKeywords(entry) {
   return badges.length ? `<div class="kw-row">${badges.join('')}</div>` : '';
 }
 
-const out = path.join(root, folder, 'assessments', `${d.assessment}-${d.slug}.html`);
+const out = isLessonPractice
+  ? path.join(root, folder, 'packs', `${d.slug}.html`)
+  : path.join(root, folder, 'assessments', `${d.assessment}-${d.slug}.html`);
 const cite = c => {
   const srcInfo = resolveEntrySource(c);
   const relHref = path.relative(path.dirname(out), srcInfo.abs).split(path.sep).map(encodeURIComponent).join('/');
@@ -216,7 +225,7 @@ const scoredItems = d.items.filter(q => q.type !== 'recall').length;
 const packMeta = {
   grade: d.grade,
   subject: d.subject,
-  assessment: d.assessment,
+  ...(isLessonPractice ? { kind: d.kind, taughtThrough: d.taughtThrough } : { assessment: d.assessment }),
   title: d.title,
   itemCount: d.items.length,
   scoredCount: scoredItems,
@@ -239,7 +248,7 @@ ${d.warmup?.length ? '<h2>Remember earlier lessons</h2>' + d.warmup.map(card).jo
 <p id="score" role="status"></p><p><button id="read">Read the lesson aloud</button><button id="stop">Stop reading</button></p><p role="status" id="speech"></p><details><summary>Missed items</summary><textarea readonly aria-label="Copy missed items"></textarea></details></main>
 <script>
 const items=${JSON.stringify(clientItems).replaceAll('<', '\\u003c')};
-const key=${JSON.stringify(`revision:${folder}/${d.assessment}/${d.slug}`)};
+const key=${JSON.stringify(`revision:${folder}/${dateRef}/${d.slug}`)};
 let first={};try{first=JSON.parse(localStorage.getItem(key))||{};}catch{}
 function refresh(){
  const ids=Object.keys(first).filter(i=>items[i] && items[i].prompt===first[i].prompt && items[i].type!=='recall');
