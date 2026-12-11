@@ -228,7 +228,7 @@ function readPageInfo(relPath){
   }
   const titleMatch=htmlText.match(/<title>([^<]+)<\/title>/i);
   const rawTitle=(meta?.title || (titleMatch?titleMatch[1]:path.basename(relPath,'.html'))).replace(/\s+/g,' ').trim();
-  const dateMatch=relPath.match(/(20\d\d-\d{2}-\d{2})/) || (meta?.assessment? [null,meta.assessment] : null);
+  const dateMatch=relPath.match(/(20\d\d-\d{2}-\d{2})/) || (meta?.assessment||meta?.taughtThrough? [null,meta.assessment||meta.taughtThrough] : null);
   const date=dateMatch?dateMatch[1]:'';
   const info={
     rel:relPath,
