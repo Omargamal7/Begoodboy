@@ -4,6 +4,7 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 
 ## GRADE-6
 ### Recent Class Announcements
+- **2026-12-12 · mathematics** — Weekly quiz 14 December
 - **2026-12-10 · science** — Weekly material covered
 - **2026-12-10 · arabic** — امتحان تجربة لمادة اللغة العربية يوم الثلاثاء 15/12
 - **2026-12-10 · arabic** — مراجعات اللغة العربية والتربية الإسلامية للفصل الدراسي الأول
@@ -15,7 +16,6 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 - **2026-12-02 · english** — English A Level and O Level Make-Up Tests – Tuesday, December 8
 - **2026-11-26 · social-studies** — الاسبوع الحادي عشر / الصف السادس / دراسات اجتماعية
 - **2026-11-24 · english** — Updated Grammar Revision Sheet Answers ([PDF](grade-6/english/sources/toddle/grammar/Gr. 6 November Test Grammar Revision- Model Answers_588008.pdf))
-- **2026-11-23 · arabic** — مراجعات شهر نوفمبر لغة عربية ودين
 
 ### Large Attachments Skipped (>15 MB — Manual Upload Needed)
 - **arabic** — Arabic_Primary6_T1
@@ -44,6 +44,7 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 
 ## GRADE-5
 ### Recent Class Announcements
+- **2026-12-11 · english** — Grammar Quiz Next Tuesday
 - **2026-12-10 · science** — Weekly Materials Covered
 - **2026-12-10 · social-studies** — دراسات اجتماعية
 - **2026-12-07 · english** — English Re-Exam Reminder (A Level and O Level)
@@ -55,7 +56,6 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 - **2026-11-26 · social-studies** — دراسات اجتماعية
 - **2026-11-23 · arabic** — مراجعات شهر نوفمبر عربي ودين
 - **2026-11-21 · mathematics** — Weekly quiz 23/11
-- **2026-11-19 · science** — Weekly Materials Covered
 
 ### Large Attachments Skipped (>15 MB — Manual Upload Needed)
 - **english** — Gr. 5 O Level Book Term 1

@@ -3,37 +3,44 @@
   "weekStart": "2026-12-13",
   "grades": {
     "grade-5": {
-      "lastFeedChange": "2026-12-10T15:14:18Z",
+      "lastFeedChange": "2026-12-13T07:14:31Z",
       "staleWarning": false,
       "newestNote": {
-        "title": "English Re-Exam Reminder (A Level and O Level)",
-        "date": "2026-12-07T12:40:49.253Z",
+        "title": "Grammar Quiz Next Tuesday",
+        "date": "2026-12-11T11:13:35.442Z",
         "dateSource": "publishedAt",
         "subject": "english",
-        "fullText": "Dear Parents of Primary 4, 5, and 6 Students, Students who were absent for the November O Level and A Level tests will sit for their make-up tests tomorrow, Tuesday, December 8, 2026. Best regards, ELA Department",
+        "fullText": "Dear Parents of Primary 5 Students, There will be a grammar quiz on Tuesday, December 15, 2026 on: -Question Tags (Grammar Booklet p. 78-82) Best regards, ELA Department",
         "docTextPath": "grade-5/updates.json",
-        "docTextLine": 30
+        "docTextLine": 10
       },
       "selectionRule": "Newest subject-specific dated academic announcement, otherwise newest observed course batch. Tied course items are listed together. Literal newest feed announcement is in newestDatedAnnouncement.",
       "newestDatedAnnouncement": {
-        "title": "Weekly Materials Covered",
-        "date": "2026-12-10T14:15:53.134Z",
+        "title": "Grammar Quiz Next Tuesday",
+        "date": "2026-12-11T11:13:35.442Z",
         "dateSource": "publishedAt",
-        "subject": "science",
-        "fullText": "Chapter 8: Changes in Weather Lesson 8.1: Clouds and Weather Lesson 8.2: Cloud Movement Lesson 8.3: Weather Forecast Homework: Science Binder, pages:( 106,107,108,109,110 & 111)",
+        "subject": "english",
+        "fullText": "Dear Parents of Primary 5 Students, There will be a grammar quiz on Tuesday, December 15, 2026 on: -Question Tags (Grammar Booklet p. 78-82) Best regards, ELA Department",
         "docTextPath": "grade-5/updates.json",
         "docTextLine": 10
       },
       "newestDatedAcademicAnnouncement": {
-        "title": "English Re-Exam Reminder (A Level and O Level)",
-        "date": "2026-12-07T12:40:49.253Z",
+        "title": "Grammar Quiz Next Tuesday",
+        "date": "2026-12-11T11:13:35.442Z",
         "dateSource": "publishedAt",
         "subject": "english",
-        "fullText": "Dear Parents of Primary 4, 5, and 6 Students, Students who were absent for the November O Level and A Level tests will sit for their make-up tests tomorrow, Tuesday, December 8, 2026. Best regards, ELA Department",
+        "fullText": "Dear Parents of Primary 5 Students, There will be a grammar quiz on Tuesday, December 15, 2026 on: -Question Tags (Grammar Booklet p. 78-82) Best regards, ELA Department",
         "docTextPath": "grade-5/updates.json",
-        "docTextLine": 30
+        "docTextLine": 10
       },
       "pendingAssessmentNotices": [
+        {
+          "noticeRef": "grade-5/updates.json",
+          "noticeId": "458118681025621911",
+          "title": "Grammar Quiz Next Tuesday",
+          "scopeSummary": "Dear Parents of Primary 5 Students, There will be a grammar quiz on Tuesday, December 15, 2026 on: -Question Tags (Grammar Booklet p. 78-82) Best regards, ELA Department",
+          "needsVerification": true
+        },
         {
           "noticeRef": "grade-5/updates.json",
           "noticeId": "456691842864418875",
@@ -99,7 +106,7 @@
           "course": "prim5 A Arabic",
           "date": "2026-12-10T12:14:47.000Z",
           "docTextPath": "grade-5/updates.json",
-          "docTextLine": 888,
+          "docTextLine": 898,
           "hasExtraction": false,
           "needsManualSourceUpload": false,
           "needsVerification": true
@@ -109,7 +116,7 @@
           "course": "Prim5 A Social Studies",
           "date": "2026-12-06T16:15:00.000Z",
           "docTextPath": "grade-5/updates.json",
-          "docTextLine": 2444,
+          "docTextLine": 2464,
           "hasExtraction": false,
           "needsManualSourceUpload": false,
           "needsVerification": true
@@ -119,7 +126,7 @@
           "course": "Prim5 A Social Studies",
           "date": "2026-12-06T16:15:00.000Z",
           "docTextPath": "grade-5/updates.json",
-          "docTextLine": 2451,
+          "docTextLine": 2471,
           "hasExtraction": false,
           "needsManualSourceUpload": false,
           "needsVerification": true
@@ -140,7 +147,7 @@
           "course": "prim5 A Arabic",
           "date": "2026-12-04T01:43:58.000Z",
           "docTextPath": "grade-5/updates.json",
-          "docTextLine": 880,
+          "docTextLine": 890,
           "hasExtraction": false,
           "needsManualSourceUpload": false,
           "needsVerification": true
@@ -183,7 +190,7 @@
           "course": "Prim5 A Science",
           "date": "2026-12-03T08:27:58.000Z",
           "docTextPath": "grade-5/updates.json",
-          "docTextLine": 2221,
+          "docTextLine": 2241,
           "hasExtraction": false,
           "needsManualSourceUpload": false,
           "needsVerification": true
@@ -191,37 +198,44 @@
       ]
     },
     "grade-6": {
-      "lastFeedChange": "2026-12-10T13:14:32Z",
+      "lastFeedChange": "2026-12-13T07:14:48Z",
       "staleWarning": false,
       "newestNote": {
-        "title": "امتحان تجربة لمادة اللغة العربية يوم الثلاثاء 15/12",
-        "date": "2026-12-10T10:19:33.996Z",
+        "title": "Weekly quiz 14 December",
+        "date": "2026-12-12T09:26:34.747Z",
         "dateSource": "publishedAt",
-        "subject": "arabic",
-        "fullText": "سوف نقوم بعمل امتحان شامل علي الوحدة الثالثة والدرجات غير محسوبة في أعمال السنة ولكنها فقط لقياس مستوي التلاميذ",
+        "subject": "mathematics",
+        "fullText": "Dear students, Items to be revised for the next weekly quiz on next Monday : Unit 4 and unit 5",
         "docTextPath": "grade-6/updates.json",
-        "docTextLine": 20
+        "docTextLine": 10
       },
       "selectionRule": "Newest subject-specific dated academic announcement, otherwise newest observed course batch. Tied course items are listed together. Literal newest feed announcement is in newestDatedAnnouncement.",
       "newestDatedAnnouncement": {
-        "title": "Weekly material covered",
-        "date": "2026-12-10T12:56:02.675Z",
+        "title": "Weekly quiz 14 December",
+        "date": "2026-12-12T09:26:34.747Z",
         "dateSource": "publishedAt",
-        "subject": "science",
-        "fullText": "chapter 9: Solutions lesson 9-1: Solutions lesson 9-2: what is dissolved in solutions? Homework in the science binder pages 109 till 115",
+        "subject": "mathematics",
+        "fullText": "Dear students, Items to be revised for the next weekly quiz on next Monday : Unit 4 and unit 5",
         "docTextPath": "grade-6/updates.json",
         "docTextLine": 10
       },
       "newestDatedAcademicAnnouncement": {
-        "title": "امتحان تجربة لمادة اللغة العربية يوم الثلاثاء 15/12",
-        "date": "2026-12-10T10:19:33.996Z",
+        "title": "Weekly quiz 14 December",
+        "date": "2026-12-12T09:26:34.747Z",
         "dateSource": "publishedAt",
-        "subject": "arabic",
-        "fullText": "سوف نقوم بعمل امتحان شامل علي الوحدة الثالثة والدرجات غير محسوبة في أعمال السنة ولكنها فقط لقياس مستوي التلاميذ",
+        "subject": "mathematics",
+        "fullText": "Dear students, Items to be revised for the next weekly quiz on next Monday : Unit 4 and unit 5",
         "docTextPath": "grade-6/updates.json",
-        "docTextLine": 20
+        "docTextLine": 10
       },
       "pendingAssessmentNotices": [
+        {
+          "noticeRef": "grade-6/updates.json",
+          "noticeId": "458454463259128242",
+          "title": "Weekly quiz 14 December",
+          "scopeSummary": "Dear students, Items to be revised for the next weekly quiz on next Monday : Unit 4 and unit 5",
+          "needsVerification": true
+        },
         {
           "noticeRef": "grade-6/updates.json",
           "noticeId": "457739249920288085",
@@ -423,7 +437,7 @@
           "course": "prim6 G Arabic",
           "date": "2026-12-10T10:14:50.000Z",
           "docTextPath": "grade-6/updates.json",
-          "docTextLine": 1068,
+          "docTextLine": 1078,
           "hasExtraction": false,
           "needsManualSourceUpload": false,
           "needsVerification": true
@@ -466,7 +480,7 @@
           "course": "prim6 G Arabic",
           "date": "2026-12-04T01:43:58.000Z",
           "docTextPath": "grade-6/updates.json",
-          "docTextLine": 1036,
+          "docTextLine": 1046,
           "hasExtraction": false,
           "needsManualSourceUpload": false,
           "needsVerification": true
@@ -476,7 +490,7 @@
           "course": "prim6 G Mathematics",
           "date": "2026-12-04T01:43:58.000Z",
           "docTextPath": "grade-6/updates.json",
-          "docTextLine": 2542,
+          "docTextLine": 2562,
           "hasExtraction": false,
           "needsManualSourceUpload": false,
           "needsVerification": true
