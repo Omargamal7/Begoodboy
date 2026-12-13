@@ -3,7 +3,7 @@
   "weekStart": "2026-12-13",
   "grades": {
     "grade-5": {
-      "lastFeedChange": "2026-12-13T07:14:31Z",
+      "lastFeedChange": "2026-12-13T10:14:34Z",
       "staleWarning": false,
       "newestNote": {
         "title": "Grammar Quiz Next Tuesday",
@@ -77,19 +77,28 @@
       "upcomingAssessments": [],
       "newestObservedCourseNotes": [
         {
-          "title": "Gr. 5 Weekly Outline Term 1 Week 12",
-          "subject": "Prim5 A English AL",
-          "date": "2026-12-10T13:14:51.000Z",
+          "title": "November- Test",
+          "subject": "prim5 A German",
+          "date": "2026-12-13T10:14:55.000Z",
           "dateSource": "first observed in Git",
-          "sourcePath": "grade-5/english/sources/toddle/week-12/Gr. 5 Weekly Outline Term 1 Week 12_924085.pdf",
-          "docTextPath": "docs/text/grade-5/english/toddle/week-12/Gr. 5 Weekly Outline Term 1 Week 12_924085.pdf.md",
-          "docTextLine": 1,
+          "docTextPath": "grade-5/updates.json",
+          "docTextLine": 1980,
           "needsManualSourceUpload": false,
-          "needsVerification": false,
-          "hasExtraction": true
+          "needsVerification": true,
+          "hasExtraction": false
         }
       ],
       "recentCourseNotes": [
+        {
+          "title": "November- Test",
+          "course": "prim5 A German",
+          "date": "2026-12-13T10:14:55.000Z",
+          "docTextPath": "grade-5/updates.json",
+          "docTextLine": 1980,
+          "hasExtraction": false,
+          "needsManualSourceUpload": false,
+          "needsVerification": true
+        },
         {
           "title": "Gr. 5 Weekly Outline Term 1 Week 12",
           "course": "Prim5 A English AL",
@@ -116,7 +125,7 @@
           "course": "Prim5 A Social Studies",
           "date": "2026-12-06T16:15:00.000Z",
           "docTextPath": "grade-5/updates.json",
-          "docTextLine": 2464,
+          "docTextLine": 2471,
           "hasExtraction": false,
           "needsManualSourceUpload": false,
           "needsVerification": true
@@ -126,7 +135,7 @@
           "course": "Prim5 A Social Studies",
           "date": "2026-12-06T16:15:00.000Z",
           "docTextPath": "grade-5/updates.json",
-          "docTextLine": 2471,
+          "docTextLine": 2478,
           "hasExtraction": false,
           "needsManualSourceUpload": false,
           "needsVerification": true
@@ -184,16 +193,6 @@
           "hasExtraction": true,
           "needsManualSourceUpload": false,
           "needsVerification": false
-        },
-        {
-          "title": "Weekly Assessment 6",
-          "course": "Prim5 A Science",
-          "date": "2026-12-03T08:27:58.000Z",
-          "docTextPath": "grade-5/updates.json",
-          "docTextLine": 2241,
-          "hasExtraction": false,
-          "needsManualSourceUpload": false,
-          "needsVerification": true
         }
       ]
     },

@@ -65,7 +65,7 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 - **prim5 A Computer**: 16 items
 - **Prim5 A English AL**: 64 items
 - **prim5 A English OL**: 4 items
-- **prim5 A German**: 14 items
+- **prim5 A German**: 15 items
 - **prim5 A Mathematics**: 0 items
 - **prim5 A Religion**: 0 items
 - **Prim5 A Science**: 8 items
