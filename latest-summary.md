@@ -44,6 +44,7 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 
 ## GRADE-5
 ### Recent Class Announcements
+- **2026-12-13 · mathematics** — Weekly quiz 14 December
 - **2026-12-11 · english** — Grammar Quiz Next Tuesday
 - **2026-12-10 · science** — Weekly Materials Covered
 - **2026-12-10 · social-studies** — دراسات اجتماعية
@@ -55,7 +56,6 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 - **2026-11-28 · science** — Weekly Materials Covered
 - **2026-11-26 · social-studies** — دراسات اجتماعية
 - **2026-11-23 · arabic** — مراجعات شهر نوفمبر عربي ودين
-- **2026-11-21 · mathematics** — Weekly quiz 23/11
 
 ### Large Attachments Skipped (>15 MB — Manual Upload Needed)
 - **english** — Gr. 5 O Level Book Term 1
