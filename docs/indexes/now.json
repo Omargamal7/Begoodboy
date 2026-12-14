@@ -3,7 +3,7 @@
   "weekStart": "2026-12-13",
   "grades": {
     "grade-5": {
-      "lastFeedChange": "2026-12-14T13:14:39Z",
+      "lastFeedChange": "2026-12-14T16:14:26Z",
       "staleWarning": false,
       "newestNote": {
         "title": "تم تحميل مراجعات الفصل الدراسي الأول لمادة اللغة العربية والدين",
@@ -84,35 +84,74 @@
       "upcomingAssessments": [],
       "newestObservedCourseNotes": [
         {
-          "title": "أسئلة مراجعة الصف الخامس الابتدائي التيرم الأول 2027 - Copy",
-          "subject": "prim5 A Arabic",
-          "date": "2026-12-14T13:15:10.000Z",
+          "title": "Weekly Assessment 8",
+          "subject": "Prim5 A Science",
+          "date": "2026-12-14T16:14:41.000Z",
           "dateSource": "first observed in Git",
-          "sourcePath": "grade-5/arabic/sources/toddle/general/أسئلة مراجعة الصف الخامس الابتدائي التيرم الأول 2027 - Copy_688377.pdf",
-          "docTextPath": "docs/text/grade-5/arabic/toddle/general/أسئلة مراجعة الصف الخامس الابتدائي التيرم الأول 2027 - Copy_688377.pdf.md",
-          "docTextLine": 1,
+          "docTextPath": "grade-5/updates.json",
+          "docTextLine": 2333,
           "needsManualSourceUpload": false,
           "needsVerification": true,
-          "hasExtraction": true
+          "hasExtraction": false
         },
         {
-          "title": "�أسئلة دين_خامسة_إبتدائى_مراجعة_نصف_العام",
-          "subject": "prim5 A Arabic",
-          "date": "2026-12-14T13:15:10.000Z",
+          "title": "Weekly Assessment 9",
+          "subject": "Prim5 A Science",
+          "date": "2026-12-14T16:14:41.000Z",
           "dateSource": "first observed in Git",
-          "sourcePath": "grade-5/arabic/sources/toddle/general/�أسئلة دين_خامسة_إبتدائى_مراجعة_نصف_العام_309469.pdf",
-          "docTextPath": "docs/text/grade-5/arabic/toddle/general/�أسئلة دين_خامسة_إبتدائى_مراجعة_نصف_العام_309469.pdf.md",
-          "docTextLine": 1,
+          "docTextPath": "grade-5/updates.json",
+          "docTextLine": 2340,
           "needsManualSourceUpload": false,
           "needsVerification": true,
-          "hasExtraction": true
+          "hasExtraction": false
+        },
+        {
+          "title": "Monthly Test 2",
+          "subject": "Prim5 A Science",
+          "date": "2026-12-14T16:14:41.000Z",
+          "dateSource": "first observed in Git",
+          "docTextPath": "grade-5/updates.json",
+          "docTextLine": 2347,
+          "needsManualSourceUpload": false,
+          "needsVerification": true,
+          "hasExtraction": false
         }
       ],
       "recentCourseNotes": [
         {
+          "title": "Weekly Assessment 8",
+          "course": "Prim5 A Science",
+          "date": "2026-12-14T16:14:41.000Z",
+          "docTextPath": "grade-5/updates.json",
+          "docTextLine": 2333,
+          "hasExtraction": false,
+          "needsManualSourceUpload": false,
+          "needsVerification": true
+        },
+        {
+          "title": "Weekly Assessment 9",
+          "course": "Prim5 A Science",
+          "date": "2026-12-14T16:14:41.000Z",
+          "docTextPath": "grade-5/updates.json",
+          "docTextLine": 2340,
+          "hasExtraction": false,
+          "needsManualSourceUpload": false,
+          "needsVerification": true
+        },
+        {
+          "title": "Monthly Test 2",
+          "course": "Prim5 A Science",
+          "date": "2026-12-14T16:14:41.000Z",
+          "docTextPath": "grade-5/updates.json",
+          "docTextLine": 2347,
+          "hasExtraction": false,
+          "needsManualSourceUpload": false,
+          "needsVerification": true
+        },
+        {
           "title": "أسئلة مراجعة الصف الخامس الابتدائي التيرم الأول 2027 - Copy",
           "course": "prim5 A Arabic",
-          "date": "2026-12-14T13:15:10.000Z",
+          "date": "2026-12-14T13:15:11.000Z",
           "sourcePath": "grade-5/arabic/sources/toddle/general/أسئلة مراجعة الصف الخامس الابتدائي التيرم الأول 2027 - Copy_688377.pdf",
           "docTextPath": "docs/text/grade-5/arabic/toddle/general/أسئلة مراجعة الصف الخامس الابتدائي التيرم الأول 2027 - Copy_688377.pdf.md",
           "docTextLine": 1,
@@ -123,7 +162,7 @@
         {
           "title": "�أسئلة دين_خامسة_إبتدائى_مراجعة_نصف_العام",
           "course": "prim5 A Arabic",
-          "date": "2026-12-14T13:15:10.000Z",
+          "date": "2026-12-14T13:15:11.000Z",
           "sourcePath": "grade-5/arabic/sources/toddle/general/�أسئلة دين_خامسة_إبتدائى_مراجعة_نصف_العام_309469.pdf",
           "docTextPath": "docs/text/grade-5/arabic/toddle/general/�أسئلة دين_خامسة_إبتدائى_مراجعة_نصف_العام_309469.pdf.md",
           "docTextLine": 1,
@@ -167,7 +206,7 @@
           "course": "Prim5 A Social Studies",
           "date": "2026-12-06T16:15:00.000Z",
           "docTextPath": "grade-5/updates.json",
-          "docTextLine": 2542,
+          "docTextLine": 2563,
           "hasExtraction": false,
           "needsManualSourceUpload": false,
           "needsVerification": true
@@ -177,42 +216,10 @@
           "course": "Prim5 A Social Studies",
           "date": "2026-12-06T16:15:00.000Z",
           "docTextPath": "grade-5/updates.json",
-          "docTextLine": 2549,
+          "docTextLine": 2570,
           "hasExtraction": false,
           "needsManualSourceUpload": false,
           "needsVerification": true
-        },
-        {
-          "title": "Gr. 5 Weekly Outline Term 1 Week 11",
-          "course": "Prim5 A English AL",
-          "date": "2026-12-04T01:43:58.000Z",
-          "sourcePath": "grade-5/english/sources/toddle/week-11/Gr. 5 Weekly Outline Term 1 Week 11_081486.pdf",
-          "docTextPath": "docs/text/grade-5/english/toddle/week-11/Gr. 5 Weekly Outline Term 1 Week 11_081486.pdf.md",
-          "docTextLine": 1,
-          "hasExtraction": true,
-          "needsManualSourceUpload": false,
-          "needsVerification": false
-        },
-        {
-          "title": "ما تم تدريسه من 29/11 إلي 3/12 المفعول لأجله كيف يصبح العالم أجمل؟",
-          "course": "prim5 A Arabic",
-          "date": "2026-12-04T01:43:58.000Z",
-          "docTextPath": "grade-5/updates.json",
-          "docTextLine": 920,
-          "hasExtraction": false,
-          "needsManualSourceUpload": false,
-          "needsVerification": true
-        },
-        {
-          "title": "Primary 5 November",
-          "course": "prim5 A German",
-          "date": "2026-12-03T08:27:58.000Z",
-          "sourcePath": "grade-5/german/sources/toddle/revision-2026-11/Primary 5 November_517579.pdf",
-          "docTextPath": "docs/text/grade-5/german/toddle/revision-2026-11/Primary 5 November_517579.pdf.md",
-          "docTextLine": 1,
-          "hasExtraction": true,
-          "needsManualSourceUpload": false,
-          "needsVerification": false
         }
       ]
     },

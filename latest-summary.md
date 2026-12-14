@@ -68,5 +68,5 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 - **prim5 A German**: 15 items
 - **prim5 A Mathematics**: 0 items
 - **prim5 A Religion**: 0 items
-- **Prim5 A Science**: 8 items
+- **Prim5 A Science**: 11 items
 - **Prim5 A Social Studies**: 10 items
