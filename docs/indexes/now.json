@@ -3,7 +3,7 @@
   "weekStart": "2026-12-13",
   "grades": {
     "grade-5": {
-      "lastFeedChange": "2026-12-15T18:14:42Z",
+      "lastFeedChange": "2026-12-15T20:14:24Z",
       "staleWarning": false,
       "newestNote": {
         "title": "تم تحميل مراجعات الفصل الدراسي الأول لمادة اللغة العربية والدين",
@@ -12,15 +12,15 @@
         "subject": "arabic",
         "fullText": "تم تحميل مراجعات الفصل الدراسي الأول وسوف يقوم المدرسون بإجابة المراجعات داخل الفصول الفترة القادمة لمادة اللغة العربية والدين وبعد الانتهاء من المراجعة سوف يتم تحميل الإجابات علي تودل",
         "docTextPath": "grade-5/updates.json",
-        "docTextLine": 20
+        "docTextLine": 30
       },
       "selectionRule": "Newest subject-specific dated academic announcement, otherwise newest observed course batch. Tied course items are listed together. Literal newest feed announcement is in newestDatedAnnouncement.",
       "newestDatedAnnouncement": {
         "title": "دراسات اجتماعية",
-        "date": "2026-12-15T17:40:57.291Z",
+        "date": "2026-12-15T19:43:43.501Z",
         "dateSource": "publishedAt",
         "subject": "social-studies",
-        "fullText": "اخر موعد لتسليم الواجب بكتاب الوزارة كاملا لكل الدروس يوم الاحد القادم 20/12",
+        "fullText": "سيتم تأجيل التقيم لهذا الاسبوع الى الاسبوع القادم",
         "docTextPath": "grade-5/updates.json",
         "docTextLine": 10
       },
@@ -31,7 +31,7 @@
         "subject": "arabic",
         "fullText": "تم تحميل مراجعات الفصل الدراسي الأول وسوف يقوم المدرسون بإجابة المراجعات داخل الفصول الفترة القادمة لمادة اللغة العربية والدين وبعد الانتهاء من المراجعة سوف يتم تحميل الإجابات علي تودل",
         "docTextPath": "grade-5/updates.json",
-        "docTextLine": 20
+        "docTextLine": 30
       },
       "pendingAssessmentNotices": [
         {
@@ -89,7 +89,7 @@
           "date": "2026-12-14T16:14:43.000Z",
           "dateSource": "first observed in Git",
           "docTextPath": "grade-5/updates.json",
-          "docTextLine": 2343,
+          "docTextLine": 2353,
           "needsManualSourceUpload": false,
           "needsVerification": true,
           "hasExtraction": false
@@ -100,7 +100,7 @@
           "date": "2026-12-14T16:14:43.000Z",
           "dateSource": "first observed in Git",
           "docTextPath": "grade-5/updates.json",
-          "docTextLine": 2350,
+          "docTextLine": 2360,
           "needsManualSourceUpload": false,
           "needsVerification": true,
           "hasExtraction": false
@@ -111,7 +111,7 @@
           "date": "2026-12-14T16:14:43.000Z",
           "dateSource": "first observed in Git",
           "docTextPath": "grade-5/updates.json",
-          "docTextLine": 2357,
+          "docTextLine": 2367,
           "needsManualSourceUpload": false,
           "needsVerification": true,
           "hasExtraction": false
@@ -123,7 +123,7 @@
           "course": "Prim5 A Science",
           "date": "2026-12-14T16:14:43.000Z",
           "docTextPath": "grade-5/updates.json",
-          "docTextLine": 2343,
+          "docTextLine": 2353,
           "hasExtraction": false,
           "needsManualSourceUpload": false,
           "needsVerification": true
@@ -133,7 +133,7 @@
           "course": "Prim5 A Science",
           "date": "2026-12-14T16:14:43.000Z",
           "docTextPath": "grade-5/updates.json",
-          "docTextLine": 2350,
+          "docTextLine": 2360,
           "hasExtraction": false,
           "needsManualSourceUpload": false,
           "needsVerification": true
@@ -143,7 +143,7 @@
           "course": "Prim5 A Science",
           "date": "2026-12-14T16:14:43.000Z",
           "docTextPath": "grade-5/updates.json",
-          "docTextLine": 2357,
+          "docTextLine": 2367,
           "hasExtraction": false,
           "needsManualSourceUpload": false,
           "needsVerification": true
@@ -175,7 +175,7 @@
           "course": "prim5 A German",
           "date": "2026-12-13T10:14:56.000Z",
           "docTextPath": "grade-5/updates.json",
-          "docTextLine": 2051,
+          "docTextLine": 2061,
           "hasExtraction": false,
           "needsManualSourceUpload": false,
           "needsVerification": true
@@ -196,7 +196,7 @@
           "course": "prim5 A Arabic",
           "date": "2026-12-10T12:14:47.000Z",
           "docTextPath": "grade-5/updates.json",
-          "docTextLine": 938,
+          "docTextLine": 948,
           "hasExtraction": false,
           "needsManualSourceUpload": false,
           "needsVerification": true
@@ -206,7 +206,7 @@
           "course": "Prim5 A Social Studies",
           "date": "2026-12-06T16:15:00.000Z",
           "docTextPath": "grade-5/updates.json",
-          "docTextLine": 2583,
+          "docTextLine": 2603,
           "hasExtraction": false,
           "needsManualSourceUpload": false,
           "needsVerification": true
@@ -216,7 +216,7 @@
           "course": "Prim5 A Social Studies",
           "date": "2026-12-06T16:15:00.000Z",
           "docTextPath": "grade-5/updates.json",
-          "docTextLine": 2590,
+          "docTextLine": 2610,
           "hasExtraction": false,
           "needsManualSourceUpload": false,
           "needsVerification": true
