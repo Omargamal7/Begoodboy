@@ -38,7 +38,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: sudo apt-get update && sudo apt-get install -y poppler-utils tesseract-ocr-eng
+      - run: |
+          sudo apt-get install -y -qq --no-install-recommends poppler-utils tesseract-ocr-eng || {
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq --no-install-recommends poppler-utils tesseract-ocr-eng
+          }
       - name: Install CPU document intelligence
         run: |
           python -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu

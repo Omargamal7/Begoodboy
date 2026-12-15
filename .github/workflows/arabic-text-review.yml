@@ -23,8 +23,10 @@ jobs:
           node-version: '22'
       - name: Install review tools
         run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y poppler-utils
+          sudo apt-get install -y -qq --no-install-recommends poppler-utils || {
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq --no-install-recommends poppler-utils
+          }
           npm install -g @anthropic-ai/claude-code
       - name: Extract the existing text and check it with Claude Code
         env:
@@ -116,8 +118,10 @@ jobs:
           node-version: '22'
       - name: Install Poppler and Claude Code
         run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y poppler-utils
+          sudo apt-get install -y -qq --no-install-recommends poppler-utils || {
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq --no-install-recommends poppler-utils
+          }
           npm install -g @anthropic-ai/claude-code
       - name: Use the existing Claude image OCR engine without writing to Git
         env:

@@ -303,11 +303,11 @@ if(fs.existsSync(indexPath)){
     }
     const activeBody=activeTiles.length
       ? `    <div class="exam-grid">\n${activeTiles.join('\n')}\n    </div>`
-      : `    <p class="empty-msg">No active upcoming exams in the verified schedule for ${escHtml(asOf)} — browse the Grade 5 and Grade 6 subject shelves below.</p>`;
+      : `    <p class="empty-msg">No active upcoming exams in the verified schedule — browse the Grade 5 and Grade 6 subject shelves below.</p>`;
     const examBlock=[
       exStart,
       `    <div class="section-head">`,
-      `      <h2>Active Upcoming Exams (${escHtml(asOf)})</h2>`,
+      `      <h2>Active Upcoming Exams${activeTiles.length ? ` (${escHtml(asOf)})` : ''}</h2>`,
       `      <span class="meta">Auto-updated from docs/indexes/now.json · 100% offline</span>`,
       `    </div>`,
       activeBody,

@@ -43,11 +43,14 @@ jobs:
           SUBJECT: ${{ inputs.subject }}
           LEGACY_OCR: ${{ inputs.legacy_ocr }}
         run: |
-          pkgs=(poppler-utils)
+          pkgs=(poppler-utils antiword)
           if [[ "$EVENT_NAME" == "workflow_dispatch" && ( -n "$SUBJECT" || "$LEGACY_OCR" == "true" ) ]]; then
             pkgs+=(tesseract-ocr-ara tesseract-ocr-eng)
           fi
-          sudo apt-get update && sudo apt-get install -y "${pkgs[@]}"
+          sudo apt-get install -y -qq --no-install-recommends "${pkgs[@]}" || {
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq --no-install-recommends "${pkgs[@]}"
+          }
       - name: Extract and validate source text
         env:
           EVENT_NAME: ${{ github.event_name }}

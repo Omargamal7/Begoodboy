@@ -38,12 +38,13 @@ async function ghFetch(url, token, options = {}) {
   return resp;
 }
 
-async function dispatchWorkflow(workflowFile, token) {
+async function dispatchWorkflow(workflowFile, token, inputs = null) {
   const url = `https://api.github.com/repos/${REPO}/actions/workflows/${workflowFile}/dispatches`;
+  const payload = { ref: 'main', ...(inputs ? { inputs } : {}) };
   const resp = await ghFetch(url, token, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ ref: 'main' }),
+    body: JSON.stringify(payload),
   });
   if (!resp.ok) {
     const body = await resp.text();
@@ -92,7 +93,7 @@ export default {
     const tasks = [];
 
     if (hour === 6) {
-      tasks.push(dispatchWorkflow('ci-pipeline.yml', env.GH_PAT));
+      tasks.push(dispatchWorkflow('ci-pipeline.yml', env.GH_PAT, { indexes_only: 'true' }));
     }
     if (SCHOOL_DAYS.has(weekday) && hour >= 9 && hour <= 23) {
       tasks.push(dispatchWorkflow('toddle-sync.yml', env.GH_PAT));

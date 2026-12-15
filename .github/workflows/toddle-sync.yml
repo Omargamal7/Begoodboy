@@ -57,7 +57,10 @@ jobs:
         if: env.CHANGED_SOURCES != '0'
         run: |
           git add grade-5 grade-6
-          sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils antiword
+          sudo apt-get install -y -qq --no-install-recommends poppler-utils antiword || {
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq --no-install-recommends poppler-utils antiword
+          }
           python3 tools/text/extract.py
           python3 tools/text/validate_extraction.py
 
