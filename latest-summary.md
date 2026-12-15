@@ -4,6 +4,7 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 
 ## GRADE-6
 ### Recent Class Announcements
+- **2026-12-15 · english** — English HW for Tomorrow
 - **2026-12-14 · mathematics** — Homework Binder Check – Class 6G
 - **2026-12-12 · mathematics** — Weekly quiz 14 December
 - **2026-12-10 · science** — Weekly material covered
@@ -15,7 +16,6 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 - **2026-12-07 · english** — English Re-Exam Reminder (A Level and O Level)
 - **2026-12-07 · mathematics** — Final Reminder: Completing Missing Work for Final Grades
 - **2026-12-02 · english** — English A Level and O Level Make-Up Tests – Tuesday, December 8
-- **2026-11-26 · social-studies** — الاسبوع الحادي عشر / الصف السادس / دراسات اجتماعية
 
 ### Large Attachments Skipped (>15 MB — Manual Upload Needed)
 - **arabic** — Arabic_Primary6_T1
