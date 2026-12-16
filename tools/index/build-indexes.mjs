@@ -7,12 +7,9 @@ process.chdir(fileURLToPath(new URL('../../', import.meta.url)));
 const read = p => fs.readFileSync(p,'utf8');
 const git = (...args) => execFileSync('git', args, {encoding:'utf8',maxBuffer:32*1024*1024});
 const json = value => JSON.stringify(value,null,2)+'\n';
-const skipWorktree = new Set(
-  git('ls-files','-v','-z').split('\0')
-    .filter(line => line.startsWith('S '))
-    .map(line => line.slice(2))
-);
-const pathExists = p => fs.existsSync(p) || skipWorktree.has(p);
+// Source archives are omitted from CI checkouts. Check committed paths without fetching blobs.
+const sourcePaths = new Set(git('ls-tree','-r','-z','--name-only','HEAD').split('\0').filter(p => /^grade-[56]\/(?:[^/]+\/)*sources\//.test(p)));
+const pathExists = p => sourcePaths.has(p) || fs.existsSync(p);
 const files = git('ls-files','-co','--exclude-standard','-z').split('\0').filter(p=>p && pathExists(p));
 let asOf = new Intl.DateTimeFormat('en-CA',{timeZone:'Africa/Cairo',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
 if (process.argv.includes('--date')) {
