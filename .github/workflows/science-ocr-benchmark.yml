@@ -26,8 +26,10 @@ jobs:
       - uses: actions/checkout@v4
         with:
           sparse-checkout: |
-            tools/text
-            docs/provenance
+            /tools/text/
+            /docs/provenance/
+            /.github/workflows/science-ocr-benchmark.yml
+          sparse-checkout-cone-mode: false
       - uses: actions/checkout@v4
         with:
           ref: cfe62dfca44ba6c407cd073c188d4d5a7f66dbb0
@@ -38,6 +40,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+          cache: pip
+          cache-dependency-path: .github/workflows/science-ocr-benchmark.yml
       - run: |
           sudo apt-get install -y -qq --no-install-recommends poppler-utils tesseract-ocr-eng || {
             sudo apt-get update -qq
