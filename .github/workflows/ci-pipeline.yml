@@ -178,6 +178,7 @@ jobs:
           node tools/check/english-interactions.js
           node tools/check/english-class-interactions.js
           python3 tools/text/test_extract_cache.py
+          python3 tools/text/test_vision_ocr_queue.py
           python3 tools/toddle/test_hash_index.py
           node --test tools/check/ci-changes.test.mjs tools/check/browser-reuse.test.mjs
       - id: changes
