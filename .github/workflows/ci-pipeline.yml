@@ -148,6 +148,11 @@ jobs:
     outputs:
       browser: ${{ steps.changes.outputs.browser }}
       skills: ${{ steps.changes.outputs.skills }}
+      grades: ${{ steps.changes.outputs.grades }}
+      grade5_mode: ${{ steps.changes.outputs.grade5_mode }}
+      grade6_mode: ${{ steps.changes.outputs.grade6_mode }}
+      grade5_pages: ${{ steps.changes.outputs.grade5_pages }}
+      grade6_pages: ${{ steps.changes.outputs.grade6_pages }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -166,23 +171,7 @@ jobs:
       - id: changes
         env:
           BASE: ${{ github.event.before }}
-        run: |
-          browser=true
-          skills=true
-          if [[ "$GITHUB_EVENT_NAME" == push ]] && git cat-file -e "$BASE^{commit}" 2>/dev/null; then
-            if git diff --quiet "$BASE" HEAD -- app tools .claude .agents .github index.html ':(glob)grade-*/**/*.html'; then
-              browser=false
-            fi
-            if git diff --quiet "$BASE" HEAD -- .claude .agents tools/setup-skills.sh tools/sync-skills.mjs .github/workflows/ci-pipeline.yml; then
-              skills=false
-            fi
-          elif [[ "$GITHUB_EVENT_NAME" == pull_request ]] && git rev-parse --verify HEAD^1 >/dev/null 2>&1; then
-            if git diff --quiet HEAD^1 HEAD -- .claude .agents tools/setup-skills.sh tools/sync-skills.mjs .github/workflows/ci-pipeline.yml; then
-              skills=false
-            fi
-          fi
-          echo "browser=$browser" >> "$GITHUB_OUTPUT"
-          echo "skills=$skills" >> "$GITHUB_OUTPUT"
+        run: node tools/check/ci-changes.mjs
 
   lessons:
     needs: content
@@ -190,7 +179,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        grade: [grade5, grade6]
+        grade: ${{ fromJson(needs.content.outputs.grades) }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -202,20 +191,31 @@ jobs:
       - env:
           CHROMIUM: /usr/bin/google-chrome
           NODE_PATH: ${{ github.workspace }}/.claude/skills/playwright-skill/node_modules
+          GRADE_MODE: ${{ matrix.grade == 'grade5' && needs.content.outputs.grade5_mode || needs.content.outputs.grade6_mode }}
+          GRADE_PAGES: ${{ matrix.grade == 'grade5' && needs.content.outputs.grade5_pages || needs.content.outputs.grade6_pages }}
         run: |
-          node tools/check/lessons.js "${{ matrix.grade }}"
-          if [[ "${{ matrix.grade }}" == grade5 ]]; then
-            node tools/check/climate-quiz.js
-            node tools/check/grade-5-coordinates.js
-            node tools/check/grade-5-science-ch2.js
-            node tools/check/pack.mjs --from-catalog --grade grade-5
+          if [[ "$GRADE_MODE" == "pages" ]]; then
+            node -e '
+              const { execFileSync } = require("node:child_process");
+              const pages = JSON.parse(process.env.GRADE_PAGES || "[]");
+              if (!pages.length) process.exit(0);
+              execFileSync(process.execPath, ["tools/check/pack.mjs", ...pages], { stdio: "inherit" });
+            '
           else
-            node tools/check/grammar-blocks.js
-            node tools/check/digestion.js
-            node tools/build/science.js
-            git diff --exit-code -- grade-6/science/packs/
-            node tools/check/science.js
-            node tools/check/pack.mjs --from-catalog --grade grade-6
+            node tools/check/lessons.js "${{ matrix.grade }}"
+            if [[ "${{ matrix.grade }}" == grade5 ]]; then
+              node tools/check/climate-quiz.js
+              node tools/check/grade-5-coordinates.js
+              node tools/check/grade-5-science-ch2.js
+              node tools/check/pack.mjs --from-catalog --grade grade-5
+            else
+              node tools/check/grammar-blocks.js
+              node tools/check/digestion.js
+              node tools/build/science.js
+              git diff --exit-code -- app/lessons/grade-6/science/ index.html docs/provenance/grade-6/science/all-lessons-source-map.md
+              node tools/check/science.js
+              node tools/check/pack.mjs --from-catalog --grade grade-6
+            fi
           fi
 
 
