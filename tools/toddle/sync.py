@@ -9,11 +9,13 @@ and updates grade-{5,6}/updates.json + latest-summary.md.
 """
 
 import base64
+from concurrent.futures import ThreadPoolExecutor
 import hashlib
 import html
 import json
 import os
 import re
+import subprocess
 import sys
 import time
 import urllib.error
@@ -40,6 +42,10 @@ EXCLUDED_COURSES = {
 
 MAX_PDF_BYTES = 15 * 1024 * 1024
 MAX_RECENT_COURSE_PDFS = 15
+try:
+    FETCH_WORKERS = max(1, min(6, int(os.environ.get("TODDLE_FETCH_WORKERS", "3") or "3")))
+except ValueError:
+    FETCH_WORKERS = 3
 ALLOWED_EXTS = {".pdf", ".docx", ".doc", ".pptx", ".png", ".webp"}
 MIME_TO_EXT = {
     "application/pdf": ".pdf",
@@ -296,19 +302,88 @@ class ToddleClient:
             },
             method="POST",
         )
-        try:
-            with urllib.request.urlopen(req, timeout=25) as resp:
-                body = json.loads(resp.read().decode("utf-8"))
-                if "errors" in body and not body.get("data"):
-                    raise RuntimeError(f"GraphQL error in {op_name}: {body['errors'][:1]}")
-                return body.get("data", {})
-        except urllib.error.HTTPError as e:
-            if e.code in (401, 403):
-                print(f"TODDLE_AUTH_ERROR={e.code}", file=sys.stderr)
-                print(f"TODDLE_ACCESS op={op_name} {access_error_details(e, self.jwt)}", file=sys.stderr)
-            else:
+        for attempt in range(2):
+            try:
+                with urllib.request.urlopen(req, timeout=25) as resp:
+                    body = json.loads(resp.read().decode("utf-8"))
+                    if "errors" in body and not body.get("data"):
+                        raise RuntimeError(f"GraphQL error in {op_name}: {body['errors'][:1]}")
+                    return body.get("data", {})
+            except urllib.error.HTTPError as e:
+                if e.code in (401, 403):
+                    print(f"TODDLE_AUTH_ERROR={e.code}", file=sys.stderr)
+                    print(f"TODDLE_ACCESS op={op_name} {access_error_details(e, self.jwt)}", file=sys.stderr)
+                    raise
+                if e.code in (429, 500, 502, 503, 504) and attempt == 0:
+                    time.sleep(1.5)
+                    continue
                 print(f"TODDLE_HTTP_ERROR op={op_name} code={e.code}", file=sys.stderr)
-            raise
+                raise
+
+
+def is_sparse_checkout():
+    try:
+        res = subprocess.run(
+            ["git", "-C", str(ROOT), "config", "--bool", "core.sparseCheckout"],
+            capture_output=True,
+            text=True,
+            timeout=5,
+            check=False,
+        )
+        return res.returncode == 0 and res.stdout.strip().lower() == "true"
+    except (OSError, subprocess.SubprocessError):
+        return False
+
+
+def load_tracked_paths():
+    if not is_sparse_checkout():
+        return set()
+    try:
+        res = subprocess.run(
+            ["git", "-C", str(ROOT), "ls-tree", "-r", "-z", "--name-only", "HEAD"],
+            capture_output=True,
+            timeout=15,
+            check=False,
+        )
+        if res.returncode != 0:
+            return set()
+        return {p.decode("utf-8", errors="surrogateescape") for p in res.stdout.split(b"\0") if p}
+    except (OSError, subprocess.SubprocessError):
+        return set()
+
+
+def materialize_sparse_checkout():
+    if not is_sparse_checkout():
+        return False
+    res = subprocess.run(
+        ["git", "-C", str(ROOT), "sparse-checkout", "disable"],
+        capture_output=True,
+        text=True,
+        timeout=180,
+        check=False,
+    )
+    if res.returncode != 0:
+        raise RuntimeError(f"git sparse-checkout disable failed: {res.stderr.strip()[:300]}")
+    return True
+
+
+def source_exists(rel_path, tracked_paths=None):
+    if not rel_path:
+        return False
+    if (ROOT / rel_path).exists():
+        return True
+    return bool(tracked_paths and rel_path in tracked_paths)
+
+
+def _sha256_file(path):
+    h = hashlib.sha256()
+    with open(path, "rb") as f:
+        while True:
+            chunk = f.read(262144)
+            if not chunk:
+                break
+            h.update(chunk)
+    return h.hexdigest()
 
 
 def index_existing_pdfs(grade):
@@ -319,9 +394,38 @@ def index_existing_pdfs(grade):
     for p in grade_dir.rglob("*"):
         if not p.is_file() or "sources" not in p.parts or p.suffix.lower() not in ALLOWED_EXTS:
             continue
-        h = hashlib.sha256(p.read_bytes()).hexdigest()
-        hashes[h] = p.relative_to(ROOT).as_posix()
+        hashes[_sha256_file(p)] = p.relative_to(ROOT).as_posix()
     return hashes
+
+
+class LazyHashIndex:
+    """Defers scanning and hashing existing grade source files until a new attachment needs dedup."""
+
+    def __init__(self, grade):
+        self.grade = grade
+        self._hashes = None
+
+    @property
+    def loaded(self):
+        return self._hashes is not None
+
+    def _ensure_loaded(self):
+        if self._hashes is None:
+            materialize_sparse_checkout()
+            self._hashes = index_existing_pdfs(self.grade)
+        return self._hashes
+
+    def __contains__(self, digest):
+        return digest in self._ensure_loaded()
+
+    def __getitem__(self, digest):
+        return self._ensure_loaded()[digest]
+
+    def __setitem__(self, digest, rel_path):
+        self._ensure_loaded()[digest] = rel_path
+
+    def get(self, digest, default=None):
+        return self._ensure_loaded().get(digest, default)
 
 
 def load_manifest(grade):
@@ -343,14 +447,23 @@ def save_manifest(grade, manifest):
     return True
 
 
-def archive_pdf(grade, subject_slug, bucket, att_id, url, title, manifest, existing_hashes, ext=".pdf"):
+def _find_manifest_hash(manifest, digest, tracked_paths=None):
+    for rec in manifest.values():
+        if isinstance(rec, dict) and rec.get("sha256") == digest:
+            sp = rec.get("sourcePath")
+            if sp and source_exists(sp, tracked_paths):
+                return sp
+    return None
+
+
+def archive_pdf(grade, subject_slug, bucket, att_id, url, title, manifest, existing_hashes, ext=".pdf", tracked_paths=None):
     if not att_id or not url:
         return None, False
     att_id = str(att_id)
     if att_id in manifest:
         rec = manifest[att_id]
         sp = rec.get("sourcePath")
-        if sp and (ROOT / sp).exists():
+        if sp and source_exists(sp, tracked_paths):
             return rec, False
         if rec.get("status") in ("skipped_large", "not_pdf"):
             return rec, False
@@ -390,6 +503,11 @@ def archive_pdf(grade, subject_slug, bucket, att_id, url, title, manifest, exist
             return rec, False
 
         digest = hashlib.sha256(data).hexdigest()
+        manifest_hit = _find_manifest_hash(manifest, digest, tracked_paths)
+        if manifest_hit:
+            rec = {"status": "existing", "sha256": digest, "sourcePath": manifest_hit}
+            manifest[att_id] = rec
+            return rec, False
         if digest in existing_hashes:
             rec = {"status": "existing", "sha256": digest, "sourcePath": existing_hashes[digest]}
             manifest[att_id] = rec
@@ -621,19 +739,31 @@ def build_summary_md(grade_data):
 
 def main():
     client = ToddleClient(os.environ.get("TODDLE_JWT", ""))
+    tracked_paths = load_tracked_paths()
     grade_data = {}
     new_pdfs = []
 
     for grade, sid in STUDENTS.items():
         courses = [c for c in fetch_courses(client, sid) if not is_excluded_course(grade, c.get("title"))]
         manifest = load_manifest(grade)
-        existing_hashes = index_existing_pdfs(grade)
+        existing_hashes = LazyHashIndex(grade)
         all_class_announcements = []
 
-        for c in courses:
+        def fetch_course_data(course):
+            return (
+                fetch_class_announcements(client, sid, course["id"], course["title"]),
+                fetch_course_plan(client, course["id"], sid),
+            )
+
+        if len(courses) > 1 and FETCH_WORKERS > 1:
+            with ThreadPoolExecutor(max_workers=min(FETCH_WORKERS, len(courses))) as pool:
+                course_data = list(pool.map(fetch_course_data, courses))
+        else:
+            course_data = [fetch_course_data(c) for c in courses]
+
+        for c, (c_anns, items) in zip(courses, course_data):
             subj = course_to_subject_slug(c.get("title"))
             # 1. Per-subject Class Announcements (createdIn=CLASS)
-            c_anns = fetch_class_announcements(client, sid, c["id"], c["title"])
             for a in c_anns:
                 ym = (a.get("publishedAt") or "")[:7] or "general"
                 bucket = detect_bucket(a.get("title"), fallback=f"announcements/{ym}")
@@ -644,7 +774,8 @@ def main():
                         att_subj = resolve_attachment_subject(subj, att.get("name") or a.get("title"), att.get("name") or "")
                         rec, added = archive_pdf(
                             grade, att_subj, bucket, att["id"], surl,
-                            att.get("name") or a.get("title"), manifest, existing_hashes, ext=ext
+                            att.get("name") or a.get("title"), manifest, existing_hashes,
+                            ext=ext, tracked_paths=tracked_paths,
                         )
                         if rec:
                             att["pdfStatus"] = rec["status"]
@@ -656,7 +787,6 @@ def main():
             all_class_announcements.extend(c_anns)
 
             # 2. Course Plan items (sorted into week/folder buckets via parentId)
-            items = fetch_course_plan(client, c["id"], sid)
             items_by_id = {it["id"]: it for it in items if it.get("id")}
             pdf_items = [it for it in items if it.get("_signedUrl")]
             pending_items = []
@@ -664,7 +794,7 @@ def main():
                 att_id = str(it.get("attachmentId") or "")
                 rec = manifest.get(att_id) if att_id else None
                 sp = rec.get("sourcePath") if rec else None
-                if rec and ((sp and (ROOT / sp).exists()) or rec.get("status") in ("skipped_large", "not_pdf")):
+                if rec and ((sp and source_exists(sp, tracked_paths)) or rec.get("status") in ("skipped_large", "not_pdf")):
                     it.pop("_signedUrl", None)
                     it.pop("_ext", None)
                     it["pdfStatus"] = rec["status"]
@@ -679,7 +809,8 @@ def main():
                 it_subj = resolve_attachment_subject(subj, it.get("title") or "", it.get("fileName") or "")
                 rec, added = archive_pdf(
                     grade, it_subj, bucket, it.get("attachmentId"), surl,
-                    it.get("title") or it.get("fileName"), manifest, existing_hashes, ext=ext
+                    it.get("title") or it.get("fileName"), manifest, existing_hashes,
+                    ext=ext, tracked_paths=tracked_paths,
                 )
                 if rec:
                     it["pdfStatus"] = rec["status"]
