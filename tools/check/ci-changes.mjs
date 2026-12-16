@@ -16,7 +16,6 @@ const FULL_BOTH_PREFIXES = [
 ];
 
 const FULL_BOTH_EXACT = new Set([
-  'index.html',
   '.github/workflows/ci-pipeline.yml',
   'tools/build/output.cjs',
   'tools/build/revision-sheet.template.html',
@@ -37,13 +36,7 @@ const SKILLS_EXACT = new Set([
 
 const G5_FULL_PREFIXES = ['app/lessons/grade-5/', 'app/assets/grade-5/'];
 const G5_FULL_EXACT = new Set([
-  'tools/build/climate-quiz.js',
-  'tools/build/grade-5-coordinates.js',
-  'tools/build/grade-5-science-ch2.js',
   'tools/build/social-studies-unit1.mjs',
-  'grade-5/social-studies/packs/climate-quest.html',
-  'grade-5/social-studies/packs/egypt-coordinates.html',
-  'grade-5/science/packs/chapter-02-assessment.html',
 ]);
 
 const G6_FULL_PREFIXES = [
@@ -53,12 +46,33 @@ const G6_FULL_PREFIXES = [
   'tools/source/science/',
 ];
 const G6_FULL_EXACT = new Set([
-  'tools/build/digestion.js',
   'tools/build/science.js',
   'tools/source/science-author.js',
-  'grade-6/english/assessments/2026-11-26-grammar-test/grammar-blocks.html',
-  'grade-6/science/packs/digestion.html',
 ]);
+
+// Explicit mappings are conservative: unknown, renamed or removed inputs use the
+// full suite for their owning grade (or both if ownership is not known).
+const DEDICATED = [
+  ['climate-quiz', 'grade-5/social-studies/packs/climate-quest.html', 'tools/build/climate-quiz.js'],
+  ['grade-5-coordinates', 'grade-5/social-studies/packs/egypt-coordinates.html', 'tools/build/grade-5-coordinates.js'],
+  ['grade-5-science-ch2', 'grade-5/science/packs/chapter-02-assessment.html', 'tools/build/grade-5-science-ch2.js'],
+  ['grammar-blocks', 'grade-6/english/assessments/2026-11-26-grammar-test/grammar-blocks.html'],
+  ['digestion', 'grade-6/science/packs/digestion.html', 'tools/build/digestion.js'],
+];
+const REVISION = new Map(Object.entries({
+  'grade-5-arabic-2026-11-29-grammar-poetry-sheet': 'grade-5/arabic/assessments/2026-11-29-grammar-poetry-sheet.html',
+  'grade-5-arabic-2026-11-29-monthly-review': 'grade-5/arabic/assessments/2026-11-29-monthly-review.html',
+  'grade-5-arabic-2026-11-29-school-revision-sheet': 'grade-5/arabic/assessments/2026-11-29-school-revision-sheet.html',
+  'grade-5-arabic-unit3-lessons-2-3-review': 'grade-5/arabic/packs/unit3-lessons-2-3-review.html',
+  'grade-5-computer-2026-12-06-monthly-review': 'grade-5/computer/assessments/2026-12-06-monthly-review.html',
+  'grade-5-science-2026-12-02-monthly-review': 'grade-5/science/assessments/2026-12-02-monthly-review.html',
+  'grade-5-science-question-bank': 'grade-5/science/assessments/2026-12-02-monthly-review.html',
+  'grade-5-social-studies-2026-12-03-car-ride': 'grade-5/social-studies/assessments/2026-12-03-car-ride.html',
+  'grade-6-computer-2026-12-06-monthly-review': 'grade-6/computer/assessments/2026-12-06-monthly-review.html',
+  'grade-6-science-2026-12-02-monthly-review': 'grade-6/science/assessments/2026-12-02-monthly-review.html',
+  'grade-6-science-question-bank': 'grade-6/science/assessments/2026-12-02-monthly-review.html',
+  'grade6-kana': 'grade-6/arabic/assessments/2026-11-29-kana.html',
+}));
 
 const NON_BROWSER_PREFIXES = [
   'docs/',
@@ -89,11 +103,14 @@ export function classifyChanges(changedFiles, existsFn = (rel) => fs.existsSync(
     return {
       browser: true,
       skills: true,
-      grades: ['grade5', 'grade6'],
+      grades: ['grade5', 'grade6', 'homepage'],
       grade5_mode: 'full',
       grade6_mode: 'full',
       grade5_pages: [],
       grade6_pages: [],
+      grade5_suites: [],
+      grade6_suites: [],
+      homepage: true,
     };
   }
 
@@ -102,6 +119,9 @@ export function classifyChanges(changedFiles, existsFn = (rel) => fs.existsSync(
   let g6Full = false;
   const g5Pages = new Set();
   const g6Pages = new Set();
+  const g5Suites = new Set();
+  const g6Suites = new Set();
+  let homepage = false;
 
   for (const raw of changedFiles) {
     const p = String(raw || '').replace(/^\.\//, '');
@@ -111,6 +131,7 @@ export function classifyChanges(changedFiles, existsFn = (rel) => fs.existsSync(
       skills = true;
     }
 
+    if (p === '.github/workflows/ci-pipeline.yml' || p === 'tools/check/pack.mjs') homepage = true;
     if (FULL_BOTH_EXACT.has(p) || hasPrefix(p, FULL_BOTH_PREFIXES)) {
       g5Full = true;
       g6Full = true;
@@ -122,6 +143,33 @@ export function classifyChanges(changedFiles, existsFn = (rel) => fs.existsSync(
     }
     if (G6_FULL_EXACT.has(p) || hasPrefix(p, G6_FULL_PREFIXES)) {
       g6Full = true;
+      continue;
+    }
+    if (p === 'index.html') {
+      homepage = true;
+      continue;
+    }
+    const dedicated = DEDICATED.find(([, pack, builder]) => p === pack || p === builder);
+    if (dedicated && existsFn(dedicated[1])) {
+      const [suite, pack] = dedicated;
+      if (pack.startsWith('grade-5/')) {
+        g5Suites.add(suite);
+        g5Pages.add(pack);
+      } else {
+        g6Suites.add(suite);
+        g6Pages.add(pack);
+      }
+      continue;
+    }
+    if (dedicated) {
+      if (dedicated[1].startsWith('grade-5/')) g5Full = true;
+      else g6Full = true;
+      continue;
+    }
+    const revision = p.match(/^tools\/source\/revision\/([^/]+)\.json$/);
+    const output = revision && REVISION.get(revision[1]);
+    if (output && existsFn(p) && existsFn(output)) {
+      (output.startsWith('grade-5/') ? g5Pages : g6Pages).add(output);
       continue;
     }
     if (p.startsWith('tools/source/')) {
@@ -164,6 +212,9 @@ export function classifyChanges(changedFiles, existsFn = (rel) => fs.existsSync(
   const grades = [];
   if (grade5_mode !== 'none') grades.push('grade5');
   if (grade6_mode !== 'none') grades.push('grade6');
+  // The full lesson job visits the homepage, but the lightweight smoke checks
+  // both grades and navigation independently even on mixed changes.
+  if (homepage) grades.push('homepage');
 
   return {
     browser: grades.length > 0,
@@ -173,6 +224,9 @@ export function classifyChanges(changedFiles, existsFn = (rel) => fs.existsSync(
     grade6_mode,
     grade5_pages: grade5_mode === 'pages' ? [...g5Pages].sort() : [],
     grade6_pages: grade6_mode === 'pages' ? [...g6Pages].sort() : [],
+    grade5_suites: grade5_mode === 'pages' ? [...g5Suites].sort() : [],
+    grade6_suites: grade6_mode === 'pages' ? [...g6Suites].sort() : [],
+    homepage,
   };
 }
 
@@ -211,6 +265,8 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
       `grade6_mode=${res.grade6_mode}`,
       `grade5_pages=${JSON.stringify(res.grade5_pages)}`,
       `grade6_pages=${JSON.stringify(res.grade6_pages)}`,
+      `grade5_suites=${JSON.stringify(res.grade5_suites)}`,
+      `grade6_suites=${JSON.stringify(res.grade6_suites)}`,
     ];
     if (process.env.GITHUB_OUTPUT) {
       fs.appendFileSync(process.env.GITHUB_OUTPUT, lines.join('\n') + '\n');

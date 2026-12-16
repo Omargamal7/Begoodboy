@@ -8,10 +8,17 @@ const defaultConc=Math.max(1,Math.min(4,(os.availableParallelism?os.availablePar
 let concurrency=defaultConc;
 let fromCatalog=false;
 let grade=null;
+let homeSmoke=false;
 const positional=[];
+const excluded=new Set();
 for(let i=0;i<args.length;i++){
   const a=args[i];
-  if(a==='--from-catalog'){fromCatalog=true;}
+  if(a==='--home-smoke'){homeSmoke=true;positional.push('index.html');}
+  else if(a==='--exclude'){
+    if(!args[i+1] || args[i+1].startsWith('--')) throw Error('--exclude requires a catalog page path');
+    excluded.add(args[++i]);
+  }
+  else if(a==='--from-catalog'){fromCatalog=true;}
   else if(a==='--grade'){grade=args[++i]||null;}
   else if(a==='--concurrency'){concurrency=Number(args[++i]);}
   else if(a.startsWith('--concurrency=')){concurrency=Number(a.slice('--concurrency='.length));}
@@ -21,9 +28,10 @@ if(!Number.isInteger(concurrency)||concurrency<1||concurrency>4){
   throw Error('Invalid --concurrency (expected integer 1..4)');
 }
 let files=[];
+if(excluded.size&&!fromCatalog) throw Error('--exclude requires --from-catalog');
 if(fromCatalog){
   const catalog=JSON.parse(fs.readFileSync('docs/indexes/catalog.json','utf8'));
-  files=(catalog.learnerPages||[]).filter(p=>!grade||p.startsWith(grade+'/'));
+  files=(catalog.learnerPages||[]).filter(p=>(!grade||p.startsWith(grade+'/'))&&!excluded.has(p));
 }else{
   files=positional;
 }
@@ -45,6 +53,7 @@ try {
       let errors=[];
       page.on('pageerror',e=>errors.push(e.message));
       page.on('requestfailed',r=>errors.push(r.url()));
+      if(homeSmoke) page.on('response',r=>{if(r.status()>=400 && ['script','stylesheet'].includes(r.request().resourceType())) errors.push(r.status()+' '+r.url());});
       await page.route(/^https?:/,async route=>{
         const url=new URL(route.request().url());
         if(url.origin!==origin) return route.abort();
@@ -92,6 +101,28 @@ try {
             }
             return '';
           });
+          if(homeSmoke && relative==='index.html'){
+            // Open the actual binder dashboard, then follow a real lesson link
+            // in each grade. Check that no lesson script disappeared from the
+            // homepage, except English bundles used only in standalone packs.
+            const app=page.locator('#app');
+            await app.locator('xpath=ancestor::details[1]/summary').click();
+            for(const group of ['grade5','grade6']){
+              const links=app.locator('a.lesson[href^="#'+group+'"]');
+              if(!await links.count()) throw Error('Homepage has no '+group+' lesson tiles');
+              await links.first().click();
+              await app.locator('#sit-1').waitFor({timeout:5000});
+              if(!new URL(page.url()).hash.startsWith('#'+group)) throw Error('Homepage routed to the wrong grade');
+              await page.evaluate(()=>{location.hash='';});
+              await app.locator('a.lesson[href^="#'+group+'"]').first().waitFor({state:'attached',timeout:5000});
+            }
+            const scripts=await page.evaluate(()=>Array.from(document.scripts,s=>s.getAttribute('src')));
+            const expected=['grade-5','grade-6'].flatMap(g=>fs.readdirSync(path.join(root,'app/lessons',g),{recursive:true})
+              .filter(p=>p.endsWith('.js') && !p.startsWith('english'+path.sep))
+              .map(p=>'app/lessons/'+g+'/'+p.split(path.sep).join('/')));
+            const missing=expected.filter(src=>!scripts.includes(src));
+            if(missing.length) throw Error('Homepage is missing lesson scripts: '+missing.join(', '));
+          }
           const scored=page.locator('fieldset[data-item]');
           if(await scored.count()){
             const field=scored.first(), index=await field.getAttribute('data-item');
