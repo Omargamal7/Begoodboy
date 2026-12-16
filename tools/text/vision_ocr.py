@@ -15,6 +15,7 @@ import argparse
 import base64
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -208,6 +209,7 @@ def extract_page_image(source_path, page_num, dpi=200):
             ["pdftoppm", "-f", str(page_num), "-l", str(page_num), "-r", str(dpi),
              "-singlefile", "-png", str(source_path), str(prefix)],
             check=True,
+            timeout=60,
             stdout=subprocess.DEVNULL,
             stderr=subprocess.DEVNULL,
         )
@@ -545,6 +547,16 @@ def main():
             break
         rec = manifest[source_rel]
         src_path = ensure_source_materialized(source_rel)
+        # A manual OCR run can arrive before native extraction has refreshed the
+        # manifest. Never mix page numbers/text from two versions of a source.
+        with src_path.open("rb") as stream:
+            digest = hashlib.file_digest(stream, "sha256").hexdigest()
+        if digest != rec.get("sha256"):
+            failed_pages += len(page_nums)
+            print(f"ERROR: stale text manifest for {source_rel}; refresh native extraction before OCR.", file=sys.stderr)
+            if args.provider == "claude-cli":
+                break
+            continue
         subject = Path(source_rel).parts[1]
         page_model = resolve_model_for_subject(args.provider, args.model, subject, policy)
         md_path = ROOT / rec["textPath"]
@@ -641,7 +653,7 @@ def main():
                 _checkpoint(source_rel, src_path, md_path, rec, sections, manifest, manifest_path)
 
     print(f"Done: processed={processed} pages, skipped_blank={skipped_blank}, errors={failed_pages}, soft_stop={stopped_on_time}, concurrency={concurrency}")
-    if args.provider == "claude-cli" and failed_pages:
+    if failed_pages:
         sys.exit(1)
 
 
