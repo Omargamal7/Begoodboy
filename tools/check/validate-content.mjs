@@ -27,17 +27,14 @@ run(process.execPath, ['tools/build/engine-pack.mjs', '--check']);
 run(process.execPath, ['tools/build/social-studies-unit1.mjs', '--check']);
 
 const revDir = path.join(root, 'tools/source/revision');
-const hasPdfinfo = spawnSync('pdfinfo', ['-v'], { stdio: 'ignore' }).status === 0;
 if (fs.existsSync(revDir)) {
   for (const name of fs.readdirSync(revDir).filter(f => f.endsWith('.json')).sort()) {
     const rel = `tools/source/revision/${name}`;
     const data = JSON.parse(fs.readFileSync(path.join(revDir, name), 'utf8'));
     if (data.meta && Array.isArray(data.parts)) {
-      if (hasPdfinfo) run(process.execPath, ['tools/check/revision-sheet.mjs', rel]);
-      else console.warn(`Skipping revision-sheet.mjs on ${rel} (pdfinfo not installed)`);
+      run(process.execPath, ['tools/check/revision-sheet.mjs', rel]);
     } else if (data.meta && Array.isArray(data.items)) {
-      if (hasPdfinfo) run(process.execPath, ['tools/check/question-bank.mjs', rel]);
-      else console.warn(`Skipping question-bank.mjs on ${rel} (pdfinfo not installed)`);
+      run(process.execPath, ['tools/check/question-bank.mjs', rel]);
     } else {
       run(process.execPath, ['tools/build/study-pack.mjs', rel, '--check']);
     }

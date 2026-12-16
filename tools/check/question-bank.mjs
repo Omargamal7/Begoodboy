@@ -17,8 +17,21 @@ const fail = (m) => problems.push(m);
 const ABS = /\b(not|no|never|always|all|none|every|only|cannot|without)\b/i;
 const NOTX = /\b(not|except)\b/i;
 const ALLNONE = /\b(all|none) of the above\b/i;
+const manifestPath = path.join(root, 'docs/text/manifest.json');
+const textManifest = fs.existsSync(manifestPath) ? JSON.parse(fs.readFileSync(manifestPath, 'utf8')) : {};
 const pages = {};
-const pageCount = (f) => (pages[f] ??= Number(/Pages:\s+(\d+)/.exec(execFileSync('pdfinfo', [path.join(root, f)]).toString())[1]));
+const pageCount = (f) => {
+  if (pages[f] !== undefined) return pages[f];
+  const manifestPages = textManifest[f]?.pages?.length;
+  if (Number.isInteger(manifestPages) && manifestPages > 0) {
+    return (pages[f] = manifestPages);
+  }
+  try {
+    return (pages[f] = Number(/Pages:\s+(\d+)/.exec(execFileSync('pdfinfo', [path.join(root, f)]).toString())[1]));
+  } catch {
+    throw new Error(`Missing page count for ${f} in docs/text/manifest.json (and pdfinfo unavailable)`);
+  }
+};
 
 const m = D.meta || {};
 if (!m.grade || !m.subject || !m.title || !m.sheet) fail('meta: grade, subject, title and sheet required');

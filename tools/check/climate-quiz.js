@@ -10,7 +10,7 @@ const assert=(ok,msg)=>{if(!ok)throw Error(msg);};
   const p=await browser.newPage({viewport:{width,height:900},reducedMotion:'reduce'});
   p.on('pageerror',e=>errors.push(e.message));p.on('request',r=>{if(/^https?:/.test(r.url()))requests.push(r.url());});await p.route(/^https?:/,r=>r.abort());
   const fits=async(label)=>assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),`Overflow at ${width}: ${label}`);
-  const snap=async(name)=>{if(width===360)await p.screenshot({path:path.join(qa,name+'.png'),fullPage:true});};
+  const snap=async(name)=>{if(process.env.QA_SHOTS==='1'&&width===360)await p.screenshot({path:path.join(qa,name+'.png'),fullPage:true});};
   await p.goto(url);await p.waitForSelector('[data-go="learn"]');await fits('home');await snap('home-phone');
   const D=await p.evaluate(()=>JSON.parse(JSON.stringify(window.CLIMATE_DATA)));
   assert(D.terms.length===12&&D.questions.length===15&&D.builders.length===7,'Coverage count changed');assert(D.questions.filter(x=>!x.unscored).length===14,'What-if must remain unscored');

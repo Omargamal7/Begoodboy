@@ -15,11 +15,22 @@ if (!file) { console.error('usage: node tools/check/revision-sheet.mjs <content.
 const D = JSON.parse(fs.readFileSync(file, 'utf8'));
 const errors = [];
 const fail = (m) => errors.push(m);
+const manifestPath = path.join(root, 'docs/text/manifest.json');
+const textManifest = fs.existsSync(manifestPath) ? JSON.parse(fs.readFileSync(manifestPath, 'utf8')) : {};
 const pageCounts = new Map();
 const pagesOf = (rel) => {
   if (!pageCounts.has(rel)) {
-    const out = execFileSync('pdfinfo', [path.join(root, rel)], { encoding: 'utf8' });
-    pageCounts.set(rel, parseInt(out.match(/^Pages:\s+(\d+)/m)[1], 10));
+    const manifestPages = textManifest[rel]?.pages?.length;
+    if (Number.isInteger(manifestPages) && manifestPages > 0) {
+      pageCounts.set(rel, manifestPages);
+    } else {
+      try {
+        const out = execFileSync('pdfinfo', [path.join(root, rel)], { encoding: 'utf8' });
+        pageCounts.set(rel, parseInt(out.match(/^Pages:\s+(\d+)/m)[1], 10));
+      } catch {
+        throw new Error(`Missing page count for ${rel} in docs/text/manifest.json (and pdfinfo unavailable)`);
+      }
+    }
   }
   return pageCounts.get(rel);
 };

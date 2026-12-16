@@ -68,7 +68,7 @@ console.log(`items: ${total} (${scoredN} scored, ${total - scoredN} parent check
     await pg.goto('file://' + file);
     await fits('home');
     if ((await pg.locator('.parts button').count()) !== 12) bad(`${tag}: home must list 12 parts`);
-    await pg.screenshot({ path: path.join(qa, `${tag}-home.png`), fullPage: true });
+    if (process.env.QA_SHOTS === '1') await pg.screenshot({ path: path.join(qa, `${tag}-home.png`), fullPage: true });
     // every part: open the rule, then walk every question
     const walk = process.env.FULL ? src.parts.map((_, k) => k) : [0, src.parts.length - 1];
     for (const k of walk) {
@@ -76,7 +76,7 @@ console.log(`items: ${total} (${scoredN} scored, ${total - scoredN} parent check
       await pg.locator(`.parts button[data-k="${k}"]`).click();
       await fits(`${p.id} rule`);
       if (!(await pg.locator('#rule').innerText()).includes(`page ${p.learn.page}`)) bad(`${tag}: ${p.id} rule card lacks its page`);
-      if (k === 0) await pg.screenshot({ path: path.join(qa, `${tag}-rule.png`), fullPage: true });
+      if (process.env.QA_SHOTS === '1' && k === 0) await pg.screenshot({ path: path.join(qa, `${tag}-rule.png`), fullPage: true });
       await pg.click('#go');
       for (let i = 0; i < p.items.length; i++) {
         const it = p.items[i];
@@ -97,7 +97,7 @@ console.log(`items: ${total} (${scoredN} scored, ${total - scoredN} parent check
           await pg.click('#check');
           const fb = await pg.locator('#fb').innerText();
           if (!fb.includes(it.a) || !fb.includes('Why:') || !fb.includes('✗')) bad(`${tag}: ${it.id} wrong-answer feedback must show the answer, a reason and a mark`);
-          if (k === 0) await pg.screenshot({ path: path.join(qa, `${tag}-wrong.png`), fullPage: true });
+          if (process.env.QA_SHOTS === '1' && k === 0) await pg.screenshot({ path: path.join(qa, `${tag}-wrong.png`), fullPage: true });
           await pg.click('#again');
           await pg.reload();
           if (!(await pg.locator('main').innerText()).includes(`Question 1 of ${p.items.length}`)) bad(`${tag}: ${p.id} reload did not return to the same question`);
@@ -105,13 +105,13 @@ console.log(`items: ${total} (${scoredN} scored, ${total - scoredN} parent check
         await pg.locator('.choice').nth(clean.indexOf(it.a)).click();
         await pg.click('#check');
         if (!(await pg.locator('#fb').innerText()).includes('✓ Correct.')) bad(`${tag}: ${it.id} correct answer not accepted`);
-        if (k === 0 && i === 1) await pg.screenshot({ path: path.join(qa, `${tag}-correct.png`), fullPage: true });
+        if (process.env.QA_SHOTS === '1' && k === 0 && i === 1) await pg.screenshot({ path: path.join(qa, `${tag}-correct.png`), fullPage: true });
         await pg.click('#next');
       }
       const rev = await pg.locator('main').innerText();
       const want = `First try: ${p.items.filter((x) => !x.parent).length - 1} of ${p.items.filter((x) => !x.parent).length} correct.`;
       if (!rev.includes(want)) bad(`${tag}: ${p.id} review should say "${want}"`);
-      if (k === 0) await pg.screenshot({ path: path.join(qa, `${tag}-review.png`), fullPage: true });
+      if (process.env.QA_SHOTS === '1' && k === 0) await pg.screenshot({ path: path.join(qa, `${tag}-review.png`), fullPage: true });
       await fits(`${p.id} review`);
       await pg.click('#back');
     }
@@ -120,7 +120,7 @@ console.log(`items: ${total} (${scoredN} scored, ${total - scoredN} parent check
     if ((await pg.evaluate(() => document.documentElement.dataset.theme)) !== 'dark') bad(`${tag}: theme switch failed`);
     await pg.reload();
     if ((await pg.evaluate(() => document.documentElement.dataset.theme)) !== 'dark') bad(`${tag}: theme not kept after reload`);
-    await pg.screenshot({ path: path.join(qa, `${tag}-home-dark.png`), fullPage: true });
+    if (process.env.QA_SHOTS === '1') await pg.screenshot({ path: path.join(qa, `${tag}-home-dark.png`), fullPage: true });
     // storage unavailable: page must still work
     const ctx2 = await browser.newContext({ viewport: { width: w, height: h } });
     await ctx2.addInitScript(() => { Object.defineProperty(window, 'localStorage', { get() { throw new Error('blocked'); } }); });

@@ -5,7 +5,8 @@
    Needs Playwright: npm i playwright. Set CHROMIUM=/path/to/chrome if Playwright has no browser. */
 const { chromium } = require('playwright');
 const path = require('path'), fs = require('fs'), os = require('os');
-const SHOT = fs.mkdtempSync(path.join(os.tmpdir(), 'sheets-')) + '/';
+const QA_SHOTS = process.env.QA_SHOTS === '1';
+const SHOT = QA_SHOTS ? fs.mkdtempSync(path.join(os.tmpdir(), 'sheets-')) + '/' : '';
 const ROOT = require('node:url').pathToFileURL(path.resolve(__dirname, '../..', 'index.html')).href;
 const FILTER = process.argv[2] || '';
 (async () => {
@@ -16,7 +17,7 @@ const FILTER = process.argv[2] || '';
   p.on('console', m => { if (m.type() === 'error' && !/ERR_CERT|fonts/.test(m.text())) errs.push('console: ' + m.text()); });
   await p.route(/fonts\.(googleapis|gstatic)\.com/, r => r.abort());
   await p.goto(ROOT);
-  await p.screenshot({ path: SHOT + 'home.png', fullPage: true });
+  if (QA_SHOTS) await p.screenshot({ path: SHOT + 'home.png', fullPage: true });
   const ids = (await p.evaluate(() => Object.keys(window.LESSONS))).filter(i => i.indexOf(FILTER) !== -1);
   const notes = [];
   if (!ids.length) {
@@ -62,7 +63,7 @@ const FILTER = process.argv[2] || '';
             }
             await p.click('#opt-' + ans);
           }
-          if (!shots[t + (sc.answer === null ? 'open' : '')]) { shots[t + (sc.answer === null ? 'open' : '')] = 1; await p.screenshot({ path: SHOT + 'q_' + t + (sc.answer === null ? 'open' : '') + '.png', fullPage: true }); }
+          if (QA_SHOTS && !shots[t + (sc.answer === null ? 'open' : '')]) { shots[t + (sc.answer === null ? 'open' : '')] = 1; await p.screenshot({ path: SHOT + 'q_' + t + (sc.answer === null ? 'open' : '') + '.png', fullPage: true }); }
           await p.click('#fb #go');
         }
         else if (t === 'recall') {
@@ -78,7 +79,7 @@ const FILTER = process.argv[2] || '';
         else if (t === 'sort') {
           for (let k = 0; k < sc.cards.length; k++) { await p.click(`.chip[data-card="c${k}"]`); await p.click(`.dropbox[data-target="${sc.cards[k].box}"] h3`); }
           if (await p.isHidden('#go')) errs.push(id + ': sort not finished: ' + sc.title);
-          if (!shots['sort' + sc.boxes.length]) { shots['sort' + sc.boxes.length] = 1; await p.screenshot({ path: SHOT + 'sort' + sc.boxes.length + '.png', fullPage: true }); }
+          if (QA_SHOTS && !shots['sort' + sc.boxes.length]) { shots['sort' + sc.boxes.length] = 1; await p.screenshot({ path: SHOT + 'sort' + sc.boxes.length + '.png', fullPage: true }); }
           await p.click('#go');
         }
         else if (t === 'photosort') { await p.click('#skip'); }
@@ -90,7 +91,7 @@ const FILTER = process.argv[2] || '';
         }
         else if (t === 'steps') {
           for (let k = 0; k < sc.steps.length; k++) await p.click('#st-' + k);
-          if (!shots.steps) { shots.steps = 1; await p.screenshot({ path: SHOT + 'steps.png', fullPage: true }); }
+          if (QA_SHOTS && !shots.steps) { shots.steps = 1; await p.screenshot({ path: SHOT + 'steps.png', fullPage: true }); }
           await p.click('#go');
         }
         else if (t === 'textpractice') { await p.fill('#paste-box', sc.sentence); await p.click('#go'); }
@@ -102,7 +103,7 @@ const FILTER = process.argv[2] || '';
           else {
             await p.fill('#html-in', sc.testInput);
             if (await p.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1)) errs.push(id + ': sideways scroll after typing html');
-            await p.screenshot({ path: SHOT + 'html.png', fullPage: true });
+            if (QA_SHOTS) await p.screenshot({ path: SHOT + 'html.png', fullPage: true });
             if (await p.isHidden('#go')) { errs.push(id + ': htmleditor testInput does not finish every task'); await p.click('#skip'); }
             else await p.click('#go');
           }
@@ -118,14 +119,14 @@ const FILTER = process.argv[2] || '';
               const v = await p.inputValue('#cell-' + ref);
               if (v !== ti.expect[ref]) errs.push(id + ': grid cell ' + ref + ' shows "' + v + '", expected "' + ti.expect[ref] + '"');
             }
-            await p.screenshot({ path: SHOT + 'grid.png', fullPage: true });
+            if (QA_SHOTS) await p.screenshot({ path: SHOT + 'grid.png', fullPage: true });
             if (await p.isHidden('#go')) { errs.push(id + ': grid testInput does not finish every task'); await p.click('#skip'); }
             else await p.click('#go');
           }
         }
         else if (t === 'trade') {
           await p.click('#broker'); await p.click('#broker-done'); await p.click('#app-buy'); await p.click('#app-sell');
-          await p.screenshot({ path: SHOT + 'trade.png', fullPage: true });
+          if (QA_SHOTS) await p.screenshot({ path: SHOT + 'trade.png', fullPage: true });
           await p.click('#go');
         }
         else errs.push(id + ': unknown type ' + t);
@@ -142,10 +143,10 @@ const FILTER = process.argv[2] || '';
     }
   }
   await p.goto(ROOT);
-  await p.screenshot({ path: SHOT + 'home-after.png', fullPage: true });
+  if (QA_SHOTS) await p.screenshot({ path: SHOT + 'home-after.png', fullPage: true });
   console.log(report.join('\n'));
   const real = errs.filter(e => !/Failed to load resource/.test(e));
-  console.log('Screenshots in', SHOT);
+  if (QA_SHOTS) console.log('Screenshots in', SHOT);
   notes.forEach(n => console.log('note:', n));
   console.log('lessons checked:', ids.length, 'problems:', real.length); real.forEach(e => console.log(' -', e));
   if (real.length) process.exitCode = 1;

@@ -20,7 +20,7 @@ fs.mkdirSync(out, { recursive: true });
     await page.setViewportSize({ width, height: 900 });
     await page.goto(file);
     await fits("home at " + width);
-    if (width === 412) await page.screenshot({ path: path.join(out, "home-phone.png"), fullPage: true });
+    if (process.env.QA_SHOTS === "1" && width === 412) await page.screenshot({ path: path.join(out, "home-phone.png"), fullPage: true });
     const ids = await page.evaluate(() => Object.keys(window.LESSONS));
     assert(ids.length === 2, "Standalone copy should contain the two science lessons");
     for (const id of ids) {
@@ -34,7 +34,7 @@ fs.mkdirSync(out, { recursive: true });
           for (const image of images) { await image.decode(); if (!image.naturalWidth) throw new Error("Diagram failed to load"); }
         });
         if (width === 412 && ["mouth-stomach", "animals", "starch"].includes(fact.id)) {
-          await page.screenshot({ path: path.join(out, fact.id + "-phone.png"), fullPage: true });
+          if (process.env.QA_SHOTS === "1") await page.screenshot({ path: path.join(out, fact.id + "-phone.png"), fullPage: true });
         }
         await page.click("#go");
         await page.click("#opt-" + fact.pick.answer); await page.click("#fb #go");
@@ -55,7 +55,7 @@ fs.mkdirSync(out, { recursive: true });
     await page.click("#opt-" + (q.answer === null ? 0 : q.answer));
     if (q.blankIndex !== undefined) {
       assert((await page.textContent("#blank")) === q.options[q.answer], "Answer filled a different blank");
-      if (q.blankIndex === 2) await page.screenshot({ path: path.join(out, "active-blank-phone.png"), fullPage: true });
+      if (process.env.QA_SHOTS === "1" && q.blankIndex === 2) await page.screenshot({ path: path.join(out, "active-blank-phone.png"), fullPage: true });
     }
     await fits("page 88 question");
     await page.click("#fb #go");

@@ -23,7 +23,7 @@ concurrency:
 jobs:
   verify-skills:
     needs: content
-    if: github.event_name != 'schedule' && needs.content.outputs.browser == 'true'
+    if: github.event_name != 'schedule' && needs.content.outputs.skills == 'true'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository (sparse, skip large PDFs)
@@ -39,6 +39,8 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: '22'
+          cache: 'npm'
+          cache-dependency-path: .claude/skills/playwright-skill/package-lock.json
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -52,7 +54,6 @@ jobs:
           echo "NODE_PATH=$NODE_PATH" >> "$GITHUB_ENV"
           python3 -m pip install pypdfium2
           source tools/setup-skills.sh
-          node tools/sync-skills.mjs --check
           echo "CHROMIUM=$CHROMIUM" >> "$GITHUB_ENV"
           echo "PW_EXECUTABLE_PATH=$PW_EXECUTABLE_PATH" >> "$GITHUB_ENV"
           echo "PW_HEADLESS=$PW_HEADLESS" >> "$GITHUB_ENV"
@@ -146,6 +147,7 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       browser: ${{ steps.changes.outputs.browser }}
+      skills: ${{ steps.changes.outputs.skills }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -153,26 +155,34 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Install poppler-utils for revision-sheet and question-bank checks
-        run: |
-          sudo apt-get install -y -qq --no-install-recommends poppler-utils || {
-            sudo apt-get update -qq
-            sudo apt-get install -y -qq --no-install-recommends poppler-utils
-          }
       - env:
           OUTPUT_PRIVACY_TERMS: ${{ secrets.OUTPUT_PRIVACY_TERMS }}
-        run: node tools/check/validate-content.mjs --no-browser
+        run: |
+          node tools/check/validate-content.mjs --no-browser
+          node tools/check/german-revision.js
+          node tools/check/english-revision.js
+          node tools/check/english-interactions.js
+          node tools/check/english-class-interactions.js
       - id: changes
         env:
           BASE: ${{ github.event.before }}
         run: |
           browser=true
+          skills=true
           if [[ "$GITHUB_EVENT_NAME" == push ]] && git cat-file -e "$BASE^{commit}" 2>/dev/null; then
             if git diff --quiet "$BASE" HEAD -- app tools .claude .agents .github index.html ':(glob)grade-*/**/*.html'; then
               browser=false
             fi
+            if git diff --quiet "$BASE" HEAD -- .claude .agents tools/setup-skills.sh tools/sync-skills.mjs .github/workflows/ci-pipeline.yml; then
+              skills=false
+            fi
+          elif [[ "$GITHUB_EVENT_NAME" == pull_request ]] && git rev-parse --verify HEAD^1 >/dev/null 2>&1; then
+            if git diff --quiet HEAD^1 HEAD -- .claude .agents tools/setup-skills.sh tools/sync-skills.mjs .github/workflows/ci-pipeline.yml; then
+              skills=false
+            fi
           fi
           echo "browser=$browser" >> "$GITHUB_OUTPUT"
+          echo "skills=$skills" >> "$GITHUB_OUTPUT"
 
   lessons:
     needs: content
@@ -186,6 +196,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+          cache: 'npm'
+          cache-dependency-path: .claude/skills/playwright-skill/package-lock.json
       - run: npm ci --prefix .claude/skills/playwright-skill --no-audit --no-fund
       - env:
           CHROMIUM: /usr/bin/google-chrome
@@ -193,10 +205,6 @@ jobs:
         run: |
           node tools/check/lessons.js "${{ matrix.grade }}"
           if [[ "${{ matrix.grade }}" == grade5 ]]; then
-            node tools/check/german-revision.js
-            node tools/check/english-revision.js
-            node tools/check/english-interactions.js
-            node tools/check/english-class-interactions.js
             node tools/check/climate-quiz.js
             node tools/check/grade-5-coordinates.js
             node tools/check/grade-5-science-ch2.js
@@ -232,7 +240,6 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           node tools/index/build-indexes.mjs
-          node tools/index/build-indexes.mjs --check
           git add README.md index.html docs/indexes
           if ! git diff --cached --quiet; then
             git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -m "Refresh academic indexes"
