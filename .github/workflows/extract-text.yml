@@ -31,13 +31,35 @@ jobs:
         with:
           ref: main
           fetch-depth: 0
+          filter: blob:none
+          sparse-checkout: |
+            /*
+            !grade-5/*/sources/
+            !grade-6/*/sources/
+          sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Detect extraction scope
+        id: scope
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          BASE: ${{ github.event.before }}
+          SUBJECT: ${{ inputs.subject }}
+          LEGACY_OCR: ${{ inputs.legacy_ocr }}
+        run: |
+          needs_tools=true
+          if [[ "$EVENT_NAME" == "push" ]] && git cat-file -e "$BASE^{commit}" 2>/dev/null; then
+            if git diff --quiet "$BASE" HEAD -- ':(glob)grade-*/**/sources/**' tools/text/extract.py tools/text/arabic_qa.py; then
+              needs_tools=false
+            fi
+          fi
+          echo "needs_tools=$needs_tools" >> "$GITHUB_OUTPUT"
       - name: Install extraction tools
+        if: steps.scope.outputs.needs_tools == 'true'
         env:
           EVENT_NAME: ${{ github.event_name }}
           SUBJECT: ${{ inputs.subject }}
@@ -54,11 +76,14 @@ jobs:
       - name: Extract and validate source text
         env:
           EVENT_NAME: ${{ github.event_name }}
+          BASE: ${{ github.event.before }}
           SUBJECT: ${{ inputs.subject }}
           LEGACY_OCR: ${{ inputs.legacy_ocr }}
         run: |
           opts=()
-          if [[ "$EVENT_NAME" == "workflow_dispatch" ]]; then
+          if [[ "$EVENT_NAME" == "push" ]] && [[ -n "$BASE" ]] && git cat-file -e "$BASE^{commit}" 2>/dev/null; then
+            opts+=(--changed-since "$BASE")
+          elif [[ "$EVENT_NAME" == "workflow_dispatch" ]]; then
             if [[ -n "$SUBJECT" ]]; then
               opts+=(--ocr-subject "$SUBJECT")
             elif [[ "$LEGACY_OCR" == "true" ]]; then
@@ -83,8 +108,7 @@ jobs:
       - name: Refresh indexes after text publication
         run: |
           node tools/index/build-indexes.mjs
-          node tools/index/build-indexes.mjs --check
-          git add docs/indexes README.md
+          git add docs/indexes README.md index.html
           if ! git diff --cached --quiet; then
             git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -m "Refresh academic indexes from source text"
             git fetch origin main

@@ -166,6 +166,51 @@ def prune_orphan_markdowns(current):
     return removed
 
 
+def load_skip_worktree():
+    raw = output("git", "ls-files", "-v", "-z")
+    return {line[2:] for line in raw.split("\0") if line.startswith("S ")}
+
+
+def ensure_source_materialized(filename):
+    path = ROOT / filename
+    if path.is_file():
+        return path
+    subprocess.run(
+        ["git", "--literal-pathspecs", "update-index", "--no-skip-worktree", "--", filename],
+        cwd=ROOT,
+        check=False,
+        stdout=subprocess.DEVNULL,
+        stderr=subprocess.DEVNULL,
+    )
+    subprocess.run(
+        ["git", "--literal-pathspecs", "checkout", "HEAD", "--", filename],
+        cwd=ROOT,
+        check=True,
+        stdout=subprocess.DEVNULL,
+        stderr=subprocess.PIPE,
+    )
+    if not path.is_file():
+        raise FileNotFoundError(f"Failed to materialize tracked source: {filename}")
+    return path
+
+
+def load_changed_sources(base_ref):
+    if not base_ref or set(base_ref) == {"0"}:
+        return None
+    try:
+        subprocess.run(
+            ["git", "cat-file", "-e", f"{base_ref}^{{commit}}"],
+            cwd=ROOT,
+            check=True,
+            stdout=subprocess.DEVNULL,
+            stderr=subprocess.DEVNULL,
+        )
+        raw = output("git", "diff", "--name-only", "-z", base_ref, "HEAD", "--", "grade-*/**/sources/**")
+        return {p for p in raw.split("\0") if p}
+    except Exception:
+        return None
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--priority", action="store_true", help="OCR flagged pages in mapped assessment ranges")
@@ -173,6 +218,7 @@ def main():
     parser.add_argument("--ocr-subject", help="OCR flagged pages for this subject only")
     parser.add_argument("--ocr-source", help="OCR flagged pages in one canonical source")
     parser.add_argument("--pages", help="PDF pages, e.g. 41-81 or 4,9")
+    parser.add_argument("--changed-since", help="Git ref/SHA; sparse-excluded sources not changed since this ref reuse manifest entries without materializing")
     args = parser.parse_args()
     requested = []
     if args.pages:
@@ -196,14 +242,49 @@ def main():
                     if ref.get("verifiedBy") == "image":
                         start, end = ref["pdfPages"]
                         priority.setdefault(ref["source"], set()).update(range(start, end+1))
+    skip_worktree = load_skip_worktree()
+    changed_sources = load_changed_sources(args.changed_since) if args.changed_since else None
     files = output("git", "ls-files", "-z", "--", "grade-*/**/sources/**").split("\0")
+    reused_sparse = 0
     for filename in sorted(filter(None, files)):
         path = ROOT / filename
         if path.suffix.lower() not in FORMATS:
             continue
+        entry = old.get(filename, {})
+        prior = entry.get("ocrPages", [])
+        selected = prior
+        file_matches_ocr = False
+        if filename in priority and selected != "all":
+            selected = sorted(set(selected) | priority[filename])
+            file_matches_ocr = True
+        if args.ocr_all or args.ocr_subject == Path(filename).parts[1] or (args.ocr_source == filename and not requested):
+            selected = "all"
+            file_matches_ocr = True
+        elif args.ocr_source == filename and selected != "all":
+            selected = sorted(set(selected + requested))
+            file_matches_ocr = True
+
+        # Fast path for sparse-excluded tracked sources already indexed at current VERSION
+        can_reuse_sparse = (
+            not path.is_file()
+            and filename in skip_worktree
+            and (changed_sources is None or filename not in changed_sources)
+            and isinstance(entry.get("sha256"), str)
+            and len(entry["sha256"]) == 64
+            and entry.get("version") == VERSION
+            and (ROOT / entry.get("textPath", "")).is_file()
+            and selected == prior
+        )
+        if can_reuse_sparse:
+            reused_sparse += 1
+            current[filename] = entry
+            continue
+
+        if not path.is_file():
+            ensure_source_materialized(filename)
+
         with path.open("rb") as stream:
             digest = hashlib.file_digest(stream, "sha256").hexdigest()
-        entry = old.get(filename, {})
         prior = entry.get("ocrPages", []) if entry.get("sha256") == digest else []
         selected = prior
         file_matches_ocr = False
@@ -237,7 +318,13 @@ def main():
         entry["pageMap"] = {"type": "piecewise_ranges", "ranges": mapping} if mapping else None
     pruned = prune_orphan_markdowns(current)
     atomic(manifest, json.dumps(current, ensure_ascii=False, indent=2) + "\n")
-    print(f"Indexed {len(current)} sources" + (f" (pruned {pruned} orphan .md files)" if pruned else ""))
+    extra = []
+    if reused_sparse:
+        extra.append(f"{reused_sparse} sparse-reused")
+    if pruned:
+        extra.append(f"pruned {pruned} orphan .md files")
+    suffix = f" ({', '.join(extra)})" if extra else ""
+    print(f"Indexed {len(current)} sources{suffix}")
 
 
 if __name__ == "__main__":
