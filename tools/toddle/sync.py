@@ -398,6 +398,47 @@ def index_existing_pdfs(grade):
     return hashes
 
 
+def index_verified_source_hashes(grade):
+    """Use the extraction manifest only when every source matches the Git index.
+
+    In a sparse checkout the index knows which files exist without fetching their
+    blobs. Local edits, untracked files, and incomplete caches use the old scan.
+    """
+    try:
+        manifest = json.loads((ROOT / "docs/text/manifest.json").read_text(encoding="utf-8"))
+        if not isinstance(manifest, dict):
+            return None
+        pathspec = f":(glob){grade}/**/sources/**"
+
+        def git(*args):
+            return subprocess.check_output(
+                ["git", "-C", str(ROOT), *args, "--", pathspec], timeout=15,
+            )
+
+        if git("status", "--porcelain", "-z", "--untracked-files=all"):
+            return None
+        hashes = {}
+        for record in git("ls-files", "--stage", "-z").split(b"\0"):
+            if not record:
+                continue
+            metadata, raw_path = record.split(b"\t", 1)
+            mode, blob, stage = metadata.decode("ascii").split()
+            rel = os.fsdecode(raw_path)
+            if Path(rel).suffix.lower() not in ALLOWED_EXTS:
+                continue
+            entry = manifest.get(rel)
+            if (mode not in {"100644", "100755"} or stage != "0"
+                    or not isinstance(entry, dict) or entry.get("sourceBlob") != blob):
+                return None
+            digest = entry.get("sha256")
+            if not isinstance(digest, str) or not re.fullmatch(r"[0-9a-f]{64}", digest):
+                return None
+            hashes[digest] = rel
+        return hashes
+    except (OSError, ValueError, subprocess.SubprocessError):
+        return None
+
+
 class LazyHashIndex:
     """Defers scanning and hashing existing grade source files until a new attachment needs dedup."""
 
@@ -411,8 +452,11 @@ class LazyHashIndex:
 
     def _ensure_loaded(self):
         if self._hashes is None:
-            materialize_sparse_checkout()
-            self._hashes = index_existing_pdfs(self.grade)
+            if is_sparse_checkout():
+                self._hashes = index_verified_source_hashes(self.grade)
+            if self._hashes is None:
+                materialize_sparse_checkout()
+                self._hashes = index_existing_pdfs(self.grade)
         return self._hashes
 
     def __contains__(self, digest):

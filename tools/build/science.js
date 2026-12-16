@@ -4,7 +4,7 @@ const writeOutput = require('./output.cjs');
 const fs=require('fs'),path=require('path'),vm=require('vm');
 const root=path.resolve(__dirname,'../..');
 const read=p=>fs.readFileSync(path.join(root,p),'utf8');
-const write=(p,s)=>{writeOutput(path.join(root,p),s);};
+const write=(p,s)=>{if(!process.argv.includes('--packs-only') || p.startsWith('build/')) writeOutput(path.join(root,p),s);};
 const manifest=JSON.parse(read('tools/source/science/manifest.json'));
 for(const file of ['chapter-1-2','chapter-3-4','chapter-5-6','chapter-7-8','chapter-9-10'])require('../source/science/'+file);
 const author=require('../source/science-author'),ctx={window:{}};vm.createContext(ctx);vm.runInContext(read('app/engine/common.js'),ctx);ctx.Q=ctx.window.Q;ctx.grade6=ctx.window.grade6;vm.runInContext(read('tools/source/science/digestion-base.js'),ctx);

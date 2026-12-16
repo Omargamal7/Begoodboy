@@ -3,17 +3,26 @@ on:
   workflow_dispatch:
     inputs:
       batch:
-        description: Select a 20-page batch (physical PDF pages)
+        description: Select a 20-page batch (physical PDF pages), or all eight
         type: choice
-        options: ['1','2','3','4','5','6','7','8']
+        options: ['1','2','3','4','5','6','7','8','all']
         default: '1'
         required: true
 permissions:
   contents: read
 env:
   CLAUDE_CODE_VERSION: "2.1.337"
+concurrency:
+  group: arabic-review-${{ github.sha }}-${{ inputs.batch }}
+  cancel-in-progress: true
 jobs:
   review:
+    strategy:
+      fail-fast: false
+      # Both job matrices run independently; at most two Claude jobs per run.
+      max-parallel: 1
+      matrix:
+        batch: ${{ fromJSON(inputs.batch == 'all' && '["1","2","3","4","5","6","7","8"]' || format('["{0}"]', inputs.batch)) }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -46,7 +55,7 @@ jobs:
           fi
       - name: Extract the existing text and check it with Claude Code
         env:
-          BATCH: ${{ inputs.batch || '1' }}
+          BATCH: ${{ matrix.batch }}
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
         run: |
           set -euo pipefail
@@ -118,11 +127,17 @@ jobs:
       - name: Save review and candidate text
         uses: actions/upload-artifact@v4
         with:
-          name: arabic-text-review-batch-${{ inputs.batch || '1' }}
+          name: arabic-text-review-batch-${{ matrix.batch }}
           path: ${{ runner.temp }}/arabic-text-review/
           if-no-files-found: error
           retention-days: 7
   image-ocr:
+    strategy:
+      fail-fast: false
+      # Both job matrices run independently; at most two Claude jobs per run.
+      max-parallel: 1
+      matrix:
+        batch: ${{ fromJSON(inputs.batch == 'all' && '["1","2","3","4","5","6","7","8"]' || format('["{0}"]', inputs.batch)) }}
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
@@ -156,7 +171,7 @@ jobs:
           fi
       - name: Use the existing Claude image OCR engine without writing to Git
         env:
-          BATCH: ${{ inputs.batch || '1' }}
+          BATCH: ${{ matrix.batch }}
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
         run: |
           set -euo pipefail
@@ -198,7 +213,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: arabic-image-ocr-batch-${{ inputs.batch || '1' }}
+          name: arabic-image-ocr-batch-${{ matrix.batch }}
           path: ${{ runner.temp }}/arabic-image-ocr/
           if-no-files-found: error
           retention-days: 7

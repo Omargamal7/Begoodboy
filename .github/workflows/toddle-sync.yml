@@ -24,6 +24,7 @@ jobs:
           filter: blob:none
           sparse-checkout: |
             /tools/toddle/
+            /docs/text/manifest.json
             /grade-5/toddle-pdfs.json
             /grade-5/updates.json
             /grade-6/toddle-pdfs.json

@@ -175,6 +175,7 @@ jobs:
           node tools/check/english-interactions.js
           node tools/check/english-class-interactions.js
           python3 tools/text/test_extract_cache.py
+          python3 tools/toddle/test_hash_index.py
           node --test tools/check/ci-changes.test.mjs
       - id: changes
         env:
@@ -226,8 +227,8 @@ jobs:
             else
               node tools/check/grammar-blocks.js
               node tools/check/digestion.js
-              node tools/build/science.js
-              git diff --exit-code -- app/lessons/grade-6/science/ index.html docs/provenance/grade-6/science/all-lessons-source-map.md
+              # The content job already verifies the tracked generator outputs.
+              node tools/build/science.js --packs-only
               node tools/check/science.js
               node tools/check/pack.mjs --from-catalog --grade grade-6
             fi
