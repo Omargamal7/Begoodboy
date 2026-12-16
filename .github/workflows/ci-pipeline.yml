@@ -158,13 +158,18 @@ jobs:
         with:
           fetch-depth: 2
           filter: blob:none
+          sparse-checkout: |
+            /*
+            !/grade-5/*/sources/**/*.[pP][dD][fF]
+            !/grade-6/*/sources/**/*.[pP][dD][fF]
+          sparse-checkout-cone-mode: false
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
       - env:
           OUTPUT_PRIVACY_TERMS: ${{ secrets.OUTPUT_PRIVACY_TERMS }}
         run: |
-          node tools/check/validate-content.mjs --no-browser
+          node tools/check/validate-content.mjs --no-browser --materialize-referenced-pdfs
           node tools/check/german-revision.js
           node tools/check/english-revision.js
           node tools/check/english-interactions.js

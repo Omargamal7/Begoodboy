@@ -1,4 +1,6 @@
 """Validate local learner navigation and documentation links with the Python standard library."""
+import argparse
+import json
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlsplit, unquote
@@ -48,13 +50,18 @@ def read_document(file):
     return doc
 
 
-def validate(root, files):
+def collect_documents(root, files):
     learners = {p for p in files if p.suffix == '.html' and p.parts[0] in ('grade-5', 'grade-6')}
     pages = learners | {Path('index.html')}
     manuals = {p for p in files if p.suffix == '.md' and (
         len(p.parts) == 1 or p.parts[0] == 'docs' and p.parts[1] not in ('text', 'provenance')
     )}
     docs = {p: read_document(root / p) for p in pages | manuals}
+    return docs, pages, learners, manuals
+
+
+def validate(root, documents):
+    docs, pages, learners, manuals = documents
     edges = {p: set() for p in pages}
     errors = []
     for p, doc in docs.items():
@@ -91,10 +98,53 @@ def validate(root, files):
     return sorted(set(errors)), len(learners), len(manuals)
 
 
+def materialize_referenced_pdfs(root, docs):
+    # Only restore tracked files Git explicitly omitted. A broken link must
+    # still fail validation, and a locally deleted file must stay deleted.
+    raw = subprocess.check_output(['git', 'ls-files', '-v', '-z'], cwd=root)
+    omitted = {Path(row[2:]) for row in raw.decode().split('\0') if row.startswith('S ')}
+    candidates = set()
+    for p, doc in docs.items():
+        for ref, _ in doc.links:
+            url = urlsplit(ref)
+            if not url.scheme and not url.netloc and url.path:
+                candidates.add((root / p.parent / unquote(url.path)).resolve())
+
+    # Pack builders stat their configured canonical sources independently of
+    # the output HTML, which may not yet contain a link to a newly added source.
+    for config in (root / 'tools/source/revision').glob('*.json'):
+        spec = json.loads(config.read_text(encoding='utf-8'))
+        by_key = spec.get('sources')
+        refs = list(by_key.values()) if isinstance(by_key, dict) else []
+        refs.append(spec.get('source'))
+        candidates.update((root / ref).resolve() for ref in refs if isinstance(ref, str))
+
+    needed = []
+    for path in candidates:
+        if path.is_relative_to(root) and not path.exists():
+            rel = path.relative_to(root)
+            parts = rel.parts
+            if (len(parts) >= 4 and parts[0] in ('grade-5', 'grade-6')
+                    and parts[2] == 'sources' and rel.suffix.lower() == '.pdf'
+                    and rel in omitted):
+                needed.append(rel.as_posix())
+    if needed:
+        subprocess.run(['git', '--literal-pathspecs', 'checkout', '--ignore-skip-worktree-bits',
+                        'HEAD', '--', *sorted(needed)], cwd=root, check=True)
+    print(f'Materialized {len(needed)} referenced source PDFs.')
+
+
 if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--materialize-referenced-pdfs', action='store_true',
+                        help='Restore only referenced PDFs omitted by sparse checkout')
+    args = parser.parse_args()
     listing = subprocess.check_output(['git', 'ls-files', '-co', '--exclude-standard', '-z'], cwd=ROOT)
     files = {Path(p) for p in listing.decode().split('\0') if p and (ROOT / p).is_file()}
-    errors, pages, manuals = validate(ROOT, files)
+    documents = collect_documents(ROOT, files)
+    if args.materialize_referenced_pdfs:
+        materialize_referenced_pdfs(ROOT, documents[0])
+    errors, pages, manuals = validate(ROOT, documents)
     print(f'Checked {pages} learner pages and {manuals} manuals. {len(errors)} link errors.')
     for error in errors:
         print(error)
