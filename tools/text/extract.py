@@ -166,9 +166,38 @@ def prune_orphan_markdowns(current):
     return removed
 
 
-def load_skip_worktree():
-    raw = output("git", "ls-files", "-v", "-z")
-    return {line[2:] for line in raw.split("\0") if line.startswith("S ")}
+SOURCE_PATHSPEC = "grade-*/**/sources/**"
+
+
+def tracked_sources():
+    """Map supported stage-0 paths to (Git blob, sparse-excluded)."""
+    entries = {}
+    for line in output("git", "ls-files", "-s", "-v", "-z", "--", SOURCE_PATHSPEC).split("\0"):
+        if not line:
+            continue
+        meta, filename = line.split("\t", 1)
+        flag, _mode, blob, stage = meta.split()
+        if Path(filename).suffix.lower() not in FORMATS:
+            continue
+        if stage != "0":
+            raise ValueError(f"Cannot extract unresolved source: {filename}")
+        entries[filename] = (blob, flag == "S")
+    return entries
+
+
+def reusable_sparse_entry(filename, blob, excluded, entry):
+    text_path = entry.get("textPath")
+    digest = entry.get("sha256")
+    return (
+        excluded
+        and not (ROOT / filename).is_file()
+        and entry.get("sourceBlob") == blob
+        and isinstance(digest, str)
+        and re.fullmatch(r"[0-9a-f]{64}", digest) is not None
+        and entry.get("version") == VERSION
+        and isinstance(text_path, str)
+        and (ROOT / text_path).is_file()
+    )
 
 
 def ensure_source_materialized(filename):
@@ -194,23 +223,6 @@ def ensure_source_materialized(filename):
     return path
 
 
-def load_changed_sources(base_ref):
-    if not base_ref or set(base_ref) == {"0"}:
-        return None
-    try:
-        subprocess.run(
-            ["git", "cat-file", "-e", f"{base_ref}^{{commit}}"],
-            cwd=ROOT,
-            check=True,
-            stdout=subprocess.DEVNULL,
-            stderr=subprocess.DEVNULL,
-        )
-        raw = output("git", "diff", "--name-only", "-z", base_ref, "HEAD", "--", "grade-*/**/sources/**")
-        return {p for p in raw.split("\0") if p}
-    except Exception:
-        return None
-
-
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--priority", action="store_true", help="OCR flagged pages in mapped assessment ranges")
@@ -218,7 +230,7 @@ def main():
     parser.add_argument("--ocr-subject", help="OCR flagged pages for this subject only")
     parser.add_argument("--ocr-source", help="OCR flagged pages in one canonical source")
     parser.add_argument("--pages", help="PDF pages, e.g. 41-81 or 4,9")
-    parser.add_argument("--changed-since", help="Git ref/SHA; sparse-excluded sources not changed since this ref reuse manifest entries without materializing")
+    parser.add_argument("--needs-tools", action="store_true", help="Print true if native extraction might need tools; does not materialize sources or write output")
     args = parser.parse_args()
     requested = []
     if args.pages:
@@ -231,6 +243,12 @@ def main():
             requested.extend(range(bounds[0], bounds[-1]+1))
     manifest = DEST / "manifest.json"
     old = json.loads(manifest.read_text()) if manifest.exists() else {}
+    sources = tracked_sources()
+    if args.needs_tools:
+        print("true" if any(not reusable_sparse_entry(name, blob, excluded, old.get(name, {}))
+                            for name, (blob, excluded) in sources.items()) else "false")
+        return
+    dirty = set(output("git", "ls-files", "-m", "-z", "--", SOURCE_PATHSPEC).split("\0"))
     current = {}
     overrides = ROOT / "docs/indexes/overrides.json"
     scopes = json.loads(overrides.read_text())
@@ -242,14 +260,9 @@ def main():
                     if ref.get("verifiedBy") == "image":
                         start, end = ref["pdfPages"]
                         priority.setdefault(ref["source"], set()).update(range(start, end+1))
-    skip_worktree = load_skip_worktree()
-    changed_sources = load_changed_sources(args.changed_since) if args.changed_since else None
-    files = output("git", "ls-files", "-z", "--", "grade-*/**/sources/**").split("\0")
     reused_sparse = 0
-    for filename in sorted(filter(None, files)):
+    for filename, (blob, excluded) in sorted(sources.items()):
         path = ROOT / filename
-        if path.suffix.lower() not in FORMATS:
-            continue
         entry = old.get(filename, {})
         prior = entry.get("ocrPages", [])
         selected = prior
@@ -264,18 +277,9 @@ def main():
             selected = sorted(set(selected + requested))
             file_matches_ocr = True
 
-        # Fast path for sparse-excluded tracked sources already indexed at current VERSION
-        can_reuse_sparse = (
-            not path.is_file()
-            and filename in skip_worktree
-            and (changed_sources is None or filename not in changed_sources)
-            and isinstance(entry.get("sha256"), str)
-            and len(entry["sha256"]) == 64
-            and entry.get("version") == VERSION
-            and (ROOT / entry.get("textPath", "")).is_file()
-            and selected == prior
-        )
-        if can_reuse_sparse:
+        # Use the actual Git blob, not the event's comparison range:
+        # a queued, missed, or manual run may start with an older manifest.
+        if selected == prior and reusable_sparse_entry(filename, blob, excluded, entry):
             reused_sparse += 1
             current[filename] = entry
             continue
@@ -300,6 +304,10 @@ def main():
         if (entry.get("sha256") != digest or entry.get("version") != VERSION or
                 not (ROOT / entry.get("textPath", "")).is_file() or selected != prior):
             entry = extract(path, digest, selected, prior_entry=entry, run_ocr=file_matches_ocr)
+        if filename in dirty:
+            entry.pop("sourceBlob", None)
+        else:
+            entry["sourceBlob"] = blob
         current[filename] = entry
     if args.ocr_source and args.ocr_source not in current:
         parser.error("source not found in tracked materials")

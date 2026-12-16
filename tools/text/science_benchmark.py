@@ -92,6 +92,15 @@ def vision(image, model, key):
     result = request_json("https://openrouter.ai/api/v1/chat/completions", payload, key)
     return result["choices"][0]["message"]["content"], result.get("model"), result.get("usage", {})
 
+def render_summary(results):
+    engines = sorted({e for r in results for e in (r["engines"].keys() | r["errors"].keys())})
+    summary = ["# Science OCR cloud benchmark","","Agreement is not accuracy; gold snippet hits are limited exact-token checks.","","| Engine | Pages completed | Errors | Gold snippets found | Gold snippets tested | Seconds |","|---|---:|---:|---:|---:|---:|"]
+    for engine in engines:
+        data = [r["engines"][engine] for r in results if engine in r["engines"]]
+        summary.append(f"| {engine} | {len(data)} | {sum(engine in r['errors'] for r in results)} | {sum(sum(x['gold_hits']) for x in data)} | {sum(len(x['gold_hits']) for x in data)} | {sum(x['seconds'] for x in data):.1f} |")
+    return "\n".join(summary) + "\n"
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--source-root", type=Path, required=True)
@@ -163,12 +172,7 @@ def main():
             results.append(record)
             print(json.dumps(record,ensure_ascii=False),flush=True)
             (args.out/"results.json").write_text(json.dumps({"versions":{"docling":importlib.metadata.version("docling"),"tesseract":run("tesseract","--version").splitlines()[0]},"results":results},indent=2),encoding="utf-8")
-    engines = sorted({e for r in results for e in r["engines"]})
-    summary = ["# Science OCR cloud benchmark","","Agreement is not accuracy; gold snippet hits are limited exact-token checks.","","| Engine | Pages completed | Errors | Gold snippets found | Gold snippets tested | Seconds |","|---|---:|---:|---:|---:|---:|"]
-    for engine in engines:
-        data = [r["engines"][engine] for r in results if engine in r["engines"]]
-        summary.append(f"| {engine} | {len(data)} | {sum(engine in r['errors'] for r in results)} | {sum(sum(x['gold_hits']) for x in data)} | {sum(len(x['gold_hits']) for x in data)} | {sum(x['seconds'] for x in data):.1f} |")
-    (args.out/"summary.md").write_text("\n".join(summary)+"\n")
+    (args.out/"summary.md").write_text(render_summary(results))
     if any(r["errors"] for r in results):
         raise SystemExit("One or more engines failed; inspect artifacts. No promotion.")
 

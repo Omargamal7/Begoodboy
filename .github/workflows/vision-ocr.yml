@@ -139,14 +139,6 @@ jobs:
           [[ -n "$CONCURRENCY" ]] && opts+=(--concurrency "$CONCURRENCY")
           python3 tools/text/vision_ocr.py "${opts[@]}"
 
-      - name: Upload OCR input images
-        if: ${{ !cancelled() && steps.ocr.outcome != 'skipped' }}
-        uses: actions/upload-artifact@v4
-        with:
-          name: ocr-input-images
-          path: ${{ runner.temp }}/ocr-inputs
-          if-no-files-found: ignore
-
       - name: Validate OCR output
         run: python3 tools/text/validate_extraction.py
 
@@ -159,8 +151,21 @@ jobs:
           fi
           git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "ocr(vision): checkpoint Claude Code batch"
           git fetch origin "${GITHUB_REF_NAME}"
-          git rebase "origin/${GITHUB_REF_NAME}"
+          upstream="origin/${GITHUB_REF_NAME}"
+          if [[ "$(git rev-parse HEAD^)" != "$(git rev-parse "$upstream")" ]]; then
+            git rebase "$upstream"
+            python3 tools/text/validate_extraction.py
+          fi
           git push origin "HEAD:${GITHUB_REF}"
+
+      - name: Upload OCR input images
+        if: ${{ !cancelled() && (steps.ocr.outcome == 'success' || steps.ocr.outcome == 'failure') }}
+        continue-on-error: true
+        uses: actions/upload-artifact@v4
+        with:
+          name: ocr-input-images
+          path: ${{ runner.temp }}/ocr-inputs
+          if-no-files-found: ignore
 
       - name: Report interrupted OCR batch
         if: ${{ !cancelled() && steps.ocr.outcome == 'failure' }}
