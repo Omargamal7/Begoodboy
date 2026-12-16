@@ -233,6 +233,12 @@ jobs:
         with:
           ref: main
           fetch-depth: 0
+          filter: blob:none
+          sparse-checkout: |
+            /*
+            !grade-5/*/sources/
+            !grade-6/*/sources/
+          sparse-checkout-cone-mode: false
       - uses: actions/setup-node@v4
         with:
           node-version: '22'

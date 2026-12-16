@@ -7,7 +7,13 @@ process.chdir(fileURLToPath(new URL('../../', import.meta.url)));
 const read = p => fs.readFileSync(p,'utf8');
 const git = (...args) => execFileSync('git', args, {encoding:'utf8',maxBuffer:32*1024*1024});
 const json = value => JSON.stringify(value,null,2)+'\n';
-const files = git('ls-files','-co','--exclude-standard','-z').split('\0').filter(p=>p && fs.existsSync(p));
+const skipWorktree = new Set(
+  git('ls-files','-v','-z').split('\0')
+    .filter(line => line.startsWith('S '))
+    .map(line => line.slice(2))
+);
+const pathExists = p => fs.existsSync(p) || skipWorktree.has(p);
+const files = git('ls-files','-co','--exclude-standard','-z').split('\0').filter(p=>p && pathExists(p));
 let asOf = new Intl.DateTimeFormat('en-CA',{timeZone:'Africa/Cairo',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
 if (process.argv.includes('--date')) {
   const val = process.argv[process.argv.indexOf('--date') + 1];
@@ -81,13 +87,18 @@ for(const grade of ['grade-5','grade-6']){
   const newestDatedAnnouncement = [...feed.announcements].filter(n => n.publishedAt).sort((a,b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt)).map(toNote)[0] || null;
   const candidates = feed.announcements.filter(note => /exam|test|quiz|assessment|revision|اختبار|امتحان|مراجعة/i.test((note.title || '') + ' ' + (note.description || ''))).map(toNote);
   const newestAnnouncement = candidates.sort((a,b) => Date.parse(b.date) - Date.parse(a.date))[0] || null;
-  const observed = new Map();
-  let epoch;
-  for(const line of git('blame','--line-porcelain','HEAD','--',feedPath).split('\n')){
-    if(line.startsWith('committer-time ')) epoch=Number(line.slice(15))*1000;
-    const match=line.match(/^\t\s*"id": "(\d+)"/);
-    if(match && Number.isFinite(epoch)) observed.set(match[1],new Date(epoch).toISOString());
-  }
+  let observed = null;
+  const getObserved = () => {
+    if (observed) return observed;
+    observed = new Map();
+    let epoch;
+    for(const line of git('blame','--line-porcelain','HEAD','--',feedPath).split('\n')){
+      if(line.startsWith('committer-time ')) epoch=Number(line.slice(15))*1000;
+      const match=line.match(/^\t\s*"id": "(\d+)"/);
+      if(match && Number.isFinite(epoch)) observed.set(match[1],new Date(epoch).toISOString());
+    }
+    return observed;
+  };
   const skippedLarge=[];
   for(const ann of feed.announcements){
     for(const att of ann.attachments || []){
@@ -97,11 +108,11 @@ for(const grade of ['grade-5','grade-6']){
     }
   }
   const courseNotes=feed.courses.flatMap(course=>course.items.filter(i=>i.type!=='FOLDER').map(item=>{
-    const date=item.createdAt || item.publishedAt || item.firstSeenAt || firstSeenCache[grade]?.[item.id] || observed.get(item.id);
-    const sourcePath=item.sourcePath && fs.existsSync(item.sourcePath) ? item.sourcePath : null;
-    const legacyDoc=item.docPath && fs.existsSync(item.docPath) ? item.docPath : null;
+    const date=item.createdAt || item.publishedAt || item.firstSeenAt || firstSeenCache[grade]?.[item.id] || getObserved().get(item.id);
+    const sourcePath=item.sourcePath && pathExists(item.sourcePath) ? item.sourcePath : null;
+    const legacyDoc=item.docPath && pathExists(item.docPath) ? item.docPath : null;
     const manifestEntry=sourcePath ? manifest[sourcePath] : null;
-    const extractedText=manifestEntry?.textPath && fs.existsSync(manifestEntry.textPath) ? manifestEntry.textPath : null;
+    const extractedText=manifestEntry?.textPath && pathExists(manifestEntry.textPath) ? manifestEntry.textPath : null;
     const doc=extractedText || legacyDoc;
     const hasSource=!!(sourcePath || legacyDoc);
     const isSkippedLarge=item.pdfStatus==='skipped_large';
