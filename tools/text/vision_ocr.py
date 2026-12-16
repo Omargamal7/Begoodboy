@@ -6,15 +6,16 @@ GEMINI_API_KEY) or Claude (--provider claude / claude-cli) with policy-driven Ti
 filtering, --from-upcoming exam prioritization, --max-minutes soft checkpointing,
 local blank/divider pre-filtering, and post-OCR QA promotion to verified/ok status.
 
-Updates docs/text/<...>.md and docs/text/manifest.json atomically after each file
-(and on KeyboardInterrupt) so interrupted runs resume cleanly without re-processing
+Updates docs/text/<...>.md and docs/text/manifest.json using atomic replacements as each file completes
+(and for partial files on KeyboardInterrupt) so interrupted runs resume cleanly without re-processing
 completed pages.
 """
 
 import argparse
 import base64
 from collections import defaultdict
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import FIRST_COMPLETED, ThreadPoolExecutor, wait
+from copy import deepcopy
 import hashlib
 import json
 import os
@@ -537,75 +538,96 @@ def main():
     stopped_on_time = False
     abort_cli = False
 
-    for source_rel, page_nums in queue:
-        if abort_cli:
-            break
-        if args.limit is not None and processed >= args.limit:
-            break
-        if max_seconds is not None and (time.monotonic() - started_at) >= max_seconds:
+    # Only the coordinator materializes sources or writes the checkpoint. Worker
+    # threads render/OCR one page each, and may run across source boundaries.
+    states = {}
+    dirty = set()
+
+    def checkpoint(source_rel):
+        if source_rel not in dirty:
+            return
+        src_path, _, _, md_path, sections, rec, _ = states[source_rel]
+        manifest[source_rel] = rec
+        _checkpoint(source_rel, src_path, md_path, rec, sections, manifest, manifest_path)
+        dirty.remove(source_rel)
+
+    def jobs():
+        nonlocal failed_pages, abort_cli
+        for source_rel, page_nums in queue:
+            if out_of_time():
+                return
+            rec = deepcopy(manifest[source_rel])
+            try:
+                src_path = ensure_source_materialized(source_rel)
+                # Do not mix page numbers/text from different source revisions.
+                with src_path.open("rb") as stream:
+                    digest = hashlib.file_digest(stream, "sha256").hexdigest()
+                if digest != rec.get("sha256"):
+                    raise ValueError("stale text manifest; refresh native extraction before OCR")
+                subject = Path(source_rel).parts[1]
+                page_model = resolve_model_for_subject(args.provider, args.model, subject, policy)
+                md_path = ROOT / rec["textPath"]
+                sections = parse_sections(md_path)
+            except (OSError, ValueError, subprocess.SubprocessError) as exc:
+                failed_pages += len(page_nums)
+                print(f"ERROR: {source_rel}: {exc}", file=sys.stderr)
+                if args.provider == "claude-cli":
+                    abort_cli = True
+                    return
+                continue
+            pages_by_num = {pm["page"]: pm for pm in rec["pages"]}
+            states[source_rel] = (src_path, subject, page_model, md_path, sections, rec, pages_by_num)
+            for page in page_nums:
+                yield source_rel, page
+
+    def out_of_time():
+        nonlocal stopped_on_time
+        if max_seconds is not None and time.monotonic() - started_at >= max_seconds:
+            if not stopped_on_time:
+                print(f"Soft stop reached (--max-minutes {args.max_minutes}); checkpointing cleanly.", flush=True)
             stopped_on_time = True
-            break
-        rec = manifest[source_rel]
-        src_path = ensure_source_materialized(source_rel)
-        # A manual OCR run can arrive before native extraction has refreshed the
-        # manifest. Never mix page numbers/text from two versions of a source.
-        with src_path.open("rb") as stream:
-            digest = hashlib.file_digest(stream, "sha256").hexdigest()
-        if digest != rec.get("sha256"):
-            failed_pages += len(page_nums)
-            print(f"ERROR: stale text manifest for {source_rel}; refresh native extraction before OCR.", file=sys.stderr)
-            if args.provider == "claude-cli":
+        return stopped_on_time
+
+    remaining_by_source = {source_rel: len(pages) for source_rel, pages in queue}
+    pending = {}
+    ready = jobs()
+    exhausted = False
+    pool = ThreadPoolExecutor(max_workers=concurrency)
+    try:
+        while not exhausted or pending:
+            while (not exhausted and not abort_cli and len(pending) < concurrency
+                   and (args.limit is None or processed + len(pending) < args.limit)
+                   and not out_of_time()):
+                job = next(ready, None)
+                if job is None:
+                    exhausted = True
+                    break
+                if out_of_time():
+                    break
+                source_rel, pnum = job
+                src_path, subject, page_model, *_ = states[source_rel]
+                future = pool.submit(
+                    _ocr_one_page, src_path, source_rel, pnum, subject,
+                    args.provider, page_model, api_key, args.dpi,
+                    args.force, low_ink_threshold, args.artifact_dir,
+                )
+                pending[future] = source_rel
+
+            if not pending:
                 break
-            continue
-        subject = Path(source_rel).parts[1]
-        page_model = resolve_model_for_subject(args.provider, args.model, subject, policy)
-        md_path = ROOT / rec["textPath"]
-        sections = parse_sections(md_path)
-        pages_by_num = {pm["page"]: pm for pm in rec["pages"]}
-        file_dirty = False
-
-        try:
-            idx = 0
-            while idx < len(page_nums):
-                if args.limit is not None and processed >= args.limit:
-                    break
-                if max_seconds is not None and (time.monotonic() - started_at) >= max_seconds:
-                    stopped_on_time = True
-                    print(f"Soft stop reached (--max-minutes {args.max_minutes}); checkpointing cleanly.", flush=True)
-                    break
-
-                remaining = (args.limit - processed) if args.limit is not None else len(page_nums) - idx
-                batch_size = max(1, min(concurrency, remaining, len(page_nums) - idx))
-                batch = page_nums[idx:idx + batch_size]
-                idx += len(batch)
-
-                if len(batch) == 1:
-                    results = [
-                        _ocr_one_page(
-                            src_path, source_rel, batch[0], subject,
-                            args.provider, page_model, api_key, args.dpi,
-                            args.force, low_ink_threshold, args.artifact_dir,
-                        )
-                    ]
-                else:
-                    with ThreadPoolExecutor(max_workers=len(batch)) as pool:
-                        results = list(pool.map(
-                            lambda pn: _ocr_one_page(
-                                src_path, source_rel, pn, subject,
-                                args.provider, page_model, api_key, args.dpi,
-                                args.force, low_ink_threshold, args.artifact_dir,
-                            ),
-                            batch,
-                        ))
-
-                for res in results:
+            completed, _ = wait(pending, return_when=FIRST_COMPLETED)
+            for future in completed:
+                source_rel = pending.pop(future)
+                _, _, page_model, _, sections, rec, pages_by_num = states[source_rel]
+                try:
+                    res = future.result()
                     pnum = res["pnum"]
                     if res["status"] == "skip_blank":
                         pm = pages_by_num[pnum]
                         pm["quality"] = "ok"
                         pm["ocrStatus"] = "low-text-skip"
                         pm["reasons"] = ["low-text-skip"]
-                        file_dirty = True
+                        dirty.add(source_rel)
                         skipped_blank += 1
                         print(f"[skip-blank] {source_rel} p.{pnum} (ink={res['ink']:.4f} < {low_ink_threshold})", flush=True)
                         continue
@@ -639,18 +661,23 @@ def main():
                         pm["reasons"] = sorted(set(all_flags) | {"empty-ocr"})
                     if rec.get("ocrPages") != "all":
                         rec["ocrPages"] = sorted(set(rec.get("ocrPages") or []) | {pnum})
-                    file_dirty = True
+                    dirty.add(source_rel)
                     processed += 1
                     print(f"[{processed}] {source_rel} p.{pnum} ({args.provider}/{page_model}) -> {pm['ocrStatus']}", flush=True)
-
-                if abort_cli:
-                    break
-        except KeyboardInterrupt:
-            print("\nInterrupted — saving checkpoint...", file=sys.stderr)
-            sys.exit(130)
+                finally:
+                    remaining_by_source[source_rel] -= 1
+                    if remaining_by_source[source_rel] == 0:
+                        checkpoint(source_rel)
+                        del states[source_rel]
+    except KeyboardInterrupt:
+        print("\nInterrupted — saving checkpoint...", file=sys.stderr)
+        sys.exit(130)
+    finally:
+        try:
+            for source_rel in sorted(dirty):
+                checkpoint(source_rel)
         finally:
-            if file_dirty:
-                _checkpoint(source_rel, src_path, md_path, rec, sections, manifest, manifest_path)
+            pool.shutdown(wait=True, cancel_futures=True)
 
     print(f"Done: processed={processed} pages, skipped_blank={skipped_blank}, errors={failed_pages}, soft_stop={stopped_on_time}, concurrency={concurrency}")
     if failed_pages:
