@@ -145,6 +145,9 @@ jobs:
   content:
     if: ${{ inputs.indexes_only != true && inputs.indexes_only != 'true' }}
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      actions: read
     outputs:
       browser: ${{ steps.changes.outputs.browser }}
       skills: ${{ steps.changes.outputs.skills }}
@@ -176,11 +179,27 @@ jobs:
           node tools/check/english-class-interactions.js
           python3 tools/text/test_extract_cache.py
           python3 tools/toddle/test_hash_index.py
-          node --test tools/check/ci-changes.test.mjs
+          node --test tools/check/ci-changes.test.mjs tools/check/browser-reuse.test.mjs
       - id: changes
         env:
           BASE: ${{ github.event.before }}
         run: node tools/check/ci-changes.mjs
+      - name: Record PR browser test scope
+        if: github.event_name == 'pull_request' && steps.changes.outputs.browser == 'true'
+        run: node tools/check/browser-reuse.mjs record "$RUNNER_TEMP/browser-scope.json"
+      - uses: actions/upload-artifact@v4
+        if: github.event_name == 'pull_request' && steps.changes.outputs.browser == 'true'
+        continue-on-error: true
+        with:
+          name: browser-scope-attempt-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/browser-scope.json
+          retention-days: 7
+      - name: Measure duplicate browser checks (do not skip)
+        if: github.event_name == 'push' && steps.changes.outputs.browser == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BASE: ${{ github.event.before }}
+        run: node tools/check/browser-reuse.mjs check
 
   lessons:
     needs: content
