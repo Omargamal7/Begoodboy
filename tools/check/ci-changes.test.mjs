@@ -40,3 +40,41 @@ test('a rename out of the engine still triggers checks for its old path', t => {
     assert.equal(result.grade6_mode, 'full');
   }
 });
+
+test('homepage changes retain cross-grade navigation smoke without full lessons', () => {
+  const result = classifyChanges(['index.html']);
+  assert.deepEqual(result.grades, ['homepage']);
+  assert.equal(result.grade5_mode, 'none');
+  assert.equal(result.grade6_mode, 'none');
+  const mixed = classifyChanges(['index.html', 'app/lessons/grade-6/example.js']);
+  assert.deepEqual(mixed.grades, ['grade6', 'homepage']);
+});
+
+test('every current revision input maps to one existing learner page', () => {
+  const dir = new URL('../source/revision/', import.meta.url);
+  for (const name of fs.readdirSync(dir).filter(x => x.endsWith('.json'))) {
+    const input = 'tools/source/revision/' + name;
+    const result = classifyChanges([input]);
+    assert.equal(result.grades.length, 1, input);
+    const grade = result.grades[0];
+    assert.equal(result[grade + '_mode'], 'pages', input);
+    assert.equal(result[grade + '_pages'].length, 1, input);
+    const output = result[grade + '_pages'][0];
+    const missing = classifyChanges([input], rel => rel !== output);
+    assert.equal(missing[grade + '_mode'], 'full', input);
+  }
+});
+
+test('dedicated packs still run their specialized checks and generic page checks', () => {
+  const pack = 'grade-5/social-studies/packs/egypt-coordinates.html';
+  for (const changed of [pack, 'tools/build/grade-5-coordinates.js']) {
+    const result = classifyChanges([changed]);
+    assert.deepEqual(result.grades, ['grade5']);
+    assert.deepEqual(result.grade5_suites, ['grade-5-coordinates']);
+    assert.deepEqual(result.grade5_pages, [pack]);
+  }
+  assert.equal(classifyChanges([pack], () => false).grade5_mode, 'full');
+  const mixed = classifyChanges([pack, 'app/assets/grade-5/a.jpg']);
+  assert.equal(mixed.grade5_mode, 'full');
+  assert.deepEqual(mixed.grade5_suites, []);
+});

@@ -156,6 +156,8 @@ jobs:
       grade6_mode: ${{ steps.changes.outputs.grade6_mode }}
       grade5_pages: ${{ steps.changes.outputs.grade5_pages }}
       grade6_pages: ${{ steps.changes.outputs.grade6_pages }}
+      grade5_suites: ${{ steps.changes.outputs.grade5_suites }}
+      grade6_suites: ${{ steps.changes.outputs.grade6_suites }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -229,10 +231,19 @@ jobs:
           NODE_PATH: ${{ github.workspace }}/.claude/skills/playwright-skill/node_modules
           GRADE_MODE: ${{ matrix.grade == 'grade5' && needs.content.outputs.grade5_mode || needs.content.outputs.grade6_mode }}
           GRADE_PAGES: ${{ matrix.grade == 'grade5' && needs.content.outputs.grade5_pages || needs.content.outputs.grade6_pages }}
+          GRADE_SUITES: ${{ matrix.grade == 'grade5' && needs.content.outputs.grade5_suites || needs.content.outputs.grade6_suites }}
         run: |
-          if [[ "$GRADE_MODE" == "pages" ]]; then
+          if [[ "${{ matrix.grade }}" == homepage ]]; then
+            node tools/check/pack.mjs --home-smoke
+          elif [[ "$GRADE_MODE" == "pages" ]]; then
             node -e '
               const { execFileSync } = require("node:child_process");
+              const suites = JSON.parse(process.env.GRADE_SUITES || "[]");
+              const allowed = new Set(["climate-quiz", "grade-5-coordinates", "grade-5-science-ch2", "grammar-blocks", "digestion"]);
+              for (const suite of suites) {
+                if (!allowed.has(suite)) throw Error("Unknown browser suite: " + suite);
+                execFileSync(process.execPath, ["tools/check/" + suite + ".js"], { stdio: "inherit" });
+              }
               const pages = JSON.parse(process.env.GRADE_PAGES || "[]");
               if (!pages.length) process.exit(0);
               execFileSync(process.execPath, ["tools/check/pack.mjs", ...pages], { stdio: "inherit" });
@@ -250,7 +261,8 @@ jobs:
               # The content job already verifies the tracked generator outputs.
               node tools/build/science.js --packs-only
               node tools/check/science.js
-              node tools/check/pack.mjs --from-catalog --grade grade-6
+              node tools/check/pack.mjs --from-catalog --grade grade-6 \
+                --exclude grade-6/english/assessments/2026-11-26-grammar-test/grammar-blocks.html
             fi
           fi
 
