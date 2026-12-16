@@ -80,6 +80,8 @@ const NON_BROWSER_EXACT = new Set([
   'tools/build/dispatch-pages-if-site-changed.sh',
 ]);
 
+// These are the companion file types shipped by stage-pages.mjs for learner packs.
+const PACK_ASSET = /^grade-([56])\/[^/]+\/(packs|assessments)\/.*\.(js|css|webp|png|svg|jpe?g|json)$/i;
 const hasPrefix = (p, prefixes) => prefixes.some((pre) => p.startsWith(pre));
 
 export function classifyChanges(changedFiles, existsFn = (rel) => fs.existsSync(path.join(root, rel))) {
@@ -102,7 +104,7 @@ export function classifyChanges(changedFiles, existsFn = (rel) => fs.existsSync(
   const g6Pages = new Set();
 
   for (const raw of changedFiles) {
-    const p = String(raw || '').trim().replace(/^\.\//, '');
+    const p = String(raw || '').replace(/^\.\//, '');
     if (!p) continue;
 
     if (SKILLS_EXACT.has(p) || hasPrefix(p, SKILLS_PREFIXES)) {
@@ -137,6 +139,12 @@ export function classifyChanges(changedFiles, existsFn = (rel) => fs.existsSync(
       if (existsFn(p)) g6Pages.add(p);
       continue;
     }
+    const assetGrade = p.match(PACK_ASSET)?.[1];
+    if (assetGrade) {
+      if (assetGrade === '5') g5Full = true;
+      else g6Full = true;
+      continue;
+    }
     if (p.startsWith('grade-5/') || p.startsWith('grade-6/')) {
       // Non-HTML files under grade-5/grade-6 (updates.json, manifests, PDFs, notes) don't need Playwright.
       continue;
@@ -169,17 +177,17 @@ export function classifyChanges(changedFiles, existsFn = (rel) => fs.existsSync(
 }
 
 function getChangedFilesFromGit(eventName, baseSha) {
-  const git = (args) => execFileSync('git', args, { cwd: root, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim();
+  const git = (args) => execFileSync('git', args, { cwd: root, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] });
   try {
     if (eventName === 'push' && baseSha && !/^0+$/.test(baseSha)) {
       git(['cat-file', '-e', `${baseSha}^{commit}`]);
-      const out = git(['diff', '--name-only', baseSha, 'HEAD']);
-      return out ? out.split('\n').filter(Boolean) : [];
+      const out = git(['diff', '--name-only', '--no-renames', '-z', baseSha, 'HEAD']);
+      return out.split('\0').filter(Boolean);
     }
     if (eventName === 'pull_request') {
       git(['rev-parse', '--verify', 'HEAD^1']);
-      const out = git(['diff', '--name-only', 'HEAD^1', 'HEAD']);
-      return out ? out.split('\n').filter(Boolean) : [];
+      const out = git(['diff', '--name-only', '--no-renames', '-z', 'HEAD^1', 'HEAD']);
+      return out.split('\0').filter(Boolean);
     }
   } catch {
     return null;

@@ -23,6 +23,10 @@ class SparseCacheTest(unittest.TestCase):
         tools.mkdir(parents=True)
         for script in ("extract.py", "arabic_qa.py", "validate_extraction.py", "vision_ocr.py"):
             shutil.copyfile(Path(__file__).with_name(script), tools / script)
+        toddle = self.root / "tools/toddle"
+        toddle.mkdir()
+        shutil.copyfile(Path(__file__).parents[1] / "toddle/refresh-rebased-text.sh",
+                        toddle / "refresh-rebased-text.sh")
         overrides = self.root / "docs/indexes/overrides.json"
         overrides.parent.mkdir(parents=True)
         overrides.write_text('{"grade-5":[],"grade-6":[]}')
@@ -74,6 +78,30 @@ class SparseCacheTest(unittest.TestCase):
         self.assertIn("1 sparse-reused", self.run_script("extract").stdout)
         self.run_script("validate_extraction")
         self.assertFalse((self.root / self.source).exists())
+
+    def test_toddle_refreshes_text_after_a_conflict_free_rebase(self):
+        self.cache()
+        self.git("add", "docs/text")
+        self.git("commit", "-qm", "Baseline generated text")
+        before = self.git("rev-parse", "HEAD").stdout.strip()
+        self.git("switch", "-qc", "upstream-replacement")
+        self.set_source("Upstream replacement")
+        self.git("add", self.source)
+        self.git("commit", "-qm", "Replace original source")
+        self.git("switch", "-qc", "toddle-sync", before)
+        new_source = self.root / "grade-5/arabic/sources/new-attachment.docx"
+        shutil.copyfile(self.root / self.source, new_source)
+        self.git("add", "grade-5")
+        self.cache()
+        self.git("add", "docs/text")
+        self.git("commit", "-qm", "Sync new attachment and text")
+        self.assertEqual(self.cmd("bash", "tools/toddle/refresh-rebased-text.sh", before).stdout, "")
+        self.git("rebase", "upstream-replacement")
+        self.assertNotEqual(self.run_script("validate_extraction", check=False).returncode, 0)
+        refresh = self.cmd("bash", "tools/toddle/refresh-rebased-text.sh", before)
+        self.assertIn("refreshing before publication", refresh.stdout)
+        self.run_script("validate_extraction")
+        self.assertIn("Upstream replacement", (self.root / self.extracted).read_text())
 
     def test_vision_ocr_rejects_stale_material_before_rendering(self):
         source = "grade-5/arabic/sources/sample.png"

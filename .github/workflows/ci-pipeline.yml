@@ -175,6 +175,7 @@ jobs:
           node tools/check/english-interactions.js
           node tools/check/english-class-interactions.js
           python3 tools/text/test_extract_cache.py
+          node --test tools/check/ci-changes.test.mjs
       - id: changes
         env:
           BASE: ${{ github.event.before }}
