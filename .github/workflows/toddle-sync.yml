@@ -79,7 +79,12 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           if [[ -n "$(git status --porcelain -- grade-5 grade-6 latest-summary.md docs/text)" ]]; then
-            git sparse-checkout disable 2>/dev/null || true
+            if [[ "$CHANGED_SOURCES" == "0" ]]; then
+              # Keep the bulk source PDFs out; link validation restores only those it needs.
+              git sparse-checkout set --no-cone '/*' \
+                '!/grade-5/*/sources/**/*.[pP][dD][fF]' \
+                '!/grade-6/*/sources/**/*.[pP][dD][fF]'
+            fi
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add grade-5 grade-6 latest-summary.md docs/text
@@ -95,7 +100,7 @@ jobs:
               node tools/index/build-indexes.mjs
               node tools/index/build-indexes.mjs --check
               node tools/check/academic-index.mjs
-              python3 -I tools/check/content-links.py
+              python3 -I tools/check/content-links.py --materialize-referenced-pdfs
               git add docs/text docs/indexes README.md index.html
               if ! git diff --cached --quiet; then
                 git commit --amend --no-edit
