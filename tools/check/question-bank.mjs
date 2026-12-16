@@ -19,6 +19,11 @@ const NOTX = /\b(not|except)\b/i;
 const ALLNONE = /\b(all|none) of the above\b/i;
 const manifestPath = path.join(root, 'docs/text/manifest.json');
 const textManifest = fs.existsSync(manifestPath) ? JSON.parse(fs.readFileSync(manifestPath, 'utf8')) : {};
+const skipWorktree = new Set(
+  execFileSync('git', ['ls-files', '-v', '-z'], { cwd: root, encoding: 'utf8', maxBuffer: 32 * 1024 * 1024 })
+    .split('\0').filter((line) => line.startsWith('S ')).map((line) => line.slice(2))
+);
+const fileExists = (rel) => fs.existsSync(path.join(root, rel)) || skipWorktree.has(rel);
 const pages = {};
 const pageCount = (f) => {
   if (pages[f] !== undefined) return pages[f];
@@ -62,7 +67,7 @@ for (const it of D.items || []) {
   if (!Array.isArray(it.cite) || it.cite.length < 2) fail(`${I}: needs the question page and the answer page`);
   for (const c of it.cite || []) {
     if (!c.book || !c.file || !c.printed || c.verifiedBy !== 'image' || !Number.isInteger(c.pdf) || !Number.isInteger(c.offset)) { fail(`${I}: cite needs book, file, pdf, printed, offset and verifiedBy image`); continue; }
-    if (!fs.existsSync(path.join(root, c.file))) { fail(`${I}: cite file not found ${c.file}`); continue; }
+    if (!fileExists(c.file)) { fail(`${I}: cite file not found ${c.file}`); continue; }
     if (c.pdf < 1 || c.pdf > pageCount(c.file)) fail(`${I}: cite pdf ${c.pdf} out of range`);
     if (String(c.pdf + c.offset) !== String(c.printed)) fail(`${I}: printed ${c.printed} is not pdf ${c.pdf} + offset ${c.offset}`);
   }

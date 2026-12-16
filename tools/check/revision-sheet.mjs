@@ -17,6 +17,11 @@ const errors = [];
 const fail = (m) => errors.push(m);
 const manifestPath = path.join(root, 'docs/text/manifest.json');
 const textManifest = fs.existsSync(manifestPath) ? JSON.parse(fs.readFileSync(manifestPath, 'utf8')) : {};
+const skipWorktree = new Set(
+  execFileSync('git', ['ls-files', '-v', '-z'], { cwd: root, encoding: 'utf8', maxBuffer: 32 * 1024 * 1024 })
+    .split('\0').filter((line) => line.startsWith('S ')).map((line) => line.slice(2))
+);
+const fileExists = (rel) => fs.existsSync(path.join(root, rel)) || skipWorktree.has(rel);
 const pageCounts = new Map();
 const pagesOf = (rel) => {
   if (!pageCounts.has(rel)) {
@@ -47,7 +52,7 @@ function checkCite(c, where) {
   if (!c || typeof c !== 'object') { fail(`${where}: missing cite`); return; }
   if (!c.book || !c.file || !c.printed || c.pdf === undefined) { fail(`${where}: cite needs book, file, pdf, printed`); return; }
   if (c.verifiedBy !== 'image') fail(`${where}: verifiedBy must be "image"`);
-  if (!fs.existsSync(path.join(root, c.file))) { fail(`${where}: file not found ${c.file}`); return; }
+  if (!fileExists(c.file)) { fail(`${where}: file not found ${c.file}`); return; }
   const pdf = Number(c.pdf);
   if (!Number.isInteger(pdf) || pdf < 1 || pdf > pagesOf(c.file)) { fail(`${where}: PDF page ${c.pdf} outside ${c.file}`); return; }
   // A cite may carry its own offset when its file (or a section of the binder) is numbered differently.
