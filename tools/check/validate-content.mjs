@@ -13,7 +13,8 @@ function run(command, args) {
   if (result.status !== 0) failed = true;
 }
 
-run(python, ['-I', 'tools/check/content-links.py']);
+run(python, ['-I', 'tools/check/content-links.py',
+  ...(process.argv.includes('--materialize-referenced-pdfs') ? ['--materialize-referenced-pdfs'] : [])]);
 run(process.execPath, ['tools/check/academic-index.mjs']);
 run(process.execPath, ['tools/check/output-privacy.mjs']);
 run(process.execPath, ['tools/sync-skills.mjs', '--check']);

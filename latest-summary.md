@@ -44,9 +44,9 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 
 ## GRADE-5
 ### Recent Class Announcements
+- **2026-12-16 · arabic** — تم تحميل مراجعات الفصل الدراسي الأول لمادة اللغة العربية والدين
 - **2026-12-15 · social-studies** — دراسات اجتماعية
 - **2026-12-15 · social-studies** — دراسات اجتماعية
-- **2026-12-14 · arabic** — تم تحميل مراجعات الفصل الدراسي الأول لمادة اللغة العربية والدين
 - **2026-12-13 · mathematics** — Weekly quiz 14 December
 - **2026-12-11 · english** — Grammar Quiz Next Tuesday
 - **2026-12-10 · science** — Weekly Materials Covered

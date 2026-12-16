@@ -1,7 +1,6 @@
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import {pathToFileURL} from 'node:url';
 import {createRequire} from 'node:module';
 const {chromium}=createRequire(import.meta.url)('playwright');
 const args=process.argv.slice(2);
@@ -29,6 +28,10 @@ if(fromCatalog){
   files=positional;
 }
 if(!files.length) throw Error('Usage: node tools/check/pack.mjs [--concurrency 1..4] [--from-catalog [--grade grade-5|grade-6]] | <html-file> [...]');
+// file: storage is browser-dependent. Use a synthetic same-origin site like
+// GitHub Pages, but fulfill every local request from disk with no network.
+const root=fs.realpathSync(process.cwd());
+const origin='http://study-hub.test';
 const browser=await chromium.launch({headless:true,executablePath:process.env.CHROMIUM || process.env.PW_EXECUTABLE_PATH});
 try {
   for(const width of [390,820]){
@@ -42,7 +45,20 @@ try {
       let errors=[];
       page.on('pageerror',e=>errors.push(e.message));
       page.on('requestfailed',r=>errors.push(r.url()));
-      await page.route(/^https?:/,r=>r.abort());
+      await page.route(/^https?:/,async route=>{
+        const url=new URL(route.request().url());
+        if(url.origin!==origin) return route.abort();
+        let file;
+        try {
+          file=fs.realpathSync(path.resolve(root,'.'+decodeURIComponent(url.pathname)));
+        } catch {
+          return route.fulfill({status:404});
+        }
+        if(!file.startsWith(root+path.sep)||!fs.statSync(file).isFile()){
+          return route.fulfill({status:404});
+        }
+        return route.fulfill({path:file});
+      });
       try {
         while(!firstErr){
           const idx=nextIdx++;
@@ -50,13 +66,29 @@ try {
           const file=files[idx];
           errors=[];
           if(!fs.statSync(file).isFile()) throw Error('Missing '+file);
-          await page.goto(pathToFileURL(path.resolve(file)).href);
+          const relative=path.relative(root,path.resolve(file));
+          const url=origin+'/'+relative.split(path.sep).map(encodeURIComponent).join('/');
+          const response=await page.goto(url);
+          if(!response?.ok()) throw Error(file+' failed to load');
           const issue=await page.evaluate(async()=>{
             if(!document.title || !document.body.innerText.trim()) return 'empty page';
             if(document.documentElement.scrollWidth>innerWidth+1) return 'sideways scrolling';
             for(const img of document.images){
               img.loading='eager';
               try {await img.decode();} catch {return 'unreadable image '+img.getAttribute('src');}
+            }
+            // Revision viewers create these images only when a source page is opened.
+            const pageMap = document.getElementById('revision-pages');
+            if (pageMap) {
+              const refs = Object.values(JSON.parse(pageMap.textContent));
+              const problems = await Promise.all(refs.map(async src => {
+                const img = new Image();
+                img.src = src;
+                try { await img.decode(); return ''; }
+                catch { return 'unreadable revision image '+src; }
+              }));
+              const problem = problems.find(Boolean);
+              if (problem) return problem;
             }
             return '';
           });
@@ -68,6 +100,8 @@ try {
             const wrong=(answer+1)%await buttons.count();
             await buttons.nth(wrong).click();
             await buttons.nth(answer).click();
+            const firstTry=await page.locator('#score').textContent();
+            if(firstTry!=='First try: 0 of 1') throw Error(file+' unexpected score before reload '+firstTry);
             await page.reload();
             const result=await page.locator('#score').textContent();
             if(result!=='First try: 0 of 1') throw Error(file+' unexpected first-try score '+result);

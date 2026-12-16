@@ -1,26 +1,18 @@
 """Validate only generated OCR artifacts, without building study pages."""
 import hashlib
 import json
-from pathlib import Path
-import subprocess
 
-from extract import FORMATS, ROOT, DEST
+from extract import ROOT, DEST, tracked_sources, reusable_sparse_entry
 
 VALID_METHODS = ("native", "ocr", "vision-llm")
 
 
-def load_skip_worktree():
-    raw = subprocess.check_output(["git", "ls-files", "-v", "-z"], cwd=ROOT).decode("utf-8", "replace")
-    return {line[2:] for line in raw.split("\0") if line.startswith("S ")}
-
-
 def main():
     manifest = json.loads((DEST / "manifest.json").read_text(encoding="utf-8"))
-    tracked = subprocess.check_output(["git", "ls-files", "-z", "--", "grade-*/**/sources/**"], cwd=ROOT).decode().split("\0")
-    expected = {p for p in tracked if p and Path(p).suffix.lower() in FORMATS}
+    tracked = tracked_sources()
+    expected = set(tracked)
     if set(manifest) != expected:
         raise ValueError(f"Manifest source set differs: missing={sorted(expected-set(manifest))}, unexpected={sorted(set(manifest)-expected)}")
-    skip_worktree = load_skip_worktree()
     count = 0
     hashed = 0
     sparse_skipped = 0
@@ -32,10 +24,9 @@ def main():
             if record["sha256"] != digest:
                 raise ValueError("Source hash mismatch: " + name)
             hashed += 1
-        elif name in skip_worktree:
-            sha = record.get("sha256", "")
-            if not isinstance(sha, str) or len(sha) != 64:
-                raise ValueError("Invalid sha256 in manifest for sparse source: " + name)
+        elif tracked[name][1]:
+            if not reusable_sparse_entry(name, *tracked[name], record):
+                raise ValueError("Missing or stale extraction for sparse source: " + name)
             sparse_skipped += 1
         else:
             raise FileNotFoundError(f"Missing tracked source file: {name}")
