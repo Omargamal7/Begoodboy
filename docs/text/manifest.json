@@ -15,19 +15,21 @@
       },
       {
         "page": 2,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 3,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 4,
@@ -1045,7 +1047,10 @@
       }
     ],
     "pageMap": null,
-    "ocrPages": []
+    "ocrPages": [
+      2,
+      3
+    ]
   },
   "grade-5/arabic/sources/ministry/Arabic_langugae_prim5_t1.pdf": {
     "sha256": "9d09641b074b40d93ba2d8f9560bc5d91cfe717d80f90fc15d05b8539c5065d8",
