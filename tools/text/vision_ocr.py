@@ -14,6 +14,7 @@ completed pages.
 import argparse
 import base64
 from collections import defaultdict
+from concurrent.futures import ThreadPoolExecutor
 import json
 import os
 from pathlib import Path
@@ -414,11 +415,16 @@ def main():
     parser.add_argument("--include-textbooks", action="store_true", help="Include Tier-3 full Ministry textbooks (>50 pp) normally kept on-demand")
     parser.add_argument("--limit", type=int, help="Maximum number of pages to OCR in this run")
     parser.add_argument("--max-minutes", type=float, help="Soft wall-clock stop in minutes so batches checkpoint cleanly before CI timeouts (e.g. 35)")
+    parser.add_argument("--concurrency", type=int, help="Concurrent OCR workers (1-8; default: 2 for claude-cli, 3 for API providers)")
     parser.add_argument("--dpi", type=int, default=200, help="Render DPI for pdftoppm fallback (default: 200)")
     parser.add_argument("--force", action="store_true", help="Re-OCR pages even if already processed by vision-llm")
     parser.add_argument("--artifact-dir", type=Path, help="Save exact OCR input images for review")
     parser.add_argument("--dry-run", action="store_true", help="Report queued page counts by tier and grade/subject without calling APIs")
     args = parser.parse_args()
+
+    concurrency = args.concurrency if args.concurrency is not None else (2 if args.provider == "claude-cli" else 3)
+    if concurrency < 1 or concurrency > 8:
+        parser.error("--concurrency must be between 1 and 8")
 
     policy = load_policy()
     reason_order = policy.get("reasonPriority") or ["failed", "hybrid-image", "reversed-words", "split-lam-alef", "unexpected-script", "sparse", "verify-ocr"]
@@ -527,15 +533,18 @@ def main():
     skipped_blank = 0
     failed_pages = 0
     stopped_on_time = False
+    abort_cli = False
 
     for source_rel, page_nums in queue:
+        if abort_cli:
+            break
         if args.limit is not None and processed >= args.limit:
             break
         if max_seconds is not None and (time.monotonic() - started_at) >= max_seconds:
             stopped_on_time = True
             break
         rec = manifest[source_rel]
-        src_path = ROOT / source_rel
+        src_path = ensure_source_materialized(source_rel)
         subject = Path(source_rel).parts[1]
         page_model = resolve_model_for_subject(args.provider, args.model, subject, policy)
         md_path = ROOT / rec["textPath"]
@@ -544,7 +553,8 @@ def main():
         file_dirty = False
 
         try:
-            for pnum in page_nums:
+            idx = 0
+            while idx < len(page_nums):
                 if args.limit is not None and processed >= args.limit:
                     break
                 if max_seconds is not None and (time.monotonic() - started_at) >= max_seconds:
@@ -552,76 +562,149 @@ def main():
                     print(f"Soft stop reached (--max-minutes {args.max_minutes}); checkpointing cleanly.", flush=True)
                     break
 
-                img_bytes, mime_type = extract_page_image(src_path, pnum, dpi=args.dpi)
+                remaining = (args.limit - processed) if args.limit is not None else len(page_nums) - idx
+                batch_size = max(1, min(concurrency, remaining, len(page_nums) - idx))
+                batch = page_nums[idx:idx + batch_size]
+                idx += len(batch)
 
-                # Tier-0 zero-cost local blank/divider pre-check
-                if mime_type == "image/png" and not args.force:
-                    ink = png_ink_ratio(img_bytes)
-                    if ink is not None and ink < low_ink_threshold:
+                if len(batch) == 1:
+                    results = [
+                        _ocr_one_page(
+                            src_path, source_rel, batch[0], subject,
+                            args.provider, page_model, api_key, args.dpi,
+                            args.force, low_ink_threshold, args.artifact_dir,
+                        )
+                    ]
+                else:
+                    with ThreadPoolExecutor(max_workers=len(batch)) as pool:
+                        results = list(pool.map(
+                            lambda pn: _ocr_one_page(
+                                src_path, source_rel, pn, subject,
+                                args.provider, page_model, api_key, args.dpi,
+                                args.force, low_ink_threshold, args.artifact_dir,
+                            ),
+                            batch,
+                        ))
+
+                for res in results:
+                    pnum = res["pnum"]
+                    if res["status"] == "skip_blank":
                         pm = pages_by_num[pnum]
                         pm["quality"] = "ok"
                         pm["ocrStatus"] = "low-text-skip"
                         pm["reasons"] = ["low-text-skip"]
                         file_dirty = True
                         skipped_blank += 1
-                        print(f"[skip-blank] {source_rel} p.{pnum} (ink={ink:.4f} < {low_ink_threshold})", flush=True)
+                        print(f"[skip-blank] {source_rel} p.{pnum} (ink={res['ink']:.4f} < {low_ink_threshold})", flush=True)
+                        continue
+                    if res["status"] == "error":
+                        failed_pages += 1
+                        print(f"  ERROR on {source_rel} p.{pnum}: {res['error']}", file=sys.stderr)
+                        if args.provider == "claude-cli":
+                            abort_cli = True
                         continue
 
-                print(f"[{processed + 1}] {source_rel} p.{pnum} ({args.provider}/{page_model})...", flush=True)
-                if args.artifact_dir:
-                    suffix = next(ext for ext, media in IMAGE_EXTS.items() if media == mime_type)
-                    image_path = args.artifact_dir / source_rel / f"page-{pnum:04d}{suffix}"
-                    image_path.parent.mkdir(parents=True, exist_ok=True)
-                    image_path.write_bytes(img_bytes)
-                if args.provider == "gemini":
-                    raw_text = call_gemini(img_bytes, mime_type, page_model, api_key)
-                elif args.provider == "claude":
-                    raw_text = call_claude(img_bytes, mime_type, page_model, api_key)
-                else:
-                    raw_text = call_claude_cli(img_bytes, mime_type, page_model)
+                    pm = pages_by_num[pnum]
+                    cleaned = res["cleaned"]
+                    qa_ok = res["qa_ok"]
+                    flags = res["flags"]
+                    all_flags = res["all_flags"]
+                    sections[pnum] = cleaned
+                    pm["method"] = "vision-llm"
+                    pm["engine"] = args.provider
+                    pm["model"] = page_model
+                    if cleaned and qa_ok and not flags:
+                        pm["quality"] = "ok"
+                        pm["ocrStatus"] = "verified"
+                        pm["reasons"] = []
+                    elif cleaned:
+                        pm["quality"] = "check"
+                        pm["ocrStatus"] = "needs-review"
+                        pm["reasons"] = sorted(set(all_flags) | {"verify-ocr"})
+                    else:
+                        pm["quality"] = "failed"
+                        pm["ocrStatus"] = "failed"
+                        pm["reasons"] = sorted(set(all_flags) | {"empty-ocr"})
+                    if rec.get("ocrPages") != "all":
+                        rec["ocrPages"] = sorted(set(rec.get("ocrPages") or []) | {pnum})
+                    file_dirty = True
+                    processed += 1
+                    print(f"[{processed}] {source_rel} p.{pnum} ({args.provider}/{page_model}) -> {pm['ocrStatus']}", flush=True)
 
-                cleaned, _, flags = inspect_page(raw_text)
-                qa_ok, qa_flags = validate_ocr_output(cleaned, subject)
-                if args.provider == "claude-cli" and ("empty-ocr" in qa_flags or "refusal-boilerplate" in qa_flags):
-                    raise RuntimeError(f"claude-cli post-OCR QA rejected page ({', '.join(qa_flags)})")
-
-                pm = pages_by_num[pnum]
-                sections[pnum] = cleaned
-                pm["method"] = "vision-llm"
-                pm["engine"] = args.provider
-                pm["model"] = page_model
-                all_flags = sorted(set(flags) | set(qa_flags))
-                if cleaned and qa_ok and not flags:
-                    pm["quality"] = "ok"
-                    pm["ocrStatus"] = "verified"
-                    pm["reasons"] = []
-                elif cleaned:
-                    pm["quality"] = "check"
-                    pm["ocrStatus"] = "needs-review"
-                    pm["reasons"] = sorted(set(all_flags) | {"verify-ocr"})
-                else:
-                    pm["quality"] = "failed"
-                    pm["ocrStatus"] = "failed"
-                    pm["reasons"] = sorted(set(all_flags) | {"empty-ocr"})
-                if rec.get("ocrPages") != "all":
-                    rec["ocrPages"] = sorted(set(rec.get("ocrPages") or []) | {pnum})
-                file_dirty = True
-                processed += 1
+                if abort_cli:
+                    break
         except KeyboardInterrupt:
             print("\nInterrupted — saving checkpoint...", file=sys.stderr)
             sys.exit(130)
-        except Exception as e:
-            failed_pages += 1
-            print(f"  ERROR on {source_rel} p.{pnum}: {e}", file=sys.stderr)
-            if args.provider == "claude-cli":
-                break
         finally:
             if file_dirty:
                 _checkpoint(source_rel, src_path, md_path, rec, sections, manifest, manifest_path)
 
-    print(f"Done: processed={processed} pages, skipped_blank={skipped_blank}, errors={failed_pages}, soft_stop={stopped_on_time}")
+    print(f"Done: processed={processed} pages, skipped_blank={skipped_blank}, errors={failed_pages}, soft_stop={stopped_on_time}, concurrency={concurrency}")
     if args.provider == "claude-cli" and failed_pages:
         sys.exit(1)
+
+
+def ensure_source_materialized(source_rel):
+    """Materialize a sparse-excluded tracked source file from Git HEAD on demand."""
+    src_path = ROOT / source_rel
+    if src_path.is_file():
+        return src_path
+    subprocess.run(
+        ["git", "--literal-pathspecs", "update-index", "--no-skip-worktree", "--", source_rel],
+        cwd=ROOT,
+        check=False,
+        stdout=subprocess.DEVNULL,
+        stderr=subprocess.DEVNULL,
+    )
+    subprocess.run(
+        ["git", "--literal-pathspecs", "checkout", "HEAD", "--", source_rel],
+        cwd=ROOT,
+        check=True,
+        stdout=subprocess.DEVNULL,
+        stderr=subprocess.PIPE,
+    )
+    if not src_path.is_file():
+        raise FileNotFoundError(f"Failed to materialize tracked source: {source_rel}")
+    return src_path
+
+
+def _ocr_one_page(src_path, source_rel, pnum, subject, provider, page_model, api_key, dpi, force, low_ink_threshold, artifact_dir):
+    try:
+        img_bytes, mime_type = extract_page_image(src_path, pnum, dpi=dpi)
+        if mime_type == "image/png" and not force:
+            ink = png_ink_ratio(img_bytes)
+            if ink is not None and ink < low_ink_threshold:
+                return {"pnum": pnum, "status": "skip_blank", "ink": ink}
+
+        if artifact_dir:
+            suffix = next(ext for ext, media in IMAGE_EXTS.items() if media == mime_type)
+            image_path = artifact_dir / source_rel / f"page-{pnum:04d}{suffix}"
+            image_path.parent.mkdir(parents=True, exist_ok=True)
+            image_path.write_bytes(img_bytes)
+
+        if provider == "gemini":
+            raw_text = call_gemini(img_bytes, mime_type, page_model, api_key)
+        elif provider == "claude":
+            raw_text = call_claude(img_bytes, mime_type, page_model, api_key)
+        else:
+            raw_text = call_claude_cli(img_bytes, mime_type, page_model)
+
+        cleaned, _, flags = inspect_page(raw_text)
+        qa_ok, qa_flags = validate_ocr_output(cleaned, subject)
+        if provider == "claude-cli" and ("empty-ocr" in qa_flags or "refusal-boilerplate" in qa_flags):
+            raise RuntimeError(f"claude-cli post-OCR QA rejected page ({', '.join(qa_flags)})")
+
+        return {
+            "pnum": pnum,
+            "status": "ok",
+            "cleaned": cleaned,
+            "qa_ok": qa_ok,
+            "flags": flags,
+            "all_flags": sorted(set(flags) | set(qa_flags)),
+        }
+    except Exception as e:
+        return {"pnum": pnum, "status": "error", "error": e}
 
 
 def _checkpoint(source_rel, src_path, md_path, rec, sections, manifest, manifest_path):

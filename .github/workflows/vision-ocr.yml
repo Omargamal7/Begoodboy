@@ -47,6 +47,11 @@ on:
         required: false
         type: string
         default: "auto"
+      concurrency:
+        description: Concurrent OCR workers (1-4; blank uses script default of 2 for claude-cli)
+        required: false
+        type: string
+        default: ""
 
 permissions:
   contents: write
@@ -59,11 +64,21 @@ jobs:
   vision-ocr:
     runs-on: ubuntu-latest
     timeout-minutes: 45
+    env:
+      CLAUDE_CODE_VERSION: "2.1.337"
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
           ref: ${{ github.ref }}
+          filter: blob:none
+          sparse-checkout: |
+            /tools/text/
+            /docs/text/
+            /docs/indexes/
+            /grade-5/updates.json
+            /grade-6/updates.json
+          sparse-checkout-cone-mode: false
 
       - uses: actions/setup-python@v5
         with:
@@ -73,13 +88,24 @@ jobs:
         with:
           node-version: '22'
 
+      - name: Cache pinned Claude Code CLI
+        id: claude-cache
+        uses: actions/cache@v4
+        with:
+          path: ~/.npm-global
+          key: ${{ runner.os }}-claude-code-${{ env.CLAUDE_CODE_VERSION }}
+
       - name: Install poppler-utils and pinned Claude Code CLI
         run: |
           sudo apt-get install -y -qq --no-install-recommends poppler-utils || {
             sudo apt-get update -qq
             sudo apt-get install -y -qq --no-install-recommends poppler-utils
           }
-          npm install -g @anthropic-ai/claude-code@2.1.337
+          mkdir -p "$HOME/.npm-global"
+          echo "$HOME/.npm-global/bin" >> "$GITHUB_PATH"
+          if [[ "${{ steps.claude-cache.outputs.cache-hit }}" != "true" || ! -x "$HOME/.npm-global/bin/claude" ]]; then
+            npm install --prefix "$HOME/.npm-global" -g "@anthropic-ai/claude-code@${CLAUDE_CODE_VERSION}" --no-audit --no-fund
+          fi
 
       - name: Run Claude Code Vision OCR batch
         id: ocr
@@ -95,6 +121,7 @@ jobs:
           LIMIT: ${{ inputs.limit }}
           MODEL: ${{ inputs.model }}
           FORCE: ${{ inputs.force }}
+          CONCURRENCY: ${{ inputs.concurrency }}
         run: |
           if [[ -z "$CLAUDE_CODE_OAUTH_TOKEN" ]]; then
             echo "::error::Missing CLAUDE_CODE_OAUTH_TOKEN secret. Run 'claude setup-token' locally and save it with 'gh secret set CLAUDE_CODE_OAUTH_TOKEN'."
@@ -109,6 +136,7 @@ jobs:
           [[ -n "$ONLY_REASONS" ]] && opts+=(--only-reasons "$ONLY_REASONS")
           [[ -n "$LIMIT" ]] && opts+=(--limit "$LIMIT")
           [[ "$FORCE" == true ]] && opts+=(--force)
+          [[ -n "$CONCURRENCY" ]] && opts+=(--concurrency "$CONCURRENCY")
           python3 tools/text/vision_ocr.py "${opts[@]}"
 
       - name: Upload OCR input images
