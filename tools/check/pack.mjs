@@ -77,6 +77,19 @@ try {
               img.loading='eager';
               try {await img.decode();} catch {return 'unreadable image '+img.getAttribute('src');}
             }
+            // Revision viewers create these images only when a source page is opened.
+            const pageMap = document.getElementById('revision-pages');
+            if (pageMap) {
+              const refs = Object.values(JSON.parse(pageMap.textContent));
+              const problems = await Promise.all(refs.map(async src => {
+                const img = new Image();
+                img.src = src;
+                try { await img.decode(); return ''; }
+                catch { return 'unreadable revision image '+src; }
+              }));
+              const problem = problems.find(Boolean);
+              if (problem) return problem;
+            }
             return '';
           });
           const scored=page.locator('fieldset[data-item]');
