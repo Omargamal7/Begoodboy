@@ -17,6 +17,7 @@ from collections import defaultdict
 from concurrent.futures import FIRST_COMPLETED, ThreadPoolExecutor, wait
 from copy import deepcopy
 import hashlib
+import io
 import json
 import os
 from pathlib import Path
@@ -123,10 +124,45 @@ def collect_upcoming_targets():
     return targets
 
 
+def _pillow_ink_ratio(png_bytes, width, height, color_type):
+    """Decode the same full-size pixels in native code when Pillow is available."""
+    try:
+        from PIL import Image
+    except ImportError:
+        return None
+    mode, bpp = {0: ("L", 1), 2: ("RGB", 3), 6: ("RGBA", 4)}[color_type]
+    try:
+        with Image.open(io.BytesIO(png_bytes), formats=["PNG"]) as image:
+            if image.mode != mode or image.size != (width, height):
+                return None
+            pixels = image.tobytes()
+    except (OSError, ValueError, Image.DecompressionBombError):
+        return None
+    stride = width * bpp
+    step = 4 * bpp
+    dark = 0
+    for y in range(0, height, 4):
+        row = pixels[y * stride:(y + 1) * stride]
+        if bpp == 1:
+            dark += sum(lum < 235 for lum in row[::step])
+        else:
+            dark += sum(
+                r * 299 + g * 587 + b * 114 < 235000
+                for r, g, b in zip(row[::step], row[1::step], row[2::step])
+            )
+    return dark / (((width + 3) // 4) * ((height + 3) // 4))
+
+
 def png_ink_ratio(png_bytes):
     """Estimate fraction of non-white pixels in an 8-bit PNG without external deps (None if unsupported)."""
     if len(png_bytes) < 33 or png_bytes[:8] != b"\x89PNG\r\n\x1a\n":
         return None
+    if png_bytes[8:16] == b"\x00\x00\x00\x0dIHDR" and png_bytes[28] == 0:
+        width, height, bit_depth, color_type = struct.unpack(">IIBB", png_bytes[16:26])
+        if width and height and bit_depth == 8 and color_type in (0, 2, 6):
+            ink = _pillow_ink_ratio(png_bytes, width, height, color_type)
+            if ink is not None:
+                return ink
     pos = 8
     width = height = bit_depth = color_type = None
     idat = bytearray()
