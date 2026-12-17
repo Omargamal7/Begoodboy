@@ -385,22 +385,33 @@ def call_claude_cli(img_bytes, mime_type, model, transcription=None):
         ]
         res = subprocess.run(cmd, cwd=tmp, capture_output=True, text=True, timeout=150)
         if res.returncode != 0:
-            err = (res.stderr or res.stdout or "").strip()[:300]
+            err = (res.stderr or "").strip()[:300]
             raise RuntimeError(f"claude-cli exit {res.returncode}: {err}")
-        try:
-            response = json.loads(res.stdout)
-        except json.JSONDecodeError as exc:
-            raise RuntimeError("claude-cli returned invalid JSON") from exc
-        if not isinstance(response, dict) or response.get("type") != "result":
-            raise RuntimeError("claude-cli returned an unexpected JSON response")
-        result = response.get("result")
-        if response.get("is_error") is not False or response.get("subtype") != "success":
-            detail = result.strip()[:300] if isinstance(result, str) else ""
-            raise RuntimeError(f"claude-cli reported {response.get('subtype')}: {detail}")
-        answer = strip_code_fences(result) if isinstance(result, str) else ""
-        if not answer:
-            raise RuntimeError("claude-cli returned an empty transcription")
-        return answer
+        return parse_cli_result(res.stdout)
+
+
+def parse_cli_result(stdout):
+    try:
+        response = json.loads(stdout)
+    except json.JSONDecodeError as exc:
+        raise RuntimeError("claude-cli returned invalid JSON") from exc
+    # Some CLI configurations return an event array containing tool output
+    # and image data. Only accept one terminal result, never assistant text.
+    if isinstance(response, list):
+        if (not response or not all(isinstance(event, dict) for event in response)
+                or any(event.get("type") == "result" for event in response[:-1])):
+            raise RuntimeError("claude-cli returned an ambiguous event array")
+        response = response[-1]
+    if not isinstance(response, dict) or response.get("type") != "result":
+        raise RuntimeError("claude-cli returned an unexpected JSON response")
+    result = response.get("result")
+    if response.get("is_error") is not False or response.get("subtype") != "success":
+        detail = result.strip()[:300] if isinstance(result, str) else ""
+        raise RuntimeError(f"claude-cli reported {response.get('subtype')}: {detail}")
+    answer = strip_code_fences(result) if isinstance(result, str) else ""
+    if not answer:
+        raise RuntimeError("claude-cli returned an empty transcription")
+    return answer
 
 
 def parse_image_check(text):
@@ -459,13 +470,16 @@ def render_markdown(source_rel, is_pdf, page_count, sections_map):
     return f"# {source_rel}\n\n" + "\n".join(chunks)
 
 
-def page_matches(page_meta, provider, only_reasons, force, check_only=False):
+def page_matches(page_meta, provider, only_reasons, force, check_only=False, *, targeted=False):
     if check_only:
         # Re-check pages already marked verified against the page image, without re-transcribing them.
         if page_meta.get("method") != "vision-llm" or page_meta.get("ocrStatus") != "verified":
             return False
         return force or "imageCheck" not in page_meta
-    if page_meta.get("quality") not in ("failed", "check"):
+    # A scoped benchmark can include a verified Vision page. Never widen a
+    # general --force run to every good native or previously verified page.
+    replay = force and targeted and page_meta.get("method") == "vision-llm"
+    if not replay and page_meta.get("quality") not in ("failed", "check"):
         return False
     if not force:
         if page_meta.get("ocrStatus") in ("verified", "low-text-skip"):
@@ -522,7 +536,7 @@ def main():
     parser.add_argument("--max-minutes", type=float, help="Soft wall-clock stop in minutes so batches checkpoint cleanly before CI timeouts (e.g. 35)")
     parser.add_argument("--concurrency", type=int, help="Concurrent OCR workers (1-8; default: 2 for claude-cli, 3 for API providers)")
     parser.add_argument("--dpi", type=int, default=200, help="Render DPI for pdftoppm fallback (default: 200)")
-    parser.add_argument("--force", action="store_true", help="Re-OCR pages even if already processed by vision-llm")
+    parser.add_argument("--force", action="store_true", help="Retry processed pages. Verified Vision pages require an exact --source and --pages")
     parser.add_argument("--artifact-dir", type=Path, help="Save exact OCR input images for review")
     parser.add_argument("--no-image-check", action="store_true", help="Skip the second-opinion pass that compares each candidate page's text with its image (Part C); pages can then be verified on shape checks alone")
     parser.add_argument("--check-only", action="store_true", help="Run only the image check on pages already marked verified by Vision OCR (no re-transcription; pages with differences move to needs-review). --force re-checks pages checked before")
@@ -597,7 +611,8 @@ def main():
                 continue
             if upcoming_page_set is not None and pnum not in upcoming_page_set:
                 continue
-            if page_matches(pm, args.provider, only_reasons, args.force, args.check_only):
+            if page_matches(pm, args.provider, only_reasons, args.force, args.check_only,
+                            targeted=bool(page_filter and args.source == source_rel)):
                 matched_metas.append(pm)
                 for r in (pm.get("reasons") or ["none"]):
                     by_reason[r] += 1
@@ -817,7 +832,11 @@ def main():
                         all_flags.add("image-diff")
                     elif check and check["result"] == "error":
                         all_flags.add("image-check-error")
-                    candidate = bool(cleaned) and qa_ok and not flags
+                    # A transcription cannot recover a clipped source.
+                    clipped = "source-text-clipped" in (pm.get("reasons") or [])
+                    if clipped:
+                        all_flags.add("source-text-clipped")
+                    candidate = bool(cleaned) and qa_ok and not flags and not clipped
                     if candidate and (not image_check or check["result"] == "none"):
                         pm["quality"] = "ok"
                         pm["ocrStatus"] = "verified"
