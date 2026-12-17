@@ -36,10 +36,10 @@ class VisionQueueTest(unittest.TestCase):
         }
         return rel
 
-    def invoke(self, cli, *extra, expected_exit=None):
+    def invoke(self, cli, *extra, expected_exit=None, policy=None):
         self.manifest_file.write_text(json.dumps(self.manifest))
         with (patch.object(ocr, "ROOT", self.root), patch.object(ocr, "DEST", self.dest),
-              patch.object(ocr, "load_policy", return_value={}),
+              patch.object(ocr, "load_policy", return_value=policy or {}),
               patch.object(ocr, "collect_upcoming_targets", return_value={}),
               patch.object(ocr.sys, "argv", ["vision_ocr.py", "--provider", "claude-cli",
                                              "--concurrency", "2", *extra]),
@@ -53,6 +53,35 @@ class VisionQueueTest(unittest.TestCase):
                     ocr.main()
                 self.assertEqual(exit_error.exception.code, expected_exit)
         return json.loads(self.manifest_file.read_text()), request.call_count
+
+    def review_policy(self, rel, *, source_sha=None, text="native"):
+        return {"sourceReviewedPages": {rel: {
+            "sourceSha256": source_sha or self.manifest[rel]["sha256"],
+            "pageTextSha256": {"1": hashlib.sha256(text.encode()).hexdigest()},
+        }}}
+
+    def test_source_reviewed_page_survives_even_targeted_force(self):
+        rel = self.add("a", count=2)
+        result, calls = self.invoke(lambda *_: "New transcription", "--source", rel,
+                                    "--pages", "1-2", "--force", "--no-image-check",
+                                    policy=self.review_policy(rel))
+        self.assertEqual(calls, 1)
+        self.assertEqual(result[rel]["ocrPages"], [2])
+        sections = ocr.parse_sections(self.root / result[rel]["textPath"])
+        self.assertEqual(sections[1], "native")
+        self.assertEqual(sections[2], "New transcription")
+        self.assertEqual(result[rel]["pages"][0], self.manifest[rel]["pages"][0])
+
+    def test_changed_source_or_text_does_not_inherit_protection(self):
+        rel = self.add("a")
+        for policy in (self.review_policy(rel, source_sha="f" * 64),
+                       self.review_policy(rel, text="previous corrected text")):
+            with self.subTest(policy=policy):
+                md = self.root / self.manifest[rel]["textPath"]
+                md.write_text(ocr.render_markdown(rel, True, 1, {1: "native"}))
+                _, calls = self.invoke(lambda *_: "Fresh transcription",
+                                       "--no-image-check", policy=policy)
+                self.assertEqual(calls, 1)
 
     def test_two_sources_use_workers_in_parallel(self):
         a, b = self.add("a"), self.add("b")
