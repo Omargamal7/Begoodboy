@@ -19,12 +19,33 @@ For further comparisons, pass `--review-dir` with a private directory outside
 the checkout. Score the full reports against an independent reference. The
 shared manifest stores a bounded preview and marks truncated reports.
 
+### Upcoming Arabic revision PDFs: do not promote repaired native text
+
+PR #31 restored 13 source-confirmed marks on the pilot booklet's pages 2–3
+without changing its base text. Post-merge Study hub checks passed.
+
+In two upcoming Grade 5 and Grade 6 revision PDFs (attachments 688377 and
+034431), a local probe mapped the named AbdoLine elongation glyph to U+0640 in
+temporary copies. Rendered pixels stayed identical across all 65 source pages.
+Pages with replacement characters fell from 32 to 9 and from 27 to 10,
+respectively. But the repaired text still displaced printed marks, split words
+and altered reading order. An unchanged control page also showed these issues.
+Do not strip replacement characters to clear the queue, modify original PDFs,
+or use this probe to approve the output.
+
+Independent offline Tesseract and PaddleOCR line-crop trials also failed the
+fidelity gate: they misstated or omitted printed vowel marks and, on new pages,
+misread or dropped printed numbers. These were small trials, not corpus-wide
+accuracy estimates. Next, compare a different image model on isolated source
+crops and clean controls. Check letters, printed marks, numbers, and worksheet
+order before approving any batch. Preserve actual clipped text as clipped.
+
 | Work | State | Evidence or next action |
 | --- | --- | --- |
 | Source freshness, link validation, selective browser tests and parallel Science checks | Merged | PRs #18–21 and #24–26. Keep content and index checks on main. |
 | Toddle attachment checkout | Replay passed | PR #28. One new PDF, 245 existing PDFs reused during extraction, 17 restored for links. Confirm on the next real attachment sync. |
 | CLI result parsing and exact page replay | Merged | PR #28. Object and event-array tests, two pages selected in dry run. Preserve clipped-source review flags. |
-| Arabic pilot | Hold rollout | Selected printed marks retained rose from 35/39 to 36/39 but the new output added two wrong marks. These are selected positions only. |
+| Arabic pilot | Hold automated rollout | PR #31 restored 13 source-confirmed marks. Native repair and offline alternatives did not pass the fidelity gate. |
 | Multi-page transcription | Experimental | One page by default. Test 2–4 with the same model, source, page IDs, DPI and per-page checks. Compare errors, elapsed time, quota and recovery before changing defaults. |
 | Duplicate browser tests | Measure only | Run 49931108726 matched PR run 49930617456. One eligible example so far. Verify successful grade jobs and exact scope across more merges before skipping any checks. |
 | Queue | Pending | Dry run at 152c755 found 2,755 pages, including 63 upcoming. Refresh counts before each rollout. Start with upcoming pages. |
