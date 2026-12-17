@@ -104,6 +104,21 @@ def load_policy():
     }
 
 
+def source_reviewed_pages(policy, source_rel, record):
+    """Protect only the exact source and page text that were visually reviewed."""
+    entry = (policy.get("sourceReviewedPages") or {}).get(source_rel)
+    if not entry or not entry.get("sourceSha256") or entry["sourceSha256"] != record.get("sha256"):
+        return set()
+    md_path = (ROOT / record["textPath"]).resolve()
+    if not md_path.is_relative_to(DEST.resolve()):
+        return set()
+    sections = parse_sections(md_path)
+    hashes = entry.get("pageTextSha256") or {}
+    return {page for page, section in sections.items()
+            if section and hashes.get(str(page)) ==
+            hashlib.sha256(section.encode("utf-8")).hexdigest()}
+
+
 def parse_page_spec(spec):
     pages = set()
     for part in spec.split(","):
@@ -625,6 +640,7 @@ def main():
     by_reason = defaultdict(int)
     skipped_policy = {"archived": 0, "excluded": 0, "textbook_on_demand": 0}
     total_pages = 0
+    skipped_reviewed = 0
 
     for source_rel in sorted(manifest):
         src_path = ROOT / source_rel
@@ -658,6 +674,7 @@ def main():
             continue
 
         upcoming_page_set = upcoming_targets.get(source_rel) if args.from_upcoming else None
+        reviewed = set() if args.check_only else source_reviewed_pages(policy, source_rel, rec)
         matched_metas = []
         for pm in rec.get("pages", []):
             pnum = pm["page"]
@@ -667,6 +684,9 @@ def main():
                 continue
             if page_matches(pm, args.provider, only_reasons, args.force, args.check_only,
                             targeted=bool(page_filter and args.source == source_rel)):
+                if pnum in reviewed:
+                    skipped_reviewed += 1
+                    continue
                 matched_metas.append(pm)
                 for r in (pm.get("reasons") or ["none"]):
                     by_reason[r] += 1
@@ -683,6 +703,9 @@ def main():
 
     raw_queue.sort(key=lambda item: (item[0], item[1]))
     queue = [(src, pages) for _, src, pages in raw_queue]
+
+    if skipped_reviewed:
+        print(f"Preserved {skipped_reviewed} source-reviewed pages without re-transcribing them.")
 
     if args.dry_run:
         display_model = args.model or DEFAULT_MODELS[args.provider]
