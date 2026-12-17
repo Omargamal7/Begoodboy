@@ -35,10 +35,13 @@ or use this probe to approve the output.
 
 Independent offline Tesseract and PaddleOCR line-crop trials also failed the
 fidelity gate: they misstated or omitted printed vowel marks and, on new pages,
-misread or dropped printed numbers. These were small trials, not corpus-wide
-accuracy estimates. Next, compare a different image model on isolated source
-crops and clean controls. Check letters, printed marks, numbers, and worksheet
-order before approving any batch. Preserve actual clipped text as clipped.
+misread or dropped printed numbers. A separate Qwen3-VL 2B local crop trial
+also failed the gate: it missed a printed 70 and misread 86400, and did not
+preserve the required pilot marks. It read the clean control question correctly.
+These are small trials, not corpus-wide accuracy estimates. Use concentrated
+source-image review for priority pages; require a stronger independent reviewer
+and a passing held-out trial before approving any batch. Preserve actual
+clipped text as clipped.
 
 | Work | State | Evidence or next action |
 | --- | --- | --- |
