@@ -44,6 +44,7 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 
 ## GRADE-5
 ### Recent Class Announcements
+- **2026-12-17 · social-studies** — دراسات اجتماعية
 - **2026-12-17 · english** — Spelling Bee Competition
 - **2026-12-16 · arabic** — تم تحميل مراجعات الفصل الدراسي الأول لمادة اللغة العربية والدين
 - **2026-12-15 · social-studies** — دراسات اجتماعية
@@ -55,7 +56,6 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 - **2026-12-07 · english** — English Re-Exam Reminder (A Level and O Level)
 - **2026-12-04 · science** — Weekly Materials Covered
 - **2026-12-02 · english** — A Level and O Level Make-Up Tests – Tuesday, December 8
-- **2026-11-30 · english** — Units 4 and 5 Model Answers ([PDF](grade-5/english/sources/toddle/model-answers/O-Level Assessment Book Model Answers (Units 4 & 5) - 2026-2027_038854.pdf))
 
 ### Large Attachments Skipped (>15 MB — Manual Upload Needed)
 - **english** — Gr. 5 O Level Book Term 1
