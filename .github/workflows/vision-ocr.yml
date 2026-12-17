@@ -57,6 +57,11 @@ on:
         required: false
         type: boolean
         default: false
+      batch_size:
+        description: Experimental PDF pages per transcription. Keep 1 unless testing with individual image checks.
+        type: choice
+        options: ['1', '2', '3', '4']
+        default: '1'
       concurrency:
         description: Concurrent OCR workers (1-4; blank uses script default of 2 for claude-cli)
         required: false
@@ -136,6 +141,7 @@ jobs:
           LIMIT: ${{ inputs.limit }}
           MODEL: ${{ inputs.model }}
           FORCE: ${{ inputs.force }}
+          BATCH_SIZE: ${{ inputs.batch_size }}
           CONCURRENCY: ${{ inputs.concurrency }}
           IMAGE_CHECK: ${{ inputs.image_check }}
           CHECK_ONLY: ${{ inputs.check_only }}
@@ -153,6 +159,7 @@ jobs:
           [[ -n "$ONLY_REASONS" ]] && opts+=(--only-reasons "$ONLY_REASONS")
           [[ -n "$LIMIT" ]] && opts+=(--limit "$LIMIT")
           [[ "$FORCE" == true ]] && opts+=(--force)
+          [[ -n "$BATCH_SIZE" ]] && opts+=(--batch-size "$BATCH_SIZE")
           [[ -n "$CONCURRENCY" ]] && opts+=(--concurrency "$CONCURRENCY")
           [[ "$CHECK_ONLY" == true ]] && opts+=(--check-only)
           [[ "$IMAGE_CHECK" == false && "$CHECK_ONLY" != true ]] && opts+=(--no-image-check)

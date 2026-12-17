@@ -234,6 +234,69 @@ class VisionQueueTest(unittest.TestCase):
         with self.assertRaises(RuntimeError):
             ocr.parse_cli_result("not JSON")
 
+    def test_batched_transcription_respects_limit_and_checks_each_image(self):
+        a = self.add("a", 5)
+        b = self.add("b")
+        seen = []
+        def review(image, mime, model, transcription=None):
+            seen.append((image, transcription))
+            return "NONE"
+        def batch(images, model):
+            return "\n".join(f"=== PAGE {n} ===\n{self.PAGE_TEXT} {n}" for n in images)
+        with patch.object(ocr, "_transcribe_batch", side_effect=batch) as send:
+            result, calls = self.invoke(review, "--batch-size", "4", "--limit", "3")
+        self.assertEqual(send.call_count, 1)
+        self.assertEqual(calls, 3)
+        self.assertEqual(seen, [(f"a:{n}".encode(), f"{self.PAGE_TEXT} {n}") for n in (1, 2, 3)])
+        self.assertEqual(result[a]["ocrPages"], [1, 2, 3])
+        self.assertEqual(result[b], self.manifest[b])
+
+    def test_rejects_uncertain_boundaries_and_falls_back_to_single_pages(self):
+        a = self.add("a", 2)
+        for broken in ("no markers", "=== PAGE 1 ===\nx", "=== PAGE 1 ===\nx\n=== PAGE 1 ===\ny",
+                       "=== PAGE 2 ===\nx\n=== PAGE 1 ===\ny", "=== PAGE 1 ===\n=== PAGE 2 ===\ny",
+                       "=== PAGE 1 ===\nx\n=== PAGE 2 ===\ny\n=== PAGE 3 ===\nz"):
+            self.assertIsNone(ocr.split_batch(broken, [1, 2]))
+        with patch.object(ocr, "_transcribe_batch", return_value="mixed output"):
+            result, calls = self.invoke(lambda img, *_: img.decode(), "--batch-size", "2")
+        self.assertEqual(calls, 2)
+        self.assertEqual(ocr.parse_sections(self.root / result[a]["textPath"]), {1: "a:1", 2: "a:2"})
+
+    def test_batch_quota_error_never_fans_out_to_retries(self):
+        a = self.add("a", 2)
+        with patch.object(ocr, "_transcribe_batch", side_effect=RuntimeError("quota")):
+            result, calls = self.invoke(lambda *_: "unexpected", "--batch-size", "2", expected_exit=1)
+        self.assertEqual(calls, 0)
+        self.assertEqual(result[a], self.manifest[a])
+
+    def test_batch_fallback_keeps_success_and_retries_only_pending_pages(self):
+        a = self.add("a", 3)
+        def single(img, *_):
+            if img == b"a:2":
+                raise RuntimeError("quota")
+            return img.decode()
+        with patch.object(ocr, "_transcribe_batch", return_value="bad boundary"):
+            result, count = self.invoke(single, "--batch-size", "3", expected_exit=1)
+        self.assertEqual(count, 2)
+        self.assertEqual(result[a]["ocrPages"], [1])
+        self.manifest = result
+        resumed, count = self.invoke(lambda img, *_: img.decode())
+        self.assertEqual(count, 2)
+        self.assertEqual(resumed[a]["ocrPages"], [1, 2, 3])
+
+    def test_multisource_batches_do_not_mix_documents(self):
+        self.add("a", 2)
+        self.add("b", 2)
+        def batch(images, model):
+            self.assertEqual(len({img.split(b":")[0] for img in images.values()}), 1)
+            return "\n".join(f"=== PAGE {n} ===\n{img.decode()}" for n, img in images.items())
+        with patch.object(ocr, "_transcribe_batch", side_effect=batch) as send:
+            result, count = self.invoke(lambda *_: "unexpected", "--batch-size", "4")
+        self.assertEqual(send.call_count, 2)
+        self.assertEqual(count, 0)
+        for source, rec in result.items():
+            self.assertEqual(ocr.parse_sections(self.root / rec["textPath"])[2], Path(source).stem + ":2")
+
     def test_parse_image_check(self):
         self.assertEqual(ocr.parse_image_check("NONE"), ("none", []))
         self.assertEqual(ocr.parse_image_check("```\nNONE.\n```"), ("none", []))
