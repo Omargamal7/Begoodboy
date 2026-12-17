@@ -3,37 +3,44 @@
   "weekStart": "2026-12-13",
   "grades": {
     "grade-5": {
-      "lastFeedChange": "2026-12-17T13:13:46Z",
+      "lastFeedChange": "2026-12-17T16:13:51Z",
       "staleWarning": false,
       "newestNote": {
-        "title": "Spelling Bee Competition",
-        "date": "2026-12-17T04:03:53.220Z",
+        "title": "A Level Mid-Year Exams Items to Be Revised",
+        "date": "2026-12-17T15:51:49.491Z",
         "dateSource": "publishedAt",
         "subject": "english",
-        "fullText": "Dear Parents of Primary 4 to 6 Students, We are pleased to announce the start of our Spelling Bee Competition! The competition will consist of three rounds: - **Round 1:** Students will be tested on the spelling words through dictation in class. - **Rounds 2 and 3:** The qualifying students will compete on stage. The first-round words will be dictated in class next Tuesday, December 22, 2026. The word list, along with a document explaining the competition, has been uploaded to Toddle. Kindly encourage your children to study the words and prepare for the competition. Best of luck to all our students! Best regards,",
+        "fullText": "Dear Parents of Primary 5 Students, Please find attached the items to be revised for the Mid-Year Exams, covering both Paper 1 and Paper 2. The exam dates will be announced later. Thank you for your cooperation. Best regards, English Language Arts Department",
         "docTextPath": "grade-5/updates.json",
-        "docTextLine": 20
+        "docTextLine": 10
       },
       "selectionRule": "Newest subject-specific dated academic announcement, otherwise newest observed course batch. Tied course items are listed together. Literal newest feed announcement is in newestDatedAnnouncement.",
       "newestDatedAnnouncement": {
-        "title": "دراسات اجتماعية",
-        "date": "2026-12-17T12:44:06.322Z",
+        "title": "A Level Mid-Year Exams Items to Be Revised",
+        "date": "2026-12-17T15:51:49.491Z",
         "dateSource": "publishedAt",
-        "subject": "social-studies",
-        "fullText": "تم شرح درس / المشروعات القومية ( رؤية مصر للمستقبل )",
+        "subject": "english",
+        "fullText": "Dear Parents of Primary 5 Students, Please find attached the items to be revised for the Mid-Year Exams, covering both Paper 1 and Paper 2. The exam dates will be announced later. Thank you for your cooperation. Best regards, English Language Arts Department",
         "docTextPath": "grade-5/updates.json",
         "docTextLine": 10
       },
       "newestDatedAcademicAnnouncement": {
-        "title": "Spelling Bee Competition",
-        "date": "2026-12-17T04:03:53.220Z",
+        "title": "A Level Mid-Year Exams Items to Be Revised",
+        "date": "2026-12-17T15:51:49.491Z",
         "dateSource": "publishedAt",
         "subject": "english",
-        "fullText": "Dear Parents of Primary 4 to 6 Students, We are pleased to announce the start of our Spelling Bee Competition! The competition will consist of three rounds: - **Round 1:** Students will be tested on the spelling words through dictation in class. - **Rounds 2 and 3:** The qualifying students will compete on stage. The first-round words will be dictated in class next Tuesday, December 22, 2026. The word list, along with a document explaining the competition, has been uploaded to Toddle. Kindly encourage your children to study the words and prepare for the competition. Best of luck to all our students! Best regards,",
+        "fullText": "Dear Parents of Primary 5 Students, Please find attached the items to be revised for the Mid-Year Exams, covering both Paper 1 and Paper 2. The exam dates will be announced later. Thank you for your cooperation. Best regards, English Language Arts Department",
         "docTextPath": "grade-5/updates.json",
-        "docTextLine": 20
+        "docTextLine": 10
       },
       "pendingAssessmentNotices": [
+        {
+          "noticeRef": "grade-5/updates.json",
+          "noticeId": "460362319294138763",
+          "title": "A Level Mid-Year Exams Items to Be Revised",
+          "scopeSummary": "Dear Parents of Primary 5 Students, Please find attached the items to be revised for the Mid-Year Exams, covering both Paper 1 and Paper 2. The exam dates will be announced later. Thank you for your cooperation. Best regards, English Language Arts Department",
+          "needsVerification": true
+        },
         {
           "noticeRef": "grade-5/updates.json",
           "noticeId": "460185468156281834",
@@ -91,24 +98,12 @@
       "upcomingAssessments": [],
       "newestObservedCourseNotes": [
         {
-          "title": "Look Say Cover Write Check organizer- Spelling Bee Round 1 Grade 5 List",
+          "title": "Gr. 5 Weekly Outline Term 1 Week 13",
           "subject": "Prim5 A English AL",
-          "date": "2026-12-17T07:14:17.000Z",
+          "date": "2026-12-17T16:14:16.000Z",
           "dateSource": "first observed in Git",
-          "sourcePath": "grade-5/english/sources/toddle/general/Look Say Cover Write Check organizer- Spelling Bee Round 1 Grade 5 List_432345.pdf",
-          "docTextPath": "docs/text/grade-5/english/toddle/general/Look Say Cover Write Check organizer- Spelling Bee Round 1 Grade 5 List_432345.pdf.md",
-          "docTextLine": 1,
-          "needsManualSourceUpload": false,
-          "needsVerification": false,
-          "hasExtraction": true
-        },
-        {
-          "title": "Primary Stage Spelling Bee Competition",
-          "subject": "Prim5 A English AL",
-          "date": "2026-12-17T07:14:17.000Z",
-          "dateSource": "first observed in Git",
-          "sourcePath": "grade-5/english/sources/toddle/general/Primary Stage Spelling Bee Competition_043736.pdf",
-          "docTextPath": "docs/text/grade-5/english/toddle/general/Primary Stage Spelling Bee Competition_043736.pdf.md",
+          "sourcePath": "grade-5/english/sources/toddle/week-13/Gr. 5 Weekly Outline Term 1 Week 13_730918.pdf",
+          "docTextPath": "docs/text/grade-5/english/toddle/week-13/Gr. 5 Weekly Outline Term 1 Week 13_730918.pdf.md",
           "docTextLine": 1,
           "needsManualSourceUpload": false,
           "needsVerification": false,
@@ -116,6 +111,17 @@
         }
       ],
       "recentCourseNotes": [
+        {
+          "title": "Gr. 5 Weekly Outline Term 1 Week 13",
+          "course": "Prim5 A English AL",
+          "date": "2026-12-17T16:14:16.000Z",
+          "sourcePath": "grade-5/english/sources/toddle/week-13/Gr. 5 Weekly Outline Term 1 Week 13_730918.pdf",
+          "docTextPath": "docs/text/grade-5/english/toddle/week-13/Gr. 5 Weekly Outline Term 1 Week 13_730918.pdf.md",
+          "docTextLine": 1,
+          "hasExtraction": true,
+          "needsManualSourceUpload": false,
+          "needsVerification": false
+        },
         {
           "title": "Look Say Cover Write Check organizer- Spelling Bee Round 1 Grade 5 List",
           "course": "Prim5 A English AL",
@@ -143,7 +149,7 @@
           "course": "Prim5 A Science",
           "date": "2026-12-14T16:14:43.000Z",
           "docTextPath": "grade-5/updates.json",
-          "docTextLine": 2414,
+          "docTextLine": 2489,
           "hasExtraction": false,
           "needsManualSourceUpload": false,
           "needsVerification": true
@@ -153,7 +159,7 @@
           "course": "Prim5 A Science",
           "date": "2026-12-14T16:14:43.000Z",
           "docTextPath": "grade-5/updates.json",
-          "docTextLine": 2421,
+          "docTextLine": 2496,
           "hasExtraction": false,
           "needsManualSourceUpload": false,
           "needsVerification": true
@@ -163,7 +169,7 @@
           "course": "Prim5 A Science",
           "date": "2026-12-14T16:14:43.000Z",
           "docTextPath": "grade-5/updates.json",
-          "docTextLine": 2428,
+          "docTextLine": 2503,
           "hasExtraction": false,
           "needsManualSourceUpload": false,
           "needsVerification": true
@@ -195,7 +201,7 @@
           "course": "prim5 A German",
           "date": "2026-12-13T10:14:56.000Z",
           "docTextPath": "grade-5/updates.json",
-          "docTextLine": 2122,
+          "docTextLine": 2187,
           "hasExtraction": false,
           "needsManualSourceUpload": false,
           "needsVerification": true
@@ -210,21 +216,11 @@
           "hasExtraction": true,
           "needsManualSourceUpload": false,
           "needsVerification": false
-        },
-        {
-          "title": "ما تم تدريسه 6/12 إلي 10/12 تم الانتهاء من درس حائر أمام محل الزهور",
-          "course": "prim5 A Arabic",
-          "date": "2026-12-10T12:14:47.000Z",
-          "docTextPath": "grade-5/updates.json",
-          "docTextLine": 968,
-          "hasExtraction": false,
-          "needsManualSourceUpload": false,
-          "needsVerification": true
         }
       ]
     },
     "grade-6": {
-      "lastFeedChange": "2026-12-17T14:13:52Z",
+      "lastFeedChange": "2026-12-17T16:13:57Z",
       "staleWarning": false,
       "newestNote": {
         "title": "Spelling Bee Competition",
@@ -415,24 +411,12 @@
       "upcomingAssessments": [],
       "newestObservedCourseNotes": [
         {
-          "title": "Look Say Cover Write Check organizer- Spelling Bee Round 1 Grade 6 List- 26-27",
+          "title": "Gr. 6 Weekly Outline Term 1 Week 13",
           "subject": "Prim6 G English AL",
-          "date": "2026-12-17T07:14:17.000Z",
+          "date": "2026-12-17T16:14:16.000Z",
           "dateSource": "first observed in Git",
-          "sourcePath": "grade-6/english/sources/toddle/general/Look Say Cover Write Check organizer- Spelling Bee Round 1 Grade 6 List- 26-27_536702.pdf",
-          "docTextPath": "docs/text/grade-6/english/toddle/general/Look Say Cover Write Check organizer- Spelling Bee Round 1 Grade 6 List- 26-27_536702.pdf.md",
-          "docTextLine": 1,
-          "needsManualSourceUpload": false,
-          "needsVerification": false,
-          "hasExtraction": true
-        },
-        {
-          "title": "Primary Stage Spelling Bee Competition",
-          "subject": "Prim6 G English AL",
-          "date": "2026-12-17T07:14:17.000Z",
-          "dateSource": "first observed in Git",
-          "sourcePath": "grade-6/english/sources/toddle/general/Primary Stage Spelling Bee Competition_342397.pdf",
-          "docTextPath": "docs/text/grade-6/english/toddle/general/Primary Stage Spelling Bee Competition_342397.pdf.md",
+          "sourcePath": "grade-6/english/sources/toddle/week-13/Gr. 6 Weekly Outline Term 1 Week 13_464429.pdf",
+          "docTextPath": "docs/text/grade-6/english/toddle/week-13/Gr. 6 Weekly Outline Term 1 Week 13_464429.pdf.md",
           "docTextLine": 1,
           "needsManualSourceUpload": false,
           "needsVerification": false,
@@ -440,6 +424,17 @@
         }
       ],
       "recentCourseNotes": [
+        {
+          "title": "Gr. 6 Weekly Outline Term 1 Week 13",
+          "course": "Prim6 G English AL",
+          "date": "2026-12-17T16:14:16.000Z",
+          "sourcePath": "grade-6/english/sources/toddle/week-13/Gr. 6 Weekly Outline Term 1 Week 13_464429.pdf",
+          "docTextPath": "docs/text/grade-6/english/toddle/week-13/Gr. 6 Weekly Outline Term 1 Week 13_464429.pdf.md",
+          "docTextLine": 1,
+          "hasExtraction": true,
+          "needsManualSourceUpload": false,
+          "needsVerification": false
+        },
         {
           "title": "Look Say Cover Write Check organizer- Spelling Bee Round 1 Grade 6 List- 26-27",
           "course": "Prim6 G English AL",
@@ -537,17 +532,6 @@
           "hasExtraction": true,
           "needsManualSourceUpload": false,
           "needsVerification": true
-        },
-        {
-          "title": "Gr. 6 Weekly Outline Term 1 Week 11",
-          "course": "Prim6 G English AL",
-          "date": "2026-12-04T01:43:58.000Z",
-          "sourcePath": "grade-6/english/sources/toddle/week-11/Gr. 6 Weekly Outline Term 1 Week 11_781236.pdf",
-          "docTextPath": "docs/text/grade-6/english/toddle/week-11/Gr. 6 Weekly Outline Term 1 Week 11_781236.pdf.md",
-          "docTextLine": 1,
-          "hasExtraction": true,
-          "needsManualSourceUpload": false,
-          "needsVerification": false
         }
       ]
     }

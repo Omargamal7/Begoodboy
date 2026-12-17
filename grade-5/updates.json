@@ -3,6 +3,34 @@
   "academicYear": "2026-2027",
   "announcements": [
     {
+      "id": "460362319294138763",
+      "course": "Prim5 A English AL",
+      "subject": "english",
+      "title": "A Level Mid-Year Exams Items to Be Revised",
+      "description": "Dear Parents of Primary 5 Students, Please find attached the items to be revised for the Mid-Year Exams, covering both Paper 1 and Paper 2. The exam dates will be announced later. Thank you for your cooperation. Best regards, English Language Arts Department",
+      "publishedAt": "2026-12-17T15:51:49.491Z",
+      "updatedAt": "2026-12-17T15:51:49.491Z",
+      "attachments": [
+        {
+          "id": "460363846738030666",
+          "name": "Items to be revised Primary 5 AL Exams - Mid-year Exams 2026-2027- English",
+          "mimeType": "application/pdf",
+          "pdfStatus": "archived",
+          "sourcePath": "grade-5/english/sources/toddle/announcements/2026-12/Items to be revised Primary 5 AL Exams - Mid-year Exams 2026-2027- English_030666.pdf"
+        }
+      ]
+    },
+    {
+      "id": "460356413391145338",
+      "course": "Prim5 A Science",
+      "subject": "science",
+      "title": "Weekly Material Covered",
+      "description": "Chapter 9: Water Cycle Lesson 9.1: Water Evaporation Lesson 9.2: Water in the Air Lesson 9.3: Where Does Water Go? Homework: Science Binder Pages : 112, 113, 114 & 115",
+      "publishedAt": "2026-12-17T15:26:15.516Z",
+      "updatedAt": "2026-12-17T15:26:15.516Z",
+      "attachments": []
+    },
+    {
       "id": "460315978513811572",
       "course": "Prim5 A Social Studies",
       "subject": "social-studies",
@@ -1160,6 +1188,24 @@
       "title": "Prim5 A English AL",
       "classAnnouncements": [
         {
+          "id": "460362319294138763",
+          "course": "Prim5 A English AL",
+          "subject": "english",
+          "title": "A Level Mid-Year Exams Items to Be Revised",
+          "description": "Dear Parents of Primary 5 Students, Please find attached the items to be revised for the Mid-Year Exams, covering both Paper 1 and Paper 2. The exam dates will be announced later. Thank you for your cooperation. Best regards, English Language Arts Department",
+          "publishedAt": "2026-12-17T15:51:49.491Z",
+          "updatedAt": "2026-12-17T15:51:49.491Z",
+          "attachments": [
+            {
+              "id": "460363846738030666",
+              "name": "Items to be revised Primary 5 AL Exams - Mid-year Exams 2026-2027- English",
+              "mimeType": "application/pdf",
+              "pdfStatus": "archived",
+              "sourcePath": "grade-5/english/sources/toddle/announcements/2026-12/Items to be revised Primary 5 AL Exams - Mid-year Exams 2026-2027- English_030666.pdf"
+            }
+          ]
+        },
+        {
           "id": "460185468156281834",
           "course": "Prim5 A English AL",
           "subject": "english",
@@ -1472,6 +1518,25 @@
           "depth": 1,
           "parentId": null,
           "title": "Weekly Material Covered"
+        },
+        {
+          "id": "460360738670689307",
+          "type": "FOLDER",
+          "depth": 2,
+          "parentId": "427277165126524154",
+          "title": "Week 13"
+        },
+        {
+          "id": "460360920950946844",
+          "type": "FILE",
+          "depth": 3,
+          "parentId": "460360738670689307",
+          "title": "Gr. 5 Weekly Outline Term 1 Week 13",
+          "mimeType": "application/pdf",
+          "fileName": "Gr. 5 Weekly Outline Term 1 Week 13",
+          "attachmentId": "460360920665730918",
+          "pdfStatus": "archived",
+          "sourcePath": "grade-5/english/sources/toddle/week-13/Gr. 5 Weekly Outline Term 1 Week 13_730918.pdf"
         },
         {
           "id": "457770957768011944",
@@ -2225,6 +2290,16 @@
       "title": "Prim5 A Science",
       "classAnnouncements": [
         {
+          "id": "460356413391145338",
+          "course": "Prim5 A Science",
+          "subject": "science",
+          "title": "Weekly Material Covered",
+          "description": "Chapter 9: Water Cycle Lesson 9.1: Water Evaporation Lesson 9.2: Water in the Air Lesson 9.3: Where Does Water Go? Homework: Science Binder Pages : 112, 113, 114 & 115",
+          "publishedAt": "2026-12-17T15:26:15.516Z",
+          "updatedAt": "2026-12-17T15:26:15.516Z",
+          "attachments": []
+        },
+        {
           "id": "457801839497226412",
           "course": "Prim5 A Science",
           "subject": "science",
@@ -2687,5 +2762,5 @@
       ]
     }
   ],
-  "syncedAt": "2026-12-17T13:13:46Z"
+  "syncedAt": "2026-12-17T16:13:51Z"
 }

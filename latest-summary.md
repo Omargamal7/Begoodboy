@@ -35,7 +35,7 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 ### Course Plan Item Counts
 - **prim6 G Arabic**: 38 items
 - **prim6 G Computer**: 19 items
-- **Prim6 G English AL**: 68 items
+- **Prim6 G English AL**: 70 items
 - **prim6 G English OL**: 3 items
 - **prim6 G Mathematics**: 52 items
 - **prim6 G Religion**: 4 items
@@ -44,6 +44,8 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 
 ## GRADE-5
 ### Recent Class Announcements
+- **2026-12-17 · english** — A Level Mid-Year Exams Items to Be Revised ([PDF](grade-5/english/sources/toddle/announcements/2026-12/Items to be revised Primary 5 AL Exams - Mid-year Exams 2026-2027- English_030666.pdf))
+- **2026-12-17 · science** — Weekly Material Covered
 - **2026-12-17 · social-studies** — دراسات اجتماعية
 - **2026-12-17 · english** — Spelling Bee Competition
 - **2026-12-16 · arabic** — تم تحميل مراجعات الفصل الدراسي الأول لمادة اللغة العربية والدين
@@ -54,8 +56,6 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 - **2026-12-10 · science** — Weekly Materials Covered
 - **2026-12-10 · social-studies** — دراسات اجتماعية
 - **2026-12-07 · english** — English Re-Exam Reminder (A Level and O Level)
-- **2026-12-04 · science** — Weekly Materials Covered
-- **2026-12-02 · english** — A Level and O Level Make-Up Tests – Tuesday, December 8
 
 ### Large Attachments Skipped (>15 MB — Manual Upload Needed)
 - **english** — Gr. 5 O Level Book Term 1
@@ -63,7 +63,7 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 ### Course Plan Item Counts
 - **prim5 A Arabic**: 31 items
 - **prim5 A Computer**: 16 items
-- **Prim5 A English AL**: 67 items
+- **Prim5 A English AL**: 69 items
 - **prim5 A English OL**: 4 items
 - **prim5 A German**: 15 items
 - **prim5 A Mathematics**: 0 items
