@@ -47,6 +47,16 @@ on:
         required: false
         type: string
         default: "auto"
+      image_check:
+        description: Second-opinion pass that compares each page's text with its image before marking it verified (about one extra model call per page)
+        required: false
+        type: boolean
+        default: true
+      check_only:
+        description: Only re-check pages already marked verified against their images (no new transcription)
+        required: false
+        type: boolean
+        default: false
       concurrency:
         description: Concurrent OCR workers (1-4; blank uses script default of 2 for claude-cli)
         required: false
@@ -127,6 +137,8 @@ jobs:
           MODEL: ${{ inputs.model }}
           FORCE: ${{ inputs.force }}
           CONCURRENCY: ${{ inputs.concurrency }}
+          IMAGE_CHECK: ${{ inputs.image_check }}
+          CHECK_ONLY: ${{ inputs.check_only }}
         run: |
           if [[ -z "$CLAUDE_CODE_OAUTH_TOKEN" ]]; then
             echo "::error::Missing CLAUDE_CODE_OAUTH_TOKEN secret. Run 'claude setup-token' locally and save it with 'gh secret set CLAUDE_CODE_OAUTH_TOKEN'."
@@ -142,6 +154,8 @@ jobs:
           [[ -n "$LIMIT" ]] && opts+=(--limit "$LIMIT")
           [[ "$FORCE" == true ]] && opts+=(--force)
           [[ -n "$CONCURRENCY" ]] && opts+=(--concurrency "$CONCURRENCY")
+          [[ "$CHECK_ONLY" == true ]] && opts+=(--check-only)
+          [[ "$IMAGE_CHECK" == false && "$CHECK_ONLY" != true ]] && opts+=(--no-image-check)
           python3 tools/text/vision_ocr.py "${opts[@]}"
 
       - name: Validate OCR output

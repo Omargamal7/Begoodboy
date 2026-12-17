@@ -126,5 +126,95 @@ class VisionQueueTest(unittest.TestCase):
         self.assertEqual(result[a]["pages"][2], self.manifest[a]["pages"][2])
 
 
+    PAGE_TEXT = "This lesson explains how green plants make their own food using sunlight, water and air."
+
+    def test_image_check_none_promotes_page_to_verified(self):
+        a = self.add("a")
+        calls = []
+
+        def cli(image, mime, model, transcription=None):
+            calls.append(transcription)
+            return self.PAGE_TEXT if transcription is None else "NONE"
+
+        result, count = self.invoke(cli)
+        self.assertEqual(count, 2)
+        self.assertEqual(calls, [None, self.PAGE_TEXT])
+        page = result[a]["pages"][0]
+        self.assertEqual(page["ocrStatus"], "verified")
+        self.assertEqual(page["imageCheck"], {"engine": "claude-cli", "model": "sonnet", "result": "none", "differences": []})
+
+    def test_image_check_differences_keep_page_in_review(self):
+        a = self.add("a")
+        diff = "line 1 / plants | plants | plant | letter"
+
+        def cli(image, mime, model, transcription=None):
+            return self.PAGE_TEXT if transcription is None else diff
+
+        result, _ = self.invoke(cli)
+        page = result[a]["pages"][0]
+        self.assertEqual(page["ocrStatus"], "needs-review")
+        self.assertEqual(page["quality"], "check")
+        self.assertIn("image-diff", page["reasons"])
+        self.assertEqual(page["imageCheck"]["differences"], [diff])
+
+    def test_image_check_error_is_reported_and_page_not_verified(self):
+        a = self.add("a")
+
+        def cli(image, mime, model, transcription=None):
+            if transcription is not None:
+                raise RuntimeError("quota")
+            return self.PAGE_TEXT
+
+        result, _ = self.invoke(cli, expected_exit=1)
+        page = result[a]["pages"][0]
+        self.assertEqual(page["ocrStatus"], "needs-review")
+        self.assertIn("image-check-error", page["reasons"])
+        self.assertNotIn("imageCheck", page)
+
+    def test_no_image_check_keeps_shape_only_promotion(self):
+        a = self.add("a")
+        result, count = self.invoke(lambda *_: self.PAGE_TEXT, "--no-image-check")
+        self.assertEqual(count, 1)
+        self.assertEqual(result[a]["pages"][0]["ocrStatus"], "verified")
+        self.assertNotIn("imageCheck", result[a]["pages"][0])
+
+    def test_check_only_rechecks_verified_pages_without_retranscribing(self):
+        a = self.add("a", count=2)
+        md = self.root / self.manifest[a]["textPath"]
+        md.write_text(ocr.render_markdown(a, True, 2, {1: self.PAGE_TEXT, 2: self.PAGE_TEXT}))
+        for page in self.manifest[a]["pages"]:
+            page.update(method="vision-llm", engine="claude-cli", model="haiku", quality="ok",
+                        ocrStatus="verified", reasons=[])
+        self.manifest[a]["pages"][1]["ocrStatus"] = "needs-review"
+        seen = []
+
+        def cli(image, mime, model, transcription=None):
+            self.assertIsNotNone(transcription)
+            seen.append((image, model))
+            return "p1 / food | food | foods | letter"
+
+        result, count = self.invoke(cli, "--check-only")
+        self.assertEqual(count, 1)
+        self.assertEqual(seen, [(b"a:1", "haiku")])
+        first, second = result[a]["pages"]
+        self.assertEqual(first["ocrStatus"], "needs-review")
+        self.assertEqual(first["reasons"], ["image-diff", "verify-ocr"])
+        self.assertEqual(second, self.manifest[a]["pages"][1])
+        self.assertIn(self.PAGE_TEXT, md.read_text())
+
+    def test_parse_image_check(self):
+        self.assertEqual(ocr.parse_image_check("NONE"), ("none", []))
+        self.assertEqual(ocr.parse_image_check("```\nNONE.\n```"), ("none", []))
+        result, diffs = ocr.parse_image_check("| a | b |\n|---|---|\nl2 / w | x | y | mark\n")
+        self.assertEqual(result, "differences")
+        self.assertEqual(diffs, ["| a | b |", "l2 / w | x | y | mark"])
+        with self.assertRaises(RuntimeError):
+            ocr.parse_image_check("  ")
+
+    def test_prompts_carry_harakat_rule_and_part_c(self):
+        self.assertIn("copy only the diacritics you can see printed", ocr.OCR_PROMPT)
+        self.assertIn("If there are no differences, write NONE.", ocr.image_check_prompt("x"))
+
+
 if __name__ == "__main__":
     unittest.main()
