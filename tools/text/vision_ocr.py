@@ -457,7 +457,18 @@ def parse_image_check(text):
     diffs = [ln for ln in lines if not re.fullmatch(r"\**NONE\**\.?", ln, re.I)]
     # Drop a Markdown table header/rule the model may add around the list.
     diffs = [ln for ln in diffs if not re.fullmatch(r"\|?[\s:|-]+\|?", ln)]
-    return "differences", [ln[:IMAGE_CHECK_MAX_DIFF_CHARS] for ln in diffs[:IMAGE_CHECK_MAX_DIFFS]]
+    return "differences", diffs
+
+
+def manifest_image_check(check):
+    """Keep full evidence available to callers and bound only the shared summary."""
+    lines = check["differences"]
+    summary = {key: check[key] for key in ("engine", "model", "result")}
+    preview = [line[:IMAGE_CHECK_MAX_DIFF_CHARS] for line in lines[:IMAGE_CHECK_MAX_DIFFS]]
+    summary["differences"] = preview
+    if preview != lines:
+        summary.update(truncated=True, reportLineCount=len(lines))
+    return summary
 
 
 def run_image_check(img_bytes, mime_type, transcription, provider, model, api_key):
@@ -572,6 +583,8 @@ def main():
                         help="Experimental Claude CLI PDF pages per transcription (default 1). Image checks stay per page.")
     parser.add_argument("--dpi", type=int, default=200, help="Render DPI for pdftoppm fallback (default: 200)")
     parser.add_argument("--force", action="store_true", help="Retry processed pages. Verified Vision pages require an exact --source and --pages")
+    parser.add_argument("--review-dir", type=Path,
+                        help="Save full image review reports privately outside the repository")
     parser.add_argument("--artifact-dir", type=Path, help="Save exact OCR input images for review")
     parser.add_argument("--no-image-check", action="store_true", help="Skip the second-opinion pass that compares each candidate page's text with its image (Part C); pages can then be verified on shape checks alone")
     parser.add_argument("--check-only", action="store_true", help="Run only the image check on pages already marked verified by Vision OCR (no re-transcription; pages with differences move to needs-review). --force re-checks pages checked before")
@@ -579,6 +592,8 @@ def main():
     parser.add_argument("--check-model", help="Model for the image check (default: the model used for the page)")
     parser.add_argument("--dry-run", action="store_true", help="Report queued page counts by tier and grade/subject without calling APIs")
     args = parser.parse_args()
+    if args.review_dir and args.review_dir.resolve().is_relative_to(ROOT.resolve()):
+        parser.error("--review-dir must be outside the repository")
 
     concurrency = args.concurrency if args.concurrency is not None else (2 if args.provider == "claude-cli" else 3)
     if concurrency < 1 or concurrency > 8:
@@ -856,12 +871,17 @@ def main():
                             if check_provider == "claude-cli":
                                 abort_cli = True
                         else:
-                            pm["imageCheck"] = {
-                                "engine": check["engine"],
-                                "model": check["model"],
-                                "result": check["result"],
-                                "differences": check["differences"],
-                            }
+                            summary = manifest_image_check(check)
+                            if args.review_dir:
+                                # Use a fixed filename independent of the untrusted source path.
+                                key = hashlib.sha256(source_rel.encode()).hexdigest()
+                                target = args.review_dir / f"{key}-p{pnum:04d}.json"
+                                report = dict(check, source=source_rel, page=pnum, sha256=rec["sha256"])
+                                atomic(target, json.dumps(report, ensure_ascii=False, indent=2) + "\n")
+                            if summary.get("truncated"):
+                                print(f"Image review summary truncated on {source_rel} p.{pnum} "
+                                      f"({summary['reportLineCount']} report lines).", file=sys.stderr)
+                            pm["imageCheck"] = summary
 
                     if args.check_only:
                         if check and check["result"] == "differences":
