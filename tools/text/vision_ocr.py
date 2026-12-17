@@ -109,6 +109,12 @@ def source_reviewed_pages(policy, source_rel, record):
     entry = (policy.get("sourceReviewedPages") or {}).get(source_rel)
     if not entry or not entry.get("sourceSha256") or entry["sourceSha256"] != record.get("sha256"):
         return set()
+    source_path = ROOT / source_rel
+    # A materialized PDF can have changed before its manifest was refreshed.
+    if source_path.is_file():
+        with source_path.open("rb") as stream:
+            if hashlib.file_digest(stream, "sha256").hexdigest() != entry["sourceSha256"]:
+                return set()
     md_path = (ROOT / record["textPath"]).resolve()
     if not md_path.is_relative_to(DEST.resolve()):
         return set()
