@@ -83,6 +83,15 @@ class VisionQueueTest(unittest.TestCase):
                                        "--no-image-check", policy=policy)
                 self.assertEqual(calls, 1)
 
+    def test_stale_materialized_source_is_not_hidden_by_review_pin(self):
+        rel = self.add("a")
+        policy = self.review_policy(rel)
+        (self.root / rel).write_bytes(b"new PDF")
+        result, calls = self.invoke(lambda *_: "New transcription",
+                                    policy=policy, expected_exit=1)
+        self.assertEqual(calls, 0)
+        self.assertEqual(result[rel], self.manifest[rel])
+
     def test_two_sources_use_workers_in_parallel(self):
         a, b = self.add("a"), self.add("b")
         barrier = threading.Barrier(2)
