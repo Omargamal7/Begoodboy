@@ -297,6 +297,37 @@ class VisionQueueTest(unittest.TestCase):
         for source, rec in result.items():
             self.assertEqual(ocr.parse_sections(self.root / rec["textPath"])[2], Path(source).stem + ":2")
 
+    def test_full_review_survives_summary_limits(self):
+        source = self.add("long")
+        lines = [f"line {n} | old | new | mark" for n in range(45)] + ["x" * 350]
+        def cli(image, mime, model, transcription=None):
+            return self.PAGE_TEXT if transcription is None else "\n".join(lines)
+        with tempfile.TemporaryDirectory() as folder:
+            result, calls = self.invoke(cli, "--review-dir", folder)
+            self.assertEqual(calls, 2)
+            page = result[source]["pages"][0]
+            self.assertEqual(page["ocrStatus"], "needs-review")
+            summary = page["imageCheck"]
+            self.assertTrue(summary["truncated"])
+            self.assertEqual(summary["reportLineCount"], len(lines))
+            self.assertEqual(summary["differences"], lines[:40])
+            file, = Path(folder).glob("*.json")
+            report = json.loads(file.read_text())
+            self.assertEqual(report["differences"], lines)
+            self.assertEqual(report["source"], source)
+            self.assertEqual(report["sha256"], result[source]["sha256"])
+
+    def test_review_summary_marks_long_lines_and_accepts_exact_limit(self):
+        check = dict(engine="claude-cli", model="sonnet", result="differences", differences=["x" * 301])
+        summary = ocr.manifest_image_check(check)
+        self.assertTrue(summary["truncated"])
+        self.assertEqual(summary["differences"], ["x" * 300])
+        check["differences"] = ["ok"] * 40
+        self.assertEqual(ocr.manifest_image_check(check), check)
+        self.add("unsafe")
+        _, calls = self.invoke(lambda *_: "unused", "--review-dir", str(self.dest), expected_exit=2)
+        self.assertEqual(calls, 0)
+
     def test_parse_image_check(self):
         self.assertEqual(ocr.parse_image_check("NONE"), ("none", []))
         self.assertEqual(ocr.parse_image_check("```\nNONE.\n```"), ("none", []))

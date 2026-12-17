@@ -5,11 +5,19 @@ answer keys, raw CLI responses and page images outside the repository.
 
 ## Next decision
 
-Test the image reviewer on the saved two-page pilot without showing it the key.
-Check whether it catches the two wrong endings and the missing shadda. Compare
-flagged locations and false positives with the private key before scaling up.
-Retain reviewed text whenever a candidate regresses. Keep live runs within
-the authorized usage budget.
+Keep automated Arabic corrections on hold. On 2026-12-17 the Sonnet reviewer
+flagged both pages but the saved reports identified 0 of 3 seeded errors.
+The fixture reproduced the pilot at 42 checked positions using the reviewed
+transcript at 54343d8. Surrounding text and formatting differed from the pilot.
+Page 2 had 26 report lines. Page 3 reached the old 40-line cap, so the raw
+verdict on the last target is unknown. A separate blind crop test matched
+none of the three target readings in the private key. Other reported differences
+were not exhaustively adjudicated. Recheck ambiguous marks against a clearer
+source before treating them as ground truth. Keep reviewed text intact.
+
+For further comparisons, pass `--review-dir` with a private directory outside
+the checkout. Score the full reports against an independent reference. The
+shared manifest stores a bounded preview and marks truncated reports.
 
 | Work | State | Evidence or next action |
 | --- | --- | --- |
