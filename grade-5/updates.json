@@ -3,6 +3,16 @@
   "academicYear": "2026-2027",
   "announcements": [
     {
+      "id": "460185468156281834",
+      "course": "Prim5 A English AL",
+      "subject": "english",
+      "title": "Spelling Bee Competition",
+      "description": "Dear Parents of Primary 4 to 6 Students, We are pleased to announce the start of our Spelling Bee Competition! The competition will consist of three rounds: - **Round 1:** Students will be tested on the spelling words through dictation in class. - **Rounds 2 and 3:** The qualifying students will compete on stage. The first-round words will be dictated in class next Tuesday, December 22, 2026. The word list, along with a document explaining the competition, has been uploaded to Toddle. Kindly encourage your children to study the words and prepare for the competition. Best of luck to all our students! Best regards,",
+      "publishedAt": "2026-12-17T04:03:53.220Z",
+      "updatedAt": "2026-12-17T04:03:53.220Z",
+      "attachments": []
+    },
+    {
       "id": "459223145711188424",
       "course": "prim5 A Arabic",
       "subject": "arabic",
@@ -1140,6 +1150,16 @@
       "title": "Prim5 A English AL",
       "classAnnouncements": [
         {
+          "id": "460185468156281834",
+          "course": "Prim5 A English AL",
+          "subject": "english",
+          "title": "Spelling Bee Competition",
+          "description": "Dear Parents of Primary 4 to 6 Students, We are pleased to announce the start of our Spelling Bee Competition! The competition will consist of three rounds: - **Round 1:** Students will be tested on the spelling words through dictation in class. - **Rounds 2 and 3:** The qualifying students will compete on stage. The first-round words will be dictated in class next Tuesday, December 22, 2026. The word list, along with a document explaining the competition, has been uploaded to Toddle. Kindly encourage your children to study the words and prepare for the competition. Best of luck to all our students! Best regards,",
+          "publishedAt": "2026-12-17T04:03:53.220Z",
+          "updatedAt": "2026-12-17T04:03:53.220Z",
+          "attachments": []
+        },
+        {
           "id": "458118681025621911",
           "course": "Prim5 A English AL",
           "subject": "english",
@@ -1855,6 +1875,37 @@
           "title": "Gr. 5 Home Dictation 1- Regular Speed",
           "mimeType": "audio/x-m4a",
           "fileName": "Gr. 5 Home Dictation 1- Regular Speed"
+        },
+        {
+          "id": "460182134011759820",
+          "type": "FOLDER",
+          "depth": 1,
+          "parentId": null,
+          "title": "Spelling Bee"
+        },
+        {
+          "id": "460182338903510223",
+          "type": "FILE",
+          "depth": 2,
+          "parentId": "460182134011759820",
+          "title": "Look Say Cover Write Check organizer- Spelling Bee Round 1 Grade 5 List",
+          "mimeType": "application/pdf",
+          "fileName": "Look Say Cover Write Check organizer- Spelling Bee Round 1 Grade 5 List",
+          "attachmentId": "460182338664432345",
+          "pdfStatus": "archived",
+          "sourcePath": "grade-5/english/sources/toddle/general/Look Say Cover Write Check organizer- Spelling Bee Round 1 Grade 5 List_432345.pdf"
+        },
+        {
+          "id": "460182338907704528",
+          "type": "FILE",
+          "depth": 2,
+          "parentId": "460182134011759820",
+          "title": "Primary Stage Spelling Bee Competition",
+          "mimeType": "application/pdf",
+          "fileName": "Primary Stage Spelling Bee Competition",
+          "attachmentId": "460182338656043736",
+          "pdfStatus": "archived",
+          "sourcePath": "grade-5/english/sources/toddle/general/Primary Stage Spelling Bee Competition_043736.pdf"
         }
       ]
     },
@@ -2616,5 +2667,5 @@
       ]
     }
   ],
-  "syncedAt": "2026-12-16T11:14:00Z"
+  "syncedAt": "2026-12-17T07:13:47Z"
 }

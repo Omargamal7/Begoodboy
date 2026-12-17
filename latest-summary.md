@@ -4,6 +4,7 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 
 ## GRADE-6
 ### Recent Class Announcements
+- **2026-12-17 · english** — Spelling Bee Competition
 - **2026-12-15 · english** — English HW for Tomorrow
 - **2026-12-14 · mathematics** — Homework Binder Check – Class 6G
 - **2026-12-12 · mathematics** — Weekly quiz 14 December
@@ -15,7 +16,6 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 - **2026-12-08 · english** — Prompt 3- Classwork ([PDF](grade-6/english/sources/toddle/announcements/2026-12/Social Media- Argumentative_542878.pdf))
 - **2026-12-07 · english** — English Re-Exam Reminder (A Level and O Level)
 - **2026-12-07 · mathematics** — Final Reminder: Completing Missing Work for Final Grades
-- **2026-12-02 · english** — English A Level and O Level Make-Up Tests – Tuesday, December 8
 
 ### Large Attachments Skipped (>15 MB — Manual Upload Needed)
 - **arabic** — Arabic_Primary6_T1
@@ -35,7 +35,7 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 ### Course Plan Item Counts
 - **prim6 G Arabic**: 38 items
 - **prim6 G Computer**: 19 items
-- **Prim6 G English AL**: 65 items
+- **Prim6 G English AL**: 68 items
 - **prim6 G English OL**: 3 items
 - **prim6 G Mathematics**: 52 items
 - **prim6 G Religion**: 4 items
@@ -44,6 +44,7 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 
 ## GRADE-5
 ### Recent Class Announcements
+- **2026-12-17 · english** — Spelling Bee Competition
 - **2026-12-16 · arabic** — تم تحميل مراجعات الفصل الدراسي الأول لمادة اللغة العربية والدين
 - **2026-12-15 · social-studies** — دراسات اجتماعية
 - **2026-12-15 · social-studies** — دراسات اجتماعية
@@ -55,7 +56,6 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 - **2026-12-04 · science** — Weekly Materials Covered
 - **2026-12-02 · english** — A Level and O Level Make-Up Tests – Tuesday, December 8
 - **2026-11-30 · english** — Units 4 and 5 Model Answers ([PDF](grade-5/english/sources/toddle/model-answers/O-Level Assessment Book Model Answers (Units 4 & 5) - 2026-2027_038854.pdf))
-- **2026-11-29 · social-studies** — دراسات اجتماعية
 
 ### Large Attachments Skipped (>15 MB — Manual Upload Needed)
 - **english** — Gr. 5 O Level Book Term 1
@@ -63,7 +63,7 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 ### Course Plan Item Counts
 - **prim5 A Arabic**: 31 items
 - **prim5 A Computer**: 16 items
-- **Prim5 A English AL**: 64 items
+- **Prim5 A English AL**: 67 items
 - **prim5 A English OL**: 4 items
 - **prim5 A German**: 15 items
 - **prim5 A Mathematics**: 0 items
