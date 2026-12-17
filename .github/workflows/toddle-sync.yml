@@ -66,8 +66,12 @@ jobs:
       - name: Extract native text for new/changed sources (no OCR)
         if: env.CHANGED_SOURCES != '0'
         run: |
-          git sparse-checkout disable 2>/dev/null || true
-          git add grade-5 grade-6
+          # Stage downloaded files even outside the initial metadata checkout.
+          # extract.py reuses unchanged blobs and restores only cache misses.
+          git add --sparse -- grade-5 grade-6
+          git sparse-checkout set --no-cone '/*' \
+            '!/grade-5/*/sources/**/*.[pP][dD][fF]' \
+            '!/grade-6/*/sources/**/*.[pP][dD][fF]'
           sudo apt-get install -y -qq --no-install-recommends poppler-utils antiword || {
             sudo apt-get update -qq
             sudo apt-get install -y -qq --no-install-recommends poppler-utils antiword
@@ -115,4 +119,3 @@ jobs:
           else
             echo "No changes to commit."
           fi
-

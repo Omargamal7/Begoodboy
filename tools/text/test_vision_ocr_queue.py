@@ -128,6 +128,25 @@ class VisionQueueTest(unittest.TestCase):
 
     PAGE_TEXT = "This lesson explains how green plants make their own food using sunlight, water and air."
 
+    def test_targeted_force_replays_verified_pages_and_keeps_clipped_flag(self):
+        source = self.add("pilot", count=3)
+        one, two, three = self.manifest[source]["pages"]
+        one.update(method="vision-llm", quality="ok", ocrStatus="verified", reasons=[])
+        two.update(method="vision-llm", ocrStatus="needs-review", reasons=["source-text-clipped"])
+        three.update(quality="ok", reasons=[])
+        def cli(image, mime, model, transcription=None):
+            return self.PAGE_TEXT if transcription is None else "NONE"
+        result, count = self.invoke(cli, "--source", source, "--pages", "1-3", "--force")
+        self.assertEqual(count, 4)
+        self.assertEqual(result[source]["ocrPages"], [1, 2])
+        self.assertEqual(result[source]["pages"][1]["ocrStatus"], "needs-review")
+        self.assertIn("source-text-clipped", result[source]["pages"][1]["reasons"])
+        for args in (("--force",), ("--force", "--source", source),
+                     ("--force", "--source", "pilot.pdf", "--pages", "1"), ("--pages", "1")):
+            with self.subTest(args=args):
+                result, _ = self.invoke(cli, *args)
+                self.assertEqual(result[source]["pages"][0], one)
+
     def test_image_check_none_promotes_page_to_verified(self):
         a = self.add("a")
         calls = []
@@ -201,6 +220,19 @@ class VisionQueueTest(unittest.TestCase):
         self.assertEqual(first["reasons"], ["image-diff", "verify-ocr"])
         self.assertEqual(second, self.manifest[a]["pages"][1])
         self.assertIn(self.PAGE_TEXT, md.read_text())
+
+    def test_cli_accepts_single_object_or_one_terminal_result(self):
+        ok = {"type": "result", "subtype": "success", "is_error": False, "result": "page text"}
+        event = {"type": "assistant", "result": "never copy this"}
+        for reply in (ok, [event, ok]):
+            self.assertEqual(ocr.parse_cli_result(json.dumps(reply)), "page text")
+        for reply in ([], [event], [ok, event], [ok, ok], [None, ok],
+                      [event, dict(ok, is_error=True)], [dict(ok, result="")],
+                      dict(ok, subtype="error"), [dict(ok, result=12)]):
+            with self.subTest(reply=reply), self.assertRaises(RuntimeError):
+                ocr.parse_cli_result(json.dumps(reply))
+        with self.assertRaises(RuntimeError):
+            ocr.parse_cli_result("not JSON")
 
     def test_parse_image_check(self):
         self.assertEqual(ocr.parse_image_check("NONE"), ("none", []))

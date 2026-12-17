@@ -212,7 +212,9 @@ def ensure_source_materialized(filename):
         stderr=subprocess.DEVNULL,
     )
     subprocess.run(
-        ["git", "--literal-pathspecs", "checkout", "HEAD", "--", filename],
+        # Use the index. A new or replaced attachment can be staged before
+        # extraction; restoring HEAD would lose it or read the old bytes.
+        ["git", "--literal-pathspecs", "restore", "--worktree", "--ignore-skip-worktree-bits", "--", filename],
         cwd=ROOT,
         check=True,
         stdout=subprocess.DEVNULL,

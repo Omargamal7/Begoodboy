@@ -79,6 +79,34 @@ class SparseCacheTest(unittest.TestCase):
         self.run_script("validate_extraction")
         self.assertFalse((self.root / self.source).exists())
 
+    def test_staged_attachments_survive_sparse_extraction(self):
+        other = "grade-6/english/sources/unchanged.docx"
+        new = "grade-5/arabic/sources/new attachment.docx"
+        (self.root / other).parent.mkdir(parents=True)
+        shutil.copyfile(self.root / self.source, self.root / other)
+        for grade in ("grade-5", "grade-6"):
+            (self.root / grade / "updates.json").write_text("[]")
+        self.git("add", "grade-5", "grade-6")
+        self.cache()
+        self.git("add", "docs/text")
+        self.git("commit", "-qm", "Baseline with cached sources")
+        self.git("sparse-checkout", "set", "--no-cone", "/tools/", "/docs/text/manifest.json", "/grade-*/updates.json")
+        (self.root / self.source).parent.mkdir(parents=True, exist_ok=True)
+        self.set_source("New attachment")
+        shutil.copyfile(self.root / self.source, self.root / new)
+        self.set_source("Replacement text")
+        self.git("add", "--sparse", "--", "grade-5", "grade-6")
+        expected = self.git("write-tree").stdout
+        self.git("sparse-checkout", "set", "--no-cone", "/*", "!/grade-*/**/sources/")
+        for source in (self.source, new, other):
+            self.assertFalse((self.root / source).exists())
+        _, records = self.cache()
+        self.assertEqual(self.git("write-tree").stdout, expected)
+        self.assertIn("Replacement text", (self.root / self.extracted).read_text())
+        self.assertIn("New attachment", (self.root / records[new]["textPath"]).read_text())
+        self.assertFalse((self.root / other).exists())
+        self.run_script("validate_extraction")
+
     def test_toddle_refreshes_text_after_a_conflict_free_rebase(self):
         self.cache()
         self.git("add", "docs/text")
