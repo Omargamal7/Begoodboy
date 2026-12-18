@@ -1,4 +1,5 @@
 """Regression tests for sparse source provenance without cloud OCR or system tools."""
+import hashlib
 import json
 from pathlib import Path
 import shutil
@@ -51,6 +52,61 @@ class SparseCacheTest(unittest.TestCase):
         with ZipFile(self.root / self.source, "w") as docx:
             docx.writestr("word/document.xml", f'<document xmlns:w="urn:test"><w:t>{text}</w:t></document>')
 
+    def cache_legacy(self):
+        self.cache()
+        manifest = self.root / "docs/text/manifest.json"
+        records = json.loads(manifest.read_text())
+        entry = records[self.source]
+        target = self.root / self.extracted
+        target.parent.mkdir(parents=True, exist_ok=True)
+        (self.root / entry["textPath"]).rename(target)
+        entry["textPath"] = self.extracted
+        manifest.write_text(json.dumps(records))
+
+    def test_new_sidecar_sparse_reuse_preserves_hand_reviewed_text(self):
+        manifest, records = self.cache()
+        entry = records[self.source]
+        self.assertEqual(entry["textPath"], self.source + ".md")
+        sidecar = self.root / entry["textPath"]
+        sidecar.write_text(sidecar.read_text().replace("Original text", "Review retained"))
+        self.git("add", ".")
+        self.git("commit", "-qm", "Publish source sidecar")
+        self.sparsify()
+        self.assertFalse(sidecar.exists())
+        self.run_script("validate_extraction")
+        self.assertEqual(self.run_script("extract", "--needs-tools").stdout.strip(), "false")
+        self.assertIn("1 sparse-reused", self.run_script("extract").stdout)
+        self.git("sparse-checkout", "disable")
+        self.assertIn("Review retained", sidecar.read_text())
+
+    def test_reviewed_native_text_survives_reextraction_with_same_source_hash(self):
+        manifest, records = self.cache()
+        entry = records[self.source]
+        target = self.root / entry["textPath"]
+        source_review = "Exact hand-reviewed text"
+        target.write_text(target.read_text().replace("Original text", source_review))
+        policy = {"sourceReviewedPages": {self.source: {
+            "sourceSha256": entry["sha256"],
+            "pageTextSha256": {"1": hashlib.sha256(source_review.encode()).hexdigest()},
+        }}}
+        manifest.with_name("ocr-policy.json").write_text(json.dumps(policy))
+        old_page = dict(entry["pages"][0])
+        entry["version"] = 0
+        manifest.write_text(json.dumps(records))
+        _, records = self.cache()
+        self.assertIn(source_review, target.read_text())
+        self.assertEqual(records[self.source]["pages"][0], old_page)
+
+    def test_wrong_adjacent_path_is_rejected(self):
+        manifest, records = self.cache()
+        records[self.source]["textPath"] = "grade-5/arabic/sources/unrelated.pdf.md"
+        manifest.write_text(json.dumps(records))
+        for script in ("extract", "validate_extraction"):
+            result = self.run_script(script, check=False)
+            self.assertNotEqual(result.returncode, 0)
+            self.assertIn("Invalid extracted text path", result.stderr)
+        self.assertFalse((self.root / records[self.source]["textPath"]).exists())
+
     def cache(self):
         self.run_script("extract")
         path = self.root / "docs/text/manifest.json"
@@ -61,7 +117,7 @@ class SparseCacheTest(unittest.TestCase):
         self.assertFalse((self.root / self.source).exists())
 
     def test_missed_update_is_detected_without_a_push_baseline(self):
-        self.cache()
+        self.cache_legacy()
         self.set_source("Updated text")
         self.git("add", self.source)
         self.git("commit", "-qm", "Updated source without regenerating text")
@@ -87,8 +143,8 @@ class SparseCacheTest(unittest.TestCase):
         for grade in ("grade-5", "grade-6"):
             (self.root / grade / "updates.json").write_text("[]")
         self.git("add", "grade-5", "grade-6")
-        self.cache()
-        self.git("add", "docs/text")
+        self.cache_legacy()
+        self.git("add", "docs/text", "grade-6")
         self.git("commit", "-qm", "Baseline with cached sources")
         self.git("sparse-checkout", "set", "--no-cone", "/tools/", "/docs/text/manifest.json", "/grade-*/updates.json")
         (self.root / self.source).parent.mkdir(parents=True, exist_ok=True)
@@ -108,7 +164,7 @@ class SparseCacheTest(unittest.TestCase):
         self.run_script("validate_extraction")
 
     def test_toddle_refreshes_text_after_a_conflict_free_rebase(self):
-        self.cache()
+        self.cache_legacy()
         self.git("add", "docs/text")
         self.git("commit", "-qm", "Baseline generated text")
         before = self.git("rev-parse", "HEAD").stdout.strip()
@@ -121,7 +177,7 @@ class SparseCacheTest(unittest.TestCase):
         shutil.copyfile(self.root / self.source, new_source)
         self.git("add", "grade-5")
         self.cache()
-        self.git("add", "docs/text")
+        self.git("add", "docs/text", "grade-5")
         self.git("commit", "-qm", "Sync new attachment and text")
         self.assertEqual(self.cmd("bash", "tools/toddle/refresh-rebased-text.sh", before).stdout, "")
         self.git("rebase", "upstream-replacement")
@@ -150,6 +206,7 @@ class SparseCacheTest(unittest.TestCase):
         self.assertIn("processed=0 pages", result.stdout)
 
     def test_legacy_entry_and_dirty_worktree_never_bless_stale_text(self):
+        self.cache_legacy()
         manifest, entries = self.cache()
         self.assertIn("sourceBlob", entries[self.source])
         entries[self.source].pop("sourceBlob")

@@ -17,9 +17,12 @@ changed="$(git diff --name-only "$base" HEAD)"
 # Mirrors deploy-pages.yml `on.push.paths` for files bots can touch.
 site_re='^(index\.html|app/|grade-[56]/(.*/)?[^/]+\.html$|grade-[56]/(.*/)?(packs|assessments)/)'
 
-if grep -qE "$site_re" <<<"$changed"; then
+# An archived source may live in a nested packs/ or assessments/ folder.
+# These files (including Markdown sidecars) are not served by Pages.
+site_changed="$(grep -vE '^grade-[56]/[^/]+/sources/' <<<"$changed" | grep -E "$site_re" || true)"
+if [[ -n "$site_changed" ]]; then
   echo "Site files changed since ${base:0:7}:"
-  grep -E "$site_re" <<<"$changed" | sed 's/^/  /'
+  sed 's/^/  /' <<<"$site_changed"
   gh workflow run deploy-pages.yml --repo "$GITHUB_REPOSITORY" --ref main
   echo "Dispatched deploy-pages.yml on main."
 else

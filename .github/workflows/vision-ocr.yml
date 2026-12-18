@@ -90,6 +90,7 @@ jobs:
           sparse-checkout: |
             /tools/text/
             /docs/text/
+            /grade-[56]/*/sources/**/*.md
             /docs/indexes/
             /grade-5/updates.json
             /grade-6/updates.json
@@ -168,9 +169,9 @@ jobs:
       - name: Validate OCR output
         run: python3 tools/text/validate_extraction.py
 
-      - name: Commit and push validated docs/text/ output
+      - name: Commit and push validated transcript output
         run: |
-          git add docs/text
+          python3 tools/text/stage_transcripts.py
           if git diff --cached --quiet; then
             echo "No OCR changes to commit."
             exit 0

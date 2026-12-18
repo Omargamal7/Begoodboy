@@ -11,6 +11,7 @@ on:
       - 'grade-6/**/packs/**'
       - 'grade-5/**/assessments/**'
       - 'grade-6/**/assessments/**'
+      - '!grade-[56]/*/sources/**'
       - 'tools/build/stage-pages.mjs'
       - '.github/workflows/deploy-pages.yml'
   workflow_dispatch:

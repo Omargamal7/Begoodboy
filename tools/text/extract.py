@@ -33,11 +33,46 @@ def atomic(path, content):
     Path(f.name).replace(path)
 
 
+def resolve_text_path(source, text_path=None):
+    """Allow the source's exact canonical sidecar or a legacy grade text path."""
+    rel = Path(source)
+    if (rel.is_absolute() or ".." in rel.parts or len(rel.parts) < 4
+            or rel.parts[0] not in {"grade-5", "grade-6"}
+            or rel.parts[2] != "sources" or rel.suffix.lower() not in FORMATS):
+        raise ValueError(f"Invalid extraction source: {source}")
+    sidecar = Path(str(rel) + ".md")
+    target = Path(text_path) if text_path is not None else sidecar
+    legacy_root = DEST.relative_to(ROOT) / rel.parts[0] / rel.parts[1]
+    if (target.is_absolute() or ".." in target.parts or target.suffix != ".md"
+            or (target != sidecar and not target.is_relative_to(legacy_root))):
+        raise ValueError(f"Invalid extracted text path for {source}: {target}")
+    absolute = ROOT / target
+    if absolute.resolve() != ROOT.resolve() / target:
+        raise ValueError(f"Symlink in extracted text path for {source}: {target}")
+    return absolute
+
+
+def sparse_text_path(target):
+    if target.is_file():
+        return False
+    listing = output("git", "--literal-pathspecs", "ls-files", "-v", "-z",
+                     "--", target.relative_to(ROOT).as_posix())
+    return listing.startswith("S ")
+
+
+def hydrate_sparse_text(target):
+    if sparse_text_path(target):
+        ensure_source_materialized(target.relative_to(ROOT).as_posix())
+
+
 def parse_sections(md_path):
     """Parse existing page-numbered markdown into {page_num: text}."""
     if not md_path.is_file():
         return {}
-    raw = md_path.read_text(encoding="utf-8", errors="replace")
+    return parse_section_text(md_path.read_text(encoding="utf-8", errors="replace"))
+
+
+def parse_section_text(raw):
     matches = list(SECTION_RE.finditer(raw))
     out = {}
     for i, m in enumerate(matches):
@@ -115,15 +150,26 @@ def ocr(path, number):
 def extract(path, digest, ocr_pages, prior_entry=None, run_ocr=False):
     sections, metadata = [], []
     relative = path.relative_to(ROOT)
-    target = DEST / relative.parts[0] / relative.parts[1] / Path(*relative.parts[3:]).with_suffix(path.suffix.lower() + ".md")
+    target = resolve_text_path(relative, (prior_entry or {}).get("textPath"))
+    hydrate_sparse_text(target)
 
     # Preserve already-OCR'd pages when sha256 matches
     preserved_meta = {}
     preserved_text = {}
     if prior_entry and prior_entry.get("sha256") == digest:
         preserved_text = parse_sections(target)
+        policy_file = DEST / "ocr-policy.json"
+        policy = json.loads(policy_file.read_text()) if policy_file.is_file() else {}
+        reviewed = (policy.get("sourceReviewedPages") or {}).get(relative.as_posix(), {})
+        hashes = reviewed.get("pageTextSha256") or {}
+        protected = {num for num, text in preserved_text.items()
+                     if reviewed.get("sourceSha256") == digest and text and hashes.get(str(num)) ==
+                     hashlib.sha256(text.encode("utf-8")).hexdigest()}
         for p in prior_entry.get("pages", []):
-            if p.get("method") in ("ocr", "vision-llm") and p.get("page") in preserved_text:
+            if p.get("page") in preserved_text and (
+                    p.get("method") in ("ocr", "vision-llm")
+                    or p.get("ocrStatus") in ("source-reviewed", "verified")
+                    or p["page"] in protected):
                 preserved_meta[p["page"]] = dict(p)
 
     large_img_pages = pdf_large_image_pages(path)
@@ -196,7 +242,7 @@ def reusable_sparse_entry(filename, blob, excluded, entry):
         and re.fullmatch(r"[0-9a-f]{64}", digest) is not None
         and entry.get("version") == VERSION
         and isinstance(text_path, str)
-        and (ROOT / text_path).is_file()
+        and ((target := resolve_text_path(filename, text_path)).is_file() or sparse_text_path(target))
     )
 
 
@@ -303,8 +349,10 @@ def main():
         elif args.ocr_source == filename and selected != "all":
             selected = sorted(set(selected + requested))
             file_matches_ocr = True
+        target = resolve_text_path(filename, entry.get("textPath"))
+        hydrate_sparse_text(target)
         if (entry.get("sha256") != digest or entry.get("version") != VERSION or
-                not (ROOT / entry.get("textPath", "")).is_file() or selected != prior):
+                not target.is_file() or not entry.get("textPath") or selected != prior):
             entry = extract(path, digest, selected, prior_entry=entry, run_ocr=file_matches_ocr)
         if filename in dirty:
             entry.pop("sourceBlob", None)

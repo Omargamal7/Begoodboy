@@ -106,7 +106,8 @@ jobs:
               node tools/index/build-indexes.mjs --check
               node tools/check/academic-index.mjs
               python3 -I tools/check/content-links.py --materialize-referenced-pdfs
-              git add docs/text docs/indexes README.md index.html
+              python3 tools/text/stage_transcripts.py
+              git add docs/indexes README.md index.html
               if ! git diff --cached --quiet; then
                 git commit --amend --no-edit
               fi
