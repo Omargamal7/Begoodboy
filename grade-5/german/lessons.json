@@ -1,0 +1,1504 @@
+{
+  "sourceCommit": "525f0cc4a681d479b446d3d519f404e9b2f8cd4a",
+  "grade": 5,
+  "subject": "german",
+  "language": "de",
+  "term": 1,
+  "idRule": "Existing authored lesson and exercise IDs are retained exactly. Proposed booklet topic IDs use grade/subject/term, observed unit namespace, and zero-padded source topic number; the one unnumbered number extension has a namespaced topic slug. Numbering resets in Lektion 1.",
+  "pageNumbering": "pdfPages and pdfPageRanges are physical positions, 1-based and inclusive. printedPages are observed printed page labels or matched full duplicates, deduplicated. No uniform PDF-to-print offset was applied. Prefer the more complete scan in duplicate groups; no original page is removed.",
+  "sources": {
+    "booklet": {
+      "sourcePath": "grade-5/german/sources/books/booklet-term1.pdf",
+      "pdfPageCount": 119,
+      "sha256": "b407d3c35c0811249d3d84798550f051bf20b5a10f08926e06919486f7a99ce2",
+      "role": "Photographed school booklet, includes Allgemeine Wiederholung, Lektion 1 and quiz appendix"
+    },
+    "answerKey": {
+      "sourcePath": "grade-5/german/sources/model-answers/revision/2026-10/booklet-answers-exercises-01-22.pdf",
+      "pdfPageCount": 27,
+      "sha256": "1a1a3e134b9315a96935be5c953ee0e2f5b23d06ca0320cc64cd51209434d16a",
+      "role": "Separate keyed Allgemeine Wiederholung excerpt; exercise numbering resets later in the main booklet"
+    }
+  },
+  "evidence": {
+    "authoredLessonsPath": "app/activities/grade-5/german-revision/lessons.json",
+    "authoredExerciseBankPath": "app/activities/grade-5/german-revision/data.json",
+    "activityPath": "grade-5/german/packs/october-revision.html",
+    "method": "Full visual pass through the exact original PDF and companion key; headings, boundaries, exercise numbers, and representative repeated-image pairs checked. Native extraction was not used and no OCR ran."
+  },
+  "sections": [
+    {
+      "id": "review",
+      "title": "Allgemeine Wiederholung",
+      "titleEvidence": "Answer key PDF p2; the photographed scan omits this opening page",
+      "pdfPageRanges": [
+        [
+          1,
+          56
+        ]
+      ],
+      "visiblePrintedPageRange": [
+        4,
+        53
+      ]
+    },
+    {
+      "id": "lektion-01",
+      "title": "Mini Deutsch 5 · Lektion 1 · Die Tierwelt",
+      "titleEvidence": "Booklet PDF pp57–58",
+      "pdfPageRanges": [
+        [
+          57,
+          116
+        ]
+      ],
+      "visiblePrintedPageRange": [
+        54,
+        107
+      ]
+    },
+    {
+      "id": "quiz-appendix",
+      "title": "Quiz-Heft / Quiz-Noten / quiz sheets",
+      "titleEvidence": "Booklet PDF pp117–119",
+      "pdfPageRanges": [
+        [
+          117,
+          119
+        ]
+      ],
+      "visiblePrintedPageRange": [
+        108,
+        110
+      ],
+      "lesson": false,
+      "notes": "Not curriculum rows; last leaf includes filled-in quiz material and was not transcribed."
+    }
+  ],
+  "bookletTopics": [
+    {
+      "id": "g5-german-t1-review-s01",
+      "unitId": "review",
+      "printedSectionNumber": 1,
+      "title": "Fragen nach dem Namen",
+      "sourcePath": "grade-5/german/sources/books/booklet-term1.pdf",
+      "pdfPages": [
+        1,
+        2
+      ],
+      "pdfPageRanges": [
+        [
+          1,
+          2
+        ]
+      ],
+      "printedPages": [
+        4,
+        5
+      ],
+      "preferredPdfPages": [
+        1,
+        2
+      ],
+      "exactPageMappingStatus": "verified-from-source-images",
+      "evidence": {
+        "originalHeadingPdfPage": null,
+        "originalHeadingAnswerKeyPdfPage": 3
+      },
+      "companionAnswerKey": {
+        "sourcePath": "grade-5/german/sources/model-answers/revision/2026-10/booklet-answers-exercises-01-22.pdf",
+        "pdfPageRanges": [
+          [
+            3,
+            6
+          ]
+        ],
+        "printedPages": null,
+        "printedPagesStatus": "not established for separate key; these are physical positions"
+      },
+      "notes": "Standalone booklet starts at Übung 2. Intro heading and Übung 1 are available in separate key p3–4; their positions in this cropped booklet are absent, not inferred."
+    },
+    {
+      "id": "g5-german-t1-review-s02",
+      "unitId": "review",
+      "printedSectionNumber": 2,
+      "title": "Begrüßen / Abschied",
+      "sourcePath": "grade-5/german/sources/books/booklet-term1.pdf",
+      "pdfPages": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "pdfPageRanges": [
+        [
+          3,
+          6
+        ]
+      ],
+      "printedPages": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "preferredPdfPages": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "exactPageMappingStatus": "verified-from-source-images",
+      "evidence": {
+        "originalHeadingPdfPage": 3,
+        "originalHeadingAnswerKeyPdfPage": null
+      },
+      "companionAnswerKey": {
+        "sourcePath": "grade-5/german/sources/model-answers/revision/2026-10/booklet-answers-exercises-01-22.pdf",
+        "pdfPageRanges": [
+          [
+            7,
+            10
+          ]
+        ],
+        "printedPages": null,
+        "printedPagesStatus": "not established for separate key; these are physical positions"
+      }
+    },
+    {
+      "id": "g5-german-t1-review-s03",
+      "unitId": "review",
+      "printedSectionNumber": 3,
+      "title": "Fragen nach dem Befinden",
+      "sourcePath": "grade-5/german/sources/books/booklet-term1.pdf",
+      "pdfPages": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "pdfPageRanges": [
+        [
+          7,
+          10
+        ]
+      ],
+      "printedPages": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "preferredPdfPages": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "exactPageMappingStatus": "verified-from-source-images",
+      "evidence": {
+        "originalHeadingPdfPage": 7,
+        "originalHeadingAnswerKeyPdfPage": null
+      },
+      "companionAnswerKey": {
+        "sourcePath": "grade-5/german/sources/model-answers/revision/2026-10/booklet-answers-exercises-01-22.pdf",
+        "pdfPageRanges": [
+          [
+            11,
+            14
+          ]
+        ],
+        "printedPages": null,
+        "printedPagesStatus": "not established for separate key; these are physical positions"
+      }
+    },
+    {
+      "id": "g5-german-t1-review-s04",
+      "unitId": "review",
+      "printedSectionNumber": 4,
+      "title": "Ja, Nein-Fragen nach dem Namen",
+      "sourcePath": "grade-5/german/sources/books/booklet-term1.pdf",
+      "pdfPages": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "pdfPageRanges": [
+        [
+          11,
+          16
+        ]
+      ],
+      "printedPages": [
+        14,
+        15,
+        16,
+        17
+      ],
+      "preferredPdfPages": [
+        11,
+        12,
+        15,
+        16
+      ],
+      "exactPageMappingStatus": "verified-from-source-images",
+      "evidence": {
+        "originalHeadingPdfPage": 11,
+        "originalHeadingAnswerKeyPdfPage": null
+      },
+      "companionAnswerKey": {
+        "sourcePath": "grade-5/german/sources/model-answers/revision/2026-10/booklet-answers-exercises-01-22.pdf",
+        "pdfPageRanges": [
+          [
+            15,
+            18
+          ]
+        ],
+        "printedPages": null,
+        "printedPagesStatus": "not established for separate key; these are physical positions"
+      },
+      "notes": "Physical 13 and 15 are alternate scans of printed 16; physical 14 and 16 are alternate scans of printed 17."
+    },
+    {
+      "id": "g5-german-t1-review-s05",
+      "unitId": "review",
+      "printedSectionNumber": 5,
+      "title": "die Zahlen (0–12)",
+      "sourcePath": "grade-5/german/sources/books/booklet-term1.pdf",
+      "pdfPages": [
+        17,
+        18,
+        19
+      ],
+      "pdfPageRanges": [
+        [
+          17,
+          19
+        ]
+      ],
+      "printedPages": [
+        18,
+        19,
+        20
+      ],
+      "preferredPdfPages": [
+        17,
+        18,
+        19
+      ],
+      "exactPageMappingStatus": "verified-from-source-images",
+      "evidence": {
+        "originalHeadingPdfPage": 17,
+        "originalHeadingAnswerKeyPdfPage": null
+      },
+      "companionAnswerKey": {
+        "sourcePath": "grade-5/german/sources/model-answers/revision/2026-10/booklet-answers-exercises-01-22.pdf",
+        "pdfPageRanges": [
+          [
+            19,
+            21
+          ]
+        ],
+        "printedPages": null,
+        "printedPagesStatus": "not established for separate key; these are physical positions"
+      }
+    },
+    {
+      "id": "g5-german-t1-review-s06",
+      "unitId": "review",
+      "printedSectionNumber": 6,
+      "title": "Fragen nach dem Alter",
+      "sourcePath": "grade-5/german/sources/books/booklet-term1.pdf",
+      "pdfPages": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "pdfPageRanges": [
+        [
+          20,
+          25
+        ]
+      ],
+      "printedPages": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "preferredPdfPages": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "exactPageMappingStatus": "verified-from-source-images",
+      "evidence": {
+        "originalHeadingPdfPage": 20,
+        "originalHeadingAnswerKeyPdfPage": null
+      },
+      "companionAnswerKey": {
+        "sourcePath": "grade-5/german/sources/model-answers/revision/2026-10/booklet-answers-exercises-01-22.pdf",
+        "pdfPageRanges": [
+          [
+            22,
+            27
+          ]
+        ],
+        "printedPages": null,
+        "printedPagesStatus": "not established for separate key; these are physical positions"
+      }
+    },
+    {
+      "id": "g5-german-t1-review-numbers-13-20",
+      "unitId": "review",
+      "printedSectionNumber": null,
+      "title": "die Zahlen (13–20)",
+      "sourcePath": "grade-5/german/sources/books/booklet-term1.pdf",
+      "pdfPages": [
+        26,
+        27,
+        28,
+        29
+      ],
+      "pdfPageRanges": [
+        [
+          26,
+          29
+        ]
+      ],
+      "printedPages": [
+        27,
+        28,
+        29,
+        30
+      ],
+      "preferredPdfPages": [
+        26,
+        27,
+        28,
+        29
+      ],
+      "exactPageMappingStatus": "verified-from-source-images",
+      "evidence": {
+        "originalHeadingPdfPage": 26,
+        "originalHeadingAnswerKeyPdfPage": null
+      },
+      "notes": "Unnumbered follow-on heading; its exercises include a number sequence and arithmetic. Not included in the Exercises 1–22 key."
+    },
+    {
+      "id": "g5-german-t1-review-s07",
+      "unitId": "review",
+      "printedSectionNumber": 7,
+      "title": "die Familie",
+      "sourcePath": "grade-5/german/sources/books/booklet-term1.pdf",
+      "pdfPages": [
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "pdfPageRanges": [
+        [
+          30,
+          34
+        ]
+      ],
+      "printedPages": [
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "preferredPdfPages": [
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "exactPageMappingStatus": "verified-from-source-images",
+      "evidence": {
+        "originalHeadingPdfPage": 30,
+        "originalHeadingAnswerKeyPdfPage": null
+      }
+    },
+    {
+      "id": "g5-german-t1-review-s08",
+      "unitId": "review",
+      "printedSectionNumber": 8,
+      "title": "Farben",
+      "sourcePath": "grade-5/german/sources/books/booklet-term1.pdf",
+      "pdfPages": [
+        35,
+        36
+      ],
+      "pdfPageRanges": [
+        [
+          35,
+          36
+        ]
+      ],
+      "printedPages": [
+        36,
+        37
+      ],
+      "preferredPdfPages": [
+        35,
+        36
+      ],
+      "exactPageMappingStatus": "verified-from-source-images",
+      "evidence": {
+        "originalHeadingPdfPage": 35,
+        "originalHeadingAnswerKeyPdfPage": null
+      }
+    },
+    {
+      "id": "g5-german-t1-review-s09",
+      "unitId": "review",
+      "printedSectionNumber": 9,
+      "title": "Schulsachen",
+      "sourcePath": "grade-5/german/sources/books/booklet-term1.pdf",
+      "pdfPages": [
+        37,
+        38,
+        39
+      ],
+      "pdfPageRanges": [
+        [
+          37,
+          39
+        ]
+      ],
+      "printedPages": [
+        38,
+        39,
+        40
+      ],
+      "preferredPdfPages": [
+        37,
+        38,
+        39
+      ],
+      "exactPageMappingStatus": "verified-from-source-images",
+      "evidence": {
+        "originalHeadingPdfPage": 37,
+        "originalHeadingAnswerKeyPdfPage": null
+      }
+    },
+    {
+      "id": "g5-german-t1-review-s10",
+      "unitId": "review",
+      "printedSectionNumber": 10,
+      "title": "Alphabet",
+      "sourcePath": "grade-5/german/sources/books/booklet-term1.pdf",
+      "pdfPages": [
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47
+      ],
+      "pdfPageRanges": [
+        [
+          40,
+          47
+        ]
+      ],
+      "printedPages": [
+        41,
+        42,
+        43,
+        44
+      ],
+      "preferredPdfPages": [
+        40,
+        45,
+        46,
+        47
+      ],
+      "exactPageMappingStatus": "verified-from-source-images",
+      "evidence": {
+        "originalHeadingPdfPage": 40,
+        "originalHeadingAnswerKeyPdfPage": null
+      },
+      "notes": "Includes the alphabet, umlaut examples and Laute. Printed 42–43 each appear three times, including cropped scans."
+    },
+    {
+      "id": "g5-german-t1-review-s11",
+      "unitId": "review",
+      "printedSectionNumber": 11,
+      "title": "Mein Haus & Mein Land",
+      "sourcePath": "grade-5/german/sources/books/booklet-term1.pdf",
+      "pdfPages": [
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56
+      ],
+      "pdfPageRanges": [
+        [
+          48,
+          56
+        ]
+      ],
+      "printedPages": [
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "preferredPdfPages": [
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56
+      ],
+      "exactPageMappingStatus": "verified-from-source-images",
+      "evidence": {
+        "originalHeadingPdfPage": 48,
+        "originalHeadingAnswerKeyPdfPage": null
+      }
+    },
+    {
+      "id": "g5-german-t1-lektion-01-s01",
+      "unitId": "lektion-01",
+      "printedSectionNumber": 1,
+      "title": "Die Bauernhoftiere",
+      "sourcePath": "grade-5/german/sources/books/booklet-term1.pdf",
+      "pdfPages": [
+        58,
+        59,
+        60,
+        65,
+        67
+      ],
+      "pdfPageRanges": [
+        [
+          58,
+          60
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          67,
+          67
+        ]
+      ],
+      "printedPages": [
+        55,
+        56,
+        57,
+        58
+      ],
+      "preferredPdfPages": [
+        58,
+        59,
+        60,
+        67
+      ],
+      "exactPageMappingStatus": "verified-from-source-images",
+      "evidence": {
+        "originalHeadingPdfPage": 58,
+        "originalHeadingAnswerKeyPdfPage": null
+      },
+      "notes": "Physical 65 is a cropped alternate of printed 58; full image at physical 67."
+    },
+    {
+      "id": "g5-german-t1-lektion-01-s02",
+      "unitId": "lektion-01",
+      "printedSectionNumber": 2,
+      "title": "Pluralformen",
+      "sourcePath": "grade-5/german/sources/books/booklet-term1.pdf",
+      "pdfPages": [
+        61,
+        62,
+        63,
+        64,
+        66,
+        68,
+        69,
+        70,
+        71,
+        72
+      ],
+      "pdfPageRanges": [
+        [
+          61,
+          64
+        ],
+        [
+          66,
+          66
+        ],
+        [
+          68,
+          72
+        ]
+      ],
+      "printedPages": [
+        59,
+        60,
+        61,
+        62,
+        63
+      ],
+      "preferredPdfPages": [
+        68,
+        69,
+        70,
+        71,
+        72
+      ],
+      "exactPageMappingStatus": "verified-from-source-images",
+      "evidence": {
+        "originalHeadingPdfPage": 68,
+        "originalHeadingAnswerKeyPdfPage": null
+      },
+      "notes": "Physical 61–64 and 66 repeat or crop printed 59 (content matched to full scan 68); 66 also shows a sliver of facing printed 58. Printed 63 contains Fragen nach Tiere before the numbered nominative section."
+    },
+    {
+      "id": "g5-german-t1-lektion-01-s03",
+      "unitId": "lektion-01",
+      "printedSectionNumber": 3,
+      "title": "Indefinite articles in the nominative",
+      "sourcePath": "grade-5/german/sources/books/booklet-term1.pdf",
+      "pdfPages": [
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79
+      ],
+      "pdfPageRanges": [
+        [
+          73,
+          79
+        ]
+      ],
+      "printedPages": [
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70
+      ],
+      "preferredPdfPages": [
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79
+      ],
+      "exactPageMappingStatus": "verified-from-source-images",
+      "evidence": {
+        "originalHeadingPdfPage": 73,
+        "originalHeadingAnswerKeyPdfPage": null
+      },
+      "notes": "English topic description, not a verbatim reading of the blurred red heading; the Nominativ table and Ein/Eine examples verify the topic."
+    },
+    {
+      "id": "g5-german-t1-lektion-01-s04",
+      "unitId": "lektion-01",
+      "printedSectionNumber": 4,
+      "title": "Akkusativ: Es gibt + Akkusativ",
+      "sourcePath": "grade-5/german/sources/books/booklet-term1.pdf",
+      "pdfPages": [
+        80,
+        81,
+        82,
+        83,
+        84,
+        85
+      ],
+      "pdfPageRanges": [
+        [
+          80,
+          85
+        ]
+      ],
+      "printedPages": [
+        71,
+        72,
+        73,
+        74,
+        75,
+        76
+      ],
+      "preferredPdfPages": [
+        80,
+        81,
+        82,
+        83,
+        84,
+        85
+      ],
+      "exactPageMappingStatus": "verified-from-source-images",
+      "evidence": {
+        "originalHeadingPdfPage": 80,
+        "originalHeadingAnswerKeyPdfPage": null
+      }
+    },
+    {
+      "id": "g5-german-t1-lektion-01-s05",
+      "unitId": "lektion-01",
+      "printedSectionNumber": 5,
+      "title": "Negation mit kein",
+      "sourcePath": "grade-5/german/sources/books/booklet-term1.pdf",
+      "pdfPages": [
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93
+      ],
+      "pdfPageRanges": [
+        [
+          86,
+          93
+        ]
+      ],
+      "printedPages": [
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84
+      ],
+      "preferredPdfPages": [
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93
+      ],
+      "exactPageMappingStatus": "verified-from-source-images",
+      "evidence": {
+        "originalHeadingPdfPage": 86,
+        "originalHeadingAnswerKeyPdfPage": null
+      }
+    },
+    {
+      "id": "g5-german-t1-lektion-01-s06",
+      "unitId": "lektion-01",
+      "printedSectionNumber": 6,
+      "title": "Akkusativ: verbs and definite articles",
+      "sourcePath": "grade-5/german/sources/books/booklet-term1.pdf",
+      "pdfPages": [
+        94,
+        95,
+        96
+      ],
+      "pdfPageRanges": [
+        [
+          94,
+          96
+        ]
+      ],
+      "printedPages": [
+        85,
+        86,
+        87
+      ],
+      "preferredPdfPages": [
+        94,
+        95,
+        96
+      ],
+      "exactPageMappingStatus": "verified-from-source-images",
+      "evidence": {
+        "originalHeadingPdfPage": 94,
+        "originalHeadingAnswerKeyPdfPage": null
+      },
+      "notes": "Printed heading is Akkusativ, repeated as numbered topic 6; the expanded title describes the verb table and definite-article drills."
+    },
+    {
+      "id": "g5-german-t1-lektion-01-s07",
+      "unitId": "lektion-01",
+      "printedSectionNumber": 7,
+      "title": "der Dativ",
+      "sourcePath": "grade-5/german/sources/books/booklet-term1.pdf",
+      "pdfPages": [
+        97,
+        98,
+        99,
+        100,
+        101
+      ],
+      "pdfPageRanges": [
+        [
+          97,
+          101
+        ]
+      ],
+      "printedPages": [
+        88,
+        89,
+        90,
+        91,
+        92
+      ],
+      "preferredPdfPages": [
+        97,
+        98,
+        99,
+        100,
+        101
+      ],
+      "exactPageMappingStatus": "verified-from-source-images",
+      "evidence": {
+        "originalHeadingPdfPage": 97,
+        "originalHeadingAnswerKeyPdfPage": null
+      }
+    },
+    {
+      "id": "g5-german-t1-lektion-01-s08",
+      "unitId": "lektion-01",
+      "printedSectionNumber": 8,
+      "title": "Die Wildtiere",
+      "sourcePath": "grade-5/german/sources/books/booklet-term1.pdf",
+      "pdfPages": [
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110
+      ],
+      "pdfPageRanges": [
+        [
+          102,
+          110
+        ]
+      ],
+      "printedPages": [
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101
+      ],
+      "preferredPdfPages": [
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110
+      ],
+      "exactPageMappingStatus": "verified-from-source-images",
+      "evidence": {
+        "originalHeadingPdfPage": 102,
+        "originalHeadingAnswerKeyPdfPage": null
+      },
+      "notes": "Includes Lesen and related animal mini-dialogue pages before numbered topic 9."
+    },
+    {
+      "id": "g5-german-t1-lektion-01-s09",
+      "unitId": "lektion-01",
+      "printedSectionNumber": 9,
+      "title": "Animal pronouns: er / es / sie",
+      "sourcePath": "grade-5/german/sources/books/booklet-term1.pdf",
+      "pdfPages": [
+        111,
+        112,
+        113
+      ],
+      "pdfPageRanges": [
+        [
+          111,
+          113
+        ]
+      ],
+      "printedPages": [
+        102,
+        103,
+        104
+      ],
+      "preferredPdfPages": [
+        111,
+        112,
+        113
+      ],
+      "exactPageMappingStatus": "verified-from-source-images",
+      "evidence": {
+        "originalHeadingPdfPage": 111,
+        "originalHeadingAnswerKeyPdfPage": null
+      },
+      "notes": "Topic verified from visibly highlighted pronoun examples and exercise. English topic description; exact red heading text is not established."
+    },
+    {
+      "id": "g5-german-t1-lektion-01-s10",
+      "unitId": "lektion-01",
+      "printedSectionNumber": 10,
+      "title": "Adjektive",
+      "sourcePath": "grade-5/german/sources/books/booklet-term1.pdf",
+      "pdfPages": [
+        114,
+        115,
+        116
+      ],
+      "pdfPageRanges": [
+        [
+          114,
+          116
+        ]
+      ],
+      "printedPages": [
+        105,
+        106,
+        107
+      ],
+      "preferredPdfPages": [
+        114,
+        115,
+        116
+      ],
+      "exactPageMappingStatus": "verified-from-source-images",
+      "evidence": {
+        "originalHeadingPdfPage": 114,
+        "originalHeadingAnswerKeyPdfPage": null
+      }
+    }
+  ],
+  "authoredRevisionLessons": [
+    {
+      "id": "names",
+      "title": "Names: ich, Herr and Frau",
+      "sourceConfigPath": "app/activities/grade-5/german-revision/lessons.json",
+      "publishedActivityPath": "grade-5/german/packs/october-revision.html",
+      "directBookletTopicId": "g5-german-t1-review-s01",
+      "exactPageMappingStatus": "Verified topic block, not a claim that every activity sentence occurs in the photographed booklet",
+      "booklet": {
+        "sourcePath": "grade-5/german/sources/books/booklet-term1.pdf",
+        "pdfPageRanges": [
+          [
+            1,
+            2
+          ]
+        ],
+        "printedPages": [
+          4,
+          5
+        ]
+      },
+      "answerKey": {
+        "sourcePath": "grade-5/german/sources/model-answers/revision/2026-10/booklet-answers-exercises-01-22.pdf",
+        "pdfPageRanges": [
+          [
+            3,
+            6
+          ]
+        ],
+        "printedPages": null,
+        "printedPagesStatus": "not established for separate key; these are physical positions"
+      }
+    },
+    {
+      "id": "greetings",
+      "title": "Hello, goodbye and the time of day",
+      "sourceConfigPath": "app/activities/grade-5/german-revision/lessons.json",
+      "publishedActivityPath": "grade-5/german/packs/october-revision.html",
+      "directBookletTopicId": "g5-german-t1-review-s02",
+      "exactPageMappingStatus": "Verified topic block, not a claim that every activity sentence occurs in the photographed booklet",
+      "booklet": {
+        "sourcePath": "grade-5/german/sources/books/booklet-term1.pdf",
+        "pdfPageRanges": [
+          [
+            3,
+            6
+          ]
+        ],
+        "printedPages": [
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "answerKey": {
+        "sourcePath": "grade-5/german/sources/model-answers/revision/2026-10/booklet-answers-exercises-01-22.pdf",
+        "pdfPageRanges": [
+          [
+            7,
+            10
+          ]
+        ],
+        "printedPages": null,
+        "printedPagesStatus": "not established for separate key; these are physical positions"
+      }
+    },
+    {
+      "id": "wellbeing",
+      "title": "How are you?",
+      "sourceConfigPath": "app/activities/grade-5/german-revision/lessons.json",
+      "publishedActivityPath": "grade-5/german/packs/october-revision.html",
+      "directBookletTopicId": "g5-german-t1-review-s03",
+      "exactPageMappingStatus": "Verified topic block, not a claim that every activity sentence occurs in the photographed booklet",
+      "booklet": {
+        "sourcePath": "grade-5/german/sources/books/booklet-term1.pdf",
+        "pdfPageRanges": [
+          [
+            7,
+            10
+          ]
+        ],
+        "printedPages": [
+          10,
+          11,
+          12,
+          13
+        ]
+      },
+      "answerKey": {
+        "sourcePath": "grade-5/german/sources/model-answers/revision/2026-10/booklet-answers-exercises-01-22.pdf",
+        "pdfPageRanges": [
+          [
+            11,
+            14
+          ]
+        ],
+        "printedPages": null,
+        "printedPagesStatus": "not established for separate key; these are physical positions"
+      }
+    },
+    {
+      "id": "yes-no",
+      "title": "Ja, Nein and nicht",
+      "sourceConfigPath": "app/activities/grade-5/german-revision/lessons.json",
+      "publishedActivityPath": "grade-5/german/packs/october-revision.html",
+      "directBookletTopicId": "g5-german-t1-review-s04",
+      "exactPageMappingStatus": "Verified topic block, not a claim that every activity sentence occurs in the photographed booklet",
+      "booklet": {
+        "sourcePath": "grade-5/german/sources/books/booklet-term1.pdf",
+        "pdfPageRanges": [
+          [
+            11,
+            16
+          ]
+        ],
+        "printedPages": [
+          14,
+          15,
+          16,
+          17
+        ]
+      },
+      "answerKey": {
+        "sourcePath": "grade-5/german/sources/model-answers/revision/2026-10/booklet-answers-exercises-01-22.pdf",
+        "pdfPageRanges": [
+          [
+            15,
+            18
+          ]
+        ],
+        "printedPages": null,
+        "printedPagesStatus": "not established for separate key; these are physical positions"
+      }
+    },
+    {
+      "id": "numbers",
+      "title": "Numbers 1–12",
+      "sourceConfigPath": "app/activities/grade-5/german-revision/lessons.json",
+      "publishedActivityPath": "grade-5/german/packs/october-revision.html",
+      "directBookletTopicId": "g5-german-t1-review-s05",
+      "exactPageMappingStatus": "Verified topic block, not a claim that every activity sentence occurs in the photographed booklet",
+      "booklet": {
+        "sourcePath": "grade-5/german/sources/books/booklet-term1.pdf",
+        "pdfPageRanges": [
+          [
+            17,
+            19
+          ]
+        ],
+        "printedPages": [
+          18,
+          19,
+          20
+        ]
+      },
+      "answerKey": {
+        "sourcePath": "grade-5/german/sources/model-answers/revision/2026-10/booklet-answers-exercises-01-22.pdf",
+        "pdfPageRanges": [
+          [
+            19,
+            21
+          ]
+        ],
+        "printedPages": null,
+        "printedPagesStatus": "not established for separate key; these are physical positions"
+      }
+    },
+    {
+      "id": "age",
+      "title": "Ask and say an age",
+      "sourceConfigPath": "app/activities/grade-5/german-revision/lessons.json",
+      "publishedActivityPath": "grade-5/german/packs/october-revision.html",
+      "directBookletTopicId": "g5-german-t1-review-s06",
+      "exactPageMappingStatus": "Verified topic block, not a claim that every activity sentence occurs in the photographed booklet",
+      "booklet": {
+        "sourcePath": "grade-5/german/sources/books/booklet-term1.pdf",
+        "pdfPageRanges": [
+          [
+            20,
+            25
+          ]
+        ],
+        "printedPages": [
+          21,
+          22,
+          23,
+          24,
+          25,
+          26
+        ]
+      },
+      "answerKey": {
+        "sourcePath": "grade-5/german/sources/model-answers/revision/2026-10/booklet-answers-exercises-01-22.pdf",
+        "pdfPageRanges": [
+          [
+            22,
+            27
+          ]
+        ],
+        "printedPages": null,
+        "printedPagesStatus": "not established for separate key; these are physical positions"
+      }
+    }
+  ],
+  "authoredBookletExercises": {
+    "sourceConfigPath": "app/activities/grade-5/german-revision/data.json",
+    "sourcePath": "grade-5/german/sources/model-answers/revision/2026-10/booklet-answers-exercises-01-22.pdf",
+    "correspondingBookletPath": "grade-5/german/sources/books/booklet-term1.pdf",
+    "items": [
+      {
+        "id": "book-01",
+        "exerciseNumber": 1,
+        "title": "Booklet · Übung 1. Answer the questions using the picture labels",
+        "answerKeyPdfPage": 4,
+        "answerKeyPrintedPage": null,
+        "bookletPdfPages": [],
+        "bookletPrintedPage": null,
+        "exactBookletMappingStatus": "not-present-in-the-photographed-booklet; present-in-the-separate-key"
+      },
+      {
+        "id": "book-02",
+        "exerciseNumber": 2,
+        "title": "Booklet · Übung 2. Build the name questions",
+        "answerKeyPdfPage": 5,
+        "answerKeyPrintedPage": null,
+        "bookletPdfPages": [
+          1
+        ],
+        "bookletPrintedPage": 4,
+        "exactBookletMappingStatus": "verified-by-matching-exercise-headers-and-content"
+      },
+      {
+        "id": "book-03",
+        "exerciseNumber": 3,
+        "title": "Booklet · Übung 3. Order the sentences",
+        "answerKeyPdfPage": 6,
+        "answerKeyPrintedPage": null,
+        "bookletPdfPages": [
+          2
+        ],
+        "bookletPrintedPage": 5,
+        "exactBookletMappingStatus": "verified-by-matching-exercise-headers-and-content"
+      },
+      {
+        "id": "book-04",
+        "exerciseNumber": 4,
+        "title": "Booklet · Übung 4. Match the farewell pictures",
+        "answerKeyPdfPage": 8,
+        "answerKeyPrintedPage": null,
+        "bookletPdfPages": [
+          4
+        ],
+        "bookletPrintedPage": 7,
+        "exactBookletMappingStatus": "verified-by-matching-exercise-headers-and-content"
+      },
+      {
+        "id": "book-05",
+        "exerciseNumber": 5,
+        "title": "Booklet · Übung 5. Match six greeting and farewell pictures",
+        "answerKeyPdfPage": 9,
+        "answerKeyPrintedPage": null,
+        "bookletPdfPages": [
+          5
+        ],
+        "bookletPrintedPage": 8,
+        "exactBookletMappingStatus": "verified-by-matching-exercise-headers-and-content"
+      },
+      {
+        "id": "book-06",
+        "exerciseNumber": 6,
+        "title": "Booklet · Übung 6. Complete Hana and Mariam’s dialogue",
+        "answerKeyPdfPage": 9,
+        "answerKeyPrintedPage": null,
+        "bookletPdfPages": [
+          5
+        ],
+        "bookletPrintedPage": 8,
+        "exactBookletMappingStatus": "verified-by-matching-exercise-headers-and-content"
+      },
+      {
+        "id": "book-07",
+        "exerciseNumber": 7,
+        "title": "Booklet · Übung 7. Order the time-of-day and greeting phrases",
+        "answerKeyPdfPage": 10,
+        "answerKeyPrintedPage": null,
+        "bookletPdfPages": [
+          6
+        ],
+        "bookletPrintedPage": 9,
+        "exactBookletMappingStatus": "verified-by-matching-exercise-headers-and-content"
+      },
+      {
+        "id": "book-08",
+        "exerciseNumber": 8,
+        "title": "Booklet · Übung 8. Complete Ali and Omar’s dialogue",
+        "answerKeyPdfPage": 10,
+        "answerKeyPrintedPage": null,
+        "bookletPdfPages": [
+          6
+        ],
+        "bookletPrintedPage": 9,
+        "exactBookletMappingStatus": "verified-by-matching-exercise-headers-and-content"
+      },
+      {
+        "id": "book-09",
+        "exerciseNumber": 9,
+        "title": "Booklet · Übung 9. Match the four wellbeing pictures",
+        "answerKeyPdfPage": 12,
+        "answerKeyPrintedPage": null,
+        "bookletPdfPages": [
+          8
+        ],
+        "bookletPrintedPage": 11,
+        "exactBookletMappingStatus": "verified-by-matching-exercise-headers-and-content"
+      },
+      {
+        "id": "book-10",
+        "exerciseNumber": 10,
+        "title": "Booklet · Übung 10. Match another four wellbeing pictures",
+        "answerKeyPdfPage": 12,
+        "answerKeyPrintedPage": null,
+        "bookletPdfPages": [
+          8
+        ],
+        "bookletPrintedPage": 11,
+        "exactBookletMappingStatus": "verified-by-matching-exercise-headers-and-content"
+      },
+      {
+        "id": "book-11",
+        "exerciseNumber": 11,
+        "title": "Booklet · Übung 11. Match every phrase to its picture",
+        "answerKeyPdfPage": 13,
+        "answerKeyPrintedPage": null,
+        "bookletPdfPages": [
+          9
+        ],
+        "bookletPrintedPage": 12,
+        "exactBookletMappingStatus": "verified-by-matching-exercise-headers-and-content"
+      },
+      {
+        "id": "book-12",
+        "exerciseNumber": 12,
+        "title": "Booklet · Übung 12. Order six sentences",
+        "answerKeyPdfPage": 14,
+        "answerKeyPrintedPage": null,
+        "bookletPdfPages": [
+          10
+        ],
+        "bookletPrintedPage": 13,
+        "exactBookletMappingStatus": "verified-by-matching-exercise-headers-and-content"
+      },
+      {
+        "id": "book-13",
+        "exerciseNumber": 13,
+        "title": "Booklet · Übung 13. Match eight questions and replies",
+        "answerKeyPdfPage": 16,
+        "answerKeyPrintedPage": null,
+        "bookletPdfPages": [
+          12
+        ],
+        "bookletPrintedPage": 15,
+        "exactBookletMappingStatus": "verified-by-matching-exercise-headers-and-content"
+      },
+      {
+        "id": "book-14",
+        "exerciseNumber": 14,
+        "title": "Booklet · Übung 14. Answer about yourself · personal responses",
+        "answerKeyPdfPage": 17,
+        "answerKeyPrintedPage": null,
+        "bookletPdfPages": [
+          13,
+          15
+        ],
+        "bookletPrintedPage": 16,
+        "exactBookletMappingStatus": "verified-by-matching-exercise-headers-and-content"
+      },
+      {
+        "id": "book-15",
+        "exerciseNumber": 15,
+        "title": "Booklet · Übung 15. Answer yes/no using the picture labels",
+        "answerKeyPdfPage": 18,
+        "answerKeyPrintedPage": null,
+        "bookletPdfPages": [
+          14,
+          16
+        ],
+        "bookletPrintedPage": 17,
+        "exactBookletMappingStatus": "verified-by-matching-exercise-headers-and-content"
+      },
+      {
+        "id": "book-16",
+        "exerciseNumber": 16,
+        "title": "Booklet · Übung 16. Match all twelve printed numerals to number words",
+        "answerKeyPdfPage": 20,
+        "answerKeyPrintedPage": null,
+        "bookletPdfPages": [
+          18
+        ],
+        "bookletPrintedPage": 19,
+        "exactBookletMappingStatus": "verified-by-matching-exercise-headers-and-content"
+      },
+      {
+        "id": "book-17",
+        "exerciseNumber": 17,
+        "title": "Booklet · Übung 17. Write the number names for twelve numeral pictures",
+        "answerKeyPdfPage": 21,
+        "answerKeyPrintedPage": null,
+        "bookletPdfPages": [
+          19
+        ],
+        "bookletPrintedPage": 20,
+        "exactBookletMappingStatus": "verified-by-matching-exercise-headers-and-content"
+      },
+      {
+        "id": "book-18",
+        "exerciseNumber": 18,
+        "title": "Booklet · Übung 18. Build four age mini-dialogues",
+        "answerKeyPdfPage": 23,
+        "answerKeyPrintedPage": null,
+        "bookletPdfPages": [
+          21
+        ],
+        "bookletPrintedPage": 22,
+        "exactBookletMappingStatus": "verified-by-matching-exercise-headers-and-content"
+      },
+      {
+        "id": "book-19",
+        "exerciseNumber": 19,
+        "title": "Booklet · Übung 19. Complete four yes/no age mini-dialogues",
+        "answerKeyPdfPage": 24,
+        "answerKeyPrintedPage": null,
+        "bookletPdfPages": [
+          22
+        ],
+        "bookletPrintedPage": 23,
+        "exactBookletMappingStatus": "verified-by-matching-exercise-headers-and-content"
+      },
+      {
+        "id": "book-20",
+        "exerciseNumber": 20,
+        "title": "Booklet · Übung 20. Complete four more yes/no age mini-dialogues",
+        "answerKeyPdfPage": 25,
+        "answerKeyPrintedPage": null,
+        "bookletPdfPages": [
+          23
+        ],
+        "bookletPrintedPage": 24,
+        "exactBookletMappingStatus": "verified-by-matching-exercise-headers-and-content"
+      },
+      {
+        "id": "book-21",
+        "exerciseNumber": 21,
+        "title": "Booklet · Übung 21. Complete Mark and Peter’s dialogue",
+        "answerKeyPdfPage": 26,
+        "answerKeyPrintedPage": null,
+        "bookletPdfPages": [
+          24
+        ],
+        "bookletPrintedPage": 25,
+        "exactBookletMappingStatus": "verified-by-matching-exercise-headers-and-content"
+      },
+      {
+        "id": "book-22",
+        "exerciseNumber": 22,
+        "title": "Booklet · Übung 22. Complete Lilly and Mariam’s dialogue",
+        "answerKeyPdfPage": 27,
+        "answerKeyPrintedPage": null,
+        "bookletPdfPages": [
+          25
+        ],
+        "bookletPrintedPage": 26,
+        "exactBookletMappingStatus": "verified-by-matching-exercise-headers-and-content"
+      }
+    ]
+  },
+  "scopeNotes": [
+    "The two photographed curriculum blocks and quiz appendix account for the full 119-page object; this is not a claim that the cropped beginning is a complete published edition.",
+    "The October six-topic panel is a practice subset, not a second official curriculum. The exercise bank also contains twelve noncanonical topical notes, superseded in the published October pack by its builder’s lessons.json.",
+    "The standalone December revision output gives exam scope as printed booklet pp. 1–38 and 46–54, not an exact source mapping for each authored question. No additional lesson IDs were inferred from that scope or from worksheets.",
+    "No exact curriculum recoding is supplied for the two November revision PDFs, the October worksheet or its separate key."
+  ],
+  "schemaVersion": 1
+}

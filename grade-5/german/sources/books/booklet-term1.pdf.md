@@ -1,4 +1,4 @@
-# grade-5/german/sources/booklet-term1.pdf
+# grade-5/german/sources/books/booklet-term1.pdf
 
 ## PDF page 1
 
