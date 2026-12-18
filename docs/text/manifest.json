@@ -22041,122 +22041,354 @@
       {
         "page": 49,
         "quality": "check",
-        "method": "native",
+        "method": "vision-llm",
         "reasons": [
-          "pending-source-image-review"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "opus",
+          "result": "differences",
+          "differences": [
+            "I found 6 differences. Three are mismatches on the page and three are dotted answer lines that the transcription leaves out.",
+            "Line 13 | فسِّر سبب نزول المصري القديم من الهضاب إلى نهر النيل. | the printed sentence is followed by one dotted answer line | count",
+            "Line 19 | …واعرضه على زملائك. | \"على زملائك.\" is followed on the same line by a dotted answer line | count",
+            "Line 22 / بـ | ب «بردية تورين» | بـ «بردية تورين» (the printed letter has a connecting stroke, a tatweel) | mark",
+            "Line 27 / (عليه السلام) | (عليه السلام) | the page prints the honorific as a single calligraphic symbol (عَلَيْهِ السَّلَام), not as plain words | mark",
+            "Line 30 | وضح استخدامات الخرائط عند المصريين القدماء. | the printed sentence is followed on the same line by a dotted answer line | count",
+            "Line 1 (header) | الوحدة الثانية \\| الحضارة المصرية القديمة | the page shows these as two separate header tabs with no \"\\|\" between them | invented text"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "opus",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 50,
         "quality": "check",
-        "method": "native",
+        "method": "vision-llm",
         "reasons": [
-          "pending-source-image-review"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "opus",
+          "result": "differences",
+          "differences": [
+            "I found two differences. Both are the same missing dash in \"من — نفر\":",
+            "line 27 / «من  نفر» | من  نفر | من — نفر | missing text (dash missing; there is a double space where it should be)",
+            "line 35 / من  نفر (map label) | من  نفر | من ـ نفر | missing text (dash missing; there is a double space where it should be)",
+            "Everything else matches the image: the letters and marks, the item counts, the header, the map key, the scale bar, the caption and the page number (٤٩)."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "opus",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 51,
         "quality": "check",
-        "method": "native",
+        "method": "vision-llm",
         "reasons": [
-          "pending-source-image-review"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "opus",
+          "result": "differences",
+          "differences": [
+            "The text matches the image letter for letter. The only differences are the dotted answer lines, which the transcription leaves out:",
+            "line 13 / ١ - شعار مملكة | no dotted line | dotted answer line after the text | missing text",
+            "line 15 / ٢ - عاصمة مملكة الجنوب مدينة | no dotted line | dotted answer line after the text | missing text",
+            "line 17 / ٣ - شعار مملكة | no dotted line | dotted answer line after the text | missing text",
+            "line 19 / ٤ - عاصمة مملكة | no dotted line | dotted answer line after the text | missing text",
+            "line 21 / ٥ - تاج مملكة | no dotted line | dotted answer line after the text | missing text",
+            "line 33 / ١ - أين نشأت حضارة نقادة؟ | no dotted line | dotted answer line after the question | missing text",
+            "line 35 / ٢- لخص أهم مراحل حضارة نقادة في شكل تخطيطي. | no dotted line | one dotted answer line below the question | missing text",
+            "Everything else matches the image:",
+            "- **Letters and marks:** all match, including the shadda and kasra on رتِّب, the damma on تُعد, and the tanween on قديمًا.",
+            "- **Counts:** the transcription has 4 circles and 3 arrow groups, the same as the image. It also has the same 5 map numbers.",
+            "- **Headers and page number:** the headers, section labels, map caption and page number (٥٠) all match.",
+            "- **Text not printed:** line 23 is a placeholder description of the map. Every label in it (البحر المتوسط, البحر الأحمر, طيبة and the numbers ١ to ٥) is printed on the map, so nothing was invented."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "opus",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 52,
         "quality": "check",
-        "method": "native",
+        "method": "vision-llm",
         "reasons": [
-          "pending-source-image-review"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "opus",
+          "result": "differences",
+          "differences": [
+            "I found 13 differences between the image and the transcription. All of them are missing dashes, dotted lines or stretch marks. I found no wrong letters or diacritics, and no invented text.",
+            "line 17 / الإنسان | الإنسان | الإنســـــان (printed with stretch marks between س and ا) | mark",
+            "line 17 / end | (none) | dotted answer line after القديم | missing text",
+            "line 19 / separators | (الورق  النحاس  النار  الزراعة) | (الورق ـ النحاس ـ النار ـ الزراعة) | mark",
+            "line 21 / end | (none) | dotted answer line after الحديث | missing text",
+            "line 23 / separators | (الترحال المستمر  سكن الكهوف  الاستقرار حول وادي النيل  استخدام النحاس) | (الترحال المستمر ـ سكن الكهوف ـ الاستقرار حول وادي النيل ـ استخدام النحاس) | mark",
+            "line 27 / end | (none) | dotted answer line after العصر | missing text",
+            "line 29 / صناعة … و | صناعة و | صناعة ……… و……… (two dotted blanks) | missing text / count",
+            "line 33 / بـ | ب: | بــ: (printed with stretch marks) | mark",
+            "line 33 / end | (none) | dotted answer line after التاريخ؟ | missing text",
+            "after line 37 | (none) | dotted answer line | missing text",
+            "after line 39 | (none) | dotted answer line | missing text",
+            "after line 41 | (none) | dotted answer line | missing text",
+            "lines 5–13 / brackets | (   ) inline, 5 items | ( ) in a separate column at the left edge, 5 items | count matches; layout only"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "opus",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 53,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "pending-source-image-review"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "opus",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "opus",
+        "ocrStatus": "verified"
       },
       {
         "page": 54,
         "quality": "check",
-        "method": "native",
+        "method": "vision-llm",
         "reasons": [
-          "pending-source-image-review"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "opus",
+          "result": "differences",
+          "differences": [
+            "I found 2 differences. Both are missing dotted answer lines. Every word, letter and mark, the header, the title, the table and the page number (٥٣) match the image.",
+            "line 21 (after \"…واجمع معلومات عنه.\") | — | one dotted answer line | count / missing text",
+            "line 25 (after \"…بعصر بناة الأهرامات.\") | — | one dotted answer line | count / missing text",
+            "One thing I couldn't confirm: in the heading \"أقرأ وأجيب\" (line 23), the image isn't sharp enough to tell whether the final alif carries a hamza (أقرأ) or not (أقرا). I didn't list it as a difference."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "opus",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 55,
         "quality": "check",
-        "method": "native",
+        "method": "vision-llm",
         "reasons": [
-          "pending-source-image-review"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "opus",
+          "result": "differences",
+          "differences": [
+            "One difference found:",
+            "line 29–30 / answer line after \"حدِّد وجه الشبه بين قناة سيزوستريس وقناة السويس.\" | (none) | one dotted answer line (`.........`) | count"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "opus",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 56,
         "quality": "check",
-        "method": "native",
+        "method": "vision-llm",
         "reasons": [
-          "pending-source-image-review"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "opus",
+          "result": "differences",
+          "differences": [
+            "I compared the image and the transcription and found two differences, both answer lines that the transcription leaves out:",
+            "line 5 / after \"المصريين.\" | (none) | dotted answer line \"………………\" | count",
+            "line 34 / after \"الحديثة؟\" | (none) | dotted answer line \"………………\" | count",
+            "I found no letter, diacritic, header, footer, page-number or invented-text differences."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "opus",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 57,
         "quality": "check",
-        "method": "native",
+        "method": "vision-llm",
         "reasons": [
-          "pending-source-image-review"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "opus",
+          "result": "differences",
+          "differences": [
+            "I found two differences. All the letters, diacritics, the headers and the page number (٥٦) match the page.",
+            "[line 11 / \"الخط الزمني:\"] | الخط الزمني: | (not printed; the diagram has no label) | invented text",
+            "[line 12 / timeline entries] | 1 entry (نجاح الملك مينا في توحيد مصر) | 7 points on the timeline: 1 filled (نجاح الملك مينا في توحيد مصر) + 6 blank dotted lines (……) | count / missing text"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "opus",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 58,
         "quality": "check",
-        "method": "native",
+        "method": "vision-llm",
         "reasons": [
-          "pending-source-image-review"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "opus",
+          "result": "differences",
+          "differences": [
+            "Found 13 differences. Dashes are missing in 7 places, and 6 printed dotted answer lines don't appear in the transcription. I found no letter, diacritic, header, footer or page-number errors.",
+            "[line 21 / بناة الأهرامات «من] | بناة الأهرامات  «من | بناة الأهرامات ـ «من | mark",
+            "[line 21 / «من نفر»] | «من  نفر» | «من ـ نفر» | mark",
+            "[line 21 / نفر» المجد] | نفر»  المجد | نفر» ـ المجد | mark",
+            "[line 21 / الحربي تمثال] | الحربي  تمثال | الحربي ـ تمثال | mark",
+            "[line 21 / الهول سد] | الهول  سد | الهول ـ سد | mark",
+            "[line 21 / اللاهون أون] | اللاهون  أون | اللاهون ـ أون | mark",
+            "[line 43 / «مينا» الملك] | «مينا»  الملك | «مينا» ـ الملك | mark",
+            "[line 23 / after و] | (none) | dotted answer line | missing text",
+            "[lines 25, 27, 29, 31 / end of line] | (none) | dotted answer line on each of the 4 lines | missing text",
+            "[line 35 / after الاقتصادي.] | (none) | dotted answer line | missing text",
+            "[line 37 / after سيزوستريس.] | (none) | dotted answer line | missing text",
+            "[line 39 / after الحديثة.] | (none) | dotted answer line | missing text",
+            "[line 45 / after الثالث.] | (none) | dotted answer line | missing text"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "opus",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 59,
         "quality": "check",
-        "method": "native",
+        "method": "vision-llm",
         "reasons": [
-          "pending-source-image-review"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "opus",
+          "result": "differences",
+          "differences": [
+            "I found one difference:",
+            "[after line 25 / answer lines] | (none) | 3 dotted answer lines | count",
+            "All the other text matches the image letter for letter, including the diacritics, the headers, the captions and the page number ٥٨. Nothing appears in the transcription that isn't printed on the page."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "opus",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 60,
         "quality": "check",
-        "method": "native",
+        "method": "vision-llm",
         "reasons": [
-          "pending-source-image-review"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "opus",
+          "result": "differences",
+          "differences": [
+            "These are the differences I found between the image and the transcription:",
+            "[line 22 / after الإله] | (nothing) | ……………… | missing text (the dotted answer line is left out)",
+            "[line 24 / between options] | أتون  آمون  رع  أوزوريس | أتون ـ آمون ـ رع ـ أوزوريس | mark (the ـ separators are missing)",
+            "[line 26 / after إقليم] | (nothing) | ……………… | missing text (the dotted answer line is left out)",
+            "[line 28 / between options] | روما  مقدونيا  فارس  كريت | روما ـ مقدونيا ـ فارس ـ كريت | mark (the ـ separators are missing)",
+            "[line 30 / between الفيلسوف and في] | (double space) | ……………… | missing text (the dotted answer line is left out)",
+            "[line 32 / between options] | أفلاطون  سقراط  أرسطو  فيثاغورس | أفلاطون ـ سقراط ـ أرسطو ـ فيثاغورس | mark (the ـ separators are missing)",
+            "[after line 36] | (nothing) | one full-width dotted answer line | count (the page has 1 dotted line here and the transcription has 0)"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "opus",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 61,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "pending-source-image-review"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "opus",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "opus",
+        "ocrStatus": "verified"
       },
       {
         "page": 62,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "opus",
+          "result": "differences",
+          "differences": [
+            "Differences found:",
+            "9 / مكتبة الإسكندرية | مكتبة الإسكندرية (no dotted line) | مكتبة الإسكندرية ........................ (a dotted answer line follows the word) | missing text (dotted line)",
+            "I found no other differences in letters, diacritics, item counts, headers, footer or page number."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "opus",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 63,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "opus",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "opus",
+        "ocrStatus": "verified"
       },
       {
         "page": 64,
@@ -22485,7 +22717,22 @@
       44,
       45,
       46,
-      47
+      47,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63
     ],
     "sourceBlob": "2630bb2c7edb7febc16d43b9f51bc87ec99efe25"
   },
