@@ -106,7 +106,7 @@ Official schedules: **[Grade 6 Schedule PDF](<grade-6/schedules/sources/toddle/P
 - [`grade-5/german/`](grade-5/german/) — [`packs/`](grade-5/german/packs/) · [`sources/revision/2026-10/`](grade-5/german/sources/revision/2026-10/)
 - [`grade-5/mathematics/`](grade-5/mathematics/) — [`assessments/2026-11-14-assessment/`](grade-5/mathematics/assessments/2026-11-14-assessment/) · [`packs/`](grade-5/mathematics/packs/) · [`sources/ministry/`](grade-5/mathematics/sources/ministry/)
 - [`grade-5/religion/`](grade-5/religion/) — [`sources/ministry/`](grade-5/religion/sources/ministry/) · [`sources/revision/2026-10/`](grade-5/religion/sources/revision/2026-10/)
-- [`grade-5/science/`](grade-5/science/) — [`packs/english-term1/`](grade-5/science/packs/english-term1/) · [`packs/arabic-book-term1/`](grade-5/science/packs/arabic-book-term1/) · [`sources/ministry/`](grade-5/science/sources/ministry/) · [`sources/assessments/`](grade-5/science/sources/assessments/)
+- [`grade-5/science/`](grade-5/science/) — [`packs/english-term1/`](grade-5/science/packs/english-term1/) · [`packs/arabic-book-term1/`](grade-5/science/packs/arabic-book-term1/) · [`sources/books/`](grade-5/science/sources/books/) · [`sources/assessments/`](grade-5/science/sources/assessments/)
 - [`grade-5/social-studies/`](grade-5/social-studies/) — [`packs/`](grade-5/social-studies/packs/) · [`sources/ministry/`](grade-5/social-studies/sources/ministry/) · [`sources/assessments/`](grade-5/social-studies/sources/assessments/)
 - [`grade-5/revision/`](grade-5/revision/) — [`packs/october-lessons.html`](grade-5/revision/packs/october-lessons.html)
 

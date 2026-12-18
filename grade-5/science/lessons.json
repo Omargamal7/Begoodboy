@@ -1,0 +1,1769 @@
+{
+  "sourceCommit": "8162b7b101f73ed9a0a356e94a67d0f4109bcf6c",
+  "grade": 5,
+  "subject": "science",
+  "language": "en",
+  "term": 1,
+  "idRule": "g5-science-en-t1-cCC-lLL, using zero-padded chapter number and within-chapter lesson number from the existing NN-NN lesson ID; titles do not affect IDs",
+  "pageNumbering": "pdfPages are physical PDF positions, 1-based and inclusive. printedPages are the page numbers carried in the existing HTML data, not a computed offset. pdfPageRanges are a lossless grouping of the explicit page lists.",
+  "scope": "Existing pack evidence for the English Term 1 two-book collection; not mapped to the separate MLS binder scan or alternative assessment edition. The pack can include chapter exercises, supplements and shared boundary pages, not just core explanatory lesson text. packHomeworkPrintedPages is a per-lesson pack view, not an assignment.",
+  "evidence": {
+    "lessonSourceMap": "grade-5/science/packs/english-term1/source-map.json",
+    "packIndex": "grade-5/science/packs/english-term1/index.html",
+    "sourceManifest": "docs/text/manifest.json",
+    "validation": "All 28 lesson title/ID/page arrays cross-matched to both individual and chapter HTML const D payloads; source page bounds checked against tracked extraction manifest. Chapter 9 overview repeats book pp102–103 and assessment pp60–61 for lesson 9-3; the map and standalone list each once, and this draft retains the exact standalone lists. No textbook boundaries inferred."
+  },
+  "originals": {
+    "textbook": {
+      "sourcePath": "grade-5/science/sources/books/ministry-science-grade-5-term-1-2026-2027-english-textbook.pdf",
+      "evidence": "grade-5/science/sources/books/textbook.md",
+      "pdfPageCount": 110,
+      "sha256": "7d648f8343f7006a75fcae19169ecae4459cb86de834cb5a5a86c3b6222b674b",
+      "mappedUniquePdfPages": 98,
+      "unmappedPdfPageRanges": [
+        [
+          1,
+          5
+        ],
+        [
+          104,
+          110
+        ]
+      ],
+      "sharedPdfPages": []
+    },
+    "assessment": {
+      "sourcePath": "grade-5/science/sources/assessments/ministry-science-grade-5-term-1-2026-2027-english-performance-and-assessments.pdf",
+      "evidence": "grade-5/science/sources/assessments/homework-scope.md",
+      "pdfPageCount": 62,
+      "sha256": "5b126d64622abd1feec6e9bfd8e09c90ae9ae303d4c43f85e39dc337decc6d72",
+      "mappedUniquePdfPages": 60,
+      "unmappedPdfPageRanges": [
+        [
+          1,
+          1
+        ],
+        [
+          62,
+          62
+        ]
+      ],
+      "sharedPdfPages": [
+        3,
+        5,
+        6,
+        10,
+        12,
+        16,
+        17,
+        20,
+        21,
+        25,
+        27,
+        28,
+        31,
+        32,
+        34,
+        36,
+        38,
+        39,
+        44,
+        45,
+        46,
+        48,
+        49,
+        52,
+        53,
+        55,
+        57
+      ]
+    }
+  },
+  "chapters": [
+    {
+      "number": 1,
+      "title": "Bones and Muscles",
+      "evidence": "grade-5/science/packs/english-term1/chapter-01.html"
+    },
+    {
+      "number": 2,
+      "title": "Changes in the Seasons",
+      "evidence": "grade-5/science/packs/english-term1/chapter-02.html"
+    },
+    {
+      "number": 3,
+      "title": "Conditions for Germination",
+      "evidence": "grade-5/science/packs/english-term1/chapter-03.html"
+    },
+    {
+      "number": 4,
+      "title": "Conditions for Growth",
+      "evidence": "grade-5/science/packs/english-term1/chapter-04.html"
+    },
+    {
+      "number": 5,
+      "title": "From Flower to Fruit",
+      "evidence": "grade-5/science/packs/english-term1/chapter-05.html"
+    },
+    {
+      "number": 6,
+      "title": "Human Growth and Reproduction",
+      "evidence": "grade-5/science/packs/english-term1/chapter-06.html"
+    },
+    {
+      "number": 7,
+      "title": "Animal Growth and Reproduction",
+      "evidence": "grade-5/science/packs/english-term1/chapter-07.html"
+    },
+    {
+      "number": 8,
+      "title": "Changes in Weather",
+      "evidence": "grade-5/science/packs/english-term1/chapter-08.html"
+    },
+    {
+      "number": 9,
+      "title": "Water Cycle",
+      "evidence": "grade-5/science/packs/english-term1/chapter-09.html"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "g5-science-en-t1-c01-l01",
+      "lessonNumber": "1-1",
+      "title": "Bones and Muscles",
+      "chapterNumber": 1,
+      "lessonPackPath": "grade-5/science/packs/english-term1/lesson-1-1.html",
+      "evidence": {
+        "sourceMapRowId": "1-1",
+        "chapterPackPath": "grade-5/science/packs/english-term1/chapter-01.html",
+        "embeddedData": "const D",
+        "sourceSentenceChecksDeclaredByExistingMap": 3
+      },
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/science/sources/books/ministry-science-grade-5-term-1-2026-2027-english-textbook.pdf",
+          "pdfPages": [
+            6,
+            7
+          ],
+          "pdfPageRanges": [
+            [
+              6,
+              7
+            ]
+          ],
+          "printedPages": [
+            6,
+            7
+          ]
+        },
+        "assessment": {
+          "sourcePath": "grade-5/science/sources/assessments/ministry-science-grade-5-term-1-2026-2027-english-performance-and-assessments.pdf",
+          "pdfPages": [
+            2,
+            3
+          ],
+          "pdfPageRanges": [
+            [
+              2,
+              3
+            ]
+          ],
+          "printedPages": [
+            3,
+            4
+          ],
+          "packHomeworkPrintedPages": [
+            4
+          ],
+          "sharedTransitionPagesDeclaredByExistingMap": true
+        }
+      }
+    },
+    {
+      "id": "g5-science-en-t1-c01-l02",
+      "lessonNumber": "1-2",
+      "title": "Structure of Bones",
+      "chapterNumber": 1,
+      "lessonPackPath": "grade-5/science/packs/english-term1/lesson-1-2.html",
+      "evidence": {
+        "sourceMapRowId": "1-2",
+        "chapterPackPath": "grade-5/science/packs/english-term1/chapter-01.html",
+        "embeddedData": "const D",
+        "sourceSentenceChecksDeclaredByExistingMap": 3
+      },
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/science/sources/books/ministry-science-grade-5-term-1-2026-2027-english-textbook.pdf",
+          "pdfPages": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "pdfPageRanges": [
+            [
+              8,
+              11
+            ]
+          ],
+          "printedPages": [
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        "assessment": {
+          "sourcePath": "grade-5/science/sources/assessments/ministry-science-grade-5-term-1-2026-2027-english-performance-and-assessments.pdf",
+          "pdfPages": [
+            3,
+            4,
+            5
+          ],
+          "pdfPageRanges": [
+            [
+              3,
+              5
+            ]
+          ],
+          "printedPages": [
+            4,
+            5,
+            6
+          ],
+          "packHomeworkPrintedPages": [
+            6
+          ],
+          "sharedTransitionPagesDeclaredByExistingMap": true
+        }
+      }
+    },
+    {
+      "id": "g5-science-en-t1-c01-l03",
+      "lessonNumber": "1-3",
+      "title": "Whole Body Skeleton",
+      "chapterNumber": 1,
+      "lessonPackPath": "grade-5/science/packs/english-term1/lesson-1-3.html",
+      "evidence": {
+        "sourceMapRowId": "1-3",
+        "chapterPackPath": "grade-5/science/packs/english-term1/chapter-01.html",
+        "embeddedData": "const D",
+        "sourceSentenceChecksDeclaredByExistingMap": 3
+      },
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/science/sources/books/ministry-science-grade-5-term-1-2026-2027-english-textbook.pdf",
+          "pdfPages": [
+            12,
+            13
+          ],
+          "pdfPageRanges": [
+            [
+              12,
+              13
+            ]
+          ],
+          "printedPages": [
+            12,
+            13
+          ]
+        },
+        "assessment": {
+          "sourcePath": "grade-5/science/sources/assessments/ministry-science-grade-5-term-1-2026-2027-english-performance-and-assessments.pdf",
+          "pdfPages": [
+            5,
+            6
+          ],
+          "pdfPageRanges": [
+            [
+              5,
+              6
+            ]
+          ],
+          "printedPages": [
+            6,
+            7
+          ],
+          "packHomeworkPrintedPages": [
+            7
+          ],
+          "sharedTransitionPagesDeclaredByExistingMap": true
+        }
+      }
+    },
+    {
+      "id": "g5-science-en-t1-c01-l04",
+      "lessonNumber": "1-4",
+      "title": "Animal Bodies",
+      "chapterNumber": 1,
+      "lessonPackPath": "grade-5/science/packs/english-term1/lesson-1-4.html",
+      "evidence": {
+        "sourceMapRowId": "1-4",
+        "chapterPackPath": "grade-5/science/packs/english-term1/chapter-01.html",
+        "embeddedData": "const D",
+        "sourceSentenceChecksDeclaredByExistingMap": 3
+      },
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/science/sources/books/ministry-science-grade-5-term-1-2026-2027-english-textbook.pdf",
+          "pdfPages": [
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ],
+          "pdfPageRanges": [
+            [
+              14,
+              19
+            ]
+          ],
+          "printedPages": [
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        "assessment": {
+          "sourcePath": "grade-5/science/sources/assessments/ministry-science-grade-5-term-1-2026-2027-english-performance-and-assessments.pdf",
+          "pdfPages": [
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "pdfPageRanges": [
+            [
+              6,
+              10
+            ]
+          ],
+          "printedPages": [
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "packHomeworkPrintedPages": [
+            8,
+            9
+          ],
+          "sharedTransitionPagesDeclaredByExistingMap": true
+        }
+      }
+    },
+    {
+      "id": "g5-science-en-t1-c02-l01",
+      "lessonNumber": "2-1",
+      "title": "Changes over a Year",
+      "chapterNumber": 2,
+      "lessonPackPath": "grade-5/science/packs/english-term1/lesson-2-1.html",
+      "evidence": {
+        "sourceMapRowId": "2-1",
+        "chapterPackPath": "grade-5/science/packs/english-term1/chapter-02.html",
+        "embeddedData": "const D",
+        "sourceSentenceChecksDeclaredByExistingMap": 3
+      },
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/science/sources/books/ministry-science-grade-5-term-1-2026-2027-english-textbook.pdf",
+          "pdfPages": [
+            20,
+            21
+          ],
+          "pdfPageRanges": [
+            [
+              20,
+              21
+            ]
+          ],
+          "printedPages": [
+            20,
+            21
+          ]
+        },
+        "assessment": {
+          "sourcePath": "grade-5/science/sources/assessments/ministry-science-grade-5-term-1-2026-2027-english-performance-and-assessments.pdf",
+          "pdfPages": [
+            10,
+            11,
+            12
+          ],
+          "pdfPageRanges": [
+            [
+              10,
+              12
+            ]
+          ],
+          "printedPages": [
+            11,
+            12,
+            13
+          ],
+          "packHomeworkPrintedPages": [
+            13
+          ],
+          "sharedTransitionPagesDeclaredByExistingMap": true
+        }
+      }
+    },
+    {
+      "id": "g5-science-en-t1-c02-l02",
+      "lessonNumber": "2-2",
+      "title": "Animals and Temperature",
+      "chapterNumber": 2,
+      "lessonPackPath": "grade-5/science/packs/english-term1/lesson-2-2.html",
+      "evidence": {
+        "sourceMapRowId": "2-2",
+        "chapterPackPath": "grade-5/science/packs/english-term1/chapter-02.html",
+        "embeddedData": "const D",
+        "sourceSentenceChecksDeclaredByExistingMap": 3
+      },
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/science/sources/books/ministry-science-grade-5-term-1-2026-2027-english-textbook.pdf",
+          "pdfPages": [
+            22,
+            23,
+            24,
+            25,
+            26,
+            27
+          ],
+          "pdfPageRanges": [
+            [
+              22,
+              27
+            ]
+          ],
+          "printedPages": [
+            22,
+            23,
+            24,
+            25,
+            26,
+            27
+          ]
+        },
+        "assessment": {
+          "sourcePath": "grade-5/science/sources/assessments/ministry-science-grade-5-term-1-2026-2027-english-performance-and-assessments.pdf",
+          "pdfPages": [
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "pdfPageRanges": [
+            [
+              12,
+              16
+            ]
+          ],
+          "printedPages": [
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "packHomeworkPrintedPages": [
+            14
+          ],
+          "sharedTransitionPagesDeclaredByExistingMap": true
+        }
+      }
+    },
+    {
+      "id": "g5-science-en-t1-c03-l01",
+      "lessonNumber": "3-1",
+      "title": "Inside the Seed",
+      "chapterNumber": 3,
+      "lessonPackPath": "grade-5/science/packs/english-term1/lesson-3-1.html",
+      "evidence": {
+        "sourceMapRowId": "3-1",
+        "chapterPackPath": "grade-5/science/packs/english-term1/chapter-03.html",
+        "embeddedData": "const D",
+        "sourceSentenceChecksDeclaredByExistingMap": 3
+      },
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/science/sources/books/ministry-science-grade-5-term-1-2026-2027-english-textbook.pdf",
+          "pdfPages": [
+            28,
+            29
+          ],
+          "pdfPageRanges": [
+            [
+              28,
+              29
+            ]
+          ],
+          "printedPages": [
+            28,
+            29
+          ]
+        },
+        "assessment": {
+          "sourcePath": "grade-5/science/sources/assessments/ministry-science-grade-5-term-1-2026-2027-english-performance-and-assessments.pdf",
+          "pdfPages": [
+            16,
+            17
+          ],
+          "pdfPageRanges": [
+            [
+              16,
+              17
+            ]
+          ],
+          "printedPages": [
+            17,
+            18
+          ],
+          "packHomeworkPrintedPages": [
+            18
+          ],
+          "sharedTransitionPagesDeclaredByExistingMap": true
+        }
+      }
+    },
+    {
+      "id": "g5-science-en-t1-c03-l02",
+      "lessonNumber": "3-2",
+      "title": "Water and Germination",
+      "chapterNumber": 3,
+      "lessonPackPath": "grade-5/science/packs/english-term1/lesson-3-2.html",
+      "evidence": {
+        "sourceMapRowId": "3-2",
+        "chapterPackPath": "grade-5/science/packs/english-term1/chapter-03.html",
+        "embeddedData": "const D",
+        "sourceSentenceChecksDeclaredByExistingMap": 3
+      },
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/science/sources/books/ministry-science-grade-5-term-1-2026-2027-english-textbook.pdf",
+          "pdfPages": [
+            30,
+            31,
+            32,
+            33
+          ],
+          "pdfPageRanges": [
+            [
+              30,
+              33
+            ]
+          ],
+          "printedPages": [
+            30,
+            31,
+            32,
+            33
+          ]
+        },
+        "assessment": {
+          "sourcePath": "grade-5/science/sources/assessments/ministry-science-grade-5-term-1-2026-2027-english-performance-and-assessments.pdf",
+          "pdfPages": [
+            17,
+            18,
+            19,
+            20
+          ],
+          "pdfPageRanges": [
+            [
+              17,
+              20
+            ]
+          ],
+          "printedPages": [
+            18,
+            19,
+            20,
+            21
+          ],
+          "packHomeworkPrintedPages": [
+            19,
+            20
+          ],
+          "sharedTransitionPagesDeclaredByExistingMap": true
+        }
+      }
+    },
+    {
+      "id": "g5-science-en-t1-c03-l03",
+      "lessonNumber": "3-3",
+      "title": "Air and Germination",
+      "chapterNumber": 3,
+      "lessonPackPath": "grade-5/science/packs/english-term1/lesson-3-3.html",
+      "evidence": {
+        "sourceMapRowId": "3-3",
+        "chapterPackPath": "grade-5/science/packs/english-term1/chapter-03.html",
+        "embeddedData": "const D",
+        "sourceSentenceChecksDeclaredByExistingMap": 3
+      },
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/science/sources/books/ministry-science-grade-5-term-1-2026-2027-english-textbook.pdf",
+          "pdfPages": [
+            34,
+            35
+          ],
+          "pdfPageRanges": [
+            [
+              34,
+              35
+            ]
+          ],
+          "printedPages": [
+            34,
+            35
+          ]
+        },
+        "assessment": {
+          "sourcePath": "grade-5/science/sources/assessments/ministry-science-grade-5-term-1-2026-2027-english-performance-and-assessments.pdf",
+          "pdfPages": [
+            20,
+            21
+          ],
+          "pdfPageRanges": [
+            [
+              20,
+              21
+            ]
+          ],
+          "printedPages": [
+            21,
+            22
+          ],
+          "packHomeworkPrintedPages": [
+            22
+          ],
+          "sharedTransitionPagesDeclaredByExistingMap": true
+        }
+      }
+    },
+    {
+      "id": "g5-science-en-t1-c03-l04",
+      "lessonNumber": "3-4",
+      "title": "Temperature and Germination",
+      "chapterNumber": 3,
+      "lessonPackPath": "grade-5/science/packs/english-term1/lesson-3-4.html",
+      "evidence": {
+        "sourceMapRowId": "3-4",
+        "chapterPackPath": "grade-5/science/packs/english-term1/chapter-03.html",
+        "embeddedData": "const D",
+        "sourceSentenceChecksDeclaredByExistingMap": 3
+      },
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/science/sources/books/ministry-science-grade-5-term-1-2026-2027-english-textbook.pdf",
+          "pdfPages": [
+            36,
+            37,
+            38,
+            39
+          ],
+          "pdfPageRanges": [
+            [
+              36,
+              39
+            ]
+          ],
+          "printedPages": [
+            36,
+            37,
+            38,
+            39
+          ]
+        },
+        "assessment": {
+          "sourcePath": "grade-5/science/sources/assessments/ministry-science-grade-5-term-1-2026-2027-english-performance-and-assessments.pdf",
+          "pdfPages": [
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "pdfPageRanges": [
+            [
+              21,
+              25
+            ]
+          ],
+          "printedPages": [
+            22,
+            23,
+            24,
+            25,
+            26
+          ],
+          "packHomeworkPrintedPages": [
+            23,
+            24
+          ],
+          "sharedTransitionPagesDeclaredByExistingMap": true
+        }
+      }
+    },
+    {
+      "id": "g5-science-en-t1-c03-l05",
+      "lessonNumber": "3-5",
+      "title": "Summary of Germination",
+      "chapterNumber": 3,
+      "lessonPackPath": "grade-5/science/packs/english-term1/lesson-3-5.html",
+      "evidence": {
+        "sourceMapRowId": "3-5",
+        "chapterPackPath": "grade-5/science/packs/english-term1/chapter-03.html",
+        "embeddedData": "const D",
+        "sourceSentenceChecksDeclaredByExistingMap": 3
+      },
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/science/sources/books/ministry-science-grade-5-term-1-2026-2027-english-textbook.pdf",
+          "pdfPages": [
+            40,
+            41,
+            42,
+            43
+          ],
+          "pdfPageRanges": [
+            [
+              40,
+              43
+            ]
+          ],
+          "printedPages": [
+            40,
+            41,
+            42,
+            43
+          ]
+        },
+        "assessment": {
+          "sourcePath": "grade-5/science/sources/assessments/ministry-science-grade-5-term-1-2026-2027-english-performance-and-assessments.pdf",
+          "pdfPages": [
+            25,
+            26,
+            27
+          ],
+          "pdfPageRanges": [
+            [
+              25,
+              27
+            ]
+          ],
+          "printedPages": [
+            26,
+            27,
+            28
+          ],
+          "packHomeworkPrintedPages": [
+            27
+          ],
+          "sharedTransitionPagesDeclaredByExistingMap": true
+        }
+      }
+    },
+    {
+      "id": "g5-science-en-t1-c04-l01",
+      "lessonNumber": "4-1",
+      "title": "Sunlight and Growth",
+      "chapterNumber": 4,
+      "lessonPackPath": "grade-5/science/packs/english-term1/lesson-4-1.html",
+      "evidence": {
+        "sourceMapRowId": "4-1",
+        "chapterPackPath": "grade-5/science/packs/english-term1/chapter-04.html",
+        "embeddedData": "const D",
+        "sourceSentenceChecksDeclaredByExistingMap": 3
+      },
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/science/sources/books/ministry-science-grade-5-term-1-2026-2027-english-textbook.pdf",
+          "pdfPages": [
+            44,
+            45
+          ],
+          "pdfPageRanges": [
+            [
+              44,
+              45
+            ]
+          ],
+          "printedPages": [
+            44,
+            45
+          ]
+        },
+        "assessment": {
+          "sourcePath": "grade-5/science/sources/assessments/ministry-science-grade-5-term-1-2026-2027-english-performance-and-assessments.pdf",
+          "pdfPages": [
+            27,
+            28
+          ],
+          "pdfPageRanges": [
+            [
+              27,
+              28
+            ]
+          ],
+          "printedPages": [
+            28,
+            29
+          ],
+          "packHomeworkPrintedPages": [
+            29
+          ],
+          "sharedTransitionPagesDeclaredByExistingMap": true
+        }
+      }
+    },
+    {
+      "id": "g5-science-en-t1-c04-l02",
+      "lessonNumber": "4-2",
+      "title": "Fertilizer and Growth",
+      "chapterNumber": 4,
+      "lessonPackPath": "grade-5/science/packs/english-term1/lesson-4-2.html",
+      "evidence": {
+        "sourceMapRowId": "4-2",
+        "chapterPackPath": "grade-5/science/packs/english-term1/chapter-04.html",
+        "embeddedData": "const D",
+        "sourceSentenceChecksDeclaredByExistingMap": 3
+      },
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/science/sources/books/ministry-science-grade-5-term-1-2026-2027-english-textbook.pdf",
+          "pdfPages": [
+            46,
+            47,
+            48,
+            49,
+            50,
+            51
+          ],
+          "pdfPageRanges": [
+            [
+              46,
+              51
+            ]
+          ],
+          "printedPages": [
+            46,
+            47,
+            48,
+            49,
+            50,
+            51
+          ]
+        },
+        "assessment": {
+          "sourcePath": "grade-5/science/sources/assessments/ministry-science-grade-5-term-1-2026-2027-english-performance-and-assessments.pdf",
+          "pdfPages": [
+            28,
+            29,
+            30,
+            31
+          ],
+          "pdfPageRanges": [
+            [
+              28,
+              31
+            ]
+          ],
+          "printedPages": [
+            29,
+            30,
+            31,
+            32
+          ],
+          "packHomeworkPrintedPages": [
+            30
+          ],
+          "sharedTransitionPagesDeclaredByExistingMap": true
+        }
+      }
+    },
+    {
+      "id": "g5-science-en-t1-c05-l01",
+      "lessonNumber": "5-1",
+      "title": "Structure of a Luffa Flower",
+      "chapterNumber": 5,
+      "lessonPackPath": "grade-5/science/packs/english-term1/lesson-5-1.html",
+      "evidence": {
+        "sourceMapRowId": "5-1",
+        "chapterPackPath": "grade-5/science/packs/english-term1/chapter-05.html",
+        "embeddedData": "const D",
+        "sourceSentenceChecksDeclaredByExistingMap": 1
+      },
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/science/sources/books/ministry-science-grade-5-term-1-2026-2027-english-textbook.pdf",
+          "pdfPages": [
+            52,
+            53,
+            54
+          ],
+          "pdfPageRanges": [
+            [
+              52,
+              54
+            ]
+          ],
+          "printedPages": [
+            52,
+            53,
+            54
+          ]
+        },
+        "assessment": {
+          "sourcePath": "grade-5/science/sources/assessments/ministry-science-grade-5-term-1-2026-2027-english-performance-and-assessments.pdf",
+          "pdfPages": [
+            31,
+            32
+          ],
+          "pdfPageRanges": [
+            [
+              31,
+              32
+            ]
+          ],
+          "printedPages": [
+            32,
+            33
+          ],
+          "packHomeworkPrintedPages": [
+            32
+          ],
+          "sharedTransitionPagesDeclaredByExistingMap": true
+        }
+      }
+    },
+    {
+      "id": "g5-science-en-t1-c05-l02",
+      "lessonNumber": "5-2",
+      "title": "How to Use a Microscope",
+      "chapterNumber": 5,
+      "lessonPackPath": "grade-5/science/packs/english-term1/lesson-5-2.html",
+      "evidence": {
+        "sourceMapRowId": "5-2",
+        "chapterPackPath": "grade-5/science/packs/english-term1/chapter-05.html",
+        "embeddedData": "const D",
+        "sourceSentenceChecksDeclaredByExistingMap": 3
+      },
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/science/sources/books/ministry-science-grade-5-term-1-2026-2027-english-textbook.pdf",
+          "pdfPages": [
+            55,
+            56,
+            57,
+            58,
+            59
+          ],
+          "pdfPageRanges": [
+            [
+              55,
+              59
+            ]
+          ],
+          "printedPages": [
+            55,
+            56,
+            57,
+            58,
+            59
+          ]
+        },
+        "assessment": {
+          "sourcePath": "grade-5/science/sources/assessments/ministry-science-grade-5-term-1-2026-2027-english-performance-and-assessments.pdf",
+          "pdfPages": [
+            32,
+            33,
+            34
+          ],
+          "pdfPageRanges": [
+            [
+              32,
+              34
+            ]
+          ],
+          "printedPages": [
+            33,
+            34,
+            35
+          ],
+          "packHomeworkPrintedPages": [
+            33,
+            34
+          ],
+          "sharedTransitionPagesDeclaredByExistingMap": true
+        }
+      }
+    },
+    {
+      "id": "g5-science-en-t1-c05-l03",
+      "lessonNumber": "5-3",
+      "title": "Pollination and How Fruits Grow",
+      "chapterNumber": 5,
+      "lessonPackPath": "grade-5/science/packs/english-term1/lesson-5-3.html",
+      "evidence": {
+        "sourceMapRowId": "5-3",
+        "chapterPackPath": "grade-5/science/packs/english-term1/chapter-05.html",
+        "embeddedData": "const D",
+        "sourceSentenceChecksDeclaredByExistingMap": 3
+      },
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/science/sources/books/ministry-science-grade-5-term-1-2026-2027-english-textbook.pdf",
+          "pdfPages": [
+            60,
+            61,
+            62,
+            63
+          ],
+          "pdfPageRanges": [
+            [
+              60,
+              63
+            ]
+          ],
+          "printedPages": [
+            60,
+            61,
+            62,
+            63
+          ]
+        },
+        "assessment": {
+          "sourcePath": "grade-5/science/sources/assessments/ministry-science-grade-5-term-1-2026-2027-english-performance-and-assessments.pdf",
+          "pdfPages": [
+            34,
+            35,
+            36
+          ],
+          "pdfPageRanges": [
+            [
+              34,
+              36
+            ]
+          ],
+          "printedPages": [
+            35,
+            36,
+            37
+          ],
+          "packHomeworkPrintedPages": [
+            36
+          ],
+          "sharedTransitionPagesDeclaredByExistingMap": true
+        }
+      }
+    },
+    {
+      "id": "g5-science-en-t1-c06-l01",
+      "lessonNumber": "6-1",
+      "title": "Stages of Human Growth",
+      "chapterNumber": 6,
+      "lessonPackPath": "grade-5/science/packs/english-term1/lesson-6-1.html",
+      "evidence": {
+        "sourceMapRowId": "6-1",
+        "chapterPackPath": "grade-5/science/packs/english-term1/chapter-06.html",
+        "embeddedData": "const D",
+        "sourceSentenceChecksDeclaredByExistingMap": 3
+      },
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/science/sources/books/ministry-science-grade-5-term-1-2026-2027-english-textbook.pdf",
+          "pdfPages": [
+            64,
+            65
+          ],
+          "pdfPageRanges": [
+            [
+              64,
+              65
+            ]
+          ],
+          "printedPages": [
+            64,
+            65
+          ]
+        },
+        "assessment": {
+          "sourcePath": "grade-5/science/sources/assessments/ministry-science-grade-5-term-1-2026-2027-english-performance-and-assessments.pdf",
+          "pdfPages": [
+            36,
+            37,
+            38
+          ],
+          "pdfPageRanges": [
+            [
+              36,
+              38
+            ]
+          ],
+          "printedPages": [
+            37,
+            38,
+            39
+          ],
+          "packHomeworkPrintedPages": [
+            37,
+            38
+          ],
+          "sharedTransitionPagesDeclaredByExistingMap": true
+        }
+      }
+    },
+    {
+      "id": "g5-science-en-t1-c06-l02",
+      "lessonNumber": "6-2",
+      "title": "Similarities between Parents and Children",
+      "chapterNumber": 6,
+      "lessonPackPath": "grade-5/science/packs/english-term1/lesson-6-2.html",
+      "evidence": {
+        "sourceMapRowId": "6-2",
+        "chapterPackPath": "grade-5/science/packs/english-term1/chapter-06.html",
+        "embeddedData": "const D",
+        "sourceSentenceChecksDeclaredByExistingMap": 0
+      },
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/science/sources/books/ministry-science-grade-5-term-1-2026-2027-english-textbook.pdf",
+          "pdfPages": [
+            66,
+            67
+          ],
+          "pdfPageRanges": [
+            [
+              66,
+              67
+            ]
+          ],
+          "printedPages": [
+            66,
+            67
+          ]
+        },
+        "assessment": {
+          "sourcePath": "grade-5/science/sources/assessments/ministry-science-grade-5-term-1-2026-2027-english-performance-and-assessments.pdf",
+          "pdfPages": [
+            38,
+            39
+          ],
+          "pdfPageRanges": [
+            [
+              38,
+              39
+            ]
+          ],
+          "printedPages": [
+            39,
+            40
+          ],
+          "packHomeworkPrintedPages": [
+            39
+          ],
+          "sharedTransitionPagesDeclaredByExistingMap": true
+        }
+      }
+    },
+    {
+      "id": "g5-science-en-t1-c06-l03",
+      "lessonNumber": "6-3",
+      "title": "Conditions for Healthy Growth",
+      "chapterNumber": 6,
+      "lessonPackPath": "grade-5/science/packs/english-term1/lesson-6-3.html",
+      "evidence": {
+        "sourceMapRowId": "6-3",
+        "chapterPackPath": "grade-5/science/packs/english-term1/chapter-06.html",
+        "embeddedData": "const D",
+        "sourceSentenceChecksDeclaredByExistingMap": 3
+      },
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/science/sources/books/ministry-science-grade-5-term-1-2026-2027-english-textbook.pdf",
+          "pdfPages": [
+            68,
+            69,
+            70,
+            71
+          ],
+          "pdfPageRanges": [
+            [
+              68,
+              71
+            ]
+          ],
+          "printedPages": [
+            68,
+            69,
+            70,
+            71
+          ]
+        },
+        "assessment": {
+          "sourcePath": "grade-5/science/sources/assessments/ministry-science-grade-5-term-1-2026-2027-english-performance-and-assessments.pdf",
+          "pdfPages": [
+            39,
+            40,
+            41,
+            42,
+            43,
+            44
+          ],
+          "pdfPageRanges": [
+            [
+              39,
+              44
+            ]
+          ],
+          "printedPages": [
+            40,
+            41,
+            42,
+            43,
+            44,
+            45
+          ],
+          "packHomeworkPrintedPages": [
+            40
+          ],
+          "sharedTransitionPagesDeclaredByExistingMap": true
+        }
+      }
+    },
+    {
+      "id": "g5-science-en-t1-c07-l01",
+      "lessonNumber": "7-1",
+      "title": "Animals that Give Birth to Babies",
+      "chapterNumber": 7,
+      "lessonPackPath": "grade-5/science/packs/english-term1/lesson-7-1.html",
+      "evidence": {
+        "sourceMapRowId": "7-1",
+        "chapterPackPath": "grade-5/science/packs/english-term1/chapter-07.html",
+        "embeddedData": "const D",
+        "sourceSentenceChecksDeclaredByExistingMap": 3
+      },
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/science/sources/books/ministry-science-grade-5-term-1-2026-2027-english-textbook.pdf",
+          "pdfPages": [
+            72,
+            73
+          ],
+          "pdfPageRanges": [
+            [
+              72,
+              73
+            ]
+          ],
+          "printedPages": [
+            72,
+            73
+          ]
+        },
+        "assessment": {
+          "sourcePath": "grade-5/science/sources/assessments/ministry-science-grade-5-term-1-2026-2027-english-performance-and-assessments.pdf",
+          "pdfPages": [
+            44,
+            45
+          ],
+          "pdfPageRanges": [
+            [
+              44,
+              45
+            ]
+          ],
+          "printedPages": [
+            45,
+            46
+          ],
+          "packHomeworkPrintedPages": [
+            45
+          ],
+          "sharedTransitionPagesDeclaredByExistingMap": true
+        }
+      }
+    },
+    {
+      "id": "g5-science-en-t1-c07-l02",
+      "lessonNumber": "7-2",
+      "title": "Animals that Lay Eggs",
+      "chapterNumber": 7,
+      "lessonPackPath": "grade-5/science/packs/english-term1/lesson-7-2.html",
+      "evidence": {
+        "sourceMapRowId": "7-2",
+        "chapterPackPath": "grade-5/science/packs/english-term1/chapter-07.html",
+        "embeddedData": "const D",
+        "sourceSentenceChecksDeclaredByExistingMap": 3
+      },
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/science/sources/books/ministry-science-grade-5-term-1-2026-2027-english-textbook.pdf",
+          "pdfPages": [
+            74,
+            75
+          ],
+          "pdfPageRanges": [
+            [
+              74,
+              75
+            ]
+          ],
+          "printedPages": [
+            74,
+            75
+          ]
+        },
+        "assessment": {
+          "sourcePath": "grade-5/science/sources/assessments/ministry-science-grade-5-term-1-2026-2027-english-performance-and-assessments.pdf",
+          "pdfPages": [
+            45,
+            46
+          ],
+          "pdfPageRanges": [
+            [
+              45,
+              46
+            ]
+          ],
+          "printedPages": [
+            46,
+            47
+          ],
+          "packHomeworkPrintedPages": [
+            46
+          ],
+          "sharedTransitionPagesDeclaredByExistingMap": true
+        }
+      }
+    },
+    {
+      "id": "g5-science-en-t1-c07-l03",
+      "lessonNumber": "7-3",
+      "title": "Comparing Animals and Preserving the Species",
+      "chapterNumber": 7,
+      "lessonPackPath": "grade-5/science/packs/english-term1/lesson-7-3.html",
+      "evidence": {
+        "sourceMapRowId": "7-3",
+        "chapterPackPath": "grade-5/science/packs/english-term1/chapter-07.html",
+        "embeddedData": "const D",
+        "sourceSentenceChecksDeclaredByExistingMap": 3
+      },
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/science/sources/books/ministry-science-grade-5-term-1-2026-2027-english-textbook.pdf",
+          "pdfPages": [
+            76,
+            77,
+            78,
+            79
+          ],
+          "pdfPageRanges": [
+            [
+              76,
+              79
+            ]
+          ],
+          "printedPages": [
+            76,
+            77,
+            78,
+            79
+          ]
+        },
+        "assessment": {
+          "sourcePath": "grade-5/science/sources/assessments/ministry-science-grade-5-term-1-2026-2027-english-performance-and-assessments.pdf",
+          "pdfPages": [
+            46,
+            47,
+            48
+          ],
+          "pdfPageRanges": [
+            [
+              46,
+              48
+            ]
+          ],
+          "printedPages": [
+            47,
+            48,
+            49
+          ],
+          "packHomeworkPrintedPages": [
+            47
+          ],
+          "sharedTransitionPagesDeclaredByExistingMap": true
+        }
+      }
+    },
+    {
+      "id": "g5-science-en-t1-c08-l01",
+      "lessonNumber": "8-1",
+      "title": "Clouds and Weather",
+      "chapterNumber": 8,
+      "lessonPackPath": "grade-5/science/packs/english-term1/lesson-8-1.html",
+      "evidence": {
+        "sourceMapRowId": "8-1",
+        "chapterPackPath": "grade-5/science/packs/english-term1/chapter-08.html",
+        "embeddedData": "const D",
+        "sourceSentenceChecksDeclaredByExistingMap": 3
+      },
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/science/sources/books/ministry-science-grade-5-term-1-2026-2027-english-textbook.pdf",
+          "pdfPages": [
+            80,
+            81
+          ],
+          "pdfPageRanges": [
+            [
+              80,
+              81
+            ]
+          ],
+          "printedPages": [
+            80,
+            81
+          ]
+        },
+        "assessment": {
+          "sourcePath": "grade-5/science/sources/assessments/ministry-science-grade-5-term-1-2026-2027-english-performance-and-assessments.pdf",
+          "pdfPages": [
+            48,
+            49
+          ],
+          "pdfPageRanges": [
+            [
+              48,
+              49
+            ]
+          ],
+          "printedPages": [
+            49,
+            50
+          ],
+          "packHomeworkPrintedPages": [
+            50
+          ],
+          "sharedTransitionPagesDeclaredByExistingMap": true
+        }
+      }
+    },
+    {
+      "id": "g5-science-en-t1-c08-l02",
+      "lessonNumber": "8-2",
+      "title": "Cloud Movement",
+      "chapterNumber": 8,
+      "lessonPackPath": "grade-5/science/packs/english-term1/lesson-8-2.html",
+      "evidence": {
+        "sourceMapRowId": "8-2",
+        "chapterPackPath": "grade-5/science/packs/english-term1/chapter-08.html",
+        "embeddedData": "const D",
+        "sourceSentenceChecksDeclaredByExistingMap": 3
+      },
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/science/sources/books/ministry-science-grade-5-term-1-2026-2027-english-textbook.pdf",
+          "pdfPages": [
+            82,
+            83,
+            84,
+            85
+          ],
+          "pdfPageRanges": [
+            [
+              82,
+              85
+            ]
+          ],
+          "printedPages": [
+            82,
+            83,
+            84,
+            85
+          ]
+        },
+        "assessment": {
+          "sourcePath": "grade-5/science/sources/assessments/ministry-science-grade-5-term-1-2026-2027-english-performance-and-assessments.pdf",
+          "pdfPages": [
+            49,
+            50,
+            51,
+            52
+          ],
+          "pdfPageRanges": [
+            [
+              49,
+              52
+            ]
+          ],
+          "printedPages": [
+            50,
+            51,
+            52,
+            53
+          ],
+          "packHomeworkPrintedPages": [
+            51
+          ],
+          "sharedTransitionPagesDeclaredByExistingMap": true
+        }
+      }
+    },
+    {
+      "id": "g5-science-en-t1-c08-l03",
+      "lessonNumber": "8-3",
+      "title": "Weather Forecast",
+      "chapterNumber": 8,
+      "lessonPackPath": "grade-5/science/packs/english-term1/lesson-8-3.html",
+      "evidence": {
+        "sourceMapRowId": "8-3",
+        "chapterPackPath": "grade-5/science/packs/english-term1/chapter-08.html",
+        "embeddedData": "const D",
+        "sourceSentenceChecksDeclaredByExistingMap": 3
+      },
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/science/sources/books/ministry-science-grade-5-term-1-2026-2027-english-textbook.pdf",
+          "pdfPages": [
+            86,
+            87,
+            88,
+            89,
+            90,
+            91
+          ],
+          "pdfPageRanges": [
+            [
+              86,
+              91
+            ]
+          ],
+          "printedPages": [
+            86,
+            87,
+            88,
+            89,
+            90,
+            91
+          ]
+        },
+        "assessment": {
+          "sourcePath": "grade-5/science/sources/assessments/ministry-science-grade-5-term-1-2026-2027-english-performance-and-assessments.pdf",
+          "pdfPages": [
+            52,
+            53
+          ],
+          "pdfPageRanges": [
+            [
+              52,
+              53
+            ]
+          ],
+          "printedPages": [
+            53,
+            54
+          ],
+          "packHomeworkPrintedPages": [
+            53
+          ],
+          "sharedTransitionPagesDeclaredByExistingMap": true
+        }
+      }
+    },
+    {
+      "id": "g5-science-en-t1-c09-l01",
+      "lessonNumber": "9-1",
+      "title": "Water Evaporation",
+      "chapterNumber": 9,
+      "lessonPackPath": "grade-5/science/packs/english-term1/lesson-9-1.html",
+      "evidence": {
+        "sourceMapRowId": "9-1",
+        "chapterPackPath": "grade-5/science/packs/english-term1/chapter-09.html",
+        "embeddedData": "const D",
+        "sourceSentenceChecksDeclaredByExistingMap": 3
+      },
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/science/sources/books/ministry-science-grade-5-term-1-2026-2027-english-textbook.pdf",
+          "pdfPages": [
+            92,
+            93
+          ],
+          "pdfPageRanges": [
+            [
+              92,
+              93
+            ]
+          ],
+          "printedPages": [
+            92,
+            93
+          ]
+        },
+        "assessment": {
+          "sourcePath": "grade-5/science/sources/assessments/ministry-science-grade-5-term-1-2026-2027-english-performance-and-assessments.pdf",
+          "pdfPages": [
+            53,
+            54,
+            55
+          ],
+          "pdfPageRanges": [
+            [
+              53,
+              55
+            ]
+          ],
+          "printedPages": [
+            54,
+            55,
+            56
+          ],
+          "packHomeworkPrintedPages": [
+            54,
+            55
+          ],
+          "sharedTransitionPagesDeclaredByExistingMap": true
+        }
+      }
+    },
+    {
+      "id": "g5-science-en-t1-c09-l02",
+      "lessonNumber": "9-2",
+      "title": "Water in the Air",
+      "chapterNumber": 9,
+      "lessonPackPath": "grade-5/science/packs/english-term1/lesson-9-2.html",
+      "evidence": {
+        "sourceMapRowId": "9-2",
+        "chapterPackPath": "grade-5/science/packs/english-term1/chapter-09.html",
+        "embeddedData": "const D",
+        "sourceSentenceChecksDeclaredByExistingMap": 3
+      },
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/science/sources/books/ministry-science-grade-5-term-1-2026-2027-english-textbook.pdf",
+          "pdfPages": [
+            94,
+            95,
+            96,
+            97
+          ],
+          "pdfPageRanges": [
+            [
+              94,
+              97
+            ]
+          ],
+          "printedPages": [
+            94,
+            95,
+            96,
+            97
+          ]
+        },
+        "assessment": {
+          "sourcePath": "grade-5/science/sources/assessments/ministry-science-grade-5-term-1-2026-2027-english-performance-and-assessments.pdf",
+          "pdfPages": [
+            55,
+            56,
+            57
+          ],
+          "pdfPageRanges": [
+            [
+              55,
+              57
+            ]
+          ],
+          "printedPages": [
+            56,
+            57,
+            58
+          ],
+          "packHomeworkPrintedPages": [
+            57,
+            58
+          ],
+          "sharedTransitionPagesDeclaredByExistingMap": true
+        }
+      }
+    },
+    {
+      "id": "g5-science-en-t1-c09-l03",
+      "lessonNumber": "9-3",
+      "title": "Where Does Water Go?",
+      "chapterNumber": 9,
+      "lessonPackPath": "grade-5/science/packs/english-term1/lesson-9-3.html",
+      "evidence": {
+        "sourceMapRowId": "9-3",
+        "chapterPackPath": "grade-5/science/packs/english-term1/chapter-09.html",
+        "embeddedData": "const D",
+        "sourceSentenceChecksDeclaredByExistingMap": 3
+      },
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/science/sources/books/ministry-science-grade-5-term-1-2026-2027-english-textbook.pdf",
+          "pdfPages": [
+            98,
+            99,
+            100,
+            101,
+            102,
+            103
+          ],
+          "pdfPageRanges": [
+            [
+              98,
+              103
+            ]
+          ],
+          "printedPages": [
+            98,
+            99,
+            100,
+            101,
+            102,
+            103
+          ]
+        },
+        "assessment": {
+          "sourcePath": "grade-5/science/sources/assessments/ministry-science-grade-5-term-1-2026-2027-english-performance-and-assessments.pdf",
+          "pdfPages": [
+            57,
+            58,
+            59,
+            60,
+            61
+          ],
+          "pdfPageRanges": [
+            [
+              57,
+              61
+            ]
+          ],
+          "printedPages": [
+            58,
+            59,
+            60,
+            61,
+            62
+          ],
+          "packHomeworkPrintedPages": [
+            59
+          ],
+          "sharedTransitionPagesDeclaredByExistingMap": true
+        }
+      }
+    }
+  ],
+  "schemaVersion": 1
+}

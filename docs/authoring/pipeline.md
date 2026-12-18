@@ -15,8 +15,8 @@ Run commands from the repository root. Use the grade-specific teaching requireme
 
 The source is the canonical PDF or other tracked attachment. Its generated text
 uses the complete source filename plus `.md`, in the same directory. For example,
-the pair is `grade-5/science/sources/ministry/textbook.pdf` and
-`grade-5/science/sources/ministry/textbook.pdf.md`. Keep study packs in their
+the pair is `grade-5/science/sources/books/textbook.pdf` and
+`grade-5/science/sources/books/textbook.pdf.md`. Keep study packs in their
 existing subject folders. The central transcript manifest is a map, not a second
 copy of the transcript.
 

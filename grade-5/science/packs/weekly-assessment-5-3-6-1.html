@@ -737,8 +737,8 @@ function pSources(){
    "<li><b>Answer log.</b> The Guess check tab in the Parent area counts every wrong pick for each question, and how fast the first pick came. It stays in this browser on this device.</li>"+
    "<li><b>No school answer key.</b> The repository has no school-issued answers for these pages. The model answers are authored from the textbook.</li></ul></div>"+
    "<div class='card stack'><h3>The two sources</h3><ul class='stack'>"+
-   "<li><b>Assessment Book</b> (English Science, Term 1, 2026–2027, 62-page scan), printed pp. 38–39. "+fileRef("Performance_and_Assessments_Grade5_Term1_2026-2027_English.pdf")+". In this scan, printed page 38 is PDF page 37.</li>"+
-   "<li><b>Textbook</b> (English Science, Grade 5, Term 1, 2026–2027), pp. 60–65. "+fileRef("Science_Grade5_Term1_2026-2027_English_Textbook.pdf")+". Printed page numbers equal PDF page numbers.</li></ul></div>"+
+   "<li><b>Assessment Book</b> (English Science, Term 1, 2026–2027, 62-page scan), printed pp. 38–39. "+fileRef("assessments/ministry-science-grade-5-term-1-2026-2027-english-performance-and-assessments.pdf")+". In this scan, printed page 38 is PDF page 37.</li>"+
+   "<li><b>Textbook</b> (English Science, Grade 5, Term 1, 2026–2027), pp. 60–65. "+fileRef("books/ministry-science-grade-5-term-1-2026-2027-english-textbook.pdf")+". Printed page numbers equal PDF page numbers.</li></ul></div>"+
    "<div class='card stack'><h3>Not included</h3><p>The lower half of page 39 is Lesson 6-2, “Similarities between Parents and Children”. It is not in this week’s lessons. Homework a of Lesson 6-1 is on page 37, which is not one of the announced pages. Textbook page 63’s review questions on flower parts and the microscope belong to Lessons 5-1 and 5-2.</p></div>"+
    "<details><summary>Original page 38 (Homework b, Tests 1 and 2)</summary><div><img src='"+PAGE_IMG[38]+"' alt='Scan of Assessment Book page 38'></div></details>"+
    "<details><summary>Original page 39 (Test 3, then Lesson 6-2)</summary><div><img src='"+PAGE_IMG[39]+"' alt='Scan of Assessment Book page 39'></div></details>"+
@@ -862,7 +862,7 @@ function pGuess(){
   return h;
 }
 var LOCAL = location.protocol==="file:";
-function fileRef(name){ var rel="../sources/ministry/"+name, lab="grade-5/science/sources/ministry/"+name; return LOCAL ? "<a href='"+rel+"'>"+esc(lab)+"</a>" : "<code>"+esc(lab)+"</code>"; }
+function fileRef(name){ var rel="../sources/"+name, lab="grade-5/science/sources/"+name; return LOCAL ? "<a href='"+rel+"'>"+esc(lab)+"</a>" : "<code>"+esc(lab)+"</code>"; }
 function vParent(){
   var T = [["guess","Guess check"],["answers","Answers"],["sources","Sources"]];
   var h = "<section aria-labelledby='h'><h1 id='h' tabindex='-1'>For parents</h1><div class='seg' role='group' aria-label='Parent area'>"+T.map(function(t){ return "<button type='button' data-act='ptab' data-v='"+t[0]+"' aria-pressed='"+(ui.parentTab===t[0])+"'>"+t[1]+"</button>"; }).join("")+"</div>";

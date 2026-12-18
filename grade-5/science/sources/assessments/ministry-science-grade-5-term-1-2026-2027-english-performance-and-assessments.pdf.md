@@ -1,4 +1,4 @@
-# grade-5/science/sources/ministry/Performance_and_Assessments_Grade5_Term1_2026-2027_English.pdf
+# grade-5/science/sources/assessments/ministry-science-grade-5-term-1-2026-2027-english-performance-and-assessments.pdf
 
 ## PDF page 1
 
