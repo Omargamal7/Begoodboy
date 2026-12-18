@@ -49151,75 +49151,231 @@
     "sha256": "e9c68eabaea1ca8354e724d22281def3e059f8c384897ddac21c9e302b865800",
     "version": 2,
     "textPath": "docs/text/grade-6/social-studies/weekly/week-08/rightly-guided-caliphs-achievements.pdf.md",
-    "quality": "failed",
+    "quality": "check",
     "pages": [
       {
         "page": 1,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "opus",
+          "result": "differences",
+          "differences": [
+            "I compared every line of the transcription with the page. There is one difference:",
+            "[line 20–21 / answer line after the question \"من هم الخلفاء الراشدون؟ … أول خليفة للمسلمين؟\"] | (no dotted line) | one dotted answer line printed under the question | count",
+            "The rest matches, including headers, honorifics, diacritics (أتعرَّف، قادرًا، معًا، الصدِّيق، تُنسى، ونتعرَّف، واحدًا، دروسًا) and the page number ٥٦. The transcription writes out the honorific symbols as text, e.g. (رضي الله عنهم) and (صلى الله عليه وسلم). The page prints them as calligraphic glyph"
+          ],
+          "truncated": true,
+          "reportLineCount": 3
+        },
+        "engine": "claude-cli",
+        "model": "opus",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 2,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "opus",
+          "result": "differences",
+          "differences": [
+            "I checked all five areas in order and found no differences between the image and the transcription.",
+            "The transcription spells out the printed honorific symbols as words, for example \"(رضي الله عنه)\" and \"(صلى الله عليه وسلم)\". The words match what the symbols stand for, so I did not count these as differences."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "opus",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 3,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "opus",
+          "result": "differences",
+          "differences": [
+            "The honorific symbols (ﷺ, رضي الله عنه/عنهما) appear on the page as calligraphic glyphs. The transcription writes them out in words, keeping the page's brackets where the page uses them and leaving them out where it doesn't. That's a consistent way of rendering them, not an error, so I haven't liste"
+          ],
+          "truncated": true,
+          "reportLineCount": 1
+        },
+        "engine": "claude-cli",
+        "model": "opus",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 4,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "opus",
+          "result": "differences",
+          "differences": [
+            "I found 6 differences between the page image and the transcription:",
+            "[line 5–7 / after Q1 \"بالفاروق.\"] | (none) | dotted answer line (1) | count",
+            "[line 7 / after Q2 \"موضحًا السبب.\"] | (none) | dotted answer line (1) | count",
+            "[line 35 / \"١ ما\"] | ١ ما | ١ـ ما | mark",
+            "[line 35 / after \"(رضي الله عنه)؟\"] | (none) | dotted answer line (1) | count",
+            "[line 37 / \"٢  بم\"] | ٢  بم | ٢ ـ بم | mark",
+            "[line 37 / after \"٢ه؟\"] | (none) | dotted answer line, on the same line as the text (1) | count",
+            "The 4 missing dotted lines are the blank answer lines printed after each question."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "opus",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 5,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "opus",
+          "result": "differences",
+          "differences": [
+            "Here are the differences I found:",
+            "[line 23 / ه] | ه | هـ | mark",
+            "[after line 29 / answer lines] | (none) | 2 dotted answer lines | count",
+            "[after line 31 / answer lines] | (none) | 2 dotted answer lines | count",
+            "The page prints the honorifics as small calligraphic symbols, while the transcription writes them out in full: \"(رضي الله عنه)\" and \"(صلى الله عليه وسلم)\". The wording is correct, so I left these out of the list."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "opus",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 6,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "opus",
+          "result": "differences",
+          "differences": [
+            "I found 7 differences. The rest of the text matches letter for letter, including the diacritics, the header and the page number (٦١).",
+            "```",
+            "Line 17 / between names | (double spaces, no separator) | ـ  ـ  ـ (three dashes: عمر بن الخطاب ـ عثمان بن عفان ـ أبو بكر الصدِّيق ـ علي بن أبي طالب) | mark",
+            "Line 27 / start of line | (no leading dash) | ـ صف مظاهر… | mark",
+            "After line 9 | (nothing) | one dotted answer line | count",
+            "Line 11 / end | (nothing) | dotted answer line after الحاكم. | count",
+            "After line 17 | (nothing) | empty answer box (rectangle for the timeline) | missing text",
+            "After line 27 | (nothing) | one dotted answer line | count",
+            "Lines 5, 9, 21, 23, 27 / honorific | (رضي الله عنه) | (ﷺ‑style ligature glyph ‹رضي الله عنه›) printed as a single symbol | mark (the transcription spells it out; the meaning is the same)",
+            "```"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "opus",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 7,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "opus",
+          "result": "differences",
+          "differences": [
+            "I found 15 differences, mostly missing dotted answer lines and option separators. The printed words, diacritics, honorifics, item counts and the page number (٦٢) all match the image.",
+            "line 5 / before (رضي الله عنه) | — | dotted answer line `..........` | missing text",
+            "line 9 / after وكتابته | — | dotted answer line `..........` | missing text",
+            "line 13 / before (رضي الله عنه) | — | dotted answer line `..........` | missing text",
+            "line 17 / before (رضي الله عنه) | — | dotted answer line `..........` | missing text",
+            "line 21 / after هو | — | dotted answer line `..........` | missing text",
+            "line 25 / after عهد | — | dotted answer line `..........` | missing text",
+            "line 7 / between options | (double space) | ـ (dash separator, 3×) | mark",
+            "line 11 / between options | (double space) | ـ (dash separator, 3×) | mark",
+            "line 15 / between options | (double space) | ـ (dash separator, 3×) | mark",
+            "line 19 / between options | (double space) | ـ (dash separator, 3×) | mark",
+            "line 23 / between options | (double space) | ـ (dash separator, 3×) | mark",
+            "line 27 / between options | (double space) | ـ (dash separator, 3×) | mark",
+            "after line 47 | — | full-width dotted answer line | missing text / count",
+            "after line 49 | — | full-width dotted answer line | missing text / count",
+            "line 21 / honorific | (رضي الله عنهم) | printed as a glyph whose shape differs from the other honorifics; the plural reading can't be confirmed at this resolution | letter (uncertain)"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "opus",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 8,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "opus",
+          "result": "differences",
+          "differences": [
+            "I found 8 differences.",
+            "[line 9 / start of line] | إرسال | ـ إرسال | missing text (leading dash missing)",
+            "[after line 3] | (none) | dotted answer line | count (dotted line missing)",
+            "[after line 5] | (none) | dotted answer line | count (dotted line missing)",
+            "[after line 9] | (none) | dotted answer line | count (dotted line missing)",
+            "[line 13 / parentheses] | (                    ) | (.......................) | mark (dots inside the brackets replaced by spaces)",
+            "[line 15 / parentheses] | (                    ) | (.......................) | mark (dots inside the brackets replaced by spaces)",
+            "[line 17 / parentheses] | (                    ) | (.......................) | mark (dots inside the brackets replaced by spaces)",
+            "[line 19 / parentheses] | (                    ) | (.......................) | mark (dots inside the brackets replaced by spaces)",
+            "The transcription writes the small honorific symbols as words, such as (رضي الله عنه) and (صلى الله عليه وسلم). I did not count these as differences because the words match what the symbols mean."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "opus",
+        "ocrStatus": "needs-review"
       }
     ],
     "pageMap": null,
-    "ocrPages": [],
+    "ocrPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
     "sourceBlob": "1fc8148cce7167598e709478e7c4e27fc01a0026"
   },
   "grade-6/social-studies/sources/worksheets/Primary 6 - Social Studies - Umayyad State Homework.pdf": {
