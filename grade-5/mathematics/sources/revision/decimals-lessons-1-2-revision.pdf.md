@@ -1,4 +1,4 @@
-# grade-5/mathematics/sources/worksheets/Primary 5 - Math - Revision Lessons 1-2 Decimals.pdf
+# grade-5/mathematics/sources/revision/decimals-lessons-1-2-revision.pdf
 
 ## PDF page 1
 
