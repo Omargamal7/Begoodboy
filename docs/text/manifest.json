@@ -24160,8 +24160,11 @@
       {
         "page": 3,
         "quality": "ok",
-        "method": "native",
-        "reasons": []
+        "method": "ocr",
+        "reasons": [
+          "direct-visual-transcription"
+        ],
+        "engine": "direct-visual"
       },
       {
         "page": 4,
@@ -24193,8 +24196,11 @@
       {
         "page": 7,
         "quality": "ok",
-        "method": "native",
-        "reasons": []
+        "method": "ocr",
+        "reasons": [
+          "direct-visual-transcription"
+        ],
+        "engine": "direct-visual"
       },
       {
         "page": 8,
@@ -24208,72 +24214,114 @@
       {
         "page": 9,
         "quality": "ok",
-        "method": "native",
-        "reasons": []
+        "method": "ocr",
+        "reasons": [
+          "direct-visual-transcription"
+        ],
+        "engine": "direct-visual"
       },
       {
         "page": 10,
         "quality": "ok",
-        "method": "native",
-        "reasons": []
+        "method": "ocr",
+        "reasons": [
+          "direct-visual-transcription"
+        ],
+        "engine": "direct-visual"
       },
       {
         "page": 11,
         "quality": "ok",
-        "method": "native",
-        "reasons": []
+        "method": "ocr",
+        "reasons": [
+          "direct-visual-transcription"
+        ],
+        "engine": "direct-visual"
       },
       {
         "page": 12,
         "quality": "ok",
-        "method": "native",
-        "reasons": []
+        "method": "ocr",
+        "reasons": [
+          "direct-visual-transcription"
+        ],
+        "engine": "direct-visual"
       },
       {
         "page": 13,
         "quality": "ok",
-        "method": "native",
-        "reasons": []
+        "method": "ocr",
+        "reasons": [
+          "direct-visual-transcription"
+        ],
+        "engine": "direct-visual"
       },
       {
         "page": 14,
         "quality": "ok",
-        "method": "native",
-        "reasons": []
+        "method": "ocr",
+        "reasons": [
+          "direct-visual-transcription"
+        ],
+        "engine": "direct-visual"
       },
       {
         "page": 15,
         "quality": "ok",
-        "method": "native",
-        "reasons": []
+        "method": "ocr",
+        "reasons": [
+          "direct-visual-transcription"
+        ],
+        "engine": "direct-visual"
       },
       {
         "page": 16,
         "quality": "ok",
-        "method": "native",
-        "reasons": []
+        "method": "ocr",
+        "reasons": [
+          "direct-visual-transcription"
+        ],
+        "engine": "direct-visual"
       },
       {
         "page": 17,
         "quality": "ok",
-        "method": "native",
-        "reasons": []
+        "method": "ocr",
+        "reasons": [
+          "direct-visual-transcription"
+        ],
+        "engine": "direct-visual"
       },
       {
         "page": 18,
         "quality": "ok",
-        "method": "native",
-        "reasons": []
+        "method": "ocr",
+        "reasons": [
+          "direct-visual-transcription"
+        ],
+        "engine": "direct-visual"
       }
     ],
     "pageMap": null,
     "ocrPages": [
       1,
       2,
+      3,
       4,
       5,
       6,
-      8
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
     ],
     "sourceBlob": "85edde703d90d9cb3d5cea8e8e57dea7e0e3d069"
   },
@@ -24286,12 +24334,17 @@
       {
         "page": 1,
         "quality": "ok",
-        "method": "native",
-        "reasons": []
+        "method": "ocr",
+        "reasons": [
+          "direct-visual-transcription"
+        ],
+        "engine": "direct-visual"
       }
     ],
     "pageMap": null,
-    "ocrPages": [],
+    "ocrPages": [
+      1
+    ],
     "sourceBlob": "88a22ab6878b82c93525ad151389dfb00895508f"
   },
   "grade-5/social-studies/sources/toddle/اجابة اسئلة الدرس الأول ( الموقع الفلكي لمصر )_202610142221_11640_630569.pdf": {
@@ -24303,12 +24356,17 @@
       {
         "page": 1,
         "quality": "ok",
-        "method": "native",
-        "reasons": []
+        "method": "ocr",
+        "reasons": [
+          "direct-visual-transcription"
+        ],
+        "engine": "direct-visual"
       }
     ],
     "pageMap": null,
-    "ocrPages": [],
+    "ocrPages": [
+      1
+    ],
     "sourceBlob": "f02b6d89f0269516678786cee4f7c9cfb517283e"
   },
   "grade-5/social-studies/sources/toddle/اجابة درس مناخ مصر_202610182038_18728_433957.pdf": {
