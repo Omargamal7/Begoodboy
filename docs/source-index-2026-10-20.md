@@ -102,9 +102,9 @@ The historical 18 October catalogue contains 145 source records and 25 observed 
 | grade-5 | social-studies | `grade-5/social-studies/sources/assessments/climate/school-page-3.jpg` | repository_blob | not matched | not transferred here |
 | grade-5 | social-studies | `grade-5/social-studies/sources/assessments/climate/school-page-4.jpg` | repository_blob | not matched | not transferred here |
 | grade-5 | social-studies | `grade-5/social-studies/sources/assessment-answers.pdf` | repository_blob | exact | verified original |
-| grade-6 | arabic | `grade-6/arabic/sources/revision/2026-10/Arabic_Unit1_Revision_Grade6.pdf` | repository_blob | exact | verified original |
+| grade-6 | arabic | `grade-6/arabic/sources/revision/2026-10/arabic-unit1-revision-grade-6.pdf` | repository_blob | exact | verified original |
 | grade-6 | arabic | `grade-6/arabic/sources/revision/2026-10/indefinite-and-definite-nouns.pptx` | repository_parts | not matched | not transferred here |
-| grade-6 | arabic | `grade-6/arabic/sources/booklet-term1-revised.pdf` | repository_blob | exact | not transferred here |
+| grade-6 | arabic | `grade-6/arabic/sources/books/booklet-term1-revised.pdf` | repository_blob | exact | not transferred here |
 | grade-6 | english | `grade-6/english/sources/booklets/Gr. 6 Assessment Book Term 1.pdf` | repository_blob | exact | not transferred here |
 | grade-6 | english | `grade-6/english/sources/booklets/Gr. 6 Grammar and Sentence Structure 2026-2027.pdf` | repository_blob | exact | not transferred here |
 | grade-6 | english | `grade-6/english/sources/booklets/fiction-booklet.pdf` | repository_blob | exact | not transferred here |

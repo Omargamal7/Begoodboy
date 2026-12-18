@@ -1,4 +1,4 @@
-# grade-6/arabic/sources/Arabic_Primary6_T1_Ministry_Assessments.pdf
+# grade-6/arabic/sources/assessments/arabic-grade-6-t1-ministry-assessments.pdf
 
 ## PDF page 1
 

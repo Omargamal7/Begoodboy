@@ -1,4 +1,4 @@
-# grade-6/arabic/sources/activities/Primary 6 - Arabic - World Arabic Language Day Game Slides.pdf
+# grade-6/arabic/sources/revision/grade-6-arabic-world-arabic-language-day-game-slides.pdf
 
 ## PDF page 1
 

@@ -1,4 +1,4 @@
-# grade-6/arabic/sources/booklet-term1-revised.pdf
+# grade-6/arabic/sources/books/booklet-term1-revised.pdf
 
 ## PDF page 1
 

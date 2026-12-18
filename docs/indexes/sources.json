@@ -795,14 +795,20 @@
     "pageMap": null
   },
   {
-    "source": "grade-6/arabic/sources/Arabic_Primary6_T1_Ministry_Assessments.pdf",
-    "textPath": "grade-6/arabic/sources/Arabic_Primary6_T1_Ministry_Assessments.pdf.md",
+    "source": "grade-6/arabic/sources/assessments/arabic-grade-6-t1-ministry-assessments.pdf",
+    "textPath": "grade-6/arabic/sources/assessments/arabic-grade-6-t1-ministry-assessments.pdf.md",
     "quality": "failed",
     "pageMap": null
   },
   {
-    "source": "grade-6/arabic/sources/Arabic_Primary6_T1_Ministry_Textbook.pdf",
-    "textPath": "grade-6/arabic/sources/Arabic_Primary6_T1_Ministry_Textbook.pdf.md",
+    "source": "grade-6/arabic/sources/assessments/ministry-arabic-grade-6-t1-assmt.pdf",
+    "textPath": "grade-6/arabic/sources/assessments/ministry-arabic-grade-6-t1-assmt.pdf.md",
+    "quality": "failed",
+    "pageMap": null
+  },
+  {
+    "source": "grade-6/arabic/sources/books/arabic-grade-6-t1-ministry-textbook.pdf",
+    "textPath": "grade-6/arabic/sources/books/arabic-grade-6-t1-ministry-textbook.pdf.md",
     "quality": "check",
     "pageMap": {
       "type": "piecewise_ranges",
@@ -822,20 +828,8 @@
     }
   },
   {
-    "source": "grade-6/arabic/sources/activities/Primary 6 - Arabic - World Arabic Language Day Game Slides.pdf",
-    "textPath": "grade-6/arabic/sources/activities/Primary 6 - Arabic - World Arabic Language Day Game Slides.pdf.md",
-    "quality": "check",
-    "pageMap": null
-  },
-  {
-    "source": "grade-6/arabic/sources/activities/Primary 6 - Arabic - World Arabic Language Day Printable Kit.pdf",
-    "textPath": "grade-6/arabic/sources/activities/Primary 6 - Arabic - World Arabic Language Day Printable Kit.pdf.md",
-    "quality": "check",
-    "pageMap": null
-  },
-  {
-    "source": "grade-6/arabic/sources/booklet-term1-revised.pdf",
-    "textPath": "grade-6/arabic/sources/booklet-term1-revised.pdf.md",
+    "source": "grade-6/arabic/sources/books/booklet-term1-revised.pdf",
+    "textPath": "grade-6/arabic/sources/books/booklet-term1-revised.pdf.md",
     "quality": "check",
     "pageMap": {
       "type": "piecewise_ranges",
@@ -855,20 +849,14 @@
     }
   },
   {
-    "source": "grade-6/arabic/sources/ministry/Arabic_prim6_t1_Assmt.pdf",
-    "textPath": "grade-6/arabic/sources/ministry/Arabic_prim6_t1_Assmt.pdf.md",
-    "quality": "failed",
-    "pageMap": null
-  },
-  {
-    "source": "grade-6/arabic/sources/model-answers/Primary 6 - Arabic - Selah El-Telmeez Term 1 Assessments with Answers.pdf",
-    "textPath": "grade-6/arabic/sources/model-answers/Primary 6 - Arabic - Selah El-Telmeez Term 1 Assessments with Answers.pdf.md",
+    "source": "grade-6/arabic/sources/model-answers/grade-6-arabic-selah-el-telmeez-term-1-assessments-with-answers.pdf",
+    "textPath": "grade-6/arabic/sources/model-answers/grade-6-arabic-selah-el-telmeez-term-1-assessments-with-answers.pdf.md",
     "quality": "check",
     "pageMap": null
   },
   {
-    "source": "grade-6/arabic/sources/revision/2026-10/Arabic_Unit1_Revision_Grade6.pdf",
-    "textPath": "grade-6/arabic/sources/revision/2026-10/Arabic_Unit1_Revision_Grade6.pdf.md",
+    "source": "grade-6/arabic/sources/revision/2026-10/arabic-unit1-revision-grade-6.pdf",
+    "textPath": "grade-6/arabic/sources/revision/2026-10/arabic-unit1-revision-grade-6.pdf.md",
     "quality": "ok",
     "pageMap": null
   },
@@ -876,6 +864,24 @@
     "source": "grade-6/arabic/sources/revision/2026-10/indefinite-and-definite-nouns.pptx",
     "textPath": "grade-6/arabic/sources/revision/2026-10/indefinite-and-definite-nouns.pptx.md",
     "quality": "failed",
+    "pageMap": null
+  },
+  {
+    "source": "grade-6/arabic/sources/revision/grade-6-arabic-types-of-predicate-anwaa-al-khabar-worksheet.pdf",
+    "textPath": "grade-6/arabic/sources/revision/grade-6-arabic-types-of-predicate-anwaa-al-khabar-worksheet.pdf.md",
+    "quality": "ok",
+    "pageMap": null
+  },
+  {
+    "source": "grade-6/arabic/sources/revision/grade-6-arabic-world-arabic-language-day-game-slides.pdf",
+    "textPath": "grade-6/arabic/sources/revision/grade-6-arabic-world-arabic-language-day-game-slides.pdf.md",
+    "quality": "check",
+    "pageMap": null
+  },
+  {
+    "source": "grade-6/arabic/sources/revision/grade-6-arabic-world-arabic-language-day-printable-kit.pdf",
+    "textPath": "grade-6/arabic/sources/revision/grade-6-arabic-world-arabic-language-day-printable-kit.pdf.md",
+    "quality": "check",
     "pageMap": null
   },
   {
@@ -965,12 +971,6 @@
   {
     "source": "grade-6/arabic/sources/weekly/week-of-2026-11-08/builders-of-glory-exercises.docx",
     "textPath": "grade-6/arabic/sources/weekly/week-of-2026-11-08/builders-of-glory-exercises.docx.md",
-    "quality": "ok",
-    "pageMap": null
-  },
-  {
-    "source": "grade-6/arabic/sources/worksheets/Primary 6 - Arabic - Types of Predicate (Anwaa Al-Khabar) Worksheet.pdf",
-    "textPath": "grade-6/arabic/sources/worksheets/Primary 6 - Arabic - Types of Predicate (Anwaa Al-Khabar) Worksheet.pdf.md",
     "quality": "ok",
     "pageMap": null
   },
