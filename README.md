@@ -12,7 +12,7 @@ Centralized, privacy-sanitized study hub for **Grade 6** and **Grade 5** combini
 ---
 
 <!-- AUTO:NOW -->
-## School updates for 2026-12-18
+## School updates for 2026-12-19
 
 - **grade-5** · No upcoming assessment in the verified schedule.
 - **grade-6** · No upcoming assessment in the verified schedule.
