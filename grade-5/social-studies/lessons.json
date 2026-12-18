@@ -1,0 +1,1163 @@
+{
+  "status": "verified-source-page-map",
+  "sourceCommit": "83a6c3d7e5133817c3e3674e86aefe71284e7f98",
+  "grade": 5,
+  "subject": "social-studies",
+  "language": "ar",
+  "term": 1,
+  "idRule": "g5-social-studies-ar-t1-uUU-lLL, where UU and LL are the zero-padded unit and within-unit lesson numbers printed in the textbook contents.",
+  "pageNumbering": "pdfPages are 1-based physical PDF positions; printedPages are the visible book labels, kept separately. Numbered ranges use PDF minus one, confirmed at each lesson boundary in both sources. Unnumbered matter has printedPages = null.",
+  "scope": "Current first-term Ministry student book and separate performance/assessment book only. Textbook lesson ranges include their lesson exercises, not separately titled unit evaluations or term review. Assessment lesson ranges include the related classwork/homework and weekly models, not monthly training. Shared boundary pages must retain both topic references but section markers restrict each lesson to its own questions.",
+  "evidence": {
+    "sourceManifest": "docs/text/manifest.json",
+    "textbookContents": {
+      "sourcePath": "grade-5/social-studies/sources/books/ministry-social-studies-grade-5-term-1.pdf",
+      "pdfPage": 4,
+      "printedPage": null
+    },
+    "verification": "Both PDF SHA-256 hashes and physical totals verified against pinned main. All pages visually scanned for lesson/review boundaries; contents and original numbered opening/ending pages visually agree. Shared assessment pages compared directly to original headers. No OCR, source changes or inferred mapping from an alternate edition.",
+    "relatedPriorEditionProvenance": "docs/provenance/grade-5/social-studies/october-test-unit1-2026-10-21.md",
+    "currentEditionCarRideSourceConfig": "tools/source/revision/grade-5-social-studies-2026-12-03-car-ride.json"
+  },
+  "originals": {
+    "textbook": {
+      "sourcePath": "grade-5/social-studies/sources/books/ministry-social-studies-grade-5-term-1.pdf",
+      "pdfPageCount": 98,
+      "sha256": "6fc1db7102ae5dde9f17aa63590752063ff4d70c28f78ec9159d602cb625f8a4",
+      "lessonMappedUniquePdfPages": 75,
+      "nonLessonPages": [
+        {
+          "role": "front-matter",
+          "sourcePath": "grade-5/social-studies/sources/books/ministry-social-studies-grade-5-term-1.pdf",
+          "pdfPages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "pdfPageRanges": [
+            [
+              1,
+              6
+            ]
+          ],
+          "printedPages": null
+        },
+        {
+          "role": "unit-01-opening-spread",
+          "sourcePath": "grade-5/social-studies/sources/books/ministry-social-studies-grade-5-term-1.pdf",
+          "pdfPages": [
+            7,
+            8
+          ],
+          "pdfPageRanges": [
+            [
+              7,
+              8
+            ]
+          ],
+          "printedPages": null
+        },
+        {
+          "role": "unit-01-evaluation",
+          "sourcePath": "grade-5/social-studies/sources/books/ministry-social-studies-grade-5-term-1.pdf",
+          "pdfPages": [
+            37,
+            38
+          ],
+          "pdfPageRanges": [
+            [
+              37,
+              38
+            ]
+          ],
+          "printedPages": [
+            36,
+            37
+          ]
+        },
+        {
+          "role": "unit-02-opening-spread",
+          "sourcePath": "grade-5/social-studies/sources/books/ministry-social-studies-grade-5-term-1.pdf",
+          "pdfPages": [
+            39,
+            40
+          ],
+          "pdfPageRanges": [
+            [
+              39,
+              40
+            ]
+          ],
+          "printedPages": null
+        },
+        {
+          "role": "unit-02-evaluation",
+          "sourcePath": "grade-5/social-studies/sources/books/ministry-social-studies-grade-5-term-1.pdf",
+          "pdfPages": [
+            65,
+            66
+          ],
+          "pdfPageRanges": [
+            [
+              65,
+              66
+            ]
+          ],
+          "printedPages": [
+            64,
+            65
+          ]
+        },
+        {
+          "role": "unit-03-opening-spread",
+          "sourcePath": "grade-5/social-studies/sources/books/ministry-social-studies-grade-5-term-1.pdf",
+          "pdfPages": [
+            67,
+            68
+          ],
+          "pdfPageRanges": [
+            [
+              67,
+              68
+            ]
+          ],
+          "printedPages": null
+        },
+        {
+          "role": "unit-03-evaluation",
+          "sourcePath": "grade-5/social-studies/sources/books/ministry-social-studies-grade-5-term-1.pdf",
+          "pdfPages": [
+            92,
+            93
+          ],
+          "pdfPageRanges": [
+            [
+              92,
+              93
+            ]
+          ],
+          "printedPages": [
+            91,
+            92
+          ]
+        },
+        {
+          "role": "term-review",
+          "sourcePath": "grade-5/social-studies/sources/books/ministry-social-studies-grade-5-term-1.pdf",
+          "pdfPages": [
+            94,
+            95,
+            96
+          ],
+          "pdfPageRanges": [
+            [
+              94,
+              96
+            ]
+          ],
+          "printedPages": [
+            93,
+            94,
+            95
+          ]
+        },
+        {
+          "role": "imprint-and-back-cover",
+          "sourcePath": "grade-5/social-studies/sources/books/ministry-social-studies-grade-5-term-1.pdf",
+          "pdfPages": [
+            97,
+            98
+          ],
+          "pdfPageRanges": [
+            [
+              97,
+              98
+            ]
+          ],
+          "printedPages": null
+        }
+      ],
+      "sharedLessonPdfPages": []
+    },
+    "assessment": {
+      "sourcePath": "grade-5/social-studies/sources/assessments/ministry-social-studies-grade-5-term-1-assessment-book.pdf",
+      "pdfPageCount": 66,
+      "sha256": "0e5433427bf7aea8434c4d7bdf88f4eecd56c9c18e0b286206b5a0f316a1ed0c",
+      "lessonMappedUniquePdfPages": 48,
+      "nonLessonPages": [
+        {
+          "role": "front-matter",
+          "sourcePath": "grade-5/social-studies/sources/assessments/ministry-social-studies-grade-5-term-1-assessment-book.pdf",
+          "pdfPages": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "pdfPageRanges": [
+            [
+              1,
+              4
+            ]
+          ],
+          "printedPages": null
+        },
+        {
+          "role": "unit-01-monthly-training",
+          "sourcePath": "grade-5/social-studies/sources/assessments/ministry-social-studies-grade-5-term-1-assessment-book.pdf",
+          "pdfPages": [
+            22,
+            23,
+            24,
+            25
+          ],
+          "pdfPageRanges": [
+            [
+              22,
+              25
+            ]
+          ],
+          "printedPages": [
+            21,
+            22,
+            23,
+            24
+          ]
+        },
+        {
+          "role": "unit-02-monthly-training",
+          "sourcePath": "grade-5/social-studies/sources/assessments/ministry-social-studies-grade-5-term-1-assessment-book.pdf",
+          "pdfPages": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ],
+          "pdfPageRanges": [
+            [
+              42,
+              46
+            ]
+          ],
+          "printedPages": [
+            41,
+            42,
+            43,
+            44,
+            45
+          ]
+        },
+        {
+          "role": "unit-03-monthly-training",
+          "sourcePath": "grade-5/social-studies/sources/assessments/ministry-social-studies-grade-5-term-1-assessment-book.pdf",
+          "pdfPages": [
+            62,
+            63,
+            64
+          ],
+          "pdfPageRanges": [
+            [
+              62,
+              64
+            ]
+          ],
+          "printedPages": [
+            61,
+            62,
+            63
+          ]
+        },
+        {
+          "role": "imprint-and-back-cover",
+          "sourcePath": "grade-5/social-studies/sources/assessments/ministry-social-studies-grade-5-term-1-assessment-book.pdf",
+          "pdfPages": [
+            65,
+            66
+          ],
+          "pdfPageRanges": [
+            [
+              65,
+              66
+            ]
+          ],
+          "printedPages": null
+        }
+      ],
+      "sharedLessonPdfPages": [
+        34,
+        38,
+        54,
+        58
+      ]
+    }
+  },
+  "units": [
+    {
+      "number": 1,
+      "title": "مصر موقع متميز وطبيعة متنوعة",
+      "textbookUnitOpeningPdfPages": [
+        7,
+        8
+      ]
+    },
+    {
+      "number": 2,
+      "title": "الحضارة المصرية القديمة",
+      "textbookUnitOpeningPdfPages": [
+        39,
+        40
+      ]
+    },
+    {
+      "number": 3,
+      "title": "كنوز مصر",
+      "textbookUnitOpeningPdfPages": [
+        67,
+        68
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "g5-social-studies-ar-t1-u01-l01",
+      "unitNumber": 1,
+      "lessonNumber": 1,
+      "title": "موقع مصر الفلكي",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/social-studies/sources/books/ministry-social-studies-grade-5-term-1.pdf",
+          "pdfPages": [
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          "pdfPageRanges": [
+            [
+              9,
+              14
+            ]
+          ],
+          "printedPages": [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        "assessment": {
+          "sourcePath": "grade-5/social-studies/sources/assessments/ministry-social-studies-grade-5-term-1-assessment-book.pdf",
+          "pdfPages": [
+            5,
+            6
+          ],
+          "pdfPageRanges": [
+            [
+              5,
+              6
+            ]
+          ],
+          "printedPages": [
+            4,
+            5
+          ],
+          "sharedPages": []
+        }
+      },
+      "evidence": {
+        "textbookContentsPdfPage": 4,
+        "textbookOpeningPdfPage": 9,
+        "textbookLastPdfPage": 14,
+        "assessmentHeadingPdfPage": 5,
+        "assessmentLastPdfPage": 6,
+        "relatedReviewPack": "grade-5/social-studies/packs/unit1-lesson1-astronomical-location-hybrid.html",
+        "relatedPackLimitation": "October provenance uses the 2025–26 student edition plus separate teacher answer sheet. Current page ranges were checked directly in the current PDFs and were not copied from that pack."
+      },
+      "notes": "The assessment booklet starts Lesson 2 on physical p7. No separate Lesson 1 weekly model exists in the physical p5–6 block."
+    },
+    {
+      "id": "g5-social-studies-ar-t1-u01-l02",
+      "unitNumber": 1,
+      "lessonNumber": 2,
+      "title": "مظاهر سطح مصر",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/social-studies/sources/books/ministry-social-studies-grade-5-term-1.pdf",
+          "pdfPages": [
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22
+          ],
+          "pdfPageRanges": [
+            [
+              15,
+              22
+            ]
+          ],
+          "printedPages": [
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21
+          ]
+        },
+        "assessment": {
+          "sourcePath": "grade-5/social-studies/sources/assessments/ministry-social-studies-grade-5-term-1-assessment-book.pdf",
+          "pdfPages": [
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "pdfPageRanges": [
+            [
+              7,
+              11
+            ]
+          ],
+          "printedPages": [
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "sharedPages": []
+        }
+      },
+      "evidence": {
+        "textbookContentsPdfPage": 4,
+        "textbookOpeningPdfPage": 15,
+        "textbookLastPdfPage": 22,
+        "assessmentHeadingPdfPage": 7,
+        "assessmentLastPdfPage": 11,
+        "relatedReviewPack": "grade-5/social-studies/packs/unit1-lesson2-landforms-hybrid.html",
+        "relatedPackLimitation": "October provenance uses the 2025–26 student edition plus separate teacher answer sheet. Current page ranges were checked directly in the current PDFs and were not copied from that pack."
+      }
+    },
+    {
+      "id": "g5-social-studies-ar-t1-u01-l03",
+      "unitNumber": 1,
+      "lessonNumber": 3,
+      "title": "مناخ مصر",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/social-studies/sources/books/ministry-social-studies-grade-5-term-1.pdf",
+          "pdfPages": [
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ],
+          "pdfPageRanges": [
+            [
+              23,
+              30
+            ]
+          ],
+          "printedPages": [
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29
+          ]
+        },
+        "assessment": {
+          "sourcePath": "grade-5/social-studies/sources/assessments/ministry-social-studies-grade-5-term-1-assessment-book.pdf",
+          "pdfPages": [
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "pdfPageRanges": [
+            [
+              12,
+              16
+            ]
+          ],
+          "printedPages": [
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "sharedPages": []
+        }
+      },
+      "evidence": {
+        "textbookContentsPdfPage": 4,
+        "textbookOpeningPdfPage": 23,
+        "textbookLastPdfPage": 30,
+        "assessmentHeadingPdfPage": 12,
+        "assessmentLastPdfPage": 16,
+        "relatedReviewPack": "grade-5/social-studies/packs/unit1-lesson3-climate-hybrid.html",
+        "relatedPackLimitation": "October provenance uses the 2025–26 student edition plus separate teacher answer sheet. Current page ranges were checked directly in the current PDFs and were not copied from that pack."
+      }
+    },
+    {
+      "id": "g5-social-studies-ar-t1-u01-l04",
+      "unitNumber": 1,
+      "lessonNumber": 4,
+      "title": "النباتات الطبيعية والحيوانات البرية",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/social-studies/sources/books/ministry-social-studies-grade-5-term-1.pdf",
+          "pdfPages": [
+            31,
+            32,
+            33,
+            34,
+            35,
+            36
+          ],
+          "pdfPageRanges": [
+            [
+              31,
+              36
+            ]
+          ],
+          "printedPages": [
+            30,
+            31,
+            32,
+            33,
+            34,
+            35
+          ]
+        },
+        "assessment": {
+          "sourcePath": "grade-5/social-studies/sources/assessments/ministry-social-studies-grade-5-term-1-assessment-book.pdf",
+          "pdfPages": [
+            17,
+            18,
+            19,
+            20,
+            21
+          ],
+          "pdfPageRanges": [
+            [
+              17,
+              21
+            ]
+          ],
+          "printedPages": [
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "sharedPages": []
+        }
+      },
+      "evidence": {
+        "textbookContentsPdfPage": 4,
+        "textbookOpeningPdfPage": 31,
+        "textbookLastPdfPage": 36,
+        "assessmentHeadingPdfPage": 17,
+        "assessmentLastPdfPage": 21,
+        "currentEditionCorroboratingPackConfig": "tools/source/revision/grade-5-social-studies-2026-12-03-car-ride.json",
+        "corroboratingTextbookPdfPages": [
+          31,
+          32,
+          33,
+          34
+        ]
+      }
+    },
+    {
+      "id": "g5-social-studies-ar-t1-u02-l01",
+      "unitNumber": 2,
+      "lessonNumber": 1,
+      "title": "عوامل قيام الحضارة المصرية القديمة",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/social-studies/sources/books/ministry-social-studies-grade-5-term-1.pdf",
+          "pdfPages": [
+            41,
+            42,
+            43,
+            44,
+            45,
+            46
+          ],
+          "pdfPageRanges": [
+            [
+              41,
+              46
+            ]
+          ],
+          "printedPages": [
+            40,
+            41,
+            42,
+            43,
+            44,
+            45
+          ]
+        },
+        "assessment": {
+          "sourcePath": "grade-5/social-studies/sources/assessments/ministry-social-studies-grade-5-term-1-assessment-book.pdf",
+          "pdfPages": [
+            26,
+            27,
+            28,
+            29,
+            30
+          ],
+          "pdfPageRanges": [
+            [
+              26,
+              30
+            ]
+          ],
+          "printedPages": [
+            25,
+            26,
+            27,
+            28,
+            29
+          ],
+          "sharedPages": []
+        }
+      },
+      "evidence": {
+        "textbookContentsPdfPage": 4,
+        "textbookOpeningPdfPage": 41,
+        "textbookLastPdfPage": 46,
+        "assessmentHeadingPdfPage": 26,
+        "assessmentLastPdfPage": 30,
+        "currentEditionCorroboratingPackConfig": "tools/source/revision/grade-5-social-studies-2026-12-03-car-ride.json",
+        "corroboratingTextbookPdfPages": [
+          42,
+          43,
+          44
+        ]
+      }
+    },
+    {
+      "id": "g5-social-studies-ar-t1-u02-l02",
+      "unitNumber": 2,
+      "lessonNumber": 2,
+      "title": "حياة المصري القديم «عصور ما قبل التاريخ»",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/social-studies/sources/books/ministry-social-studies-grade-5-term-1.pdf",
+          "pdfPages": [
+            47,
+            48,
+            49,
+            50,
+            51,
+            52
+          ],
+          "pdfPageRanges": [
+            [
+              47,
+              52
+            ]
+          ],
+          "printedPages": [
+            46,
+            47,
+            48,
+            49,
+            50,
+            51
+          ]
+        },
+        "assessment": {
+          "sourcePath": "grade-5/social-studies/sources/assessments/ministry-social-studies-grade-5-term-1-assessment-book.pdf",
+          "pdfPages": [
+            31,
+            32,
+            33,
+            34
+          ],
+          "pdfPageRanges": [
+            [
+              31,
+              34
+            ]
+          ],
+          "printedPages": [
+            30,
+            31,
+            32,
+            33
+          ],
+          "sharedPages": [
+            {
+              "pdfPage": 34,
+              "printedPage": 33,
+              "takes": "before the next lesson heading",
+              "boundaryHeading": "الدرس الثالث: حياة المصري القديم (العصور التاريخية)"
+            }
+          ]
+        }
+      },
+      "evidence": {
+        "textbookContentsPdfPage": 4,
+        "textbookOpeningPdfPage": 47,
+        "textbookLastPdfPage": 52,
+        "assessmentHeadingPdfPage": 31,
+        "assessmentLastPdfPage": 34,
+        "currentEditionCorroboratingPackConfig": "tools/source/revision/grade-5-social-studies-2026-12-03-car-ride.json",
+        "corroboratingTextbookPdfPages": [
+          48,
+          49,
+          50
+        ]
+      }
+    },
+    {
+      "id": "g5-social-studies-ar-t1-u02-l03",
+      "unitNumber": 2,
+      "lessonNumber": 3,
+      "title": "حياة المصري القديم «العصور التاريخية»",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/social-studies/sources/books/ministry-social-studies-grade-5-term-1.pdf",
+          "pdfPages": [
+            53,
+            54,
+            55,
+            56,
+            57,
+            58
+          ],
+          "pdfPageRanges": [
+            [
+              53,
+              58
+            ]
+          ],
+          "printedPages": [
+            52,
+            53,
+            54,
+            55,
+            56,
+            57
+          ]
+        },
+        "assessment": {
+          "sourcePath": "grade-5/social-studies/sources/assessments/ministry-social-studies-grade-5-term-1-assessment-book.pdf",
+          "pdfPages": [
+            34,
+            35,
+            36,
+            37,
+            38
+          ],
+          "pdfPageRanges": [
+            [
+              34,
+              38
+            ]
+          ],
+          "printedPages": [
+            33,
+            34,
+            35,
+            36,
+            37
+          ],
+          "sharedPages": [
+            {
+              "pdfPage": 34,
+              "printedPage": 33,
+              "takes": "beginning at this lesson heading",
+              "boundaryHeading": "الدرس الثالث: حياة المصري القديم (العصور التاريخية)"
+            },
+            {
+              "pdfPage": 38,
+              "printedPage": 37,
+              "takes": "before the next lesson heading",
+              "boundaryHeading": "الدرس الرابع: مصر في عصري البطالمة والرومان"
+            }
+          ]
+        }
+      },
+      "evidence": {
+        "textbookContentsPdfPage": 4,
+        "textbookOpeningPdfPage": 53,
+        "textbookLastPdfPage": 58,
+        "assessmentHeadingPdfPage": 34,
+        "assessmentLastPdfPage": 38,
+        "currentEditionCorroboratingPackConfig": "tools/source/revision/grade-5-social-studies-2026-12-03-car-ride.json",
+        "corroboratingTextbookPdfPages": [
+          53,
+          54,
+          55,
+          56
+        ]
+      }
+    },
+    {
+      "id": "g5-social-studies-ar-t1-u02-l04",
+      "unitNumber": 2,
+      "lessonNumber": 4,
+      "title": "مصر في عصري البطالمة والرومان",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/social-studies/sources/books/ministry-social-studies-grade-5-term-1.pdf",
+          "pdfPages": [
+            59,
+            60,
+            61,
+            62,
+            63,
+            64
+          ],
+          "pdfPageRanges": [
+            [
+              59,
+              64
+            ]
+          ],
+          "printedPages": [
+            58,
+            59,
+            60,
+            61,
+            62,
+            63
+          ]
+        },
+        "assessment": {
+          "sourcePath": "grade-5/social-studies/sources/assessments/ministry-social-studies-grade-5-term-1-assessment-book.pdf",
+          "pdfPages": [
+            38,
+            39,
+            40,
+            41
+          ],
+          "pdfPageRanges": [
+            [
+              38,
+              41
+            ]
+          ],
+          "printedPages": [
+            37,
+            38,
+            39,
+            40
+          ],
+          "sharedPages": [
+            {
+              "pdfPage": 38,
+              "printedPage": 37,
+              "takes": "beginning at this lesson heading",
+              "boundaryHeading": "الدرس الرابع: مصر في عصري البطالمة والرومان"
+            }
+          ]
+        }
+      },
+      "evidence": {
+        "textbookContentsPdfPage": 4,
+        "textbookOpeningPdfPage": 59,
+        "textbookLastPdfPage": 64,
+        "assessmentHeadingPdfPage": 38,
+        "assessmentLastPdfPage": 41
+      }
+    },
+    {
+      "id": "g5-social-studies-ar-t1-u03-l01",
+      "unitNumber": 3,
+      "lessonNumber": 1,
+      "title": "الثروة المعدنية ومصادر الطاقة",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/social-studies/sources/books/ministry-social-studies-grade-5-term-1.pdf",
+          "pdfPages": [
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76
+          ],
+          "pdfPageRanges": [
+            [
+              69,
+              76
+            ]
+          ],
+          "printedPages": [
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75
+          ]
+        },
+        "assessment": {
+          "sourcePath": "grade-5/social-studies/sources/assessments/ministry-social-studies-grade-5-term-1-assessment-book.pdf",
+          "pdfPages": [
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54
+          ],
+          "pdfPageRanges": [
+            [
+              47,
+              54
+            ]
+          ],
+          "printedPages": [
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53
+          ],
+          "sharedPages": [
+            {
+              "pdfPage": 54,
+              "printedPage": 53,
+              "takes": "before the next lesson heading",
+              "boundaryHeading": "الدرس الثاني: موارد المياه"
+            }
+          ]
+        }
+      },
+      "evidence": {
+        "textbookContentsPdfPage": 4,
+        "textbookOpeningPdfPage": 69,
+        "textbookLastPdfPage": 76,
+        "assessmentHeadingPdfPage": 47,
+        "assessmentLastPdfPage": 54
+      }
+    },
+    {
+      "id": "g5-social-studies-ar-t1-u03-l02",
+      "unitNumber": 3,
+      "lessonNumber": 2,
+      "title": "موارد المياه",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/social-studies/sources/books/ministry-social-studies-grade-5-term-1.pdf",
+          "pdfPages": [
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83
+          ],
+          "pdfPageRanges": [
+            [
+              77,
+              83
+            ]
+          ],
+          "printedPages": [
+            76,
+            77,
+            78,
+            79,
+            80,
+            81,
+            82
+          ]
+        },
+        "assessment": {
+          "sourcePath": "grade-5/social-studies/sources/assessments/ministry-social-studies-grade-5-term-1-assessment-book.pdf",
+          "pdfPages": [
+            54,
+            55,
+            56,
+            57,
+            58
+          ],
+          "pdfPageRanges": [
+            [
+              54,
+              58
+            ]
+          ],
+          "printedPages": [
+            53,
+            54,
+            55,
+            56,
+            57
+          ],
+          "sharedPages": [
+            {
+              "pdfPage": 54,
+              "printedPage": 53,
+              "takes": "beginning at this lesson heading",
+              "boundaryHeading": "الدرس الثاني: موارد المياه"
+            },
+            {
+              "pdfPage": 58,
+              "printedPage": 57,
+              "takes": "before the next lesson heading",
+              "boundaryHeading": "الدرس الثالث: المشروعات القومية (رؤية مصر للمستقبل)"
+            }
+          ]
+        }
+      },
+      "evidence": {
+        "textbookContentsPdfPage": 4,
+        "textbookOpeningPdfPage": 77,
+        "textbookLastPdfPage": 83,
+        "assessmentHeadingPdfPage": 54,
+        "assessmentLastPdfPage": 58
+      }
+    },
+    {
+      "id": "g5-social-studies-ar-t1-u03-l03",
+      "unitNumber": 3,
+      "lessonNumber": 3,
+      "title": "المشروعات القومية (رؤية مصر للمستقبل)",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/social-studies/sources/books/ministry-social-studies-grade-5-term-1.pdf",
+          "pdfPages": [
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91
+          ],
+          "pdfPageRanges": [
+            [
+              84,
+              91
+            ]
+          ],
+          "printedPages": [
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90
+          ]
+        },
+        "assessment": {
+          "sourcePath": "grade-5/social-studies/sources/assessments/ministry-social-studies-grade-5-term-1-assessment-book.pdf",
+          "pdfPages": [
+            58,
+            59,
+            60,
+            61
+          ],
+          "pdfPageRanges": [
+            [
+              58,
+              61
+            ]
+          ],
+          "printedPages": [
+            57,
+            58,
+            59,
+            60
+          ],
+          "sharedPages": [
+            {
+              "pdfPage": 58,
+              "printedPage": 57,
+              "takes": "beginning at this lesson heading",
+              "boundaryHeading": "الدرس الثالث: المشروعات القومية (رؤية مصر للمستقبل)"
+            }
+          ]
+        }
+      },
+      "evidence": {
+        "textbookContentsPdfPage": 4,
+        "textbookOpeningPdfPage": 84,
+        "textbookLastPdfPage": 91,
+        "assessmentHeadingPdfPage": 58,
+        "assessmentLastPdfPage": 61
+      }
+    }
+  ],
+  "sharedAssessmentBoundaries": [
+    {
+      "pdfPage": 34,
+      "printedPage": 33,
+      "previousLessonId": "g5-social-studies-ar-t1-u02-l02",
+      "nextLessonId": "g5-social-studies-ar-t1-u02-l03",
+      "previousContent": "Concludes Unit 2 Lesson 2, weekly Model C questions 3–5.",
+      "nextLessonHeading": "الدرس الثالث: حياة المصري القديم (العصور التاريخية)"
+    },
+    {
+      "pdfPage": 38,
+      "printedPage": 37,
+      "previousLessonId": "g5-social-studies-ar-t1-u02-l03",
+      "nextLessonId": "g5-social-studies-ar-t1-u02-l04",
+      "previousContent": "Concludes Unit 2 Lesson 3, weekly Model C.",
+      "nextLessonHeading": "الدرس الرابع: مصر في عصري البطالمة والرومان"
+    },
+    {
+      "pdfPage": 54,
+      "printedPage": 53,
+      "previousLessonId": "g5-social-studies-ar-t1-u03-l01",
+      "nextLessonId": "g5-social-studies-ar-t1-u03-l02",
+      "previousContent": "Concludes Unit 3 Lesson 1, weekly Model C questions 2–4.",
+      "nextLessonHeading": "الدرس الثاني: موارد المياه"
+    },
+    {
+      "pdfPage": 58,
+      "printedPage": 57,
+      "previousLessonId": "g5-social-studies-ar-t1-u03-l02",
+      "nextLessonId": "g5-social-studies-ar-t1-u03-l03",
+      "previousContent": "Concludes Unit 3 Lesson 2, weekly Model C.",
+      "nextLessonHeading": "الدرس الثالث: المشروعات القومية (رؤية مصر للمستقبل)"
+    }
+  ]
+}

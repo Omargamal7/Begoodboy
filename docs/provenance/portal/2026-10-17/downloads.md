@@ -4,7 +4,7 @@
 
 ## Grade 5
 
-- [اجابة التقيمات.pdf](../../../../grade-5/social-studies/sources/assessment-answers.pdf)
+- [اجابة التقيمات.pdf](../../../../grade-5/social-studies/sources/model-answers/assessment-answers.pdf)
 - [week3 (1).docx](../../../../grade-5/computer/sources/evaluations/week-03.docx)
 - [week2 (1).docx](../../../../grade-5/computer/sources/evaluations/week-02.docx)
 - [week 1.docx](../../../../grade-5/computer/sources/evaluations/week-01.docx)
