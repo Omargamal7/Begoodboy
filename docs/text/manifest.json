@@ -49092,59 +49092,180 @@
     "sha256": "f878718992a33e4e98581b1b23fe637f2a3dd21a680164b42e63f0ab3c27dc4b",
     "version": 2,
     "textPath": "docs/text/grade-6/social-studies/weekly/week-07/hijra-and-universal-call.pdf.md",
-    "quality": "failed",
+    "quality": "check",
     "pages": [
       {
         "page": 1,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "opus",
+          "result": "differences",
+          "differences": [
+            "[after question, line 18] | (no dotted line) | one dotted answer line printed under the question | count"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "opus",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 2,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "opus",
+          "result": "differences",
+          "differences": [
+            "I found 3 differences between the image and the transcription:",
+            "27 / (المسجد  الجيش) | (المسجد  الجيش) | (المسجد ـ الجيش) | mark",
+            "27–29 / answer line after question ١ | — | dotted answer line | missing text / count",
+            "29 / answer line after question ٢ | — | dotted answer line | missing text / count",
+            "One more item may count as a difference, depending on your convention: everywhere the transcription has \"(صلى الله عليه وسلم)\", the page prints the single ligature symbol \"(ﷺ)\". That happens 11 times, on lines 5, 10, 15, 18, 23, 35, 37, 41, 45 and 47. If you want an exact copy of the page, it should",
+            "Everything else matches the image, including the diacritics (حرَص، ومَقرًّا، كوَّن، قويًّا، درَّبه، سلَّحه، السَّرِيَّة), the header, the section titles, the image captions and the page number ٥١."
+          ],
+          "truncated": true,
+          "reportLineCount": 6
+        },
+        "engine": "claude-cli",
+        "model": "opus",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 3,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "opus",
+          "result": "differences",
+          "differences": [
+            "Differences found between the image and the transcription:",
+            "[line 3 / ه] | (٢ ه) | (٢ هـ) | letter",
+            "[line 9 / ه] | (٣ ه) | (٣ هـ) | letter",
+            "[line 19 / ه] | (٥ ه) | (٥ هـ) | letter",
+            "[line 23 / image label] | قريش وحلفاؤها | قريش وحلفائها | letter",
+            "[after line 17 / answer line] | (absent) | one dotted answer line | count",
+            "[after line 27 / answer line] | (absent) | one dotted answer line | count",
+            "[lines 5, 11, 21, 27, 31 / honorific] | (صلى الله عليه وسلم) | (ﷺ) ligature symbol | invented text"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "opus",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 4,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "opus",
+          "result": "differences",
+          "differences": [
+            "I found 3 differences between the image and the transcription:",
+            "[line 3 / (٦ ه)] | (٦ ه) | (٦ هـ) | mark",
+            "[line 11 / (٨ ه)] | (٨ ه) | (٨ هـ) | mark",
+            "[lines 33, 37 / question answer lines] | no answer lines | a dotted answer line after question ١ and after question ٣ (question ٢ has none) | count",
+            "Checks (4) and (5) found nothing: the header, the page number ٥٣, and every other word match, and the transcription adds no text that isn't printed.",
+            "The printed honorific symbols are written out in words: ﷺ as \"(صلى الله عليه وسلم)\" and the one after أم سلمة as \"(رضي الله عنها)\". That looks like a deliberate convention, so I didn't count it as a difference."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "opus",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 5,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "opus",
+          "result": "differences",
+          "differences": [
+            "I found these differences between the page image and the transcription:",
+            "[line 17 / between \"غزوة بدر\" and \"وفاة النبي\"] | (double space) | ـ | missing text",
+            "[line 17 / between \"(صلى الله عليه وسلم)\" and \"صلح الحُدَيْبية\"] | (double space) | ـ | missing text",
+            "[line 17 / between \"صلح الحُدَيْبية\" and \"غزوة الخندق\"] | (double space) | ـ | missing text",
+            "[line 17 / between \"غزوة الخندق\" and \"هجرة النبي\"] | (double space) | ـ | missing text",
+            "[line 17 / between \"(صلى الله عليه وسلم)\" and \"حجة الوداع\"] | (double space) | ـ | missing text",
+            "[line 5 / after \"فوضع النبي\"] | (صلى الله عليه وسلم) | (ﷺ) the honorific glyph | invented text",
+            "[line 17 / after \"وفاة النبي\"] | (صلى الله عليه وسلم) | (ﷺ) the honorific glyph | invented text",
+            "[line 17 / after \"هجرة النبي\"] | (صلى الله عليه وسلم) | (ﷺ) the honorific glyph | invented text",
+            "[line 7 / after \"بين الناس.\"] | (none) | dotted answer line ........ | count",
+            "[line 9 / after \"المجتمعات الحديثة.\"] | (none) | dotted answer line ........ | count",
+            "[after line 17] | (none) | empty answer box (bordered rectangle) | missing text",
+            "The three \"invented text\" lines are the same issue: the page prints the honorific as a single glyph, and the transcription spells it out as words."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "opus",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 6,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "opus",
+          "result": "differences",
+          "differences": [
+            "I found these differences:",
+            "[line 5 / options] | (مكة  المدينة  الطائف  الرياض) | (مكة ـ المدينة ـ الطائف ـ الرياض) | mark (the ـ separators are missing)",
+            "[line 9 / options] | (صلح الحديبية  غزوة أُحُد  غزوة الخندق  فتح مكة) | (صلح الحديبية ـ غزوة أُحُد ـ غزوة الخندق ـ فتح مكة) | mark (the ـ separators are missing)",
+            "[line 11 / options] | (أُحُد  بدر  الخندق  الحُدَيْبية) | (أُحُد ـ بدر ـ الخندق ـ الحُدَيْبية) | mark (the ـ separators are missing)",
+            "[line 13 / options] | (بدر  أُحُد  الخندق  فتح مكة) | (بدر ـ أُحُد ـ الخندق ـ فتح مكة) | mark (the ـ separators are missing)",
+            "[line 17 / options] | (المؤاخاة بين المهاجرين والأنصار  بناء المسجد  وضع صحيفة المدينة  تأمين الدولة) | (المؤاخاة بين المهاجرين والأنصارـ بناء المسجد ـ وضع صحيفة المدينة ـ تأمين الدولة) | mark (the ـ separators are missing)",
+            "[lines 5, 7, 11, 13, 15 / answer blanks] | (none) | dotted answer line after \"في\" / \"بعد\" / \"غزوة\" / \"الهجرة\" | missing text (5 dotted lines)",
+            "[lines 31, 33, 35, 37 / answer blanks] | (none) | dotted answer line after each item | missing text (4 dotted lines)",
+            "[lines 41, 43 / answer blanks] | (none) | dotted answer line after each item | missing text (2 dotted lines)",
+            "[lines 47, 49 / answer blanks] | (none) | dotted answer line after \"المهاجرون:\" / \"الأنصار:\" | missing text (2 dotted lines)",
+            "[lines 5, 15, 21, 23, 27, 31, 41, 53 / honorific] | (صلى الله عليه وسلم) | (ﷺ) printed as a single symbol | invented text (the symbol is written out as words)",
+            "All letters, diacritics, headers, item counts and the page number (٥٥) match the printed page."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "opus",
+        "ocrStatus": "needs-review"
       }
     ],
     "pageMap": null,
-    "ocrPages": [],
+    "ocrPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
     "sourceBlob": "a32f829929ce4e668d7f346ddf63f6e21887c51a"
   },
   "grade-6/social-studies/sources/weekly/week-08/rightly-guided-caliphs-achievements.pdf": {
