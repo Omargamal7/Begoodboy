@@ -1,4 +1,4 @@
-# grade-5/social-studies/sources/assessment-answers.pdf
+# grade-5/social-studies/sources/model-answers/assessment-answers.pdf
 
 ## PDF page 1
 

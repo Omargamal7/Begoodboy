@@ -4,7 +4,7 @@ Test: Thursday 22/10/2026, 2nd lesson. School scope (Primary 5 October list): «
 
 ## Sources
 
-- `grade-5/social-studies/sources/assessment-answers.pdf`: the teacher's answered «الأداءات والتقييمات» booklet pages 4–14 (School Portal). Classwork, homework and weekly tests A/B/C for Lessons 1–3. The same file was re-downloaded from School Portal on 21 Oct, byte-identical.
+- `grade-5/social-studies/sources/model-answers/assessment-answers.pdf`: the teacher's answered «الأداءات والتقييمات» booklet pages 4–14 (School Portal). Classwork, homework and weekly tests A/B/C for Lessons 1–3. The same file was re-downloaded from School Portal on 21 Oct, byte-identical.
 - Ministry student book `Social_prim5_T1.pdf`, printed 2025–26 (SHA-256 `d2712bc7…b580`), pp. 8–29: https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Primary/Primary5/Term1/StudentBook/Social_prim5_T1.pdf. It is not committed (15 MB); the local copy is in `~/Downloads/School/sources/grade-5/social-studies/`.
 - No school *explanation* booklet for Grade 5 Social Studies was available; explanations follow the Ministry book.
 
