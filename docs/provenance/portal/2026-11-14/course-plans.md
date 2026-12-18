@@ -59,16 +59,16 @@ Course `425277952440180026` · 14 rows · index gaps: none
 |---|---|---|---|
 | (top level) | **theme 1** | Folder (8 items) | — |
 | theme 1 | **prim 6** | Folder (8 items) | — |
-| theme 1 / prim 6 | prim 6 lesson 2 | Word Document | in repo at `grade-6/computer/sources/handouts/prim 6 lesson 2.docx` |
-| theme 1 / prim 6 | Prim 6 lesson 1 | Word Document | in repo at `grade-6/computer/sources/handouts/Prim 6 lesson 1.docx` |
+| theme 1 / prim 6 | prim 6 lesson 2 | Word Document | in repo at `grade-6/computer/sources/revision/grade-6-lesson-2.docx` |
+| theme 1 / prim 6 | Prim 6 lesson 1 | Word Document | in repo at `grade-6/computer/sources/revision/grade-6-lesson-1.docx` |
 | theme 1 / prim 6 | **Binder prim 6** | Folder (6 items) | — |
-| theme 1 / prim 6 / Binder prim 6 | ICT primary 6 booklet 1st term 2025-2026 1 | Word Document | in repo at `grade-6/computer/sources/booklets/ICT primary 6 booklet 1st term 2025-2026 1.docx` |
+| theme 1 / prim 6 / Binder prim 6 | ICT primary 6 booklet 1st term 2025-2026 1 | Word Document | in repo at `grade-6/computer/sources/books/ict-grade-6-booklet-1st-term-2025-2026-1.docx` |
 | theme 1 / prim 6 / Binder prim 6 | **H.W** | Folder (5 items) | — |
 | theme 1 / prim 6 / Binder prim 6 / H.W | Please answer the questions on page 6 and 9 | Note | note text in `grade-6/computer/docs/teacher-notes.md` |
-| theme 1 / prim 6 / Binder prim 6 / H.W | revision prim 6 october | Word Document | in repo at `grade-6/computer/sources/revision/2026-10/revision prim 6 october.docx` |
-| theme 1 / prim 6 / Binder prim 6 / H.W | week1 | Word Document | in repo at `grade-6/computer/sources/evaluations/week-01.docx` — renamed; matched by name only, uncertain |
-| theme 1 / prim 6 / Binder prim 6 / H.W | week2 | Word Document | in repo at `grade-6/computer/sources/evaluations/week-02.docx` — renamed; matched by name only, uncertain |
-| theme 1 / prim 6 / Binder prim 6 / H.W | week3 | Word Document | in repo at `grade-6/computer/sources/evaluations/week-03.docx` — renamed; matched by name only, uncertain |
+| theme 1 / prim 6 / Binder prim 6 / H.W | revision prim 6 october | Word Document | in repo at `grade-6/computer/sources/revision/2026-10/revision-grade-6-october.docx` |
+| theme 1 / prim 6 / Binder prim 6 / H.W | week1 | Word Document | in repo at `grade-6/computer/sources/assessments/evaluation-week-01.docx` — renamed; matched by name only, uncertain |
+| theme 1 / prim 6 / Binder prim 6 / H.W | week2 | Word Document | in repo at `grade-6/computer/sources/assessments/evaluation-week-02.docx` — renamed; matched by name only, uncertain |
+| theme 1 / prim 6 / Binder prim 6 / H.W | week3 | Word Document | in repo at `grade-6/computer/sources/assessments/evaluation-week-03.docx` — renamed; matched by name only, uncertain |
 | (top level) | October monthly exam | LE (assessment entry) | not a file |
 | (top level) | Weekly Assessment 1 | LE (assessment entry) | not a file |
 

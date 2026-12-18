@@ -1,4 +1,4 @@
-# grade-6/computer/sources/booklets/ICT primary 6 booklet 1st term 2025-2026 1.docx
+# grade-6/computer/sources/books/ict-grade-6-booklet-1st-term-2025-2026-1.docx
 
 ## Section 1
 

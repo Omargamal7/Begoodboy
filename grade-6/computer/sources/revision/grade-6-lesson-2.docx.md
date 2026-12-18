@@ -1,4 +1,4 @@
-# grade-6/computer/sources/handouts/prim 6 lesson 2.docx
+# grade-6/computer/sources/revision/grade-6-lesson-2.docx
 
 ## Section 1
 

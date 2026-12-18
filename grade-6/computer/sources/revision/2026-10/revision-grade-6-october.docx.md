@@ -1,4 +1,4 @@
-# grade-6/computer/sources/revision/2026-10/revision prim 6 october.docx
+# grade-6/computer/sources/revision/2026-10/revision-grade-6-october.docx
 
 ## Section 1
 
