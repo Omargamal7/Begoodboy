@@ -21802,10 +21802,27 @@
       {
         "page": 2,
         "quality": "check",
-        "method": "native",
+        "method": "vision-llm",
         "reasons": [
-          "hybrid-image"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "opus",
+          "result": "differences",
+          "differences": [
+            "I found 3 differences, all the same kind: the printed page has a dotted fill-in line after each form label, and the transcription leaves them out. Everything else matches what's printed, including the letters and marks in the logo text, the dedication, the headings and the copyright line.",
+            "[line 21 / الاسم :] | الاسم : | الاسم : followed by a dotted fill-in line | missing text",
+            "[line 23 / الفصل :] | الفصل : | الفصل : followed by a dotted fill-in line | missing text",
+            "[line 25 / المدرسة :] | المدرسة : | المدرسة : followed by a dotted fill-in line | missing text",
+            "[lines 21–25 / dotted lines] | 0 dotted lines | 3 dotted lines | count",
+            "The labels on lines 21 and 23 are also printed with stretched letters (الاســم, الفصــل). That's only a typographic stretch, so I didn't count it as a letter difference."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "opus",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 3,
@@ -21849,10 +21866,35 @@
       {
         "page": 9,
         "quality": "check",
-        "method": "native",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "opus",
+          "result": "differences",
+          "differences": [
+            "I compared the transcription with the page image line by line. Every letter and mark matches what's printed. The only differences are the dotted answer lines: the page prints 13 of them and the transcription leaves out all 13.",
+            "[line 5 / منطقة:] | منطقة: | منطقة: ........................ | missing text (dotted line)",
+            "[line 7 / سيوة؟] | سيوة؟ | سيوة؟ ........................ | missing text (dotted line)",
+            "[after line 9] | (none) | full-width dotted answer line | missing text (dotted line)",
+            "[after line 11] | (none) | full-width dotted answer line | missing text (dotted line)",
+            "[after line 13] | (none) | full-width dotted answer line | missing text (dotted line)",
+            "[line 17 / الأسبوع] | الأسبوع | الأسبوع ............ | missing text (dotted line)",
+            "[after line 29 / وهو] | وهو | وهو followed by a dotted line on the next row | missing text (dotted line)",
+            "[line 31 / (٢)؟] | (٢)؟ | (٢)؟ ........................ | missing text (dotted line)",
+            "[line 33 / (٣)] | (٣) | (٣) ...................... | missing text (dotted line)",
+            "[after line 37] | (none) | full-width dotted answer line | missing text (dotted line)",
+            "[after line 41] | (none) | full-width dotted answer line | missing text (dotted line)",
+            "[after line 43] | (none) | full-width dotted answer line | missing text (dotted line)",
+            "[dotted-line total] | 0 | 13 | count"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "opus",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 10,
@@ -21893,10 +21935,28 @@
       {
         "page": 16,
         "quality": "check",
-        "method": "native",
+        "method": "vision-llm",
         "reasons": [
-          "hybrid-image"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "opus",
+          "result": "differences",
+          "differences": [
+            "I found 6 differences, all on the dotted answer lines plus one added image caption. The letters, diacritics, headers, footer and page number all match the page.",
+            "[line 9 / after \"فصل\"] | (none) | short dotted fill-in line \"......................\" | missing text",
+            "[after line 11 / ب) question] | (none) | 1 dotted answer line | count",
+            "[after line 13 / Q2] | (none) | 1 dotted answer line | count",
+            "[after line 15 / Q3] | (none) | 1 dotted answer line | count",
+            "[after line 17 / Q4] | (none) | 1 dotted answer line | count",
+            "[line 7] | [صورة: شجرة كبيرة ومقعد خشبي بجانب بحيرة] | (only the photo, no caption is printed) | invented text"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "opus",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 17,
@@ -21913,10 +21973,30 @@
       {
         "page": 19,
         "quality": "check",
-        "method": "native",
+        "method": "vision-llm",
         "reasons": [
-          "hybrid-image"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "opus",
+          "result": "differences",
+          "differences": [
+            "Differences between the image and the transcription:",
+            "[line 3–5 / between items ٣ and ٤] | (blank line, no dotted line) | one dotted answer line | missing text",
+            "[line 5–7 / after item ٤] | (blank line, no dotted line) | one dotted answer line | missing text",
+            "[line 9–11 / after homework item ١] | (blank line, no dotted line) | one dotted answer line | missing text",
+            "[line 11 / التالية ؟] | التالية** ؟ (space, no dots) | التالية..........؟ (dotted fill before ؟) | missing text",
+            "[line 13 / المحمية الطبيعية:] | المحمية الطبيعية: | المحمية الطبيعية: followed by a dotted answer line | missing text",
+            "[line 15 / التنوع البيولوجي:] | التنوع البيولوجي: | التنوع البيولوجي: followed by a dotted answer line | missing text",
+            "[line 17 / footer الصف الخامس الابتدائي] | not bold | printed bold | mark",
+            "All letters, diacritics, numbering, headers and the page number (١٨) match the image."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "opus",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 20,
@@ -21927,10 +22007,27 @@
       {
         "page": 21,
         "quality": "check",
-        "method": "native",
+        "method": "vision-llm",
         "reasons": [
-          "hybrid-image"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "opus",
+          "result": "differences",
+          "differences": [
+            "I found 5 differences. All of them are answer lines (dotted lines) printed on the page that the transcription leaves out. The letters, diacritics, headers, footer and page number match the image.",
+            "Line 9 / after \"أمامك؟\" | (none) | dotted answer line \"……\" | count",
+            "Line 11 / after \"أمامك\" | (none) | dotted answer line \"……\" | count",
+            "Line 13 / after Q2 \"البيولوجي؟\" | (none) | full-width dotted answer line (1) | count",
+            "Line 17 / after \"يعيش بها.\" | (none) | full-width dotted answer line (1) | count",
+            "Line 19 / after \"البرية.\" | (none) | full-width dotted answer line (1) | count"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "opus",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 22,
@@ -22007,10 +22104,27 @@
       {
         "page": 30,
         "quality": "check",
-        "method": "native",
+        "method": "vision-llm",
         "reasons": [
-          "hybrid-image"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "opus",
+          "result": "differences",
+          "differences": [
+            "Line 7 (item ١) | `(                )` (blank spaces) | `( ...................... )` (dotted fill-in inside the brackets) | missing text",
+            "After line 9 (item ٢) | (nothing) | one full-width dotted answer line | count",
+            "After line 11 (item ٣) | (nothing) | one full-width dotted answer line | count",
+            "After line 13 (item ٤) | (nothing) | one full-width dotted answer line | count",
+            "After line 15 (item ٥) | (nothing) | one full-width dotted answer line | count",
+            "The letters, diacritics, headers, footer and page number (٢٩) all match the image. The transcription has no text that isn't printed on the page."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "opus",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 31,
@@ -22133,10 +22247,31 @@
       {
         "page": 39,
         "quality": "check",
-        "method": "native",
+        "method": "vision-llm",
         "reasons": [
-          "hybrid-image"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "opus",
+          "result": "differences",
+          "differences": [
+            "Here are the differences I found between the page image and the transcription:",
+            "[line 15 / تاريخيًا] | تاريخيًا | تاريخيّا | mark (the image shows a shadda over ي, not tanween fatḥ over the alif; the mark is small, so this is a likely reading)",
+            "[after line 5] | (none) | dotted answer line | missing text",
+            "[after line 7] | (none) | dotted answer line | missing text",
+            "[after line 9] | (none) | dotted answer line | missing text",
+            "[after line 13] | (none) | large empty rounded box for the card | missing text",
+            "[after line 15] | (none) | dotted answer line | missing text",
+            "[after line 17] | (none) | dotted answer line | missing text",
+            "[dotted-line total] | 0 | 5 | count",
+            "The letters, headers, footer and page number (٣٨) match the image. The transcription has nothing that isn't printed on the page."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "opus",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 40,
@@ -22180,11 +22315,29 @@
       },
       {
         "page": 43,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "opus",
+          "result": "differences",
+          "differences": [
+            "Differences found:",
+            "[line 3 / after نهاية] | (no dotted blank) | ................................ | missing text",
+            "[line 7 / after الفيلسوف] | (no dotted blank) | ................................ | missing text",
+            "[line 11 / after لمصر] | (no dotted blank) | ................................ | missing text",
+            "[lines 17–35 / after each item ١–١٠] | (no answer lines) | one dotted answer line after each item, 10 in total | count",
+            "[lines 39–41 / after items ١–٢] | (no answer lines) | one dotted answer line after each item, 2 in total | count",
+            "[line 45 / footer] | الابتدائي | الإبتدائي | mark (the stylized footer seems to show a hamza under the alif; I'm not certain of this one)"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "opus",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 44,
@@ -22212,11 +22365,26 @@
       },
       {
         "page": 48,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "opus",
+          "result": "differences",
+          "differences": [
+            "I found two differences. Both are missing dotted answer lines.",
+            "after line 15 / answer line for item ١ | (none) | one dotted answer line | count",
+            "after line 17 / answer line for item ٢ | (none) | one dotted answer line | count",
+            "All the letters, diacritics, word endings, headers, footer and page number (٤٧) match the image. The table row and column counts also match, and the transcription has no text that isn't on the page."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "opus",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 49,
@@ -22261,18 +22429,57 @@
       {
         "page": 55,
         "quality": "check",
-        "method": "native",
+        "method": "vision-llm",
         "reasons": [
-          "hybrid-image"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "opus",
+          "result": "differences",
+          "differences": [
+            "I found 9 differences. Lines 13–15 also turn the two overlapping circles on the page into a table; I've listed the specific mismatches that causes.",
+            "[line 5–7 / after item ١] | (none) | 2 dotted answer lines | count",
+            "[line 7–9 / after item ٢] | (none) | 1 dotted answer line | count",
+            "[line 13 / middle column header \"أوجه التشابه\"] | أوجه التشابه | (no label printed; the overlap area has no heading) | invented text",
+            "[line 15 / right column, salt-water uses] | 1 empty row | 6 dotted lines | count",
+            "[line 15 / middle column, overlap] | 1 empty row | 4 dotted lines | count",
+            "[line 15 / left column, fresh-water uses] | 1 empty row | 6 dotted lines | count",
+            "[line 17–19 / after homework item ٢] | (none) | 1 dotted answer line | count",
+            "[line 19 / footer \"الابتدائي\"] | الابتدائي | الإبتدائي (hamza under the alef) | mark",
+            "[line 19 / footer layout] | الصف الخامس الابتدائي — ٥٤ — الفصل الدراسي الأول | Page number ٥٤ in a tab at the bottom right; the \"الصف\" line to its left; the \"الفصل\" line in a separate box at the bottom left. The dashes are not printed. | invented text"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "opus",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 56,
         "quality": "check",
-        "method": "native",
+        "method": "vision-llm",
         "reasons": [
-          "hybrid-image"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "opus",
+          "result": "differences",
+          "differences": [
+            "Here are the differences I found between the image and the transcription:",
+            "```",
+            "[line 13 / blank inside parentheses] | (  ). | ( ........................ ). | missing text (dotted answer line)",
+            "[line 15 / blank inside parentheses] | (  ) | ( ..................... ) | missing text (dotted answer line)",
+            "[after line 17 / answer lines for item ٢] | (absent) | 2 full-width dotted lines | count (2 dotted lines missing)",
+            "```",
+            "Every word, letter and diacritic matches the image, including the headers, the footer (الوحدة الثالثة: كنوز مصر / الصف الخامس الابتدائي) and the page number ٥٥. I found no text in the transcription that isn't printed on the page."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "opus",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 57,
@@ -22289,10 +22496,28 @@
       {
         "page": 59,
         "quality": "check",
-        "method": "native",
+        "method": "vision-llm",
         "reasons": [
-          "hybrid-image"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "opus",
+          "result": "differences",
+          "differences": [
+            "I found 6 differences. The wording, letters, diacritics, numerals, headers, footer and page number all match the image. The differences are one invented label and dotted answer lines that the transcription leaves out.",
+            "[line 19 / middle column header] | (أوجه التشابه) | not printed; the overlap area of the Venn diagram has no label | invented text",
+            "[lines 5–7 / after item ١] | no dotted lines | 2 dotted answer lines | count",
+            "[lines 7–9 / after item ٢] | no dotted lines | 2 dotted answer lines | count",
+            "[lines 19–21 / Venn diagram] | a 3-column table with 1 empty row | two overlapping ovals with dotted lines: 6 under محطة بنبان, 4 in the overlap, 6 under محطة جبل الزيت | count",
+            "[lines 27–31 / items ١- ٢- ٣-] | no dotted lines | 1 dotted answer line after each item, 3 in total | count",
+            "[line 3 / homework section] | no dotted lines | 4 dotted lines in total, split as 2 + 2 above | count"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "opus",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 60,
@@ -22303,10 +22528,30 @@
       {
         "page": 61,
         "quality": "check",
-        "method": "native",
+        "method": "vision-llm",
         "reasons": [
-          "hybrid-image"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "opus",
+          "result": "differences",
+          "differences": [
+            "I found 7 differences. Lines 1–6 are dotted-line differences. Line 7 is a hamza I can't fully confirm at this resolution.",
+            "[line 7 / after \"هو\"] | (none) | dotted answer line \"……………\" | count",
+            "[line 9 / after \"البحري\"] | (none) | dotted answer line \"……………\" | count",
+            "[after line 13 / Q2] | (none) | one full-width dotted answer line | count",
+            "[after line 15 / Q3] | (none) | one full-width dotted answer line | count",
+            "[after line 17 / Q4] | (none) | one full-width dotted answer line | count",
+            "[after line 19 / Q5] | (none) | one full-width dotted answer line | count",
+            "[line 21 / الابتدائي] | الابتدائي | الإبتدائي (hamza under the alif, probably) | mark",
+            "The map description on line 11 isn't printed text, but it's a bracketed editorial note for the image, so I haven't counted it as invented text."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "opus",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 62,
@@ -22331,28 +22576,73 @@
       {
         "page": 65,
         "quality": "check",
-        "method": "native",
+        "method": "vision-llm",
         "reasons": [
-          "hybrid-image"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "opus",
+          "result": "differences",
+          "differences": [
+            "I checked every line of the transcription against the page and found no differences in letters, diacritics, numbers, the table or the publisher block. The transcription does leave out a few things on the page, but these are pictures or emblems rather than printed text, so I didn't list them as diffe"
+          ],
+          "truncated": true,
+          "reportLineCount": 1
+        },
+        "engine": "claude-cli",
+        "model": "opus",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 66,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "opus",
+          "result": "differences",
+          "differences": [
+            "The transcription matches all the text I can see, which is only the two logo seals on the cover:",
+            "- **Left seal:** \"وزارة التربية والتعليم والتعليم الفني\" and \"MINISTRY OF EDUCATION AND TECHNICAL EDUCATION\".",
+            "- **Right seal:** \"الإدارة المركزية لتطوير المناهج\", \"CACD\" and \"Central Administration Of Curriculum Development\".",
+            "The left half of the page is blank. There are no headers, footers, page numbers, dotted lines or numbered items.",
+            "The logo text is small and curved, and I read the image at reduced resolution (2000×1400 rather than 3150×2205). So I couldn't confirm the tiny marks letter by letter, especially the Arabic dots and the hamza in \"الإدارة\". Nothing I saw contradicts the transcription."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "opus",
+        "ocrStatus": "needs-review"
       }
     ],
     "pageMap": null,
     "ocrPages": [
       1,
+      2,
+      9,
+      16,
+      19,
+      21,
       29,
+      30,
       31,
       35,
       36,
-      41
+      39,
+      41,
+      43,
+      48,
+      55,
+      56,
+      59,
+      61,
+      65,
+      66
     ],
     "sourceBlob": "90cee0b7daca718bf9d88d6570d1d2928c70d298"
   },
