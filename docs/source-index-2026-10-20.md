@@ -137,13 +137,13 @@ The historical 18 October catalogue contains 145 source records and 25 observed 
 | grade-6 | english | `grade-6/english/sources/weekly/week-4/Gr. 6 Weekly Outline Term 1 Week 4.pdf` | repository_blob | exact | not transferred here |
 | grade-6 | english | `grade-6/english/sources/wonders/unit-1-week-1/Crossing the Creek.mp4` | repository_blob | not matched | not transferred here |
 | grade-6 | english | `grade-6/english/sources/wonders/unit-1-week-1/essential-question.pdf` | repository_blob | exact | not transferred here |
-| grade-6 | ict | `grade-6/computer/sources/booklets/ICT primary 6 booklet 1st term 2025-2026 1.docx` | repository_blob | exact | not transferred here |
-| grade-6 | ict | `grade-6/computer/sources/evaluations/week-01.docx` | repository_blob | not matched | not transferred here |
-| grade-6 | ict | `grade-6/computer/sources/evaluations/week-02.docx` | repository_blob | not matched | not transferred here |
-| grade-6 | ict | `grade-6/computer/sources/evaluations/week-03.docx` | repository_blob | not matched | not transferred here |
-| grade-6 | ict | `grade-6/computer/sources/handouts/Prim 6 lesson 1.docx` | repository_blob | exact | not transferred here |
-| grade-6 | ict | `grade-6/computer/sources/handouts/prim 6 lesson 2.docx` | repository_blob | exact | not transferred here |
-| grade-6 | ict | `grade-6/computer/sources/revision/2026-10/revision prim 6 october.docx` | repository_blob | exact | verified original |
+| grade-6 | ict | `grade-6/computer/sources/books/ict-grade-6-booklet-1st-term-2025-2026-1.docx` | repository_blob | exact | not transferred here |
+| grade-6 | ict | `grade-6/computer/sources/assessments/evaluation-week-01.docx` | repository_blob | not matched | not transferred here |
+| grade-6 | ict | `grade-6/computer/sources/assessments/evaluation-week-02.docx` | repository_blob | not matched | not transferred here |
+| grade-6 | ict | `grade-6/computer/sources/assessments/evaluation-week-03.docx` | repository_blob | not matched | not transferred here |
+| grade-6 | ict | `grade-6/computer/sources/revision/grade-6-lesson-1.docx` | repository_blob | exact | not transferred here |
+| grade-6 | ict | `grade-6/computer/sources/revision/grade-6-lesson-2.docx` | repository_blob | exact | not transferred here |
+| grade-6 | ict | `grade-6/computer/sources/revision/2026-10/revision-grade-6-october.docx` | repository_blob | exact | verified original |
 | grade-6 | mathematics | `grade-6/mathematics/sources/Prim6_Homework_Binder_Term1_2026-2027.pdf` | repository_blob | not matched | not transferred here |
 | grade-6 | mathematics | `grade-6/mathematics/sources/activities/Integers - Activity Sheet.pdf` | repository_blob | not matched | not transferred here |
 | grade-6 | mathematics | `grade-6/mathematics/sources/booklets/Prim 6 Classwork Binder 1st term 2026-2027.pdf` | repository_blob | exact | not transferred here |

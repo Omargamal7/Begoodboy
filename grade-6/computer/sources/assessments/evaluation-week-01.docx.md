@@ -1,4 +1,4 @@
-# grade-6/computer/sources/evaluations/week-01.docx
+# grade-6/computer/sources/assessments/evaluation-week-01.docx
 
 ## Section 1
 
