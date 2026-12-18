@@ -37,7 +37,17 @@ for(const [grade,list] of Object.entries(overrides)) for(const a of list){
     if(!slice.some(l=>l.trimStart().startsWith(label))) throw Error(where+'row "'+label+'" is not inside lines '+from+'-'+to+' of '+a.noticeTextRef);
   }
 }
-const books=files.filter(p=>/^grade-[56]\/[^/]+\/sources\//.test(p)).sort();
+const manifestPath='docs/text/manifest.json';
+const manifest=fs.existsSync(manifestPath)?JSON.parse(read(manifestPath)):{};
+// Extracted Markdown beside a source is textPath metadata, not an original.
+// Reserve the sidecar suffixes even before a sidecar appears in the manifest;
+// ordinary authored Markdown under sources/ is still an original.
+const sourceDir=/^grade-[56]\/[^/]+\/sources\//;
+const transcriptPaths=new Set(Object.values(manifest).map(entry=>entry?.textPath).filter(Boolean));
+const isSourceSidecar = p => sourceDir.test(p) && (
+  transcriptPaths.has(p) || /\.(?:pdf|docx?|pptx|jpe?g|png|webp)\.md$/i.test(p)
+);
+const books=files.filter(p=>sourceDir.test(p) && !isSourceSidecar(p)).sort();
 const pages=files.filter(p=>/^grade-[56]\/.*\.html$/.test(p)).sort();
 const catalog={learnerPages:pages,engineLessons:files.filter(p=>p.startsWith('app/lessons/') && p.endsWith('.js')).sort()};
 function write(p,text){
@@ -45,8 +55,6 @@ function write(p,text){
   if(process.argv.includes('--check')) { console.error('Stale '+p); process.exitCode=1; }
   else fs.writeFileSync(p,text);
 }
-const manifestPath='docs/text/manifest.json';
-const manifest=fs.existsSync(manifestPath)?JSON.parse(read(manifestPath)):{};
 const firstSeenPath='docs/indexes/first-seen-cache.json';
 const firstSeenCache=fs.existsSync(firstSeenPath)?JSON.parse(read(firstSeenPath)):{};
 const asOfDow=new Date(asOf+'T12:00:00Z').getUTCDay();
@@ -106,7 +114,7 @@ for(const grade of ['grade-5','grade-6']){
   }
   const courseNotes=feed.courses.flatMap(course=>course.items.filter(i=>i.type!=='FOLDER').map(item=>{
     const date=item.createdAt || item.publishedAt || item.firstSeenAt || firstSeenCache[grade]?.[item.id] || getObserved().get(item.id);
-    const sourcePath=item.sourcePath && pathExists(item.sourcePath) ? item.sourcePath : null;
+    const sourcePath=item.sourcePath && !isSourceSidecar(item.sourcePath) && pathExists(item.sourcePath) ? item.sourcePath : null;
     const legacyDoc=item.docPath && pathExists(item.docPath) ? item.docPath : null;
     const manifestEntry=sourcePath ? manifest[sourcePath] : null;
     const extractedText=manifestEntry?.textPath && pathExists(manifestEntry.textPath) ? manifestEntry.textPath : null;

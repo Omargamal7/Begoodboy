@@ -78,3 +78,18 @@ test('dedicated packs still run their specialized checks and generic page checks
   assert.equal(mixed.grade5_mode, 'full');
   assert.deepEqual(mixed.grade5_suites, []);
 });
+
+test('adjacent transcript changes do not trigger browser or skill jobs', () => {
+  const files = [
+    'docs/text/manifest.json',
+    'docs/text/grade-5/science/old.pdf.md',
+    'grade-5/science/sources/assessments/مادة.PDF.md',
+    'grade-6/english/sources/packs/sub/book.docx.md',
+  ];
+  const result = classifyChanges(files);
+  assert.equal(result.browser, false);
+  assert.equal(result.skills, false);
+  const withPack = classifyChanges([...files, 'grade-5/science/packs/chapter-02-assessment.html'], () => true);
+  assert.deepEqual(withPack.grades, ['grade5']);
+  assert.deepEqual(withPack.grade5_suites, ['grade-5-science-ch2']);
+});

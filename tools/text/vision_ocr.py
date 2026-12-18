@@ -34,7 +34,7 @@ import urllib.request
 import zlib
 
 from arabic_qa import inspect_page
-from extract import DEST, ROOT, atomic, parse_sections
+from extract import DEST, ROOT, atomic, parse_sections, parse_section_text, resolve_text_path, sparse_text_path, hydrate_sparse_text
 
 IMAGE_EXTS = {".png": "image/png", ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".webp": "image/webp"}
 SUPPORTED_OCR_EXTS = {".pdf", ".png", ".jpg", ".jpeg", ".webp"}
@@ -115,10 +115,15 @@ def source_reviewed_pages(policy, source_rel, record):
         with source_path.open("rb") as stream:
             if hashlib.file_digest(stream, "sha256").hexdigest() != entry["sourceSha256"]:
                 return set()
-    md_path = (ROOT / record["textPath"]).resolve()
-    if not md_path.is_relative_to(DEST.resolve()):
-        return set()
-    sections = parse_sections(md_path)
+    md_path = resolve_text_path(source_rel, record["textPath"])
+    if sparse_text_path(md_path):
+        # Preserve dry-run behavior: read committed/staged text without hydration.
+        content = subprocess.check_output(
+            ["git", "show", ":" + md_path.relative_to(ROOT).as_posix()], cwd=ROOT,
+        ).decode("utf-8")
+        sections = parse_section_text(content)
+    else:
+        sections = parse_sections(md_path)
     hashes = entry.get("pageTextSha256") or {}
     return {page for page, section in sections.items()
             if section and hashes.get(str(page)) ==
@@ -794,7 +799,8 @@ def main():
                     raise ValueError("stale text manifest; refresh native extraction before OCR")
                 subject = Path(source_rel).parts[1]
                 page_model = resolve_model_for_subject(args.provider, args.model, subject, policy)
-                md_path = ROOT / rec["textPath"]
+                md_path = resolve_text_path(source_rel, rec["textPath"])
+                hydrate_sparse_text(md_path)
                 sections = parse_sections(md_path)
             except (OSError, ValueError, subprocess.SubprocessError) as exc:
                 failed_pages += len(page_nums)

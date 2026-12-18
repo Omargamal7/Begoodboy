@@ -8,6 +8,7 @@ import unittest
 from unittest.mock import patch
 
 import vision_ocr as ocr
+import extract
 
 
 class VisionQueueTest(unittest.TestCase):
@@ -25,7 +26,7 @@ class VisionQueueTest(unittest.TestCase):
         src = self.root / rel
         src.parent.mkdir(parents=True, exist_ok=True)
         src.write_bytes(name.encode())
-        md = self.dest / f"{name}.md"
+        md = src.with_name(src.name + ".md")
         md.write_text(ocr.render_markdown(rel, True, count, {i: "native" for i in range(1, count + 1)}))
         self.manifest[rel] = {
             "sha256": "0" * 64 if stale else hashlib.sha256(name.encode()).hexdigest(),
@@ -39,6 +40,7 @@ class VisionQueueTest(unittest.TestCase):
     def invoke(self, cli, *extra, expected_exit=None, policy=None):
         self.manifest_file.write_text(json.dumps(self.manifest))
         with (patch.object(ocr, "ROOT", self.root), patch.object(ocr, "DEST", self.dest),
+              patch.object(extract, "ROOT", self.root), patch.object(extract, "DEST", self.dest),
               patch.object(ocr, "load_policy", return_value=policy or {}),
               patch.object(ocr, "collect_upcoming_targets", return_value={}),
               patch.object(ocr.sys, "argv", ["vision_ocr.py", "--provider", "claude-cli",

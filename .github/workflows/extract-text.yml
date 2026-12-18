@@ -7,7 +7,9 @@ on:
     branches: [main]
     paths:
       - 'grade-*/**/sources/**'
+      - '!grade-[56]/*/sources/**/*.md'
       - 'tools/text/extract.py'
+      - 'tools/text/stage_transcripts.py'
       - 'tools/text/arabic_qa.py'
       - 'tools/text/validate_extraction.py'
       - 'docs/indexes/overrides.json'
@@ -41,6 +43,7 @@ jobs:
             /*
             !grade-5/*/sources/
             !grade-6/*/sources/
+            /grade-[56]/*/sources/**/*.md
           sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
         with:
@@ -91,7 +94,7 @@ jobs:
           python3 tools/text/validate_extraction.py
       - name: Publish validated text independently
         run: |
-          git add docs/text
+          python3 tools/text/stage_transcripts.py
           if ! git diff --cached --quiet; then
             git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -m "Refresh academic source text"
             git fetch origin main

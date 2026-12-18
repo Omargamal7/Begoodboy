@@ -2,7 +2,7 @@
 import hashlib
 import json
 
-from extract import ROOT, DEST, tracked_sources, reusable_sparse_entry
+from extract import ROOT, DEST, tracked_sources, reusable_sparse_entry, resolve_text_path, sparse_text_path
 
 VALID_METHODS = ("native", "ocr", "vision-llm")
 
@@ -30,8 +30,8 @@ def main():
             sparse_skipped += 1
         else:
             raise FileNotFoundError(f"Missing tracked source file: {name}")
-        target = (ROOT / record["textPath"]).resolve()
-        if not target.is_relative_to(DEST.resolve()) or not target.is_file():
+        target = resolve_text_path(name, record["textPath"])
+        if not target.is_file() and not sparse_text_path(target):
             raise ValueError("Missing or invalid extracted text path: " + name)
         if record["quality"] not in ("ok", "check", "failed"):
             raise ValueError("Invalid quality: " + name)
