@@ -22389,18 +22389,62 @@
       {
         "page": 49,
         "quality": "check",
-        "method": "native",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "opus",
+          "result": "differences",
+          "differences": [
+            "I compared the image and the transcription and found 12 differences. The 10 answer lines and the two marks below are the ones I'm sure of. The header hamza (last line) is hard to make out at this resolution, so treat it as likely rather than certain.",
+            "Line 11 / after \"منجم استخراج معدن\" | (none) | dotted answer line | missing text",
+            "Line 13 / after \"الحديد وهي\" | (none) | dotted answer line | missing text",
+            "Line 15 / after item ٢ (نموذج أ) | (none) | 1 dotted answer line | missing text",
+            "Line 17 / after item ٣ (نموذج أ) | (none) | 1 dotted answer line | missing text",
+            "Line 19 / after item ٤ (نموذج أ) | (none) | 1 dotted answer line | missing text",
+            "Line 25 / after item ٥ | (none) | 1 dotted answer line | missing text",
+            "Line 33 / after \"منطقة استخراج معدن\" | (none) | dotted answer line | missing text",
+            "Line 35 / after \"منطقة استخراج الفوسفات\" | (none) | dotted answer line | missing text",
+            "Line 37 / after item ٢ (نموذج ب) | (none) | 1 dotted answer line | missing text",
+            "Line 39 / after item ٣ (نموذج ب) | (none) | 1 dotted answer line | missing text",
+            "Line 43 / footer word | الابتدائي | الإبتدائي (hamza under the alif) | mark",
+            "Line 1 / header word | الاجتماعية | الإجتماعية (seems to have a hamza under the alif) | mark"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "opus",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 50,
         "quality": "check",
-        "method": "native",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "opus",
+          "result": "differences",
+          "differences": [
+            "I found 7 differences. All of them are dotted answer lines that are printed on the page but missing from the transcription. Every letter, mark, header, footer, table and page number matches what is printed.",
+            "| Line / word | Transcription | Printed | Type |",
+            "| After line 9 (٥- بم تفسر: الأهمية الاقتصادية للمنجنيز؟) | (nothing) | 1 full-width dotted answer line | missing text / count |",
+            "| Line 15 (١- منطقة استخراج المنجنيز) | ends after \"المنجنيز\" | dotted line after \"المنجنيز\" | missing text / count |",
+            "| Line 17 (٢- منطقة استخراج معدن) | ends after \"معدن\" | dotted line after \"معدن\" | missing text / count |",
+            "| After line 21 (٢- استنتج العلاقة بين الحديد والصناعة الحديثة.) | (nothing) | 1 full-width dotted answer line | missing text / count |",
+            "| After line 23 (٣- اكتب اثنين من استخدامات الذهب في حياتنا.) | (nothing) | 1 full-width dotted answer line | missing text / count |",
+            "| After line 31 (٥- بم تفسر: الأهمية الاقتصادية للنحاس؟) | (nothing) | 1 full-width dotted answer line | missing text / count |",
+            "| Dotted lines, whole page | 0 | 6 | count |"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "opus",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 51,
@@ -22556,10 +22600,26 @@
       {
         "page": 62,
         "quality": "check",
-        "method": "native",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "opus",
+          "result": "differences",
+          "differences": [
+            "I found no letter, diacritic, header, footer or page-number differences. The only differences are dotted answer lines the transcription leaves out, and one map note that isn't on the page.",
+            "[line 9–23 / Q1 items ١–٨] | no dotted lines | each of the 8 items ends in a dotted answer line (8) | count",
+            "[line 27–41 / Q2 items ١–٨] | no dotted lines | each of the 8 items ends in a dotted answer line (8) | count",
+            "[after lines 45, 47, 49 / Q3 items ١–٣] | no dotted lines | one full-width dotted answer line under each item (3) | count",
+            "[line 7 / خريطة مصر عليها الأرقام من ١ إلى ٨] | [خريطة مصر عليها الأرقام من ١ إلى ٨] | not printed (the page shows a map image with the numbers ١–٨ on it) | invented text"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "opus",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 63,
@@ -22637,10 +22697,13 @@
       41,
       43,
       48,
+      49,
+      50,
       55,
       56,
       59,
       61,
+      62,
       65,
       66
     ],
@@ -22828,19 +22891,35 @@
     "sha256": "0ae5e647931900588219fd9a51ade4d2e93382dbc2f2980724b9233bb6fdb489",
     "version": 2,
     "textPath": "docs/text/grade-5/social-studies/toddle/اجابة درس مناخ مصر_202610182038_18728_433957.pdf.md",
-    "quality": "failed",
+    "quality": "check",
     "pages": [
       {
         "page": 1,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "opus",
+          "result": "differences",
+          "differences": [
+            "I found 2 differences. All the letters and marks match the image except one.",
+            "[line 44 / الربيع  انتشار] | \"فصل الربيع  انتشار\" (two spaces, nothing between the words) | \"فصل الربيع ـ انتشار\" (a dash is printed between the words) | mark",
+            "[sections ب, ج, د, ه items ١–٣ and the table cells / dotted answer lines] | no dotted lines anywhere | dotted answer lines are printed after each prompt, under the handwritten answers, and in the 4 answer cells of the table | missing text / count"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "opus",
+        "ocrStatus": "needs-review"
       }
     ],
     "pageMap": null,
-    "ocrPages": [],
+    "ocrPages": [
+      1
+    ],
     "sourceBlob": "5df13c1138b33eb99a957d0813a1c85e566c5ed0"
   },
   "grade-5/social-studies/sources/weekly/Primary 5 - Social Studies - Weekly Assessment 1 (Egypt Astronomical Location).pdf": {
