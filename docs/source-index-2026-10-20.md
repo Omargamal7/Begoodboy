@@ -193,8 +193,8 @@ The historical 18 October catalogue contains 145 source records and 25 observed 
 
 The 19 October German record supersedes the older claim that Grade 5 had no usable German originals. Three PDFs support the personal/class packs. The worksheet’s 6.KLASSE heading conflicts with its Grade 5 course attribution; the precise exam cutoff remains unverified.
 
-- `grade-5/german/sources/revision/2026-10/booklet-answers-exercises-01-22.pdf` — verified original in the current reference package.
-- `grade-5/german/sources/revision/2026-10/october-model-answers.pdf` — verified body in current package.
+- `grade-5/german/sources/model-answers/revision/2026-10/booklet-answers-exercises-01-22.pdf` — verified original in the current reference package.
+- `grade-5/german/sources/model-answers/revision/2026-10/october-model-answers.pdf` — verified body in current package.
 - `grade-5/german/sources/revision/2026-10/october-worksheet.pdf` — verified body in current package.
 
 See German evidence, [fresh reconciliation](provenance/portal/2026-10-20-downloads/README.md), and the individual Grade 5 / Grade 6 handoffs.
