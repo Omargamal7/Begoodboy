@@ -22748,59 +22748,154 @@
       },
       {
         "page": 80,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "pending-source-image-review"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "opus",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "opus",
+        "ocrStatus": "verified"
       },
       {
         "page": 81,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "pending-source-image-review"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "opus",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "opus",
+        "ocrStatus": "verified"
       },
       {
         "page": 82,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "pending-source-image-review"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "opus",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "opus",
+        "ocrStatus": "verified"
       },
       {
         "page": 83,
         "quality": "check",
-        "method": "native",
+        "method": "vision-llm",
         "reasons": [
-          "pending-source-image-review"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "opus",
+          "result": "differences",
+          "differences": [
+            "I found 22 differences. The wording and diacritics match the image throughout. The differences are dash marks and dotted answer lines that are printed but missing from the transcription.",
+            "15 / option separators | (الشرق  الغرب  الجنوب  الشمال) | (الشرق ـ الغرب ـ الجنوب ـ الشمال) | mark",
+            "19 / option separators | (تبطين الترع والمصارف  تحلية مياه البحر  مكافحة التلوث الصناعي  محطة بحر البقر) | (تبطين الترع والمصارف ـ تحلية مياه البحر ـ مكافحة التلوث الصناعي ـ محطة بحر البقر) | mark",
+            "23 / option separators | (إصدار القوانين  تنفيذ مشروعات الري  ترشيد الاستهلاك  تنقية مياه الصرف) | (إصدار القوانين ـ تنفيذ مشروعات الري ـ ترشيد الاستهلاك ـ تنقية مياه الصرف) | mark",
+            "35 / leading dash | تحلية مياه البحر: | ـ تحلية مياه البحر: | mark",
+            "37 / leading dash | تدوير مياه الصرف الزراعي: | ـ تدوير مياه الصرف الزراعي: | mark",
+            "41 / leading dash | إنشاء الدولة محطة… | ـ إنشاء الدولة محطة… | mark",
+            "43 / leading dash | تعرُّض المياه في مصر للتلوث. | ـ تعرُّض المياه في مصر للتلوث. | mark",
+            "47 / leading dash | استخدامات المياه المالحة والعذبة في مصر. | ـ استخدامات المياه المالحة والعذبة في مصر. | mark",
+            "53 / leading dash | دور المواطنين ودور الدولة للحفاظ على المياه. | ـ دور المواطنين ودور الدولة للحفاظ على المياه. | mark",
+            "13 / end of line | جهة | جهة ……… | missing text",
+            "17 / end of line | الصرف؟ | الصرف؟ ……… | missing text",
+            "21 / end of line | هو | هو ……… | missing text",
+            "27 / end of line | بحيرة | بحيرة ……… | missing text",
+            "29 / end of line | والبحر | والبحر……… | missing text",
+            "35 / end of line | البحر: | البحر: ……… | missing text",
+            "37 / end of line | الزراعي: | الزراعي: ……… | missing text",
+            "41 / end of line | السخنة. | السخنة. ……… | missing text",
+            "43 / end of line | للتلوث. | للتلوث. ……… | missing text",
+            "51 / table cells | (empty) | dotted line in each of the 2 cells | missing text",
+            "57 / table cells | (empty) | dotted line in each of the 2 cells | missing text",
+            "59 / header box | هيا نستعد للدرس القادم | same words, printed as two separate coloured labels with a stopwatch icon | mark (formatting only, the wording matches)",
+            "1 / section number | ## ٣ فكر وأجب | ٣ in a yellow box, فكر وأجب on a pink banner | mark (formatting only, the wording matches)",
+            "Checks that found no differences:",
+            "- **Counts:** all 3 item groups (أ، ب، ج، د) have the right number of items, and both tables have 2 columns.",
+            "- **Answer brackets:** the 3 \"( )\" pairs in section أ are all there.",
+            "- **Page number:** ٨٢ is correct.",
+            "- **Extra text:** nothing in the transcription is missing from the image."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "opus",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 84,
         "quality": "check",
-        "method": "native",
+        "method": "vision-llm",
         "reasons": [
-          "pending-source-image-review"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "opus",
+          "result": "differences",
+          "differences": [
+            "I checked the transcription against the page and found no differences in letters, diacritics, item counts, headers or the page number (٨٣). Two points are formatting only, not differences:",
+            "- The transcription adds \")\" after the item labels أ and ب, which are printed inside boxes.",
+            "- It renders the headings and the bullet list in Markdown."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "opus",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 85,
         "quality": "check",
-        "method": "native",
+        "method": "vision-llm",
         "reasons": [
-          "pending-source-image-review"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "opus",
+          "result": "differences",
+          "differences": [
+            "I found one possible difference. Everything else matches the image.",
+            "[line 21 / مقياس الرسم] | ٠ – ٢٠٠ – ٤٠٠ كم | ٢٠٠ – ٤٠٠ كم | invented text",
+            "The scale bar in the image only shows labels for \"٢٠٠\" and \"٤٠٠ كم\". The right end has a tick mark with no visible \"٠\" beside it. The digit is small, so a \"٠\" could be there and too faint to read at this resolution.",
+            "Two small points, which may not count as errors:",
+            "- The transcription adds its own labels that aren't printed on the page: \"**[خريطة]**\", \"مقياس الرسم:\" and \"مفتاح الخريطة:\".",
+            "- The \"مصر\" at line 44 is part of the stylized logo artwork, not printed text."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "opus",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 86,
         "quality": "check",
-        "method": "native",
+        "method": "vision-llm",
         "reasons": [
-          "pending-source-image-review"
-        ]
+          "image-check-error",
+          "verify-ocr"
+        ],
+        "engine": "claude-cli",
+        "model": "opus",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 87,
@@ -22836,11 +22931,35 @@
       },
       {
         "page": 91,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "opus",
+          "result": "differences",
+          "differences": [
+            "I found 11 differences. The words themselves match the page; the differences are the missing separator marks in the answer choices and the missing dotted answer lines.",
+            "13 / answer choices | (الدلتا الجديدة  محور روض الفرج  بركة غليون  مشروع مستقبل مصر) | (الدلتا الجديدة ـ محور روض الفرج ـ بركة غليون ـ مشروع مستقبل مصر) | mark (3 \"ـ\" separators missing)",
+            "7 / end of the line | وهي | وهي ............ | missing text (dotted answer line)",
+            "11 / end of the line | وهو | وهو............ | missing text (dotted answer line)",
+            "29 / end of the line | الطاقة | الطاقة ............ | missing text (dotted answer line)",
+            "31 / end of the line | من | من ............ | missing text (dotted answer line)",
+            "33 / end of the line | ومدينة | ومدينة ............ | missing text (dotted answer line)",
+            "37 / after the item | — | one full-width dotted answer line | count (dotted line missing)",
+            "39 / after the item | — | one full-width dotted answer line | count (dotted line missing)",
+            "41 / after the item | — | one full-width dotted answer line | count (dotted line missing)",
+            "43 / end of the line | الجديدة؟ | الجديدة؟ ............ | missing text (dotted answer line)",
+            "9 / bracket | (     ) | (     ) on its own line, under the question | mark (position only; content matches)",
+            "The header (٢ فكر وأجب), the section letters أ/ب/ج/د, the five true/false items with their brackets, and the page number ٩٠ all match. Nothing in the transcription is absent from the page, apart from the bracketed map description, which is an annotation."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "opus",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 92,
@@ -22975,7 +23094,15 @@
       76,
       77,
       78,
-      79
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      91
     ],
     "sourceBlob": "2630bb2c7edb7febc16d43b9f51bc87ec99efe25"
   },
