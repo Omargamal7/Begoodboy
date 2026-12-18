@@ -1,0 +1,260 @@
+{
+  "schemaVersion": 1,
+  "grade": 6,
+  "subject": "computer",
+  "language": "en",
+  "term": 1,
+  "idRule": "g6-computer-en-t1-thTT-lLL from the existing grade6-tT-lL lesson id; titles do not affect IDs",
+  "pageNumbering": "The booklet is a Word file, so it has no fixed PDF pages. pdfPages and printedPages stay null until a PDF of the printed booklet is added. transcriptLine points to the first line of the transcript that carries the lesson title, where found.",
+  "scope": "The 12 Grade 6 ICT lessons already built from the first-term booklet (themes 1 and 2).",
+  "evidence": {
+    "lessonData": "app/lessons/grade-6/ict/",
+    "packs": "grade-6/computer/packs/",
+    "sourceSha256": "69b80c1fdb07f43aa00bec08a2276887d74346af65cfdbd520123c6c9c274d69"
+  },
+  "unverified": [
+    "page ranges for every lesson (Word source has no fixed pages)"
+  ],
+  "lessons": [
+    {
+      "id": "g6-computer-en-t1-th01-l01",
+      "theme": 1,
+      "lessonNumber": 1,
+      "where": "Theme 1 · Lesson 1",
+      "title": "Computer Network Devices",
+      "lessonPackPath": "grade-6/computer/packs/grade6-t1-l1.html",
+      "lessonData": "app/lessons/grade-6/ict/theme-01.js",
+      "sources": {
+        "booklet": {
+          "sourcePath": "grade-6/computer/sources/books/ict-grade-6-booklet-1st-term-2025-2026-1.docx",
+          "textPath": "grade-6/computer/sources/books/ict-grade-6-booklet-1st-term-2025-2026-1.docx.md",
+          "pdfPages": null,
+          "printedPages": null,
+          "transcriptLine": 51,
+          "titleFoundInTranscript": true
+        }
+      },
+      "status": "unverified-pages"
+    },
+    {
+      "id": "g6-computer-en-t1-th01-l02",
+      "theme": 1,
+      "lessonNumber": 2,
+      "where": "Theme 1 · Lesson 2",
+      "title": "Future Technology",
+      "lessonPackPath": "grade-6/computer/packs/grade6-t1-l2.html",
+      "lessonData": "app/lessons/grade-6/ict/theme-01.js",
+      "sources": {
+        "booklet": {
+          "sourcePath": "grade-6/computer/sources/books/ict-grade-6-booklet-1st-term-2025-2026-1.docx",
+          "textPath": "grade-6/computer/sources/books/ict-grade-6-booklet-1st-term-2025-2026-1.docx.md",
+          "pdfPages": null,
+          "printedPages": null,
+          "transcriptLine": 139,
+          "titleFoundInTranscript": true
+        }
+      },
+      "status": "unverified-pages"
+    },
+    {
+      "id": "g6-computer-en-t1-th01-l03",
+      "theme": 1,
+      "lessonNumber": 3,
+      "where": "Theme 1 · Lesson 3",
+      "title": "Assistive Technology",
+      "lessonPackPath": "grade-6/computer/packs/grade6-t1-l3.html",
+      "lessonData": "app/lessons/grade-6/ict/theme-01.js",
+      "sources": {
+        "booklet": {
+          "sourcePath": "grade-6/computer/sources/books/ict-grade-6-booklet-1st-term-2025-2026-1.docx",
+          "textPath": "grade-6/computer/sources/books/ict-grade-6-booklet-1st-term-2025-2026-1.docx.md",
+          "pdfPages": null,
+          "printedPages": null,
+          "transcriptLine": 236,
+          "titleFoundInTranscript": true
+        }
+      },
+      "status": "unverified-pages"
+    },
+    {
+      "id": "g6-computer-en-t1-th01-l04",
+      "theme": 1,
+      "lessonNumber": 4,
+      "where": "Theme 1 · Lesson 4",
+      "title": "Digital Search Tools",
+      "lessonPackPath": "grade-6/computer/packs/grade6-t1-l4.html",
+      "lessonData": "app/lessons/grade-6/ict/theme-01.js",
+      "sources": {
+        "booklet": {
+          "sourcePath": "grade-6/computer/sources/books/ict-grade-6-booklet-1st-term-2025-2026-1.docx",
+          "textPath": "grade-6/computer/sources/books/ict-grade-6-booklet-1st-term-2025-2026-1.docx.md",
+          "pdfPages": null,
+          "printedPages": null,
+          "transcriptLine": 355,
+          "titleFoundInTranscript": true
+        }
+      },
+      "status": "unverified-pages"
+    },
+    {
+      "id": "g6-computer-en-t1-th01-l05",
+      "theme": 1,
+      "lessonNumber": 5,
+      "where": "Theme 1 · Lesson 5",
+      "title": "How Operating Systems Work",
+      "lessonPackPath": "grade-6/computer/packs/grade6-t1-l5.html",
+      "lessonData": "app/lessons/grade-6/ict/theme-01.js",
+      "sources": {
+        "booklet": {
+          "sourcePath": "grade-6/computer/sources/books/ict-grade-6-booklet-1st-term-2025-2026-1.docx",
+          "textPath": "grade-6/computer/sources/books/ict-grade-6-booklet-1st-term-2025-2026-1.docx.md",
+          "pdfPages": null,
+          "printedPages": null,
+          "transcriptLine": null,
+          "titleFoundInTranscript": false
+        }
+      },
+      "status": "unverified-pages"
+    },
+    {
+      "id": "g6-computer-en-t1-th01-l06",
+      "theme": 1,
+      "lessonNumber": 6,
+      "where": "Theme 1 · Lesson 6",
+      "title": "I Am a Web Designer",
+      "lessonPackPath": "grade-6/computer/packs/grade6-t1-l6.html",
+      "lessonData": "app/lessons/grade-6/ict/theme-01.js",
+      "sources": {
+        "booklet": {
+          "sourcePath": "grade-6/computer/sources/books/ict-grade-6-booklet-1st-term-2025-2026-1.docx",
+          "textPath": "grade-6/computer/sources/books/ict-grade-6-booklet-1st-term-2025-2026-1.docx.md",
+          "pdfPages": null,
+          "printedPages": null,
+          "transcriptLine": null,
+          "titleFoundInTranscript": false
+        }
+      },
+      "status": "unverified-pages"
+    },
+    {
+      "id": "g6-computer-en-t1-th02-l01",
+      "theme": 2,
+      "lessonNumber": 1,
+      "where": "Theme 2 · Lesson 1",
+      "title": "How to Deal with Electronic Games",
+      "lessonPackPath": "grade-6/computer/packs/grade6-t2-l1.html",
+      "lessonData": "app/lessons/grade-6/ict/theme-02.js",
+      "sources": {
+        "booklet": {
+          "sourcePath": "grade-6/computer/sources/books/ict-grade-6-booklet-1st-term-2025-2026-1.docx",
+          "textPath": "grade-6/computer/sources/books/ict-grade-6-booklet-1st-term-2025-2026-1.docx.md",
+          "pdfPages": null,
+          "printedPages": null,
+          "transcriptLine": null,
+          "titleFoundInTranscript": false
+        }
+      },
+      "status": "unverified-pages"
+    },
+    {
+      "id": "g6-computer-en-t1-th02-l02",
+      "theme": 2,
+      "lessonNumber": 2,
+      "where": "Theme 2 · Lesson 2",
+      "title": "Protecting Yourself from Digital Theft",
+      "lessonPackPath": "grade-6/computer/packs/grade6-t2-l2.html",
+      "lessonData": "app/lessons/grade-6/ict/theme-02.js",
+      "sources": {
+        "booklet": {
+          "sourcePath": "grade-6/computer/sources/books/ict-grade-6-booklet-1st-term-2025-2026-1.docx",
+          "textPath": "grade-6/computer/sources/books/ict-grade-6-booklet-1st-term-2025-2026-1.docx.md",
+          "pdfPages": null,
+          "printedPages": null,
+          "transcriptLine": null,
+          "titleFoundInTranscript": false
+        }
+      },
+      "status": "unverified-pages"
+    },
+    {
+      "id": "g6-computer-en-t1-th02-l03",
+      "theme": 2,
+      "lessonNumber": 3,
+      "where": "Theme 2 · Lesson 3",
+      "title": "Cyber Security",
+      "lessonPackPath": "grade-6/computer/packs/grade6-t2-l3.html",
+      "lessonData": "app/lessons/grade-6/ict/theme-02.js",
+      "sources": {
+        "booklet": {
+          "sourcePath": "grade-6/computer/sources/books/ict-grade-6-booklet-1st-term-2025-2026-1.docx",
+          "textPath": "grade-6/computer/sources/books/ict-grade-6-booklet-1st-term-2025-2026-1.docx.md",
+          "pdfPages": null,
+          "printedPages": null,
+          "transcriptLine": 985,
+          "titleFoundInTranscript": true
+        }
+      },
+      "status": "unverified-pages"
+    },
+    {
+      "id": "g6-computer-en-t1-th02-l04",
+      "theme": 2,
+      "lessonNumber": 4,
+      "where": "Theme 2 · Lesson 4",
+      "title": "Copyright and Electronic Financial Trading",
+      "lessonPackPath": "grade-6/computer/packs/grade6-t2-l4.html",
+      "lessonData": "app/lessons/grade-6/ict/theme-02.js",
+      "sources": {
+        "booklet": {
+          "sourcePath": "grade-6/computer/sources/books/ict-grade-6-booklet-1st-term-2025-2026-1.docx",
+          "textPath": "grade-6/computer/sources/books/ict-grade-6-booklet-1st-term-2025-2026-1.docx.md",
+          "pdfPages": null,
+          "printedPages": null,
+          "transcriptLine": 1092,
+          "titleFoundInTranscript": true
+        }
+      },
+      "status": "unverified-pages"
+    },
+    {
+      "id": "g6-computer-en-t1-th02-l05",
+      "theme": 2,
+      "lessonNumber": 5,
+      "where": "Theme 2 · Lesson 5",
+      "title": "Cloud Storage of Files",
+      "lessonPackPath": "grade-6/computer/packs/grade6-t2-l5.html",
+      "lessonData": "app/lessons/grade-6/ict/theme-02.js",
+      "sources": {
+        "booklet": {
+          "sourcePath": "grade-6/computer/sources/books/ict-grade-6-booklet-1st-term-2025-2026-1.docx",
+          "textPath": "grade-6/computer/sources/books/ict-grade-6-booklet-1st-term-2025-2026-1.docx.md",
+          "pdfPages": null,
+          "printedPages": null,
+          "transcriptLine": null,
+          "titleFoundInTranscript": false
+        }
+      },
+      "status": "unverified-pages"
+    },
+    {
+      "id": "g6-computer-en-t1-th02-l06",
+      "theme": 2,
+      "lessonNumber": 6,
+      "where": "Theme 2 · Lesson 6",
+      "title": "Cloud Computing Applications",
+      "lessonPackPath": "grade-6/computer/packs/grade6-t2-l6.html",
+      "lessonData": "app/lessons/grade-6/ict/theme-02.js",
+      "sources": {
+        "booklet": {
+          "sourcePath": "grade-6/computer/sources/books/ict-grade-6-booklet-1st-term-2025-2026-1.docx",
+          "textPath": "grade-6/computer/sources/books/ict-grade-6-booklet-1st-term-2025-2026-1.docx.md",
+          "pdfPages": null,
+          "printedPages": null,
+          "transcriptLine": 1294,
+          "titleFoundInTranscript": true
+        }
+      },
+      "status": "unverified-pages"
+    }
+  ]
+}
