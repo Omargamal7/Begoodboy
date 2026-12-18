@@ -221,7 +221,7 @@ MINISTRY OF EDUCATION AND TECHNICAL EDUCATION
 
 ## PDF page 9
 
-[Covered in a reviewed Grade 5 Social Studies study pack.](../../../../../grade-5/social-studies/packs/unit1-lessons-hybrid.html) The existing pack is the reviewed source for these questions; this is not a standalone page transcription.
+[Covered in a reviewed Grade 5 Social Studies study pack.](../../packs/unit1-lessons-hybrid.html) The existing pack is the reviewed source for these questions; this is not a standalone page transcription.
 
 ## PDF page 10
 
@@ -397,7 +397,7 @@ MINISTRY OF EDUCATION AND TECHNICAL EDUCATION
 
 ## PDF page 16
 
-[Covered in a reviewed Grade 5 Social Studies study pack.](../../../../../grade-5/social-studies/packs/unit1-lessons-hybrid.html) The existing pack is the reviewed source for these questions; this is not a standalone page transcription.
+[Covered in a reviewed Grade 5 Social Studies study pack.](../../packs/unit1-lessons-hybrid.html) The existing pack is the reviewed source for these questions; this is not a standalone page transcription.
 
 ## PDF page 17
 
@@ -515,7 +515,7 @@ MINISTRY OF EDUCATION AND TECHNICAL EDUCATION
 
 ## PDF page 21
 
-[Covered in a reviewed Grade 5 Social Studies study pack.](../../../../../grade-5/social-studies/packs/unit1-lessons-hybrid.html) The existing pack is the reviewed source for these questions; this is not a standalone page transcription.
+[Covered in a reviewed Grade 5 Social Studies study pack.](../../packs/unit1-lessons-hybrid.html) The existing pack is the reviewed source for these questions; this is not a standalone page transcription.
 
 ## PDF page 22
 
@@ -790,11 +790,11 @@ MINISTRY OF EDUCATION AND TECHNICAL EDUCATION
 
 ## PDF page 29
 
-[Covered in a reviewed Grade 5 Social Studies study pack.](../../../../../grade-5/social-studies/assessments/2026-12-03-monthly-review.html) The existing pack is the reviewed source for these questions; this is not a standalone page transcription.
+[Covered in a reviewed Grade 5 Social Studies study pack.](../../assessments/2026-12-03-monthly-review.html) The existing pack is the reviewed source for these questions; this is not a standalone page transcription.
 
 ## PDF page 30
 
-[Covered in a reviewed Grade 5 Social Studies study pack.](../../../../../grade-5/social-studies/assessments/2026-12-03-monthly-review.html) The existing pack is the reviewed source for these questions; this is not a standalone page transcription.
+[Covered in a reviewed Grade 5 Social Studies study pack.](../../assessments/2026-12-03-monthly-review.html) The existing pack is the reviewed source for these questions; this is not a standalone page transcription.
 
 ## PDF page 31
 
