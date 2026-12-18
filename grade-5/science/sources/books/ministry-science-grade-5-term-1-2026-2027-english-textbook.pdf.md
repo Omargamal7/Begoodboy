@@ -1,4 +1,4 @@
-# grade-5/science/sources/ministry/Science_Grade5_Term1_2026-2027_English_Textbook.pdf
+# grade-5/science/sources/books/ministry-science-grade-5-term-1-2026-2027-english-textbook.pdf
 
 ## PDF page 1
 

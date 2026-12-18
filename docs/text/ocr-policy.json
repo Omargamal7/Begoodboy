@@ -6,8 +6,21 @@
     "/revision-2026-10/"
   ],
   "excludedSubjectsByGrade": {
-    "grade-5": ["french", "music", "art", "pe", "agriculture"],
-    "grade-6": ["french", "german", "music", "art", "pe", "agriculture"]
+    "grade-5": [
+      "french",
+      "music",
+      "art",
+      "pe",
+      "agriculture"
+    ],
+    "grade-6": [
+      "french",
+      "german",
+      "music",
+      "art",
+      "pe",
+      "agriculture"
+    ]
   },
   "tier2PrioritySubstrings": [
     "/model-answers/",
@@ -18,7 +31,8 @@
     "Model_Answers"
   ],
   "tier3OnDemandSubstrings": [
-    "/ministry/"
+    "/ministry/",
+    "grade-5/science/sources/books/ministry-science-grade-5-term-1-2026-2027-english-textbook.pdf"
   ],
   "tier3MinPages": 50,
   "lowTextMinInkRatio": 0.003,
@@ -34,8 +48,18 @@
     "verify-ocr"
   ],
   "modelRouting": {
-    "haikuSubjects": ["english", "computer", "science"],
-    "sonnetSubjects": ["arabic", "religion", "social-studies", "german", "mathematics"]
+    "haikuSubjects": [
+      "english",
+      "computer",
+      "science"
+    ],
+    "sonnetSubjects": [
+      "arabic",
+      "religion",
+      "social-studies",
+      "german",
+      "mathematics"
+    ]
   },
   "sourceReviewedPages": {
     "grade-5/arabic/sources/toddle/general/أسئلة مراجعة الصف الخامس الابتدائي التيرم الأول 2027 - Copy_688377.pdf": {

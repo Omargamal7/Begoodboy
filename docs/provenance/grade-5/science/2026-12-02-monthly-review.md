@@ -6,7 +6,7 @@ Checked: 1 December 2026. Page: `grade-5/science/assessments/2026-12-02-monthly-
 
 - School list: `grade-5/schedules/sources/toddle/Items to be revised for November 2026 Primary 5_789578.pdf`. Science: Chapter 3 lessons 3-4 and 3-5, Chapters 4 to 6. Binder pages 26 to 39.
 - Timetable: `grade-5/schedules/sources/toddle/Primary 5 Monthly Tests November 2026_749715.pdf`. Wednesday 2/12/2026, Science, 2nd session.
-- Binder: `grade-5/science/sources/Science_Primary5_T1_MLS_Binder_Partial_Scan.pdf`. Printed page = PDF page + 25 (printed 26 is PDF page 1, printed 39 is PDF page 14).
+- Binder: `grade-5/science/sources/books/mls-science-binder-grade-5-term-1-partial.pdf`. Printed page = PDF page + 25 (printed 26 is PDF page 1, printed 39 is PDF page 14).
 
 ## How the pages were checked
 
@@ -111,7 +111,7 @@ Still open: binder homework pages and Ministry assessment pages for these chapte
 
 ## Update: binder homework keyed to the school's Chapter 3 model answers
 
-A search of every Grade 5 science source in the repo found printed keys for three in-scope homework pages only: `grade-5/science/sources/model-answers/Primary 5 - Science - Chapter 3 Homework Model Answers.pdf`, PDF pages 9, 10 and 11. They answer binder homework PDF pages 53 (lesson 3-4), 55 and 56 (lesson 3-5). Each key page and each binder page was checked on its image; the questions match word for word.
+A search of every Grade 5 science source in the repo found printed keys for three in-scope homework pages only: `grade-5/science/sources/model-answers/science-chapter-3-homework-model-answers.pdf`, PDF pages 9, 10 and 11. They answer binder homework PDF pages 53 (lesson 3-4), 55 and 56 (lesson 3-5). Each key page and each binder page was checked on its image; the questions match word for word.
 
 - Items g5-p1-hw01 to hw04 (binder PDF 53, key page 9), hw05 (binder PDF 55, key page 10), hw06 to hw13 (binder PDF 56, key page 11).
 - In the binder's homework section the printed page is PDF page + 26 (seen on PDF 57, 58, 63, 64 and 72). The numbers are cut off on PDF 53, 55 and 56, so their printed pages (79, 81, 82) follow from that offset. The model-answer file has no printed page numbers, so its PDF page is given. The checker now accepts an `offset` on a single citation for this.

@@ -1,4 +1,4 @@
-# grade-5/science/sources/model-answers/Primary 5 - Science - Chapter 2 Homework Model Answers.pdf
+# grade-5/science/sources/model-answers/science-chapter-2-homework-model-answers.pdf
 
 ## PDF page 1
 
