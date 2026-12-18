@@ -288,6 +288,7 @@ jobs:
             /*
             !grade-5/*/sources/
             !grade-6/*/sources/
+            /grade-[56]/*/sources/**/*.md
           sparse-checkout-cone-mode: false
       - uses: actions/setup-node@v4
         with:
