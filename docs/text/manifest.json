@@ -20784,31 +20784,10 @@
       {
         "page": 3,
         "quality": "check",
-        "method": "vision-llm",
+        "method": "native",
         "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
-        "imageCheck": {
-          "engine": "claude-cli",
-          "model": "opus",
-          "result": "differences",
-          "differences": [
-            "I compared the image with the transcription. These are the differences I found:",
-            "1 / الاجتماعية | الاجتماعية | الإجتماعية | mark",
-            "3 / الأسبوع | الأسبوع | الأسبوع ............ | missing text",
-            "15 / الغربية: | الغربية: | الغربية .. | mark",
-            "21 / التعرية المائية | (no answer line) | answer written on a dotted line | count",
-            "25 / ساهمت … القديمة | (no answer line) | answer written on a dotted line | count",
-            "29 / عدم قيام … السكان | (no answer line) | answer written on a dotted line | count",
-            "35 / لم يصبح … صحراوية | (no answer line) | answer written on a dotted line | count",
-            "39 / حيث يجري … الشاهقة | (no answer line) | answer written on a dotted line | count",
-            "59 / ✔ | ✔ | (no check mark printed; the answer is only inside a red box) | invented text"
-          ]
-        },
-        "engine": "claude-cli",
-        "model": "opus",
-        "ocrStatus": "needs-review"
+          "hybrid-image"
+        ]
       },
       {
         "page": 4,
@@ -20819,33 +20798,10 @@
       {
         "page": 5,
         "quality": "check",
-        "method": "vision-llm",
+        "method": "native",
         "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
-        "imageCheck": {
-          "engine": "claude-cli",
-          "model": "opus",
-          "result": "differences",
-          "differences": [
-            "Differences found between the image and the transcription:",
-            "[line 1 / header] | الدراسات الاجتماعية | الدراسات الإجتماعية | mark",
-            "[line 57 / footer] | الابتدائي | الإبتدائي | mark",
-            "[line 5 / after منطقة:] | (no dotted leaders) | ..... before and after الدلتا | count",
-            "[line 15 / answer line] | (no dotted line) | dotted answer line after لوجود المياه الجوفية | count",
-            "[line 19 / answer line] | (no dotted line) | dotted answer line after يصبح غير مأهول بالسكان | count",
-            "[line 23 / الأسبوع] | الأسبوع | الأسبوع ........... | count",
-            "[line 35 / وادي قنا] | (no dotted leaders) | ....... on both sides of وادي قنا | count",
-            "[line 45 / answer line] | (no dotted line) | dotted answer line under the handwritten answer | count",
-            "[line 49 / answer line] | (no dotted line) | dotted lines on both sides of تستخدم في تخزين مياه السيول | count",
-            "[line 53 / answer line] | (no dotted line) | dotted line left of the handwritten answer | count",
-            "[map / labels] | (missing) | map with labels ١ and ٢ near the Nile and ٣ further south, plus a north arrow | missing text"
-          ]
-        },
-        "engine": "claude-cli",
-        "model": "opus",
-        "ocrStatus": "needs-review"
+          "hybrid-image"
+        ]
       },
       {
         "page": 6,
@@ -20862,59 +20818,18 @@
       {
         "page": 8,
         "quality": "check",
-        "method": "vision-llm",
+        "method": "native",
         "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
-        "imageCheck": {
-          "engine": "claude-cli",
-          "model": "opus",
-          "result": "differences",
-          "differences": [
-            "The transcription matches the printed text closely. The differences I found:",
-            "[Line 37 / كلٍّ] | كلٍّ | كلُّ (the mark sits above the ل, so it looks like a damma, not kasratan) | mark",
-            "[Line 45 / في مصر] | في | فى (appears printed without the two dots; hard to confirm at this resolution) | letter",
-            "[Line 3 / الأسبوع] | الأسبوع | الأسبوع ........ (a dotted fill-in line follows) | count",
-            "[Line 15 / أعلاه؟] | أعلاه؟ فصل الشتاء | أعلاه؟ ...... فصل الشتاء (a dotted line comes before the answer) | count",
-            "[Line 25 / مدار الجدي] | مدار الجدي | a full dotted answer line with \"مدار الجدي\" written on it | count",
-            "[Line 39 / answer] | no dotted line | a dotted line at the end of the answer line | count",
-            "[Line 43 / answer] | no dotted line | dotted lines on both sides of the answer | count",
-            "[Line 47 / answer] | no dotted line | dotted lines on both sides of the answer | count",
-            "[Line 35 / [صورة: …]] | image description in brackets | not printed (it's a picture of a mountain labelled يوسف and عمر) | invented text"
-          ]
-        },
-        "engine": "claude-cli",
-        "model": "opus",
-        "ocrStatus": "needs-review"
+          "hybrid-image"
+        ]
       },
       {
         "page": 9,
         "quality": "check",
-        "method": "vision-llm",
+        "method": "native",
         "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
-        "imageCheck": {
-          "engine": "claude-cli",
-          "model": "opus",
-          "result": "differences",
-          "differences": [
-            "I compared every line of the transcription against the page. The words, letters and diacritics match, including the handwritten answers. The only differences are the dotted answer lines printed on the page, which the transcription leaves out entirely.",
-            "line 9 / تعامد الشمس, winter cell | مدار الجدي | dotted lines on both sides of \"مدار الجدي\" | count",
-            "line 9 / تعامد الشمس, spring cell | دائرة الإستواء | dotted line to the left of \"دائرة الإستواء\" | count",
-            "line 18 / answer to Q3 | (no dotted line) | dotted line at the left end of the answer row | count",
-            "line 32 / answer to Q1 | فصل الصيف | dotted lines on both sides of \"فصل الصيف\" | count",
-            "line 36 / answer to Q2 | لتعامد الشمس على دائرة الإستواء | dotted lines on both sides of the answer | count",
-            "line 40 / answer to Q3 | مساحة من الأرض ... والأمطار | dotted line printed under the handwritten answer | count",
-            "line 44 / answer to Q4 | تمتد معظم ... الصحراوى | dotted line to the left of the answer | count",
-            "I couldn't tell for sure whether the printed header and footer use a hamza (\"الإجتماعية\" / \"الإبتدائي\") where the transcription has \"الاجتماعية\" / \"الابتدائي\", because the image is too low-resolution there. I didn't list those as differences."
-          ]
-        },
-        "engine": "claude-cli",
-        "model": "opus",
-        "ocrStatus": "needs-review"
+          "hybrid-image"
+        ]
       },
       {
         "page": 10,
@@ -20925,32 +20840,10 @@
       {
         "page": 11,
         "quality": "check",
-        "method": "vision-llm",
+        "method": "native",
         "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
-        "imageCheck": {
-          "engine": "claude-cli",
-          "model": "opus",
-          "result": "differences",
-          "differences": [
-            "I compared all 51 lines of the transcription with the page. Only the header and footer differ, both in the hamza (ء) mark:",
-            "line 1 / الاجتماعية | الاجتماعية | الإجتماعية | mark",
-            "line 51 / الابتدائي | الابتدائي | الإبتدائى | mark",
-            "The rest of the page matches the transcription:",
-            "- **Text:** all body text matches, both the printed questions and the red handwritten answers.",
-            "- **Counts:** both sections (نموذج أ and ب) have four questions, each with parts أ and ب under question 1.",
-            "- **Page number:** ١٤ is correct.",
-            "- **Extra text:** the transcription contains nothing that isn't on the page.",
-            "The page is blurry, so I'm not completely sure of two endings:",
-            "- The footer word may end in ى or ي.",
-            "- In \"الفصل الدراسى الأول\" the printed form may be الدراسى, while the transcription has الدراسي. I didn't list it because I can't read it clearly."
-          ]
-        },
-        "engine": "claude-cli",
-        "model": "opus",
-        "ocrStatus": "needs-review"
+          "hybrid-image"
+        ]
       },
       {
         "page": 12,
@@ -20960,178 +20853,83 @@
       }
     ],
     "pageMap": null,
-    "ocrPages": [
-      3,
-      5,
-      8,
-      9,
-      11
-    ],
+    "ocrPages": [],
     "sourceBlob": "459a60b4d880f800356be0ff668cdb4a91bb12a8"
   },
   "grade-5/social-studies/sources/assessments/climate/school-page-1.jpg": {
     "sha256": "3d7c02b52d29ef951de8a7c1108afae245bb57b9d1f99470777e12d6b32d5ea1",
     "version": 2,
     "textPath": "docs/text/grade-5/social-studies/assessments/climate/school-page-1.jpg.md",
-    "quality": "check",
+    "quality": "failed",
     "pages": [
       {
         "page": 1,
-        "quality": "check",
-        "method": "vision-llm",
+        "quality": "failed",
+        "method": "native",
         "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
-        "imageCheck": {
-          "engine": "claude-cli",
-          "model": "opus",
-          "result": "differences",
-          "differences": [
-            "I compared all 42 lines in all five passes and found no differences. The handwritten answers match the image word for word, including the quirks printed on the page: \"فتره\", \"ومظاهرالسطح\" with no space, \"سيؤدى الى\", \"وبالتلى\", \"يتاثر\" and \"يونيو 21\".",
-            "One thing I couldn't check: there's a faint, slanted red watermark in the middle of the page, between the two sections. It isn't in the transcription, but at this image size I can't read it well enough to list it as missing text."
-          ]
-        },
-        "engine": "claude-cli",
-        "model": "opus",
-        "ocrStatus": "needs-review"
+          "sparse"
+        ]
       }
     ],
     "pageMap": null,
-    "ocrPages": [
-      1
-    ],
+    "ocrPages": [],
     "sourceBlob": "f2b8c33b144bacfd3918542b16c478a502384a65"
   },
   "grade-5/social-studies/sources/assessments/climate/school-page-2.jpg": {
     "sha256": "9726a97b8a269f4f804e775584530e3bd13b8a4b7132db70801e74ff11b8dd4f",
     "version": 2,
     "textPath": "docs/text/grade-5/social-studies/assessments/climate/school-page-2.jpg.md",
-    "quality": "check",
+    "quality": "failed",
     "pages": [
       {
         "page": 1,
-        "quality": "check",
-        "method": "vision-llm",
+        "quality": "failed",
+        "method": "native",
         "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
-        "imageCheck": {
-          "engine": "claude-cli",
-          "model": "opus",
-          "result": "differences",
-          "differences": [
-            "I found 9 differences between the page image and the transcription:",
-            "[line / word] | transcription | printed | type",
-            "3 / ب | ب | بـ (has a tatweel: تم المسح الضوئي بـ CamScanner) | mark",
-            "12 / (التقييم الأسبوعي) | (التقييم الأسبوعي) | (التقييم الأسبوعي): (followed by a colon) | mark",
-            "29 / الثلوج | الثلوج | لثلوج (no alif: \"تكوُّن لثلوج\") | letter",
-            "31 / الحرارة | الحرارة | لحرارة (handwritten \"لان لحرارة\", seems to have no alif; low confidence) | letter",
-            "49 / right margin | — | ومظاهر الس… (handwritten words cut off at the left edge, next to question ٣ of نموذج (ب)) | missing text",
-            "14–55 / left margin | — | Vertical handwritten note \"اعداد مس تهاني فرح / معلم اول ا دراسات اجتماعيه\" | missing text",
-            "1, 10 / header strips | — | Watermark strip \"مستر رضا نصار .. عاشق لغة الضاد\" below the page headers | missing text",
-            "69–71 / next page fragment | — | Partial magenta handwriting \"اعداد مس… / معلم ا…\" next to \"الدراسات الاجتماعية\" | missing text",
-            "71 / الدراسات الاجتماعية | الدراسات الاجتماعية | الدراسـات الاجتماعـ… (word cut off by the \"12 of 66\" overlay) | invented text",
-            "What I checked and found no differences in:",
-            "- **Answers:** All handwritten answers match, including \"فتره زمنية قصيره\", \"حاله الجو… طويله\", \"التربه الخصبه\" and \"٢١مارس\".",
-            "- **Counts:** Three model sections (أ, ب, ج) with matching question numbers.",
-            "- **Page numbers:** ١٢ and ١٣ are correct.",
-            "- **Footers:** Both \"تم المسح الضوئي\" footers are there.",
-            "The phone screenshot elements (status bar, \"12 of 66\" overlay, navigation bar) and the faint \"لغة\" watermark on the second picture are not page content, so I didn't count them as missing."
-          ]
-        },
-        "engine": "claude-cli",
-        "model": "opus",
-        "ocrStatus": "needs-review"
+          "sparse"
+        ]
       }
     ],
     "pageMap": null,
-    "ocrPages": [
-      1
-    ],
+    "ocrPages": [],
     "sourceBlob": "6b9ccd5b560f0445d6d17d6f984977e2cf06a254"
   },
   "grade-5/social-studies/sources/assessments/climate/school-page-3.jpg": {
     "sha256": "6a667601891626cb844c1601dfea19047589dd0e8a11300b5bad96b8b6bc4b74",
     "version": 2,
     "textPath": "docs/text/grade-5/social-studies/assessments/climate/school-page-3.jpg.md",
-    "quality": "check",
+    "quality": "failed",
     "pages": [
       {
         "page": 1,
-        "quality": "check",
-        "method": "vision-llm",
+        "quality": "failed",
+        "method": "native",
         "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
-        "imageCheck": {
-          "engine": "claude-cli",
-          "model": "opus",
-          "result": "differences",
-          "differences": [
-            "I found 5 differences. All of them are dotted answer lines that are printed on the page but missing from the transcription. Every letter, diacritic, word ending, header, footer and question number matches the image.",
-            "| Line / word | Transcription | Printed | Type |",
-            "| Line 7, after \"عن فصل\" | (nothing) | dotted fill-in line \"........\" | missing text |",
-            "| After line 9 (ب) | (nothing) | 1 dotted answer line | missing text |",
-            "| After line 11 (Q2) | (nothing) | 1 dotted answer line | missing text |",
-            "| After line 13 (Q3) | (nothing) | 1 dotted answer line | missing text |",
-            "| After line 15 (Q4) | (nothing) | 1 dotted answer line | missing text |",
-            "| Whole page, dotted lines | 0 | 5 | count |"
-          ]
-        },
-        "engine": "claude-cli",
-        "model": "opus",
-        "ocrStatus": "needs-review"
+          "sparse"
+        ]
       }
     ],
     "pageMap": null,
-    "ocrPages": [
-      1
-    ],
+    "ocrPages": [],
     "sourceBlob": "28aa68e4cade8706a6fac868c9bb1b4397c8defe"
   },
   "grade-5/social-studies/sources/assessments/climate/school-page-4.jpg": {
     "sha256": "1e8c3974bd479d89a6493212e311670d9fbf6263a905a05d51d9eae8527dec87",
     "version": 2,
     "textPath": "docs/text/grade-5/social-studies/assessments/climate/school-page-4.jpg.md",
-    "quality": "check",
+    "quality": "failed",
     "pages": [
       {
         "page": 1,
-        "quality": "check",
-        "method": "vision-llm",
+        "quality": "failed",
+        "method": "native",
         "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
-        "imageCheck": {
-          "engine": "claude-cli",
-          "model": "opus",
-          "result": "differences",
-          "differences": [
-            "Apart from the missing dotted answer lines, every word, letter and mark matches the page, including the headers and footer.",
-            "[Line 9–11 / after أ) and after ب) in نموذج (أ) Q1] | (no dotted lines) | 2 dotted answer lines (one under each sub-question) | count",
-            "[Line 13 / after ٢- ما المقصود بمصطلح الطقس؟] | (no dotted line) | 1 dotted answer line | count",
-            "[Line 15 / after ٣- بِمَ تفسر …] | (no dotted line) | 1 dotted answer line | count",
-            "[Line 17 / after ٤- ماذا يحدث إذا …] | (no dotted line) | 1 dotted answer line | count",
-            "[Line 23 / فصل] | فصل | فصل .................. (dotted blank to fill in after the word) | missing text",
-            "[Line 25 / after ب) متى يبدأ … المقابلة؟] | (no dotted line) | 1 dotted answer line | count",
-            "[Line 27 / after ٢- ما المقصود بمصطلح المناخ؟] | (no dotted line) | 1 dotted answer line | count",
-            "[Line 29 / after ٣- بِمَ تفسر …] | (no dotted line) | 1 dotted answer line | count",
-            "[Line 31 / after ٤- ماذا يحدث إذا كانت …] | (no dotted line) | 1 dotted answer line | count"
-          ]
-        },
-        "engine": "claude-cli",
-        "model": "opus",
-        "ocrStatus": "needs-review"
+          "sparse"
+        ]
       }
     ],
     "pageMap": null,
-    "ocrPages": [
-      1
-    ],
+    "ocrPages": [],
     "sourceBlob": "22c10a2e9d5268e4c0bcc5b8be1d4070b1210693"
   },
   "grade-5/social-studies/sources/ministry/Social_studies_prim5_t1.pdf": {
@@ -21866,35 +21664,10 @@
       {
         "page": 9,
         "quality": "check",
-        "method": "vision-llm",
+        "method": "native",
         "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
-        "imageCheck": {
-          "engine": "claude-cli",
-          "model": "opus",
-          "result": "differences",
-          "differences": [
-            "I compared the transcription with the page image line by line. Every letter and mark matches what's printed. The only differences are the dotted answer lines: the page prints 13 of them and the transcription leaves out all 13.",
-            "[line 5 / منطقة:] | منطقة: | منطقة: ........................ | missing text (dotted line)",
-            "[line 7 / سيوة؟] | سيوة؟ | سيوة؟ ........................ | missing text (dotted line)",
-            "[after line 9] | (none) | full-width dotted answer line | missing text (dotted line)",
-            "[after line 11] | (none) | full-width dotted answer line | missing text (dotted line)",
-            "[after line 13] | (none) | full-width dotted answer line | missing text (dotted line)",
-            "[line 17 / الأسبوع] | الأسبوع | الأسبوع ............ | missing text (dotted line)",
-            "[after line 29 / وهو] | وهو | وهو followed by a dotted line on the next row | missing text (dotted line)",
-            "[line 31 / (٢)؟] | (٢)؟ | (٢)؟ ........................ | missing text (dotted line)",
-            "[line 33 / (٣)] | (٣) | (٣) ...................... | missing text (dotted line)",
-            "[after line 37] | (none) | full-width dotted answer line | missing text (dotted line)",
-            "[after line 41] | (none) | full-width dotted answer line | missing text (dotted line)",
-            "[after line 43] | (none) | full-width dotted answer line | missing text (dotted line)",
-            "[dotted-line total] | 0 | 13 | count"
-          ]
-        },
-        "engine": "claude-cli",
-        "model": "opus",
-        "ocrStatus": "needs-review"
+          "sparse"
+        ]
       },
       {
         "page": 10,
@@ -21935,28 +21708,10 @@
       {
         "page": 16,
         "quality": "check",
-        "method": "vision-llm",
+        "method": "native",
         "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
-        "imageCheck": {
-          "engine": "claude-cli",
-          "model": "opus",
-          "result": "differences",
-          "differences": [
-            "I found 6 differences, all on the dotted answer lines plus one added image caption. The letters, diacritics, headers, footer and page number all match the page.",
-            "[line 9 / after \"فصل\"] | (none) | short dotted fill-in line \"......................\" | missing text",
-            "[after line 11 / ب) question] | (none) | 1 dotted answer line | count",
-            "[after line 13 / Q2] | (none) | 1 dotted answer line | count",
-            "[after line 15 / Q3] | (none) | 1 dotted answer line | count",
-            "[after line 17 / Q4] | (none) | 1 dotted answer line | count",
-            "[line 7] | [صورة: شجرة كبيرة ومقعد خشبي بجانب بحيرة] | (only the photo, no caption is printed) | invented text"
-          ]
-        },
-        "engine": "claude-cli",
-        "model": "opus",
-        "ocrStatus": "needs-review"
+          "hybrid-image"
+        ]
       },
       {
         "page": 17,
@@ -22007,27 +21762,10 @@
       {
         "page": 21,
         "quality": "check",
-        "method": "vision-llm",
+        "method": "native",
         "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
-        "imageCheck": {
-          "engine": "claude-cli",
-          "model": "opus",
-          "result": "differences",
-          "differences": [
-            "I found 5 differences. All of them are answer lines (dotted lines) printed on the page that the transcription leaves out. The letters, diacritics, headers, footer and page number match the image.",
-            "Line 9 / after \"أمامك؟\" | (none) | dotted answer line \"……\" | count",
-            "Line 11 / after \"أمامك\" | (none) | dotted answer line \"……\" | count",
-            "Line 13 / after Q2 \"البيولوجي؟\" | (none) | full-width dotted answer line (1) | count",
-            "Line 17 / after \"يعيش بها.\" | (none) | full-width dotted answer line (1) | count",
-            "Line 19 / after \"البرية.\" | (none) | full-width dotted answer line (1) | count"
-          ]
-        },
-        "engine": "claude-cli",
-        "model": "opus",
-        "ocrStatus": "needs-review"
+          "hybrid-image"
+        ]
       },
       {
         "page": 22,
@@ -22073,58 +21811,19 @@
       },
       {
         "page": 29,
-        "quality": "check",
-        "method": "vision-llm",
+        "quality": "failed",
+        "method": "native",
         "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
-        "imageCheck": {
-          "engine": "claude-cli",
-          "model": "opus",
-          "result": "differences",
-          "differences": [
-            "I found 10 differences. They are all dotted fill-in blanks or answer lines that are printed on the page but missing from the transcription. The letters, diacritics, headers, footer and page number all match.",
-            "[line 9 / after هي] | (nothing) | هي ...................... (dotted blank) | count",
-            "[after line 11 / Q2 model A] | (nothing) | one dotted answer line | count",
-            "[after line 13 / Q3 model A] | (nothing) | one dotted answer line | count",
-            "[after line 15 / Q4 model A] | (nothing) | one dotted answer line | count",
-            "[after line 17 / Q5 model A] | (nothing) | one dotted answer line | count",
-            "[line 23 / لقارتي] | لقارتي . | لقارتي ...................... . (dotted blank) | count",
-            "[after line 27 / Q2 model B] | (nothing) | one dotted answer line | count",
-            "[after line 29 / Q3 model B] | (nothing) | one dotted answer line | count",
-            "[line 33 / ( )] | (  ) | ( ...................... ) (dotted blank inside the brackets) | count",
-            "[after line 35 / Q5 model B] | (nothing) | one dotted answer line | count"
-          ]
-        },
-        "engine": "claude-cli",
-        "model": "opus",
-        "ocrStatus": "needs-review"
+          "sparse"
+        ]
       },
       {
         "page": 30,
         "quality": "check",
-        "method": "vision-llm",
+        "method": "native",
         "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
-        "imageCheck": {
-          "engine": "claude-cli",
-          "model": "opus",
-          "result": "differences",
-          "differences": [
-            "Line 7 (item ١) | `(                )` (blank spaces) | `( ...................... )` (dotted fill-in inside the brackets) | missing text",
-            "After line 9 (item ٢) | (nothing) | one full-width dotted answer line | count",
-            "After line 11 (item ٣) | (nothing) | one full-width dotted answer line | count",
-            "After line 13 (item ٤) | (nothing) | one full-width dotted answer line | count",
-            "After line 15 (item ٥) | (nothing) | one full-width dotted answer line | count",
-            "The letters, diacritics, headers, footer and page number (٢٩) all match the image. The transcription has no text that isn't printed on the page."
-          ]
-        },
-        "engine": "claude-cli",
-        "model": "opus",
-        "ocrStatus": "needs-review"
+          "hybrid-image"
+        ]
       },
       {
         "page": 31,
@@ -22684,12 +22383,7 @@
     "ocrPages": [
       1,
       2,
-      9,
-      16,
       19,
-      21,
-      29,
-      30,
       31,
       35,
       36,
