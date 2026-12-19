@@ -1,4 +1,4 @@
-# grade-5/mathematics/sources/books/decimals-unit-1-solved-booklet.pdf
+# grade-5/mathematics/B01-decimals-unit-1-solved-booklet.pdf
 
 ## PDF page 1
 

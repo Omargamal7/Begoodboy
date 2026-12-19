@@ -1,4 +1,4 @@
-# grade-5/social-studies/sources/books/ministry-social-studies-grade-5-term-1.pdf
+# grade-5/social-studies/B01-ministry-social-studies-grade-5-term-1.pdf
 
 All 98 PDF pages in order. 83 Opus pages, 12 direct visual transcriptions, 3 image-only pages. Substantive flags were checked against the source where legible; this was a targeted review, not a fresh line-by-line proofread.
 

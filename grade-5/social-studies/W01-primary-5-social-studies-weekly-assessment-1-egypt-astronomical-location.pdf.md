@@ -1,4 +1,4 @@
-# grade-5/social-studies/sources/weekly/Primary 5 - Social Studies - Weekly Assessment 1 (Egypt Astronomical Location).pdf
+# grade-5/social-studies/W01-primary-5-social-studies-weekly-assessment-1-egypt-astronomical-location.pdf
 
 ## PDF page 1
 

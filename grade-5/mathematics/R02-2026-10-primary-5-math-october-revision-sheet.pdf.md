@@ -1,4 +1,4 @@
-# grade-5/mathematics/sources/revision/2026-10/Primary 5 - Math - October Revision Sheet.pdf
+# grade-5/mathematics/R02-2026-10-primary-5-math-october-revision-sheet.pdf
 
 ## PDF page 1
 

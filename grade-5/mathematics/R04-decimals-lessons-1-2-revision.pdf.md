@@ -1,4 +1,4 @@
-# grade-5/mathematics/sources/revision/decimals-lessons-1-2-revision.pdf
+# grade-5/mathematics/R04-decimals-lessons-1-2-revision.pdf
 
 ## PDF page 1
 

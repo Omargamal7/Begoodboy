@@ -1,4 +1,4 @@
-# grade-5/social-studies/sources/assessments/ministry-social-studies-grade-5-term-1-assessment-book.pdf
+# grade-5/social-studies/A01-ministry-social-studies-grade-5-term-1-assessment-book.pdf
 
 66 PDF pages: 41 transcribed directly from the images, 19 existing Opus transcriptions, 5 question sets preserved in reviewed main study packs, 1 blank. Pages covered by existing packs are identified in place, not recreated from corrupt PDF text. Previously flagged Opus text is retained unless a source-image correction is noted. Tiny illegible map lettering is not guessed.
 

@@ -1,4 +1,4 @@
-# grade-5/mathematics/sources/assessments/ministry-mathematics-grade-5-term-1-assessment-book-english.pdf
+# grade-5/mathematics/A01-ministry-mathematics-grade-5-term-1-assessment-book-english.pdf
 
 ## PDF page 1
 

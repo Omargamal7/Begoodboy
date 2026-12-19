@@ -1,4 +1,4 @@
-# grade-5/mathematics/sources/model-answers/Primary 5 - Math - Term 1 Assessments Model Answers (Zakroly).pdf
+# grade-5/mathematics/M01-primary-5-math-term-1-assessments-model-answers-zakroly.pdf
 
 ## PDF page 1
 
