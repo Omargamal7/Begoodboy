@@ -31,7 +31,7 @@ jobs:
           persist-credentials: false
           filter: blob:none
           sparse-checkout: |
-            /grade-5/arabic/sources/books/ministry-arabic-language-grade-5-t1.pdf
+            /grade-5/arabic/B01-ministry-arabic-language-grade-5-t1.pdf
           sparse-checkout-cone-mode: false
       - uses: actions/setup-node@v4
         with:
@@ -61,7 +61,7 @@ jobs:
           set -euo pipefail
           [[ "$BATCH" =~ ^[1-8]$ ]]
           test -n "$CLAUDE_CODE_OAUTH_TOKEN" || { echo "::error::Claude Code credential is not configured."; exit 1; }
-          src="$GITHUB_WORKSPACE/grade-5/arabic/sources/books/ministry-arabic-language-grade-5-t1.pdf"
+          src="$GITHUB_WORKSPACE/grade-5/arabic/B01-ministry-arabic-language-grade-5-t1.pdf"
           total=$(pdfinfo "$src" | awk '/^Pages:/ {print $2}')
           export START=$(( (BATCH-1)*20+1 )) END=$(( BATCH*20 ))
           if (( END > total )); then export END="$total"; fi
@@ -146,7 +146,7 @@ jobs:
           persist-credentials: false
           filter: blob:none
           sparse-checkout: |
-            /grade-5/arabic/sources/books/ministry-arabic-language-grade-5-t1.pdf
+            /grade-5/arabic/B01-ministry-arabic-language-grade-5-t1.pdf
             /tools/text/
           sparse-checkout-cone-mode: false
       - uses: actions/setup-node@v4
@@ -184,7 +184,7 @@ jobs:
           repo = Path(os.environ["GITHUB_WORKSPACE"])
           sys.path.insert(0,str(repo/"tools/text"))
           from vision_ocr import extract_page_image, call_claude_cli
-          src=repo/"grade-5/arabic/sources/books/ministry-arabic-language-grade-5-t1.pdf"
+          src=repo/"grade-5/arabic/B01-ministry-arabic-language-grade-5-t1.pdf"
           total=int(next(s.split(":",1)[1] for s in subprocess.check_output(["pdfinfo",str(src)],text=True).splitlines() if s.startswith("Pages:")))
           batch=int(os.environ["BATCH"])
           first,last=(batch-1)*20+1,min(batch*20,total)

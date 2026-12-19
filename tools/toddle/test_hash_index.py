@@ -71,6 +71,22 @@ class SparseHashIndexTest(unittest.TestCase):
         self.assertNotIn(self.digest, index)
         self.assertIn(hashlib.sha256(b"changed").hexdigest(), index)
 
+    def test_flat_school_file_is_indexed(self):
+        self.git("sparse-checkout", "disable")
+        flat = self.root / "grade-5/science/B01-flat-book.pdf"
+        flat.write_bytes(b"flat book")
+        self.git("add", ".")
+        self.git("-c", "user.name=Test", "-c", "user.email=test@example.com", "commit", "-qm", "flat")
+        self.assertEqual(sync.LazyHashIndex("grade-5")[hashlib.sha256(b"flat book").hexdigest()],
+                         "grade-5/science/B01-flat-book.pdf")
+
+    def test_other_subject_files_are_not_indexed(self):
+        self.git("sparse-checkout", "disable")
+        page = self.root / "grade-5/science/packs/page.pdf"
+        page.parent.mkdir(parents=True)
+        page.write_bytes(b"built page")
+        self.assertNotIn(hashlib.sha256(b"built page").hexdigest(), sync.LazyHashIndex("grade-5"))
+
 
 if __name__ == "__main__":
     unittest.main()

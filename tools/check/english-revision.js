@@ -4,7 +4,7 @@ const root=path.resolve(__dirname,'../..');
 let total=0;
 for(const [slug,folder,models,first,last] of [['grade-5','grade-5',18,4,35],['grade-6','grade-6',9,5,31]]){
  const d=JSON.parse(fs.readFileSync(path.join(root,'app/activities',folder,'english-revision/data.json'),'utf8'));
- const pages=JSON.parse(fs.readFileSync(path.join(root,folder,'english/sources/assessment-pages.json'),'utf8'));
+ const pages=JSON.parse(fs.readFileSync([path.join(root,folder,'english/assessment-pages.json'),path.join(root,folder,'english/sources/assessment-pages.json')].find(p=>fs.existsSync(p)),'utf8'));
  const ids=new Set(),sections=new Set(),usedPages=new Set();let items=0;
  assert.equal(d.units.length,3);assert.equal(d.sections.filter(s=>s.kind==='model').length,models);
  for(const s of d.sections){assert(!sections.has(s.id),'duplicate section '+s.id);sections.add(s.id);assert(s.items.length,'empty section '+s.id);assert(d.units.some(u=>u.id===s.unit),'unknown unit '+s.id);

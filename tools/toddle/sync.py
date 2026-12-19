@@ -386,15 +386,26 @@ def _sha256_file(path):
     return h.hexdigest()
 
 
+# Hand-added school files live flat in the subject folder as B/M/A/W/R + two digits.
+FLAT_SCHOOL_FILE_RE = re.compile(r"^grade-[0-9]+/[^/]+/[BMAWR][0-9]{2}-[^/]+$")
+
+
+def is_school_source(rel):
+    return "/sources/" in f"/{rel}" or bool(FLAT_SCHOOL_FILE_RE.match(rel))
+
+
 def index_existing_pdfs(grade):
     hashes = {}
     grade_dir = ROOT / grade
     if not grade_dir.exists():
         return hashes
     for p in grade_dir.rglob("*"):
-        if not p.is_file() or "sources" not in p.parts or p.suffix.lower() not in ALLOWED_EXTS:
+        if not p.is_file() or p.suffix.lower() not in ALLOWED_EXTS:
             continue
-        hashes[_sha256_file(p)] = p.relative_to(ROOT).as_posix()
+        rel = p.relative_to(ROOT).as_posix()
+        if not is_school_source(rel):
+            continue
+        hashes[_sha256_file(p)] = rel
     return hashes
 
 
@@ -408,11 +419,11 @@ def index_verified_source_hashes(grade):
         manifest = json.loads((ROOT / "docs/text/manifest.json").read_text(encoding="utf-8"))
         if not isinstance(manifest, dict):
             return None
-        pathspec = f":(glob){grade}/**/sources/**"
+        pathspecs = [f":(glob){grade}/**/sources/**", f":(glob){grade}/*/[BMAWR][0-9][0-9]-*"]
 
         def git(*args):
             return subprocess.check_output(
-                ["git", "-C", str(ROOT), *args, "--", pathspec], timeout=15,
+                ["git", "-C", str(ROOT), *args, "--", *pathspecs], timeout=15,
             )
 
         if git("status", "--porcelain", "-z", "--untracked-files=all"):

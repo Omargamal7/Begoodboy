@@ -66,7 +66,7 @@ for(const [level,folder] of [[5,'grade-5'],[6,'grade-6']]){
  }
  const text=JSON.stringify(d);if(/\(2026–2027\)|School Portal/i.test(text))throw Error('Personal label remains in grade '+level);
  write(path.join(root,'app/activities/class','grade'+level,'data.json'),JSON.stringify(d,null,2)+'\n');
- const pages=JSON.parse(fs.readFileSync(path.join(root,folder,'english/sources/assessment-pages.json'),'utf8'));
+ const pages=JSON.parse(fs.readFileSync([path.join(root,folder,'english/assessment-pages.json'),path.join(root,folder,'english/sources/assessment-pages.json')].find(p=>fs.existsSync(p)),'utf8'));
  const pageRefs={};
  for(const [k,uri] of Object.entries(pages)){
   const m=String(uri).match(/^data:image\/([a-z0-9+.-]+);base64,([A-Za-z0-9+/=]+)$/i);
