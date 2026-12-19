@@ -3,6 +3,9 @@ on:
   schedule:
     # Twice-daily UTC fallback safety net (primary hourly Africa/Cairo dispatch runs via Cloudflare Worker)
     - cron: "13 7,15 * * 0-4"
+    # Weekend runs are scheduled in Cairo time; the hourly Worker remains Sun–Thu.
+    - cron: "0 9,18,23 * * 5,6"
+      timezone: "Africa/Cairo"
   workflow_dispatch:
 
 permissions:
