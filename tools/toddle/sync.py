@@ -43,7 +43,15 @@ EXCLUDED_COURSES = {
 MAX_PDF_BYTES = 15 * 1024 * 1024
 # Records with these statuses are never downloaded again. "removed" marks files
 # deleted from the repo on purpose (for example the old schedules folders).
-SKIP_STATUSES = ("skipped_large", "not_pdf", "removed")
+SKIP_STATUSES = (
+    "skipped_large",
+    "not_pdf",
+    "invalid_office",
+    "invalid_doc",
+    "invalid_png",
+    "invalid_webp",
+    "removed",
+)
 MAX_RECENT_COURSE_PDFS = 15
 try:
     FETCH_WORKERS = max(1, min(6, int(os.environ.get("TODDLE_FETCH_WORKERS", "3") or "3")))
@@ -110,7 +118,20 @@ MONTH_PATTERNS = [
     (12, ("december", "dezember", "ديسمبر")),
 ]
 
-RELIGION_TITLE_RE = re.compile(r"(التربية\s+الدينية|تربية\s+دينية|\breligion\b|\bislamic\b)", re.I)
+RELIGION_TITLE_RE = re.compile(
+    r"("
+    r"(?<![\u0621-\u064A])(?:و)?(?:ال)?تربية[\s_-]+(?:ال)?(?:دينية|[إا]سلامية)(?![\u0621-\u064A])"
+    r"|(?<![\u0621-\u064A])(?:ال)?دينية(?![\u0621-\u064A])"
+    r"|(?<![\u0621-\u064A])(?:و)?دين(?![\u0621-\u064A])"
+    r"|(?<![\u0621-\u064A])الدين(?![\u0621-\u064A])"
+    r"|(?<![a-z])(?:religion|islamic)(?![a-z])"
+    r")",
+    re.I,
+)
+ARABIC_TITLE_RE = re.compile(
+    r"(اللغة\s+العربية|لغة\s+عربية|(?<![\u0621-\u064A])(?:و)?(?:ال)?عرب(?:ي|ية)(?![\u0621-\u064A])|(?<![a-z])arabic(?![a-z]))",
+    re.I,
+)
 
 QUERIES = {
   "getAnnouncementsFeed": "query getAnnouncementsFeed($organizationId: ID!, $first: Int, $after: String, $orderBy: ORDERBY_FIELD_ENUM, $orderByDirection: ORDER_BY_DIRECTION, $searchText: String, $createdAfter: String, $createdBefore: String, $studentIds: [ID!], $states: [CIRCULAR_STATE_ENUM!], $sharedWith: [CIRCULAR_SHARED_WITH_ENUM!], $createdBy: CIRCULAR_CREATED_BY_FILTER_ENUM, $createdByIds: [ID!], $curriculumProgramIds: [ID!], $academicYearId: ID!, $getFilteredAnnouncementsCount: Boolean = false, $isRead: Boolean, $courseIds: [ID!], $isRecipientsVisible: Boolean = false, $createdIn: CIRCULAR_ANNOUNCEMENT_TYPE_ENUM) {\n  node(id: $organizationId, type: ORGANIZATION) {\n    id\n    ... on Organization {\n      id\n      circularFeedV3(input: {first: $first, after: $after, orderBy: $orderBy, orderByDirection: $orderByDirection, searchText: $searchText, createdAfter: $createdAfter, createdBefore: $createdBefore, states: $states, createdBy: $createdBy, createdByIds: $createdByIds, curriculumProgramIds: $curriculumProgramIds, academicYearId: $academicYearId, studentIds: $studentIds, sharedWith: $sharedWith, isRead: $isRead, courseIds: $courseIds, createdIn: $createdIn}) {\n        pageInfo {\n          hasNextPage\n          endCursor\n          __typename\n        }\n        edges {\n          node {\n            ...announcementItem\n            coursesV2(input: {academicYearId: $academicYearId}) @include(if: $isRecipientsVisible) {\n              totalCount\n              __typename\n            }\n            recipients(input: {academicYearId: $academicYearId}) @include(if: $isRecipientsVisible) {\n              totalCount\n              __typename\n            }\n            entityMap {\n              entityType\n              schoolGroups {\n                id\n                __typename\n              }\n              __typename\n            }\n            __typename\n          }\n          __typename\n        }\n        countForFilters: totalCount(input: {searchText: $searchText, createdAfter: $createdAfter, createdBefore: $createdBefore, states: $states, createdBy: $createdBy, createdByIds: $createdByIds, curriculumProgramIds: $curriculumProgramIds, academicYearId: $academicYearId, studentIds: $studentIds, createdIn: $createdIn, courseIds: $courseIds, isRead: $isRead, sharedWith: $sharedWith}) @include(if: $getFilteredAnnouncementsCount)\n        __typename\n      }\n      __typename\n    }\n    __typename\n  }\n}\n\nfragment announcementItem on Circular {\n  id\n  title\n  attachments {\n    id\n    name\n    url\n    signedUrl\n    mimeType\n  }\n  bannerV2 {\n    id\n    url\n    name\n    type\n    mimeType\n    metadata\n    __typename\n  }\n  description\n  isPublished\n  isArchived\n  publishedAt\n  isRead\n  isNew\n  updatedAt\n  archivedAt\n  createdBy {\n    id\n    firstName\n    middleName\n    lastName\n    type\n    email\n    profileImage\n    preferredName\n    pronouns\n    prefix\n    suffix\n    __typename\n  }\n  publishedBy {\n    id\n    firstName\n    middleName\n    lastName\n    type\n    email\n    profileImage\n    preferredName\n    pronouns\n    prefix\n    suffix\n    __typename\n  }\n  updatedBy {\n    id\n    firstName\n    middleName\n    lastName\n    type\n    email\n    profileImage\n    preferredName\n    pronouns\n    prefix\n    suffix\n    __typename\n  }\n  archivedBy {\n    id\n    firstName\n    middleName\n    lastName\n    type\n    email\n    profileImage\n    preferredName\n    pronouns\n    prefix\n    suffix\n    __typename\n  }\n  state\n  isV2\n  __typename\n}\n",
@@ -148,10 +169,21 @@ def course_to_subject_slug(title):
 
 
 def resolve_attachment_subject(course_slug, title, file_name=""):
-    """Route Religion-titled attachments posted inside Arabic courses to religion/."""
+    """Route Religion-titled attachments posted inside Arabic courses to religion/.
+
+    When an attachment's own file name identifies Religion or Arabic, trust the
+    file name over the shared post title so a combined Arabic + Religion post
+    routes each file to its own subject folder.
+    """
     if course_slug == "arabic":
-        combined = f"{title or ''} {file_name or ''}"
-        if RELIGION_TITLE_RE.search(combined):
+        if file_name:
+            has_religion = bool(RELIGION_TITLE_RE.search(file_name))
+            has_arabic = bool(ARABIC_TITLE_RE.search(file_name))
+            if has_religion and not has_arabic:
+                return "religion"
+            if has_arabic:
+                return course_slug
+        if title and RELIGION_TITLE_RE.search(title) and not ARABIC_TITLE_RE.search(title):
             return "religion"
     return course_slug
 
@@ -490,12 +522,12 @@ class LazyHashIndex:
 
 def load_manifest(grade):
     p = ROOT / grade / "toddle-pdfs.json"
-    if p.exists():
-        try:
-            return json.loads(p.read_text(encoding="utf-8"))
-        except Exception:
-            pass
-    return {}
+    if not p.exists():
+        return {}
+    data = json.loads(p.read_text(encoding="utf-8"))
+    if not isinstance(data, dict):
+        raise ValueError(f"{p} must contain a JSON object")
+    return data
 
 
 def save_manifest(grade, manifest):
@@ -835,7 +867,7 @@ def main():
                     surl = att.pop("_signedUrl", None)
                     ext = att.pop("_ext", ".pdf")
                     if surl and att.get("id"):
-                        att_subj = resolve_attachment_subject(subj, att.get("name") or a.get("title"), att.get("name") or "")
+                        att_subj = resolve_attachment_subject(subj, a.get("title") or "", att.get("name") or "")
                         rec, added = archive_pdf(
                             grade, att_subj, bucket, att["id"], surl,
                             att.get("name") or a.get("title"), manifest, existing_hashes,
