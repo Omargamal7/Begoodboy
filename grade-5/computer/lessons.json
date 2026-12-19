@@ -3,7 +3,7 @@
   "subject": "computer",
   "term": 1,
   "language": "en",
-  "status": "verified-source-page-map",
+  "status": "unverified-page-map",
   "scope": "Original Pony ICT first-term reference and Grade 5 school binder. Compiled review, summary, final exam and answer sections are not assigned to individual lessons. DOCX references use the adjacent transcript’s heading line instead of unstable physical pagination.",
   "originals": {
     "textbook": {
@@ -64,7 +64,9 @@
           ],
           "printedPageStart": 5,
           "printedPageEnd": null,
-          "printedPageEvidence": "Contents, physical PDF page 3"
+          "printedPageEvidence": "Contents, physical PDF page 3",
+          "verifiedBy": null,
+          "status": "unverified"
         },
         "binder": {
           "sourcePath": "grade-5/computer/sources/books/term1-binder.docx",
@@ -89,7 +91,9 @@
           ],
           "printedPageStart": 13,
           "printedPageEnd": null,
-          "printedPageEvidence": "Contents, physical PDF page 3"
+          "printedPageEvidence": "Contents, physical PDF page 3",
+          "verifiedBy": null,
+          "status": "unverified"
         },
         "binder": {
           "sourcePath": "grade-5/computer/sources/books/term1-binder.docx",
@@ -114,7 +118,9 @@
           ],
           "printedPageStart": 21,
           "printedPageEnd": null,
-          "printedPageEvidence": "Contents, physical PDF page 3"
+          "printedPageEvidence": "Contents, physical PDF page 3",
+          "verifiedBy": null,
+          "status": "unverified"
         },
         "binder": {
           "sourcePath": "grade-5/computer/sources/books/term1-binder.docx",
@@ -139,7 +145,9 @@
           ],
           "printedPageStart": 26,
           "printedPageEnd": null,
-          "printedPageEvidence": "Contents, physical PDF page 3"
+          "printedPageEvidence": "Contents, physical PDF page 3",
+          "verifiedBy": null,
+          "status": "unverified"
         },
         "binder": {
           "sourcePath": "grade-5/computer/sources/books/term1-binder.docx",
@@ -164,7 +172,9 @@
           ],
           "printedPageStart": 34,
           "printedPageEnd": null,
-          "printedPageEvidence": "Contents, physical PDF page 3"
+          "printedPageEvidence": "Contents, physical PDF page 3",
+          "verifiedBy": null,
+          "status": "unverified"
         },
         "binder": {
           "sourcePath": "grade-5/computer/sources/books/term1-binder.docx",
@@ -189,7 +199,9 @@
           ],
           "printedPageStart": 42,
           "printedPageEnd": null,
-          "printedPageEvidence": "Contents, physical PDF page 3"
+          "printedPageEvidence": "Contents, physical PDF page 3",
+          "verifiedBy": null,
+          "status": "unverified"
         },
         "binder": {
           "sourcePath": "grade-5/computer/sources/books/term1-binder.docx",
@@ -214,7 +226,9 @@
           ],
           "printedPageStart": 62,
           "printedPageEnd": null,
-          "printedPageEvidence": "Contents, physical PDF page 3"
+          "printedPageEvidence": "Contents, physical PDF page 3",
+          "verifiedBy": null,
+          "status": "unverified"
         },
         "binder": {
           "sourcePath": "grade-5/computer/sources/books/term1-binder.docx",
@@ -239,7 +253,9 @@
           ],
           "printedPageStart": 68,
           "printedPageEnd": null,
-          "printedPageEvidence": "Contents, physical PDF page 3"
+          "printedPageEvidence": "Contents, physical PDF page 3",
+          "verifiedBy": null,
+          "status": "unverified"
         },
         "binder": {
           "sourcePath": "grade-5/computer/sources/books/term1-binder.docx",
@@ -264,7 +280,9 @@
           ],
           "printedPageStart": 76,
           "printedPageEnd": null,
-          "printedPageEvidence": "Contents, physical PDF page 3"
+          "printedPageEvidence": "Contents, physical PDF page 3",
+          "verifiedBy": null,
+          "status": "unverified"
         },
         "binder": {
           "sourcePath": "grade-5/computer/sources/books/term1-binder.docx",
@@ -289,7 +307,9 @@
           ],
           "printedPageStart": 83,
           "printedPageEnd": null,
-          "printedPageEvidence": "Contents, physical PDF page 3"
+          "printedPageEvidence": "Contents, physical PDF page 3",
+          "verifiedBy": null,
+          "status": "unverified"
         },
         "binder": {
           "sourcePath": "grade-5/computer/sources/books/term1-binder.docx",
@@ -314,7 +334,9 @@
           ],
           "printedPageStart": 92,
           "printedPageEnd": null,
-          "printedPageEvidence": "Contents, physical PDF page 3"
+          "printedPageEvidence": "Contents, physical PDF page 3",
+          "verifiedBy": null,
+          "status": "unverified"
         },
         "binder": {
           "sourcePath": "grade-5/computer/sources/books/term1-binder.docx",
@@ -339,7 +361,9 @@
           ],
           "printedPageStart": 98,
           "printedPageEnd": null,
-          "printedPageEvidence": "Contents, physical PDF page 3"
+          "printedPageEvidence": "Contents, physical PDF page 3",
+          "verifiedBy": null,
+          "status": "unverified"
         },
         "binder": {
           "sourcePath": "grade-5/computer/sources/books/term1-binder.docx",
@@ -350,5 +374,6 @@
         }
       }
     }
-  ]
+  ],
+  "verification": "Textbook ranges come from the contents page (physical PDF page 3). No page image was checked and the textbook transcript quality is failed, so every textbook range stays unverified until someone checks the rendered pages. Binder references use transcript heading lines."
 }
