@@ -1,4 +1,4 @@
-# grade-6/schedules/toddle/Gr. 6- The Gratitude Jar_082901.pdf
+# grade-6/english/toddle/Gr. 6- The Gratitude Jar_082901.pdf
 
 ## PDF page 1
 
