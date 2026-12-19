@@ -96,5 +96,19 @@ class SparseHashIndexTest(unittest.TestCase):
         self.assertNotIn(hashlib.sha256(b"built page").hexdigest(), sync.LazyHashIndex("grade-5"))
 
 
+class RemovedRecordTest(unittest.TestCase):
+    def test_removed_record_is_not_downloaded_again(self):
+        manifest = {"123": {"status": "removed", "sourcePath": None}}
+        with patch.object(sync.urllib.request, "urlopen", side_effect=AssertionError("downloaded")):
+            rec, added = sync.archive_pdf("grade-5", "science", "general", "123",
+                                          "https://example.invalid/file.pdf", "File", manifest, {})
+        self.assertEqual(rec["status"], "removed")
+        self.assertFalse(added)
+
+    def test_courses_without_a_subject_map_to_schedules(self):
+        self.assertEqual(sync.course_to_subject_slug("Prim6 G Homeroom"), "schedules")
+        self.assertEqual(sync.course_to_subject_slug("Prim6 G Science"), "science")
+
+
 if __name__ == "__main__":
     unittest.main()

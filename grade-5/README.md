@@ -8,7 +8,6 @@
 | German | [Study packs](german/packs/) · [Originals](german/sources/) |
 | Mathematics | [Study packs](mathematics/packs/) · [Assessment packs](mathematics/assessments/) · [Originals](mathematics/sources/) |
 | Religion | [Originals](religion/sources/) |
-| Schedules | [Originals](schedules/sources/) |
 | Science | [Study packs](science/packs/) · [Originals](science/sources/) |
 | Social Studies | [Study packs](social-studies/packs/) · [Originals](social-studies/sources/) |
 
