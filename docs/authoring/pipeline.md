@@ -14,10 +14,15 @@ Run commands from the repository root. Use the grade-specific teaching requireme
 ## Source and transcript layout
 
 The source is the canonical PDF or other tracked attachment. Its generated text
-uses the complete source filename plus `.md`, in the same directory. For example,
-the pair is `grade-5/science/sources/books/textbook.pdf` and
-`grade-5/science/sources/books/textbook.pdf.md`. Keep study packs in their
-existing subject folders. The central transcript manifest is a map, not a second
+uses the complete source filename plus `.md`, in the same directory. School
+files sit flat in the subject folder, named with a type letter and a number:
+`B` books, `M` model answers, `A` assessments, `W` weekly, `R` revision. For
+example, the pair is `grade-6/science/B01-science-grade-6-t1-mls-binder.pdf` and
+`grade-6/science/B01-science-grade-6-t1-mls-binder.pdf.md`. Numbers follow
+week, date and unit order within each letter. Toddle downloads stay in
+`sources/toddle/` as the sync writes them, and subjects not yet flattened still
+use `sources/`. Keep study packs in their existing `packs/` and `assessments/`
+folders. The central transcript manifest is a map, not a second
 copy of the transcript.
 
 During migration, plan first with

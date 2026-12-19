@@ -33,12 +33,23 @@ def atomic(path, content):
     Path(f.name).replace(path)
 
 
+FLAT_NAME = re.compile(r"[BMAWR]\d{2,3}-[^/]+")
+
+
+def is_school_path(rel):
+    """True for grade-N/<subject>/sources/... or a flat prefixed file in the subject folder."""
+    parts = Path(rel).parts
+    if len(parts) >= 4 and parts[2] == "sources":
+        return True
+    return len(parts) == 3 and bool(FLAT_NAME.fullmatch(parts[2])) and not parts[2].lower().endswith(".md")
+
+
 def resolve_text_path(source, text_path=None):
     """Allow the source's exact canonical sidecar or a legacy grade text path."""
     rel = Path(source)
-    if (rel.is_absolute() or ".." in rel.parts or len(rel.parts) < 4
+    if (rel.is_absolute() or ".." in rel.parts or len(rel.parts) < 3
             or rel.parts[0] not in {"grade-5", "grade-6"}
-            or rel.parts[2] != "sources" or rel.suffix.lower() not in FORMATS):
+            or not is_school_path(rel) or rel.suffix.lower() not in FORMATS):
         raise ValueError(f"Invalid extraction source: {source}")
     sidecar = Path(str(rel) + ".md")
     target = Path(text_path) if text_path is not None else sidecar
@@ -213,12 +224,14 @@ def prune_orphan_markdowns(current):
 
 
 SOURCE_PATHSPEC = "grade-*/**/sources/**"
+# Flat school files sit directly in the subject folder with a B/M/A/W/R + number prefix.
+FLAT_PATHSPECS = [f":(glob)grade-{g}/*/{c}[0-9][0-9]*-*" for g in "56" for c in "BMAWR"]
 
 
 def tracked_sources():
     """Map supported stage-0 paths to (Git blob, sparse-excluded)."""
     entries = {}
-    for line in output("git", "ls-files", "-s", "-v", "-z", "--", SOURCE_PATHSPEC).split("\0"):
+    for line in output("git", "ls-files", "-s", "-v", "-z", "--", SOURCE_PATHSPEC, *FLAT_PATHSPECS).split("\0"):
         if not line:
             continue
         meta, filename = line.split("\t", 1)

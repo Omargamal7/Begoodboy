@@ -392,7 +392,9 @@ def index_existing_pdfs(grade):
     if not grade_dir.exists():
         return hashes
     for p in grade_dir.rglob("*"):
-        if not p.is_file() or "sources" not in p.parts or p.suffix.lower() not in ALLOWED_EXTS:
+        flat = (len(p.relative_to(grade_dir).parts) == 2
+                and re.match(r"[BMAWR]\d{2,3}-", p.name) is not None)
+        if not p.is_file() or ("sources" not in p.parts and not flat) or p.suffix.lower() not in ALLOWED_EXTS:
             continue
         hashes[_sha256_file(p)] = p.relative_to(ROOT).as_posix()
     return hashes
@@ -408,11 +410,13 @@ def index_verified_source_hashes(grade):
         manifest = json.loads((ROOT / "docs/text/manifest.json").read_text(encoding="utf-8"))
         if not isinstance(manifest, dict):
             return None
-        pathspec = f":(glob){grade}/**/sources/**"
+        # Sources sit under sources/ or flat in the subject folder (B01-book.pdf).
+        pathspecs = [f":(glob){grade}/**/sources/**"] + [
+            f":(glob){grade}/*/{c}[0-9][0-9]*-*" for c in "BMAWR"]
 
         def git(*args):
             return subprocess.check_output(
-                ["git", "-C", str(ROOT), *args, "--", pathspec], timeout=15,
+                ["git", "-C", str(ROOT), *args, "--", *pathspecs], timeout=15,
             )
 
         if git("status", "--porcelain", "-z", "--untracked-files=all"):

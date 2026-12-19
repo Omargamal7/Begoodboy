@@ -58,6 +58,9 @@ if (isLessonPractice && d.assessment !== undefined) throw Error('Lesson practice
 
 const folder = `${d.grade}/${d.subject}`;
 const sourcesRoot = path.resolve(root, folder, 'sources') + path.sep;
+const subjectRoot = path.resolve(root, folder) + path.sep;
+const isCanonical = abs => abs.startsWith(sourcesRoot)
+  || (path.dirname(abs) + path.sep === subjectRoot && /^[BMAWR]\d{2,3}-/.test(path.basename(abs)));
 const manifestPath = path.join(root, 'docs/text/manifest.json');
 const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
 
@@ -78,7 +81,7 @@ if (!defaultSourceKey) throw Error('Expected canonical subject source (source or
 const resolvedSources = {};
 for (const [k, rel] of Object.entries(sourceMap)) {
   const abs = path.resolve(root, rel);
-  if (!abs.startsWith(sourcesRoot) || !fs.statSync(abs).isFile()) {
+  if (!isCanonical(abs) || !fs.statSync(abs).isFile()) {
     throw Error(`Expected canonical subject source for ${k}: ${rel}`);
   }
   const pageCount = manifest[rel]?.pages?.length;

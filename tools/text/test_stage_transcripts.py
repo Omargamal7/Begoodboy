@@ -87,5 +87,20 @@ class StageTest(unittest.TestCase):
         self.assertEqual(self.git("diff", "--cached", "--name-only").strip(), relative)
 
 
+
+class FlatPathTest(unittest.TestCase):
+    """Flat B/M/A/W/R school files beside their transcripts are staged like sources/ ones."""
+
+    def test_allowed(self):
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("stage_transcripts", SCRIPT)
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        self.assertTrue(mod.allowed(b"grade-6/science/B01-binder.pdf.md"))
+        self.assertTrue(mod.allowed(b"grade-5/arabic/R12-2026-10-worksheet.docx.md"))
+        self.assertFalse(mod.allowed(b"grade-6/science/B01-binder.pdf"))
+        self.assertFalse(mod.allowed(b"grade-6/science/notes.pdf.md"))
+        self.assertFalse(mod.allowed(b"grade-6/science/packs/B01-binder.pdf.md"))
+
 if __name__ == "__main__":
     unittest.main()

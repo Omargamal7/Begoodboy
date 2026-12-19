@@ -35,8 +35,10 @@ jobs:
           ref: cfe62dfca44ba6c407cd073c188d4d5a7f66dbb0
           path: source-snapshot
           sparse-checkout: |
-            grade-5/science/sources
-            grade-6/science/sources
+            /grade-5/science/sources/
+            /grade-6/science/sources/
+            /grade-[56]/science/[BMAWR][0-9][0-9]*-*
+          sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
