@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Stages a lightweight GitHub Pages artifact (~42 MiB instead of the 1.36 GiB full repo)
 // containing only index.html, app/, learner HTML pages, and lightweight pack/assessment assets.
-// Excludes grade-*/**/sources/**, docs/text/**, and tools/.
+// Excludes grade-*/**/sources/**, flat B/M/A/W/R-prefixed school files, docs/text/**, and tools/.
 // Rewrites relative links pointing into sources/ to GitHub blob URLs in the staged copy only,
 // leaving all relative links intact in Git for 100% offline file:// use.
 import fs from 'node:fs';
@@ -32,6 +32,7 @@ function isWebFile(rel) {
   }
   if (/^grade-[56]\//.test(rel)) {
     if (rel.includes('/sources/')) return false;
+    if (/^grade-[56]\/[^/]+\/[BMAWR]\d{2,3}-[^/]+$/.test(rel)) return false;
     if (rel.endsWith('.html')) return true;
     if (/^grade-[56]\/[^/]+\/(packs|assessments)\//.test(rel)) {
       return /\.(js|css|webp|png|svg|jpe?g|json)$/i.test(rel);
@@ -54,7 +55,7 @@ function toGitHubBlobUrl(rawUrl, htmlDir) {
   const resolved = path.posix.normalize(
     htmlDir === '.' ? decoded : path.posix.join(htmlDir, decoded)
   );
-  if (!/^grade-[56]\/[^/]+\/sources\//.test(resolved)) return null;
+  if (!/^grade-[56]\/[^/]+\/(?:sources\/|[BMAWR]\d{2,3}-[^/]+$)/.test(resolved)) return null;
   const encoded = resolved.split('/').map(seg => encodeURIComponent(seg)).join('/');
   return `${blobBase}${encoded}${fragment}`;
 }
