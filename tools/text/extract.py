@@ -309,7 +309,7 @@ def main():
         print("true" if any(not reusable_sparse_entry(name, blob, excluded, old.get(name, {}))
                             for name, (blob, excluded) in sources.items()) else "false")
         return
-    dirty = set(output("git", "ls-files", "-m", "-z", "--", SOURCE_PATHSPEC).split("\0"))
+    dirty = set(output("git", "ls-files", "-m", "-z", "--", SOURCE_PATHSPEC, *FLAT_PATHSPECS).split("\0"))
     current = {}
     overrides = ROOT / "docs/indexes/overrides.json"
     scopes = json.loads(overrides.read_text())
