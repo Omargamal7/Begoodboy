@@ -1,4 +1,4 @@
-# grade-5/german/sources/toddle/revision-2026-11/Primary 5 November_517579.pdf
+# grade-5/german/toddle/Primary 5 November_517579.pdf
 
 ## PDF page 1
 
