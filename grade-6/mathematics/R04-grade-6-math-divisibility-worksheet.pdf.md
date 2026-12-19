@@ -1,4 +1,4 @@
-# grade-6/mathematics/sources/revision/grade-6-math-divisibility-worksheet.pdf
+# grade-6/mathematics/R04-grade-6-math-divisibility-worksheet.pdf
 
 ## PDF page 1
 

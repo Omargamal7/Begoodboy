@@ -1,4 +1,4 @@
-# grade-6/social-studies/sources/weekly/week-05/environmental-challenges.pdf
+# grade-6/religion/R01-2026-11-grade-6-religion-november-revision-al-motafawek-2027.pdf
 
 ## PDF page 1
 
@@ -25,5 +25,9 @@
 
 
 ## PDF page 7
+
+
+
+## PDF page 8
 
 

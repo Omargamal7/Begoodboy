@@ -1,4 +1,4 @@
-# grade-6/science/sources/books/ministry-science-en-grade-6-tr1.pdf
+# grade-6/mathematics/B01-ministry-math-en-p6-t1.pdf
 
 ## PDF page 1
 
@@ -385,5 +385,105 @@
 
 
 ## PDF page 97
+
+
+
+## PDF page 98
+
+
+
+## PDF page 99
+
+
+
+## PDF page 100
+
+
+
+## PDF page 101
+
+
+
+## PDF page 102
+
+
+
+## PDF page 103
+
+
+
+## PDF page 104
+
+
+
+## PDF page 105
+
+
+
+## PDF page 106
+
+
+
+## PDF page 107
+
+
+
+## PDF page 108
+
+
+
+## PDF page 109
+
+
+
+## PDF page 110
+
+
+
+## PDF page 111
+
+
+
+## PDF page 112
+
+
+
+## PDF page 113
+
+
+
+## PDF page 114
+
+
+
+## PDF page 115
+
+
+
+## PDF page 116
+
+
+
+## PDF page 117
+
+
+
+## PDF page 118
+
+
+
+## PDF page 119
+
+
+
+## PDF page 120
+
+
+
+## PDF page 121
+
+
+
+## PDF page 122
 
 
