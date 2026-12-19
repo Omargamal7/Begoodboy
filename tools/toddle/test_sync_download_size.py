@@ -46,3 +46,7 @@ class DownloadSizeTests(unittest.TestCase):
                 else:
                     self.assertIsNone(record["sourcePath"])
                     self.assertEqual(list(root.rglob("*.pdf")), [])
+
+
+if __name__ == "__main__":
+    unittest.main()

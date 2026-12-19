@@ -40,7 +40,11 @@ EXCLUDED_COURSES = {
     "grade-6": [r"\bmusic\b", r"\bp\.?e\.?\b", r"\bart\b", r"\bfrench\b", r"زراع", r"\bgerman\b"],
 }
 
-MAX_PDF_BYTES = 15 * 1024 * 1024
+# GitHub blocks files over 100 MiB; stay below it with headroom (see test_sync_limits.py).
+GITHUB_FILE_LIMIT_BYTES = 100 * 1024 * 1024
+MAX_PDF_BYTES = 90 * 1024 * 1024
+# Records skipped before maxBytes was stored were skipped under the old 15 MiB cap.
+LEGACY_SKIP_LIMIT_BYTES = 15 * 1024 * 1024
 # Records with these statuses are never downloaded again. "removed" marks files
 # deleted from the repo on purpose (for example the old schedules folders).
 SKIP_STATUSES = (
@@ -53,6 +57,35 @@ SKIP_STATUSES = (
     "removed",
 )
 MAX_RECENT_COURSE_PDFS = 15
+
+
+def is_final_record(rec):
+    """True when a manifest record should never be downloaded again.
+
+    A size skip is only final for the cap it was measured against: when
+    MAX_PDF_BYTES is raised, older skipped_large records are retried.
+    """
+    if not isinstance(rec, dict):
+        return False
+    status = rec.get("status")
+    if status not in SKIP_STATUSES:
+        return False
+    if status == "skipped_large":
+        measured = rec.get("maxBytes")
+        if not isinstance(measured, int):
+            measured = LEGACY_SKIP_LIMIT_BYTES
+        return measured >= MAX_PDF_BYTES
+    return True
+
+
+def _skipped_large(subject_slug, title):
+    return {
+        "status": "skipped_large",
+        "sourcePath": None,
+        "subject": subject_slug,
+        "title": scrub_text(title),
+        "maxBytes": MAX_PDF_BYTES,
+    }
 try:
     FETCH_WORKERS = max(1, min(6, int(os.environ.get("TODDLE_FETCH_WORKERS", "3") or "3")))
 except ValueError:
@@ -557,7 +590,7 @@ def archive_pdf(grade, subject_slug, bucket, att_id, url, title, manifest, exist
         sp = rec.get("sourcePath")
         if sp and source_exists(sp, tracked_paths):
             return rec, False
-        if rec.get("status") in SKIP_STATUSES:
+        if is_final_record(rec):
             return rec, False
 
     try:
@@ -568,12 +601,12 @@ def archive_pdf(grade, subject_slug, bucket, att_id, url, title, manifest, exist
             except ValueError:
                 advertised_size = None  # Fall back to the bounded body read below.
             if advertised_size is not None and advertised_size > MAX_PDF_BYTES:
-                rec = {"status": "skipped_large", "sourcePath": None, "subject": subject_slug, "title": scrub_text(title)}
+                rec = _skipped_large(subject_slug, title)
                 manifest[att_id] = rec
                 return rec, False
             data = r.read(MAX_PDF_BYTES + 1)
             if len(data) > MAX_PDF_BYTES:
-                rec = {"status": "skipped_large", "sourcePath": None, "subject": subject_slug, "title": scrub_text(title)}
+                rec = _skipped_large(subject_slug, title)
                 manifest[att_id] = rec
                 return rec, False
         if ext == ".pdf" and not data.startswith(b"%PDF"):
@@ -759,6 +792,37 @@ def fetch_course_plan(client, course_id, student_id):
     return hydrated
 
 
+def load_previous_updates(grade):
+    """Read the last recorded updates.json; fail loudly rather than overwrite a corrupt record."""
+    p = ROOT / grade / "updates.json"
+    if not p.exists():
+        return {}
+    data = json.loads(p.read_text(encoding="utf-8"))
+    if not isinstance(data, dict):
+        raise ValueError(f"{p} must contain a JSON object")
+    return data
+
+
+def merge_announcements(fresh, previous):
+    """Union announcements by id so posts that fall out of the capped feed stay recorded.
+
+    The fresh copy wins for any id seen in both. Newest first by publishedAt.
+    """
+    merged = {}
+    for a in previous or []:
+        if isinstance(a, dict) and a.get("id"):
+            merged[a["id"]] = a
+    no_id = []
+    for a in fresh:
+        if a.get("id"):
+            merged[a["id"]] = a
+        else:
+            no_id.append(a)
+    out = list(merged.values()) + no_id
+    out.sort(key=lambda x: x.get("publishedAt") or "", reverse=True)
+    return out
+
+
 def write_if_changed(path, content):
     p = Path(path)
     p.parent.mkdir(parents=True, exist_ok=True)
@@ -823,7 +887,7 @@ def build_summary_md(grade_data):
                     it_subj = resolve_attachment_subject(c_subj, it.get("title") or "", it.get("fileName") or "")
                     skipped.append((it_subj, it.get("title") or it.get("fileName") or it.get("attachmentId")))
         if skipped:
-            lines.append("### Large Attachments Skipped (>15 MB — Manual Upload Needed)")
+            lines.append(f"### Large Attachments Skipped (>{MAX_PDF_BYTES // (1024 * 1024)} MB — Manual Upload Needed)")
             for subj, label in skipped:
                 lines.append(f"- **{subj}** — {label}")
             lines.append("")
@@ -895,7 +959,7 @@ def main():
                 att_id = str(it.get("attachmentId") or "")
                 rec = manifest.get(att_id) if att_id else None
                 sp = rec.get("sourcePath") if rec else None
-                if rec and ((sp and source_exists(sp, tracked_paths)) or rec.get("status") in SKIP_STATUSES):
+                if rec and ((sp and source_exists(sp, tracked_paths)) or is_final_record(rec)):
                     it.pop("_signedUrl", None)
                     it.pop("_ext", None)
                     it["pdfStatus"] = rec["status"]
@@ -924,7 +988,19 @@ def main():
                 it.pop("_ext", None)
             c["items"] = items
 
-        all_class_announcements.sort(key=lambda x: x.get("publishedAt") or "", reverse=True)
+        previous = load_previous_updates(grade)
+        prev_courses = {
+            pc.get("id"): pc for pc in previous.get("courses") or []
+            if isinstance(pc, dict) and pc.get("id")
+        }
+        for c in courses:
+            prev_c = prev_courses.get(c.get("id")) or {}
+            c["classAnnouncements"] = merge_announcements(
+                c.get("classAnnouncements") or [], prev_c.get("classAnnouncements"),
+            )
+        all_class_announcements = merge_announcements(
+            all_class_announcements, previous.get("announcements"),
+        )
         save_manifest(grade, manifest)
 
         payload = {
