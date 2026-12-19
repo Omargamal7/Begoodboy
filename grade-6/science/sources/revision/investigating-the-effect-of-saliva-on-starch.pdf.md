@@ -1,4 +1,4 @@
-# grade-6/science/sources/activities/investigating the effect of saliva on starch.pdf
+# grade-6/science/sources/revision/investigating-the-effect-of-saliva-on-starch.pdf
 
 ## PDF page 1
 

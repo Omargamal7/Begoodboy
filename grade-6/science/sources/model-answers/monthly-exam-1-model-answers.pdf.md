@@ -1,4 +1,4 @@
-# grade-6/science/sources/model-answers/Monthly_Exam_1_Model_Answers.pdf
+# grade-6/science/sources/model-answers/monthly-exam-1-model-answers.pdf
 
 ## PDF page 1
 

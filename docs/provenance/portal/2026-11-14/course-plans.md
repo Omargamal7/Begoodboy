@@ -213,22 +213,22 @@ Course `425277964196814147` · 18 rows · index gaps: none
 |---|---|---|---|
 | (top level) | **First term** | Folder (15 items) | — |
 | First term | **First term booklet** | Folder (15 items) | — |
-| First term / First term booklet | performance task and Assessments science g6 1st term 2027 | PDF | UNCERTAIN — repo has the Ministry download `grade-6/science/sources/ministry/Science_en_prim6_t1_Assmt.pdf` (split parts); not verified to be the same file as the school upload |
+| First term / First term booklet | performance task and Assessments science g6 1st term 2027 | PDF | UNCERTAIN — repo has the Ministry download `grade-6/science/sources/assessments/ministry-science-en-grade-6-t1-assmt.pdf` (split parts); not verified to be the same file as the school upload |
 | First term / First term booklet | **Model answers** | Folder (12 items) | — |
-| First term / First term booklet / Model answers | chapter 4 model answers | PDF | in repo at `grade-6/science/sources/model-answers/chapter 4 model answers.pdf` — downloaded 2026-11-14 |
-| First term / First term booklet / Model answers | Monthly_Exam_1_Model_Answers_ | PDF | in repo at `grade-6/science/sources/model-answers/Monthly_Exam_1_Model_Answers.pdf` |
-| First term / First term booklet / Model answers | 4th week assessment model answers | PDF | in repo at `grade-6/science/sources/model-answers/4th_Week_Assessment_Model_Answers.pdf` — renamed |
-| First term / First term booklet / Model answers | Assessment book homework p. 19 model answers | PDF | in repo at `grade-6/science/sources/model-answers/Assessment_Book_Homework_p19_Model_Answers.pdf` — renamed |
-| First term / First term booklet / Model answers | Assessment book homework page 14 & 15 | PDF | in repo at `grade-6/science/sources/model-answers/Assessment book homework page 14 & 15.pdf` |
-| First term / First term booklet / Model answers | model answers of the 3rd weekly assessment | PDF | in repo at `grade-6/science/sources/model-answers/model answers of the 3rd weekly assessment.pdf` |
-| First term / First term booklet / Model answers | Assessment book homework page 9 model answers | PDF | in repo at `grade-6/science/sources/model-answers/Assessment_Book_Homework_p9_Model_Answers.pdf` — renamed |
-| First term / First term booklet / Model answers | 2nd week assessment model answers | PDF | in repo at `grade-6/science/sources/model-answers/2nd_Week_Assessment_Model_Answers.pdf` — renamed |
-| First term / First term booklet / Model answers | chapter 3 homework model answers | PDF | in repo at `grade-6/science/sources/model-answers/chapter 3 homework model answers.pdf` |
-| First term / First term booklet / Model answers | chapter 2 Homework Model Answers | PDF | in repo at `grade-6/science/sources/model-answers/Chapter2_Homework_Model_Answers.pdf` — renamed |
-| First term / First term booklet / Model answers | chapter 1 Homework Model Answers | PDF | in repo at `grade-6/science/sources/model-answers/Chapter1_Homework_Model_Answers.pdf` — renamed |
-| First term / First term booklet / Model answers | Assessment book model answers P. 4&5 | PDF | in repo at `grade-6/science/sources/model-answers/Assessment book model answers P. 4&5.pdf` |
-| First term / First term booklet | primary 6 first term binder | PDF | in repo at `grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf` — renamed; matched by name only, uncertain |
-| First term / First term booklet | investigating the effect of saliva on starch | PDF | in repo at `grade-6/science/sources/activities/investigating the effect of saliva on starch.pdf` |
+| First term / First term booklet / Model answers | chapter 4 model answers | PDF | in repo at `grade-6/science/sources/model-answers/chapter-4-model-answers.pdf` — downloaded 2026-11-14 |
+| First term / First term booklet / Model answers | Monthly_Exam_1_Model_Answers_ | PDF | in repo at `grade-6/science/sources/model-answers/monthly-exam-1-model-answers.pdf` |
+| First term / First term booklet / Model answers | 4th week assessment model answers | PDF | in repo at `grade-6/science/sources/model-answers/4th-week-assessment-model-answers.pdf` — renamed |
+| First term / First term booklet / Model answers | Assessment book homework p. 19 model answers | PDF | in repo at `grade-6/science/sources/model-answers/assessment-book-homework-p19-model-answers.pdf` — renamed |
+| First term / First term booklet / Model answers | Assessment book homework page 14 & 15 | PDF | in repo at `grade-6/science/sources/model-answers/assessment-book-homework-page-14-15.pdf` |
+| First term / First term booklet / Model answers | model answers of the 3rd weekly assessment | PDF | in repo at `grade-6/science/sources/model-answers/model-answers-of-the-3rd-weekly-assessment.pdf` |
+| First term / First term booklet / Model answers | Assessment book homework page 9 model answers | PDF | in repo at `grade-6/science/sources/model-answers/assessment-book-homework-p9-model-answers.pdf` — renamed |
+| First term / First term booklet / Model answers | 2nd week assessment model answers | PDF | in repo at `grade-6/science/sources/model-answers/2nd-week-assessment-model-answers.pdf` — renamed |
+| First term / First term booklet / Model answers | chapter 3 homework model answers | PDF | in repo at `grade-6/science/sources/model-answers/chapter-3-homework-model-answers.pdf` |
+| First term / First term booklet / Model answers | chapter 2 Homework Model Answers | PDF | in repo at `grade-6/science/sources/model-answers/chapter2-homework-model-answers.pdf` — renamed |
+| First term / First term booklet / Model answers | chapter 1 Homework Model Answers | PDF | in repo at `grade-6/science/sources/model-answers/chapter1-homework-model-answers.pdf` — renamed |
+| First term / First term booklet / Model answers | Assessment book model answers P. 4&5 | PDF | in repo at `grade-6/science/sources/model-answers/assessment-book-model-answers-p-4-5.pdf` |
+| First term / First term booklet | primary 6 first term binder | PDF | in repo at `grade-6/science/sources/books/science-grade-6-t1-mls-binder.pdf` — renamed; matched by name only, uncertain |
+| First term / First term booklet | investigating the effect of saliva on starch | PDF | in repo at `grade-6/science/sources/revision/investigating-the-effect-of-saliva-on-starch.pdf` |
 
 ## Social Studies
 

@@ -164,18 +164,18 @@ The historical 18 October catalogue contains 145 source records and 25 observed 
 | grade-6 | religion | `grade-6/religion/sources/revision/2026-10/religion-unit1-revision-grade-6.pdf` | repository_blob | exact | verified original |
 | grade-6 | schedules | `grade-6/schedules/sources/Primary6_Monthly_Tests_October_2026.pdf` | repository_blob | exact | verified original |
 | grade-6 | schedules | `grade-6/schedules/sources/Weekly_Assessments_Primary6_Term1_2026.pdf` | repository_blob | not matched | verified original |
-| grade-6 | science | `grade-6/science/sources/activities/investigating the effect of saliva on starch.pdf` | repository_blob | exact | not transferred here |
-| grade-6 | science | `grade-6/science/sources/model-answers/2nd_Week_Assessment_Model_Answers.pdf` | repository_blob | not matched | not transferred here |
-| grade-6 | science | `grade-6/science/sources/model-answers/4th_Week_Assessment_Model_Answers.pdf` | repository_blob | not matched | not transferred here |
-| grade-6 | science | `grade-6/science/sources/model-answers/Assessment book homework page 14 & 15.pdf` | repository_blob | exact | not transferred here |
-| grade-6 | science | `grade-6/science/sources/model-answers/Assessment book model answers P. 4&5.pdf` | repository_blob | not matched | not transferred here |
-| grade-6 | science | `grade-6/science/sources/model-answers/Assessment_Book_Homework_p19_Model_Answers.pdf` | repository_blob | not matched | not transferred here |
-| grade-6 | science | `grade-6/science/sources/model-answers/Assessment_Book_Homework_p9_Model_Answers.pdf` | repository_blob | not matched | not transferred here |
-| grade-6 | science | `grade-6/science/sources/model-answers/Chapter1_Homework_Model_Answers.pdf` | repository_blob | not matched | not transferred here |
-| grade-6 | science | `grade-6/science/sources/model-answers/Chapter2_Homework_Model_Answers.pdf` | repository_blob | not matched | not transferred here |
-| grade-6 | science | `grade-6/science/sources/model-answers/Monthly_Exam_1_Model_Answers.pdf` | repository_blob | not matched | not transferred here |
-| grade-6 | science | `grade-6/science/sources/model-answers/chapter 3 homework model answers.pdf` | repository_blob | exact | not transferred here |
-| grade-6 | science | `grade-6/science/sources/model-answers/model answers of the 3rd weekly assessment.pdf` | repository_blob | exact | not transferred here |
+| grade-6 | science | `grade-6/science/sources/revision/investigating-the-effect-of-saliva-on-starch.pdf` | repository_blob | exact | not transferred here |
+| grade-6 | science | `grade-6/science/sources/model-answers/2nd-week-assessment-model-answers.pdf` | repository_blob | not matched | not transferred here |
+| grade-6 | science | `grade-6/science/sources/model-answers/4th-week-assessment-model-answers.pdf` | repository_blob | not matched | not transferred here |
+| grade-6 | science | `grade-6/science/sources/model-answers/assessment-book-homework-page-14-15.pdf` | repository_blob | exact | not transferred here |
+| grade-6 | science | `grade-6/science/sources/model-answers/assessment-book-model-answers-p-4-5.pdf` | repository_blob | not matched | not transferred here |
+| grade-6 | science | `grade-6/science/sources/model-answers/assessment-book-homework-p19-model-answers.pdf` | repository_blob | not matched | not transferred here |
+| grade-6 | science | `grade-6/science/sources/model-answers/assessment-book-homework-p9-model-answers.pdf` | repository_blob | not matched | not transferred here |
+| grade-6 | science | `grade-6/science/sources/model-answers/chapter1-homework-model-answers.pdf` | repository_blob | not matched | not transferred here |
+| grade-6 | science | `grade-6/science/sources/model-answers/chapter2-homework-model-answers.pdf` | repository_blob | not matched | not transferred here |
+| grade-6 | science | `grade-6/science/sources/model-answers/monthly-exam-1-model-answers.pdf` | repository_blob | not matched | not transferred here |
+| grade-6 | science | `grade-6/science/sources/model-answers/chapter-3-homework-model-answers.pdf` | repository_blob | exact | not transferred here |
+| grade-6 | science | `grade-6/science/sources/model-answers/model-answers-of-the-3rd-weekly-assessment.pdf` | repository_blob | exact | not transferred here |
 | grade-6 | social-studies | `grade-6/social-studies/sources/atlases/atlas-lesson-1.pdf` | repository_blob | exact | not transferred here |
 | grade-6 | social-studies | `grade-6/social-studies/sources/atlases/atlas-lesson-2.pdf` | repository_blob | exact | not transferred here |
 | grade-6 | social-studies | `grade-6/social-studies/sources/weekly/week-02/assessment-1-location.pdf` | repository_blob | exact | not transferred here |

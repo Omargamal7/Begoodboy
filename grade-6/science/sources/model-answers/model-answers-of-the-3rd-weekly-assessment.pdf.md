@@ -1,4 +1,4 @@
-# grade-6/science/sources/model-answers/model answers of the 3rd weekly assessment.pdf
+# grade-6/science/sources/model-answers/model-answers-of-the-3rd-weekly-assessment.pdf
 
 ## PDF page 1
 

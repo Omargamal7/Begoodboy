@@ -1,4 +1,4 @@
-# grade-6/science/sources/model-answers/Chapter1_Homework_Model_Answers.pdf
+# grade-6/science/sources/model-answers/chapter1-homework-model-answers.pdf
 
 ## PDF page 1
 
