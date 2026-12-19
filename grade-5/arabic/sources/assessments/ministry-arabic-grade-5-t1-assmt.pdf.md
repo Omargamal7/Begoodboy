@@ -1,4 +1,4 @@
-# grade-5/arabic/sources/model-answers/Primary 5 - Arabic - Term 1 Assessments Model Answers (Zakroly).pdf
+# grade-5/arabic/sources/assessments/ministry-arabic-grade-5-t1-assmt.pdf
 
 ## PDF page 1
 
@@ -273,5 +273,25 @@
 
 
 ## PDF page 69
+
+
+
+## PDF page 70
+
+
+
+## PDF page 71
+
+
+
+## PDF page 72
+
+
+
+## PDF page 73
+
+
+
+## PDF page 74
 
 

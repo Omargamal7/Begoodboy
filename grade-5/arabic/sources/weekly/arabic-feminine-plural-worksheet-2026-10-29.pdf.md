@@ -1,4 +1,4 @@
-# grade-5/arabic/sources/weekly/Arabic-Feminine-Plural-Worksheet-2026-10-29.pdf
+# grade-5/arabic/sources/weekly/arabic-feminine-plural-worksheet-2026-10-29.pdf
 
 ## PDF page 1
 

@@ -1,4 +1,4 @@
-# grade-5/arabic/sources/revision/2026-10/Arabic_Dual_Subject_Object_Answers.pdf
+# grade-5/arabic/sources/revision/2026-10/arabic-dual-subject-object-answers.pdf
 
 ## PDF page 1
 
