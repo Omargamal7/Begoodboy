@@ -1,4 +1,4 @@
-# grade-5/computer/sources/booklets/term1-binder.docx
+# grade-5/computer/sources/books/term1-binder.docx
 
 ## Section 1
 

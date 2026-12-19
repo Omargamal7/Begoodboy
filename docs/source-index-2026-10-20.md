@@ -84,10 +84,10 @@ The historical 18 October catalogue contains 145 source records and 25 observed 
 | grade-5 | english | `grade-5/english/sources/wonders/graphic-organizers/Story Elements Organizer.png` | repository_blob | not matched | not transferred here |
 | grade-5 | english | `grade-5/english/sources/wonders/unit-1-week-1/essential-question.pdf` | repository_blob | not matched | not transferred here |
 | grade-5 | english | `grade-5/english/sources/wonders/unit-1-week-1/Unit 1 Week 1 Finding a Way.mp3` | repository_blob | not matched | not transferred here |
-| grade-5 | ict | `grade-5/computer/sources/booklets/term1-binder.docx` | repository_blob | exact | not transferred here |
-| grade-5 | ict | `grade-5/computer/sources/evaluations/week-01.docx` | repository_blob | not matched | not transferred here |
-| grade-5 | ict | `grade-5/computer/sources/evaluations/week-02.docx` | repository_blob | not matched | not transferred here |
-| grade-5 | ict | `grade-5/computer/sources/evaluations/week-03.docx` | repository_blob | not matched | not transferred here |
+| grade-5 | ict | `grade-5/computer/sources/books/term1-binder.docx` | repository_blob | exact | not transferred here |
+| grade-5 | ict | `grade-5/computer/sources/assessments/evaluation-week-01.docx` | repository_blob | not matched | not transferred here |
+| grade-5 | ict | `grade-5/computer/sources/assessments/evaluation-week-02.docx` | repository_blob | not matched | not transferred here |
+| grade-5 | ict | `grade-5/computer/sources/assessments/evaluation-week-03.docx` | repository_blob | not matched | not transferred here |
 | grade-5 | ict | `grade-5/computer/sources/revision/2026-10/revsion prim5 october.doc` | repository_blob | exact | verified original |
 | grade-5 | religion | `grade-5/religion/sources/revision/2026-10/Religion_Unit1_Revision_Grade5.pdf` | repository_blob | exact | verified original |
 | grade-5 | schedules | `grade-5/schedules/sources/Assessment_Exam_Schedule_Term1_2026-2027_Pr5.pdf` | repository_blob | not matched | verified original |
