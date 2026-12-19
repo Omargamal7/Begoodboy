@@ -89,7 +89,7 @@ The historical 18 October catalogue contains 145 source records and 25 observed 
 | grade-5 | ict | `grade-5/computer/sources/assessments/evaluation-week-02.docx` | repository_blob | not matched | not transferred here |
 | grade-5 | ict | `grade-5/computer/sources/assessments/evaluation-week-03.docx` | repository_blob | not matched | not transferred here |
 | grade-5 | ict | `grade-5/computer/sources/revision/2026-10/revsion prim5 october.doc` | repository_blob | exact | verified original |
-| grade-5 | religion | `grade-5/religion/sources/revision/2026-10/Religion_Unit1_Revision_Grade5.pdf` | repository_blob | exact | verified original |
+| grade-5 | religion | `grade-5/religion/sources/revision/2026-10/religion-unit1-revision-grade-5.pdf` | repository_blob | exact | verified original |
 | grade-5 | schedules | `grade-5/schedules/sources/Assessment_Exam_Schedule_Term1_2026-2027_Pr5.pdf` | repository_blob | not matched | verified original |
 | grade-5 | schedules | `grade-5/schedules/sources/Primary5_Monthly_Tests_October_2026.pdf` | repository_blob | exact | verified original |
 | grade-5 | science | `grade-5/science/sources/assessments/chapter-02/source-1.jpg` | repository_blob | not matched | not transferred here |
