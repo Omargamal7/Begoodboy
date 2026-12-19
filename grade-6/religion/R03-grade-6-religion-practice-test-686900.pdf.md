@@ -1,4 +1,4 @@
-# grade-6/arabic/sources/toddle/التربية الدينية - الصف السادس_686900.pdf
+# grade-6/religion/R03-grade-6-religion-practice-test-686900.pdf
 
 ## PDF page 1
 
