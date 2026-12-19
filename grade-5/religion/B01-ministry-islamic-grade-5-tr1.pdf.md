@@ -1,4 +1,4 @@
-# grade-5/religion/sources/books/ministry-islamic-grade-5-tr1.pdf
+# grade-5/religion/B01-ministry-islamic-grade-5-tr1.pdf
 
 ## PDF page 1
 
