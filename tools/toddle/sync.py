@@ -803,7 +803,7 @@ def build_summary_md(grade_data):
             pub = (a.get("publishedAt") or "")[:10]
             subj = a.get("subject", "")
             att_links = [
-                f"[PDF]({att['sourcePath']})"
+                f"[{(os.path.splitext(att['sourcePath'])[1].lstrip('.') or 'pdf').upper()}]({att['sourcePath']})"
                 for att in (a.get("attachments") or [])
                 if att.get("sourcePath")
             ]
@@ -814,12 +814,14 @@ def build_summary_md(grade_data):
         for a in g["announcements"]:
             for att in a.get("attachments") or []:
                 if att.get("pdfStatus") == "skipped_large":
-                    skipped.append((a.get("subject", ""), att.get("name") or a.get("title") or att.get("id")))
+                    att_subj = resolve_attachment_subject(a.get("subject", ""), a.get("title") or "", att.get("name") or "")
+                    skipped.append((att_subj, att.get("name") or a.get("title") or att.get("id")))
         for c in g["courses"]:
             c_subj = course_to_subject_slug(c.get("title"))
             for it in c.get("items") or []:
                 if it.get("pdfStatus") == "skipped_large":
-                    skipped.append((c_subj, it.get("title") or it.get("fileName") or it.get("attachmentId")))
+                    it_subj = resolve_attachment_subject(c_subj, it.get("title") or "", it.get("fileName") or "")
+                    skipped.append((it_subj, it.get("title") or it.get("fileName") or it.get("attachmentId")))
         if skipped:
             lines.append("### Large Attachments Skipped (>15 MB — Manual Upload Needed)")
             for subj, label in skipped:
