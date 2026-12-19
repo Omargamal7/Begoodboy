@@ -17,21 +17,6 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 - **2026-12-10 · social-studies** — الاسبوع الثاني عشر / الصف السادس / دراسات اجتماعية
 - **2026-12-08 · english** — Prompt 3- Classwork ([PDF](grade-6/english/toddle/announcements/2026-12/Social Media- Argumentative_542878.pdf))
 
-### Large Attachments Skipped (>15 MB — Manual Upload Needed)
-- **arabic** — Arabic_Primary6_T1
-- **arabic** — Arabic_Primary6_T1
-- **arabic** — الاسم النكرة والاسم المعرفة 6 ب
-- **english** — Gr. 6 O Level Book Term 1
-- **religion** — دين الصف السادس تيرم أول
-- **science** — performance task and Assessments science g6 1st term 2027
-- **science** — primary 6 first term binder
-- **social-studies** — الدرس الثاني / تضاريس وطننا العربي
-- **social-studies** — درس التحديات البيئية
-- **social-studies** — الاول بالوحدة الثانية شبه الجزيرة العربية قبل و بعد ظهور الاسلام
-- **social-studies** — الدولة الاموية و العباسية
-- **social-studies** — الدولة الاموية و العباسية
-- **social-studies** — النشاط الزراعي في الوطن العربي
-
 ### Course Plan Item Counts
 - **prim6 G Arabic**: 38 items
 - **prim6 G Computer**: 19 items
@@ -56,9 +41,6 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 - **2026-12-10 · science** — Weekly Materials Covered
 - **2026-12-10 · social-studies** — دراسات اجتماعية
 - **2026-12-07 · english** — English Re-Exam Reminder (A Level and O Level)
-
-### Large Attachments Skipped (>15 MB — Manual Upload Needed)
-- **english** — Gr. 5 O Level Book Term 1
 
 ### Course Plan Item Counts
 - **prim5 A Arabic**: 31 items
