@@ -5,9 +5,9 @@
 ## Grade 5
 
 - [اجابة التقيمات.pdf](../../../../grade-5/social-studies/sources/model-answers/assessment-answers.pdf)
-- [week3 (1).docx](../../../../grade-5/computer/sources/evaluations/week-03.docx)
-- [week2 (1).docx](../../../../grade-5/computer/sources/evaluations/week-02.docx)
-- [week 1.docx](../../../../grade-5/computer/sources/evaluations/week-01.docx)
+- [week3 (1).docx](../../../../grade-5/computer/sources/assessments/evaluation-week-03.docx)
+- [week2 (1).docx](../../../../grade-5/computer/sources/assessments/evaluation-week-02.docx)
+- [week 1.docx](../../../../grade-5/computer/sources/assessments/evaluation-week-01.docx)
 - [revsion prim5 october.doc](../../../../grade-5/computer/sources/revision/2026-10/revsion%20prim5%20october.doc)
 - [ملزمة الصف الخامس الابتدائي ترم أول كاملة 2027_260627_190514.pdf](../../../../grade-5/arabic/sources/booklet-term1-complete.pdf)
 - [إجابات تقديم المفعول به على الفاعل-.pdf](../../../../grade-5/arabic/sources/revision/2026-10/Arabic_Object_Before_Subject_Answers.pdf)

@@ -1,0 +1,354 @@
+{
+  "grade": "grade-5",
+  "subject": "computer",
+  "term": 1,
+  "language": "en",
+  "status": "verified-source-page-map",
+  "scope": "Original Pony ICT first-term reference and Grade 5 school binder. Compiled review, summary, final exam and answer sections are not assigned to individual lessons. DOCX references use the adjacent transcript’s heading line instead of unstable physical pagination.",
+  "originals": {
+    "textbook": {
+      "sourcePath": "grade-5/computer/sources/books/pony-ict-grade-5-term-1.pdf",
+      "title": "Pony ICT: 5th Primary, First Term",
+      "sha256": "bf5038a2c13b4c7d2ef519729e4b2947ed159b4b927c03561c0985ab86571f00",
+      "pdfPageCount": 168,
+      "contentsPhysicalPage": 3,
+      "nonLessonPdfPageRanges": [
+        [
+          1,
+          4
+        ],
+        [
+          22,
+          22
+        ],
+        [
+          37,
+          37
+        ],
+        [
+          54,
+          68
+        ],
+        [
+          84,
+          85
+        ],
+        [
+          102,
+          102
+        ],
+        [
+          117,
+          168
+        ]
+      ]
+    },
+    "binder": {
+      "sourcePath": "grade-5/computer/sources/books/term1-binder.docx",
+      "sha256": "aff0155fec575e0e66d0a138574caaa02f6437a4d91c6da4bd6cf055ff5f7f96",
+      "textPath": "grade-5/computer/sources/books/term1-binder.docx.md"
+    }
+  },
+  "lessons": [
+    {
+      "id": "g5-computer-en-t1-u01-l01",
+      "unitNumber": 1,
+      "lessonNumber": 1,
+      "title": "Accessories Devices of the Computer",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/computer/sources/books/pony-ict-grade-5-term-1.pdf",
+          "pdfPageRange": [
+            5,
+            13
+          ],
+          "printedPageStart": 5,
+          "printedPageEnd": null,
+          "printedPageEvidence": "Contents, physical PDF page 3"
+        },
+        "binder": {
+          "sourcePath": "grade-5/computer/sources/books/term1-binder.docx",
+          "textPath": "grade-5/computer/sources/books/term1-binder.docx.md",
+          "transcriptHeadingLine": 47,
+          "section": "Section 1",
+          "sourcePhysicalPages": null
+        }
+      }
+    },
+    {
+      "id": "g5-computer-en-t1-u01-l02",
+      "unitNumber": 1,
+      "lessonNumber": 2,
+      "title": "Networks and Their Types",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/computer/sources/books/pony-ict-grade-5-term-1.pdf",
+          "pdfPageRange": [
+            14,
+            21
+          ],
+          "printedPageStart": 13,
+          "printedPageEnd": null,
+          "printedPageEvidence": "Contents, physical PDF page 3"
+        },
+        "binder": {
+          "sourcePath": "grade-5/computer/sources/books/term1-binder.docx",
+          "textPath": "grade-5/computer/sources/books/term1-binder.docx.md",
+          "transcriptHeadingLine": 169,
+          "section": "Section 1",
+          "sourcePhysicalPages": null
+        }
+      }
+    },
+    {
+      "id": "g5-computer-en-t1-u01-l03",
+      "unitNumber": 1,
+      "lessonNumber": 3,
+      "title": "Smart Communication Systems",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/computer/sources/books/pony-ict-grade-5-term-1.pdf",
+          "pdfPageRange": [
+            23,
+            28
+          ],
+          "printedPageStart": 21,
+          "printedPageEnd": null,
+          "printedPageEvidence": "Contents, physical PDF page 3"
+        },
+        "binder": {
+          "sourcePath": "grade-5/computer/sources/books/term1-binder.docx",
+          "textPath": "grade-5/computer/sources/books/term1-binder.docx.md",
+          "transcriptHeadingLine": 253,
+          "section": "Section 1",
+          "sourcePhysicalPages": null
+        }
+      }
+    },
+    {
+      "id": "g5-computer-en-t1-u01-l04",
+      "unitNumber": 1,
+      "lessonNumber": 4,
+      "title": "Internet Connection Problems and How to Solve Them",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/computer/sources/books/pony-ict-grade-5-term-1.pdf",
+          "pdfPageRange": [
+            29,
+            36
+          ],
+          "printedPageStart": 26,
+          "printedPageEnd": null,
+          "printedPageEvidence": "Contents, physical PDF page 3"
+        },
+        "binder": {
+          "sourcePath": "grade-5/computer/sources/books/term1-binder.docx",
+          "textPath": "grade-5/computer/sources/books/term1-binder.docx.md",
+          "transcriptHeadingLine": 351,
+          "section": "Section 1",
+          "sourcePhysicalPages": null
+        }
+      }
+    },
+    {
+      "id": "g5-computer-en-t1-u01-l05",
+      "unitNumber": 1,
+      "lessonNumber": 5,
+      "title": "Digital Files and How to Deal with Them",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/computer/sources/books/pony-ict-grade-5-term-1.pdf",
+          "pdfPageRange": [
+            38,
+            45
+          ],
+          "printedPageStart": 34,
+          "printedPageEnd": null,
+          "printedPageEvidence": "Contents, physical PDF page 3"
+        },
+        "binder": {
+          "sourcePath": "grade-5/computer/sources/books/term1-binder.docx",
+          "textPath": "grade-5/computer/sources/books/term1-binder.docx.md",
+          "transcriptHeadingLine": 497,
+          "section": "Section 1",
+          "sourcePhysicalPages": null
+        }
+      }
+    },
+    {
+      "id": "g5-computer-en-t1-u01-l06",
+      "unitNumber": 1,
+      "lessonNumber": 6,
+      "title": "Information Sharing: When, Where, and How?",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/computer/sources/books/pony-ict-grade-5-term-1.pdf",
+          "pdfPageRange": [
+            46,
+            53
+          ],
+          "printedPageStart": 42,
+          "printedPageEnd": null,
+          "printedPageEvidence": "Contents, physical PDF page 3"
+        },
+        "binder": {
+          "sourcePath": "grade-5/computer/sources/books/term1-binder.docx",
+          "textPath": "grade-5/computer/sources/books/term1-binder.docx.md",
+          "transcriptHeadingLine": 622,
+          "section": "Section 1",
+          "sourcePhysicalPages": null
+        }
+      }
+    },
+    {
+      "id": "g5-computer-en-t1-u02-l01",
+      "unitNumber": 2,
+      "lessonNumber": 1,
+      "title": "Methods of Data and Information Protection",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/computer/sources/books/pony-ict-grade-5-term-1.pdf",
+          "pdfPageRange": [
+            69,
+            75
+          ],
+          "printedPageStart": 62,
+          "printedPageEnd": null,
+          "printedPageEvidence": "Contents, physical PDF page 3"
+        },
+        "binder": {
+          "sourcePath": "grade-5/computer/sources/books/term1-binder.docx",
+          "textPath": "grade-5/computer/sources/books/term1-binder.docx.md",
+          "transcriptHeadingLine": 708,
+          "section": "Section 1",
+          "sourcePhysicalPages": null
+        }
+      }
+    },
+    {
+      "id": "g5-computer-en-t1-u02-l02",
+      "unitNumber": 2,
+      "lessonNumber": 2,
+      "title": "Password Management",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/computer/sources/books/pony-ict-grade-5-term-1.pdf",
+          "pdfPageRange": [
+            76,
+            83
+          ],
+          "printedPageStart": 68,
+          "printedPageEnd": null,
+          "printedPageEvidence": "Contents, physical PDF page 3"
+        },
+        "binder": {
+          "sourcePath": "grade-5/computer/sources/books/term1-binder.docx",
+          "textPath": "grade-5/computer/sources/books/term1-binder.docx.md",
+          "transcriptHeadingLine": 811,
+          "section": "Section 1",
+          "sourcePhysicalPages": null
+        }
+      }
+    },
+    {
+      "id": "g5-computer-en-t1-u02-l03",
+      "unitNumber": 2,
+      "lessonNumber": 3,
+      "title": "Dealing with Fraudulent Websites",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/computer/sources/books/pony-ict-grade-5-term-1.pdf",
+          "pdfPageRange": [
+            86,
+            93
+          ],
+          "printedPageStart": 76,
+          "printedPageEnd": null,
+          "printedPageEvidence": "Contents, physical PDF page 3"
+        },
+        "binder": {
+          "sourcePath": "grade-5/computer/sources/books/term1-binder.docx",
+          "textPath": "grade-5/computer/sources/books/term1-binder.docx.md",
+          "transcriptHeadingLine": 917,
+          "section": "Section 1",
+          "sourcePhysicalPages": null
+        }
+      }
+    },
+    {
+      "id": "g5-computer-en-t1-u02-l04",
+      "unitNumber": 2,
+      "lessonNumber": 4,
+      "title": "Copyrights",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/computer/sources/books/pony-ict-grade-5-term-1.pdf",
+          "pdfPageRange": [
+            94,
+            101
+          ],
+          "printedPageStart": 83,
+          "printedPageEnd": null,
+          "printedPageEvidence": "Contents, physical PDF page 3"
+        },
+        "binder": {
+          "sourcePath": "grade-5/computer/sources/books/term1-binder.docx",
+          "textPath": "grade-5/computer/sources/books/term1-binder.docx.md",
+          "transcriptHeadingLine": 1061,
+          "section": "Section 1",
+          "sourcePhysicalPages": null
+        }
+      }
+    },
+    {
+      "id": "g5-computer-en-t1-u02-l05",
+      "unitNumber": 2,
+      "lessonNumber": 5,
+      "title": "Preventive Security and Selecting Digital Sources",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/computer/sources/books/pony-ict-grade-5-term-1.pdf",
+          "pdfPageRange": [
+            103,
+            110
+          ],
+          "printedPageStart": 92,
+          "printedPageEnd": null,
+          "printedPageEvidence": "Contents, physical PDF page 3"
+        },
+        "binder": {
+          "sourcePath": "grade-5/computer/sources/books/term1-binder.docx",
+          "textPath": "grade-5/computer/sources/books/term1-binder.docx.md",
+          "transcriptHeadingLine": 1225,
+          "section": "Section 1",
+          "sourcePhysicalPages": null
+        }
+      }
+    },
+    {
+      "id": "g5-computer-en-t1-u02-l06",
+      "unitNumber": 2,
+      "lessonNumber": 6,
+      "title": "Citing Information",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/computer/sources/books/pony-ict-grade-5-term-1.pdf",
+          "pdfPageRange": [
+            111,
+            116
+          ],
+          "printedPageStart": 98,
+          "printedPageEnd": null,
+          "printedPageEvidence": "Contents, physical PDF page 3"
+        },
+        "binder": {
+          "sourcePath": "grade-5/computer/sources/books/term1-binder.docx",
+          "textPath": "grade-5/computer/sources/books/term1-binder.docx.md",
+          "transcriptHeadingLine": 1330,
+          "section": "Section 1",
+          "sourcePhysicalPages": null
+        }
+      }
+    }
+  ]
+}
