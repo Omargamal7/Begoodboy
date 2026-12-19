@@ -15,7 +15,7 @@ const parseDataUri=uri=>{
 };
 for(const [slug,folder] of [['grade-5','grade-5'],['grade-6','grade-6']]){
   const bank=JSON.parse(fs.readFileSync(path.join(root,'app/activities',folder,'english-revision/data.json'),'utf8'));
-  const pages=JSON.parse(fs.readFileSync(path.join(root,folder,'english/sources/assessment-pages.json'),'utf8'));
+  const pages=JSON.parse(fs.readFileSync([path.join(root,folder,'english/assessment-pages.json'),path.join(root,folder,'english/sources/assessment-pages.json')].find(p=>fs.existsSync(p)),'utf8'));
   const pageRefs={};
   for(const [k,uri] of Object.entries(pages)){
     const {ext,buf}=parseDataUri(uri);
