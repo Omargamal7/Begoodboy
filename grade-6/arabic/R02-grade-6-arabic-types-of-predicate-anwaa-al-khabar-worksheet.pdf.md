@@ -1,4 +1,4 @@
-# grade-6/arabic/sources/revision/grade-6-arabic-types-of-predicate-anwaa-al-khabar-worksheet.pdf
+# grade-6/arabic/R02-grade-6-arabic-types-of-predicate-anwaa-al-khabar-worksheet.pdf
 
 ## PDF page 1
 

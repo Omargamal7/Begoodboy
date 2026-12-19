@@ -1,4 +1,4 @@
-# grade-6/arabic/sources/revision/grade-6-arabic-world-arabic-language-day-game-slides.pdf
+# grade-6/arabic/R03-grade-6-arabic-world-arabic-language-day-game-slides.pdf
 
 ## PDF page 1
 

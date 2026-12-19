@@ -1,4 +1,4 @@
-# grade-6/arabic/sources/books/arabic-grade-6-t1-ministry-textbook.pdf
+# grade-6/arabic/B01-arabic-grade-6-t1-ministry-textbook.pdf
 
 ## PDF page 1
 

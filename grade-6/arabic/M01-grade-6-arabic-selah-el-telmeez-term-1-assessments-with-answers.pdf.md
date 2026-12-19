@@ -1,4 +1,4 @@
-# grade-6/arabic/sources/model-answers/grade-6-arabic-selah-el-telmeez-term-1-assessments-with-answers.pdf
+# grade-6/arabic/M01-grade-6-arabic-selah-el-telmeez-term-1-assessments-with-answers.pdf
 
 ## PDF page 1
 

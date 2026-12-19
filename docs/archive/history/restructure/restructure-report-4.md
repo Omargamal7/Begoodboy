@@ -1,5 +1,5 @@
 # Pass 4
-- release grade-6-arabic-Arabic_Primary6_T1.pdf -> grade-6/arabic/sources/books/arabic-grade-6-t1-ministry-textbook.pdf
+- release grade-6-arabic-Arabic_Primary6_T1.pdf -> grade-6/arabic/B01-arabic-grade-6-t1-ministry-textbook.pdf
 - release grade-6-arabic-ministry-assessments-term1-2027.pdf -> grade-6/arabic/sources/assessments/arabic-grade-6-t1-ministry-assessments.pdf
 - release grade-6-religion-Islamic_Education_Primary6_T1.pdf -> grade-6/religion/sources/books/islamic-education-grade-6-t1.pdf
 - release grade-6-science-primary-6-first-term-binder.pdf -> grade-6/science/sources/books/science-grade-6-t1-mls-binder.pdf

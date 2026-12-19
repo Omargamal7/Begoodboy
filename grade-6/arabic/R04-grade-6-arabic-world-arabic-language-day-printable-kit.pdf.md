@@ -1,4 +1,4 @@
-# grade-6/arabic/sources/revision/grade-6-arabic-world-arabic-language-day-printable-kit.pdf
+# grade-6/arabic/R04-grade-6-arabic-world-arabic-language-day-printable-kit.pdf
 
 ## PDF page 1
 

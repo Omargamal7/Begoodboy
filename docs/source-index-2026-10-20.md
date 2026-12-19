@@ -103,7 +103,7 @@ The historical 18 October catalogue contains 145 source records and 25 observed 
 | grade-5 | social-studies | `grade-5/social-studies/sources/assessments/climate/school-page-4.jpg` | repository_blob | not matched | not transferred here |
 | grade-5 | social-studies | `grade-5/social-studies/sources/model-answers/assessment-answers.pdf` | repository_blob | exact | verified original |
 | grade-6 | arabic | `grade-6/arabic/sources/revision/2026-10/arabic-unit1-revision-grade-6.pdf` | repository_blob | exact | verified original |
-| grade-6 | arabic | `grade-6/arabic/sources/revision/2026-10/indefinite-and-definite-nouns.pptx` | repository_parts | not matched | not transferred here |
+| grade-6 | arabic | `grade-6/arabic/R01-2026-10-indefinite-and-definite-nouns.pptx` | repository_parts | not matched | not transferred here |
 | grade-6 | arabic | `grade-6/arabic/sources/books/booklet-term1-revised.pdf` | repository_blob | exact | not transferred here |
 | grade-6 | english | `grade-6/english/sources/assessments/grade-6-assessment-book-term-1.pdf` | repository_blob | exact | not transferred here |
 | grade-6 | english | `grade-6/english/sources/books/grade-6-grammar-and-sentence-structure-2026-2027.pdf` | repository_blob | exact | not transferred here |
