@@ -100,9 +100,9 @@ Official schedules: **[Grade 6 Schedule PDF](<grade-6/schedules/sources/toddle/P
 ### [`grade-5/`](grade-5/)
 - [`grade-5/README.md`](grade-5/README.md) · [`grade-5/updates.json`](grade-5/updates.json) · [`docs/indexes/sources.json`](docs/indexes/sources.json) *(extracted source index)*
 - [`grade-5/schedules/`](grade-5/schedules/) — Timetables & exam schedules ([`sources/`](grade-5/schedules/sources/))
-- [`grade-5/arabic/`](grade-5/arabic/) — flat school files (`B`ooks, `M`odel answers, `A`ssessments, `W`eekly, `R`evision) · [`sources/toddle/`](grade-5/arabic/sources/toddle/)
-- [`grade-5/computer/`](grade-5/computer/) — flat school files (`B`ooks, `A`ssessments, `R`evision) · [`sources/toddle/`](grade-5/computer/sources/toddle/)
-- [`grade-5/english/`](grade-5/english/) — [`packs/`](grade-5/english/packs/) · flat school files (`B`ooks, `M`odel answers, `A`ssessments, `W`eekly, `R`evision) · [`sources/toddle/`](grade-5/english/sources/toddle/)
+- [`grade-5/arabic/`](grade-5/arabic/) — flat school files (`B`ooks, `M`odel answers, `A`ssessments, `W`eekly, `R`evision) · [`toddle/`](grade-5/arabic/toddle/)
+- [`grade-5/computer/`](grade-5/computer/) — flat school files (`B`ooks, `A`ssessments, `R`evision) · [`toddle/`](grade-5/computer/toddle/)
+- [`grade-5/english/`](grade-5/english/) — [`packs/`](grade-5/english/packs/) · flat school files (`B`ooks, `M`odel answers, `A`ssessments, `W`eekly, `R`evision) · [`toddle/`](grade-5/english/toddle/)
 - [`grade-5/german/`](grade-5/german/) — [`packs/`](grade-5/german/packs/) · [`sources/revision/2026-10/`](grade-5/german/sources/revision/2026-10/)
 - [`grade-5/mathematics/`](grade-5/mathematics/) — [`assessments/2026-11-14-assessment/`](grade-5/mathematics/assessments/2026-11-14-assessment/) · [`packs/`](grade-5/mathematics/packs/) · [`sources/books/`](grade-5/mathematics/sources/books/) · [Lesson map](grade-5/mathematics/lessons.json)
 - [`grade-5/religion/`](grade-5/religion/) — [`sources/`](grade-5/religion/sources/) ([`books/`](grade-5/religion/sources/books/), [`revision/`](grade-5/religion/sources/revision/))

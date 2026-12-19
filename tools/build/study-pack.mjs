@@ -59,7 +59,8 @@ if (isLessonPractice && d.assessment !== undefined) throw Error('Lesson practice
 const folder = `${d.grade}/${d.subject}`;
 const sourcesRoot = path.resolve(root, folder, 'sources') + path.sep;
 const subjectRoot = path.resolve(root, folder) + path.sep;
-const isCanonical = abs => abs.startsWith(sourcesRoot)
+const toddleRoot = path.resolve(root, folder, 'toddle') + path.sep;
+const isCanonical = abs => abs.startsWith(sourcesRoot) || abs.startsWith(toddleRoot)
   || (path.dirname(abs) + path.sep === subjectRoot && /^[BMAWR]\d{2,3}-/.test(path.basename(abs)));
 const manifestPath = path.join(root, 'docs/text/manifest.json');
 const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));

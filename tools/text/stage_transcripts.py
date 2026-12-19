@@ -5,7 +5,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 SIDECAR = re.compile(
-    rb"grade-[56]/[^/]+/(?:sources/(?:[^/]+/)*[^/]+|[BMAWR]\d{2,3}-[^/]+)\.(?i:pdf|docx?|pptx|jpe?g|png|webp)\.md",
+    rb"grade-[56]/[^/]+/(?:(?:sources|toddle)/(?:[^/]+/)*[^/]+|[BMAWR]\d{2,3}-[^/]+)\.(?i:pdf|docx?|pptx|jpe?g|png|webp)\.md",
 )
 
 

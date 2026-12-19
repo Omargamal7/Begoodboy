@@ -59,7 +59,7 @@ jobs:
             exit $rc
           fi
           NEW_PDFS=$(python3 -c 'import json; print(json.load(open("/tmp/toddle_sync_out.json")).get("new_pdfs_count", 0))')
-          CHANGED_SOURCES=$(git status --porcelain -- 'grade-*/**/sources/**' | wc -l | tr -d ' ')
+          CHANGED_SOURCES=$(git status --porcelain -- 'grade-*/**/sources/**' 'grade-[56]/*/toddle/**' | wc -l | tr -d ' ')
           echo "NEW_PDFS=$NEW_PDFS" >> "$GITHUB_ENV"
           echo "CHANGED_SOURCES=$CHANGED_SOURCES" >> "$GITHUB_ENV"
 
@@ -71,7 +71,8 @@ jobs:
           git add --sparse -- grade-5 grade-6
           git sparse-checkout set --no-cone '/*' \
             '!/grade-5/*/sources/**/*.[pP][dD][fF]' \
-            '!/grade-6/*/sources/**/*.[pP][dD][fF]'
+            '!/grade-6/*/sources/**/*.[pP][dD][fF]' \
+            '!/grade-[56]/*/toddle/**/*.[pP][dD][fF]'
           sudo apt-get install -y -qq --no-install-recommends poppler-utils antiword || {
             sudo apt-get update -qq
             sudo apt-get install -y -qq --no-install-recommends poppler-utils antiword
@@ -88,7 +89,8 @@ jobs:
               # Keep the bulk source PDFs out; link validation restores only those it needs.
               git sparse-checkout set --no-cone '/*' \
                 '!/grade-5/*/sources/**/*.[pP][dD][fF]' \
-                '!/grade-6/*/sources/**/*.[pP][dD][fF]'
+                '!/grade-6/*/sources/**/*.[pP][dD][fF]' \
+                '!/grade-[56]/*/toddle/**/*.[pP][dD][fF]'
             fi
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
