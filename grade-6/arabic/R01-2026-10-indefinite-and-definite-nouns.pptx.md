@@ -1,4 +1,4 @@
-# grade-6/arabic/sources/revision/2026-10/indefinite-and-definite-nouns.pptx
+# grade-6/arabic/R01-2026-10-indefinite-and-definite-nouns.pptx
 
 ## Section 1
 

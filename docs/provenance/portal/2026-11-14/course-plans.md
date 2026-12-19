@@ -30,9 +30,9 @@ Course `425277950422719800` · 21 rows · index gaps: none
 | Folder | Item | Type | Status |
 |---|---|---|---|
 | (top level) | **مصادر اللغة العربية** | Folder (1 item) | — |
-| مصادر اللغة العربية | Arabic_Primary6_T1 | PDF | in repo at `grade-6/arabic/sources/books/arabic-grade-6-t1-ministry-textbook.pdf` — renamed; matched by name only, uncertain |
+| مصادر اللغة العربية | Arabic_Primary6_T1 | PDF | in repo at `grade-6/arabic/B01-arabic-grade-6-t1-ministry-textbook.pdf` — renamed; matched by name only, uncertain |
 | (top level) | 📝 6️⃣تقييمات الوزارة.. لغة عربية..ترم ١-٢٠٢٧.. | PDF | in repo at `grade-6/arabic/sources/assessments/arabic-grade-6-t1-ministry-assessments.pdf` — renamed; matched by name only, uncertain |
-| (top level) | Arabic_Primary6_T1 | PDF | in repo at `grade-6/arabic/sources/books/arabic-grade-6-t1-ministry-textbook.pdf` — renamed; matched by name only, uncertain |
+| (top level) | Arabic_Primary6_T1 | PDF | in repo at `grade-6/arabic/B01-arabic-grade-6-t1-ministry-textbook.pdf` — renamed; matched by name only, uncertain |
 | (top level) | معدلة ملزمة الصف السادس ترم اول | PDF | in repo at `grade-6/arabic/sources/books/booklet-term1-revised.pdf` |
 | (top level) | ماتم تدريسه من 21/9 إلي25/9 ت ص الاستماع كنز لا يقدر المعرفة والنكرة | Note | note text (not kept in the repo) |
 | (top level) | ماتم تدريسه من 27/9 إلي 1/10 النص المعلوماتي درس اتخاذ القرار | Note | note text (not kept in the repo) |
@@ -40,7 +40,7 @@ Course `425277950422719800` · 21 rows · index gaps: none
 | (top level) | **مراجعات شهر أكتوبر لغة عربية ودين** | Folder (3 items) | — |
 | مراجعات شهر أكتوبر لغة عربية ودين | وحدة اولى مراجعة دين الصف السادس (2) | PDF | in repo at `grade-6/religion/sources/revision/2026-10/religion-unit1-revision-grade-6.pdf` — renamed; matched by name only, uncertain |
 | مراجعات شهر أكتوبر لغة عربية ودين | مراجعة الوحدة الأولى الصف السادس تيرم أول | PDF | in repo at `grade-6/arabic/sources/revision/2026-10/arabic-unit1-revision-grade-6.pdf` — renamed; matched by name only, uncertain |
-| مراجعات شهر أكتوبر لغة عربية ودين | الاسم النكرة والاسم المعرفة 6 ب | Presentation | in repo as split parts: `grade-6/arabic/sources/revision/2026-10/indefinite-and-definite-nouns.pptx` (via `docs/provenance/large-originals.json`) |
+| مراجعات شهر أكتوبر لغة عربية ودين | الاسم النكرة والاسم المعرفة 6 ب | Presentation | in repo as split parts: `grade-6/arabic/R01-2026-10-indefinite-and-definite-nouns.pptx` (via `docs/provenance/large-originals.json`) |
 | (top level) | ماتم تدريسه من 11أكتوبر إلي 15 أكتوبر نص الاستماع الوحدة الثانية من هم الناجحون؟ | Note | note text (not kept in the repo) |
 | (top level) | ما تم تدريسه من 18/10 إلي 22/10 العربي قوة الكلمات الأسماء الخمسة | Note | note text (not kept in the repo) |
 | (top level) | الأسماء 1 | Word Document | in repo at `grade-6/arabic/sources/weekly/week-of-2026-10-18/nouns-1.docx` — downloaded 2026-11-14 |
