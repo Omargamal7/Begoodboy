@@ -20,7 +20,7 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 ### Course Plan Item Counts
 - **prim6 G Arabic**: 38 items
 - **prim6 G Computer**: 19 items
-- **Prim6 G English AL**: 72 items
+- **Prim6 G English AL**: 73 items
 - **prim6 G English OL**: 3 items
 - **prim6 G Mathematics**: 52 items
 - **prim6 G Religion**: 4 items

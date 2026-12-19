@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-19",
-  "weekStart": "2026-12-13",
+  "asOf": "2026-12-20",
+  "weekStart": "2026-12-20",
   "grades": {
     "grade-5": {
       "lastFeedChange": "2026-12-19T18:05:18Z",
@@ -211,7 +211,7 @@
       ]
     },
     "grade-6": {
-      "lastFeedChange": "2026-12-19T18:05:46Z",
+      "lastFeedChange": "2026-12-19T23:42:02Z",
       "staleWarning": false,
       "newestNote": {
         "title": "Spelling Bee Competition",
@@ -297,24 +297,12 @@
       "upcomingAssessments": [],
       "newestObservedCourseNotes": [
         {
-          "title": "Gr. 6 Grammar Revision- Present Perfect- Relative Pronouns",
+          "title": "Gr. 6 Grammar Revision- Extra Mid Year Revision",
           "subject": "Prim6 G English AL",
-          "date": "2026-12-19T17:07:21.000Z",
+          "date": "2026-12-19T23:42:34.000Z",
           "dateSource": "first observed in Git",
-          "sourcePath": "grade-6/english/toddle/grammar/Gr. 6 Grammar Revision- Present Perfect- Relative Pronouns_176510.pdf",
-          "docTextPath": "grade-6/english/toddle/grammar/Gr. 6 Grammar Revision- Present Perfect- Relative Pronouns_176510.pdf.md",
-          "docTextLine": 1,
-          "needsManualSourceUpload": false,
-          "needsVerification": false,
-          "hasExtraction": true
-        },
-        {
-          "title": "Gr. 6 Grammar Revision- Present Perfect- Relative Pronouns- Model Answers",
-          "subject": "Prim6 G English AL",
-          "date": "2026-12-19T17:07:21.000Z",
-          "dateSource": "first observed in Git",
-          "sourcePath": "grade-6/english/toddle/grammar/Gr. 6 Grammar Revision- Present Perfect- Relative Pronouns- Model Answers_061790.pdf",
-          "docTextPath": "grade-6/english/toddle/grammar/Gr. 6 Grammar Revision- Present Perfect- Relative Pronouns- Model Answers_061790.pdf.md",
+          "sourcePath": "grade-6/english/toddle/grammar/Gr. 6 Grammar Revision- Extra Mid Year Revision_057932.pdf",
+          "docTextPath": "grade-6/english/toddle/grammar/Gr. 6 Grammar Revision- Extra Mid Year Revision_057932.pdf.md",
           "docTextLine": 1,
           "needsManualSourceUpload": false,
           "needsVerification": false,
@@ -322,6 +310,17 @@
         }
       ],
       "recentCourseNotes": [
+        {
+          "title": "Gr. 6 Grammar Revision- Extra Mid Year Revision",
+          "course": "Prim6 G English AL",
+          "date": "2026-12-19T23:42:34.000Z",
+          "sourcePath": "grade-6/english/toddle/grammar/Gr. 6 Grammar Revision- Extra Mid Year Revision_057932.pdf",
+          "docTextPath": "grade-6/english/toddle/grammar/Gr. 6 Grammar Revision- Extra Mid Year Revision_057932.pdf.md",
+          "docTextLine": 1,
+          "hasExtraction": true,
+          "needsManualSourceUpload": false,
+          "needsVerification": false
+        },
         {
           "title": "Gr. 6 Grammar Revision- Present Perfect- Relative Pronouns",
           "course": "Prim6 G English AL",
@@ -418,16 +417,6 @@
           "docTextPath": "grade-6/arabic/toddle/general/أسئلة مراجعة الصف السادس الابتدائي التيرم الأول 2027_034431.pdf.md",
           "docTextLine": 1,
           "hasExtraction": true,
-          "needsManualSourceUpload": false,
-          "needsVerification": true
-        },
-        {
-          "title": "ماتم تدريسه من 6/12 إلي 10/12 تم الانتهاء من المنهج الدراسي لمادة اللغة العربية تم الانتهاء من مادة التربية الإسلامية",
-          "course": "prim6 G Arabic",
-          "date": "2026-12-10T10:14:50.000Z",
-          "docTextPath": "grade-6/updates.json",
-          "docTextLine": 1131,
-          "hasExtraction": false,
           "needsManualSourceUpload": false,
           "needsVerification": true
         }
