@@ -1,4 +1,4 @@
-# grade-6/mathematics/sources/Prim6_Homework_Binder_Term1_2026-2027.pdf
+# grade-6/mathematics/sources/books/grade-6-homework-binder-term1-2026-2027.pdf
 
 ## PDF page 1
 

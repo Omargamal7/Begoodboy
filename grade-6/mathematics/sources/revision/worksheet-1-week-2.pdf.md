@@ -1,4 +1,4 @@
-# grade-6/mathematics/sources/worksheets/Primary 6 - Math - Divisibility Worksheet.pdf
+# grade-6/mathematics/sources/revision/worksheet-1-week-2.pdf
 
 ## PDF page 1
 

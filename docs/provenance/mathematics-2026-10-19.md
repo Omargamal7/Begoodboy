@@ -26,10 +26,10 @@ The first five are grouped as a decimal-understanding assessment, and the final 
 
 The archived teacher notes explicitly identify Unit 1 Lesson 1 (divisibility), Lesson 2 (prime factors, including Venn diagrams), and Lesson 3 (expressions using GCF). The weekly assessments of 28 September and 5 October covered those topics. The original school worksheets and answer keys are available in the source archive:
 
-- [October revision worksheet](../../grade-6/mathematics/sources/revision/2026-10/October%20Revision%20Sheet.pdf)
-- [School model answers](../../grade-6/mathematics/sources/revision/2026-10/Model%20Answer%20-%20October%20Revision%20Sheet.pdf)
-- [Classwork binder](../../grade-6/mathematics/sources/booklets/Prim%206%20Classwork%20Binder%201st%20term%202026-2027.pdf)
-- [Homework binder](../../grade-6/mathematics/sources/Prim6_Homework_Binder_Term1_2026-2027.pdf)
+- [October revision worksheet](../../grade-6/mathematics/sources/revision/2026-10/october-revision-sheet.pdf)
+- [School model answers](../../grade-6/mathematics/sources/revision/2026-10/model-answer-october-revision-sheet.pdf)
+- [Classwork binder](../../grade-6/mathematics/sources/books/grade-6-classwork-binder-1st-term-2026-2027.pdf)
+- [Homework binder](../../grade-6/mathematics/sources/books/grade-6-homework-binder-term1-2026-2027.pdf)
 
 For Unit 2, the live tutoring worksheet identified Lesson 4 as “Comparing and Ordering Rational Numbers.” The school assignments referenced Unit 2 Lessons 3–6; the complete official question sets and titles for Lessons 3, 5 and 6 were not independently verified here. For that reason, this HTML contains targeted rational-number skills, not a claim of complete Unit 2 syllabus coverage.
 

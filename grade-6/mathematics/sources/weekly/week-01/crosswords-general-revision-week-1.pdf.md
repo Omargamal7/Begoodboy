@@ -1,4 +1,4 @@
-# grade-6/mathematics/sources/weekly/week-01/Crosswords - General Revision - Week (1).pdf
+# grade-6/mathematics/sources/weekly/week-01/crosswords-general-revision-week-1.pdf
 
 ## PDF page 1
 

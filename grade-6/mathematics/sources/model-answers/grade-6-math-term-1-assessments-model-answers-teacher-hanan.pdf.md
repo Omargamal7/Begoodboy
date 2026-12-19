@@ -1,4 +1,4 @@
-# grade-6/mathematics/sources/model-answers/Primary 6 - Math - Term 1 Assessments Model Answers (Teacher Hanan).pdf
+# grade-6/mathematics/sources/model-answers/grade-6-math-term-1-assessments-model-answers-teacher-hanan.pdf
 
 ## PDF page 1
 

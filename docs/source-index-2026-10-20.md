@@ -144,22 +144,22 @@ The historical 18 October catalogue contains 145 source records and 25 observed 
 | grade-6 | ict | `grade-6/computer/sources/revision/grade-6-lesson-1.docx` | repository_blob | exact | not transferred here |
 | grade-6 | ict | `grade-6/computer/sources/revision/grade-6-lesson-2.docx` | repository_blob | exact | not transferred here |
 | grade-6 | ict | `grade-6/computer/sources/revision/2026-10/revision-grade-6-october.docx` | repository_blob | exact | verified original |
-| grade-6 | mathematics | `grade-6/mathematics/sources/Prim6_Homework_Binder_Term1_2026-2027.pdf` | repository_blob | not matched | not transferred here |
-| grade-6 | mathematics | `grade-6/mathematics/sources/activities/Integers - Activity Sheet.pdf` | repository_blob | not matched | not transferred here |
-| grade-6 | mathematics | `grade-6/mathematics/sources/booklets/Prim 6 Classwork Binder 1st term 2026-2027.pdf` | repository_blob | exact | not transferred here |
-| grade-6 | mathematics | `grade-6/mathematics/sources/model-answers/Model Answer - Unit (1) - Lessons (1-3).pdf` | repository_blob | not matched | not transferred here |
-| grade-6 | mathematics | `grade-6/mathematics/sources/revision/2026-10/Model Answer - October Revision Sheet.pdf` | repository_blob | exact | verified original |
-| grade-6 | mathematics | `grade-6/mathematics/sources/revision/2026-10/October Revision Sheet.pdf` | repository_blob | exact | verified original |
-| grade-6 | mathematics | `grade-6/mathematics/sources/weekly/week-01/1st Day at School (Mona Gehad).pptx` | repository_blob | not matched | not transferred here |
-| grade-6 | mathematics | `grade-6/mathematics/sources/weekly/week-01/Crosswords - General Revision - Week (1).pdf` | repository_blob | not matched | not transferred here |
-| grade-6 | mathematics | `grade-6/mathematics/sources/weekly/week-01/School is Cool Crosswords - Week (1).jpeg` | repository_blob | not matched | not transferred here |
+| grade-6 | mathematics | `grade-6/mathematics/sources/books/grade-6-homework-binder-term1-2026-2027.pdf` | repository_blob | not matched | not transferred here |
+| grade-6 | mathematics | `grade-6/mathematics/sources/revision/integers-activity-sheet.pdf` | repository_blob | not matched | not transferred here |
+| grade-6 | mathematics | `grade-6/mathematics/sources/books/grade-6-classwork-binder-1st-term-2026-2027.pdf` | repository_blob | exact | not transferred here |
+| grade-6 | mathematics | `grade-6/mathematics/sources/model-answers/model-answer-unit-1-lessons-1-3.pdf` | repository_blob | not matched | not transferred here |
+| grade-6 | mathematics | `grade-6/mathematics/sources/revision/2026-10/model-answer-october-revision-sheet.pdf` | repository_blob | exact | verified original |
+| grade-6 | mathematics | `grade-6/mathematics/sources/revision/2026-10/october-revision-sheet.pdf` | repository_blob | exact | verified original |
+| grade-6 | mathematics | `grade-6/mathematics/sources/weekly/week-01/1st-day-at-school-mona-gehad.pptx` | repository_blob | not matched | not transferred here |
+| grade-6 | mathematics | `grade-6/mathematics/sources/weekly/week-01/crosswords-general-revision-week-1.pdf` | repository_blob | not matched | not transferred here |
+| grade-6 | mathematics | `grade-6/mathematics/sources/weekly/week-01/school-is-cool-crosswords-week-1.jpeg` | repository_blob | not matched | not transferred here |
 | grade-6 | mathematics | `grade-6/mathematics/sources/weekly/week-02/divisibility-extra-sheet.pdf` | repository_blob | not matched | not transferred here |
 | grade-6 | mathematics | `grade-6/mathematics/sources/weekly/week-02/divisibility-slides.pptx` | repository_blob | not matched | not transferred here |
 | grade-6 | mathematics | `grade-6/mathematics/sources/weekly/week-02/divisibility-rules-activity-sheet.pdf` | repository_blob | not matched | not transferred here |
 | grade-6 | mathematics | `grade-6/mathematics/sources/weekly/week-02/divisibility-rules.docx` | repository_blob | not matched | not transferred here |
-| grade-6 | mathematics | `grade-6/mathematics/sources/worksheets/Revision Sheet (1) - Week (1).pdf` | repository_blob | not matched | not transferred here |
-| grade-6 | mathematics | `grade-6/mathematics/sources/worksheets/Revision Sheet (2) - Week (1).pdf` | repository_blob | not matched | not transferred here |
-| grade-6 | mathematics | `grade-6/mathematics/sources/worksheets/Worksheet (1) - Week (2).pdf` | repository_blob | not matched | not transferred here |
+| grade-6 | mathematics | `grade-6/mathematics/sources/revision/revision-sheet-1-week-1.pdf` | repository_blob | not matched | not transferred here |
+| grade-6 | mathematics | `grade-6/mathematics/sources/revision/revision-sheet-2-week-1.pdf` | repository_blob | not matched | not transferred here |
+| grade-6 | mathematics | `grade-6/mathematics/sources/revision/worksheet-1-week-2.pdf` | repository_blob | not matched | not transferred here |
 | grade-6 | religion | `grade-6/religion/sources/Islamic_Education_Primary6_T1.pdf` | repository_blob | exact | not transferred here |
 | grade-6 | religion | `grade-6/religion/sources/revision/2026-10/Religion_Unit1_Revision_Grade6.pdf` | repository_blob | exact | verified original |
 | grade-6 | schedules | `grade-6/schedules/sources/Primary6_Monthly_Tests_October_2026.pdf` | repository_blob | exact | verified original |

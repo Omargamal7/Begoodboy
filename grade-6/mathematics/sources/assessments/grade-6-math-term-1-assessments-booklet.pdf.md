@@ -1,4 +1,4 @@
-# grade-6/mathematics/sources/booklets/Primary 6 - Math - Term 1 Assessments Booklet.pdf
+# grade-6/mathematics/sources/assessments/grade-6-math-term-1-assessments-booklet.pdf
 
 ## PDF page 1
 

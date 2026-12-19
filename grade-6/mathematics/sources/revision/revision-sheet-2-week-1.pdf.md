@@ -1,4 +1,4 @@
-# grade-6/mathematics/sources/worksheets/Revision Sheet (2) - Week (1).pdf
+# grade-6/mathematics/sources/revision/revision-sheet-2-week-1.pdf
 
 ## PDF page 1
 
