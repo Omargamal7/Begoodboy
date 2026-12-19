@@ -48,7 +48,7 @@ In Bash, source `tools/setup-skills.sh` from the repository root to discover an 
 **1. Find and extract.** The lesson's sources are in `<child>/<subject>/sources/` (the school book and the Ministry book). Locate text using pdftotext. Render and inspect the source page with pdftoppm before transcribing Arabic, diagrams, tables or scored answers. Record the source path, PDF and printed page, and verifiedBy. For a search that only answers from the books, with page citations and cropped figures, use the exam coach. Its default workspace is inside the materials folder, so always pass `--workspace` before the command, pointing outside the repository:
 
 ```bash
-python3 .claude/skills/universal-exam-cram-coach/coach.py --workspace /tmp/exam-cram/grade-6-english setup grade-6/english/sources/booklets --lang en
+python3 .claude/skills/universal-exam-cram-coach/coach.py --workspace /tmp/exam-cram/grade-6-english setup grade-6/english/sources/books --lang en
 python3 .claude/skills/universal-exam-cram-coach/coach.py --workspace /tmp/exam-cram/grade-6-english ask "peripheral"
 ```
 

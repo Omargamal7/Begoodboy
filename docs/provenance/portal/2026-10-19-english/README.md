@@ -14,7 +14,7 @@ The class versions remove pupil names, class-section labels and personal account
 ## Sources and provenance
 
 - Primary 5 assessment original: `grade-5/english/sources/booklets/Gr5_Assessment_Book_Term1.pdf`; 72 pages, 1,966,329 bytes; SHA-256 `72745f3add1102805f457b07fd0e6e8874c3efb729906a111c08c351bb7bdc0d`.
-- Primary 6 assessment original already present unchanged: `grade-6/english/sources/booklets/Gr. 6 Assessment Book Term 1.pdf`; 65 pages, 7,171,950 bytes; SHA-256 `b74878221f3e4b30c38f63d1cd9dc1585c632bbd41030db6489b4e7426286ed1`; Git blob `7d2094fcf1c6afdb42c8445cc33309acdfcb1a47` matches the uploaded source.
+- Primary 6 assessment original already present unchanged: `grade-6/english/sources/assessments/grade-6-assessment-book-term-1.pdf`; 65 pages, 7,171,950 bytes; SHA-256 `b74878221f3e4b30c38f63d1cd9dc1585c632bbd41030db6489b4e7426286ed1`; Git blob `7d2094fcf1c6afdb42c8445cc33309acdfcb1a47` matches the uploaded source.
 - Personal editable data: `app/activities/grade-5/english-revision/data.json` and the corresponding Grade 6 file.
 - Class data and Arabic content: `app/activities/class/grade5` and `grade6/`.
 - Shared interface source: `app/activities/shared/english-revision` and `english-class/`.
