@@ -1,4 +1,4 @@
-# grade-6/religion/sources/Islamic_Education_Primary6_T1.pdf
+# grade-6/religion/sources/books/islamic-education-grade-6-t1.pdf
 
 ## PDF page 1
 

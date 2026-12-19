@@ -1,4 +1,4 @@
-# grade-6/religion/sources/revision/2026-10/Religion_Unit1_Revision_Grade6.pdf
+# grade-6/religion/sources/revision/2026-10/religion-unit1-revision-grade-6.pdf
 
 ## PDF page 1
 

@@ -67,10 +67,10 @@
 - [week2.docx](../../../../grade-6/computer/sources/assessments/evaluation-week-02.docx)
 - [week1.docx](../../../../grade-6/computer/sources/assessments/evaluation-week-01.docx)
 - [revision prim 6 october.docx](../../../../grade-6/computer/sources/revision/2026-10/revision-grade-6-october.docx)
-- [Islamic_Education_Primary6_T1.pdf](../../../../grade-6/religion/sources/Islamic_Education_Primary6_T1.pdf)
+- [Islamic_Education_Primary6_T1.pdf](../../../../grade-6/religion/sources/books/islamic-education-grade-6-t1.pdf)
 - [معدلة ملزمة الصف السادس ترم اول.pdf](../../../../grade-6/arabic/sources/books/booklet-term1-revised.pdf)
 - [مراجعة الوحدة الأولى الصف السادس تيرم أول.pdf](../../../../grade-6/arabic/sources/revision/2026-10/arabic-unit1-revision-grade-6.pdf)
-- [وحدة اولى مراجعة دين الصف السادس (2).pdf](../../../../grade-6/religion/sources/revision/2026-10/Religion_Unit1_Revision_Grade6.pdf)
+- [وحدة اولى مراجعة دين الصف السادس (2).pdf](../../../../grade-6/religion/sources/revision/2026-10/religion-unit1-revision-grade-6.pdf)
 - [Weekly Assessment Exam Schedule 1st term 2026-2027 Pr 6 (1).pdf](../../../../grade-6/schedules/sources/Weekly_Assessments_Primary6_Term1_2026.pdf)
 - [Primary 6 Monthly Tests October 2026.pdf](../../../../grade-6/schedules/sources/Primary6_Monthly_Tests_October_2026.pdf)
 

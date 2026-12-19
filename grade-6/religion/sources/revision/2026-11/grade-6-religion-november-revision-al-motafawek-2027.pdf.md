@@ -1,4 +1,4 @@
-# grade-6/religion/sources/revision/2026-11/Primary 6 - Religion - November Revision (Al-Motafawek 2027).pdf
+# grade-6/religion/sources/revision/2026-11/grade-6-religion-november-revision-al-motafawek-2027.pdf
 
 ## PDF page 1
 
