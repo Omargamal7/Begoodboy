@@ -1,4 +1,4 @@
-# grade-6/mathematics/sources/weekly/week-07/Activity (2) - Monday (26-10-2026).pdf
+# grade-6/mathematics/sources/weekly/week-07/activity-2-monday-26-10-2026.pdf
 
 ## PDF page 1
 

@@ -1,4 +1,4 @@
-# grade-6/mathematics/sources/activities/Integers - Activity Sheet.pdf
+# grade-6/mathematics/sources/revision/integers-activity-sheet.pdf
 
 ## PDF page 1
 

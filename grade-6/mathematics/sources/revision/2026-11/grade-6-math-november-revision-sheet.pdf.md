@@ -1,4 +1,4 @@
-# grade-6/mathematics/sources/revision/2026-11/Primary 6 - Math - November Revision Sheet.pdf
+# grade-6/mathematics/sources/revision/2026-11/grade-6-math-november-revision-sheet.pdf
 
 ## PDF page 1
 

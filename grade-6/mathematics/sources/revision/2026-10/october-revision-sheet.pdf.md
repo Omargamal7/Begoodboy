@@ -1,4 +1,4 @@
-# grade-6/mathematics/sources/revision/2026-10/October Revision Sheet.pdf
+# grade-6/mathematics/sources/revision/2026-10/october-revision-sheet.pdf
 
 ## PDF page 1
 

@@ -1,4 +1,4 @@
-# grade-6/mathematics/sources/weekly/week-01/1st Day at School (Mona Gehad).pptx
+# grade-6/mathematics/sources/weekly/week-01/1st-day-at-school-mona-gehad.pptx
 
 ## Section 1
 

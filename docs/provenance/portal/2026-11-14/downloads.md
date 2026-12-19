@@ -18,8 +18,8 @@ Notes (text only): _(notes not kept in the repo)_ (8 notes) and _(notes not kept
 | english-al | `grade-6/english/sources/weekly/dictation-3/grade-6-home-dictation-3-normal-speed.m4a` | 341226 | `b6f02764703e979df6a5c99cfd36bde3da326faf3f80f50628d53c7a9382ac12` |
 | english-al | `grade-6/english/sources/weekly/dictation-3/grade-6-home-dictation-3-slow-speed.m4a` | 5647702 | `0c46736d7b47ff619ff622513305a715031cc776c58a68804beca912eccf6b25` |
 | english-al | `grade-6/english/sources/weekly/dictation-3/grade-6-home-dictation-3.pdf` | 107164 | `0e7ea2d569a45338905c9ad766c7e6c8ea0972d3afedb449fb753e67212d590b` |
-| mathematics | `grade-6/mathematics/sources/weekly/week-07/Activity (1) - Monday (26-10-2026).pdf` | 105469 | `a1c474ba259e203af293b4e33102f4ce57c1889b33096d138ac9d5a8b10736aa` |
-| mathematics | `grade-6/mathematics/sources/weekly/week-07/Activity (2) - Monday (26-10-2026).pdf` | 175506 | `be4257c9e10894a8fc91b7c3c636134a9834a55df906b56337c64da9564da812` |
+| mathematics | `grade-6/mathematics/sources/weekly/week-07/activity-1-monday-26-10-2026.pdf` | 105469 | `a1c474ba259e203af293b4e33102f4ce57c1889b33096d138ac9d5a8b10736aa` |
+| mathematics | `grade-6/mathematics/sources/weekly/week-07/activity-2-monday-26-10-2026.pdf` | 175506 | `be4257c9e10894a8fc91b7c3c636134a9834a55df906b56337c64da9564da812` |
 | science | `grade-6/science/sources/model-answers/chapter 4 model answers.pdf` | 2062830 | `491dc5aa2c296a6c3aaa6e4ce65a45359efb30691130217c9139cf2bb4934900` |
 | social-studies | `grade-6/social-studies/sources/weekly/week-06/unit-2-lesson-1-arabian-peninsula.pdf` | 19563981 | `e5df690cbe90197f96c4523ddb20e891112bacb859f7abb743e00d53601115a9` |
 | social-studies | `grade-6/social-studies/sources/weekly/week-07/hijra-and-universal-call.pdf` | 13367404 | `f878718992a33e4e98581b1b23fe637f2a3dd21a680164b42e63f0ab3c27dc4b` |

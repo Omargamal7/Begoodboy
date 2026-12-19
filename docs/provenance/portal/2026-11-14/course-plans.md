@@ -155,26 +155,26 @@ Course `425277957011971390` · 47 rows · index gaps: none
 | Weekly Covered Material / Hw | Homework 27/9/2026 Solve the uploaded sheet ‘grade 6 sheet 1’ for tomorrow. Thank you | Note | note text (not kept in the repo) |
 | Weekly Covered Material / Hw | Homework for 6B and Grade 6 Pages 1 to 4 in the workbook for Sunday 27/9/2026 | Note | note text (not kept in the repo) |
 | (top level) | **Extra Sheets** | Folder (5 items) | — |
-| Extra Sheets | Revision Sheet (2) - Week (1) | PDF | in repo at `grade-6/mathematics/sources/worksheets/Revision Sheet (2) - Week (1).pdf` |
-| Extra Sheets | Revision Sheet (1) - Week (1) | PDF | in repo at `grade-6/mathematics/sources/worksheets/Revision Sheet (1) - Week (1).pdf` |
-| Extra Sheets | Worksheet (1) - Week (2) | PDF | in repo at `grade-6/mathematics/sources/worksheets/Worksheet (1) - Week (2).pdf` |
-| Extra Sheets | October Revision Sheet | PDF | in repo at `grade-6/mathematics/sources/revision/2026-10/October Revision Sheet.pdf` |
-| Extra Sheets | Modified Model Answer of October Revision Sheet | PDF | in repo at `grade-6/mathematics/sources/revision/2026-10/Model Answer - October Revision Sheet.pdf` — uncertain: repo copy may be the pre-"Modified" version |
+| Extra Sheets | Revision Sheet (2) - Week (1) | PDF | in repo at `grade-6/mathematics/sources/revision/revision-sheet-2-week-1.pdf` |
+| Extra Sheets | Revision Sheet (1) - Week (1) | PDF | in repo at `grade-6/mathematics/sources/revision/revision-sheet-1-week-1.pdf` |
+| Extra Sheets | Worksheet (1) - Week (2) | PDF | in repo at `grade-6/mathematics/sources/revision/worksheet-1-week-2.pdf` |
+| Extra Sheets | October Revision Sheet | PDF | in repo at `grade-6/mathematics/sources/revision/2026-10/october-revision-sheet.pdf` |
+| Extra Sheets | Modified Model Answer of October Revision Sheet | PDF | in repo at `grade-6/mathematics/sources/revision/2026-10/model-answer-october-revision-sheet.pdf` — uncertain: repo copy may be the pre-"Modified" version |
 | (top level) | **Classes 6C, 6F and Grade 6** | Folder (23 items) | — |
 | Classes 6C, 6F and Grade 6 | **1st Day at School** | Folder (3 items) | — |
-| Classes 6C, 6F and Grade 6 / 1st Day at School | 1st Day at School (Mona Gehad) | Presentation | in repo at `grade-6/mathematics/sources/weekly/week-01/1st Day at School (Mona Gehad).pptx` |
-| Classes 6C, 6F and Grade 6 / 1st Day at School | School is Cool Crosswords - Week (1) | Image | in repo at `grade-6/mathematics/sources/weekly/week-01/School is Cool Crosswords - Week (1).jpeg` |
-| Classes 6C, 6F and Grade 6 / 1st Day at School | Crosswords - General Revision - Week (1) | PDF | in repo at `grade-6/mathematics/sources/weekly/week-01/Crosswords - General Revision - Week (1).pdf` |
+| Classes 6C, 6F and Grade 6 / 1st Day at School | 1st Day at School (Mona Gehad) | Presentation | in repo at `grade-6/mathematics/sources/weekly/week-01/1st-day-at-school-mona-gehad.pptx` |
+| Classes 6C, 6F and Grade 6 / 1st Day at School | School is Cool Crosswords - Week (1) | Image | in repo at `grade-6/mathematics/sources/weekly/week-01/school-is-cool-crosswords-week-1.jpeg` |
+| Classes 6C, 6F and Grade 6 / 1st Day at School | Crosswords - General Revision - Week (1) | PDF | in repo at `grade-6/mathematics/sources/weekly/week-01/crosswords-general-revision-week-1.pdf` |
 | Classes 6C, 6F and Grade 6 | **Week (2) - From Sunday (20/9/2026) till Thursday (24/9/2026)** | Folder (4 items) | — |
 | Classes 6C, 6F and Grade 6 / Week (2) - From Sunday (20/9/2026) till Thursday (24/9/2026) | Divisibility PPT Presentation - Monday (21/9/2026) - Week (2) | Presentation | in repo at `grade-6/mathematics/sources/weekly/week-02/divisibility-slides.pptx` |
 | Classes 6C, 6F and Grade 6 / Week (2) - From Sunday (20/9/2026) till Thursday (24/9/2026) | Divisibility Rules in Math Classwork Copybook - Monday (21/9/2026) - Week (2) | Word Document | in repo at `grade-6/mathematics/sources/weekly/week-02/divisibility-rules.docx` |
 | Classes 6C, 6F and Grade 6 / Week (2) - From Sunday (20/9/2026) till Thursday (24/9/2026) | Divisibility Extra Sheet in Math Classwork Copybook - Monday (21/9/2026) - Week (2) | PDF | in repo at `grade-6/mathematics/sources/weekly/week-02/divisibility-extra-sheet.pdf` |
 | Classes 6C, 6F and Grade 6 / Week (2) - From Sunday (20/9/2026) till Thursday (24/9/2026) | Divisibility Rules - Activity Sheet in Math Classwork Copybook - Tuesday (22/9/2026) - Week (2) | PDF | in repo at `grade-6/mathematics/sources/weekly/week-02/divisibility-rules-activity-sheet.pdf` |
 | Classes 6C, 6F and Grade 6 | **Week (4) - From Sunday (4/10/2026) till Wednesday (7/10/2026)** | Folder (1 item) | — |
-| Classes 6C, 6F and Grade 6 / Week (4) - From Sunday (4/10/2026) till Wednesday (7/10/2026) | Integers - Activity Sheet - Wednesday (7/10/2026) | PDF | in repo at `grade-6/mathematics/sources/activities/Integers - Activity Sheet.pdf` — shortened name |
+| Classes 6C, 6F and Grade 6 / Week (4) - From Sunday (4/10/2026) till Wednesday (7/10/2026) | Integers - Activity Sheet - Wednesday (7/10/2026) | PDF | in repo at `grade-6/mathematics/sources/revision/integers-activity-sheet.pdf` — shortened name |
 | Classes 6C, 6F and Grade 6 | **Week (7) - From Sunday (25/10/2026) till Thursday (29/10/2026)** | Folder (2 items) | — |
-| Classes 6C, 6F and Grade 6 / Week (7) - From Sunday (25/10/2026) till Thursday (29/10/2026) | Activity (1) - Monday (26/10/2026) | PDF | in repo at `grade-6/mathematics/sources/weekly/week-07/Activity (1) - Monday (26-10-2026).pdf` — downloaded 2026-11-14 |
-| Classes 6C, 6F and Grade 6 / Week (7) - From Sunday (25/10/2026) till Thursday (29/10/2026) | Activity (2) - Monday (26/10/2026) | PDF | in repo at `grade-6/mathematics/sources/weekly/week-07/Activity (2) - Monday (26-10-2026).pdf` — downloaded 2026-11-14 |
+| Classes 6C, 6F and Grade 6 / Week (7) - From Sunday (25/10/2026) till Thursday (29/10/2026) | Activity (1) - Monday (26/10/2026) | PDF | in repo at `grade-6/mathematics/sources/weekly/week-07/activity-1-monday-26-10-2026.pdf` — downloaded 2026-11-14 |
+| Classes 6C, 6F and Grade 6 / Week (7) - From Sunday (25/10/2026) till Thursday (29/10/2026) | Activity (2) - Monday (26/10/2026) | PDF | in repo at `grade-6/mathematics/sources/weekly/week-07/activity-2-monday-26-10-2026.pdf` — downloaded 2026-11-14 |
 | Classes 6C, 6F and Grade 6 | **Weekly Material Covered** | Folder (9 items) | — |
 | Classes 6C, 6F and Grade 6 / Weekly Material Covered | Weekly Math Material Covered Week: Week (1) - General Revision on some topics from Primary | Note | note text (not kept in the repo) |
 | Classes 6C, 6F and Grade 6 / Weekly Material Covered | Weekly Math Material Covered Week: Week (2) Dates: Sunday, September 29, 2026 – Thursday,  | Note | note text (not kept in the repo) |
@@ -190,11 +190,11 @@ Course `425277957011971390` · 47 rows · index gaps: none
 | Classes 6C, 6F and Grade 6 / Weekly Assessments' Study Guide | Study Guide for Weekly Assessment Two Assessment Date: Monday, October 5, 2026 Topics Cove | Note | note text (not kept in the repo) |
 | Classes 6C, 6F and Grade 6 / Weekly Assessments' Study Guide | Study Guide for Weekly Assessment 3 Assessment Date: Monday, October 12, 2026 Topics Cover | Note | note text (not kept in the repo) |
 | Classes 6C, 6F and Grade 6 | **HW. Binder Model Answers** | Folder (1 item) | — |
-| Classes 6C, 6F and Grade 6 / HW. Binder Model Answers | Model Answer - Unit (1) - Lessons (1-3) | PDF | in repo at `grade-6/mathematics/sources/model-answers/Model Answer - Unit (1) - Lessons (1-3).pdf` |
+| Classes 6C, 6F and Grade 6 / HW. Binder Model Answers | Model Answer - Unit (1) - Lessons (1-3) | PDF | in repo at `grade-6/mathematics/sources/model-answers/model-answer-unit-1-lessons-1-3.pdf` |
 | (top level) | Weekly Assessment (3) | LE (assessment entry) | not a file |
 | (top level) | **Binders** | Folder (2 items) | — |
-| Binders | Prim 6 Classwork Binder 1st term 2026-2027 | PDF | in repo at `grade-6/mathematics/sources/booklets/Prim 6 Classwork Binder 1st term 2026-2027.pdf` |
-| Binders | Prim 6 homework Binder 1st term 2026-2027 | PDF | in repo at `grade-6/mathematics/sources/Prim6_Homework_Binder_Term1_2026-2027.pdf` — renamed |
+| Binders | Prim 6 Classwork Binder 1st term 2026-2027 | PDF | in repo at `grade-6/mathematics/sources/books/grade-6-classwork-binder-1st-term-2026-2027.pdf` |
+| Binders | Prim 6 homework Binder 1st term 2026-2027 | PDF | in repo at `grade-6/mathematics/sources/books/grade-6-homework-binder-term1-2026-2027.pdf` — renamed |
 
 ## Religion
 

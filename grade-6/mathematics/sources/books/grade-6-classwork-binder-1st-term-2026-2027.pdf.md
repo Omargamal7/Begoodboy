@@ -1,4 +1,4 @@
-# grade-6/mathematics/sources/booklets/Prim 6 Classwork Binder 1st term 2026-2027.pdf
+# grade-6/mathematics/sources/books/grade-6-classwork-binder-1st-term-2026-2027.pdf
 
 ## PDF page 1
 
