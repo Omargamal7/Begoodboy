@@ -1,4 +1,4 @@
-# grade-5/science/sources/model-answers/science-chapter-2-homework-model-answers.pdf
+# grade-5/science/M02-science-chapter-2-homework-model-answers.pdf
 
 ## PDF page 1
 

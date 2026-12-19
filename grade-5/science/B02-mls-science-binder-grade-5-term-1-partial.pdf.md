@@ -1,4 +1,4 @@
-# grade-5/science/sources/books/mls-science-binder-grade-5-term-1-partial.pdf
+# grade-5/science/B02-mls-science-binder-grade-5-term-1-partial.pdf
 
 ## PDF page 1
 

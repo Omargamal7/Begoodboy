@@ -1,4 +1,4 @@
-# grade-5/science/sources/model-answers/science-chapter-3-homework-model-answers.pdf
+# grade-5/science/M03-science-chapter-3-homework-model-answers.pdf
 
 ## PDF page 1
 

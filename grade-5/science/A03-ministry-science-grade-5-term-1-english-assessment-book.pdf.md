@@ -1,4 +1,4 @@
-# grade-5/science/sources/assessments/ministry-science-grade-5-term-1-english-assessment-book.pdf
+# grade-5/science/A03-ministry-science-grade-5-term-1-english-assessment-book.pdf
 
 ## PDF page 1
 
