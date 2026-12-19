@@ -1,4 +1,4 @@
-# grade-6/science/sources/model-answers/4th_Week_Assessment_Model_Answers.pdf
+# grade-6/science/sources/model-answers/4th-week-assessment-model-answers.pdf
 
 ## PDF page 1
 

@@ -6,7 +6,7 @@ Checked: 1 December 2026. Page: `grade-6/science/assessments/2026-12-02-monthly-
 
 - School list: `grade-6/schedules/sources/toddle/Items to be revised for November 2026 Primary 6_484554.pdf`. Science: Chapter 4 Circulation and Excretion, Chapter 5 Photosynthesis, Chapter 6 Transpiration of water in plants, Chapter 7 Food Chain. Binder pages 27 to 52.
 - Timetable: `grade-6/schedules/sources/toddle/Primary 6 Monthly Tests November 2026_050843.pdf`. Wednesday 2/12/2026, Science, 2nd session.
-- Binder: `grade-6/science/sources/Science_Primary6_T1_MLS_Binder.pdf`. Printed page = PDF page for this binder.
+- Binder: `grade-6/science/sources/books/science-grade-6-t1-mls-binder.pdf`. Printed page = PDF page for this binder.
 
 ## How the pages were checked
 
@@ -93,7 +93,7 @@ None. Every scored item has a stated answer on a cited page. Items that the book
 
 Added from the binder's homework pages (binder pages 94, 96, 98, 99 for Chapter 4; 101 to 105 for Chapter 5). Every new scored item cites the binder page and was checked on the page image. The scored total is now 100 multiple-choice or True/False items, with 5 unscored thinking items.
 
-Answer keys: the school's model answers, chapter 4 model answers (`grade-6/science/sources/model-answers/chapter 4 model answers.pdf`, pages 2, 4, 6, 7) and chapter 5 model answers (`grade-6/science/sources/toddle/chapter 5 model answers_927088.pdf`, PDF pages 2 to 6), each checked on its image. The chapter 5 model file has no printed page numbers, so the PDF page is given in the citation.
+Answer keys: the school's model answers, chapter 4 model answers (`grade-6/science/sources/model-answers/chapter-4-model-answers.pdf`, pages 2, 4, 6, 7) and chapter 5 model answers (`grade-6/science/sources/toddle/chapter 5 model answers_927088.pdf`, PDF pages 2 to 6), each checked on its image. The chapter 5 model file has no printed page numbers, so the PDF page is given in the citation.
 
 Chapter 5 items added from binder page 102 (starch test, sections D and E), page 104 (complete the following, True or False, scientific terms) and page 105 (what happens when, give reasons). Keys: model answers PDF pages 3, 5 and 6.
 
