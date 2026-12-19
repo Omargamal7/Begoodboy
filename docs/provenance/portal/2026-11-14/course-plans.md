@@ -86,7 +86,7 @@ Course `425277953404869947` · 53 rows · index gaps: none
 | Booklets | Gr. 6 Writing Booklet First Term 2026-2027 | PDF | in repo at `grade-6/english/sources/books/grade-6-writing-booklet-first-term-2026-2027.pdf` |
 | (top level) | **Wonders** | Folder (2 items) | — |
 | Wonders | **Unit 1 Week 1** | Folder (2 items) | — |
-| Wonders / Unit 1 Week 1 | Crossing the Creek | Video | in repo at `grade-6/english/sources/weekly/wonders-unit-1-week-1/crossing-the-creek.mp4` |
+| Wonders / Unit 1 Week 1 | Crossing the Creek | Video | in repo at `grade-6/english/W07-wonders-unit-1-week-1-crossing-the-creek.mp4` |
 | Wonders / Unit 1 Week 1 | U1 W1 How do new experiences offer new perspectives | PDF | in repo at `grade-6/english/sources/weekly/wonders-unit-1-week-1/essential-question.pdf` |
 | (top level) | **Grammar** | Folder (4 items) | — |
 | Grammar | Gr. 6 Grammar Revision- Compound Sentences-- | PDF | in repo at `grade-6/english/sources/revision/grade-6-grammar-revision-compound-sentences.pdf` — name differs by trailing "--" |
@@ -94,9 +94,9 @@ Course `425277953404869947` · 53 rows · index gaps: none
 | Grammar | Gr. 6 Grammar Revision- Parts of Speech and Compound Sentences | PDF | in repo at `grade-6/english/sources/revision/parts-of-speech-compound.pdf` |
 | Grammar | Gr. 6 Grammar Revision- Parts of Speech and Compound Sentences- Model Answers | PDF | in repo at `grade-6/english/sources/revision/parts-of-speech-compound-answers.pdf` |
 | (top level) | **Booklets Model Answers** | Folder (3 items) | — |
-| Booklets Model Answers | Gr. 6 Grammar and Sentence Structure 2026-2027-- Model Answers- up to p. 33 | PDF | in repo at `grade-6/english/sources/model-answers/grammar-answers-to-p33.pdf` — downloaded 2026-11-14; the repo also keeps the older version, repo only has the older "up to p. 6" version |
+| Booklets Model Answers | Gr. 6 Grammar and Sentence Structure 2026-2027-- Model Answers- up to p. 33 | PDF | in repo at `grade-6/english/M03-grammar-answers-to-p33.pdf` — downloaded 2026-11-14; the repo also keeps the older version, repo only has the older "up to p. 6" version |
 | Booklets Model Answers | Annotated Gr. 6 Wonders Fiction Booklet 2026-2027 First Term up to p. 36 | PDF | in repo at `grade-6/english/sources/model-answers/fiction-booklet-annotated-to-p36.pdf` — downloaded 2026-11-14; the repo also keeps the older version, repo only has the older "up to p. 12" version |
-| Booklets Model Answers | Annotated Gr. 6 Wonders Nonfiction Booklet 2026-2027 First Term- up to p. 8 | PDF | in repo at `grade-6/english/sources/model-answers/nonfiction-booklet-annotated-to-p8.pdf` |
+| Booklets Model Answers | Annotated Gr. 6 Wonders Nonfiction Booklet 2026-2027 First Term- up to p. 8 | PDF | in repo at `grade-6/english/M04-nonfiction-booklet-annotated-to-p8.pdf` |
 | (top level) | **Weeekly Covered Material** | Folder (10 items) | — |
 | Weeekly Covered Material | **Week 7** | Folder (1 item) | — |
 | Weeekly Covered Material / Week 7 | Gr. 6 Weekly Outline Term 1 Week 7 | PDF | in repo at `grade-6/english/sources/weekly/week-7/grade-6-weekly-outline-term-1-week-7.pdf` — downloaded 2026-11-14 |
@@ -118,16 +118,16 @@ Course `425277953404869947` · 53 rows · index gaps: none
 | Weeekly Covered Material / Week 0 | Deserts and People | PDF | in repo at `grade-6/english/sources/weekly/week-0/deserts-and-people.pdf` |
 | (top level) | **Home Dictations** | Folder (9 items) | — |
 | Home Dictations | **Home Dictation #3** | Folder (3 items) | — |
-| Home Dictations / Home Dictation #3 | Gr. 6 Home Dictation 3- Normal Speed | Audio | in repo at `grade-6/english/sources/weekly/dictation-3/grade-6-home-dictation-3-normal-speed.m4a` — downloaded 2026-11-14 |
-| Home Dictations / Home Dictation #3 | Gr. 6 Home Dictation 3- Slow Speed | Audio | in repo at `grade-6/english/sources/weekly/dictation-3/grade-6-home-dictation-3-slow-speed.m4a` — downloaded 2026-11-14 |
+| Home Dictations / Home Dictation #3 | Gr. 6 Home Dictation 3- Normal Speed | Audio | in repo at `grade-6/english/W05-dictation-3-grade-6-home-dictation-3-normal-speed.m4a` — downloaded 2026-11-14 |
+| Home Dictations / Home Dictation #3 | Gr. 6 Home Dictation 3- Slow Speed | Audio | in repo at `grade-6/english/W06-dictation-3-grade-6-home-dictation-3-slow-speed.m4a` — downloaded 2026-11-14 |
 | Home Dictations / Home Dictation #3 | Gr. 6 Home Dictation 3 | PDF | in repo at `grade-6/english/sources/weekly/dictation-3/grade-6-home-dictation-3.pdf` — downloaded 2026-11-14 |
 | Home Dictations | **Home Dictation #2** | Folder (3 items) | — |
-| Home Dictations / Home Dictation #2 | Gr. 6 Home Dictation 2- Normal Speed | Audio | in repo at `grade-6/english/sources/weekly/dictation-2/grade-6-home-dictation-2-normal-speed.m4a` |
-| Home Dictations / Home Dictation #2 | Gr. 6 Home Dictation 2- Slow Speed | Audio | in repo at `grade-6/english/sources/weekly/dictation-2/grade-6-home-dictation-2-slow-speed.m4a` |
+| Home Dictations / Home Dictation #2 | Gr. 6 Home Dictation 2- Normal Speed | Audio | in repo at `grade-6/english/W03-dictation-2-grade-6-home-dictation-2-normal-speed.m4a` |
+| Home Dictations / Home Dictation #2 | Gr. 6 Home Dictation 2- Slow Speed | Audio | in repo at `grade-6/english/W04-dictation-2-grade-6-home-dictation-2-slow-speed.m4a` |
 | Home Dictations / Home Dictation #2 | Gr. 6 Home Dictation 2 | PDF | in repo at `grade-6/english/sources/weekly/dictation-2/grade-6-home-dictation-2.pdf` |
 | Home Dictations | **Home Dictation #1** | Folder (3 items) | — |
-| Home Dictations / Home Dictation #1 | Gr. 6 Home Dictation 1- Regular Speed | Audio | in repo at `grade-6/english/sources/weekly/dictation-1/grade-6-home-dictation-1-regular-speed.m4a` |
-| Home Dictations / Home Dictation #1 | Gr. 6 Home Dictation 1- Slow Speed | Audio | in repo at `grade-6/english/sources/weekly/dictation-1/grade-6-home-dictation-1-slow-speed.m4a` |
+| Home Dictations / Home Dictation #1 | Gr. 6 Home Dictation 1- Regular Speed | Audio | in repo at `grade-6/english/W01-dictation-1-grade-6-home-dictation-1-regular-speed.m4a` |
+| Home Dictations / Home Dictation #1 | Gr. 6 Home Dictation 1- Slow Speed | Audio | in repo at `grade-6/english/W02-dictation-1-grade-6-home-dictation-1-slow-speed.m4a` |
 | Home Dictations / Home Dictation #1 | Gr. 6 Home Dictation 1 | PDF | in repo at `grade-6/english/sources/weekly/dictation-1/grade-6-home-dictation-1.pdf` |
 | (top level) | **Weekly Lesson Distribution** | Folder (1 item) | — |
 | Weekly Lesson Distribution | Lesson Distribution - - Grade 6 | PDF | in repo at `grade-6/english/sources/weekly/lesson-distribution-grade-6.pdf` — same name; cannot tell if School Portal (2026–2027) copy was updated |
@@ -139,7 +139,7 @@ Course `425277954369559868` · 3 rows · index gaps: none
 | Folder | Item | Type | Status |
 |---|---|---|---|
 | (top level) | Gr. 6 Assessment Book Term 1 | PDF | in repo at `grade-6/english/sources/assessments/grade-6-assessment-book-term-1.pdf` |
-| (top level) | Gr. 6 O Level Book Term 1 | PDF | in repo as split parts: `grade-6/english/sources/books/ol-grade-6-o-level-book-term-1.pdf` (via `docs/provenance/large-originals.json`) |
+| (top level) | Gr. 6 O Level Book Term 1 | PDF | in repo as split parts: `grade-6/english/B02-ol-grade-6-o-level-book-term-1.pdf` (via `docs/provenance/large-originals.json`) |
 | (top level) | Gr. 6 Assessment Book 26 27- Model Answers up to Unit 3 Lesson 3 | PDF | in repo as split parts: `grade-6/english/sources/model-answers/ol-assessment-book-model-answers-unit3-lesson3.pdf` (via `docs/provenance/large-originals.json`) — renamed; matched by name only, uncertain |
 
 ## Mathematics
