@@ -15,7 +15,7 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 - **2026-12-10 · arabic** — مراجعات اللغة العربية والتربية الإسلامية للفصل الدراسي الأول
 - **2026-12-10 · social-studies** — الاسبوع الثالث عشر / الصف السادس / دراسات اجتماعية
 - **2026-12-10 · social-studies** — الاسبوع الثاني عشر / الصف السادس / دراسات اجتماعية
-- **2026-12-08 · english** — Prompt 3- Classwork ([PDF](grade-6/english/sources/toddle/announcements/2026-12/Social Media- Argumentative_542878.pdf))
+- **2026-12-08 · english** — Prompt 3- Classwork ([PDF](grade-6/english/toddle/announcements/2026-12/Social Media- Argumentative_542878.pdf))
 
 ### Large Attachments Skipped (>15 MB — Manual Upload Needed)
 - **arabic** — Arabic_Primary6_T1

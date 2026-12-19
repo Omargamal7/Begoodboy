@@ -31,25 +31,25 @@ Course `425277950422719800` · 21 rows · index gaps: none
 |---|---|---|---|
 | (top level) | **مصادر اللغة العربية** | Folder (1 item) | — |
 | مصادر اللغة العربية | Arabic_Primary6_T1 | PDF | in repo at `grade-6/arabic/B01-arabic-grade-6-t1-ministry-textbook.pdf` — renamed; matched by name only, uncertain |
-| (top level) | 📝 6️⃣تقييمات الوزارة.. لغة عربية..ترم ١-٢٠٢٧.. | PDF | in repo at `grade-6/arabic/sources/assessments/arabic-grade-6-t1-ministry-assessments.pdf` — renamed; matched by name only, uncertain |
+| (top level) | 📝 6️⃣تقييمات الوزارة.. لغة عربية..ترم ١-٢٠٢٧.. | PDF | in repo at `grade-6/arabic/A02-arabic-grade-6-t1-ministry-assessments.pdf` — renamed; matched by name only, uncertain |
 | (top level) | Arabic_Primary6_T1 | PDF | in repo at `grade-6/arabic/B01-arabic-grade-6-t1-ministry-textbook.pdf` — renamed; matched by name only, uncertain |
-| (top level) | معدلة ملزمة الصف السادس ترم اول | PDF | in repo at `grade-6/arabic/sources/books/booklet-term1-revised.pdf` |
+| (top level) | معدلة ملزمة الصف السادس ترم اول | PDF | in repo at `grade-6/arabic/B02-booklet-term1-revised.pdf` |
 | (top level) | ماتم تدريسه من 21/9 إلي25/9 ت ص الاستماع كنز لا يقدر المعرفة والنكرة | Note | note text (not kept in the repo) |
 | (top level) | ماتم تدريسه من 27/9 إلي 1/10 النص المعلوماتي درس اتخاذ القرار | Note | note text (not kept in the repo) |
 | (top level) | ما تم تدريسه من 6من أكتوبر إلي 9أكتوبر نص إلي الشباب انتهاء الوحدة الأولي | Note | note text (not kept in the repo) |
 | (top level) | **مراجعات شهر أكتوبر لغة عربية ودين** | Folder (3 items) | — |
-| مراجعات شهر أكتوبر لغة عربية ودين | وحدة اولى مراجعة دين الصف السادس (2) | PDF | in repo at `grade-6/religion/sources/revision/2026-10/religion-unit1-revision-grade-6.pdf` — renamed; matched by name only, uncertain |
-| مراجعات شهر أكتوبر لغة عربية ودين | مراجعة الوحدة الأولى الصف السادس تيرم أول | PDF | in repo at `grade-6/arabic/sources/revision/2026-10/arabic-unit1-revision-grade-6.pdf` — renamed; matched by name only, uncertain |
+| مراجعات شهر أكتوبر لغة عربية ودين | وحدة اولى مراجعة دين الصف السادس (2) | PDF | in repo at `grade-6/religion/R05-2026-10-religion-unit1-revision-grade-6.pdf` — renamed; matched by name only, uncertain |
+| مراجعات شهر أكتوبر لغة عربية ودين | مراجعة الوحدة الأولى الصف السادس تيرم أول | PDF | in repo at `grade-6/arabic/R05-2026-10-arabic-unit1-revision-grade-6.pdf` — renamed; matched by name only, uncertain |
 | مراجعات شهر أكتوبر لغة عربية ودين | الاسم النكرة والاسم المعرفة 6 ب | Presentation | in repo as split parts: `grade-6/arabic/R01-2026-10-indefinite-and-definite-nouns.pptx` (via `docs/provenance/large-originals.json`) |
 | (top level) | ماتم تدريسه من 11أكتوبر إلي 15 أكتوبر نص الاستماع الوحدة الثانية من هم الناجحون؟ | Note | note text (not kept in the repo) |
 | (top level) | ما تم تدريسه من 18/10 إلي 22/10 العربي قوة الكلمات الأسماء الخمسة | Note | note text (not kept in the repo) |
-| (top level) | الأسماء 1 | Word Document | in repo at `grade-6/arabic/sources/weekly/week-of-2026-10-18/nouns-1.docx` — downloaded 2026-11-14 |
+| (top level) | الأسماء 1 | Word Document | in repo at `grade-6/arabic/W01-week-of-2026-10-18-nouns-1.docx` — downloaded 2026-11-14 |
 | (top level) | ماتم تدريسه من25/10 إلي 29/10 الاسماء الخمسة التقرير | Note | note text (not kept in the repo) |
-| (top level) | الفرق بين شرح الأبيات واالتعبيرات الجميلة | PDF | in repo at `grade-6/arabic/sources/weekly/week-of-2026-10-25/verses-vs-beautiful-expressions.pdf` — downloaded 2026-11-14 |
+| (top level) | الفرق بين شرح الأبيات واالتعبيرات الجميلة | PDF | in repo at `grade-6/arabic/W02-week-of-2026-10-25-verses-vs-beautiful-expressions.pdf` — downloaded 2026-11-14 |
 | (top level) | ما تم تدريسه من 1/11 إلي5/11 سر القوة والنجاح أنواع الخبر | Note | note text (not kept in the repo) |
-| (top level) | انواع الخبر | Word Document | in repo at `grade-6/arabic/sources/weekly/week-of-2026-11-01/predicate-types.docx` — downloaded 2026-11-14 |
+| (top level) | انواع الخبر | Word Document | in repo at `grade-6/arabic/W03-week-of-2026-11-01-predicate-types.docx` — downloaded 2026-11-14 |
 | (top level) | ماتم تدريسه من8/11 إل12/11 نشيد بناة المجد اعراب أنواع الخبر | Note | note text (not kept in the repo) |
-| (top level) | تدريبات علي نشيد بناة المجد | Word Document | in repo at `grade-6/arabic/sources/weekly/week-of-2026-11-08/builders-of-glory-exercises.docx` — downloaded 2026-11-14 |
+| (top level) | تدريبات علي نشيد بناة المجد | Word Document | in repo at `grade-6/arabic/W04-week-of-2026-11-08-builders-of-glory-exercises.docx` — downloaded 2026-11-14 |
 
 ## Computer (ICT)
 
@@ -59,16 +59,16 @@ Course `425277952440180026` · 14 rows · index gaps: none
 |---|---|---|---|
 | (top level) | **theme 1** | Folder (8 items) | — |
 | theme 1 | **prim 6** | Folder (8 items) | — |
-| theme 1 / prim 6 | prim 6 lesson 2 | Word Document | in repo at `grade-6/computer/sources/revision/grade-6-lesson-2.docx` |
-| theme 1 / prim 6 | Prim 6 lesson 1 | Word Document | in repo at `grade-6/computer/sources/revision/grade-6-lesson-1.docx` |
+| theme 1 / prim 6 | prim 6 lesson 2 | Word Document | in repo at `grade-6/computer/R03-grade-6-lesson-2.docx` |
+| theme 1 / prim 6 | Prim 6 lesson 1 | Word Document | in repo at `grade-6/computer/R02-grade-6-lesson-1.docx` |
 | theme 1 / prim 6 | **Binder prim 6** | Folder (6 items) | — |
-| theme 1 / prim 6 / Binder prim 6 | ICT primary 6 booklet 1st term 2025-2026 1 | Word Document | in repo at `grade-6/computer/sources/books/ict-grade-6-booklet-1st-term-2025-2026-1.docx` |
+| theme 1 / prim 6 / Binder prim 6 | ICT primary 6 booklet 1st term 2025-2026 1 | Word Document | in repo at `grade-6/computer/B01-ict-grade-6-booklet-1st-term-2025-2026-1.docx` |
 | theme 1 / prim 6 / Binder prim 6 | **H.W** | Folder (5 items) | — |
 | theme 1 / prim 6 / Binder prim 6 / H.W | Please answer the questions on page 6 and 9 | Note | note text in `grade-6/computer/docs/teacher-notes.md` |
-| theme 1 / prim 6 / Binder prim 6 / H.W | revision prim 6 october | Word Document | in repo at `grade-6/computer/sources/revision/2026-10/revision-grade-6-october.docx` |
-| theme 1 / prim 6 / Binder prim 6 / H.W | week1 | Word Document | in repo at `grade-6/computer/sources/assessments/evaluation-week-01.docx` — renamed; matched by name only, uncertain |
-| theme 1 / prim 6 / Binder prim 6 / H.W | week2 | Word Document | in repo at `grade-6/computer/sources/assessments/evaluation-week-02.docx` — renamed; matched by name only, uncertain |
-| theme 1 / prim 6 / Binder prim 6 / H.W | week3 | Word Document | in repo at `grade-6/computer/sources/assessments/evaluation-week-03.docx` — renamed; matched by name only, uncertain |
+| theme 1 / prim 6 / Binder prim 6 / H.W | revision prim 6 october | Word Document | in repo at `grade-6/computer/R01-2026-10-revision-grade-6-october.docx` |
+| theme 1 / prim 6 / Binder prim 6 / H.W | week1 | Word Document | in repo at `grade-6/computer/A01-evaluation-week-01.docx` — renamed; matched by name only, uncertain |
+| theme 1 / prim 6 / Binder prim 6 / H.W | week2 | Word Document | in repo at `grade-6/computer/A02-evaluation-week-02.docx` — renamed; matched by name only, uncertain |
+| theme 1 / prim 6 / Binder prim 6 / H.W | week3 | Word Document | in repo at `grade-6/computer/A03-evaluation-week-03.docx` — renamed; matched by name only, uncertain |
 | (top level) | October monthly exam | LE (assessment entry) | not a file |
 | (top level) | Weekly Assessment 1 | LE (assessment entry) | not a file |
 
@@ -79,58 +79,58 @@ Course `425277953404869947` · 53 rows · index gaps: none
 | Folder | Item | Type | Status |
 |---|---|---|---|
 | (top level) | **Booklets** | Folder (5 items) | — |
-| Booklets | Gr. 6 Grammar and Sentence Structure 2026-2027 | PDF | in repo at `grade-6/english/sources/books/grade-6-grammar-and-sentence-structure-2026-2027.pdf` |
-| Booklets | Gr. 6 Wonders Fiction Booklet 2026-2027 First Term | PDF | in repo at `grade-6/english/sources/books/fiction-booklet.pdf` |
-| Booklets | Gr. 6 Wonders Leveled Readers 2026-2027 | PDF | in repo at `grade-6/english/sources/books/grade-6-wonders-leveled-readers-2026-2027.pdf` |
-| Booklets | Gr. 6 Wonders Nonfiction Booklet 2026-2027 First Term | PDF | in repo at `grade-6/english/sources/books/nonfiction-booklet.pdf` |
-| Booklets | Gr. 6 Writing Booklet First Term 2026-2027 | PDF | in repo at `grade-6/english/sources/books/grade-6-writing-booklet-first-term-2026-2027.pdf` |
+| Booklets | Gr. 6 Grammar and Sentence Structure 2026-2027 | PDF | in repo at `grade-6/english/B04-grade-6-grammar-and-sentence-structure-2026-2027.pdf` |
+| Booklets | Gr. 6 Wonders Fiction Booklet 2026-2027 First Term | PDF | in repo at `grade-6/english/B03-fiction-booklet.pdf` |
+| Booklets | Gr. 6 Wonders Leveled Readers 2026-2027 | PDF | in repo at `grade-6/english/B05-grade-6-wonders-leveled-readers-2026-2027.pdf` |
+| Booklets | Gr. 6 Wonders Nonfiction Booklet 2026-2027 First Term | PDF | in repo at `grade-6/english/B07-nonfiction-booklet.pdf` |
+| Booklets | Gr. 6 Writing Booklet First Term 2026-2027 | PDF | in repo at `grade-6/english/B06-grade-6-writing-booklet-first-term-2026-2027.pdf` |
 | (top level) | **Wonders** | Folder (2 items) | — |
 | Wonders | **Unit 1 Week 1** | Folder (2 items) | — |
 | Wonders / Unit 1 Week 1 | Crossing the Creek | Video | in repo at `grade-6/english/W07-wonders-unit-1-week-1-crossing-the-creek.mp4` |
-| Wonders / Unit 1 Week 1 | U1 W1 How do new experiences offer new perspectives | PDF | in repo at `grade-6/english/sources/weekly/wonders-unit-1-week-1/essential-question.pdf` |
+| Wonders / Unit 1 Week 1 | U1 W1 How do new experiences offer new perspectives | PDF | in repo at `grade-6/english/W23-wonders-unit-1-week-1-essential-question.pdf` |
 | (top level) | **Grammar** | Folder (4 items) | — |
-| Grammar | Gr. 6 Grammar Revision- Compound Sentences-- | PDF | in repo at `grade-6/english/sources/revision/grade-6-grammar-revision-compound-sentences.pdf` — name differs by trailing "--" |
-| Grammar | Gr. 6 Grammar Revision- Compound Sentences--Model Answers | PDF | in repo at `grade-6/english/sources/revision/compound-sentences-answers.pdf` |
-| Grammar | Gr. 6 Grammar Revision- Parts of Speech and Compound Sentences | PDF | in repo at `grade-6/english/sources/revision/parts-of-speech-compound.pdf` |
-| Grammar | Gr. 6 Grammar Revision- Parts of Speech and Compound Sentences- Model Answers | PDF | in repo at `grade-6/english/sources/revision/parts-of-speech-compound-answers.pdf` |
+| Grammar | Gr. 6 Grammar Revision- Compound Sentences-- | PDF | in repo at `grade-6/english/R03-grade-6-grammar-revision-compound-sentences.pdf` — name differs by trailing "--" |
+| Grammar | Gr. 6 Grammar Revision- Compound Sentences--Model Answers | PDF | in repo at `grade-6/english/R02-compound-sentences-answers.pdf` |
+| Grammar | Gr. 6 Grammar Revision- Parts of Speech and Compound Sentences | PDF | in repo at `grade-6/english/R05-parts-of-speech-compound.pdf` |
+| Grammar | Gr. 6 Grammar Revision- Parts of Speech and Compound Sentences- Model Answers | PDF | in repo at `grade-6/english/R04-parts-of-speech-compound-answers.pdf` |
 | (top level) | **Booklets Model Answers** | Folder (3 items) | — |
 | Booklets Model Answers | Gr. 6 Grammar and Sentence Structure 2026-2027-- Model Answers- up to p. 33 | PDF | in repo at `grade-6/english/M03-grammar-answers-to-p33.pdf` — downloaded 2026-11-14; the repo also keeps the older version, repo only has the older "up to p. 6" version |
-| Booklets Model Answers | Annotated Gr. 6 Wonders Fiction Booklet 2026-2027 First Term up to p. 36 | PDF | in repo at `grade-6/english/sources/model-answers/fiction-booklet-annotated-to-p36.pdf` — downloaded 2026-11-14; the repo also keeps the older version, repo only has the older "up to p. 12" version |
+| Booklets Model Answers | Annotated Gr. 6 Wonders Fiction Booklet 2026-2027 First Term up to p. 36 | PDF | in repo at `grade-6/english/M05-fiction-booklet-annotated-to-p36.pdf` — downloaded 2026-11-14; the repo also keeps the older version, repo only has the older "up to p. 12" version |
 | Booklets Model Answers | Annotated Gr. 6 Wonders Nonfiction Booklet 2026-2027 First Term- up to p. 8 | PDF | in repo at `grade-6/english/M04-nonfiction-booklet-annotated-to-p8.pdf` |
 | (top level) | **Weeekly Covered Material** | Folder (10 items) | — |
 | Weeekly Covered Material | **Week 7** | Folder (1 item) | — |
-| Weeekly Covered Material / Week 7 | Gr. 6 Weekly Outline Term 1 Week 7 | PDF | in repo at `grade-6/english/sources/weekly/week-7/grade-6-weekly-outline-term-1-week-7.pdf` — downloaded 2026-11-14 |
+| Weeekly Covered Material / Week 7 | Gr. 6 Weekly Outline Term 1 Week 7 | PDF | in repo at `grade-6/english/W22-week-7-grade-6-weekly-outline-term-1-week-7.pdf` — downloaded 2026-11-14 |
 | Weeekly Covered Material | **Week 6** | Folder (2 items) | — |
-| Weeekly Covered Material / Week 6 | Gr. 6 Weekly Outline Term 1 Week 6 | PDF | in repo at `grade-6/english/sources/weekly/week-6/grade-6-weekly-outline-term-1-week-6.pdf` — downloaded 2026-11-14 |
-| Weeekly Covered Material / Week 6 | Cow Music | PDF | in repo at `grade-6/english/sources/weekly/week-2/cow-music.pdf` — School Portal (2026–2027) now lists it under Week 6; repo filed it under week-2 |
+| Weeekly Covered Material / Week 6 | Gr. 6 Weekly Outline Term 1 Week 6 | PDF | in repo at `grade-6/english/W21-week-6-grade-6-weekly-outline-term-1-week-6.pdf` — downloaded 2026-11-14 |
+| Weeekly Covered Material / Week 6 | Cow Music | PDF | in repo at `grade-6/english/W16-week-2-cow-music.pdf` — School Portal (2026–2027) now lists it under Week 6; repo filed it under week-2 |
 | Weeekly Covered Material | **Week 5** | Folder (1 item) | — |
-| Weeekly Covered Material / Week 5 | Gr. 6 Weekly Outline Term 1 Week 5 | PDF | in repo at `grade-6/english/sources/weekly/week-5/grade-6-weekly-outline-term-1-week-5.pdf` — downloaded 2026-11-14 |
+| Weeekly Covered Material / Week 5 | Gr. 6 Weekly Outline Term 1 Week 5 | PDF | in repo at `grade-6/english/W20-week-5-grade-6-weekly-outline-term-1-week-5.pdf` — downloaded 2026-11-14 |
 | Weeekly Covered Material | **Week 4** | Folder (1 item) | — |
-| Weeekly Covered Material / Week 4 | Gr. 6 Weekly Outline Term 1 Week 4 | PDF | in repo at `grade-6/english/sources/weekly/week-4/grade-6-weekly-outline-term-1-week-4.pdf` |
+| Weeekly Covered Material / Week 4 | Gr. 6 Weekly Outline Term 1 Week 4 | PDF | in repo at `grade-6/english/W19-week-4-grade-6-weekly-outline-term-1-week-4.pdf` |
 | Weeekly Covered Material | **Week 3** | Folder (1 item) | — |
-| Weeekly Covered Material / Week 3 | Gr. 6 Weekly Outline Term 1 Week 3 | PDF | in repo at `grade-6/english/sources/weekly/week-3/grade-6-weekly-outline-term-1-week-3.pdf` |
+| Weeekly Covered Material / Week 3 | Gr. 6 Weekly Outline Term 1 Week 3 | PDF | in repo at `grade-6/english/W18-week-3-grade-6-weekly-outline-term-1-week-3.pdf` |
 | Weeekly Covered Material | **Week 2** | Folder (1 item) | — |
-| Weeekly Covered Material / Week 2 | Gr. 6 Weekly Outline Term 1 Week 2 | PDF | in repo at `grade-6/english/sources/weekly/week-2/grade-6-weekly-outline-term-1-week-2.pdf` |
+| Weeekly Covered Material / Week 2 | Gr. 6 Weekly Outline Term 1 Week 2 | PDF | in repo at `grade-6/english/W17-week-2-grade-6-weekly-outline-term-1-week-2.pdf` |
 | Weeekly Covered Material | **Week 1** | Folder (1 item) | — |
-| Weeekly Covered Material / Week 1 | Gr. 6 Weekly Outline Term 1 Week 1 | PDF | in repo at `grade-6/english/sources/weekly/week-1/grade-6-weekly-outline-term-1-week-1.pdf` |
+| Weeekly Covered Material / Week 1 | Gr. 6 Weekly Outline Term 1 Week 1 | PDF | in repo at `grade-6/english/W15-week-1-grade-6-weekly-outline-term-1-week-1.pdf` |
 | Weeekly Covered Material | **Week 0** | Folder (2 items) | — |
-| Weeekly Covered Material / Week 0 | Gr. 6 Weekly Outline Term 1 Week 0 | PDF | in repo at `grade-6/english/sources/weekly/week-0/grade-6-weekly-outline-term-1-week-0.pdf` |
-| Weeekly Covered Material / Week 0 | Deserts and People | PDF | in repo at `grade-6/english/sources/weekly/week-0/deserts-and-people.pdf` |
+| Weeekly Covered Material / Week 0 | Gr. 6 Weekly Outline Term 1 Week 0 | PDF | in repo at `grade-6/english/W14-week-0-grade-6-weekly-outline-term-1-week-0.pdf` |
+| Weeekly Covered Material / Week 0 | Deserts and People | PDF | in repo at `grade-6/english/W13-week-0-deserts-and-people.pdf` |
 | (top level) | **Home Dictations** | Folder (9 items) | — |
 | Home Dictations | **Home Dictation #3** | Folder (3 items) | — |
 | Home Dictations / Home Dictation #3 | Gr. 6 Home Dictation 3- Normal Speed | Audio | in repo at `grade-6/english/W05-dictation-3-grade-6-home-dictation-3-normal-speed.m4a` — downloaded 2026-11-14 |
 | Home Dictations / Home Dictation #3 | Gr. 6 Home Dictation 3- Slow Speed | Audio | in repo at `grade-6/english/W06-dictation-3-grade-6-home-dictation-3-slow-speed.m4a` — downloaded 2026-11-14 |
-| Home Dictations / Home Dictation #3 | Gr. 6 Home Dictation 3 | PDF | in repo at `grade-6/english/sources/weekly/dictation-3/grade-6-home-dictation-3.pdf` — downloaded 2026-11-14 |
+| Home Dictations / Home Dictation #3 | Gr. 6 Home Dictation 3 | PDF | in repo at `grade-6/english/W10-dictation-3-grade-6-home-dictation-3.pdf` — downloaded 2026-11-14 |
 | Home Dictations | **Home Dictation #2** | Folder (3 items) | — |
 | Home Dictations / Home Dictation #2 | Gr. 6 Home Dictation 2- Normal Speed | Audio | in repo at `grade-6/english/W03-dictation-2-grade-6-home-dictation-2-normal-speed.m4a` |
 | Home Dictations / Home Dictation #2 | Gr. 6 Home Dictation 2- Slow Speed | Audio | in repo at `grade-6/english/W04-dictation-2-grade-6-home-dictation-2-slow-speed.m4a` |
-| Home Dictations / Home Dictation #2 | Gr. 6 Home Dictation 2 | PDF | in repo at `grade-6/english/sources/weekly/dictation-2/grade-6-home-dictation-2.pdf` |
+| Home Dictations / Home Dictation #2 | Gr. 6 Home Dictation 2 | PDF | in repo at `grade-6/english/W09-dictation-2-grade-6-home-dictation-2.pdf` |
 | Home Dictations | **Home Dictation #1** | Folder (3 items) | — |
 | Home Dictations / Home Dictation #1 | Gr. 6 Home Dictation 1- Regular Speed | Audio | in repo at `grade-6/english/W01-dictation-1-grade-6-home-dictation-1-regular-speed.m4a` |
 | Home Dictations / Home Dictation #1 | Gr. 6 Home Dictation 1- Slow Speed | Audio | in repo at `grade-6/english/W02-dictation-1-grade-6-home-dictation-1-slow-speed.m4a` |
-| Home Dictations / Home Dictation #1 | Gr. 6 Home Dictation 1 | PDF | in repo at `grade-6/english/sources/weekly/dictation-1/grade-6-home-dictation-1.pdf` |
+| Home Dictations / Home Dictation #1 | Gr. 6 Home Dictation 1 | PDF | in repo at `grade-6/english/W08-dictation-1-grade-6-home-dictation-1.pdf` |
 | (top level) | **Weekly Lesson Distribution** | Folder (1 item) | — |
-| Weekly Lesson Distribution | Lesson Distribution - - Grade 6 | PDF | in repo at `grade-6/english/sources/weekly/lesson-distribution-grade-6.pdf` — same name; cannot tell if School Portal (2026–2027) copy was updated |
+| Weekly Lesson Distribution | Lesson Distribution - - Grade 6 | PDF | in repo at `grade-6/english/W12-lesson-distribution-grade-6.pdf` — same name; cannot tell if School Portal (2026–2027) copy was updated |
 
 ## English OL
 
@@ -138,9 +138,9 @@ Course `425277954369559868` · 3 rows · index gaps: none
 
 | Folder | Item | Type | Status |
 |---|---|---|---|
-| (top level) | Gr. 6 Assessment Book Term 1 | PDF | in repo at `grade-6/english/sources/assessments/grade-6-assessment-book-term-1.pdf` |
+| (top level) | Gr. 6 Assessment Book Term 1 | PDF | in repo at `grade-6/english/A02-grade-6-assessment-book-term-1.pdf` |
 | (top level) | Gr. 6 O Level Book Term 1 | PDF | in repo as split parts: `grade-6/english/B02-ol-grade-6-o-level-book-term-1.pdf` (via `docs/provenance/large-originals.json`) |
-| (top level) | Gr. 6 Assessment Book 26 27- Model Answers up to Unit 3 Lesson 3 | PDF | in repo as split parts: `grade-6/english/sources/model-answers/ol-assessment-book-model-answers-unit3-lesson3.pdf` (via `docs/provenance/large-originals.json`) — renamed; matched by name only, uncertain |
+| (top level) | Gr. 6 Assessment Book 26 27- Model Answers up to Unit 3 Lesson 3 | PDF | in repo as split parts: `grade-6/english/M06-ol-assessment-book-model-answers-unit3-lesson3.pdf` (via `docs/provenance/large-originals.json`) — renamed; matched by name only, uncertain |
 
 ## Mathematics
 
@@ -155,26 +155,26 @@ Course `425277957011971390` · 47 rows · index gaps: none
 | Weekly Covered Material / Hw | Homework 27/9/2026 Solve the uploaded sheet ‘grade 6 sheet 1’ for tomorrow. Thank you | Note | note text (not kept in the repo) |
 | Weekly Covered Material / Hw | Homework for 6B and Grade 6 Pages 1 to 4 in the workbook for Sunday 27/9/2026 | Note | note text (not kept in the repo) |
 | (top level) | **Extra Sheets** | Folder (5 items) | — |
-| Extra Sheets | Revision Sheet (2) - Week (1) | PDF | in repo at `grade-6/mathematics/sources/revision/revision-sheet-2-week-1.pdf` |
-| Extra Sheets | Revision Sheet (1) - Week (1) | PDF | in repo at `grade-6/mathematics/sources/revision/revision-sheet-1-week-1.pdf` |
-| Extra Sheets | Worksheet (1) - Week (2) | PDF | in repo at `grade-6/mathematics/sources/revision/worksheet-1-week-2.pdf` |
-| Extra Sheets | October Revision Sheet | PDF | in repo at `grade-6/mathematics/sources/revision/2026-10/october-revision-sheet.pdf` |
+| Extra Sheets | Revision Sheet (2) - Week (1) | PDF | in repo at `grade-6/mathematics/R08-revision-sheet-2-week-1.pdf` |
+| Extra Sheets | Revision Sheet (1) - Week (1) | PDF | in repo at `grade-6/mathematics/R07-revision-sheet-1-week-1.pdf` |
+| Extra Sheets | Worksheet (1) - Week (2) | PDF | in repo at `grade-6/mathematics/R09-worksheet-1-week-2.pdf` |
+| Extra Sheets | October Revision Sheet | PDF | in repo at `grade-6/mathematics/R05-2026-10-october-revision-sheet.pdf` |
 | Extra Sheets | Modified Model Answer of October Revision Sheet | PDF | in repo at `grade-6/mathematics/R01-2026-10-model-answer-october-revision-sheet.pdf` — uncertain: repo copy may be the pre-"Modified" version |
 | (top level) | **Classes 6C, 6F and Grade 6** | Folder (23 items) | — |
 | Classes 6C, 6F and Grade 6 | **1st Day at School** | Folder (3 items) | — |
-| Classes 6C, 6F and Grade 6 / 1st Day at School | 1st Day at School (Mona Gehad) | Presentation | in repo at `grade-6/mathematics/sources/weekly/week-01/1st-day-at-school-mona-gehad.pptx` |
+| Classes 6C, 6F and Grade 6 / 1st Day at School | 1st Day at School (Mona Gehad) | Presentation | in repo at `grade-6/mathematics/W02-week-01-1st-day-at-school-mona-gehad.pptx` |
 | Classes 6C, 6F and Grade 6 / 1st Day at School | School is Cool Crosswords - Week (1) | Image | in repo at `grade-6/mathematics/W01-week-01-school-is-cool-crosswords-week-1.jpeg` |
-| Classes 6C, 6F and Grade 6 / 1st Day at School | Crosswords - General Revision - Week (1) | PDF | in repo at `grade-6/mathematics/sources/weekly/week-01/crosswords-general-revision-week-1.pdf` |
+| Classes 6C, 6F and Grade 6 / 1st Day at School | Crosswords - General Revision - Week (1) | PDF | in repo at `grade-6/mathematics/W03-week-01-crosswords-general-revision-week-1.pdf` |
 | Classes 6C, 6F and Grade 6 | **Week (2) - From Sunday (20/9/2026) till Thursday (24/9/2026)** | Folder (4 items) | — |
-| Classes 6C, 6F and Grade 6 / Week (2) - From Sunday (20/9/2026) till Thursday (24/9/2026) | Divisibility PPT Presentation - Monday (21/9/2026) - Week (2) | Presentation | in repo at `grade-6/mathematics/sources/weekly/week-02/divisibility-slides.pptx` |
-| Classes 6C, 6F and Grade 6 / Week (2) - From Sunday (20/9/2026) till Thursday (24/9/2026) | Divisibility Rules in Math Classwork Copybook - Monday (21/9/2026) - Week (2) | Word Document | in repo at `grade-6/mathematics/sources/weekly/week-02/divisibility-rules.docx` |
-| Classes 6C, 6F and Grade 6 / Week (2) - From Sunday (20/9/2026) till Thursday (24/9/2026) | Divisibility Extra Sheet in Math Classwork Copybook - Monday (21/9/2026) - Week (2) | PDF | in repo at `grade-6/mathematics/sources/weekly/week-02/divisibility-extra-sheet.pdf` |
-| Classes 6C, 6F and Grade 6 / Week (2) - From Sunday (20/9/2026) till Thursday (24/9/2026) | Divisibility Rules - Activity Sheet in Math Classwork Copybook - Tuesday (22/9/2026) - Week (2) | PDF | in repo at `grade-6/mathematics/sources/weekly/week-02/divisibility-rules-activity-sheet.pdf` |
+| Classes 6C, 6F and Grade 6 / Week (2) - From Sunday (20/9/2026) till Thursday (24/9/2026) | Divisibility PPT Presentation - Monday (21/9/2026) - Week (2) | Presentation | in repo at `grade-6/mathematics/W07-week-02-divisibility-slides.pptx` |
+| Classes 6C, 6F and Grade 6 / Week (2) - From Sunday (20/9/2026) till Thursday (24/9/2026) | Divisibility Rules in Math Classwork Copybook - Monday (21/9/2026) - Week (2) | Word Document | in repo at `grade-6/mathematics/W06-week-02-divisibility-rules.docx` |
+| Classes 6C, 6F and Grade 6 / Week (2) - From Sunday (20/9/2026) till Thursday (24/9/2026) | Divisibility Extra Sheet in Math Classwork Copybook - Monday (21/9/2026) - Week (2) | PDF | in repo at `grade-6/mathematics/W04-week-02-divisibility-extra-sheet.pdf` |
+| Classes 6C, 6F and Grade 6 / Week (2) - From Sunday (20/9/2026) till Thursday (24/9/2026) | Divisibility Rules - Activity Sheet in Math Classwork Copybook - Tuesday (22/9/2026) - Week (2) | PDF | in repo at `grade-6/mathematics/W05-week-02-divisibility-rules-activity-sheet.pdf` |
 | Classes 6C, 6F and Grade 6 | **Week (4) - From Sunday (4/10/2026) till Wednesday (7/10/2026)** | Folder (1 item) | — |
-| Classes 6C, 6F and Grade 6 / Week (4) - From Sunday (4/10/2026) till Wednesday (7/10/2026) | Integers - Activity Sheet - Wednesday (7/10/2026) | PDF | in repo at `grade-6/mathematics/sources/revision/integers-activity-sheet.pdf` — shortened name |
+| Classes 6C, 6F and Grade 6 / Week (4) - From Sunday (4/10/2026) till Wednesday (7/10/2026) | Integers - Activity Sheet - Wednesday (7/10/2026) | PDF | in repo at `grade-6/mathematics/R06-integers-activity-sheet.pdf` — shortened name |
 | Classes 6C, 6F and Grade 6 | **Week (7) - From Sunday (25/10/2026) till Thursday (29/10/2026)** | Folder (2 items) | — |
-| Classes 6C, 6F and Grade 6 / Week (7) - From Sunday (25/10/2026) till Thursday (29/10/2026) | Activity (1) - Monday (26/10/2026) | PDF | in repo at `grade-6/mathematics/sources/weekly/week-07/activity-1-monday-26-10-2026.pdf` — downloaded 2026-11-14 |
-| Classes 6C, 6F and Grade 6 / Week (7) - From Sunday (25/10/2026) till Thursday (29/10/2026) | Activity (2) - Monday (26/10/2026) | PDF | in repo at `grade-6/mathematics/sources/weekly/week-07/activity-2-monday-26-10-2026.pdf` — downloaded 2026-11-14 |
+| Classes 6C, 6F and Grade 6 / Week (7) - From Sunday (25/10/2026) till Thursday (29/10/2026) | Activity (1) - Monday (26/10/2026) | PDF | in repo at `grade-6/mathematics/W08-week-07-activity-1-monday-26-10-2026.pdf` — downloaded 2026-11-14 |
+| Classes 6C, 6F and Grade 6 / Week (7) - From Sunday (25/10/2026) till Thursday (29/10/2026) | Activity (2) - Monday (26/10/2026) | PDF | in repo at `grade-6/mathematics/W09-week-07-activity-2-monday-26-10-2026.pdf` — downloaded 2026-11-14 |
 | Classes 6C, 6F and Grade 6 | **Weekly Material Covered** | Folder (9 items) | — |
 | Classes 6C, 6F and Grade 6 / Weekly Material Covered | Weekly Math Material Covered Week: Week (1) - General Revision on some topics from Primary | Note | note text (not kept in the repo) |
 | Classes 6C, 6F and Grade 6 / Weekly Material Covered | Weekly Math Material Covered Week: Week (2) Dates: Sunday, September 29, 2026 – Thursday,  | Note | note text (not kept in the repo) |
@@ -190,11 +190,11 @@ Course `425277957011971390` · 47 rows · index gaps: none
 | Classes 6C, 6F and Grade 6 / Weekly Assessments' Study Guide | Study Guide for Weekly Assessment Two Assessment Date: Monday, October 5, 2026 Topics Cove | Note | note text (not kept in the repo) |
 | Classes 6C, 6F and Grade 6 / Weekly Assessments' Study Guide | Study Guide for Weekly Assessment 3 Assessment Date: Monday, October 12, 2026 Topics Cover | Note | note text (not kept in the repo) |
 | Classes 6C, 6F and Grade 6 | **HW. Binder Model Answers** | Folder (1 item) | — |
-| Classes 6C, 6F and Grade 6 / HW. Binder Model Answers | Model Answer - Unit (1) - Lessons (1-3) | PDF | in repo at `grade-6/mathematics/sources/model-answers/model-answer-unit-1-lessons-1-3.pdf` |
+| Classes 6C, 6F and Grade 6 / HW. Binder Model Answers | Model Answer - Unit (1) - Lessons (1-3) | PDF | in repo at `grade-6/mathematics/M03-model-answer-unit-1-lessons-1-3.pdf` |
 | (top level) | Weekly Assessment (3) | LE (assessment entry) | not a file |
 | (top level) | **Binders** | Folder (2 items) | — |
-| Binders | Prim 6 Classwork Binder 1st term 2026-2027 | PDF | in repo at `grade-6/mathematics/sources/books/grade-6-classwork-binder-1st-term-2026-2027.pdf` |
-| Binders | Prim 6 homework Binder 1st term 2026-2027 | PDF | in repo at `grade-6/mathematics/sources/books/grade-6-homework-binder-term1-2026-2027.pdf` — renamed |
+| Binders | Prim 6 Classwork Binder 1st term 2026-2027 | PDF | in repo at `grade-6/mathematics/B02-grade-6-classwork-binder-1st-term-2026-2027.pdf` |
+| Binders | Prim 6 homework Binder 1st term 2026-2027 | PDF | in repo at `grade-6/mathematics/B03-grade-6-homework-binder-term1-2026-2027.pdf` — renamed |
 
 ## Religion
 
@@ -203,7 +203,7 @@ Course `425277962779139394` · 2 rows · index gaps: none
 | Folder | Item | Type | Status |
 |---|---|---|---|
 | (top level) | **مصادر التربية الدينية الإسلامية** | Folder (1 item) | — |
-| مصادر التربية الدينية الإسلامية | Islamic_Education_Primary6_T1 | PDF | in repo at `grade-6/religion/sources/books/islamic-education-grade-6-t1.pdf` |
+| مصادر التربية الدينية الإسلامية | Islamic_Education_Primary6_T1 | PDF | in repo at `grade-6/religion/B01-islamic-education-grade-6-t1.pdf` |
 
 ## Science
 
@@ -215,20 +215,20 @@ Course `425277964196814147` · 18 rows · index gaps: none
 | First term | **First term booklet** | Folder (15 items) | — |
 | First term / First term booklet | performance task and Assessments science g6 1st term 2027 | PDF | UNCERTAIN — repo has the Ministry download `grade-6/science/A01-ministry-science-en-grade-6-t1-assmt.pdf` (split parts); not verified to be the same file as the school upload |
 | First term / First term booklet | **Model answers** | Folder (12 items) | — |
-| First term / First term booklet / Model answers | chapter 4 model answers | PDF | in repo at `grade-6/science/sources/model-answers/chapter-4-model-answers.pdf` — downloaded 2026-11-14 |
-| First term / First term booklet / Model answers | Monthly_Exam_1_Model_Answers_ | PDF | in repo at `grade-6/science/sources/model-answers/monthly-exam-1-model-answers.pdf` |
-| First term / First term booklet / Model answers | 4th week assessment model answers | PDF | in repo at `grade-6/science/sources/model-answers/4th-week-assessment-model-answers.pdf` — renamed |
-| First term / First term booklet / Model answers | Assessment book homework p. 19 model answers | PDF | in repo at `grade-6/science/sources/model-answers/assessment-book-homework-p19-model-answers.pdf` — renamed |
-| First term / First term booklet / Model answers | Assessment book homework page 14 & 15 | PDF | in repo at `grade-6/science/sources/model-answers/assessment-book-homework-page-14-15.pdf` |
-| First term / First term booklet / Model answers | model answers of the 3rd weekly assessment | PDF | in repo at `grade-6/science/sources/model-answers/model-answers-of-the-3rd-weekly-assessment.pdf` |
-| First term / First term booklet / Model answers | Assessment book homework page 9 model answers | PDF | in repo at `grade-6/science/sources/model-answers/assessment-book-homework-p9-model-answers.pdf` — renamed |
-| First term / First term booklet / Model answers | 2nd week assessment model answers | PDF | in repo at `grade-6/science/sources/model-answers/2nd-week-assessment-model-answers.pdf` — renamed |
-| First term / First term booklet / Model answers | chapter 3 homework model answers | PDF | in repo at `grade-6/science/sources/model-answers/chapter-3-homework-model-answers.pdf` |
-| First term / First term booklet / Model answers | chapter 2 Homework Model Answers | PDF | in repo at `grade-6/science/sources/model-answers/chapter2-homework-model-answers.pdf` — renamed |
-| First term / First term booklet / Model answers | chapter 1 Homework Model Answers | PDF | in repo at `grade-6/science/sources/model-answers/chapter1-homework-model-answers.pdf` — renamed |
-| First term / First term booklet / Model answers | Assessment book model answers P. 4&5 | PDF | in repo at `grade-6/science/sources/model-answers/assessment-book-model-answers-p-4-5.pdf` |
+| First term / First term booklet / Model answers | chapter 4 model answers | PDF | in repo at `grade-6/science/M11-chapter-4-model-answers.pdf` — downloaded 2026-11-14 |
+| First term / First term booklet / Model answers | Monthly_Exam_1_Model_Answers_ | PDF | in repo at `grade-6/science/M13-monthly-exam-1-model-answers.pdf` |
+| First term / First term booklet / Model answers | 4th week assessment model answers | PDF | in repo at `grade-6/science/M03-4th-week-assessment-model-answers.pdf` — renamed |
+| First term / First term booklet / Model answers | Assessment book homework p. 19 model answers | PDF | in repo at `grade-6/science/M05-assessment-book-homework-p19-model-answers.pdf` — renamed |
+| First term / First term booklet / Model answers | Assessment book homework page 14 & 15 | PDF | in repo at `grade-6/science/M06-assessment-book-homework-page-14-15.pdf` |
+| First term / First term booklet / Model answers | model answers of the 3rd weekly assessment | PDF | in repo at `grade-6/science/M12-model-answers-of-the-3rd-weekly-assessment.pdf` |
+| First term / First term booklet / Model answers | Assessment book homework page 9 model answers | PDF | in repo at `grade-6/science/M04-assessment-book-homework-p9-model-answers.pdf` — renamed |
+| First term / First term booklet / Model answers | 2nd week assessment model answers | PDF | in repo at `grade-6/science/M02-2nd-week-assessment-model-answers.pdf` — renamed |
+| First term / First term booklet / Model answers | chapter 3 homework model answers | PDF | in repo at `grade-6/science/M10-chapter-3-homework-model-answers.pdf` |
+| First term / First term booklet / Model answers | chapter 2 Homework Model Answers | PDF | in repo at `grade-6/science/M09-chapter2-homework-model-answers.pdf` — renamed |
+| First term / First term booklet / Model answers | chapter 1 Homework Model Answers | PDF | in repo at `grade-6/science/M08-chapter1-homework-model-answers.pdf` — renamed |
+| First term / First term booklet / Model answers | Assessment book model answers P. 4&5 | PDF | in repo at `grade-6/science/M07-assessment-book-model-answers-p-4-5.pdf` |
 | First term / First term booklet | primary 6 first term binder | PDF | in repo at `grade-6/science/B02-science-grade-6-t1-mls-binder.pdf` — renamed; matched by name only, uncertain |
-| First term / First term booklet | investigating the effect of saliva on starch | PDF | in repo at `grade-6/science/sources/revision/investigating-the-effect-of-saliva-on-starch.pdf` |
+| First term / First term booklet | investigating the effect of saliva on starch | PDF | in repo at `grade-6/science/R01-investigating-the-effect-of-saliva-on-starch.pdf` |
 
 ## Social Studies
 
@@ -237,24 +237,24 @@ Course `425277965639654724` · 21 rows · index gaps: none
 | Folder | Item | Type | Status |
 |---|---|---|---|
 | (top level) | **الاسبوع الثاني 20 سبتمبر - 24 سبتمر 2026** | Folder (2 items) | — |
-| الاسبوع الثاني 20 سبتمبر - 24 سبتمر 2026 | الدرس الأول : وطننا العربي - الموقع و الاهمية | PDF | in repo at `grade-6/social-studies/sources/weekly/week-02/lesson-1-location.pdf` |
-| الاسبوع الثاني 20 سبتمبر - 24 سبتمر 2026 | التقييم الاول الوطن العربي الموقع و الاهمية | PDF | in repo at `grade-6/social-studies/sources/weekly/week-02/assessment-1-location.pdf` |
+| الاسبوع الثاني 20 سبتمبر - 24 سبتمر 2026 | الدرس الأول : وطننا العربي - الموقع و الاهمية | PDF | in repo at `grade-6/social-studies/W05-week-02-lesson-1-location.pdf` |
+| الاسبوع الثاني 20 سبتمبر - 24 سبتمر 2026 | التقييم الاول الوطن العربي الموقع و الاهمية | PDF | in repo at `grade-6/social-studies/W04-week-02-assessment-1-location.pdf` |
 | (top level) | **اطلس خرائط الوطن العربي** | Folder (1 item) | — |
-| اطلس خرائط الوطن العربي | اطلس الخرائط االدرس الاول | PDF | in repo at `grade-6/social-studies/sources/books/atlas-lesson-1.pdf` |
+| اطلس خرائط الوطن العربي | اطلس الخرائط االدرس الاول | PDF | in repo at `grade-6/social-studies/B02-atlas-lesson-1.pdf` |
 | (top level) | **الاسبوع الثالث / من 27 سبتمبر الي 1 اكتوبر 2026** | Folder (2 items) | — |
 | الاسبوع الثالث / من 27 سبتمبر الي 1 اكتوبر 2026 | الدرس الثاني / تضاريس وطننا العربي | PDF | in repo at `grade-6/social-studies/W01-week3-lesson2-arab-world-terrain.pdf` — renamed; matched by name only, uncertain |
-| الاسبوع الثالث / من 27 سبتمبر الي 1 اكتوبر 2026 | اطلس الخرائط الدرس الثاني | PDF | in repo at `grade-6/social-studies/sources/books/atlas-lesson-2.pdf` |
+| الاسبوع الثالث / من 27 سبتمبر الي 1 اكتوبر 2026 | اطلس الخرائط الدرس الثاني | PDF | in repo at `grade-6/social-studies/B03-atlas-lesson-2.pdf` |
 | (top level) | **الاسبوع الرابع / من 4 اكتوبر الي 7 اكتوبر 2026** | Folder (1 item) | — |
-| الاسبوع الرابع / من 4 اكتوبر الي 7 اكتوبر 2026 | وطننا العربي المناخ و النبات الطبيعي | PDF | in repo as split parts: `grade-6/social-studies/sources/weekly/week-04/climate-and-vegetation.pdf` (via `docs/provenance/large-originals.json`) |
+| الاسبوع الرابع / من 4 اكتوبر الي 7 اكتوبر 2026 | وطننا العربي المناخ و النبات الطبيعي | PDF | in repo as split parts: `grade-6/social-studies/W06-week-04-climate-and-vegetation.pdf` (via `docs/provenance/large-originals.json`) |
 | (top level) | **الاسبوع الخامس من 11 اكتوبر الي 15 اكتوبر 2026** | Folder (1 item) | — |
 | الاسبوع الخامس من 11 اكتوبر الي 15 اكتوبر 2026 | درس التحديات البيئية | PDF | in repo as split parts: `grade-6/social-studies/W02-week-05-environmental-challenges.pdf` (via `docs/provenance/large-originals.json`) |
 | (top level) | **اجابات اسئلة كتاب الوزارة اول 3 دروس من الوحدة الاولي** | Folder (2 items) | — |
-| اجابات اسئلة كتاب الوزارة اول 3 دروس من الوحدة الاولي | اجابة درس تضاريس الوطن العربي و درس المناخ و النبات | PDF | in repo at `grade-6/social-studies/sources/model-answers/terrain-and-climate-answers.pdf` |
-| اجابات اسئلة كتاب الوزارة اول 3 دروس من الوحدة الاولي | حل اسئلة الدرس الاول الموقع و الأهمية ( الوطن العربي) | PDF | in repo at `grade-6/social-studies/sources/model-answers/lesson-1-location-answers.pdf` |
+| اجابات اسئلة كتاب الوزارة اول 3 دروس من الوحدة الاولي | اجابة درس تضاريس الوطن العربي و درس المناخ و النبات | PDF | in repo at `grade-6/social-studies/M02-terrain-and-climate-answers.pdf` |
+| اجابات اسئلة كتاب الوزارة اول 3 دروس من الوحدة الاولي | حل اسئلة الدرس الاول الموقع و الأهمية ( الوطن العربي) | PDF | in repo at `grade-6/social-studies/M01-lesson-1-location-answers.pdf` |
 | (top level) | **الاسبوع السادس : من 18 اكتوبر الي 22 اكتوبر 2026** | Folder (1 item) | — |
 | الاسبوع السادس : من 18 اكتوبر الي 22 اكتوبر 2026 | الاول بالوحدة الثانية شبه الجزيرة العربية قبل و بعد ظهور الاسلام | PDF | in repo at `grade-6/social-studies/W03-week-06-unit-2-lesson-1-arabian-peninsula.pdf` — downloaded 2026-11-14 |
 | (top level) | **الاسبوع السابع : من 25 اكتوبر الي 29 من اكتوبر 2026** | Folder (1 item) | — |
-| الاسبوع السابع : من 25 اكتوبر الي 29 من اكتوبر 2026 | الهجرة و عالمية الدعوة | PDF | in repo at `grade-6/social-studies/sources/weekly/week-07/hijra-and-universal-call.pdf` — downloaded 2026-11-14 |
+| الاسبوع السابع : من 25 اكتوبر الي 29 من اكتوبر 2026 | الهجرة و عالمية الدعوة | PDF | in repo at `grade-6/social-studies/W07-week-07-hijra-and-universal-call.pdf` — downloaded 2026-11-14 |
 | (top level) | **الاسبوع الثامن : من 1 نوفمبر الي 5 نوفمبر 2026** | Folder (1 item) | — |
-| الاسبوع الثامن : من 1 نوفمبر الي 5 نوفمبر 2026 | انجازات الخلفاء الراشدين | PDF | in repo at `grade-6/social-studies/sources/weekly/week-08/rightly-guided-caliphs-achievements.pdf` — downloaded 2026-11-14 |
+| الاسبوع الثامن : من 1 نوفمبر الي 5 نوفمبر 2026 | انجازات الخلفاء الراشدين | PDF | in repo at `grade-6/social-studies/W08-week-08-rightly-guided-caliphs-achievements.pdf` — downloaded 2026-11-14 |
 
