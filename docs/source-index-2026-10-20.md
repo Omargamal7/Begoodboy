@@ -148,11 +148,11 @@ The historical 18 October catalogue contains 145 source records and 25 observed 
 | grade-6 | mathematics | `grade-6/mathematics/sources/revision/integers-activity-sheet.pdf` | repository_blob | not matched | not transferred here |
 | grade-6 | mathematics | `grade-6/mathematics/sources/books/grade-6-classwork-binder-1st-term-2026-2027.pdf` | repository_blob | exact | not transferred here |
 | grade-6 | mathematics | `grade-6/mathematics/sources/model-answers/model-answer-unit-1-lessons-1-3.pdf` | repository_blob | not matched | not transferred here |
-| grade-6 | mathematics | `grade-6/mathematics/sources/revision/2026-10/model-answer-october-revision-sheet.pdf` | repository_blob | exact | verified original |
+| grade-6 | mathematics | `grade-6/mathematics/R01-2026-10-model-answer-october-revision-sheet.pdf` | repository_blob | exact | verified original |
 | grade-6 | mathematics | `grade-6/mathematics/sources/revision/2026-10/october-revision-sheet.pdf` | repository_blob | exact | verified original |
 | grade-6 | mathematics | `grade-6/mathematics/sources/weekly/week-01/1st-day-at-school-mona-gehad.pptx` | repository_blob | not matched | not transferred here |
 | grade-6 | mathematics | `grade-6/mathematics/sources/weekly/week-01/crosswords-general-revision-week-1.pdf` | repository_blob | not matched | not transferred here |
-| grade-6 | mathematics | `grade-6/mathematics/sources/weekly/week-01/school-is-cool-crosswords-week-1.jpeg` | repository_blob | not matched | not transferred here |
+| grade-6 | mathematics | `grade-6/mathematics/W01-week-01-school-is-cool-crosswords-week-1.jpeg` | repository_blob | not matched | not transferred here |
 | grade-6 | mathematics | `grade-6/mathematics/sources/weekly/week-02/divisibility-extra-sheet.pdf` | repository_blob | not matched | not transferred here |
 | grade-6 | mathematics | `grade-6/mathematics/sources/weekly/week-02/divisibility-slides.pptx` | repository_blob | not matched | not transferred here |
 | grade-6 | mathematics | `grade-6/mathematics/sources/weekly/week-02/divisibility-rules-activity-sheet.pdf` | repository_blob | not matched | not transferred here |
@@ -180,7 +180,7 @@ The historical 18 October catalogue contains 145 source records and 25 observed 
 | grade-6 | social-studies | `grade-6/social-studies/sources/books/atlas-lesson-2.pdf` | repository_blob | exact | not transferred here |
 | grade-6 | social-studies | `grade-6/social-studies/sources/weekly/week-02/assessment-1-location.pdf` | repository_blob | exact | not transferred here |
 | grade-6 | social-studies | `grade-6/social-studies/sources/weekly/week-02/lesson-1-location.pdf` | repository_blob | not matched | not transferred here |
-| grade-6 | social-studies | `grade-6/social-studies/sources/weekly/week-05/environmental-challenges.pdf` | repository_parts | not matched | not transferred here |
+| grade-6 | social-studies | `grade-6/social-studies/W02-week-05-environmental-challenges.pdf` | repository_parts | not matched | not transferred here |
 | grade-6 | social-studies | `grade-6/social-studies/sources/weekly/week-04/climate-and-vegetation.pdf` | repository_parts | not matched | not transferred here |
 | shared | school | `sources/shared/school/announcements/2026-10-07-general-assembly.jpeg` | repository_blob | not matched | not transferred here |
 | shared | school | `shared/school/sources/Back_to_School_Guide_2026-27.pdf` | repository_parts | not matched | not transferred here |

@@ -6,7 +6,7 @@ Checked: 1 December 2026. Page: `grade-6/science/assessments/2026-12-02-monthly-
 
 - School list: `grade-6/schedules/sources/toddle/Items to be revised for November 2026 Primary 6_484554.pdf`. Science: Chapter 4 Circulation and Excretion, Chapter 5 Photosynthesis, Chapter 6 Transpiration of water in plants, Chapter 7 Food Chain. Binder pages 27 to 52.
 - Timetable: `grade-6/schedules/sources/toddle/Primary 6 Monthly Tests November 2026_050843.pdf`. Wednesday 2/12/2026, Science, 2nd session.
-- Binder: `grade-6/science/sources/books/science-grade-6-t1-mls-binder.pdf`. Printed page = PDF page for this binder.
+- Binder: `grade-6/science/B02-science-grade-6-t1-mls-binder.pdf`. Printed page = PDF page for this binder.
 
 ## How the pages were checked
 

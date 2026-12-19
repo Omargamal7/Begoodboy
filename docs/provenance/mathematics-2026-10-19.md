@@ -27,7 +27,7 @@ The first five are grouped as a decimal-understanding assessment, and the final 
 The archived teacher notes explicitly identify Unit 1 Lesson 1 (divisibility), Lesson 2 (prime factors, including Venn diagrams), and Lesson 3 (expressions using GCF). The weekly assessments of 28 September and 5 October covered those topics. The original school worksheets and answer keys are available in the source archive:
 
 - [October revision worksheet](../../grade-6/mathematics/sources/revision/2026-10/october-revision-sheet.pdf)
-- [School model answers](../../grade-6/mathematics/sources/revision/2026-10/model-answer-october-revision-sheet.pdf)
+- [School model answers](../../grade-6/mathematics/R01-2026-10-model-answer-october-revision-sheet.pdf)
 - [Classwork binder](../../grade-6/mathematics/sources/books/grade-6-classwork-binder-1st-term-2026-2027.pdf)
 - [Homework binder](../../grade-6/mathematics/sources/books/grade-6-homework-binder-term1-2026-2027.pdf)
 

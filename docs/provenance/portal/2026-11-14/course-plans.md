@@ -159,11 +159,11 @@ Course `425277957011971390` · 47 rows · index gaps: none
 | Extra Sheets | Revision Sheet (1) - Week (1) | PDF | in repo at `grade-6/mathematics/sources/revision/revision-sheet-1-week-1.pdf` |
 | Extra Sheets | Worksheet (1) - Week (2) | PDF | in repo at `grade-6/mathematics/sources/revision/worksheet-1-week-2.pdf` |
 | Extra Sheets | October Revision Sheet | PDF | in repo at `grade-6/mathematics/sources/revision/2026-10/october-revision-sheet.pdf` |
-| Extra Sheets | Modified Model Answer of October Revision Sheet | PDF | in repo at `grade-6/mathematics/sources/revision/2026-10/model-answer-october-revision-sheet.pdf` — uncertain: repo copy may be the pre-"Modified" version |
+| Extra Sheets | Modified Model Answer of October Revision Sheet | PDF | in repo at `grade-6/mathematics/R01-2026-10-model-answer-october-revision-sheet.pdf` — uncertain: repo copy may be the pre-"Modified" version |
 | (top level) | **Classes 6C, 6F and Grade 6** | Folder (23 items) | — |
 | Classes 6C, 6F and Grade 6 | **1st Day at School** | Folder (3 items) | — |
 | Classes 6C, 6F and Grade 6 / 1st Day at School | 1st Day at School (Mona Gehad) | Presentation | in repo at `grade-6/mathematics/sources/weekly/week-01/1st-day-at-school-mona-gehad.pptx` |
-| Classes 6C, 6F and Grade 6 / 1st Day at School | School is Cool Crosswords - Week (1) | Image | in repo at `grade-6/mathematics/sources/weekly/week-01/school-is-cool-crosswords-week-1.jpeg` |
+| Classes 6C, 6F and Grade 6 / 1st Day at School | School is Cool Crosswords - Week (1) | Image | in repo at `grade-6/mathematics/W01-week-01-school-is-cool-crosswords-week-1.jpeg` |
 | Classes 6C, 6F and Grade 6 / 1st Day at School | Crosswords - General Revision - Week (1) | PDF | in repo at `grade-6/mathematics/sources/weekly/week-01/crosswords-general-revision-week-1.pdf` |
 | Classes 6C, 6F and Grade 6 | **Week (2) - From Sunday (20/9/2026) till Thursday (24/9/2026)** | Folder (4 items) | — |
 | Classes 6C, 6F and Grade 6 / Week (2) - From Sunday (20/9/2026) till Thursday (24/9/2026) | Divisibility PPT Presentation - Monday (21/9/2026) - Week (2) | Presentation | in repo at `grade-6/mathematics/sources/weekly/week-02/divisibility-slides.pptx` |
@@ -213,7 +213,7 @@ Course `425277964196814147` · 18 rows · index gaps: none
 |---|---|---|---|
 | (top level) | **First term** | Folder (15 items) | — |
 | First term | **First term booklet** | Folder (15 items) | — |
-| First term / First term booklet | performance task and Assessments science g6 1st term 2027 | PDF | UNCERTAIN — repo has the Ministry download `grade-6/science/sources/assessments/ministry-science-en-grade-6-t1-assmt.pdf` (split parts); not verified to be the same file as the school upload |
+| First term / First term booklet | performance task and Assessments science g6 1st term 2027 | PDF | UNCERTAIN — repo has the Ministry download `grade-6/science/A01-ministry-science-en-grade-6-t1-assmt.pdf` (split parts); not verified to be the same file as the school upload |
 | First term / First term booklet | **Model answers** | Folder (12 items) | — |
 | First term / First term booklet / Model answers | chapter 4 model answers | PDF | in repo at `grade-6/science/sources/model-answers/chapter-4-model-answers.pdf` — downloaded 2026-11-14 |
 | First term / First term booklet / Model answers | Monthly_Exam_1_Model_Answers_ | PDF | in repo at `grade-6/science/sources/model-answers/monthly-exam-1-model-answers.pdf` |
@@ -227,7 +227,7 @@ Course `425277964196814147` · 18 rows · index gaps: none
 | First term / First term booklet / Model answers | chapter 2 Homework Model Answers | PDF | in repo at `grade-6/science/sources/model-answers/chapter2-homework-model-answers.pdf` — renamed |
 | First term / First term booklet / Model answers | chapter 1 Homework Model Answers | PDF | in repo at `grade-6/science/sources/model-answers/chapter1-homework-model-answers.pdf` — renamed |
 | First term / First term booklet / Model answers | Assessment book model answers P. 4&5 | PDF | in repo at `grade-6/science/sources/model-answers/assessment-book-model-answers-p-4-5.pdf` |
-| First term / First term booklet | primary 6 first term binder | PDF | in repo at `grade-6/science/sources/books/science-grade-6-t1-mls-binder.pdf` — renamed; matched by name only, uncertain |
+| First term / First term booklet | primary 6 first term binder | PDF | in repo at `grade-6/science/B02-science-grade-6-t1-mls-binder.pdf` — renamed; matched by name only, uncertain |
 | First term / First term booklet | investigating the effect of saliva on starch | PDF | in repo at `grade-6/science/sources/revision/investigating-the-effect-of-saliva-on-starch.pdf` |
 
 ## Social Studies
@@ -242,17 +242,17 @@ Course `425277965639654724` · 21 rows · index gaps: none
 | (top level) | **اطلس خرائط الوطن العربي** | Folder (1 item) | — |
 | اطلس خرائط الوطن العربي | اطلس الخرائط االدرس الاول | PDF | in repo at `grade-6/social-studies/sources/books/atlas-lesson-1.pdf` |
 | (top level) | **الاسبوع الثالث / من 27 سبتمبر الي 1 اكتوبر 2026** | Folder (2 items) | — |
-| الاسبوع الثالث / من 27 سبتمبر الي 1 اكتوبر 2026 | الدرس الثاني / تضاريس وطننا العربي | PDF | in repo at `grade-6/social-studies/sources/weekly/week3-lesson2-arab-world-terrain.pdf` — renamed; matched by name only, uncertain |
+| الاسبوع الثالث / من 27 سبتمبر الي 1 اكتوبر 2026 | الدرس الثاني / تضاريس وطننا العربي | PDF | in repo at `grade-6/social-studies/W01-week3-lesson2-arab-world-terrain.pdf` — renamed; matched by name only, uncertain |
 | الاسبوع الثالث / من 27 سبتمبر الي 1 اكتوبر 2026 | اطلس الخرائط الدرس الثاني | PDF | in repo at `grade-6/social-studies/sources/books/atlas-lesson-2.pdf` |
 | (top level) | **الاسبوع الرابع / من 4 اكتوبر الي 7 اكتوبر 2026** | Folder (1 item) | — |
 | الاسبوع الرابع / من 4 اكتوبر الي 7 اكتوبر 2026 | وطننا العربي المناخ و النبات الطبيعي | PDF | in repo as split parts: `grade-6/social-studies/sources/weekly/week-04/climate-and-vegetation.pdf` (via `docs/provenance/large-originals.json`) |
 | (top level) | **الاسبوع الخامس من 11 اكتوبر الي 15 اكتوبر 2026** | Folder (1 item) | — |
-| الاسبوع الخامس من 11 اكتوبر الي 15 اكتوبر 2026 | درس التحديات البيئية | PDF | in repo as split parts: `grade-6/social-studies/sources/weekly/week-05/environmental-challenges.pdf` (via `docs/provenance/large-originals.json`) |
+| الاسبوع الخامس من 11 اكتوبر الي 15 اكتوبر 2026 | درس التحديات البيئية | PDF | in repo as split parts: `grade-6/social-studies/W02-week-05-environmental-challenges.pdf` (via `docs/provenance/large-originals.json`) |
 | (top level) | **اجابات اسئلة كتاب الوزارة اول 3 دروس من الوحدة الاولي** | Folder (2 items) | — |
 | اجابات اسئلة كتاب الوزارة اول 3 دروس من الوحدة الاولي | اجابة درس تضاريس الوطن العربي و درس المناخ و النبات | PDF | in repo at `grade-6/social-studies/sources/model-answers/terrain-and-climate-answers.pdf` |
 | اجابات اسئلة كتاب الوزارة اول 3 دروس من الوحدة الاولي | حل اسئلة الدرس الاول الموقع و الأهمية ( الوطن العربي) | PDF | in repo at `grade-6/social-studies/sources/model-answers/lesson-1-location-answers.pdf` |
 | (top level) | **الاسبوع السادس : من 18 اكتوبر الي 22 اكتوبر 2026** | Folder (1 item) | — |
-| الاسبوع السادس : من 18 اكتوبر الي 22 اكتوبر 2026 | الاول بالوحدة الثانية شبه الجزيرة العربية قبل و بعد ظهور الاسلام | PDF | in repo at `grade-6/social-studies/sources/weekly/week-06/unit-2-lesson-1-arabian-peninsula.pdf` — downloaded 2026-11-14 |
+| الاسبوع السادس : من 18 اكتوبر الي 22 اكتوبر 2026 | الاول بالوحدة الثانية شبه الجزيرة العربية قبل و بعد ظهور الاسلام | PDF | in repo at `grade-6/social-studies/W03-week-06-unit-2-lesson-1-arabian-peninsula.pdf` — downloaded 2026-11-14 |
 | (top level) | **الاسبوع السابع : من 25 اكتوبر الي 29 من اكتوبر 2026** | Folder (1 item) | — |
 | الاسبوع السابع : من 25 اكتوبر الي 29 من اكتوبر 2026 | الهجرة و عالمية الدعوة | PDF | in repo at `grade-6/social-studies/sources/weekly/week-07/hijra-and-universal-call.pdf` — downloaded 2026-11-14 |
 | (top level) | **الاسبوع الثامن : من 1 نوفمبر الي 5 نوفمبر 2026** | Folder (1 item) | — |
