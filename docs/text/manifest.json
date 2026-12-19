@@ -602,1062 +602,6 @@
     "ocrPages": [],
     "sourceBlob": "5cadea6fba7320b7b813a4f89c7c6fbe97f95383"
   },
-  "grade-5/arabic/sources/books/booklet-term1-complete.pdf": {
-    "sha256": "6ce50fd418d54b6f2550a037661749ab2a9db824e206e4a496dbb328e10e5344",
-    "version": 2,
-    "textPath": "grade-5/arabic/sources/books/booklet-term1-complete.pdf.md",
-    "quality": "check",
-    "pages": [
-      {
-        "page": 1,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 2,
-        "quality": "ok",
-        "method": "vision-llm",
-        "reasons": [],
-        "engine": "claude-cli",
-        "model": "sonnet",
-        "ocrStatus": "verified"
-      },
-      {
-        "page": 3,
-        "quality": "check",
-        "method": "vision-llm",
-        "reasons": [
-          "source-text-clipped"
-        ],
-        "engine": "claude-cli",
-        "model": "sonnet",
-        "ocrStatus": "needs-review"
-      },
-      {
-        "page": 4,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 5,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 6,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 7,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 8,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 9,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 10,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 11,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 12,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 13,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 14,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 15,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 16,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 17,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 18,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 19,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "hybrid-image"
-        ]
-      },
-      {
-        "page": 20,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 21,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 22,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 23,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 24,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 25,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 26,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 27,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 28,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 29,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 30,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "hybrid-image"
-        ]
-      },
-      {
-        "page": 31,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 32,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 33,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 34,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 35,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 36,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 37,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 38,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 39,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 40,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 41,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 42,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "hybrid-image"
-        ]
-      },
-      {
-        "page": 43,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "hybrid-image"
-        ]
-      },
-      {
-        "page": 44,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "hybrid-image"
-        ]
-      },
-      {
-        "page": 45,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "hybrid-image"
-        ]
-      },
-      {
-        "page": 46,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 47,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "hybrid-image"
-        ]
-      },
-      {
-        "page": 48,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "hybrid-image"
-        ]
-      },
-      {
-        "page": 49,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "hybrid-image"
-        ]
-      },
-      {
-        "page": 50,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "hybrid-image"
-        ]
-      },
-      {
-        "page": 51,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 52,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 53,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 54,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "hybrid-image"
-        ]
-      },
-      {
-        "page": 55,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 56,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "hybrid-image"
-        ]
-      },
-      {
-        "page": 57,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 58,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 59,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "hybrid-image"
-        ]
-      },
-      {
-        "page": 60,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 61,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "hybrid-image"
-        ]
-      },
-      {
-        "page": 62,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 63,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "hybrid-image"
-        ]
-      },
-      {
-        "page": 64,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 65,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "hybrid-image"
-        ]
-      },
-      {
-        "page": 66,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 67,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "hybrid-image"
-        ]
-      },
-      {
-        "page": 68,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 69,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "hybrid-image"
-        ]
-      },
-      {
-        "page": 70,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 71,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 72,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 73,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 74,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 75,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 76,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 77,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 78,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 79,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 80,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 81,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 82,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 83,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 84,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 85,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 86,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 87,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 88,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 89,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 90,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 91,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 92,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "hybrid-image"
-        ]
-      },
-      {
-        "page": 93,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 94,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "hybrid-image"
-        ]
-      },
-      {
-        "page": 95,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 96,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "hybrid-image"
-        ]
-      },
-      {
-        "page": 97,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 98,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "hybrid-image"
-        ]
-      },
-      {
-        "page": 99,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 100,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "hybrid-image"
-        ]
-      },
-      {
-        "page": 101,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 102,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "hybrid-image"
-        ]
-      },
-      {
-        "page": 103,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 104,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "hybrid-image"
-        ]
-      },
-      {
-        "page": 105,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 106,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "hybrid-image"
-        ]
-      },
-      {
-        "page": 107,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 108,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "hybrid-image"
-        ]
-      },
-      {
-        "page": 109,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 110,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "hybrid-image"
-        ]
-      },
-      {
-        "page": 111,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 112,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "hybrid-image"
-        ]
-      },
-      {
-        "page": 113,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 114,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "hybrid-image"
-        ]
-      },
-      {
-        "page": 115,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 116,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "hybrid-image"
-        ]
-      },
-      {
-        "page": 117,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 118,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "hybrid-image"
-        ]
-      },
-      {
-        "page": 119,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 120,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "hybrid-image"
-        ]
-      },
-      {
-        "page": 121,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 122,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "hybrid-image"
-        ]
-      },
-      {
-        "page": 123,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 124,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "hybrid-image"
-        ]
-      },
-      {
-        "page": 125,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 126,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "hybrid-image"
-        ]
-      },
-      {
-        "page": 127,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 128,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "hybrid-image"
-        ]
-      },
-      {
-        "page": 129,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 130,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "hybrid-image"
-        ]
-      },
-      {
-        "page": 131,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      }
-    ],
-    "pageMap": null,
-    "ocrPages": [
-      2,
-      3
-    ],
-    "sourceBlob": "80d468cef32f12394efff159d7183602bd408140"
-  },
   "grade-5/arabic/B01-ministry-arabic-language-grade-5-t1.pdf": {
     "sha256": "9d09641b074b40d93ba2d8f9560bc5d91cfe717d80f90fc15d05b8539c5065d8",
     "version": 2,
@@ -3260,6 +2204,1062 @@
     "ocrPages": [],
     "sourceBlob": "9ef0b1a823e014775044d28b1d3d9b45d42a51b7"
   },
+  "grade-5/arabic/sources/books/booklet-term1-complete.pdf": {
+    "sha256": "6ce50fd418d54b6f2550a037661749ab2a9db824e206e4a496dbb328e10e5344",
+    "version": 2,
+    "textPath": "grade-5/arabic/sources/books/booklet-term1-complete.pdf.md",
+    "quality": "check",
+    "pages": [
+      {
+        "page": 1,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 2,
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
+      },
+      {
+        "page": 3,
+        "quality": "check",
+        "method": "vision-llm",
+        "reasons": [
+          "source-text-clipped"
+        ],
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "needs-review"
+      },
+      {
+        "page": 4,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 5,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 6,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 7,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 8,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 9,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 10,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 11,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 12,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 13,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 14,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 15,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 16,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 17,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 18,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 19,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "hybrid-image"
+        ]
+      },
+      {
+        "page": 20,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 21,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 22,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 23,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 24,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 25,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 26,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 27,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 28,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 29,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 30,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "hybrid-image"
+        ]
+      },
+      {
+        "page": 31,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 32,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 33,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 34,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 35,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 36,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 37,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 38,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 39,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 40,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 41,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 42,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "hybrid-image"
+        ]
+      },
+      {
+        "page": 43,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "hybrid-image"
+        ]
+      },
+      {
+        "page": 44,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "hybrid-image"
+        ]
+      },
+      {
+        "page": 45,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "hybrid-image"
+        ]
+      },
+      {
+        "page": 46,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 47,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "hybrid-image"
+        ]
+      },
+      {
+        "page": 48,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "hybrid-image"
+        ]
+      },
+      {
+        "page": 49,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "hybrid-image"
+        ]
+      },
+      {
+        "page": 50,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "hybrid-image"
+        ]
+      },
+      {
+        "page": 51,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 52,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 53,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 54,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "hybrid-image"
+        ]
+      },
+      {
+        "page": 55,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 56,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "hybrid-image"
+        ]
+      },
+      {
+        "page": 57,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 58,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 59,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "hybrid-image"
+        ]
+      },
+      {
+        "page": 60,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 61,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "hybrid-image"
+        ]
+      },
+      {
+        "page": 62,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 63,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "hybrid-image"
+        ]
+      },
+      {
+        "page": 64,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 65,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "hybrid-image"
+        ]
+      },
+      {
+        "page": 66,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 67,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "hybrid-image"
+        ]
+      },
+      {
+        "page": 68,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 69,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "hybrid-image"
+        ]
+      },
+      {
+        "page": 70,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 71,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 72,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 73,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 74,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 75,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 76,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 77,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 78,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 79,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 80,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 81,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 82,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 83,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 84,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 85,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 86,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 87,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 88,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 89,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 90,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 91,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 92,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "hybrid-image"
+        ]
+      },
+      {
+        "page": 93,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 94,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "hybrid-image"
+        ]
+      },
+      {
+        "page": 95,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 96,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "hybrid-image"
+        ]
+      },
+      {
+        "page": 97,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 98,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "hybrid-image"
+        ]
+      },
+      {
+        "page": 99,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 100,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "hybrid-image"
+        ]
+      },
+      {
+        "page": 101,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 102,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "hybrid-image"
+        ]
+      },
+      {
+        "page": 103,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 104,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "hybrid-image"
+        ]
+      },
+      {
+        "page": 105,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 106,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "hybrid-image"
+        ]
+      },
+      {
+        "page": 107,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 108,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "hybrid-image"
+        ]
+      },
+      {
+        "page": 109,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 110,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "hybrid-image"
+        ]
+      },
+      {
+        "page": 111,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 112,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "hybrid-image"
+        ]
+      },
+      {
+        "page": 113,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 114,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "hybrid-image"
+        ]
+      },
+      {
+        "page": 115,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 116,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "hybrid-image"
+        ]
+      },
+      {
+        "page": 117,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 118,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "hybrid-image"
+        ]
+      },
+      {
+        "page": 119,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 120,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "hybrid-image"
+        ]
+      },
+      {
+        "page": 121,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 122,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "hybrid-image"
+        ]
+      },
+      {
+        "page": 123,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 124,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "hybrid-image"
+        ]
+      },
+      {
+        "page": 125,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 126,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "hybrid-image"
+        ]
+      },
+      {
+        "page": 127,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 128,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "hybrid-image"
+        ]
+      },
+      {
+        "page": 129,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 130,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "hybrid-image"
+        ]
+      },
+      {
+        "page": 131,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      }
+    ],
+    "pageMap": null,
+    "ocrPages": [
+      2,
+      3
+    ],
+    "sourceBlob": "80d468cef32f12394efff159d7183602bd408140"
+  },
   "grade-5/arabic/sources/model-answers/textbook-answers-term1.pdf": {
     "sha256": "d6c528184f3bd1048afe1c342b132457daef47041ccf4a43d2ac23339f7f6858",
     "version": 2,
@@ -4745,57 +4745,6 @@
     "ocrPages": [],
     "sourceBlob": "a87acecddbb5a63cbca437a4e4609d1cefbda3af"
   },
-  "grade-5/computer/sources/assessments/evaluation-week-01.docx": {
-    "sha256": "e1ce9317f1045f103993323caff8e0fadca481989f7e2bd017060054f3b2c962",
-    "version": 2,
-    "textPath": "grade-5/computer/sources/assessments/evaluation-week-01.docx.md",
-    "quality": "ok",
-    "pages": [
-      {
-        "page": 1,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      }
-    ],
-    "pageMap": null,
-    "ocrPages": [],
-    "sourceBlob": "c9f2808fee207551c1474e5b5d8a8da7839b9982"
-  },
-  "grade-5/computer/sources/assessments/evaluation-week-02.docx": {
-    "sha256": "ff3c07e633fbd6cdc5df61a9c7f3980f969379d23c5a5a3d770e07b2583b3306",
-    "version": 2,
-    "textPath": "grade-5/computer/sources/assessments/evaluation-week-02.docx.md",
-    "quality": "ok",
-    "pages": [
-      {
-        "page": 1,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      }
-    ],
-    "pageMap": null,
-    "ocrPages": [],
-    "sourceBlob": "edd2e6473a7dc2e1cce4aae41473594b5ed6efb2"
-  },
-  "grade-5/computer/sources/assessments/evaluation-week-03.docx": {
-    "sha256": "8179bfbb1e06951b73aaed19ab81bc23364139c9006c59393c3bd7c23baab332",
-    "version": 2,
-    "textPath": "grade-5/computer/sources/assessments/evaluation-week-03.docx.md",
-    "quality": "ok",
-    "pages": [
-      {
-        "page": 1,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      }
-    ],
-    "pageMap": null,
-    "ocrPages": [],
-    "sourceBlob": "b9a5c36bc097eb763ef6dab4a033ed2c56570ba6"
-  },
   "grade-5/computer/B01-pony-ict-grade-5-term-1.pdf": {
     "sha256": "bf5038a2c13b4c7d2ef519729e4b2947ed159b4b927c03561c0985ab86571f00",
     "version": 2,
@@ -6151,6 +6100,57 @@
     "ocrPages": [],
     "sourceBlob": "0a25976e50b8cd1687e3acafa7527e92c4935ed8"
   },
+  "grade-5/computer/sources/assessments/evaluation-week-01.docx": {
+    "sha256": "e1ce9317f1045f103993323caff8e0fadca481989f7e2bd017060054f3b2c962",
+    "version": 2,
+    "textPath": "grade-5/computer/sources/assessments/evaluation-week-01.docx.md",
+    "quality": "ok",
+    "pages": [
+      {
+        "page": 1,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      }
+    ],
+    "pageMap": null,
+    "ocrPages": [],
+    "sourceBlob": "c9f2808fee207551c1474e5b5d8a8da7839b9982"
+  },
+  "grade-5/computer/sources/assessments/evaluation-week-02.docx": {
+    "sha256": "ff3c07e633fbd6cdc5df61a9c7f3980f969379d23c5a5a3d770e07b2583b3306",
+    "version": 2,
+    "textPath": "grade-5/computer/sources/assessments/evaluation-week-02.docx.md",
+    "quality": "ok",
+    "pages": [
+      {
+        "page": 1,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      }
+    ],
+    "pageMap": null,
+    "ocrPages": [],
+    "sourceBlob": "edd2e6473a7dc2e1cce4aae41473594b5ed6efb2"
+  },
+  "grade-5/computer/sources/assessments/evaluation-week-03.docx": {
+    "sha256": "8179bfbb1e06951b73aaed19ab81bc23364139c9006c59393c3bd7c23baab332",
+    "version": 2,
+    "textPath": "grade-5/computer/sources/assessments/evaluation-week-03.docx.md",
+    "quality": "ok",
+    "pages": [
+      {
+        "page": 1,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      }
+    ],
+    "pageMap": null,
+    "ocrPages": [],
+    "sourceBlob": "b9a5c36bc097eb763ef6dab4a033ed2c56570ba6"
+  },
   "grade-5/computer/sources/books/term1-binder.docx": {
     "sha256": "aff0155fec575e0e66d0a138574caaa02f6437a4d91c6da4bd6cf055ff5f7f96",
     "version": 2,
@@ -6223,553 +6223,6 @@
     "pageMap": null,
     "ocrPages": [],
     "sourceBlob": "8a7ca3f0bf3b6026178ee201c11427b109576189"
-  },
-  "grade-5/english/sources/assessments/grade-5-assessment-book-term1.pdf": {
-    "sha256": "72745f3add1102805f457b07fd0e6e8874c3efb729906a111c08c351bb7bdc0d",
-    "version": 2,
-    "textPath": "grade-5/english/sources/assessments/grade-5-assessment-book-term1.pdf.md",
-    "quality": "check",
-    "pages": [
-      {
-        "page": 1,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 2,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 3,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 4,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 5,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 6,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 7,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 8,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 9,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 10,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 11,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 12,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 13,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 14,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 15,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 16,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 17,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 18,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 19,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 20,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 21,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 22,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 23,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 24,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 25,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 26,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 27,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 28,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 29,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 30,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 31,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 32,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 33,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 34,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 35,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 36,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 37,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 38,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 39,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 40,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 41,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 42,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 43,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 44,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 45,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 46,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 47,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 48,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 49,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 50,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 51,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 52,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 53,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 54,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 55,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 56,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "hybrid-image"
-        ]
-      },
-      {
-        "page": 57,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 58,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 59,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 60,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 61,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 62,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 63,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 64,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 65,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 66,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 67,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 68,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 69,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 70,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 71,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 72,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      }
-    ],
-    "pageMap": null,
-    "ocrPages": [],
-    "sourceBlob": "44e4c63822b0ff61b220b99562d7d5d84e64a425"
   },
   "grade-5/english/A01-ol-english-grade-5-t1-assmt.pdf": {
     "sha256": "41b01ce8e0530ba2400696a4fad31a063f775980bf2995e9e2687fa23e2d1472",
@@ -7373,6 +6826,1454 @@
     "pageMap": null,
     "ocrPages": [],
     "sourceBlob": "f8b7e9dbc9a641040ee8aa4475f34a5e5bd98a5e"
+  },
+  "grade-5/english/B01-ol-english-language-grade-5-t1.pdf": {
+    "sha256": "da7e3dd769bbdfc3506a6d4fea96ed6e62ee3a49d95ad15968e4c2bbcf7513f4",
+    "version": 2,
+    "textPath": "grade-5/english/B01-ol-english-language-grade-5-t1.pdf.md",
+    "quality": "check",
+    "pages": [
+      {
+        "page": 1,
+        "quality": "failed",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 2,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 3,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 4,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 5,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 6,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 7,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 8,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 9,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 10,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 11,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 12,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 13,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 14,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 15,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 16,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 17,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 18,
+        "quality": "failed",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 19,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 20,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "hybrid-image"
+        ]
+      },
+      {
+        "page": 21,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 22,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 23,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 24,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 25,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 26,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 27,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 28,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 29,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 30,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 31,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 32,
+        "quality": "failed",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 33,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 34,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 35,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 36,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 37,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 38,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 39,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 40,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 41,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "hybrid-image"
+        ]
+      },
+      {
+        "page": 42,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 43,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 44,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 45,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 46,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 47,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 48,
+        "quality": "failed",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 49,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 50,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 51,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 52,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 53,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 54,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "hybrid-image"
+        ]
+      },
+      {
+        "page": 55,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 56,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 57,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 58,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 59,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 60,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 61,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 62,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 63,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 64,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 65,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 66,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 67,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 68,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 69,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 70,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 71,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 72,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 73,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 74,
+        "quality": "failed",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 75,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 76,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 77,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 78,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 79,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 80,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 81,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 82,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 83,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 84,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 85,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 86,
+        "quality": "failed",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 87,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 88,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 89,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 90,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 91,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 92,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "hybrid-image"
+        ]
+      },
+      {
+        "page": 93,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 94,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 95,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "hybrid-image"
+        ]
+      },
+      {
+        "page": 96,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "hybrid-image"
+        ]
+      },
+      {
+        "page": 97,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "hybrid-image"
+        ]
+      },
+      {
+        "page": 98,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "hybrid-image"
+        ]
+      },
+      {
+        "page": 99,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "hybrid-image"
+        ]
+      },
+      {
+        "page": 100,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 101,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 102,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 103,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 104,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 105,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 106,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 107,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 108,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 109,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 110,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 111,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 112,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 113,
+        "quality": "failed",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      }
+    ],
+    "pageMap": null,
+    "ocrPages": [],
+    "sourceBlob": "fc756a5615704c278b14f11c81950705cad50371"
+  },
+  "grade-5/english/M01-fiction-booklet-answers-to-p6.pdf": {
+    "sha256": "d043bf1fbd2596515165b405c8e22938c42b48960fbc8c1439161636cc5c8f6d",
+    "version": 2,
+    "textPath": "grade-5/english/M01-fiction-booklet-answers-to-p6.pdf.md",
+    "quality": "check",
+    "pages": [
+      {
+        "page": 1,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "hybrid-image"
+        ]
+      },
+      {
+        "page": 2,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "hybrid-image"
+        ]
+      },
+      {
+        "page": 3,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 4,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 5,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 6,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 7,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 8,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 9,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      }
+    ],
+    "pageMap": null,
+    "ocrPages": [],
+    "sourceBlob": "37d58aa1643b48eeb827ba94c76b608a352cd7af"
+  },
+  "grade-5/english/M02-grammar-model-answers-up-to-p12.pdf": {
+    "sha256": "ea8b79594736f0da091c6376e7a79245384b69bbc535d85279b47c1306e304e9",
+    "version": 2,
+    "textPath": "grade-5/english/M02-grammar-model-answers-up-to-p12.pdf.md",
+    "quality": "check",
+    "pages": [
+      {
+        "page": 1,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "hybrid-image"
+        ]
+      },
+      {
+        "page": 2,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "hybrid-image"
+        ]
+      },
+      {
+        "page": 3,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 4,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 5,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 6,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 7,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 8,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 9,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 10,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 11,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 12,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 13,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 14,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 15,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      }
+    ],
+    "pageMap": null,
+    "ocrPages": [],
+    "sourceBlob": "9f336f19b153819f965fb8e2f9426890e7e525e3"
+  },
+  "grade-5/english/sources/assessments/grade-5-assessment-book-term1.pdf": {
+    "sha256": "72745f3add1102805f457b07fd0e6e8874c3efb729906a111c08c351bb7bdc0d",
+    "version": 2,
+    "textPath": "grade-5/english/sources/assessments/grade-5-assessment-book-term1.pdf.md",
+    "quality": "check",
+    "pages": [
+      {
+        "page": 1,
+        "quality": "failed",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 2,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 3,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 4,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 5,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 6,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 7,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 8,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 9,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 10,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 11,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 12,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 13,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 14,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 15,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 16,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 17,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 18,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 19,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 20,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 21,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 22,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 23,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 24,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 25,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 26,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 27,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 28,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 29,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 30,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 31,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 32,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 33,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 34,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 35,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 36,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 37,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 38,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 39,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 40,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 41,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 42,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 43,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 44,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 45,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 46,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 47,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 48,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 49,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 50,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 51,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 52,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 53,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 54,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 55,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 56,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "hybrid-image"
+        ]
+      },
+      {
+        "page": 57,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 58,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 59,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 60,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 61,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 62,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 63,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 64,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 65,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 66,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 67,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 68,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 69,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 70,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 71,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 72,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      }
+    ],
+    "pageMap": null,
+    "ocrPages": [],
+    "sourceBlob": "44e4c63822b0ff61b220b99562d7d5d84e64a425"
   },
   "grade-5/english/sources/books/fiction-booklet.pdf": {
     "sha256": "258c2a52509432c9bc79a7f5ecde33dc4f585af333ab45366d37ab021bc45e3d",
@@ -9748,907 +10649,6 @@
     "pageMap": null,
     "ocrPages": [],
     "sourceBlob": "399e6855ce48dcf1a8fa7df8abb3f34339d9bf8a"
-  },
-  "grade-5/english/B01-ol-english-language-grade-5-t1.pdf": {
-    "sha256": "da7e3dd769bbdfc3506a6d4fea96ed6e62ee3a49d95ad15968e4c2bbcf7513f4",
-    "version": 2,
-    "textPath": "grade-5/english/B01-ol-english-language-grade-5-t1.pdf.md",
-    "quality": "check",
-    "pages": [
-      {
-        "page": 1,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 2,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 3,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 4,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 5,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 6,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 7,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 8,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 9,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 10,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 11,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 12,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 13,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 14,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 15,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 16,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 17,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 18,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 19,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 20,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "hybrid-image"
-        ]
-      },
-      {
-        "page": 21,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 22,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 23,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 24,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 25,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 26,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 27,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 28,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 29,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 30,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 31,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 32,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 33,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 34,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 35,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 36,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 37,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 38,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 39,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 40,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 41,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "hybrid-image"
-        ]
-      },
-      {
-        "page": 42,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 43,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 44,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 45,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 46,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 47,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 48,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 49,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 50,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 51,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 52,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 53,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 54,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "hybrid-image"
-        ]
-      },
-      {
-        "page": 55,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 56,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 57,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 58,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 59,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 60,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 61,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 62,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 63,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 64,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 65,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 66,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 67,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 68,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 69,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 70,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 71,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 72,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 73,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 74,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 75,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 76,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 77,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 78,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 79,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 80,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 81,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 82,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 83,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 84,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 85,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 86,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 87,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 88,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 89,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 90,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 91,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 92,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "hybrid-image"
-        ]
-      },
-      {
-        "page": 93,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 94,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 95,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "hybrid-image"
-        ]
-      },
-      {
-        "page": 96,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "hybrid-image"
-        ]
-      },
-      {
-        "page": 97,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "hybrid-image"
-        ]
-      },
-      {
-        "page": 98,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "hybrid-image"
-        ]
-      },
-      {
-        "page": 99,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "hybrid-image"
-        ]
-      },
-      {
-        "page": 100,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 101,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 102,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 103,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 104,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 105,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 106,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 107,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 108,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 109,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 110,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 111,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 112,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 113,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      }
-    ],
-    "pageMap": null,
-    "ocrPages": [],
-    "sourceBlob": "fc756a5615704c278b14f11c81950705cad50371"
-  },
-  "grade-5/english/M01-fiction-booklet-answers-to-p6.pdf": {
-    "sha256": "d043bf1fbd2596515165b405c8e22938c42b48960fbc8c1439161636cc5c8f6d",
-    "version": 2,
-    "textPath": "grade-5/english/M01-fiction-booklet-answers-to-p6.pdf.md",
-    "quality": "check",
-    "pages": [
-      {
-        "page": 1,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "hybrid-image"
-        ]
-      },
-      {
-        "page": 2,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "hybrid-image"
-        ]
-      },
-      {
-        "page": 3,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 4,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 5,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 6,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 7,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 8,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 9,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      }
-    ],
-    "pageMap": null,
-    "ocrPages": [],
-    "sourceBlob": "37d58aa1643b48eeb827ba94c76b608a352cd7af"
-  },
-  "grade-5/english/M02-grammar-model-answers-up-to-p12.pdf": {
-    "sha256": "ea8b79594736f0da091c6376e7a79245384b69bbc535d85279b47c1306e304e9",
-    "version": 2,
-    "textPath": "grade-5/english/M02-grammar-model-answers-up-to-p12.pdf.md",
-    "quality": "check",
-    "pages": [
-      {
-        "page": 1,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "hybrid-image"
-        ]
-      },
-      {
-        "page": 2,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "hybrid-image"
-        ]
-      },
-      {
-        "page": 3,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 4,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 5,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 6,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 7,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 8,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 9,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 10,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 11,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 12,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 13,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 14,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 15,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      }
-    ],
-    "pageMap": null,
-    "ocrPages": [],
-    "sourceBlob": "9f336f19b153819f965fb8e2f9426890e7e525e3"
   },
   "grade-5/english/sources/model-answers/nonfiction-booklet-answers-to-p7.pdf": {
     "sha256": "6356de076cb45743b489e039128733d1860903d5f6961b92bdf25c0f5b7ed55f",
@@ -18017,101 +18017,6 @@
     "ocrPages": [],
     "sourceBlob": "27bc081343e00253640b23c8e92267887c2ab2a8"
   },
-  "grade-5/science/sources/assessments/chapter-02/source-1.jpg": {
-    "sha256": "7012f1e0f075e22c3022faddf444e62abf4ba1df1cc238f2e4db3084b3b0cc65",
-    "version": 2,
-    "textPath": "grade-5/science/sources/assessments/chapter-02/source-1.jpg.md",
-    "quality": "failed",
-    "pages": [
-      {
-        "page": 1,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      }
-    ],
-    "pageMap": null,
-    "ocrPages": [],
-    "sourceBlob": "1d4560daa620fe8e385ae80e7b910ebcdcd65eba"
-  },
-  "grade-5/science/sources/assessments/chapter-02/source-2.jpg": {
-    "sha256": "6cbcc12db6c337228b19660ebcddcd71c1449d67c217ed5b3fcd3d0b67213530",
-    "version": 2,
-    "textPath": "grade-5/science/sources/assessments/chapter-02/source-2.jpg.md",
-    "quality": "failed",
-    "pages": [
-      {
-        "page": 1,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      }
-    ],
-    "pageMap": null,
-    "ocrPages": [],
-    "sourceBlob": "c9ce6e831d7ad63ba3384a3277e7009bce85e139"
-  },
-  "grade-5/science/sources/assessments/chapter-02/source-3.jpg": {
-    "sha256": "f4b192ad070c7d2b7f6ba09458e85218d67c08fc27a7819d5628820501d00aae",
-    "version": 2,
-    "textPath": "grade-5/science/sources/assessments/chapter-02/source-3.jpg.md",
-    "quality": "failed",
-    "pages": [
-      {
-        "page": 1,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      }
-    ],
-    "pageMap": null,
-    "ocrPages": [],
-    "sourceBlob": "3cbd62a0633f239290b39f0f7a3e2b3b56b8020c"
-  },
-  "grade-5/science/sources/assessments/chapter-02/source-4.jpg": {
-    "sha256": "01273d35db01fab68f39e97f67c2f93a85e31f619522d0068e958570123e6d29",
-    "version": 2,
-    "textPath": "grade-5/science/sources/assessments/chapter-02/source-4.jpg.md",
-    "quality": "failed",
-    "pages": [
-      {
-        "page": 1,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      }
-    ],
-    "pageMap": null,
-    "ocrPages": [],
-    "sourceBlob": "3b81fef1a6da1413262e0ca8ad151ae707f82150"
-  },
-  "grade-5/science/sources/assessments/chapter-02/source-5.jpg": {
-    "sha256": "80b8757e824b67f1551ea5feba4f1c51e28b9c1e544a69797efb3bc72e7aad1e",
-    "version": 2,
-    "textPath": "grade-5/science/sources/assessments/chapter-02/source-5.jpg.md",
-    "quality": "failed",
-    "pages": [
-      {
-        "page": 1,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      }
-    ],
-    "pageMap": null,
-    "ocrPages": [],
-    "sourceBlob": "7a48a7ecdd6cacb99765a62870014c2fe72d44cd"
-  },
   "grade-5/science/A02-ministry-science-grade-5-term-1-2026-2027-english-performance-and-assessments.pdf": {
     "sha256": "5b126d64622abd1feec6e9bfd8e09c90ae9ae303d4c43f85e39dc337decc6d72",
     "version": 2,
@@ -20763,10 +20668,10 @@
     "ocrPages": [],
     "sourceBlob": "59c8bb6449993e5eeebb7b71acd8387dd079a813"
   },
-  "grade-5/social-studies/sources/assessments/climate/school-page-1.jpg": {
-    "sha256": "3d7c02b52d29ef951de8a7c1108afae245bb57b9d1f99470777e12d6b32d5ea1",
+  "grade-5/science/sources/assessments/chapter-02/source-1.jpg": {
+    "sha256": "7012f1e0f075e22c3022faddf444e62abf4ba1df1cc238f2e4db3084b3b0cc65",
     "version": 2,
-    "textPath": "grade-5/social-studies/sources/assessments/climate/school-page-1.jpg.md",
+    "textPath": "grade-5/science/sources/assessments/chapter-02/source-1.jpg.md",
     "quality": "failed",
     "pages": [
       {
@@ -20780,12 +20685,12 @@
     ],
     "pageMap": null,
     "ocrPages": [],
-    "sourceBlob": "f2b8c33b144bacfd3918542b16c478a502384a65"
+    "sourceBlob": "1d4560daa620fe8e385ae80e7b910ebcdcd65eba"
   },
-  "grade-5/social-studies/sources/assessments/climate/school-page-2.jpg": {
-    "sha256": "9726a97b8a269f4f804e775584530e3bd13b8a4b7132db70801e74ff11b8dd4f",
+  "grade-5/science/sources/assessments/chapter-02/source-2.jpg": {
+    "sha256": "6cbcc12db6c337228b19660ebcddcd71c1449d67c217ed5b3fcd3d0b67213530",
     "version": 2,
-    "textPath": "grade-5/social-studies/sources/assessments/climate/school-page-2.jpg.md",
+    "textPath": "grade-5/science/sources/assessments/chapter-02/source-2.jpg.md",
     "quality": "failed",
     "pages": [
       {
@@ -20799,12 +20704,12 @@
     ],
     "pageMap": null,
     "ocrPages": [],
-    "sourceBlob": "6b9ccd5b560f0445d6d17d6f984977e2cf06a254"
+    "sourceBlob": "c9ce6e831d7ad63ba3384a3277e7009bce85e139"
   },
-  "grade-5/social-studies/sources/assessments/climate/school-page-3.jpg": {
-    "sha256": "6a667601891626cb844c1601dfea19047589dd0e8a11300b5bad96b8b6bc4b74",
+  "grade-5/science/sources/assessments/chapter-02/source-3.jpg": {
+    "sha256": "f4b192ad070c7d2b7f6ba09458e85218d67c08fc27a7819d5628820501d00aae",
     "version": 2,
-    "textPath": "grade-5/social-studies/sources/assessments/climate/school-page-3.jpg.md",
+    "textPath": "grade-5/science/sources/assessments/chapter-02/source-3.jpg.md",
     "quality": "failed",
     "pages": [
       {
@@ -20818,12 +20723,12 @@
     ],
     "pageMap": null,
     "ocrPages": [],
-    "sourceBlob": "28aa68e4cade8706a6fac868c9bb1b4397c8defe"
+    "sourceBlob": "3cbd62a0633f239290b39f0f7a3e2b3b56b8020c"
   },
-  "grade-5/social-studies/sources/assessments/climate/school-page-4.jpg": {
-    "sha256": "1e8c3974bd479d89a6493212e311670d9fbf6263a905a05d51d9eae8527dec87",
+  "grade-5/science/sources/assessments/chapter-02/source-4.jpg": {
+    "sha256": "01273d35db01fab68f39e97f67c2f93a85e31f619522d0068e958570123e6d29",
     "version": 2,
-    "textPath": "grade-5/social-studies/sources/assessments/climate/school-page-4.jpg.md",
+    "textPath": "grade-5/science/sources/assessments/chapter-02/source-4.jpg.md",
     "quality": "failed",
     "pages": [
       {
@@ -20837,7 +20742,26 @@
     ],
     "pageMap": null,
     "ocrPages": [],
-    "sourceBlob": "22c10a2e9d5268e4c0bcc5b8be1d4070b1210693"
+    "sourceBlob": "3b81fef1a6da1413262e0ca8ad151ae707f82150"
+  },
+  "grade-5/science/sources/assessments/chapter-02/source-5.jpg": {
+    "sha256": "80b8757e824b67f1551ea5feba4f1c51e28b9c1e544a69797efb3bc72e7aad1e",
+    "version": 2,
+    "textPath": "grade-5/science/sources/assessments/chapter-02/source-5.jpg.md",
+    "quality": "failed",
+    "pages": [
+      {
+        "page": 1,
+        "quality": "failed",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      }
+    ],
+    "pageMap": null,
+    "ocrPages": [],
+    "sourceBlob": "7a48a7ecdd6cacb99765a62870014c2fe72d44cd"
   },
   "grade-5/social-studies/A01-ministry-social-studies-grade-5-term-1-assessment-book.pdf": {
     "sha256": "0e5433427bf7aea8434c4d7bdf88f4eecd56c9c18e0b286206b5a0f316a1ed0c",
@@ -24040,6 +23964,105 @@
     ],
     "sourceBlob": "2630bb2c7edb7febc16d43b9f51bc87ec99efe25"
   },
+  "grade-5/social-studies/W01-primary-5-social-studies-weekly-assessment-1-egypt-astronomical-location.pdf": {
+    "sha256": "b2d04f835ae2bf271be68f8c6aaeaa54815a1e833463f4e77f8838c910919706",
+    "version": 2,
+    "textPath": "grade-5/social-studies/W01-primary-5-social-studies-weekly-assessment-1-egypt-astronomical-location.pdf.md",
+    "quality": "ok",
+    "pages": [
+      {
+        "page": 1,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 2,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      }
+    ],
+    "pageMap": null,
+    "ocrPages": [],
+    "sourceBlob": "bea2f40779813f035bca33152cb434b07ace345a"
+  },
+  "grade-5/social-studies/sources/assessments/climate/school-page-1.jpg": {
+    "sha256": "3d7c02b52d29ef951de8a7c1108afae245bb57b9d1f99470777e12d6b32d5ea1",
+    "version": 2,
+    "textPath": "grade-5/social-studies/sources/assessments/climate/school-page-1.jpg.md",
+    "quality": "failed",
+    "pages": [
+      {
+        "page": 1,
+        "quality": "failed",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      }
+    ],
+    "pageMap": null,
+    "ocrPages": [],
+    "sourceBlob": "f2b8c33b144bacfd3918542b16c478a502384a65"
+  },
+  "grade-5/social-studies/sources/assessments/climate/school-page-2.jpg": {
+    "sha256": "9726a97b8a269f4f804e775584530e3bd13b8a4b7132db70801e74ff11b8dd4f",
+    "version": 2,
+    "textPath": "grade-5/social-studies/sources/assessments/climate/school-page-2.jpg.md",
+    "quality": "failed",
+    "pages": [
+      {
+        "page": 1,
+        "quality": "failed",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      }
+    ],
+    "pageMap": null,
+    "ocrPages": [],
+    "sourceBlob": "6b9ccd5b560f0445d6d17d6f984977e2cf06a254"
+  },
+  "grade-5/social-studies/sources/assessments/climate/school-page-3.jpg": {
+    "sha256": "6a667601891626cb844c1601dfea19047589dd0e8a11300b5bad96b8b6bc4b74",
+    "version": 2,
+    "textPath": "grade-5/social-studies/sources/assessments/climate/school-page-3.jpg.md",
+    "quality": "failed",
+    "pages": [
+      {
+        "page": 1,
+        "quality": "failed",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      }
+    ],
+    "pageMap": null,
+    "ocrPages": [],
+    "sourceBlob": "28aa68e4cade8706a6fac868c9bb1b4397c8defe"
+  },
+  "grade-5/social-studies/sources/assessments/climate/school-page-4.jpg": {
+    "sha256": "1e8c3974bd479d89a6493212e311670d9fbf6263a905a05d51d9eae8527dec87",
+    "version": 2,
+    "textPath": "grade-5/social-studies/sources/assessments/climate/school-page-4.jpg.md",
+    "quality": "failed",
+    "pages": [
+      {
+        "page": 1,
+        "quality": "failed",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      }
+    ],
+    "pageMap": null,
+    "ocrPages": [],
+    "sourceBlob": "22c10a2e9d5268e4c0bcc5b8be1d4070b1210693"
+  },
   "grade-5/social-studies/sources/model-answers/assessment-answers.pdf": {
     "sha256": "dee33b5dc5ff094b39aebb364503277ed978afab971ef5f35fc54aaeb3ab95e0",
     "version": 2,
@@ -24387,29 +24410,6 @@
     "pageMap": null,
     "ocrPages": [],
     "sourceBlob": "5df13c1138b33eb99a957d0813a1c85e566c5ed0"
-  },
-  "grade-5/social-studies/W01-primary-5-social-studies-weekly-assessment-1-egypt-astronomical-location.pdf": {
-    "sha256": "b2d04f835ae2bf271be68f8c6aaeaa54815a1e833463f4e77f8838c910919706",
-    "version": 2,
-    "textPath": "grade-5/social-studies/W01-primary-5-social-studies-weekly-assessment-1-egypt-astronomical-location.pdf.md",
-    "quality": "ok",
-    "pages": [
-      {
-        "page": 1,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 2,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      }
-    ],
-    "pageMap": null,
-    "ocrPages": [],
-    "sourceBlob": "bea2f40779813f035bca33152cb434b07ace345a"
   },
   "grade-6/arabic/A01-ministry-arabic-grade-6-t1-assmt.pdf": {
     "sha256": "166baa74a79cf2a7d5bdc4571515bc3d40e33b566836e2f992da3a632ed9ff58",
