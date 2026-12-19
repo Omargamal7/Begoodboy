@@ -1,6 +1,6 @@
 # 21 October 2026 — Grade 6 Social Studies, Unit 1 «وطننا العربي: خصائص وتحديات» (October monthly test)
 
-Test: Thursday 22/10/2026, 2nd lesson (`grade-6/schedules/sources/Primary6_Monthly_Tests_October_2026.pdf`).
+Test: Thursday 22/10/2026, 2nd lesson (`grade-6/schedules/toddle/Primary6_Monthly_Tests_October_2026.pdf`).
 
 ## Scope
 

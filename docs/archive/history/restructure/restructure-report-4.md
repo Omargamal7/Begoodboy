@@ -1,7 +1,7 @@
 # Pass 4
 - release grade-6-arabic-Arabic_Primary6_T1.pdf -> grade-6/arabic/B01-arabic-grade-6-t1-ministry-textbook.pdf
-- release grade-6-arabic-ministry-assessments-term1-2027.pdf -> grade-6/arabic/sources/assessments/arabic-grade-6-t1-ministry-assessments.pdf
-- release grade-6-religion-Islamic_Education_Primary6_T1.pdf -> grade-6/religion/sources/books/islamic-education-grade-6-t1.pdf
+- release grade-6-arabic-ministry-assessments-term1-2027.pdf -> grade-6/arabic/A02-arabic-grade-6-t1-ministry-assessments.pdf
+- release grade-6-religion-Islamic_Education_Primary6_T1.pdf -> grade-6/religion/B01-islamic-education-grade-6-t1.pdf
 - release grade-6-science-primary-6-first-term-binder.pdf -> grade-6/science/B02-science-grade-6-t1-mls-binder.pdf
 - release grade-6-social-studies-week3-lesson2-arab-world-terrain.pdf -> grade-6/social-studies/W01-week3-lesson2-arab-world-terrain.pdf
 - rebuilt grade-5/science/sources/shared/grade5/Performance_and_Assessments_Grade5_Term1_2026-2027_English.pdf (sha ok)

@@ -31,14 +31,14 @@ Centralized, privacy-sanitized study hub for **Grade 6** and **Grade 5** combini
 ### Grade 6 — Active Subjects (8)
 | Subject | Folder | This Week / November Revision |
 | :--- | :--- | :--- |
-| **Arabic** | [`grade-6/arabic/`](grade-6/arabic/) | Nov test revision ([Scope PDF](<grade-6/schedules/sources/toddle/Items to be revised for November 2026 Primary 6_484554.pdf>)) |
+| **Arabic** | [`grade-6/arabic/`](grade-6/arabic/) | Nov test revision ([Scope PDF](<grade-6/schedules/toddle/Items to be revised for November 2026 Primary 6_484554.pdf>)) |
 | **Computer (ICT)** | [`grade-6/computer/`](grade-6/computer/) | ICT Nov exam notice (exam 6–10 Dec) |
 | **English AL** | [`grade-6/english/`](grade-6/english/) | Grammar test Thu 26 Nov ([Grammar Blocks](grade-6/english/assessments/2026-11-26-grammar-test/grammar-blocks.html)) · [Nov AL Scope PDF](<grade-6/english/R01-grade-6-english-november-test-revision-items-236752.pdf>) |
-| **English OL** | [`grade-6/english/sources/books/`](grade-6/english/sources/books/) (files starting `ol-`) | Nov test prep |
-| **Mathematics** | [`grade-6/mathematics/`](grade-6/mathematics/) | Units 3 (L4–7), 4, 5 (to L2) ([Scope PDF](<grade-6/schedules/sources/toddle/Items to be revised for November 2026 Primary 6_484554.pdf>)) · [Algebra Quest](grade-6/mathematics/assessments/2026-11-14-assessment/grade-6-algebra-quest.html) |
-| **Religion** | [`grade-6/religion/`](grade-6/religion/) | Textbook p. 40–80 ([Scope PDF](<grade-6/schedules/sources/toddle/Items to be revised for November 2026 Primary 6_484554.pdf>)) |
-| **Science** | [`grade-6/science/`](grade-6/science/) | Ch. 4–7 / Binder p. 27–52 ([Scope PDF](<grade-6/schedules/sources/toddle/Items to be revised for November 2026 Primary 6_484554.pdf>)) · [Water Quest Ch. 6](grade-6/science/packs/chapter-6-water-quest.html) |
-| **Social Studies** | [`grade-6/social-studies/`](grade-6/social-studies/) | Environmental Challenges, Pre/Post-Islam, Hijra, Caliphs ([Scope PDF](<grade-6/schedules/sources/toddle/Items to be revised for November 2026 Primary 6_484554.pdf>)) |
+| **English OL** | [`grade-6/english/`](grade-6/english/) (files starting `B01-ol-`, `B02-ol-`, `A01-ol-`) | Nov test prep |
+| **Mathematics** | [`grade-6/mathematics/`](grade-6/mathematics/) | Units 3 (L4–7), 4, 5 (to L2) ([Scope PDF](<grade-6/schedules/toddle/Items to be revised for November 2026 Primary 6_484554.pdf>)) · [Algebra Quest](grade-6/mathematics/assessments/2026-11-14-assessment/grade-6-algebra-quest.html) |
+| **Religion** | [`grade-6/religion/`](grade-6/religion/) | Textbook p. 40–80 ([Scope PDF](<grade-6/schedules/toddle/Items to be revised for November 2026 Primary 6_484554.pdf>)) |
+| **Science** | [`grade-6/science/`](grade-6/science/) | Ch. 4–7 / Binder p. 27–52 ([Scope PDF](<grade-6/schedules/toddle/Items to be revised for November 2026 Primary 6_484554.pdf>)) · [Water Quest Ch. 6](grade-6/science/packs/chapter-6-water-quest.html) |
+| **Social Studies** | [`grade-6/social-studies/`](grade-6/social-studies/) | Environmental Challenges, Pre/Post-Islam, Hijra, Caliphs ([Scope PDF](<grade-6/schedules/toddle/Items to be revised for November 2026 Primary 6_484554.pdf>)) |
 
 ### Grade 5 — Active Subjects (9)
 | Subject | Folder | This Week / November Revision |
@@ -63,7 +63,7 @@ Centralized, privacy-sanitized study hub for **Grade 6** and **Grade 5** combini
 | **Thursday** | Religion **Quiz** | Science **Quiz** & **HW Due** · Religion **Quiz** |
 
 ### Week 11: November Monthly Tests (29 Nov – 3 Dec 2026)
-Official schedules: **[Grade 6 Schedule PDF](<grade-6/schedules/sources/toddle/Primary 6 Monthly Tests November 2026_050843.pdf>)** · **[Grade 5 Schedule Notice](grade-5/updates.json)**
+Official schedules: **[Grade 6 Schedule PDF](<grade-6/schedules/toddle/Primary 6 Monthly Tests November 2026_050843.pdf>)** · **[Grade 5 Schedule Notice](grade-5/updates.json)**
 
 | Day | Date | Subjects (Both Grades) |
 | :--- | :--- | :--- |
@@ -87,14 +87,14 @@ Official schedules: **[Grade 6 Schedule PDF](<grade-6/schedules/sources/toddle/P
 
 ### [`grade-6/`](grade-6/)
 - [`grade-6/README.md`](grade-6/README.md) · [`grade-6/updates.json`](grade-6/updates.json) · [`docs/indexes/sources.json`](docs/indexes/sources.json) *(extracted source index)*
-- [`grade-6/schedules/`](grade-6/schedules/) — Timetables & exam schedules ([`sources/`](grade-6/schedules/sources/))
-- [`grade-6/arabic/`](grade-6/arabic/) — [`packs/class/`](grade-6/arabic/packs/class/) · [`sources/`](grade-6/arabic/sources/) ([`assessments/`](grade-6/arabic/sources/assessments/), [`books/`](grade-6/arabic/sources/books/), [`revision/`](grade-6/arabic/sources/revision/), [`toddle/`](grade-6/arabic/sources/toddle/), [`weekly/`](grade-6/arabic/sources/weekly/))
-- [`grade-6/computer/`](grade-6/computer/) — [`sources/`](grade-6/computer/sources/) ([`assessments/`](grade-6/computer/sources/assessments/), [`books/`](grade-6/computer/sources/books/), [`revision/`](grade-6/computer/sources/revision/), [`toddle/`](grade-6/computer/sources/toddle/))
-- [`grade-6/english/`](grade-6/english/) — [`assessments/`](grade-6/english/assessments/) ([Grammar Test 26 Nov](grade-6/english/assessments/2026-11-26-grammar-test/grammar-blocks.html), [Vocab Quiz](grade-6/english/assessments/2026-11-17-vocabulary-quiz/summit-words.html)) · [`packs/`](grade-6/english/packs/) · [`sources/`](grade-6/english/sources/) ([`assessments/`](grade-6/english/sources/assessments/), [`books/`](grade-6/english/sources/books/), [`model-answers/`](grade-6/english/sources/model-answers/), [`revision/`](grade-6/english/sources/revision/), [`toddle/`](grade-6/english/sources/toddle/), [`weekly/`](grade-6/english/sources/weekly/))
-- [`grade-6/mathematics/`](grade-6/mathematics/) — [`assessments/2026-11-14-assessment/`](grade-6/mathematics/assessments/2026-11-14-assessment/) · [`packs/`](grade-6/mathematics/packs/) · [`sources/`](grade-6/mathematics/sources/) ([`assessments/`](grade-6/mathematics/sources/assessments/), [`books/`](grade-6/mathematics/sources/books/), [`model-answers/`](grade-6/mathematics/sources/model-answers/), [`revision/`](grade-6/mathematics/sources/revision/), [`weekly/`](grade-6/mathematics/sources/weekly/))
-- [`grade-6/religion/`](grade-6/religion/) — [`sources/`](grade-6/religion/sources/) ([`books/`](grade-6/religion/sources/books/), [`revision/`](grade-6/religion/sources/revision/))
-- [`grade-6/science/`](grade-6/science/) — [`packs/`](grade-6/science/packs/) ([Digestion](grade-6/science/packs/digestion.html), [Water Quest Ch. 6](grade-6/science/packs/chapter-6-water-quest.html)) · [`sources/`](grade-6/science/sources/) ([`assessments/`](grade-6/science/sources/assessments/), [`books/`](grade-6/science/sources/books/), [`model-answers/`](grade-6/science/sources/model-answers/), [`revision/`](grade-6/science/sources/revision/), [`toddle/`](grade-6/science/sources/toddle/))
-- [`grade-6/social-studies/`](grade-6/social-studies/) — [`packs/`](grade-6/social-studies/packs/) · [`sources/`](grade-6/social-studies/sources/) ([`books/`](grade-6/social-studies/sources/books/), [`model-answers/`](grade-6/social-studies/sources/model-answers/), [`toddle/`](grade-6/social-studies/sources/toddle/), [`weekly/`](grade-6/social-studies/sources/weekly/))
+- [`grade-6/schedules/`](grade-6/schedules/) — Timetables & exam schedules · [`toddle/`](grade-6/schedules/toddle/)
+- [`grade-6/arabic/`](grade-6/arabic/) — [`packs/class/`](grade-6/arabic/packs/class/) · flat school files (`B`ooks, `M`odel answers, `A`ssessments, `W`eekly, `R`evision) · [`toddle/`](grade-6/arabic/toddle/)
+- [`grade-6/computer/`](grade-6/computer/) — flat school files (`B`ooks, `M`odel answers, `A`ssessments, `W`eekly, `R`evision) · [`toddle/`](grade-6/computer/toddle/)
+- [`grade-6/english/`](grade-6/english/) — [`assessments/`](grade-6/english/assessments/) ([Grammar Test 26 Nov](grade-6/english/assessments/2026-11-26-grammar-test/grammar-blocks.html), [Vocab Quiz](grade-6/english/assessments/2026-11-17-vocabulary-quiz/summit-words.html)) · [`packs/`](grade-6/english/packs/) · flat school files (`B`ooks, `M`odel answers, `A`ssessments, `W`eekly, `R`evision) · [`toddle/`](grade-6/english/toddle/)
+- [`grade-6/mathematics/`](grade-6/mathematics/) — [`assessments/2026-11-14-assessment/`](grade-6/mathematics/assessments/2026-11-14-assessment/) · [`packs/`](grade-6/mathematics/packs/) · flat school files (`B`ooks, `M`odel answers, `A`ssessments, `W`eekly, `R`evision)
+- [`grade-6/religion/`](grade-6/religion/) — flat school files (`B`ooks, `M`odel answers, `A`ssessments, `W`eekly, `R`evision)
+- [`grade-6/science/`](grade-6/science/) — [`packs/`](grade-6/science/packs/) ([Digestion](grade-6/science/packs/digestion.html), [Water Quest Ch. 6](grade-6/science/packs/chapter-6-water-quest.html)) · flat school files (`B`ooks, `M`odel answers, `A`ssessments, `W`eekly, `R`evision) · [`toddle/`](grade-6/science/toddle/)
+- [`grade-6/social-studies/`](grade-6/social-studies/) — [`packs/`](grade-6/social-studies/packs/) · flat school files (`B`ooks, `M`odel answers, `A`ssessments, `W`eekly, `R`evision) · [`toddle/`](grade-6/social-studies/toddle/)
 - [`grade-6/revision/`](grade-6/revision/) — [`packs/october-lessons.html`](grade-6/revision/packs/october-lessons.html)
 
 ### [`grade-5/`](grade-5/)
