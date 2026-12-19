@@ -33,7 +33,7 @@ Centralized, privacy-sanitized study hub for **Grade 6** and **Grade 5** combini
 | :--- | :--- | :--- |
 | **Arabic** | [`grade-6/arabic/`](grade-6/arabic/) | Nov test revision ([Scope PDF](<grade-6/schedules/sources/toddle/Items to be revised for November 2026 Primary 6_484554.pdf>)) |
 | **Computer (ICT)** | [`grade-6/computer/`](grade-6/computer/) | ICT Nov exam notice (exam 6–10 Dec) |
-| **English AL** | [`grade-6/english/`](grade-6/english/) | Grammar test Thu 26 Nov ([Grammar Blocks](grade-6/english/assessments/2026-11-26-grammar-test/grammar-blocks.html)) · [Nov AL Scope PDF](<grade-6/schedules/sources/toddle/Items to be revised Primary 6 AL November Test 2026-2027- English (1)_236752.pdf>) |
+| **English AL** | [`grade-6/english/`](grade-6/english/) | Grammar test Thu 26 Nov ([Grammar Blocks](grade-6/english/assessments/2026-11-26-grammar-test/grammar-blocks.html)) · [Nov AL Scope PDF](<grade-6/english/R01-grade-6-english-november-test-revision-items-236752.pdf>) |
 | **English OL** | [`grade-6/english/sources/books/`](grade-6/english/sources/books/) (files starting `ol-`) | Nov test prep |
 | **Mathematics** | [`grade-6/mathematics/`](grade-6/mathematics/) | Units 3 (L4–7), 4, 5 (to L2) ([Scope PDF](<grade-6/schedules/sources/toddle/Items to be revised for November 2026 Primary 6_484554.pdf>)) · [Algebra Quest](grade-6/mathematics/assessments/2026-11-14-assessment/grade-6-algebra-quest.html) |
 | **Religion** | [`grade-6/religion/`](grade-6/religion/) | Textbook p. 40–80 ([Scope PDF](<grade-6/schedules/sources/toddle/Items to be revised for November 2026 Primary 6_484554.pdf>)) |
