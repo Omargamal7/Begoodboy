@@ -1,0 +1,1728 @@
+{
+  "grade": "grade-5",
+  "subject": "mathematics",
+  "term": 1,
+  "language": "en",
+  "status": "verified-source-page-map",
+  "scope": "Ministry English textbook and assessment book. Supplemental school material is not mapped here. General weekly, monthly and term reviews in the assessment book are not assigned to individual lessons unless the same physical page contains a labeled lesson.",
+  "pageNumbering": "PDF page numbers are physical and one-based; printed page numbers are separate.",
+  "originals": {
+    "textbook": {
+      "sourcePath": "grade-5/mathematics/sources/books/ministry-mathematics-grade-5-term-1-english.pdf",
+      "sha256": "35c0be21c6fd337b4fba2282754d587d11a8c9f9caf5e10614cd9979cb65b2fa",
+      "pdfPageCount": 140,
+      "unitOpeningPdfPages": [
+        10,
+        51,
+        72,
+        88,
+        99,
+        128
+      ],
+      "nonLessonPdfPageRanges": [
+        [
+          1,
+          9
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          51,
+          51
+        ],
+        [
+          72,
+          72
+        ],
+        [
+          88,
+          88
+        ],
+        [
+          99,
+          99
+        ],
+        [
+          128,
+          128
+        ],
+        [
+          140,
+          140
+        ]
+      ]
+    },
+    "assessment": {
+      "sourcePath": "grade-5/mathematics/sources/assessments/ministry-mathematics-grade-5-term-1-assessment-book-english.pdf",
+      "sha256": "921396d58d2bffa7f6b1c1e52566d2894faf4bfd8e70c3e7738a90ffb9c78008",
+      "pdfPageCount": 74,
+      "notAssignedToLessonsPdfPageRanges": [
+        [
+          1,
+          4
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          20,
+          20
+        ],
+        [
+          24,
+          24
+        ],
+        [
+          28,
+          30
+        ],
+        [
+          34,
+          34
+        ],
+        [
+          38,
+          38
+        ],
+        [
+          42,
+          42
+        ],
+        [
+          46,
+          46
+        ],
+        [
+          50,
+          52
+        ],
+        [
+          56,
+          56
+        ],
+        [
+          60,
+          60
+        ],
+        [
+          64,
+          64
+        ],
+        [
+          67,
+          74
+        ]
+      ]
+    }
+  },
+  "lessons": [
+    {
+      "id": "g5-mathematics-en-t1-u01-l01",
+      "unitNumber": 1,
+      "lessonNumber": 1,
+      "title": "Decimals to the Thousandths Place",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/mathematics/sources/books/ministry-mathematics-grade-5-term-1-english.pdf",
+          "pdfPageRanges": [
+            [
+              11,
+              14
+            ]
+          ],
+          "printedPageRanges": [
+            [
+              3,
+              6
+            ]
+          ],
+          "basis": "Verified opening and contiguous span to next opening or unit boundary."
+        },
+        "assessment": {
+          "sourcePath": "grade-5/mathematics/sources/assessments/ministry-mathematics-grade-5-term-1-assessment-book-english.pdf",
+          "pdfPages": [
+            5
+          ],
+          "printedPages": [
+            4
+          ],
+          "mixedOrSharedPdfPages": []
+        }
+      }
+    },
+    {
+      "id": "g5-mathematics-en-t1-u01-l02",
+      "unitNumber": 1,
+      "lessonNumber": 2,
+      "title": "Place Value Shuffle",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/mathematics/sources/books/ministry-mathematics-grade-5-term-1-english.pdf",
+          "pdfPageRanges": [
+            [
+              15,
+              18
+            ]
+          ],
+          "printedPageRanges": [
+            [
+              7,
+              10
+            ]
+          ],
+          "basis": "Verified opening and contiguous span to next opening or unit boundary."
+        },
+        "assessment": {
+          "sourcePath": "grade-5/mathematics/sources/assessments/ministry-mathematics-grade-5-term-1-assessment-book-english.pdf",
+          "pdfPages": [
+            6
+          ],
+          "printedPages": [
+            5
+          ],
+          "mixedOrSharedPdfPages": []
+        }
+      }
+    },
+    {
+      "id": "g5-mathematics-en-t1-u01-l03",
+      "unitNumber": 1,
+      "lessonNumber": 3,
+      "title": "Composing and Decomposing Decimals",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/mathematics/sources/books/ministry-mathematics-grade-5-term-1-english.pdf",
+          "pdfPageRanges": [
+            [
+              19,
+              22
+            ]
+          ],
+          "printedPageRanges": [
+            [
+              11,
+              14
+            ]
+          ],
+          "basis": "Verified opening and contiguous span to next opening or unit boundary."
+        },
+        "assessment": {
+          "sourcePath": "grade-5/mathematics/sources/assessments/ministry-mathematics-grade-5-term-1-assessment-book-english.pdf",
+          "pdfPages": [
+            7
+          ],
+          "printedPages": [
+            6
+          ],
+          "mixedOrSharedPdfPages": []
+        }
+      }
+    },
+    {
+      "id": "g5-mathematics-en-t1-u01-l04",
+      "unitNumber": 1,
+      "lessonNumber": 4,
+      "title": "Comparing Decimals",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/mathematics/sources/books/ministry-mathematics-grade-5-term-1-english.pdf",
+          "pdfPageRanges": [
+            [
+              23,
+              24
+            ]
+          ],
+          "printedPageRanges": [
+            [
+              15,
+              16
+            ]
+          ],
+          "basis": "Verified opening and contiguous span to next opening or unit boundary."
+        },
+        "assessment": {
+          "sourcePath": "grade-5/mathematics/sources/assessments/ministry-mathematics-grade-5-term-1-assessment-book-english.pdf",
+          "pdfPages": [
+            9,
+            10
+          ],
+          "printedPages": [
+            8,
+            9
+          ],
+          "mixedOrSharedPdfPages": [
+            9,
+            10
+          ]
+        }
+      }
+    },
+    {
+      "id": "g5-mathematics-en-t1-u01-l05",
+      "unitNumber": 1,
+      "lessonNumber": 5,
+      "title": "Rounding Decimals",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/mathematics/sources/books/ministry-mathematics-grade-5-term-1-english.pdf",
+          "pdfPageRanges": [
+            [
+              25,
+              27
+            ]
+          ],
+          "printedPageRanges": [
+            [
+              17,
+              19
+            ]
+          ],
+          "basis": "Verified opening and contiguous span to next opening or unit boundary."
+        },
+        "assessment": {
+          "sourcePath": "grade-5/mathematics/sources/assessments/ministry-mathematics-grade-5-term-1-assessment-book-english.pdf",
+          "pdfPages": [
+            10,
+            11
+          ],
+          "printedPages": [
+            9,
+            10
+          ],
+          "mixedOrSharedPdfPages": [
+            10,
+            11
+          ]
+        }
+      }
+    },
+    {
+      "id": "g5-mathematics-en-t1-u01-l06",
+      "unitNumber": 1,
+      "lessonNumber": 6,
+      "title": "Estimating Decimal Sums",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/mathematics/sources/books/ministry-mathematics-grade-5-term-1-english.pdf",
+          "pdfPageRanges": [
+            [
+              28,
+              29
+            ]
+          ],
+          "printedPageRanges": [
+            [
+              20,
+              21
+            ]
+          ],
+          "basis": "Verified opening and contiguous span to next opening or unit boundary."
+        },
+        "assessment": {
+          "sourcePath": "grade-5/mathematics/sources/assessments/ministry-mathematics-grade-5-term-1-assessment-book-english.pdf",
+          "pdfPages": [
+            11,
+            12
+          ],
+          "printedPages": [
+            10,
+            11
+          ],
+          "mixedOrSharedPdfPages": [
+            11,
+            12
+          ]
+        }
+      }
+    },
+    {
+      "id": "g5-mathematics-en-t1-u01-l07",
+      "unitNumber": 1,
+      "lessonNumber": 7,
+      "title": "Modeling Decimal Addition",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/mathematics/sources/books/ministry-mathematics-grade-5-term-1-english.pdf",
+          "pdfPageRanges": [
+            [
+              30,
+              36
+            ]
+          ],
+          "printedPageRanges": [
+            [
+              22,
+              28
+            ]
+          ],
+          "basis": "Verified opening and contiguous span to next opening or unit boundary."
+        },
+        "assessment": {
+          "sourcePath": "grade-5/mathematics/sources/assessments/ministry-mathematics-grade-5-term-1-assessment-book-english.pdf",
+          "pdfPages": [
+            13,
+            14
+          ],
+          "printedPages": [
+            12,
+            13
+          ],
+          "mixedOrSharedPdfPages": [
+            13
+          ]
+        }
+      }
+    },
+    {
+      "id": "g5-mathematics-en-t1-u01-l08",
+      "unitNumber": 1,
+      "lessonNumber": 8,
+      "title": "Modeling Decimals Subtraction",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/mathematics/sources/books/ministry-mathematics-grade-5-term-1-english.pdf",
+          "pdfPageRanges": [
+            [
+              37,
+              41
+            ]
+          ],
+          "printedPageRanges": [
+            [
+              29,
+              33
+            ]
+          ],
+          "basis": "Verified opening and contiguous span to next opening or unit boundary."
+        },
+        "assessment": {
+          "sourcePath": "grade-5/mathematics/sources/assessments/ministry-mathematics-grade-5-term-1-assessment-book-english.pdf",
+          "pdfPages": [
+            15
+          ],
+          "printedPages": [
+            14
+          ],
+          "mixedOrSharedPdfPages": []
+        }
+      }
+    },
+    {
+      "id": "g5-mathematics-en-t1-u01-l09",
+      "unitNumber": 1,
+      "lessonNumber": 9,
+      "title": "Estimating Decimal Differences",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/mathematics/sources/books/ministry-mathematics-grade-5-term-1-english.pdf",
+          "pdfPageRanges": [
+            [
+              42,
+              44
+            ]
+          ],
+          "printedPageRanges": [
+            [
+              34,
+              36
+            ]
+          ],
+          "basis": "Verified opening and contiguous span to next opening or unit boundary."
+        },
+        "assessment": {
+          "sourcePath": "grade-5/mathematics/sources/assessments/ministry-mathematics-grade-5-term-1-assessment-book-english.pdf",
+          "pdfPages": [
+            17
+          ],
+          "printedPages": [
+            16
+          ],
+          "mixedOrSharedPdfPages": []
+        }
+      }
+    },
+    {
+      "id": "g5-mathematics-en-t1-u01-l10",
+      "unitNumber": 1,
+      "lessonNumber": 10,
+      "title": "Subtracting to the Thousandths Place",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/mathematics/sources/books/ministry-mathematics-grade-5-term-1-english.pdf",
+          "pdfPageRanges": [
+            [
+              45,
+              47
+            ]
+          ],
+          "printedPageRanges": [
+            [
+              37,
+              39
+            ]
+          ],
+          "basis": "Verified opening and contiguous span to next opening or unit boundary."
+        },
+        "assessment": {
+          "sourcePath": "grade-5/mathematics/sources/assessments/ministry-mathematics-grade-5-term-1-assessment-book-english.pdf",
+          "pdfPages": [
+            18
+          ],
+          "printedPages": [
+            17
+          ],
+          "mixedOrSharedPdfPages": []
+        }
+      }
+    },
+    {
+      "id": "g5-mathematics-en-t1-u01-l11",
+      "unitNumber": 1,
+      "lessonNumber": 11,
+      "title": "Decimal Story Problems",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/mathematics/sources/books/ministry-mathematics-grade-5-term-1-english.pdf",
+          "pdfPageRanges": [
+            [
+              48,
+              50
+            ]
+          ],
+          "printedPageRanges": [
+            [
+              40,
+              42
+            ]
+          ],
+          "basis": "Verified opening and contiguous span to next opening or unit boundary."
+        },
+        "assessment": {
+          "sourcePath": "grade-5/mathematics/sources/assessments/ministry-mathematics-grade-5-term-1-assessment-book-english.pdf",
+          "pdfPages": [
+            19
+          ],
+          "printedPages": [
+            18
+          ],
+          "mixedOrSharedPdfPages": []
+        }
+      }
+    },
+    {
+      "id": "g5-mathematics-en-t1-u02-l01",
+      "unitNumber": 2,
+      "lessonNumber": 1,
+      "title": "Expressions, Equations, and Variables",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/mathematics/sources/books/ministry-mathematics-grade-5-term-1-english.pdf",
+          "pdfPageRanges": [
+            [
+              52,
+              54
+            ]
+          ],
+          "printedPageRanges": [
+            [
+              44,
+              46
+            ]
+          ],
+          "basis": "Verified opening and contiguous span to next opening or unit boundary."
+        },
+        "assessment": {
+          "sourcePath": "grade-5/mathematics/sources/assessments/ministry-mathematics-grade-5-term-1-assessment-book-english.pdf",
+          "pdfPages": [
+            21
+          ],
+          "printedPages": [
+            20
+          ],
+          "mixedOrSharedPdfPages": []
+        }
+      }
+    },
+    {
+      "id": "g5-mathematics-en-t1-u02-l02",
+      "unitNumber": 2,
+      "lessonNumber": 2,
+      "title": "Variables in Equations",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/mathematics/sources/books/ministry-mathematics-grade-5-term-1-english.pdf",
+          "pdfPageRanges": [
+            [
+              55,
+              56
+            ]
+          ],
+          "printedPageRanges": [
+            [
+              47,
+              48
+            ]
+          ],
+          "basis": "Verified opening and contiguous span to next opening or unit boundary."
+        },
+        "assessment": {
+          "sourcePath": "grade-5/mathematics/sources/assessments/ministry-mathematics-grade-5-term-1-assessment-book-english.pdf",
+          "pdfPages": [
+            22
+          ],
+          "printedPages": [
+            21
+          ],
+          "mixedOrSharedPdfPages": []
+        }
+      }
+    },
+    {
+      "id": "g5-mathematics-en-t1-u02-l03",
+      "unitNumber": 2,
+      "lessonNumber": 3,
+      "title": "Telling Stories with Numbers",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/mathematics/sources/books/ministry-mathematics-grade-5-term-1-english.pdf",
+          "pdfPageRanges": [
+            [
+              57,
+              58
+            ]
+          ],
+          "printedPageRanges": [
+            [
+              49,
+              50
+            ]
+          ],
+          "basis": "Verified opening and contiguous span to next opening or unit boundary."
+        },
+        "assessment": {
+          "sourcePath": "grade-5/mathematics/sources/assessments/ministry-mathematics-grade-5-term-1-assessment-book-english.pdf",
+          "pdfPages": [
+            23
+          ],
+          "printedPages": [
+            22
+          ],
+          "mixedOrSharedPdfPages": []
+        }
+      }
+    },
+    {
+      "id": "g5-mathematics-en-t1-u02-l04",
+      "unitNumber": 2,
+      "lessonNumber": 4,
+      "title": "Prime Factorization",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/mathematics/sources/books/ministry-mathematics-grade-5-term-1-english.pdf",
+          "pdfPageRanges": [
+            [
+              59,
+              61
+            ]
+          ],
+          "printedPageRanges": [
+            [
+              51,
+              53
+            ]
+          ],
+          "basis": "Verified opening and contiguous span to next opening or unit boundary."
+        },
+        "assessment": {
+          "sourcePath": "grade-5/mathematics/sources/assessments/ministry-mathematics-grade-5-term-1-assessment-book-english.pdf",
+          "pdfPages": [
+            25
+          ],
+          "printedPages": [
+            24
+          ],
+          "mixedOrSharedPdfPages": []
+        }
+      }
+    },
+    {
+      "id": "g5-mathematics-en-t1-u02-l05",
+      "unitNumber": 2,
+      "lessonNumber": 5,
+      "title": "Greatest Common Factors (G.C.F)",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/mathematics/sources/books/ministry-mathematics-grade-5-term-1-english.pdf",
+          "pdfPageRanges": [
+            [
+              62,
+              63
+            ]
+          ],
+          "printedPageRanges": [
+            [
+              54,
+              55
+            ]
+          ],
+          "basis": "Verified opening and contiguous span to next opening or unit boundary."
+        },
+        "assessment": {
+          "sourcePath": "grade-5/mathematics/sources/assessments/ministry-mathematics-grade-5-term-1-assessment-book-english.pdf",
+          "pdfPages": [
+            26
+          ],
+          "printedPages": [
+            25
+          ],
+          "mixedOrSharedPdfPages": []
+        }
+      }
+    },
+    {
+      "id": "g5-mathematics-en-t1-u02-l06",
+      "unitNumber": 2,
+      "lessonNumber": 6,
+      "title": "Identifying Multiples",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/mathematics/sources/books/ministry-mathematics-grade-5-term-1-english.pdf",
+          "pdfPageRanges": [
+            [
+              64,
+              66
+            ]
+          ],
+          "printedPageRanges": [
+            [
+              56,
+              58
+            ]
+          ],
+          "basis": "Verified opening and contiguous span to next opening or unit boundary."
+        },
+        "assessment": {
+          "sourcePath": "grade-5/mathematics/sources/assessments/ministry-mathematics-grade-5-term-1-assessment-book-english.pdf",
+          "pdfPages": [
+            27
+          ],
+          "printedPages": [
+            26
+          ],
+          "mixedOrSharedPdfPages": [
+            27
+          ]
+        }
+      }
+    },
+    {
+      "id": "g5-mathematics-en-t1-u02-l07",
+      "unitNumber": 2,
+      "lessonNumber": 7,
+      "title": "Least Common Multiple (L.C.M)",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/mathematics/sources/books/ministry-mathematics-grade-5-term-1-english.pdf",
+          "pdfPageRanges": [
+            [
+              67,
+              69
+            ]
+          ],
+          "printedPageRanges": [
+            [
+              59,
+              61
+            ]
+          ],
+          "basis": "Verified opening and contiguous span to next opening or unit boundary."
+        },
+        "assessment": {
+          "sourcePath": "grade-5/mathematics/sources/assessments/ministry-mathematics-grade-5-term-1-assessment-book-english.pdf",
+          "pdfPages": [
+            27
+          ],
+          "printedPages": [
+            26
+          ],
+          "mixedOrSharedPdfPages": [
+            27
+          ]
+        }
+      }
+    },
+    {
+      "id": "g5-mathematics-en-t1-u02-l08",
+      "unitNumber": 2,
+      "lessonNumber": 8,
+      "title": "Factors or Multiples?",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/mathematics/sources/books/ministry-mathematics-grade-5-term-1-english.pdf",
+          "pdfPageRanges": [
+            [
+              70,
+              71
+            ]
+          ],
+          "printedPageRanges": [
+            [
+              62,
+              63
+            ]
+          ],
+          "basis": "Verified opening and contiguous span to next opening or unit boundary."
+        },
+        "assessment": {
+          "sourcePath": "grade-5/mathematics/sources/assessments/ministry-mathematics-grade-5-term-1-assessment-book-english.pdf",
+          "pdfPages": [
+            31
+          ],
+          "printedPages": [
+            30
+          ],
+          "mixedOrSharedPdfPages": []
+        }
+      }
+    },
+    {
+      "id": "g5-mathematics-en-t1-u03-l01",
+      "unitNumber": 3,
+      "lessonNumber": 1,
+      "title": "Using the Area Model to Multiply",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/mathematics/sources/books/ministry-mathematics-grade-5-term-1-english.pdf",
+          "pdfPageRanges": [
+            [
+              73,
+              75
+            ]
+          ],
+          "printedPageRanges": [
+            [
+              65,
+              67
+            ]
+          ],
+          "basis": "Verified opening and contiguous span to next opening or unit boundary."
+        },
+        "assessment": {
+          "sourcePath": "grade-5/mathematics/sources/assessments/ministry-mathematics-grade-5-term-1-assessment-book-english.pdf",
+          "pdfPages": [
+            32
+          ],
+          "printedPages": [
+            31
+          ],
+          "mixedOrSharedPdfPages": [
+            32
+          ]
+        }
+      }
+    },
+    {
+      "id": "g5-mathematics-en-t1-u03-l02",
+      "unitNumber": 3,
+      "lessonNumber": 2,
+      "title": "The Distributive Property of Multiplication",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/mathematics/sources/books/ministry-mathematics-grade-5-term-1-english.pdf",
+          "pdfPageRanges": [
+            [
+              76,
+              79
+            ]
+          ],
+          "printedPageRanges": [
+            [
+              68,
+              71
+            ]
+          ],
+          "basis": "Verified opening and contiguous span to next opening or unit boundary."
+        },
+        "assessment": {
+          "sourcePath": "grade-5/mathematics/sources/assessments/ministry-mathematics-grade-5-term-1-assessment-book-english.pdf",
+          "pdfPages": [
+            32
+          ],
+          "printedPages": [
+            31
+          ],
+          "mixedOrSharedPdfPages": [
+            32
+          ]
+        }
+      }
+    },
+    {
+      "id": "g5-mathematics-en-t1-u03-l03",
+      "unitNumber": 3,
+      "lessonNumber": 3,
+      "title": "Multiplying by a 2-digit number using the algorithm",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/mathematics/sources/books/ministry-mathematics-grade-5-term-1-english.pdf",
+          "pdfPageRanges": [
+            [
+              80,
+              82
+            ]
+          ],
+          "printedPageRanges": [
+            [
+              72,
+              74
+            ]
+          ],
+          "basis": "Verified opening and contiguous span to next opening or unit boundary."
+        },
+        "assessment": {
+          "sourcePath": "grade-5/mathematics/sources/assessments/ministry-mathematics-grade-5-term-1-assessment-book-english.pdf",
+          "pdfPages": [
+            33
+          ],
+          "printedPages": [
+            32
+          ],
+          "mixedOrSharedPdfPages": []
+        }
+      }
+    },
+    {
+      "id": "g5-mathematics-en-t1-u03-l04",
+      "unitNumber": 3,
+      "lessonNumber": 4,
+      "title": "Multiplying Multi-Digit Numbers",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/mathematics/sources/books/ministry-mathematics-grade-5-term-1-english.pdf",
+          "pdfPageRanges": [
+            [
+              83,
+              85
+            ]
+          ],
+          "printedPageRanges": [
+            [
+              75,
+              77
+            ]
+          ],
+          "basis": "Verified opening and contiguous span to next opening or unit boundary."
+        },
+        "assessment": {
+          "sourcePath": "grade-5/mathematics/sources/assessments/ministry-mathematics-grade-5-term-1-assessment-book-english.pdf",
+          "pdfPages": [
+            35
+          ],
+          "printedPages": [
+            34
+          ],
+          "mixedOrSharedPdfPages": [
+            35
+          ]
+        }
+      }
+    },
+    {
+      "id": "g5-mathematics-en-t1-u03-l05",
+      "unitNumber": 3,
+      "lessonNumber": 5,
+      "title": "Multiplication Problems in the Real World",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/mathematics/sources/books/ministry-mathematics-grade-5-term-1-english.pdf",
+          "pdfPageRanges": [
+            [
+              86,
+              87
+            ]
+          ],
+          "printedPageRanges": [
+            [
+              78,
+              79
+            ]
+          ],
+          "basis": "Verified opening and contiguous span to next opening or unit boundary."
+        },
+        "assessment": {
+          "sourcePath": "grade-5/mathematics/sources/assessments/ministry-mathematics-grade-5-term-1-assessment-book-english.pdf",
+          "pdfPages": [
+            35
+          ],
+          "printedPages": [
+            34
+          ],
+          "mixedOrSharedPdfPages": [
+            35
+          ]
+        }
+      }
+    },
+    {
+      "id": "g5-mathematics-en-t1-u04-l01",
+      "unitNumber": 4,
+      "lessonNumber": 1,
+      "title": "Dividing Using Area Model",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/mathematics/sources/books/ministry-mathematics-grade-5-term-1-english.pdf",
+          "pdfPageRanges": [
+            [
+              89,
+              90
+            ]
+          ],
+          "printedPageRanges": [
+            [
+              81,
+              82
+            ]
+          ],
+          "basis": "Verified opening and contiguous span to next opening or unit boundary."
+        },
+        "assessment": {
+          "sourcePath": "grade-5/mathematics/sources/assessments/ministry-mathematics-grade-5-term-1-assessment-book-english.pdf",
+          "pdfPages": [
+            36
+          ],
+          "printedPages": [
+            35
+          ],
+          "mixedOrSharedPdfPages": []
+        }
+      }
+    },
+    {
+      "id": "g5-mathematics-en-t1-u04-l02",
+      "unitNumber": 4,
+      "lessonNumber": 2,
+      "title": "Estimating Quotients",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/mathematics/sources/books/ministry-mathematics-grade-5-term-1-english.pdf",
+          "pdfPageRanges": [
+            [
+              91,
+              92
+            ]
+          ],
+          "printedPageRanges": [
+            [
+              83,
+              84
+            ]
+          ],
+          "basis": "Verified opening and contiguous span to next opening or unit boundary."
+        },
+        "assessment": {
+          "sourcePath": "grade-5/mathematics/sources/assessments/ministry-mathematics-grade-5-term-1-assessment-book-english.pdf",
+          "pdfPages": [
+            37
+          ],
+          "printedPages": [
+            36
+          ],
+          "mixedOrSharedPdfPages": []
+        }
+      }
+    },
+    {
+      "id": "g5-mathematics-en-t1-u04-l03",
+      "unitNumber": 4,
+      "lessonNumber": 3,
+      "title": "Using the division algorithm",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/mathematics/sources/books/ministry-mathematics-grade-5-term-1-english.pdf",
+          "pdfPageRanges": [
+            [
+              93,
+              94
+            ]
+          ],
+          "printedPageRanges": [
+            [
+              85,
+              86
+            ]
+          ],
+          "basis": "Verified opening and contiguous span to next opening or unit boundary."
+        },
+        "assessment": {
+          "sourcePath": "grade-5/mathematics/sources/assessments/ministry-mathematics-grade-5-term-1-assessment-book-english.pdf",
+          "pdfPages": [
+            39
+          ],
+          "printedPages": [
+            38
+          ],
+          "mixedOrSharedPdfPages": []
+        }
+      }
+    },
+    {
+      "id": "g5-mathematics-en-t1-u04-l04",
+      "unitNumber": 4,
+      "lessonNumber": 4,
+      "title": "The relation between division and multiplication",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/mathematics/sources/books/ministry-mathematics-grade-5-term-1-english.pdf",
+          "pdfPageRanges": [
+            [
+              95,
+              96
+            ]
+          ],
+          "printedPageRanges": [
+            [
+              87,
+              88
+            ]
+          ],
+          "basis": "Verified opening and contiguous span to next opening or unit boundary."
+        },
+        "assessment": {
+          "sourcePath": "grade-5/mathematics/sources/assessments/ministry-mathematics-grade-5-term-1-assessment-book-english.pdf",
+          "pdfPages": [
+            40
+          ],
+          "printedPages": [
+            39
+          ],
+          "mixedOrSharedPdfPages": []
+        }
+      }
+    },
+    {
+      "id": "g5-mathematics-en-t1-u04-l05",
+      "unitNumber": 4,
+      "lessonNumber": 5,
+      "title": "Multistep Story Problems",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/mathematics/sources/books/ministry-mathematics-grade-5-term-1-english.pdf",
+          "pdfPageRanges": [
+            [
+              97,
+              98
+            ]
+          ],
+          "printedPageRanges": [
+            [
+              89,
+              90
+            ]
+          ],
+          "basis": "Verified opening and contiguous span to next opening or unit boundary."
+        },
+        "assessment": {
+          "sourcePath": "grade-5/mathematics/sources/assessments/ministry-mathematics-grade-5-term-1-assessment-book-english.pdf",
+          "pdfPages": [
+            41
+          ],
+          "printedPages": [
+            40
+          ],
+          "mixedOrSharedPdfPages": []
+        }
+      }
+    },
+    {
+      "id": "g5-mathematics-en-t1-u05-l01",
+      "unitNumber": 5,
+      "lessonNumber": 1,
+      "title": "Multiplying by Powers of Ten",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/mathematics/sources/books/ministry-mathematics-grade-5-term-1-english.pdf",
+          "pdfPageRanges": [
+            [
+              100,
+              102
+            ]
+          ],
+          "printedPageRanges": [
+            [
+              92,
+              94
+            ]
+          ],
+          "basis": "Verified opening and contiguous span to next opening or unit boundary."
+        },
+        "assessment": {
+          "sourcePath": "grade-5/mathematics/sources/assessments/ministry-mathematics-grade-5-term-1-assessment-book-english.pdf",
+          "pdfPages": [
+            43
+          ],
+          "printedPages": [
+            42
+          ],
+          "mixedOrSharedPdfPages": []
+        }
+      }
+    },
+    {
+      "id": "g5-mathematics-en-t1-u05-l02",
+      "unitNumber": 5,
+      "lessonNumber": 2,
+      "title": "Multiplying Decimals by Whole Numbers",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/mathematics/sources/books/ministry-mathematics-grade-5-term-1-english.pdf",
+          "pdfPageRanges": [
+            [
+              103,
+              104
+            ]
+          ],
+          "printedPageRanges": [
+            [
+              95,
+              96
+            ]
+          ],
+          "basis": "Verified opening and contiguous span to next opening or unit boundary."
+        },
+        "assessment": {
+          "sourcePath": "grade-5/mathematics/sources/assessments/ministry-mathematics-grade-5-term-1-assessment-book-english.pdf",
+          "pdfPages": [
+            44
+          ],
+          "printedPages": [
+            43
+          ],
+          "mixedOrSharedPdfPages": []
+        }
+      }
+    },
+    {
+      "id": "g5-mathematics-en-t1-u05-l03",
+      "unitNumber": 5,
+      "lessonNumber": 3,
+      "title": "Multiplying Tenths by Tenths",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/mathematics/sources/books/ministry-mathematics-grade-5-term-1-english.pdf",
+          "pdfPageRanges": [
+            [
+              105,
+              106
+            ]
+          ],
+          "printedPageRanges": [
+            [
+              97,
+              98
+            ]
+          ],
+          "basis": "Verified opening and contiguous span to next opening or unit boundary."
+        },
+        "assessment": {
+          "sourcePath": "grade-5/mathematics/sources/assessments/ministry-mathematics-grade-5-term-1-assessment-book-english.pdf",
+          "pdfPages": [
+            45
+          ],
+          "printedPages": [
+            44
+          ],
+          "mixedOrSharedPdfPages": []
+        }
+      }
+    },
+    {
+      "id": "g5-mathematics-en-t1-u05-l04",
+      "unitNumber": 5,
+      "lessonNumber": 4,
+      "title": "Multiply decimals using the area model",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/mathematics/sources/books/ministry-mathematics-grade-5-term-1-english.pdf",
+          "pdfPageRanges": [
+            [
+              107,
+              108
+            ]
+          ],
+          "printedPageRanges": [
+            [
+              99,
+              100
+            ]
+          ],
+          "basis": "Verified opening and contiguous span to next opening or unit boundary."
+        },
+        "assessment": {
+          "sourcePath": "grade-5/mathematics/sources/assessments/ministry-mathematics-grade-5-term-1-assessment-book-english.pdf",
+          "pdfPages": [
+            47,
+            48
+          ],
+          "printedPages": [
+            46,
+            47
+          ],
+          "mixedOrSharedPdfPages": [
+            48
+          ]
+        }
+      }
+    },
+    {
+      "id": "g5-mathematics-en-t1-u05-l05",
+      "unitNumber": 5,
+      "lessonNumber": 5,
+      "title": "Multiplying Decimals through the Hundredths Place",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/mathematics/sources/books/ministry-mathematics-grade-5-term-1-english.pdf",
+          "pdfPageRanges": [
+            [
+              109,
+              110
+            ]
+          ],
+          "printedPageRanges": [
+            [
+              101,
+              102
+            ]
+          ],
+          "basis": "Verified opening and contiguous span to next opening or unit boundary."
+        },
+        "assessment": {
+          "sourcePath": "grade-5/mathematics/sources/assessments/ministry-mathematics-grade-5-term-1-assessment-book-english.pdf",
+          "pdfPages": [
+            48
+          ],
+          "printedPages": [
+            47
+          ],
+          "mixedOrSharedPdfPages": [
+            48
+          ]
+        }
+      }
+    },
+    {
+      "id": "g5-mathematics-en-t1-u05-l06",
+      "unitNumber": 5,
+      "lessonNumber": 6,
+      "title": "Multiplying Decimals through the Thousandths Place",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/mathematics/sources/books/ministry-mathematics-grade-5-term-1-english.pdf",
+          "pdfPageRanges": [
+            [
+              111,
+              112
+            ]
+          ],
+          "printedPageRanges": [
+            [
+              103,
+              104
+            ]
+          ],
+          "basis": "Verified opening and contiguous span to next opening or unit boundary."
+        },
+        "assessment": {
+          "sourcePath": "grade-5/mathematics/sources/assessments/ministry-mathematics-grade-5-term-1-assessment-book-english.pdf",
+          "pdfPages": [
+            49
+          ],
+          "printedPages": [
+            48
+          ],
+          "mixedOrSharedPdfPages": []
+        }
+      }
+    },
+    {
+      "id": "g5-mathematics-en-t1-u05-l07",
+      "unitNumber": 5,
+      "lessonNumber": 7,
+      "title": "Decimals and the Metric System",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/mathematics/sources/books/ministry-mathematics-grade-5-term-1-english.pdf",
+          "pdfPageRanges": [
+            [
+              113,
+              115
+            ]
+          ],
+          "printedPageRanges": [
+            [
+              105,
+              107
+            ]
+          ],
+          "basis": "Verified opening and contiguous span to next opening or unit boundary."
+        },
+        "assessment": {
+          "sourcePath": "grade-5/mathematics/sources/assessments/ministry-mathematics-grade-5-term-1-assessment-book-english.pdf",
+          "pdfPages": [
+            53
+          ],
+          "printedPages": [
+            52
+          ],
+          "mixedOrSharedPdfPages": []
+        }
+      }
+    },
+    {
+      "id": "g5-mathematics-en-t1-u05-l08",
+      "unitNumber": 5,
+      "lessonNumber": 8,
+      "title": "Measurement, Decimals, and Powers of Ten",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/mathematics/sources/books/ministry-mathematics-grade-5-term-1-english.pdf",
+          "pdfPageRanges": [
+            [
+              116,
+              117
+            ]
+          ],
+          "printedPageRanges": [
+            [
+              108,
+              109
+            ]
+          ],
+          "basis": "Verified opening and contiguous span to next opening or unit boundary."
+        },
+        "assessment": {
+          "sourcePath": "grade-5/mathematics/sources/assessments/ministry-mathematics-grade-5-term-1-assessment-book-english.pdf",
+          "pdfPages": [
+            54
+          ],
+          "printedPages": [
+            53
+          ],
+          "mixedOrSharedPdfPages": []
+        }
+      }
+    },
+    {
+      "id": "g5-mathematics-en-t1-u05-l09",
+      "unitNumber": 5,
+      "lessonNumber": 9,
+      "title": "Solving Multistep Story Problems",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/mathematics/sources/books/ministry-mathematics-grade-5-term-1-english.pdf",
+          "pdfPageRanges": [
+            [
+              118,
+              119
+            ]
+          ],
+          "printedPageRanges": [
+            [
+              110,
+              111
+            ]
+          ],
+          "basis": "Verified opening and contiguous span to next opening or unit boundary."
+        },
+        "assessment": {
+          "sourcePath": "grade-5/mathematics/sources/assessments/ministry-mathematics-grade-5-term-1-assessment-book-english.pdf",
+          "pdfPages": [
+            55
+          ],
+          "printedPages": [
+            54
+          ],
+          "mixedOrSharedPdfPages": []
+        }
+      }
+    },
+    {
+      "id": "g5-mathematics-en-t1-u05-l10",
+      "unitNumber": 5,
+      "lessonNumber": 10,
+      "title": "Dividing by Powers of Ten",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/mathematics/sources/books/ministry-mathematics-grade-5-term-1-english.pdf",
+          "pdfPageRanges": [
+            [
+              120,
+              121
+            ]
+          ],
+          "printedPageRanges": [
+            [
+              112,
+              113
+            ]
+          ],
+          "basis": "Verified opening and contiguous span to next opening or unit boundary."
+        },
+        "assessment": {
+          "sourcePath": "grade-5/mathematics/sources/assessments/ministry-mathematics-grade-5-term-1-assessment-book-english.pdf",
+          "pdfPages": [
+            57
+          ],
+          "printedPages": [
+            56
+          ],
+          "mixedOrSharedPdfPages": []
+        }
+      }
+    },
+    {
+      "id": "g5-mathematics-en-t1-u05-l11",
+      "unitNumber": 5,
+      "lessonNumber": 11,
+      "title": "Patterns and Relationships in Powers of Ten",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/mathematics/sources/books/ministry-mathematics-grade-5-term-1-english.pdf",
+          "pdfPageRanges": [
+            [
+              122,
+              123
+            ]
+          ],
+          "printedPageRanges": [
+            [
+              114,
+              115
+            ]
+          ],
+          "basis": "Verified opening and contiguous span to next opening or unit boundary."
+        },
+        "assessment": {
+          "sourcePath": "grade-5/mathematics/sources/assessments/ministry-mathematics-grade-5-term-1-assessment-book-english.pdf",
+          "pdfPages": [
+            58
+          ],
+          "printedPages": [
+            57
+          ],
+          "mixedOrSharedPdfPages": []
+        }
+      }
+    },
+    {
+      "id": "g5-mathematics-en-t1-u05-l12",
+      "unitNumber": 5,
+      "lessonNumber": 12,
+      "title": "Dividing Decimals by Whole Numbers",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/mathematics/sources/books/ministry-mathematics-grade-5-term-1-english.pdf",
+          "pdfPageRanges": [
+            [
+              124,
+              125
+            ]
+          ],
+          "printedPageRanges": [
+            [
+              116,
+              117
+            ]
+          ],
+          "basis": "Verified opening and contiguous span to next opening or unit boundary."
+        },
+        "assessment": {
+          "sourcePath": "grade-5/mathematics/sources/assessments/ministry-mathematics-grade-5-term-1-assessment-book-english.pdf",
+          "pdfPages": [
+            59
+          ],
+          "printedPages": [
+            58
+          ],
+          "mixedOrSharedPdfPages": []
+        }
+      }
+    },
+    {
+      "id": "g5-mathematics-en-t1-u05-l13",
+      "unitNumber": 5,
+      "lessonNumber": 13,
+      "title": "Dividing Decimals by Decimals",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/mathematics/sources/books/ministry-mathematics-grade-5-term-1-english.pdf",
+          "pdfPageRanges": [
+            [
+              126,
+              127
+            ]
+          ],
+          "printedPageRanges": [
+            [
+              118,
+              119
+            ]
+          ],
+          "basis": "Verified opening and contiguous span to next opening or unit boundary."
+        },
+        "assessment": {
+          "sourcePath": "grade-5/mathematics/sources/assessments/ministry-mathematics-grade-5-term-1-assessment-book-english.pdf",
+          "pdfPages": [
+            61
+          ],
+          "printedPages": [
+            60
+          ],
+          "mixedOrSharedPdfPages": []
+        }
+      }
+    },
+    {
+      "id": "g5-mathematics-en-t1-u06-l01",
+      "unitNumber": 6,
+      "lessonNumber": 1,
+      "title": "Ordering of Mathematical Operations",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/mathematics/sources/books/ministry-mathematics-grade-5-term-1-english.pdf",
+          "pdfPageRanges": [
+            [
+              129,
+              130
+            ]
+          ],
+          "printedPageRanges": [
+            [
+              121,
+              122
+            ]
+          ],
+          "basis": "Verified opening and contiguous span to next opening or unit boundary."
+        },
+        "assessment": {
+          "sourcePath": "grade-5/mathematics/sources/assessments/ministry-mathematics-grade-5-term-1-assessment-book-english.pdf",
+          "pdfPages": [
+            62
+          ],
+          "printedPages": [
+            61
+          ],
+          "mixedOrSharedPdfPages": []
+        }
+      }
+    },
+    {
+      "id": "g5-mathematics-en-t1-u06-l02",
+      "unitNumber": 6,
+      "lessonNumber": 2,
+      "title": "Numerical Expressions with Parentheses",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/mathematics/sources/books/ministry-mathematics-grade-5-term-1-english.pdf",
+          "pdfPageRanges": [
+            [
+              131,
+              133
+            ]
+          ],
+          "printedPageRanges": [
+            [
+              123,
+              125
+            ]
+          ],
+          "basis": "Verified opening and contiguous span to next opening or unit boundary."
+        },
+        "assessment": {
+          "sourcePath": "grade-5/mathematics/sources/assessments/ministry-mathematics-grade-5-term-1-assessment-book-english.pdf",
+          "pdfPages": [
+            63
+          ],
+          "printedPages": [
+            62
+          ],
+          "mixedOrSharedPdfPages": []
+        }
+      }
+    },
+    {
+      "id": "g5-mathematics-en-t1-u06-l03",
+      "unitNumber": 6,
+      "lessonNumber": 3,
+      "title": "Writing Expressions to Represent Scenarios",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/mathematics/sources/books/ministry-mathematics-grade-5-term-1-english.pdf",
+          "pdfPageRanges": [
+            [
+              134,
+              135
+            ]
+          ],
+          "printedPageRanges": [
+            [
+              126,
+              127
+            ]
+          ],
+          "basis": "Verified opening and contiguous span to next opening or unit boundary."
+        },
+        "assessment": {
+          "sourcePath": "grade-5/mathematics/sources/assessments/ministry-mathematics-grade-5-term-1-assessment-book-english.pdf",
+          "pdfPages": [
+            65
+          ],
+          "printedPages": [
+            64
+          ],
+          "mixedOrSharedPdfPages": []
+        }
+      }
+    },
+    {
+      "id": "g5-mathematics-en-t1-u06-l04",
+      "unitNumber": 6,
+      "lessonNumber": 4,
+      "title": "Identifying Numerical Patterns",
+      "sources": {
+        "textbook": {
+          "sourcePath": "grade-5/mathematics/sources/books/ministry-mathematics-grade-5-term-1-english.pdf",
+          "pdfPageRanges": [
+            [
+              136,
+              139
+            ]
+          ],
+          "printedPageRanges": [
+            [
+              128,
+              131
+            ]
+          ],
+          "basis": "Verified opening and contiguous span to next opening or unit boundary."
+        },
+        "assessment": {
+          "sourcePath": "grade-5/mathematics/sources/assessments/ministry-mathematics-grade-5-term-1-assessment-book-english.pdf",
+          "pdfPages": [
+            66
+          ],
+          "printedPages": [
+            65
+          ],
+          "mixedOrSharedPdfPages": []
+        }
+      }
+    }
+  ]
+}

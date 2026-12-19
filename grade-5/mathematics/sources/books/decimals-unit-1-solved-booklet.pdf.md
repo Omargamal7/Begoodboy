@@ -1,4 +1,4 @@
-# grade-5/mathematics/sources/booklets/Primary 5 - Math - Unit 1 Decimals Solved Booklet.pdf
+# grade-5/mathematics/sources/books/decimals-unit-1-solved-booklet.pdf
 
 ## PDF page 1
 
