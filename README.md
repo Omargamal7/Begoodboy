@@ -5,8 +5,8 @@ Centralized, privacy-sanitized study hub for **Grade 6** and **Grade 5** combini
 ## Quick Access
 - **[Interactive Study Hub (`index.html`)](index.html)** — Launcher for all offline HTML lesson & revision packs
 - **[Live 48-Hour Digest (`latest-summary.md`)](latest-summary.md)** — Auto-synced announcements, recent PDFs & Notification Center
-- **[Grade 6 Live Feed (`grade-6/updates.json`)](grade-6/updates.json)** · **[Grade 6 Schedules & Notices (`grade-6/schedules/`)](grade-6/schedules/)**
-- **[Grade 5 Live Feed (`grade-5/updates.json`)](grade-5/updates.json)** · **[Grade 5 Schedules & Notices (`grade-5/schedules/`)](grade-5/schedules/)**
+- **[Grade 6 Live Feed (`grade-6/updates.json`)](grade-6/updates.json)**
+- **[Grade 5 Live Feed (`grade-5/updates.json`)](grade-5/updates.json)**
 - **[Book Coverage & Provenance Audit (`docs/ministry-book-coverage.md`)](docs/ministry-book-coverage.md)**
 
 ---
@@ -31,14 +31,14 @@ Centralized, privacy-sanitized study hub for **Grade 6** and **Grade 5** combini
 ### Grade 6 — Active Subjects (8)
 | Subject | Folder | This Week / November Revision |
 | :--- | :--- | :--- |
-| **Arabic** | [`grade-6/arabic/`](grade-6/arabic/) | Nov test revision ([Scope PDF](<grade-6/schedules/toddle/Items to be revised for November 2026 Primary 6_484554.pdf>)) |
+| **Arabic** | [`grade-6/arabic/`](grade-6/arabic/) | Nov test revision |
 | **Computer (ICT)** | [`grade-6/computer/`](grade-6/computer/) | ICT Nov exam notice (exam 6–10 Dec) |
 | **English AL** | [`grade-6/english/`](grade-6/english/) | Grammar test Thu 26 Nov ([Grammar Blocks](grade-6/english/assessments/2026-11-26-grammar-test/grammar-blocks.html)) · [Nov AL Scope PDF](<grade-6/english/R01-grade-6-english-november-test-revision-items-236752.pdf>) |
 | **English OL** | [`grade-6/english/`](grade-6/english/) (files starting `B01-ol-`, `B02-ol-`, `A01-ol-`) | Nov test prep |
-| **Mathematics** | [`grade-6/mathematics/`](grade-6/mathematics/) | Units 3 (L4–7), 4, 5 (to L2) ([Scope PDF](<grade-6/schedules/toddle/Items to be revised for November 2026 Primary 6_484554.pdf>)) · [Algebra Quest](grade-6/mathematics/assessments/2026-11-14-assessment/grade-6-algebra-quest.html) |
-| **Religion** | [`grade-6/religion/`](grade-6/religion/) | Textbook p. 40–80 ([Scope PDF](<grade-6/schedules/toddle/Items to be revised for November 2026 Primary 6_484554.pdf>)) |
-| **Science** | [`grade-6/science/`](grade-6/science/) | Ch. 4–7 / Binder p. 27–52 ([Scope PDF](<grade-6/schedules/toddle/Items to be revised for November 2026 Primary 6_484554.pdf>)) · [Water Quest Ch. 6](grade-6/science/packs/chapter-6-water-quest.html) |
-| **Social Studies** | [`grade-6/social-studies/`](grade-6/social-studies/) | Environmental Challenges, Pre/Post-Islam, Hijra, Caliphs ([Scope PDF](<grade-6/schedules/toddle/Items to be revised for November 2026 Primary 6_484554.pdf>)) |
+| **Mathematics** | [`grade-6/mathematics/`](grade-6/mathematics/) | Units 3 (L4–7), 4, 5 (to L2) · [Algebra Quest](grade-6/mathematics/assessments/2026-11-14-assessment/grade-6-algebra-quest.html) |
+| **Religion** | [`grade-6/religion/`](grade-6/religion/) | Textbook p. 40–80 |
+| **Science** | [`grade-6/science/`](grade-6/science/) | Ch. 4–7 / Binder p. 27–52 · [Water Quest Ch. 6](grade-6/science/packs/chapter-6-water-quest.html) |
+| **Social Studies** | [`grade-6/social-studies/`](grade-6/social-studies/) | Environmental Challenges, Pre/Post-Islam, Hijra, Caliphs |
 
 ### Grade 5 — Active Subjects (9)
 | Subject | Folder | This Week / November Revision |
@@ -63,7 +63,6 @@ Centralized, privacy-sanitized study hub for **Grade 6** and **Grade 5** combini
 | **Thursday** | Religion **Quiz** | Science **Quiz** & **HW Due** · Religion **Quiz** |
 
 ### Week 11: November Monthly Tests (29 Nov – 3 Dec 2026)
-Official schedules: **[Grade 6 Schedule PDF](<grade-6/schedules/toddle/Primary 6 Monthly Tests November 2026_050843.pdf>)** · **[Grade 5 Schedule Notice](grade-5/updates.json)**
 
 | Day | Date | Subjects (Both Grades) |
 | :--- | :--- | :--- |
@@ -87,7 +86,6 @@ Official schedules: **[Grade 6 Schedule PDF](<grade-6/schedules/toddle/Primary 6
 
 ### [`grade-6/`](grade-6/)
 - [`grade-6/README.md`](grade-6/README.md) · [`grade-6/updates.json`](grade-6/updates.json) · [`docs/indexes/sources.json`](docs/indexes/sources.json) *(extracted source index)*
-- [`grade-6/schedules/`](grade-6/schedules/) — Timetables & exam schedules · [`toddle/`](grade-6/schedules/toddle/)
 - [`grade-6/arabic/`](grade-6/arabic/) — [`packs/class/`](grade-6/arabic/packs/class/) · flat school files (`B`ooks, `M`odel answers, `A`ssessments, `W`eekly, `R`evision) · [`toddle/`](grade-6/arabic/toddle/)
 - [`grade-6/computer/`](grade-6/computer/) — flat school files (`B`ooks, `M`odel answers, `A`ssessments, `W`eekly, `R`evision) · [`toddle/`](grade-6/computer/toddle/)
 - [`grade-6/english/`](grade-6/english/) — [`assessments/`](grade-6/english/assessments/) ([Grammar Test 26 Nov](grade-6/english/assessments/2026-11-26-grammar-test/grammar-blocks.html), [Vocab Quiz](grade-6/english/assessments/2026-11-17-vocabulary-quiz/summit-words.html)) · [`packs/`](grade-6/english/packs/) · flat school files (`B`ooks, `M`odel answers, `A`ssessments, `W`eekly, `R`evision) · [`toddle/`](grade-6/english/toddle/)
@@ -98,7 +96,6 @@ Official schedules: **[Grade 6 Schedule PDF](<grade-6/schedules/toddle/Primary 6
 
 ### [`grade-5/`](grade-5/)
 - [`grade-5/README.md`](grade-5/README.md) · [`grade-5/updates.json`](grade-5/updates.json) · [`docs/indexes/sources.json`](docs/indexes/sources.json) *(extracted source index)*
-- [`grade-5/schedules/`](grade-5/schedules/) — Timetables & exam schedules ([`sources/`](grade-5/schedules/sources/))
 - [`grade-5/arabic/`](grade-5/arabic/) — flat school files (`B`ooks, `M`odel answers, `A`ssessments, `W`eekly, `R`evision) · [`toddle/`](grade-5/arabic/toddle/)
 - [`grade-5/computer/`](grade-5/computer/) — flat school files (`B`ooks, `A`ssessments, `R`evision) · [`toddle/`](grade-5/computer/toddle/)
 - [`grade-5/english/`](grade-5/english/) — [`packs/`](grade-5/english/packs/) · flat school files (`B`ooks, `M`odel answers, `A`ssessments, `W`eekly, `R`evision) · [`toddle/`](grade-5/english/toddle/)

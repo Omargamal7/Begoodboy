@@ -41,6 +41,9 @@ EXCLUDED_COURSES = {
 }
 
 MAX_PDF_BYTES = 15 * 1024 * 1024
+# Records with these statuses are never downloaded again. "removed" marks files
+# deleted from the repo on purpose (for example the old schedules folders).
+SKIP_STATUSES = ("skipped_large", "not_pdf", "removed")
 MAX_RECENT_COURSE_PDFS = 15
 try:
     FETCH_WORKERS = max(1, min(6, int(os.environ.get("TODDLE_FETCH_WORKERS", "3") or "3")))
@@ -522,7 +525,7 @@ def archive_pdf(grade, subject_slug, bucket, att_id, url, title, manifest, exist
         sp = rec.get("sourcePath")
         if sp and source_exists(sp, tracked_paths):
             return rec, False
-        if rec.get("status") in ("skipped_large", "not_pdf"):
+        if rec.get("status") in SKIP_STATUSES:
             return rec, False
 
     try:
@@ -801,7 +804,11 @@ def main():
     new_pdfs = []
 
     for grade, sid in STUDENTS.items():
-        courses = [c for c in fetch_courses(client, sid) if not is_excluded_course(grade, c.get("title"))]
+        # Only subject courses are synced; posts from courses that map to no subject are skipped.
+        courses = [
+            c for c in fetch_courses(client, sid)
+            if not is_excluded_course(grade, c.get("title")) and course_to_subject_slug(c.get("title")) != "schedules"
+        ]
         manifest = load_manifest(grade)
         existing_hashes = LazyHashIndex(grade)
         all_class_announcements = []
@@ -851,7 +858,7 @@ def main():
                 att_id = str(it.get("attachmentId") or "")
                 rec = manifest.get(att_id) if att_id else None
                 sp = rec.get("sourcePath") if rec else None
-                if rec and ((sp and source_exists(sp, tracked_paths)) or rec.get("status") in ("skipped_large", "not_pdf")):
+                if rec and ((sp and source_exists(sp, tracked_paths)) or rec.get("status") in SKIP_STATUSES):
                     it.pop("_signedUrl", None)
                     it.pop("_ext", None)
                     it["pdfStatus"] = rec["status"]

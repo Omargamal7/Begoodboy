@@ -20,7 +20,7 @@ files sit flat in the subject folder, named with a type letter and a number:
 example, the pair is `grade-6/science/B01-science-grade-6-t1-mls-binder.pdf` and
 `grade-6/science/B01-science-grade-6-t1-mls-binder.pdf.md`. Numbers follow
 week, date and unit order within each letter. Toddle downloads live in
-`<subject>/toddle/` (and `schedules/toddle/`) in the bucket folders the sync
+`<subject>/toddle/` in the bucket folders the sync
 writes. A Toddle file can move only together with its `sourcePath` records in
 `grade-N/toddle-pdfs.json` and its other references, or the sync downloads it
 again. Older downloads not yet moved still sit in `sources/toddle/`, and
