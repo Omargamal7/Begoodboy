@@ -1,4 +1,4 @@
-# grade-6/social-studies/sources/atlases/atlas-lesson-2.pdf
+# grade-6/social-studies/sources/books/atlas-lesson-2.pdf
 
 ## PDF page 1
 

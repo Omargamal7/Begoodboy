@@ -1,4 +1,4 @@
-# grade-6/social-studies/sources/weekly/Week3_Lesson2_Arab_World_Terrain.pdf
+# grade-6/social-studies/sources/weekly/week3-lesson2-arab-world-terrain.pdf
 
 ## PDF page 1
 

@@ -240,10 +240,10 @@ Course `425277965639654724` · 21 rows · index gaps: none
 | الاسبوع الثاني 20 سبتمبر - 24 سبتمر 2026 | الدرس الأول : وطننا العربي - الموقع و الاهمية | PDF | in repo at `grade-6/social-studies/sources/weekly/week-02/lesson-1-location.pdf` |
 | الاسبوع الثاني 20 سبتمبر - 24 سبتمر 2026 | التقييم الاول الوطن العربي الموقع و الاهمية | PDF | in repo at `grade-6/social-studies/sources/weekly/week-02/assessment-1-location.pdf` |
 | (top level) | **اطلس خرائط الوطن العربي** | Folder (1 item) | — |
-| اطلس خرائط الوطن العربي | اطلس الخرائط االدرس الاول | PDF | in repo at `grade-6/social-studies/sources/atlases/atlas-lesson-1.pdf` |
+| اطلس خرائط الوطن العربي | اطلس الخرائط االدرس الاول | PDF | in repo at `grade-6/social-studies/sources/books/atlas-lesson-1.pdf` |
 | (top level) | **الاسبوع الثالث / من 27 سبتمبر الي 1 اكتوبر 2026** | Folder (2 items) | — |
-| الاسبوع الثالث / من 27 سبتمبر الي 1 اكتوبر 2026 | الدرس الثاني / تضاريس وطننا العربي | PDF | in repo at `grade-6/social-studies/sources/weekly/Week3_Lesson2_Arab_World_Terrain.pdf` — renamed; matched by name only, uncertain |
-| الاسبوع الثالث / من 27 سبتمبر الي 1 اكتوبر 2026 | اطلس الخرائط الدرس الثاني | PDF | in repo at `grade-6/social-studies/sources/atlases/atlas-lesson-2.pdf` |
+| الاسبوع الثالث / من 27 سبتمبر الي 1 اكتوبر 2026 | الدرس الثاني / تضاريس وطننا العربي | PDF | in repo at `grade-6/social-studies/sources/weekly/week3-lesson2-arab-world-terrain.pdf` — renamed; matched by name only, uncertain |
+| الاسبوع الثالث / من 27 سبتمبر الي 1 اكتوبر 2026 | اطلس الخرائط الدرس الثاني | PDF | in repo at `grade-6/social-studies/sources/books/atlas-lesson-2.pdf` |
 | (top level) | **الاسبوع الرابع / من 4 اكتوبر الي 7 اكتوبر 2026** | Folder (1 item) | — |
 | الاسبوع الرابع / من 4 اكتوبر الي 7 اكتوبر 2026 | وطننا العربي المناخ و النبات الطبيعي | PDF | in repo as split parts: `grade-6/social-studies/sources/weekly/week-04/climate-and-vegetation.pdf` (via `docs/provenance/large-originals.json`) |
 | (top level) | **الاسبوع الخامس من 11 اكتوبر الي 15 اكتوبر 2026** | Folder (1 item) | — |

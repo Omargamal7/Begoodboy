@@ -176,8 +176,8 @@ The historical 18 October catalogue contains 145 source records and 25 observed 
 | grade-6 | science | `grade-6/science/sources/model-answers/monthly-exam-1-model-answers.pdf` | repository_blob | not matched | not transferred here |
 | grade-6 | science | `grade-6/science/sources/model-answers/chapter-3-homework-model-answers.pdf` | repository_blob | exact | not transferred here |
 | grade-6 | science | `grade-6/science/sources/model-answers/model-answers-of-the-3rd-weekly-assessment.pdf` | repository_blob | exact | not transferred here |
-| grade-6 | social-studies | `grade-6/social-studies/sources/atlases/atlas-lesson-1.pdf` | repository_blob | exact | not transferred here |
-| grade-6 | social-studies | `grade-6/social-studies/sources/atlases/atlas-lesson-2.pdf` | repository_blob | exact | not transferred here |
+| grade-6 | social-studies | `grade-6/social-studies/sources/books/atlas-lesson-1.pdf` | repository_blob | exact | not transferred here |
+| grade-6 | social-studies | `grade-6/social-studies/sources/books/atlas-lesson-2.pdf` | repository_blob | exact | not transferred here |
 | grade-6 | social-studies | `grade-6/social-studies/sources/weekly/week-02/assessment-1-location.pdf` | repository_blob | exact | not transferred here |
 | grade-6 | social-studies | `grade-6/social-studies/sources/weekly/week-02/lesson-1-location.pdf` | repository_blob | not matched | not transferred here |
 | grade-6 | social-studies | `grade-6/social-studies/sources/weekly/week-05/environmental-challenges.pdf` | repository_parts | not matched | not transferred here |

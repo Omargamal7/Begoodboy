@@ -21,8 +21,8 @@
 
 ## Grade 6
 
-- [اطلس الخرائط الدرس الثاني.pdf](../../../../grade-6/social-studies/sources/atlases/atlas-lesson-2.pdf)
-- [اطلس الخرائط االدرس الاول.pdf](../../../../grade-6/social-studies/sources/atlases/atlas-lesson-1.pdf)
+- [اطلس الخرائط الدرس الثاني.pdf](../../../../grade-6/social-studies/sources/books/atlas-lesson-2.pdf)
+- [اطلس الخرائط االدرس الاول.pdf](../../../../grade-6/social-studies/sources/books/atlas-lesson-1.pdf)
 - [التقييم الاول الوطن العربي الموقع و الاهمية.pdf](../../../../grade-6/social-studies/sources/weekly/week-02/assessment-1-location.pdf)
 - [investigating the effect of saliva on starch.pdf](../../../../grade-6/science/sources/revision/investigating-the-effect-of-saliva-on-starch.pdf)
 - [chapter 3 homework model answers.pdf](../../../../grade-6/science/sources/model-answers/chapter-3-homework-model-answers.pdf)

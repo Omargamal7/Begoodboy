@@ -3,7 +3,7 @@
 - release grade-6-arabic-ministry-assessments-term1-2027.pdf -> grade-6/arabic/sources/assessments/arabic-grade-6-t1-ministry-assessments.pdf
 - release grade-6-religion-Islamic_Education_Primary6_T1.pdf -> grade-6/religion/sources/books/islamic-education-grade-6-t1.pdf
 - release grade-6-science-primary-6-first-term-binder.pdf -> grade-6/science/sources/books/science-grade-6-t1-mls-binder.pdf
-- release grade-6-social-studies-week3-lesson2-arab-world-terrain.pdf -> grade-6/social-studies/sources/weekly/Week3_Lesson2_Arab_World_Terrain.pdf
+- release grade-6-social-studies-week3-lesson2-arab-world-terrain.pdf -> grade-6/social-studies/sources/weekly/week3-lesson2-arab-world-terrain.pdf
 - rebuilt grade-5/science/sources/shared/grade5/Performance_and_Assessments_Grade5_Term1_2026-2027_English.pdf (sha ok)
 - rebuilt grade-5/science/sources/shared/grade5/Science_Grade5_Term1_2026-2027_English_Textbook.pdf (sha ok)
 - grade-5/science/sources/shared/grade5 -> grade-5/science/sources/ministry
