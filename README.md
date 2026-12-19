@@ -95,7 +95,6 @@ Official schedules: **[Grade 6 Schedule PDF](<grade-6/schedules/toddle/Primary 6
 - [`grade-6/religion/`](grade-6/religion/) — flat school files (`B`ooks, `M`odel answers, `A`ssessments, `W`eekly, `R`evision)
 - [`grade-6/science/`](grade-6/science/) — [`packs/`](grade-6/science/packs/) ([Digestion](grade-6/science/packs/digestion.html), [Water Quest Ch. 6](grade-6/science/packs/chapter-6-water-quest.html)) · flat school files (`B`ooks, `M`odel answers, `A`ssessments, `W`eekly, `R`evision) · [`toddle/`](grade-6/science/toddle/)
 - [`grade-6/social-studies/`](grade-6/social-studies/) — [`packs/`](grade-6/social-studies/packs/) · flat school files (`B`ooks, `M`odel answers, `A`ssessments, `W`eekly, `R`evision) · [`toddle/`](grade-6/social-studies/toddle/)
-- [`grade-6/revision/`](grade-6/revision/) — [`packs/october-lessons.html`](grade-6/revision/packs/october-lessons.html)
 
 ### [`grade-5/`](grade-5/)
 - [`grade-5/README.md`](grade-5/README.md) · [`grade-5/updates.json`](grade-5/updates.json) · [`docs/indexes/sources.json`](docs/indexes/sources.json) *(extracted source index)*
