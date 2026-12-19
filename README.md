@@ -95,7 +95,6 @@ Official schedules: **[Grade 6 Schedule PDF](<grade-6/schedules/toddle/Primary 6
 - [`grade-6/religion/`](grade-6/religion/) — flat school files (`B`ooks, `M`odel answers, `A`ssessments, `W`eekly, `R`evision)
 - [`grade-6/science/`](grade-6/science/) — [`packs/`](grade-6/science/packs/) ([Digestion](grade-6/science/packs/digestion.html), [Water Quest Ch. 6](grade-6/science/packs/chapter-6-water-quest.html)) · flat school files (`B`ooks, `M`odel answers, `A`ssessments, `W`eekly, `R`evision) · [`toddle/`](grade-6/science/toddle/)
 - [`grade-6/social-studies/`](grade-6/social-studies/) — [`packs/`](grade-6/social-studies/packs/) · flat school files (`B`ooks, `M`odel answers, `A`ssessments, `W`eekly, `R`evision) · [`toddle/`](grade-6/social-studies/toddle/)
-- [`grade-6/revision/`](grade-6/revision/) — [`packs/october-lessons.html`](grade-6/revision/packs/october-lessons.html)
 
 ### [`grade-5/`](grade-5/)
 - [`grade-5/README.md`](grade-5/README.md) · [`grade-5/updates.json`](grade-5/updates.json) · [`docs/indexes/sources.json`](docs/indexes/sources.json) *(extracted source index)*
@@ -108,7 +107,6 @@ Official schedules: **[Grade 6 Schedule PDF](<grade-6/schedules/toddle/Primary 6
 - [`grade-5/religion/`](grade-5/religion/) — [`sources/`](grade-5/religion/sources/) ([`books/`](grade-5/religion/sources/books/), [`revision/`](grade-5/religion/sources/revision/))
 - [`grade-5/science/`](grade-5/science/) — [`packs/english-term1/`](grade-5/science/packs/english-term1/) · [`packs/arabic-book-term1/`](grade-5/science/packs/arabic-book-term1/) · [`sources/books/`](grade-5/science/sources/books/) · [`sources/assessments/`](grade-5/science/sources/assessments/)
 - [`grade-5/social-studies/`](grade-5/social-studies/) — [`packs/`](grade-5/social-studies/packs/) · [`sources/ministry/`](grade-5/social-studies/sources/ministry/) · [`sources/assessments/`](grade-5/social-studies/sources/assessments/)
-- [`grade-5/revision/`](grade-5/revision/) — [`packs/october-lessons.html`](grade-5/revision/packs/october-lessons.html)
 
 ### Shared App, Docs & Tools
 - [`app/`](app/) — [`engine/`](app/engine/) · [`lessons/`](app/lessons/) · [`activities/`](app/activities/) · [`assets/`](app/assets/)
