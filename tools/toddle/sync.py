@@ -563,8 +563,11 @@ def archive_pdf(grade, subject_slug, bucket, att_id, url, title, manifest, exist
     try:
         req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
         with urllib.request.urlopen(req, timeout=30) as r:
-            cl = r.headers.get("Content-Length")
-            if cl and int(cl) > MAX_PDF_BYTES:
+            try:
+                advertised_size = int(r.headers.get("Content-Length", ""))
+            except ValueError:
+                advertised_size = None  # Fall back to the bounded body read below.
+            if advertised_size is not None and advertised_size > MAX_PDF_BYTES:
                 rec = {"status": "skipped_large", "sourcePath": None, "subject": subject_slug, "title": scrub_text(title)}
                 manifest[att_id] = rec
                 return rec, False
