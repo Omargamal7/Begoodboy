@@ -44,7 +44,7 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 
 ## GRADE-5
 ### Recent Class Announcements
-- **2026-12-17 · english** — A Level Mid-Year Exams Items to Be Revised ([PDF](grade-5/english/sources/toddle/announcements/2026-12/Items to be revised Primary 5 AL Exams - Mid-year Exams 2026-2027- English_030666.pdf))
+- **2026-12-17 · english** — A Level Mid-Year Exams Items to Be Revised ([PDF](grade-5/english/toddle/announcements/2026-12/Items to be revised Primary 5 AL Exams - Mid-year Exams 2026-2027- English_030666.pdf))
 - **2026-12-17 · science** — Weekly Material Covered
 - **2026-12-17 · social-studies** — دراسات اجتماعية
 - **2026-12-17 · english** — Spelling Bee Competition

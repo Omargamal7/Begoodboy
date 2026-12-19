@@ -125,7 +125,7 @@ def materialize_referenced_pdfs(root, docs):
             rel = path.relative_to(root)
             parts = rel.parts
             if (parts and parts[0] in ('grade-5', 'grade-6')
-                    and ((len(parts) >= 4 and parts[2] == 'sources')
+                    and ((len(parts) >= 4 and parts[2] in ('sources', 'toddle'))
                          or (len(parts) == 3 and re.match(r'[BMAWR]\d{2,3}-', parts[2])))
                     and rel.suffix.lower() == '.pdf'
                     and rel in omitted):

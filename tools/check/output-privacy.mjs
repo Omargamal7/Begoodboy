@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Output-only privacy gate: checks learner-facing HTML packs, templates, and index.html
 // so sheets shared with classmates stay free of student names, school names, and class codes.
-// Intentionally excludes Toddle inputs (updates.json, sources/, latest-summary.md, sync.py).
+// Intentionally excludes Toddle inputs (updates.json, sources/, <subject>/toddle/, latest-summary.md, sync.py).
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';

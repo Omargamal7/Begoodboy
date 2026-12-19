@@ -8,7 +8,7 @@ const read = p => fs.readFileSync(p,'utf8');
 const git = (...args) => execFileSync('git', args, {encoding:'utf8',maxBuffer:32*1024*1024});
 const json = value => JSON.stringify(value,null,2)+'\n';
 // Source archives are omitted from CI checkouts. Check committed paths without fetching blobs.
-const sourcePaths = new Set(git('ls-tree','-r','-z','--name-only','HEAD').split('\0').filter(p => /^grade-[56]\/(?:[^/]+\/)*sources\//.test(p) || /^grade-[56]\/[^/]+\/[BMAWR]\d{2,3}-[^/]+$/.test(p)));
+const sourcePaths = new Set(git('ls-tree','-r','-z','--name-only','HEAD').split('\0').filter(p => /^grade-[56]\/(?:[^/]+\/)*sources\//.test(p) || /^grade-[56]\/[^/]+\/toddle\//.test(p) || /^grade-[56]\/[^/]+\/[BMAWR]\d{2,3}-[^/]+$/.test(p)));
 const pathExists = p => sourcePaths.has(p) || fs.existsSync(p);
 const files = git('ls-files','-co','--exclude-standard','-z').split('\0').filter(p=>p && pathExists(p));
 let asOf = new Intl.DateTimeFormat('en-CA',{timeZone:'Africa/Cairo',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
@@ -42,9 +42,9 @@ const manifest=fs.existsSync(manifestPath)?JSON.parse(read(manifestPath)):{};
 // Extracted Markdown beside a source is textPath metadata, not an original.
 // Reserve the sidecar suffixes even before a sidecar appears in the manifest;
 // ordinary authored Markdown under sources/ is still an original.
-// A school file sits under sources/ or directly in the subject folder with a
+// A school file sits under sources/ or toddle/, or directly in the subject folder with a
 // B/M/A/W/R + number prefix (B01-book.pdf, R03-worksheet.docx).
-const sourceDir=/^grade-[56]\/[^/]+\/(?:sources\/|[BMAWR]\d{2,3}-[^/]+$)/;
+const sourceDir=/^grade-[56]\/[^/]+\/(?:sources\/|toddle\/|[BMAWR]\d{2,3}-[^/]+$)/;
 const transcriptPaths=new Set(Object.values(manifest).map(entry=>entry?.textPath).filter(Boolean));
 const isSourceSidecar = p => sourceDir.test(p) && (
   transcriptPaths.has(p) || /\.(?:pdf|docx?|pptx|jpe?g|png|webp)\.md$/i.test(p)

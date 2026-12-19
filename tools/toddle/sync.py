@@ -4,7 +4,7 @@
 Fetches ONLY Course Plans and per-subject Class Announcements (createdIn=CLASS)
 for active synced subjects in Grade 5 & Grade 6 (skipping school-wide GLOBAL
 announcements). Scrubs student names, sorts PDFs into week/folder subfolders
-under grade-{5,6}/<subject>/sources/toddle/<bucket>/ (deduplicated by SHA-256),
+under grade-{5,6}/<subject>/toddle/<bucket>/ (deduplicated by SHA-256),
 and updates grade-{5,6}/updates.json + latest-summary.md.
 """
 
@@ -388,10 +388,12 @@ def _sha256_file(path):
 
 # Hand-added school files live flat in the subject folder as B/M/A/W/R + two digits.
 FLAT_SCHOOL_FILE_RE = re.compile(r"^grade-[0-9]+/[^/]+/[BMAWR][0-9]{2}-[^/]+$")
+# Toddle downloads live in grade-N/<subject>/toddle/<bucket>/ (older ones in sources/toddle/).
+TODDLE_DIR_RE = re.compile(r"^grade-[0-9]+/[^/]+/toddle/")
 
 
 def is_school_source(rel):
-    return "/sources/" in f"/{rel}" or bool(FLAT_SCHOOL_FILE_RE.match(rel))
+    return "/sources/" in f"/{rel}" or bool(TODDLE_DIR_RE.match(rel)) or bool(FLAT_SCHOOL_FILE_RE.match(rel))
 
 
 def index_existing_pdfs(grade):
@@ -419,7 +421,7 @@ def index_verified_source_hashes(grade):
         manifest = json.loads((ROOT / "docs/text/manifest.json").read_text(encoding="utf-8"))
         if not isinstance(manifest, dict):
             return None
-        pathspecs = [f":(glob){grade}/**/sources/**", f":(glob){grade}/*/[BMAWR][0-9][0-9]-*"]
+        pathspecs = [f":(glob){grade}/**/sources/**", f":(glob){grade}/*/[BMAWR][0-9][0-9]-*", f":(glob){grade}/*/toddle/**"]
 
         def git(*args):
             return subprocess.check_output(
@@ -568,7 +570,7 @@ def archive_pdf(grade, subject_slug, bucket, att_id, url, title, manifest, exist
             manifest[att_id] = rec
             return rec, False
 
-        dest_dir = ROOT / grade / subject_slug / "sources" / "toddle" / bucket
+        dest_dir = ROOT / grade / subject_slug / "toddle" / bucket
         dest_dir.mkdir(parents=True, exist_ok=True)
         fname = safe_filename(title, att_id, ext)
         dest_path = dest_dir / fname

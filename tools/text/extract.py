@@ -37,9 +37,9 @@ FLAT_NAME = re.compile(r"[BMAWR]\d{2,3}-[^/]+")
 
 
 def is_school_path(rel):
-    """True for grade-N/<subject>/sources/... or a flat prefixed file in the subject folder."""
+    """True for grade-N/<subject>/sources/..., grade-N/<subject>/toddle/... or a flat prefixed file."""
     parts = Path(rel).parts
-    if len(parts) >= 4 and parts[2] == "sources":
+    if len(parts) >= 4 and parts[2] in ("sources", "toddle"):
         return True
     return len(parts) == 3 and bool(FLAT_NAME.fullmatch(parts[2])) and not parts[2].lower().endswith(".md")
 
@@ -226,6 +226,8 @@ def prune_orphan_markdowns(current):
 SOURCE_PATHSPEC = "grade-*/**/sources/**"
 # Flat school files sit directly in the subject folder with a B/M/A/W/R + number prefix.
 FLAT_PATHSPECS = [f":(glob)grade-{g}/*/{c}[0-9][0-9]*-*" for g in "56" for c in "BMAWR"]
+# Toddle downloads sit in grade-N/<subject>/toddle/<bucket>/ (older ones under sources/toddle/).
+FLAT_PATHSPECS += [f":(glob)grade-{g}/*/toddle/**" for g in "56"]
 
 
 def tracked_sources():

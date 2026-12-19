@@ -36,7 +36,7 @@ def plan(manifest, grade, subject):
     destination_set = set()
     for source, record in sorted(manifest.items()):
         src = clean_path(source)
-        if len(src.parts) < 4 or src.parts[2] != "sources" or src.parts[0] not in ("grade-5", "grade-6"):
+        if len(src.parts) < 4 or src.parts[2] not in ("sources", "toddle") or src.parts[0] not in ("grade-5", "grade-6"):
             raise ValueError(f"Unexpected source path: {source}")
         if grade and src.parts[0] != grade or subject and src.parts[1] != subject:
             continue

@@ -80,6 +80,14 @@ class SparseHashIndexTest(unittest.TestCase):
         self.assertEqual(sync.LazyHashIndex("grade-5")[hashlib.sha256(b"flat book").hexdigest()],
                          "grade-5/science/B01-flat-book.pdf")
 
+    def test_subject_toddle_folder_is_indexed(self):
+        self.git("sparse-checkout", "disable")
+        toddle = self.root / "grade-5/science/toddle/week-01/sheet_123456.pdf"
+        toddle.parent.mkdir(parents=True)
+        toddle.write_bytes(b"toddle sheet")
+        self.assertEqual(sync.LazyHashIndex("grade-5")[hashlib.sha256(b"toddle sheet").hexdigest()],
+                         "grade-5/science/toddle/week-01/sheet_123456.pdf")
+
     def test_other_subject_files_are_not_indexed(self):
         self.git("sparse-checkout", "disable")
         page = self.root / "grade-5/science/packs/page.pdf"

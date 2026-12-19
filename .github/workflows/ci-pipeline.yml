@@ -168,6 +168,7 @@ jobs:
             !/grade-5/*/sources/**/*.[pP][dD][fF]
             !/grade-6/*/sources/**/*.[pP][dD][fF]
             !/grade-[56]/*/[BMAWR][0-9][0-9]*-*.[pP][dD][fF]
+            !/grade-[56]/*/toddle/**/*.[pP][dD][fF]
           sparse-checkout-cone-mode: false
       - uses: actions/setup-node@v4
         with:
@@ -185,6 +186,7 @@ jobs:
           node --test tools/index/source-layout.test.mjs
           python3 tools/text/test_vision_ocr_queue.py
           python3 tools/toddle/test_hash_index.py
+          python3 tools/toddle/test_archive_dest.py
           node --test tools/check/ci-changes.test.mjs tools/check/browser-reuse.test.mjs
       - id: changes
         env:
@@ -223,6 +225,7 @@ jobs:
             !/grade-5/*/sources/**/*.[pP][dD][fF]
             !/grade-6/*/sources/**/*.[pP][dD][fF]
             !/grade-[56]/*/[BMAWR][0-9][0-9]*-*.[pP][dD][fF]
+            !/grade-[56]/*/toddle/**/*.[pP][dD][fF]
           sparse-checkout-cone-mode: false
       - uses: actions/setup-node@v4
         with:
@@ -291,7 +294,9 @@ jobs:
             !grade-5/*/sources/
             !grade-6/*/sources/
             !/grade-[56]/*/[BMAWR][0-9][0-9]*-*
+            !grade-[56]/*/toddle/
             /grade-[56]/*/sources/**/*.md
+            /grade-[56]/*/toddle/**/*.md
             /grade-[56]/*/[BMAWR][0-9][0-9]*-*.md
           sparse-checkout-cone-mode: false
       - uses: actions/setup-node@v4

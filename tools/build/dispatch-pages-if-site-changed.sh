@@ -19,7 +19,7 @@ site_re='^(index\.html|app/|grade-[56]/(.*/)?[^/]+\.html$|grade-[56]/(.*/)?(pack
 
 # An archived source may live in a nested packs/ or assessments/ folder.
 # These files (including Markdown sidecars) are not served by Pages.
-site_changed="$(grep -vE '^grade-[56]/[^/]+/(sources/|[BMAWR][0-9]{2,3}-[^/]+$)' <<<"$changed" | grep -E "$site_re" || true)"
+site_changed="$(grep -vE '^grade-[56]/[^/]+/(sources/|toddle/|[BMAWR][0-9]{2,3}-[^/]+$)' <<<"$changed" | grep -E "$site_re" || true)"
 if [[ -n "$site_changed" ]]; then
   echo "Site files changed since ${base:0:7}:"
   sed 's/^/  /' <<<"$site_changed"
