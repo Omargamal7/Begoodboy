@@ -1,4 +1,4 @@
-# grade-6/english/sources/books/ol-grade-6-o-level-book-term-1.pdf
+# grade-6/english/B02-ol-grade-6-o-level-book-term-1.pdf
 
 ## PDF page 1
 

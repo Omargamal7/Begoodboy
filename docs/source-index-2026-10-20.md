@@ -111,23 +111,23 @@ The historical 18 October catalogue contains 145 source records and 25 observed 
 | grade-6 | english | `grade-6/english/sources/books/grade-6-wonders-leveled-readers-2026-2027.pdf` | repository_blob | exact | not transferred here |
 | grade-6 | english | `grade-6/english/sources/books/nonfiction-booklet.pdf` | repository_blob | exact | not transferred here |
 | grade-6 | english | `grade-6/english/sources/books/grade-6-writing-booklet-first-term-2026-2027.pdf` | repository_blob | exact | not transferred here |
-| grade-6 | english | `grade-6/english/sources/weekly/dictation-1/grade-6-home-dictation-1-regular-speed.m4a` | repository_blob | not matched | not transferred here |
-| grade-6 | english | `grade-6/english/sources/weekly/dictation-1/grade-6-home-dictation-1-slow-speed.m4a` | repository_blob | not matched | not transferred here |
+| grade-6 | english | `grade-6/english/W01-dictation-1-grade-6-home-dictation-1-regular-speed.m4a` | repository_blob | not matched | not transferred here |
+| grade-6 | english | `grade-6/english/W02-dictation-1-grade-6-home-dictation-1-slow-speed.m4a` | repository_blob | not matched | not transferred here |
 | grade-6 | english | `grade-6/english/sources/weekly/dictation-1/grade-6-home-dictation-1.pdf` | repository_blob | exact | not transferred here |
-| grade-6 | english | `grade-6/english/sources/weekly/dictation-2/grade-6-home-dictation-2-normal-speed.m4a` | repository_blob | not matched | not transferred here |
-| grade-6 | english | `grade-6/english/sources/weekly/dictation-2/grade-6-home-dictation-2-slow-speed.m4a` | repository_blob | not matched | not transferred here |
+| grade-6 | english | `grade-6/english/W03-dictation-2-grade-6-home-dictation-2-normal-speed.m4a` | repository_blob | not matched | not transferred here |
+| grade-6 | english | `grade-6/english/W04-dictation-2-grade-6-home-dictation-2-slow-speed.m4a` | repository_blob | not matched | not transferred here |
 | grade-6 | english | `grade-6/english/sources/weekly/dictation-2/grade-6-home-dictation-2.pdf` | repository_blob | exact | not transferred here |
 | grade-6 | english | `grade-6/english/sources/revision/compound-sentences-answers.pdf` | repository_blob | exact | not transferred here |
 | grade-6 | english | `grade-6/english/sources/revision/grade-6-grammar-revision-compound-sentences.pdf` | repository_blob | exact | not transferred here |
 | grade-6 | english | `grade-6/english/sources/revision/parts-of-speech-compound-answers.pdf` | repository_blob | exact | not transferred here |
 | grade-6 | english | `grade-6/english/sources/revision/parts-of-speech-compound.pdf` | repository_blob | exact | not transferred here |
 | grade-6 | english | `grade-6/english/sources/weekly/lesson-distribution-grade-6.pdf` | repository_blob | exact | not transferred here |
-| grade-6 | english | `grade-6/english/sources/model-answers/fiction-booklet-annotated-to-p12.pdf` | repository_blob | exact | not transferred here |
-| grade-6 | english | `grade-6/english/sources/model-answers/nonfiction-booklet-annotated-to-p8.pdf` | repository_blob | exact | not transferred here |
-| grade-6 | english | `grade-6/english/sources/model-answers/grammar-answers-to-p6.pdf` | repository_blob | exact | not transferred here |
+| grade-6 | english | `grade-6/english/M01-fiction-booklet-annotated-to-p12.pdf` | repository_blob | exact | not transferred here |
+| grade-6 | english | `grade-6/english/M04-nonfiction-booklet-annotated-to-p8.pdf` | repository_blob | exact | not transferred here |
+| grade-6 | english | `grade-6/english/M02-grammar-answers-to-p6.pdf` | repository_blob | exact | not transferred here |
 | grade-6 | english | `grade-6/english/sources/ordinary-level/.Assessment_Book_Model_Answers_Unit3_Lesson3.pdf.EPYJ5q` | repository_blob | not matched | not transferred here |
 | grade-6 | english | `grade-6/english/sources/model-answers/ol-assessment-book-model-answers-unit3-lesson3.pdf` | repository_parts | not matched | not transferred here |
-| grade-6 | english | `grade-6/english/sources/books/ol-grade-6-o-level-book-term-1.pdf` | repository_parts | not matched | not transferred here |
+| grade-6 | english | `grade-6/english/B02-ol-grade-6-o-level-book-term-1.pdf` | repository_parts | not matched | not transferred here |
 | grade-6 | english | `grade-6/english/sources/weekly/week-0/deserts-and-people.pdf` | repository_blob | exact | not transferred here |
 | grade-6 | english | `grade-6/english/sources/weekly/week-0/grade-6-weekly-outline-term-1-week-0.pdf` | repository_blob | exact | not transferred here |
 | grade-6 | english | `grade-6/english/sources/weekly/week-1/grade-6-weekly-outline-term-1-week-1.pdf` | repository_blob | exact | not transferred here |
@@ -135,7 +135,7 @@ The historical 18 October catalogue contains 145 source records and 25 observed 
 | grade-6 | english | `grade-6/english/sources/weekly/week-2/grade-6-weekly-outline-term-1-week-2.pdf` | repository_blob | exact | not transferred here |
 | grade-6 | english | `grade-6/english/sources/weekly/week-3/grade-6-weekly-outline-term-1-week-3.pdf` | repository_blob | exact | not transferred here |
 | grade-6 | english | `grade-6/english/sources/weekly/week-4/grade-6-weekly-outline-term-1-week-4.pdf` | repository_blob | exact | not transferred here |
-| grade-6 | english | `grade-6/english/sources/weekly/wonders-unit-1-week-1/crossing-the-creek.mp4` | repository_blob | not matched | not transferred here |
+| grade-6 | english | `grade-6/english/W07-wonders-unit-1-week-1-crossing-the-creek.mp4` | repository_blob | not matched | not transferred here |
 | grade-6 | english | `grade-6/english/sources/weekly/wonders-unit-1-week-1/essential-question.pdf` | repository_blob | exact | not transferred here |
 | grade-6 | ict | `grade-6/computer/sources/books/ict-grade-6-booklet-1st-term-2025-2026-1.docx` | repository_blob | exact | not transferred here |
 | grade-6 | ict | `grade-6/computer/sources/assessments/evaluation-week-01.docx` | repository_blob | not matched | not transferred here |

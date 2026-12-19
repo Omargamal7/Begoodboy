@@ -1,4 +1,4 @@
-# grade-6/english/sources/model-answers/grammar-answers-to-p6.pdf
+# grade-6/english/M02-grammar-answers-to-p6.pdf
 
 ## PDF page 1
 
