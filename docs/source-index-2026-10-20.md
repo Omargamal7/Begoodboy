@@ -49,13 +49,13 @@ The historical 18 October catalogue contains 145 source records and 25 observed 
 | grade-6 | school | `grade-6-science-primary-6-first-term-binder.pdf` | github_release | not matched | not transferred here |
 | grade-6 | school | `grade-6-social-studies-week3-lesson2-arab-world-terrain.pdf` | github_release | not matched | not transferred here |
 | grade-5 | announcements | `grade-5/schedules/sources/Weekly_Assessment_Schedule_Primary5_13Oct2026.pdf` | repository_blob | not matched | not transferred here |
-| grade-5 | arabic | `grade-5/arabic/sources/revision/2026-10/Arabic_Dual_Subject_Object_Answers.pdf` | repository_blob | exact | verified original |
-| grade-5 | arabic | `grade-5/arabic/sources/revision/2026-10/Arabic_Dual_Subject_Object_Worksheet.pdf` | repository_blob | exact | verified original |
-| grade-5 | arabic | `grade-5/arabic/sources/revision/2026-10/Arabic_Object_Before_Subject_Answers.pdf` | repository_blob | not matched | verified original |
-| grade-5 | arabic | `grade-5/arabic/sources/revision/2026-10/Arabic_Object_Before_Subject_Worksheet.pdf` | repository_blob | not matched | verified original |
-| grade-5 | arabic | `grade-5/arabic/sources/revision/2026-10/Arabic_Unit1_Revision_Grade5.pdf` | repository_blob | exact | verified original |
-| grade-5 | arabic | `grade-5/arabic/sources/textbook-answers-term1.pdf` | repository_parts | not matched | not transferred here |
-| grade-5 | arabic | `grade-5/arabic/sources/booklet-term1-complete.pdf` | repository_blob | exact | not transferred here |
+| grade-5 | arabic | `grade-5/arabic/sources/revision/2026-10/arabic-dual-subject-object-answers.pdf` | repository_blob | exact | verified original |
+| grade-5 | arabic | `grade-5/arabic/sources/revision/2026-10/arabic-dual-subject-object-worksheet.pdf` | repository_blob | exact | verified original |
+| grade-5 | arabic | `grade-5/arabic/sources/revision/2026-10/arabic-object-before-subject-answers.pdf` | repository_blob | not matched | verified original |
+| grade-5 | arabic | `grade-5/arabic/sources/revision/2026-10/arabic-object-before-subject-worksheet.pdf` | repository_blob | not matched | verified original |
+| grade-5 | arabic | `grade-5/arabic/sources/revision/2026-10/arabic-unit1-revision-grade-5.pdf` | repository_blob | exact | verified original |
+| grade-5 | arabic | `grade-5/arabic/sources/model-answers/textbook-answers-term1.pdf` | repository_parts | not matched | not transferred here |
+| grade-5 | arabic | `grade-5/arabic/sources/books/booklet-term1-complete.pdf` | repository_blob | exact | not transferred here |
 | grade-5 | english | `grade-5/english/sources/weekly/dictation-2/grade-5-home-dictation2.pdf` | repository_blob | not matched | not transferred here |
 | grade-5 | english | `grade-5/english/sources/weekly/dictation-2/grade-5-home-dictation2-recording1.m4a` | repository_blob | not matched | not transferred here |
 | grade-5 | english | `grade-5/english/sources/weekly/dictation-2/grade-5-home-dictation2-recording2.m4a` | repository_blob | not matched | not transferred here |

@@ -1,4 +1,4 @@
-# grade-5/arabic/sources/ministry/Arabic_prim5_t1_Assmt.pdf
+# grade-5/arabic/sources/model-answers/textbook-answers-term1.pdf
 
 ## PDF page 1
 
@@ -293,5 +293,49 @@
 
 
 ## PDF page 74
+
+
+
+## PDF page 75
+
+
+
+## PDF page 76
+
+
+
+## PDF page 77
+
+
+
+## PDF page 78
+
+
+
+## PDF page 79
+
+
+
+## PDF page 80
+
+
+
+## PDF page 81
+
+
+
+## PDF page 82
+
+
+
+## PDF page 83
+
+
+
+## PDF page 84
+
+
+
+## PDF page 85
 
 

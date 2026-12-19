@@ -1,13 +1,19 @@
 [
   {
-    "source": "grade-5/arabic/sources/booklet-term1-complete.pdf",
-    "textPath": "grade-5/arabic/sources/booklet-term1-complete.pdf.md",
+    "source": "grade-5/arabic/sources/assessments/ministry-arabic-grade-5-t1-assmt.pdf",
+    "textPath": "grade-5/arabic/sources/assessments/ministry-arabic-grade-5-t1-assmt.pdf.md",
+    "quality": "failed",
+    "pageMap": null
+  },
+  {
+    "source": "grade-5/arabic/sources/books/booklet-term1-complete.pdf",
+    "textPath": "grade-5/arabic/sources/books/booklet-term1-complete.pdf.md",
     "quality": "check",
     "pageMap": null
   },
   {
-    "source": "grade-5/arabic/sources/ministry/Arabic_langugae_prim5_t1.pdf",
-    "textPath": "grade-5/arabic/sources/ministry/Arabic_langugae_prim5_t1.pdf.md",
+    "source": "grade-5/arabic/sources/books/ministry-arabic-language-grade-5-t1.pdf",
+    "textPath": "grade-5/arabic/sources/books/ministry-arabic-language-grade-5-t1.pdf.md",
     "quality": "check",
     "pageMap": {
       "type": "piecewise_ranges",
@@ -27,50 +33,50 @@
     }
   },
   {
-    "source": "grade-5/arabic/sources/ministry/Arabic_prim5_t1_Assmt.pdf",
-    "textPath": "grade-5/arabic/sources/ministry/Arabic_prim5_t1_Assmt.pdf.md",
+    "source": "grade-5/arabic/sources/model-answers/grade-5-arabic-term-1-assessments-model-answers-zakroly.pdf",
+    "textPath": "grade-5/arabic/sources/model-answers/grade-5-arabic-term-1-assessments-model-answers-zakroly.pdf.md",
     "quality": "failed",
     "pageMap": null
   },
   {
-    "source": "grade-5/arabic/sources/model-answers/Primary 5 - Arabic - Term 1 Assessments Model Answers (Zakroly).pdf",
-    "textPath": "grade-5/arabic/sources/model-answers/Primary 5 - Arabic - Term 1 Assessments Model Answers (Zakroly).pdf.md",
+    "source": "grade-5/arabic/sources/model-answers/textbook-answers-term1.pdf",
+    "textPath": "grade-5/arabic/sources/model-answers/textbook-answers-term1.pdf.md",
     "quality": "failed",
     "pageMap": null
   },
   {
-    "source": "grade-5/arabic/sources/revision/2026-10/Arabic_Dual_Subject_Object_Answers.pdf",
-    "textPath": "grade-5/arabic/sources/revision/2026-10/Arabic_Dual_Subject_Object_Answers.pdf.md",
+    "source": "grade-5/arabic/sources/revision/2026-10/arabic-dual-subject-object-answers.pdf",
+    "textPath": "grade-5/arabic/sources/revision/2026-10/arabic-dual-subject-object-answers.pdf.md",
     "quality": "ok",
     "pageMap": null
   },
   {
-    "source": "grade-5/arabic/sources/revision/2026-10/Arabic_Dual_Subject_Object_Worksheet.pdf",
-    "textPath": "grade-5/arabic/sources/revision/2026-10/Arabic_Dual_Subject_Object_Worksheet.pdf.md",
+    "source": "grade-5/arabic/sources/revision/2026-10/arabic-dual-subject-object-worksheet.pdf",
+    "textPath": "grade-5/arabic/sources/revision/2026-10/arabic-dual-subject-object-worksheet.pdf.md",
     "quality": "ok",
     "pageMap": null
   },
   {
-    "source": "grade-5/arabic/sources/revision/2026-10/Arabic_Object_Before_Subject_Answers.pdf",
-    "textPath": "grade-5/arabic/sources/revision/2026-10/Arabic_Object_Before_Subject_Answers.pdf.md",
+    "source": "grade-5/arabic/sources/revision/2026-10/arabic-object-before-subject-answers.pdf",
+    "textPath": "grade-5/arabic/sources/revision/2026-10/arabic-object-before-subject-answers.pdf.md",
     "quality": "check",
     "pageMap": null
   },
   {
-    "source": "grade-5/arabic/sources/revision/2026-10/Arabic_Object_Before_Subject_Worksheet.pdf",
-    "textPath": "grade-5/arabic/sources/revision/2026-10/Arabic_Object_Before_Subject_Worksheet.pdf.md",
+    "source": "grade-5/arabic/sources/revision/2026-10/arabic-object-before-subject-worksheet.pdf",
+    "textPath": "grade-5/arabic/sources/revision/2026-10/arabic-object-before-subject-worksheet.pdf.md",
     "quality": "check",
     "pageMap": null
   },
   {
-    "source": "grade-5/arabic/sources/revision/2026-10/Arabic_Unit1_Revision_Grade5.pdf",
-    "textPath": "grade-5/arabic/sources/revision/2026-10/Arabic_Unit1_Revision_Grade5.pdf.md",
+    "source": "grade-5/arabic/sources/revision/2026-10/arabic-unit1-revision-grade-5.pdf",
+    "textPath": "grade-5/arabic/sources/revision/2026-10/arabic-unit1-revision-grade-5.pdf.md",
     "quality": "ok",
     "pageMap": null
   },
   {
-    "source": "grade-5/arabic/sources/revision/2026-11/arabic-november-revision-grade5.pdf",
-    "textPath": "grade-5/arabic/sources/revision/2026-11/arabic-november-revision-grade5.pdf.md",
+    "source": "grade-5/arabic/sources/revision/2026-11/arabic-november-revision-grade-5.pdf",
+    "textPath": "grade-5/arabic/sources/revision/2026-11/arabic-november-revision-grade-5.pdf.md",
     "quality": "ok",
     "pageMap": null
   },
@@ -88,12 +94,6 @@
   },
   {
     "source": "grade-5/arabic/sources/revision/2026-11/arabic-purpose-object-worksheet.md"
-  },
-  {
-    "source": "grade-5/arabic/sources/textbook-answers-term1.pdf",
-    "textPath": "grade-5/arabic/sources/textbook-answers-term1.pdf.md",
-    "quality": "failed",
-    "pageMap": null
   },
   {
     "source": "grade-5/arabic/sources/toddle/general/أسئلة مراجعة الصف الخامس الابتدائي التيرم الأول 2027 - Copy_688377.pdf",
@@ -114,8 +114,8 @@
     "pageMap": null
   },
   {
-    "source": "grade-5/arabic/sources/weekly/Arabic-Feminine-Plural-Worksheet-2026-10-29.pdf",
-    "textPath": "grade-5/arabic/sources/weekly/Arabic-Feminine-Plural-Worksheet-2026-10-29.pdf.md",
+    "source": "grade-5/arabic/sources/weekly/arabic-feminine-plural-worksheet-2026-10-29.pdf",
+    "textPath": "grade-5/arabic/sources/weekly/arabic-feminine-plural-worksheet-2026-10-29.pdf.md",
     "quality": "ok",
     "pageMap": null
   },

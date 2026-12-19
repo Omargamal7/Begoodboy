@@ -1,4 +1,4 @@
-# grade-5/arabic/sources/booklet-term1-complete.pdf
+# grade-5/arabic/sources/books/booklet-term1-complete.pdf
 
 ## PDF page 1
 
