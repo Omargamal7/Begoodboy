@@ -14,9 +14,9 @@ Additional originals from the [October School Portal (2026–2027) recovery](pro
 
 ## Grade 5 Science — English performance and assessment book
 
-- [Complete first-term PDF and homework scope](../grade-5/science/sources/assessments/homework-scope.md): Homework Performance only, printed pages 18, 19, 22, 23 and 27.
+- [Complete first-term PDF and homework scope](../grade-5/science/A01-homework-scope.md): Homework Performance only, printed pages 18, 19, 22, 23 and 27.
 
-- [English textbook and two-book chapter/lesson collection](../grade-5/science/sources/books/textbook.md).
+- [English textbook and two-book chapter/lesson collection](../grade-5/science/B03-textbook.md).
 
 ## Ministry books audit — 25 October 2026
 
