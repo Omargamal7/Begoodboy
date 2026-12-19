@@ -1,4 +1,4 @@
-# grade-6/social-studies/sources/ministry/Social_Studies_Primary6_T1.pdf
+# grade-6/social-studies/sources/books/ministry-social-studies-grade-6-t1.pdf
 
 ## PDF page 1
 

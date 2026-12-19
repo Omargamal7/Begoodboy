@@ -48408,10 +48408,598 @@
     "ocrPages": [],
     "sourceBlob": "518ee0b7466ce581a557575b11a8068ccd4c3d9c"
   },
-  "grade-6/social-studies/sources/atlases/atlas-lesson-1.pdf": {
+  "grade-6/social-studies/sources/assessments/ministry-social-studies-grade-6-t1-assmt.pdf": {
+    "sha256": "a2d833a4dffaf610895b91140e0d74c67b5308bef37a513b1f48c926b023d428",
+    "version": 2,
+    "textPath": "grade-6/social-studies/sources/assessments/ministry-social-studies-grade-6-t1-assmt.pdf.md",
+    "quality": "check",
+    "pages": [
+      {
+        "page": 1,
+        "quality": "failed",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 2,
+        "quality": "failed",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 3,
+        "quality": "ok",
+        "method": "native",
+        "reasons": []
+      },
+      {
+        "page": 4,
+        "quality": "failed",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 5,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 6,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 7,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 8,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 9,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 10,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 11,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 12,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 13,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 14,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 15,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "hybrid-image",
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 16,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 17,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 18,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 19,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 20,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 21,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 22,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "hybrid-image",
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 23,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 24,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 25,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 26,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 27,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 28,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 29,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 30,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 31,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "hybrid-image",
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 32,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 33,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 34,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 35,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 36,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 37,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 38,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 39,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 40,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 41,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 42,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 43,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 44,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 45,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 46,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 47,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 48,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 49,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 50,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 51,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 52,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 53,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 54,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 55,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 56,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 57,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 58,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 59,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 60,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 61,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 62,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 63,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 64,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 65,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 66,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 67,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 68,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 69,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 70,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 71,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "unexpected-script"
+        ]
+      },
+      {
+        "page": 72,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      }
+    ],
+    "pageMap": null,
+    "ocrPages": [],
+    "sourceBlob": "50ddd7e0b5fc99ac2b3e096394ddae792b0b0148"
+  },
+  "grade-6/social-studies/sources/books/atlas-lesson-1.pdf": {
     "sha256": "18e63993f181290e32bb579d487db61ea41cc5b60f2ee596f9319fafe9e1335b",
     "version": 2,
-    "textPath": "grade-6/social-studies/sources/atlases/atlas-lesson-1.pdf.md",
+    "textPath": "grade-6/social-studies/sources/books/atlas-lesson-1.pdf.md",
     "quality": "check",
     "pages": [
       {
@@ -48499,10 +49087,10 @@
     "ocrPages": [],
     "sourceBlob": "4ba03e1475cb922a3a4ddb725f013c41472be5f8"
   },
-  "grade-6/social-studies/sources/atlases/atlas-lesson-2.pdf": {
+  "grade-6/social-studies/sources/books/atlas-lesson-2.pdf": {
     "sha256": "a717c987d7ec6e3a7111e8d4a93631459451f85cb7293ccc780b6ceffac509ed",
     "version": 2,
-    "textPath": "grade-6/social-studies/sources/atlases/atlas-lesson-2.pdf.md",
+    "textPath": "grade-6/social-studies/sources/books/atlas-lesson-2.pdf.md",
     "quality": "check",
     "pages": [
       {
@@ -48588,10 +49176,10 @@
     "ocrPages": [],
     "sourceBlob": "0b81be2df496a76d44b645478174b2f8c5b6e8ce"
   },
-  "grade-6/social-studies/sources/ministry/Social_Studies_Primary6_T1.pdf": {
+  "grade-6/social-studies/sources/books/ministry-social-studies-grade-6-t1.pdf": {
     "sha256": "de9dab19e19cec9ffe23fa6a3718f70a62765f624f460e40b5e6da888ca2a296",
     "version": 2,
-    "textPath": "grade-6/social-studies/sources/ministry/Social_Studies_Primary6_T1.pdf.md",
+    "textPath": "grade-6/social-studies/sources/books/ministry-social-studies-grade-6-t1.pdf.md",
     "quality": "check",
     "pages": [
       {
@@ -49511,594 +50099,6 @@
     "ocrPages": [],
     "sourceBlob": "f727ab5d6879afbb428fb3895c7a2ed57dfe575e"
   },
-  "grade-6/social-studies/sources/ministry/Social_studies_prim6_t1_Assmt.pdf": {
-    "sha256": "a2d833a4dffaf610895b91140e0d74c67b5308bef37a513b1f48c926b023d428",
-    "version": 2,
-    "textPath": "grade-6/social-studies/sources/ministry/Social_studies_prim6_t1_Assmt.pdf.md",
-    "quality": "check",
-    "pages": [
-      {
-        "page": 1,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 2,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 3,
-        "quality": "ok",
-        "method": "native",
-        "reasons": []
-      },
-      {
-        "page": 4,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 5,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 6,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 7,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 8,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 9,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 10,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 11,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 12,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 13,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 14,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 15,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "hybrid-image",
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 16,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 17,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 18,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 19,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 20,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 21,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 22,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "hybrid-image",
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 23,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 24,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 25,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 26,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 27,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 28,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 29,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 30,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 31,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "hybrid-image",
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 32,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 33,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 34,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 35,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 36,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 37,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 38,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 39,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 40,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 41,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 42,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 43,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 44,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 45,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 46,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 47,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 48,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 49,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 50,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 51,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 52,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 53,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 54,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 55,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 56,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 57,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 58,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 59,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 60,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 61,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 62,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 63,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 64,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 65,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 66,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 67,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 68,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 69,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 70,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 71,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
-      },
-      {
-        "page": 72,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      }
-    ],
-    "pageMap": null,
-    "ocrPages": [],
-    "sourceBlob": "50ddd7e0b5fc99ac2b3e096394ddae792b0b0148"
-  },
   "grade-6/social-studies/sources/model-answers/lesson-1-location-answers.pdf": {
     "sha256": "80a47796fbd83e0874d908077f7e2f6d65b785d74bdf86f8439cfdf33a6b5dd7",
     "version": 2,
@@ -50168,6 +50168,33 @@
     "pageMap": null,
     "ocrPages": [],
     "sourceBlob": "b89d8d2a983c0f7263145584c56c90b8e9381dcf"
+  },
+  "grade-6/social-studies/sources/revision/grade-6-social-studies-umayyad-state-homework.pdf": {
+    "sha256": "64618f8a49937eef1d2291d152176198918995054e0fd9a3387f3060aab87529",
+    "version": 2,
+    "textPath": "grade-6/social-studies/sources/revision/grade-6-social-studies-umayyad-state-homework.pdf.md",
+    "quality": "check",
+    "pages": [
+      {
+        "page": 1,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 2,
+        "quality": "check",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      }
+    ],
+    "pageMap": null,
+    "ocrPages": [],
+    "sourceBlob": "1d493f9b9a913c98e6d34254877ded621d5176d2"
   },
   "grade-6/social-studies/sources/toddle/revision-2026-11/اجابات مراجعة شهر نوفمبر من كتاب التقييمات_471118.pdf": {
     "sha256": "87def8ce36a442c2bc49d8604621b5162be99281d0dc4ed98c5add9ad22b461b",
@@ -50481,81 +50508,6 @@
     "pageMap": null,
     "ocrPages": [],
     "sourceBlob": "338e9a84e7073d08a8fd6571f6a3147e4e5b4054"
-  },
-  "grade-6/social-studies/sources/weekly/Week3_Lesson2_Arab_World_Terrain.pdf": {
-    "sha256": "60434d9eca7639cea28e3e786f283e821d232eb3382ebc310be2ac72fe9b095d",
-    "version": 2,
-    "textPath": "grade-6/social-studies/sources/weekly/Week3_Lesson2_Arab_World_Terrain.pdf.md",
-    "quality": "failed",
-    "pages": [
-      {
-        "page": 1,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 2,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 3,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 4,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 5,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 6,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 7,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      },
-      {
-        "page": 8,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
-      }
-    ],
-    "pageMap": null,
-    "ocrPages": [],
-    "sourceBlob": "9e148288499c296cd3505e4d086e970034fafc74"
   },
   "grade-6/social-studies/sources/weekly/week-02/assessment-1-location.pdf": {
     "sha256": "d884debe6883faf86cbd60759a8348469497c022988f56998889714efd71ae99",
@@ -50994,15 +50946,15 @@
     "ocrPages": [],
     "sourceBlob": "1fc8148cce7167598e709478e7c4e27fc01a0026"
   },
-  "grade-6/social-studies/sources/worksheets/Primary 6 - Social Studies - Umayyad State Homework.pdf": {
-    "sha256": "64618f8a49937eef1d2291d152176198918995054e0fd9a3387f3060aab87529",
+  "grade-6/social-studies/sources/weekly/week3-lesson2-arab-world-terrain.pdf": {
+    "sha256": "60434d9eca7639cea28e3e786f283e821d232eb3382ebc310be2ac72fe9b095d",
     "version": 2,
-    "textPath": "grade-6/social-studies/sources/worksheets/Primary 6 - Social Studies - Umayyad State Homework.pdf.md",
-    "quality": "check",
+    "textPath": "grade-6/social-studies/sources/weekly/week3-lesson2-arab-world-terrain.pdf.md",
+    "quality": "failed",
     "pages": [
       {
         "page": 1,
-        "quality": "check",
+        "quality": "failed",
         "method": "native",
         "reasons": [
           "sparse"
@@ -51010,7 +50962,55 @@
       },
       {
         "page": 2,
-        "quality": "check",
+        "quality": "failed",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 3,
+        "quality": "failed",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 4,
+        "quality": "failed",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 5,
+        "quality": "failed",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 6,
+        "quality": "failed",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 7,
+        "quality": "failed",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      },
+      {
+        "page": 8,
+        "quality": "failed",
         "method": "native",
         "reasons": [
           "sparse"
@@ -51019,6 +51019,6 @@
     ],
     "pageMap": null,
     "ocrPages": [],
-    "sourceBlob": "1d493f9b9a913c98e6d34254877ded621d5176d2"
+    "sourceBlob": "9e148288499c296cd3505e4d086e970034fafc74"
   }
 }
