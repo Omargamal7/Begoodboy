@@ -48,7 +48,7 @@ The historical 18 October catalogue contains 145 source records and 25 observed 
 | grade-6 | school | `grade-6-religion-Islamic_Education_Primary6_T1.pdf` | github_release | not matched | not transferred here |
 | grade-6 | school | `grade-6-science-primary-6-first-term-binder.pdf` | github_release | not matched | not transferred here |
 | grade-6 | school | `grade-6-social-studies-week3-lesson2-arab-world-terrain.pdf` | github_release | not matched | not transferred here |
-| grade-5 | announcements | `grade-5/schedules/sources/Weekly_Assessment_Schedule_Primary5_13Oct2026.pdf` | repository_blob | not matched | not transferred here |
+| grade-5 | announcements | `grade-5/schedules/toddle/Weekly_Assessment_Schedule_Primary5_13Oct2026.pdf` | repository_blob | not matched | not transferred here |
 | grade-5 | arabic | `grade-5/arabic/R02-2026-10-arabic-dual-subject-object-answers.pdf` | repository_blob | exact | verified original |
 | grade-5 | arabic | `grade-5/arabic/R03-2026-10-arabic-dual-subject-object-worksheet.pdf` | repository_blob | exact | verified original |
 | grade-5 | arabic | `grade-5/arabic/R04-2026-10-arabic-object-before-subject-answers.pdf` | repository_blob | not matched | verified original |
@@ -89,9 +89,9 @@ The historical 18 October catalogue contains 145 source records and 25 observed 
 | grade-5 | ict | `grade-5/computer/A02-evaluation-week-02.docx` | repository_blob | not matched | not transferred here |
 | grade-5 | ict | `grade-5/computer/A03-evaluation-week-03.docx` | repository_blob | not matched | not transferred here |
 | grade-5 | ict | `grade-5/computer/R01-2026-10-revsion-prim5-october.doc` | repository_blob | exact | verified original |
-| grade-5 | religion | `grade-5/religion/sources/revision/2026-10/religion-unit1-revision-grade-5.pdf` | repository_blob | exact | verified original |
-| grade-5 | schedules | `grade-5/schedules/sources/Assessment_Exam_Schedule_Term1_2026-2027_Pr5.pdf` | repository_blob | not matched | verified original |
-| grade-5 | schedules | `grade-5/schedules/sources/Primary5_Monthly_Tests_October_2026.pdf` | repository_blob | exact | verified original |
+| grade-5 | religion | `grade-5/religion/toddle/religion-unit1-revision-grade-5.pdf` | repository_blob | exact | verified original |
+| grade-5 | schedules | `grade-5/schedules/toddle/Assessment_Exam_Schedule_Term1_2026-2027_Pr5.pdf` | repository_blob | not matched | verified original |
+| grade-5 | schedules | `grade-5/schedules/toddle/Primary5_Monthly_Tests_October_2026.pdf` | repository_blob | exact | verified original |
 | grade-5 | science | `grade-5/science/sources/assessments/chapter-02/source-1.jpg` | repository_blob | not matched | not transferred here |
 | grade-5 | science | `grade-5/science/sources/assessments/chapter-02/source-2.jpg` | repository_blob | not matched | not transferred here |
 | grade-5 | science | `grade-5/science/sources/assessments/chapter-02/source-3.jpg` | repository_blob | not matched | not transferred here |
@@ -101,7 +101,7 @@ The historical 18 October catalogue contains 145 source records and 25 observed 
 | grade-5 | social-studies | `grade-5/social-studies/sources/assessments/climate/school-page-2.jpg` | repository_blob | not matched | not transferred here |
 | grade-5 | social-studies | `grade-5/social-studies/sources/assessments/climate/school-page-3.jpg` | repository_blob | not matched | not transferred here |
 | grade-5 | social-studies | `grade-5/social-studies/sources/assessments/climate/school-page-4.jpg` | repository_blob | not matched | not transferred here |
-| grade-5 | social-studies | `grade-5/social-studies/sources/model-answers/assessment-answers.pdf` | repository_blob | exact | verified original |
+| grade-5 | social-studies | `grade-5/social-studies/toddle/assessment-answers.pdf` | repository_blob | exact | verified original |
 | grade-6 | arabic | `grade-6/arabic/sources/revision/2026-10/arabic-unit1-revision-grade-6.pdf` | repository_blob | exact | verified original |
 | grade-6 | arabic | `grade-6/arabic/R01-2026-10-indefinite-and-definite-nouns.pptx` | repository_parts | not matched | not transferred here |
 | grade-6 | arabic | `grade-6/arabic/sources/books/booklet-term1-revised.pdf` | repository_blob | exact | not transferred here |
@@ -193,8 +193,8 @@ The historical 18 October catalogue contains 145 source records and 25 observed 
 
 The 19 October German record supersedes the older claim that Grade 5 had no usable German originals. Three PDFs support the personal/class packs. The worksheet’s 6.KLASSE heading conflicts with its Grade 5 course attribution; the precise exam cutoff remains unverified.
 
-- `grade-5/german/sources/model-answers/revision/2026-10/booklet-answers-exercises-01-22.pdf` — verified original in the current reference package.
-- `grade-5/german/sources/model-answers/revision/2026-10/october-model-answers.pdf` — verified body in current package.
-- `grade-5/german/sources/revision/2026-10/october-worksheet.pdf` — verified body in current package.
+- `grade-5/german/toddle/booklet-answers-exercises-01-22.pdf` — verified original in the current reference package.
+- `grade-5/german/toddle/october-model-answers.pdf` — verified body in current package.
+- `grade-5/german/toddle/october-worksheet.pdf` — verified body in current package.
 
 See German evidence, [fresh reconciliation](provenance/portal/2026-10-20-downloads/README.md), and the individual Grade 5 / Grade 6 handoffs.
