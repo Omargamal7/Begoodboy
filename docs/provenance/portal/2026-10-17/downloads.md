@@ -15,7 +15,7 @@
 - [إعراب الفاعل والمفعول به المثنى.pdf](../../../../grade-5/arabic/sources/revision/2026-10/arabic-dual-subject-object-worksheet.pdf)
 - [إجابات إعراب الفاعل والمفعول به المثنى.pdf](../../../../grade-5/arabic/sources/revision/2026-10/arabic-dual-subject-object-answers.pdf)
 - [مراجعة الوحدة الأولى الصف الخامس تيرم أول.pdf](../../../../grade-5/arabic/sources/revision/2026-10/arabic-unit1-revision-grade-5.pdf)
-- [دين صف خامس مراجعة الوحدة الأوبى (2).pdf](../../../../grade-5/religion/sources/revision/2026-10/Religion_Unit1_Revision_Grade5.pdf)
+- [دين صف خامس مراجعة الوحدة الأوبى (2).pdf](../../../../grade-5/religion/sources/revision/2026-10/religion-unit1-revision-grade-5.pdf)
 - [Assessment Exam Schedule 1st term 2026-2027 Pr 5 (1).pdf](../../../../grade-5/schedules/sources/Assessment_Exam_Schedule_Term1_2026-2027_Pr5.pdf)
 - [Primary 5 Monthly Tests October 2026 (1).pdf](../../../../grade-5/schedules/sources/Primary5_Monthly_Tests_October_2026.pdf)
 
