@@ -1,4 +1,4 @@
-# grade-5/german/sources/model-answers/revision/2026-10/booklet-answers-exercises-01-22.pdf
+# grade-5/german/toddle/booklet-answers-exercises-01-22.pdf
 
 ## PDF page 1
 
