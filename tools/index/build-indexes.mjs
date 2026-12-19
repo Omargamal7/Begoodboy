@@ -227,8 +227,6 @@ const SUBJECT_META={
 };
 const SUBJECT_ORDER=['mathematics','arabic','english','science','social-studies','computer','german','religion','revision'];
 const ARCHIVE_IN_DRAWER=new Set([
-  'grade-5/revision/packs/october-lessons.html',
-  'grade-6/revision/packs/october-lessons.html',
   'grade-5/english/packs/class/october-arabic-help.html',
   'grade-6/english/packs/class/october-arabic-help.html',
   'grade-5/german/packs/class/october-arabic-help.html',

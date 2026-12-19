@@ -27,8 +27,6 @@ The standalone English fieldbooks were consolidated into the complete English re
 
 | Child | Pack |
 |---|---|
-| Grade 5 (2026–2027) | [October lesson explanations and short assessments — 24 lessons](../grade-5/revision/packs/october-lessons.html) |
-| Grade 6 | [October lesson explanations and short assessments — 24 lessons](../grade-6/revision/packs/october-lessons.html) |
 | Grade 5 (2026–2027) | [Climate Quest assessment](../grade-5/social-studies/packs/climate-quest.html) |
 | Grade 5 (2026–2027) | [Science Chapter 2 assessment revision](../grade-5/science/packs/chapter-02-assessment.html) |
 | Grade 5 (2026–2027) | [Egypt’s coordinates reference](../grade-5/social-studies/packs/egypt-coordinates.html) |
