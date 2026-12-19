@@ -46,7 +46,7 @@ Centralized, privacy-sanitized study hub for **Grade 6** and **Grade 5** combini
 | **Arabic** | [`grade-5/arabic/`](grade-5/arabic/) | Nov test revision ([Scope Notice](grade-5/updates.json)) |
 | **Computer (ICT)** | [`grade-5/computer/`](grade-5/computer/) | ICT Nov exam notice (exam 6–10 Dec) |
 | **English AL** | [`grade-5/english/`](grade-5/english/) | [Nov AL Scope Notice](grade-5/updates.json) · [English Fieldbook](grade-5/english/packs/october-revision.html) |
-| **English OL** | [`grade-5/english/sources/ordinary-level/`](grade-5/english/sources/ordinary-level/) | Nov test prep |
+| **English OL** | [`grade-5/english/sources/books/`](grade-5/english/sources/books/) (files starting `ol-`) | Nov test prep |
 | **German** | [`grade-5/german/`](grade-5/german/) | Numbers & Family / Booklet & Revision ([German Pack](grade-5/german/packs/october-revision.html)) |
 | **Mathematics** | [`grade-5/mathematics/`](grade-5/mathematics/) | Nov test prep · [Number Lab](grade-5/mathematics/assessments/2026-11-14-assessment/grade-5-number-lab.html) |
 | **Religion** | [`grade-5/religion/`](grade-5/religion/) | Nov test revision ([Scope Notice](grade-5/updates.json)) |
@@ -102,7 +102,7 @@ Official schedules: **[Grade 6 Schedule PDF](<grade-6/schedules/sources/toddle/P
 - [`grade-5/schedules/`](grade-5/schedules/) — Timetables & exam schedules ([`sources/`](grade-5/schedules/sources/))
 - [`grade-5/arabic/`](grade-5/arabic/) — [`sources/`](grade-5/arabic/sources/) ([`ministry/`](grade-5/arabic/sources/ministry/), [`revision/2026-10/`](grade-5/arabic/sources/revision/2026-10/), [`weekly/`](grade-5/arabic/sources/weekly/))
 - [`grade-5/computer/`](grade-5/computer/) — [`sources/books/`](grade-5/computer/sources/books/) · [`assessments/`](grade-5/computer/sources/assessments/) · [`revision/2026-10/`](grade-5/computer/sources/revision/2026-10/)
-- [`grade-5/english/`](grade-5/english/) — [`packs/`](grade-5/english/packs/) · [`sources/`](grade-5/english/sources/) ([`booklets/`](grade-5/english/sources/booklets/), [`ordinary-level/`](grade-5/english/sources/ordinary-level/), [`model-answers/`](grade-5/english/sources/model-answers/), [`dictations/`](grade-5/english/sources/dictations/), [`weekly/`](grade-5/english/sources/weekly/), [`wonders/`](grade-5/english/sources/wonders/))
+- [`grade-5/english/`](grade-5/english/) — [`packs/`](grade-5/english/packs/) · [`sources/`](grade-5/english/sources/) ([`assessments/`](grade-5/english/sources/assessments/), [`books/`](grade-5/english/sources/books/), [`model-answers/`](grade-5/english/sources/model-answers/), [`revision/`](grade-5/english/sources/revision/), [`toddle/`](grade-5/english/sources/toddle/), [`weekly/`](grade-5/english/sources/weekly/))
 - [`grade-5/german/`](grade-5/german/) — [`packs/`](grade-5/german/packs/) · [`sources/revision/2026-10/`](grade-5/german/sources/revision/2026-10/)
 - [`grade-5/mathematics/`](grade-5/mathematics/) — [`assessments/2026-11-14-assessment/`](grade-5/mathematics/assessments/2026-11-14-assessment/) · [`packs/`](grade-5/mathematics/packs/) · [`sources/books/`](grade-5/mathematics/sources/books/) · [Lesson map](grade-5/mathematics/lessons.json)
 - [`grade-5/religion/`](grade-5/religion/) — [`sources/ministry/`](grade-5/religion/sources/ministry/) · [`sources/revision/2026-10/`](grade-5/religion/sources/revision/2026-10/)

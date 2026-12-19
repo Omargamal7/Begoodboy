@@ -1,7 +1,7 @@
 /* Grade 5 · Primary 5 English O-Level · Term 1 · November Revision Scope.
    Verified scope from MLS November 2026 notice & grade-5/english/assessments/2026-12-01-english-ol-revision.html:
    Unit 3 (Lessons 4–5 only) + Unit 4 (My Community) + Unit 5 (Our World, Our Resources),
-   sourced strictly from English_language_prim5_t1.pdf and English_prim5_t1_Assmt.pdf. */
+   sourced strictly from ol-english-language-grade-5-t1.pdf and ol-english-grade-5-t1-assmt.pdf. */
 (function () {
   "use strict";
   var tf = Q.tf, mcq = Q.mcq;

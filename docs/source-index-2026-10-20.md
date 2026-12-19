@@ -56,34 +56,34 @@ The historical 18 October catalogue contains 145 source records and 25 observed 
 | grade-5 | arabic | `grade-5/arabic/sources/revision/2026-10/Arabic_Unit1_Revision_Grade5.pdf` | repository_blob | exact | verified original |
 | grade-5 | arabic | `grade-5/arabic/sources/textbook-answers-term1.pdf` | repository_parts | not matched | not transferred here |
 | grade-5 | arabic | `grade-5/arabic/sources/booklet-term1-complete.pdf` | repository_blob | exact | not transferred here |
-| grade-5 | english | `grade-5/english/sources/dictations/dictation-2/Gr5_Home_Dictation2.pdf` | repository_blob | not matched | not transferred here |
-| grade-5 | english | `grade-5/english/sources/dictations/dictation-2/Gr5_Home_Dictation2_Recording1.m4a` | repository_blob | not matched | not transferred here |
-| grade-5 | english | `grade-5/english/sources/dictations/dictation-2/Gr5_Home_Dictation2_Recording2.m4a` | repository_blob | not matched | not transferred here |
-| grade-5 | english | `grade-5/english/sources/Fiction_Organizer.png` | repository_blob | not matched | not transferred here |
-| grade-5 | english | `grade-5/english/sources/Grammar_Model_Answers_Up_to_p12.pdf` | repository_blob | not matched | not transferred here |
-| grade-5 | english | `grade-5/english/sources/Vocabulary_for_Writing_Prompt1_Words.pdf` | repository_blob | not matched | not transferred here |
-| grade-5 | english | `grade-5/english/sources/weekly/week-0/Living_Better_Thanks_to_Inventions.pdf` | repository_blob | not matched | not transferred here |
-| grade-5 | english | `grade-5/english/sources/weekly/week-3/Weekly_Outline_Grade5_Term1_Week3.pdf` | repository_blob | not matched | not transferred here |
-| grade-5 | english | `grade-5/english/sources/weekly/week-4/Weekly_Outline_Grade5_Term1_Week4.pdf` | repository_blob | not matched | not transferred here |
-| grade-5 | english | `grade-5/english/sources/booklets/grammar-booklet.pdf` | repository_blob | exact | not transferred here |
-| grade-5 | english | `grade-5/english/sources/booklets/fiction-booklet.pdf` | repository_blob | exact | not transferred here |
-| grade-5 | english | `grade-5/english/sources/booklets/Gr. 5 Wonders Leveled Readers 2026-2027.pdf` | repository_blob | not matched | not transferred here |
-| grade-5 | english | `grade-5/english/sources/booklets/nonfiction-booklet.pdf` | repository_blob | not matched | not transferred here |
-| grade-5 | english | `grade-5/english/sources/booklets/Gr. 5 Writing Booklet 2026-2027 First Term.pdf` | repository_blob | not matched | not transferred here |
-| grade-5 | english | `grade-5/english/sources/dictations/Home Dictation Routine.pdf` | repository_blob | not matched | not transferred here |
-| grade-5 | english | `grade-5/english/sources/dictations/dictation-1/Gr. 5 Home Dictation 1- Regular Speed.m4a` | repository_blob | not matched | not transferred here |
-| grade-5 | english | `grade-5/english/sources/dictations/dictation-1/Gr. 5 Home Dictation 1- Slow Speed.m4a` | repository_blob | not matched | not transferred here |
-| grade-5 | english | `grade-5/english/sources/dictations/dictation-1/Gr. 5 Home Dictation 1.pdf` | repository_blob | not matched | not transferred here |
+| grade-5 | english | `grade-5/english/sources/weekly/dictation-2/grade-5-home-dictation2.pdf` | repository_blob | not matched | not transferred here |
+| grade-5 | english | `grade-5/english/sources/weekly/dictation-2/grade-5-home-dictation2-recording1.m4a` | repository_blob | not matched | not transferred here |
+| grade-5 | english | `grade-5/english/sources/weekly/dictation-2/grade-5-home-dictation2-recording2.m4a` | repository_blob | not matched | not transferred here |
+| grade-5 | english | `grade-5/english/sources/revision/fiction-organizer.png` | repository_blob | not matched | not transferred here |
+| grade-5 | english | `grade-5/english/sources/model-answers/grammar-model-answers-up-to-p12.pdf` | repository_blob | not matched | not transferred here |
+| grade-5 | english | `grade-5/english/sources/revision/vocabulary-for-writing-prompt1-words.pdf` | repository_blob | not matched | not transferred here |
+| grade-5 | english | `grade-5/english/sources/weekly/week-0/living-better-thanks-to-inventions.pdf` | repository_blob | not matched | not transferred here |
+| grade-5 | english | `grade-5/english/sources/weekly/week-3/weekly-outline-grade-5-term1-week3.pdf` | repository_blob | not matched | not transferred here |
+| grade-5 | english | `grade-5/english/sources/weekly/week-4/weekly-outline-grade-5-term1-week4.pdf` | repository_blob | not matched | not transferred here |
+| grade-5 | english | `grade-5/english/sources/books/grammar-booklet.pdf` | repository_blob | exact | not transferred here |
+| grade-5 | english | `grade-5/english/sources/books/fiction-booklet.pdf` | repository_blob | exact | not transferred here |
+| grade-5 | english | `grade-5/english/sources/books/grade-5-wonders-leveled-readers-2026-2027.pdf` | repository_blob | not matched | not transferred here |
+| grade-5 | english | `grade-5/english/sources/books/nonfiction-booklet.pdf` | repository_blob | not matched | not transferred here |
+| grade-5 | english | `grade-5/english/sources/books/grade-5-writing-booklet-2026-2027-first-term.pdf` | repository_blob | not matched | not transferred here |
+| grade-5 | english | `grade-5/english/sources/weekly/home-dictation-routine.pdf` | repository_blob | not matched | not transferred here |
+| grade-5 | english | `grade-5/english/sources/weekly/dictation-1/grade-5-home-dictation-1-regular-speed.m4a` | repository_blob | not matched | not transferred here |
+| grade-5 | english | `grade-5/english/sources/weekly/dictation-1/grade-5-home-dictation-1-slow-speed.m4a` | repository_blob | not matched | not transferred here |
+| grade-5 | english | `grade-5/english/sources/weekly/dictation-1/grade-5-home-dictation-1.pdf` | repository_blob | not matched | not transferred here |
 | grade-5 | english | `grade-5/english/sources/model-answers/fiction-booklet-answers-to-p6.pdf` | repository_blob | not matched | not transferred here |
 | grade-5 | english | `grade-5/english/sources/model-answers/nonfiction-booklet-answers-to-p7.pdf` | repository_blob | not matched | not transferred here |
-| grade-5 | english | `grade-5/english/sources/weekly/week-0/Gr. 5 Weekly Outline Term 1 Week 0.pdf` | repository_blob | not matched | not transferred here |
-| grade-5 | english | `grade-5/english/sources/weekly/week-1/Gr. 5 Weekly Outline Term 1 Week 1.pdf` | repository_blob | not matched | not transferred here |
-| grade-5 | english | `grade-5/english/sources/weekly/week-2/A Fresh Idea.pdf` | repository_blob | not matched | not transferred here |
-| grade-5 | english | `grade-5/english/sources/weekly/week-2/Gr. 5 Weekly Outline Term 1 Week 2.pdf` | repository_blob | not matched | not transferred here |
-| grade-5 | english | `grade-5/english/sources/wonders/graphic-organizers/Nonfiction Organizer.png` | repository_blob | not matched | not transferred here |
-| grade-5 | english | `grade-5/english/sources/wonders/graphic-organizers/Story Elements Organizer.png` | repository_blob | not matched | not transferred here |
-| grade-5 | english | `grade-5/english/sources/wonders/unit-1-week-1/essential-question.pdf` | repository_blob | not matched | not transferred here |
-| grade-5 | english | `grade-5/english/sources/wonders/unit-1-week-1/Unit 1 Week 1 Finding a Way.mp3` | repository_blob | not matched | not transferred here |
+| grade-5 | english | `grade-5/english/sources/weekly/week-0/grade-5-weekly-outline-term-1-week-0.pdf` | repository_blob | not matched | not transferred here |
+| grade-5 | english | `grade-5/english/sources/weekly/week-1/grade-5-weekly-outline-term-1-week-1.pdf` | repository_blob | not matched | not transferred here |
+| grade-5 | english | `grade-5/english/sources/weekly/week-2/a-fresh-idea.pdf` | repository_blob | not matched | not transferred here |
+| grade-5 | english | `grade-5/english/sources/weekly/week-2/grade-5-weekly-outline-term-1-week-2.pdf` | repository_blob | not matched | not transferred here |
+| grade-5 | english | `grade-5/english/sources/weekly/wonders-graphic-organizers/nonfiction-organizer.png` | repository_blob | not matched | not transferred here |
+| grade-5 | english | `grade-5/english/sources/weekly/wonders-graphic-organizers/story-elements-organizer.png` | repository_blob | not matched | not transferred here |
+| grade-5 | english | `grade-5/english/sources/weekly/wonders-unit-1-week-1/essential-question.pdf` | repository_blob | not matched | not transferred here |
+| grade-5 | english | `grade-5/english/sources/weekly/wonders-unit-1-week-1/unit-1-week-1-finding-a-way.mp3` | repository_blob | not matched | not transferred here |
 | grade-5 | ict | `grade-5/computer/sources/books/term1-binder.docx` | repository_blob | exact | not transferred here |
 | grade-5 | ict | `grade-5/computer/sources/assessments/evaluation-week-01.docx` | repository_blob | not matched | not transferred here |
 | grade-5 | ict | `grade-5/computer/sources/assessments/evaluation-week-02.docx` | repository_blob | not matched | not transferred here |
