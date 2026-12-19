@@ -160,8 +160,8 @@ The historical 18 October catalogue contains 145 source records and 25 observed 
 | grade-6 | mathematics | `grade-6/mathematics/sources/revision/revision-sheet-1-week-1.pdf` | repository_blob | not matched | not transferred here |
 | grade-6 | mathematics | `grade-6/mathematics/sources/revision/revision-sheet-2-week-1.pdf` | repository_blob | not matched | not transferred here |
 | grade-6 | mathematics | `grade-6/mathematics/sources/revision/worksheet-1-week-2.pdf` | repository_blob | not matched | not transferred here |
-| grade-6 | religion | `grade-6/religion/sources/Islamic_Education_Primary6_T1.pdf` | repository_blob | exact | not transferred here |
-| grade-6 | religion | `grade-6/religion/sources/revision/2026-10/Religion_Unit1_Revision_Grade6.pdf` | repository_blob | exact | verified original |
+| grade-6 | religion | `grade-6/religion/sources/books/islamic-education-grade-6-t1.pdf` | repository_blob | exact | not transferred here |
+| grade-6 | religion | `grade-6/religion/sources/revision/2026-10/religion-unit1-revision-grade-6.pdf` | repository_blob | exact | verified original |
 | grade-6 | schedules | `grade-6/schedules/sources/Primary6_Monthly_Tests_October_2026.pdf` | repository_blob | exact | verified original |
 | grade-6 | schedules | `grade-6/schedules/sources/Weekly_Assessments_Primary6_Term1_2026.pdf` | repository_blob | not matched | verified original |
 | grade-6 | science | `grade-6/science/sources/activities/investigating the effect of saliva on starch.pdf` | repository_blob | exact | not transferred here |

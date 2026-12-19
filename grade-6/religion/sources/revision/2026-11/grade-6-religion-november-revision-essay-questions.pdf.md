@@ -1,4 +1,4 @@
-# grade-6/religion/sources/revision/2026-11/Primary 6 - Religion - November Revision Essay Questions.pdf
+# grade-6/religion/sources/revision/2026-11/grade-6-religion-november-revision-essay-questions.pdf
 
 ## PDF page 1
 

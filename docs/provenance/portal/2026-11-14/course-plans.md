@@ -38,7 +38,7 @@ Course `425277950422719800` · 21 rows · index gaps: none
 | (top level) | ماتم تدريسه من 27/9 إلي 1/10 النص المعلوماتي درس اتخاذ القرار | Note | note text (not kept in the repo) |
 | (top level) | ما تم تدريسه من 6من أكتوبر إلي 9أكتوبر نص إلي الشباب انتهاء الوحدة الأولي | Note | note text (not kept in the repo) |
 | (top level) | **مراجعات شهر أكتوبر لغة عربية ودين** | Folder (3 items) | — |
-| مراجعات شهر أكتوبر لغة عربية ودين | وحدة اولى مراجعة دين الصف السادس (2) | PDF | in repo at `grade-6/religion/sources/revision/2026-10/Religion_Unit1_Revision_Grade6.pdf` — renamed; matched by name only, uncertain |
+| مراجعات شهر أكتوبر لغة عربية ودين | وحدة اولى مراجعة دين الصف السادس (2) | PDF | in repo at `grade-6/religion/sources/revision/2026-10/religion-unit1-revision-grade-6.pdf` — renamed; matched by name only, uncertain |
 | مراجعات شهر أكتوبر لغة عربية ودين | مراجعة الوحدة الأولى الصف السادس تيرم أول | PDF | in repo at `grade-6/arabic/sources/revision/2026-10/arabic-unit1-revision-grade-6.pdf` — renamed; matched by name only, uncertain |
 | مراجعات شهر أكتوبر لغة عربية ودين | الاسم النكرة والاسم المعرفة 6 ب | Presentation | in repo as split parts: `grade-6/arabic/sources/revision/2026-10/indefinite-and-definite-nouns.pptx` (via `docs/provenance/large-originals.json`) |
 | (top level) | ماتم تدريسه من 11أكتوبر إلي 15 أكتوبر نص الاستماع الوحدة الثانية من هم الناجحون؟ | Note | note text (not kept in the repo) |
@@ -203,7 +203,7 @@ Course `425277962779139394` · 2 rows · index gaps: none
 | Folder | Item | Type | Status |
 |---|---|---|---|
 | (top level) | **مصادر التربية الدينية الإسلامية** | Folder (1 item) | — |
-| مصادر التربية الدينية الإسلامية | Islamic_Education_Primary6_T1 | PDF | in repo at `grade-6/religion/sources/Islamic_Education_Primary6_T1.pdf` |
+| مصادر التربية الدينية الإسلامية | Islamic_Education_Primary6_T1 | PDF | in repo at `grade-6/religion/sources/books/islamic-education-grade-6-t1.pdf` |
 
 ## Science
 
