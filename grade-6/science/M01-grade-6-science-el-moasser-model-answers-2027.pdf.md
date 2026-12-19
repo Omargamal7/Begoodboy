@@ -1,4 +1,4 @@
-# grade-6/science/sources/assessments/ministry-science-en-grade-6-t1-assmt.pdf
+# grade-6/science/M01-grade-6-science-el-moasser-model-answers-2027.pdf
 
 ## PDF page 1
 
@@ -237,25 +237,5 @@
 
 
 ## PDF page 60
-
-
-
-## PDF page 61
-
-
-
-## PDF page 62
-
-
-
-## PDF page 63
-
-
-
-## PDF page 64
-
-
-
-## PDF page 65
 
 

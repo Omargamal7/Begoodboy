@@ -1,4 +1,4 @@
-# grade-6/mathematics/sources/assessments/ministry-math-en-grade-6-t1-assmt.pdf
+# grade-6/mathematics/A02-ministry-math-en-grade-6-t1-assmt.pdf
 
 ## PDF page 1
 

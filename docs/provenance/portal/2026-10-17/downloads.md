@@ -29,7 +29,7 @@
 - [model answers of the 3rd weekly assessment.pdf](../../../../grade-6/science/sources/model-answers/model-answers-of-the-3rd-weekly-assessment.pdf)
 - [Assessment book homework page 14 & 15.pdf](../../../../grade-6/science/sources/model-answers/assessment-book-homework-page-14-15.pdf)
 - [Prim 6 Classwork Binder 1st term 2026-2027.pdf](../../../../grade-6/mathematics/sources/books/grade-6-classwork-binder-1st-term-2026-2027.pdf)
-- [Model Answer - October Revision Sheet.pdf](../../../../grade-6/mathematics/sources/revision/2026-10/model-answer-october-revision-sheet.pdf)
+- [Model Answer - October Revision Sheet.pdf](../../../../grade-6/mathematics/R01-2026-10-model-answer-october-revision-sheet.pdf)
 - [October Revision Sheet.pdf](../../../../grade-6/mathematics/sources/revision/2026-10/october-revision-sheet.pdf)
 - [Gr. 6 Assessment Book Term 1.pdf](../../../../grade-6/english/sources/assessments/grade-6-assessment-book-term-1.pdf)
 - [Lesson Distribution - - Grade 6 (1).pdf](../../../../grade-6/english/sources/weekly/lesson-distribution-grade-6.pdf)

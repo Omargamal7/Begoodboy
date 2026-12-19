@@ -1,4 +1,4 @@
-# grade-6/social-studies/sources/weekly/week3-lesson2-arab-world-terrain.pdf
+# grade-6/social-studies/W03-week-06-unit-2-lesson-1-arabian-peninsula.pdf
 
 ## PDF page 1
 

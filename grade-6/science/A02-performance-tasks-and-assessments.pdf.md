@@ -1,4 +1,4 @@
-# grade-6/science/sources/assessments/performance-tasks-and-assessments.pdf
+# grade-6/science/A02-performance-tasks-and-assessments.pdf
 
 ## PDF page 1
 
