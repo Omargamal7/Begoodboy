@@ -3,6 +3,16 @@
   "academicYear": "2026-2027",
   "announcements": [
     {
+      "id": "461446974239968983",
+      "course": "Prim5 A Social Studies",
+      "subject": "social-studies",
+      "title": "دراسات اجتماعية",
+      "description": "تم رفع مراجعة نهاية الفصل الدراسي الأول مع تمنياتي بالتفوق أولادي الحلوين طبعاً انتوا عارفين عايزة الدرجات النهائية",
+      "publishedAt": "2026-12-20T15:37:00.294Z",
+      "updatedAt": "2026-12-20T15:37:00.294Z",
+      "attachments": []
+    },
+    {
       "id": "460362319294138763",
       "course": "Prim5 A English AL",
       "subject": "english",
@@ -2512,6 +2522,16 @@
       "title": "Prim5 A Social Studies",
       "classAnnouncements": [
         {
+          "id": "461446974239968983",
+          "course": "Prim5 A Social Studies",
+          "subject": "social-studies",
+          "title": "دراسات اجتماعية",
+          "description": "تم رفع مراجعة نهاية الفصل الدراسي الأول مع تمنياتي بالتفوق أولادي الحلوين طبعاً انتوا عارفين عايزة الدرجات النهائية",
+          "publishedAt": "2026-12-20T15:37:00.294Z",
+          "updatedAt": "2026-12-20T15:37:00.294Z",
+          "attachments": []
+        },
+        {
           "id": "460315978513811572",
           "course": "Prim5 A Social Studies",
           "subject": "social-studies",
@@ -2757,9 +2777,47 @@
           "depth": 1,
           "parentId": null,
           "title": "اختبار شهر نوفمبر"
+        },
+        {
+          "id": "461446163699109508",
+          "type": "FOLDER",
+          "depth": 1,
+          "parentId": null,
+          "title": "مراجعة نهاية الفصل الدراسي الأول"
+        },
+        {
+          "id": "461446321321053829",
+          "type": "FILE",
+          "depth": 2,
+          "parentId": "461446163699109508",
+          "title": "مراجعة الفصل الدراسى الأول الصف الخامس",
+          "mimeType": "application/pdf",
+          "fileName": "مراجعة الفصل الدراسى الأول الصف الخامس",
+          "attachmentId": "461446321216202071",
+          "pdfStatus": "archived",
+          "sourcePath": "grade-5/social-studies/toddle/general/مراجعة الفصل الدراسى الأول الصف الخامس_202071.pdf"
+        },
+        {
+          "id": "461446586120048262",
+          "type": "FOLDER",
+          "depth": 1,
+          "parentId": null,
+          "title": "اجابة مراجعة الفصل الدراسي الأول"
+        },
+        {
+          "id": "461446893847744135",
+          "type": "FILE",
+          "depth": 2,
+          "parentId": "461446586120048262",
+          "title": "اجابة مراجعة الفصل الدراسى الأول الصف الخامس - Copy",
+          "mimeType": "application/pdf",
+          "fileName": "اجابة مراجعة الفصل الدراسى الأول الصف الخامس - Copy",
+          "attachmentId": "461446893738698145",
+          "pdfStatus": "archived",
+          "sourcePath": "grade-5/social-studies/toddle/model-answers/اجابة مراجعة الفصل الدراسى الأول الصف الخامس - Copy_698145.pdf"
         }
       ]
     }
   ],
-  "syncedAt": "2026-12-19T18:05:18Z"
+  "syncedAt": "2026-12-20T16:30:02Z"
 }

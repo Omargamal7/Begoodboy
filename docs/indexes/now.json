@@ -3,33 +3,33 @@
   "weekStart": "2026-12-20",
   "grades": {
     "grade-5": {
-      "lastFeedChange": "2026-12-19T18:05:18Z",
+      "lastFeedChange": "2026-12-20T16:30:02Z",
       "staleWarning": false,
       "newestNote": {
-        "title": "A Level Mid-Year Exams Items to Be Revised",
-        "date": "2026-12-17T15:51:49.491Z",
+        "title": "دراسات اجتماعية",
+        "date": "2026-12-20T15:37:00.294Z",
         "dateSource": "publishedAt",
-        "subject": "english",
-        "fullText": "Dear Parents of Primary 5 Students, Please find attached the items to be revised for the Mid-Year Exams, covering both Paper 1 and Paper 2. The exam dates will be announced later. Thank you for your cooperation. Best regards, English Language Arts Department",
+        "subject": "social-studies",
+        "fullText": "تم رفع مراجعة نهاية الفصل الدراسي الأول مع تمنياتي بالتفوق أولادي الحلوين طبعاً انتوا عارفين عايزة الدرجات النهائية",
         "docTextPath": "grade-5/updates.json",
         "docTextLine": 10
       },
       "selectionRule": "Newest subject-specific dated academic announcement, otherwise newest observed course batch. Tied course items are listed together. Literal newest feed announcement is in newestDatedAnnouncement.",
       "newestDatedAnnouncement": {
-        "title": "A Level Mid-Year Exams Items to Be Revised",
-        "date": "2026-12-17T15:51:49.491Z",
+        "title": "دراسات اجتماعية",
+        "date": "2026-12-20T15:37:00.294Z",
         "dateSource": "publishedAt",
-        "subject": "english",
-        "fullText": "Dear Parents of Primary 5 Students, Please find attached the items to be revised for the Mid-Year Exams, covering both Paper 1 and Paper 2. The exam dates will be announced later. Thank you for your cooperation. Best regards, English Language Arts Department",
+        "subject": "social-studies",
+        "fullText": "تم رفع مراجعة نهاية الفصل الدراسي الأول مع تمنياتي بالتفوق أولادي الحلوين طبعاً انتوا عارفين عايزة الدرجات النهائية",
         "docTextPath": "grade-5/updates.json",
         "docTextLine": 10
       },
       "newestDatedAcademicAnnouncement": {
-        "title": "A Level Mid-Year Exams Items to Be Revised",
-        "date": "2026-12-17T15:51:49.491Z",
+        "title": "دراسات اجتماعية",
+        "date": "2026-12-20T15:37:00.294Z",
         "dateSource": "publishedAt",
-        "subject": "english",
-        "fullText": "Dear Parents of Primary 5 Students, Please find attached the items to be revised for the Mid-Year Exams, covering both Paper 1 and Paper 2. The exam dates will be announced later. Thank you for your cooperation. Best regards, English Language Arts Department",
+        "subject": "social-studies",
+        "fullText": "تم رفع مراجعة نهاية الفصل الدراسي الأول مع تمنياتي بالتفوق أولادي الحلوين طبعاً انتوا عارفين عايزة الدرجات النهائية",
         "docTextPath": "grade-5/updates.json",
         "docTextLine": 10
       },
@@ -89,12 +89,24 @@
       "upcomingAssessments": [],
       "newestObservedCourseNotes": [
         {
-          "title": "Gr. 5 Weekly Outline Term 1 Week 13",
-          "subject": "Prim5 A English AL",
-          "date": "2026-12-17T16:14:31.000Z",
+          "title": "مراجعة الفصل الدراسى الأول الصف الخامس",
+          "subject": "Prim5 A Social Studies",
+          "date": "2026-12-20T16:30:55.000Z",
           "dateSource": "first observed in Git",
-          "sourcePath": "grade-5/english/toddle/week-13/Gr. 5 Weekly Outline Term 1 Week 13_730918.pdf",
-          "docTextPath": "grade-5/english/toddle/week-13/Gr. 5 Weekly Outline Term 1 Week 13_730918.pdf.md",
+          "sourcePath": "grade-5/social-studies/toddle/general/مراجعة الفصل الدراسى الأول الصف الخامس_202071.pdf",
+          "docTextPath": "grade-5/social-studies/toddle/general/مراجعة الفصل الدراسى الأول الصف الخامس_202071.pdf.md",
+          "docTextLine": 1,
+          "needsManualSourceUpload": false,
+          "needsVerification": false,
+          "hasExtraction": true
+        },
+        {
+          "title": "اجابة مراجعة الفصل الدراسى الأول الصف الخامس - Copy",
+          "subject": "Prim5 A Social Studies",
+          "date": "2026-12-20T16:30:55.000Z",
+          "dateSource": "first observed in Git",
+          "sourcePath": "grade-5/social-studies/toddle/model-answers/اجابة مراجعة الفصل الدراسى الأول الصف الخامس - Copy_698145.pdf",
+          "docTextPath": "grade-5/social-studies/toddle/model-answers/اجابة مراجعة الفصل الدراسى الأول الصف الخامس - Copy_698145.pdf.md",
           "docTextLine": 1,
           "needsManualSourceUpload": false,
           "needsVerification": false,
@@ -102,6 +114,28 @@
         }
       ],
       "recentCourseNotes": [
+        {
+          "title": "مراجعة الفصل الدراسى الأول الصف الخامس",
+          "course": "Prim5 A Social Studies",
+          "date": "2026-12-20T16:30:55.000Z",
+          "sourcePath": "grade-5/social-studies/toddle/general/مراجعة الفصل الدراسى الأول الصف الخامس_202071.pdf",
+          "docTextPath": "grade-5/social-studies/toddle/general/مراجعة الفصل الدراسى الأول الصف الخامس_202071.pdf.md",
+          "docTextLine": 1,
+          "hasExtraction": true,
+          "needsManualSourceUpload": false,
+          "needsVerification": false
+        },
+        {
+          "title": "اجابة مراجعة الفصل الدراسى الأول الصف الخامس - Copy",
+          "course": "Prim5 A Social Studies",
+          "date": "2026-12-20T16:30:55.000Z",
+          "sourcePath": "grade-5/social-studies/toddle/model-answers/اجابة مراجعة الفصل الدراسى الأول الصف الخامس - Copy_698145.pdf",
+          "docTextPath": "grade-5/social-studies/toddle/model-answers/اجابة مراجعة الفصل الدراسى الأول الصف الخامس - Copy_698145.pdf.md",
+          "docTextLine": 1,
+          "hasExtraction": true,
+          "needsManualSourceUpload": false,
+          "needsVerification": false
+        },
         {
           "title": "Gr. 5 Weekly Outline Term 1 Week 13",
           "course": "Prim5 A English AL",
@@ -140,7 +174,7 @@
           "course": "Prim5 A Science",
           "date": "2026-12-14T16:14:43.000Z",
           "docTextPath": "grade-5/updates.json",
-          "docTextLine": 2488,
+          "docTextLine": 2498,
           "hasExtraction": false,
           "needsManualSourceUpload": false,
           "needsVerification": true
@@ -150,7 +184,7 @@
           "course": "Prim5 A Science",
           "date": "2026-12-14T16:14:43.000Z",
           "docTextPath": "grade-5/updates.json",
-          "docTextLine": 2495,
+          "docTextLine": 2505,
           "hasExtraction": false,
           "needsManualSourceUpload": false,
           "needsVerification": true
@@ -160,7 +194,7 @@
           "course": "Prim5 A Science",
           "date": "2026-12-14T16:14:43.000Z",
           "docTextPath": "grade-5/updates.json",
-          "docTextLine": 2502,
+          "docTextLine": 2512,
           "hasExtraction": false,
           "needsManualSourceUpload": false,
           "needsVerification": true
@@ -186,27 +220,6 @@
           "hasExtraction": true,
           "needsManualSourceUpload": false,
           "needsVerification": true
-        },
-        {
-          "title": "November- Test",
-          "course": "prim5 A German",
-          "date": "2026-12-13T10:14:56.000Z",
-          "docTextPath": "grade-5/updates.json",
-          "docTextLine": 2187,
-          "hasExtraction": false,
-          "needsManualSourceUpload": false,
-          "needsVerification": true
-        },
-        {
-          "title": "Gr. 5 Weekly Outline Term 1 Week 12",
-          "course": "Prim5 A English AL",
-          "date": "2026-12-10T13:14:51.000Z",
-          "sourcePath": "grade-5/english/toddle/week-12/Gr. 5 Weekly Outline Term 1 Week 12_924085.pdf",
-          "docTextPath": "grade-5/english/toddle/week-12/Gr. 5 Weekly Outline Term 1 Week 12_924085.pdf.md",
-          "docTextLine": 1,
-          "hasExtraction": true,
-          "needsManualSourceUpload": false,
-          "needsVerification": false
         }
       ]
     },

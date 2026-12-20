@@ -29,6 +29,7 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 
 ## GRADE-5
 ### Recent Class Announcements
+- **2026-12-20 · social-studies** — دراسات اجتماعية
 - **2026-12-17 · english** — A Level Mid-Year Exams Items to Be Revised ([PDF](grade-5/english/toddle/announcements/2026-12/Items to be revised Primary 5 AL Exams - Mid-year Exams 2026-2027- English_030666.pdf))
 - **2026-12-17 · science** — Weekly Material Covered
 - **2026-12-17 · social-studies** — دراسات اجتماعية
@@ -40,7 +41,6 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 - **2026-12-11 · english** — Grammar Quiz Next Tuesday
 - **2026-12-10 · science** — Weekly Materials Covered
 - **2026-12-10 · social-studies** — دراسات اجتماعية
-- **2026-12-07 · english** — English Re-Exam Reminder (A Level and O Level)
 
 ### Course Plan Item Counts
 - **prim5 A Arabic**: 31 items
@@ -51,4 +51,4 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 - **prim5 A Mathematics**: 0 items
 - **prim5 A Religion**: 0 items
 - **Prim5 A Science**: 11 items
-- **Prim5 A Social Studies**: 10 items
+- **Prim5 A Social Studies**: 14 items
