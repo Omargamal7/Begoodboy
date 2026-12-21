@@ -62,6 +62,10 @@ jobs:
             exit $rc
           fi
           NEW_PDFS=$(python3 -c 'import json; print(json.load(open("/tmp/toddle_sync_out.json")).get("new_pdfs_count", 0))')
+          DL_ERRORS=$(python3 -c 'import json; print(len(json.load(open("/tmp/toddle_sync_out.json")).get("errors", [])))')
+          if [[ "$DL_ERRORS" != "0" ]]; then
+            echo "::warning::Toddle sync: $DL_ERRORS attachment download(s) failed and will be retried next run. See latest-summary.md."
+          fi
           CHANGED_SOURCES=$(git status --porcelain -- 'grade-*/**/sources/**' 'grade-[56]/*/toddle/**' | wc -l | tr -d ' ')
           echo "NEW_PDFS=$NEW_PDFS" >> "$GITHUB_ENV"
           echo "CHANGED_SOURCES=$CHANGED_SOURCES" >> "$GITHUB_ENV"
