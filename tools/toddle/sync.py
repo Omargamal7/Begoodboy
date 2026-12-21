@@ -54,6 +54,7 @@ SKIP_STATUSES = (
     "invalid_doc",
     "invalid_png",
     "invalid_webp",
+    "invalid_jpeg",
     "removed",
 )
 MAX_RECENT_COURSE_PDFS = 15
@@ -90,7 +91,7 @@ try:
     FETCH_WORKERS = max(1, min(6, int(os.environ.get("TODDLE_FETCH_WORKERS", "3") or "3")))
 except ValueError:
     FETCH_WORKERS = 3
-ALLOWED_EXTS = {".pdf", ".docx", ".doc", ".pptx", ".png", ".webp"}
+ALLOWED_EXTS = {".pdf", ".docx", ".doc", ".pptx", ".png", ".webp", ".jpg", ".jpeg"}
 MIME_TO_EXT = {
     "application/pdf": ".pdf",
     "application/vnd.openxmlformats-officedocument.wordprocessingml.document": ".docx",
@@ -98,6 +99,7 @@ MIME_TO_EXT = {
     "application/vnd.openxmlformats-officedocument.presentationml.presentation": ".pptx",
     "image/png": ".png",
     "image/webp": ".webp",
+    "image/jpeg": ".jpg",
 }
 
 
@@ -232,6 +234,22 @@ def scrub_text(val):
     return text
 
 
+# English and German words that are also month names. They count as a month only
+# when capitalised and next to a number or a date-like word ("May 2027", "5 May",
+# "March test", "in March", "im Mai"), so "Students may bring..." is not May.
+AMBIGUOUS_MONTH_TOKENS = {"may", "march", "mai"}
+_MONTH_CUE = (r"(?:revision|review|tests?|exams?|quiz|assessments?|homework|sheet|worksheet"
+              r"|monthly|month|plan|outline|schedule)")
+
+
+def _ambiguous_month_matches(label, tok):
+    cap = re.escape(tok.capitalize())
+    after = rf"\b{cap}\b\s*(?:\d|(?i:{_MONTH_CUE})\b)"
+    before = rf"(?:\d(?:st|nd|rd|th)?|\b(?i:{_MONTH_CUE}|in|im|for|of))\s+{cap}\b"
+    whole = rf"^\s*{cap}\s*$"
+    return any(re.search(pat, label or "") for pat in (after, before, whole))
+
+
 def detect_temporal_bucket(label):
     """Detect explicit week or month bucket (YYYY-MM across Jan-Dec of the academic year)."""
     s = (label or "").strip()
@@ -245,7 +263,11 @@ def detect_temporal_bucket(label):
     for month_num, tokens in MONTH_PATTERNS:
         for tok in tokens:
             if tok.isascii():
-                if re.search(rf"\b{re.escape(tok)}\b", low):
+                if tok in AMBIGUOUS_MONTH_TOKENS:
+                    hit = _ambiguous_month_matches(s, tok)
+                else:
+                    hit = re.search(rf"\b{re.escape(tok)}\b", low)
+                if hit:
                     yr = ACADEMIC_START_YEAR if month_num >= 9 else ACADEMIC_START_YEAR + 1
                     return f"revision-{yr}-{month_num:02d}"
             elif tok in s:
@@ -625,6 +647,10 @@ def archive_pdf(grade, subject_slug, bucket, att_id, url, title, manifest, exist
             rec = {"status": "invalid_png", "sourcePath": None}
             manifest[att_id] = rec
             return rec, False
+        if ext in (".jpg", ".jpeg") and not data.startswith(b"\xff\xd8\xff"):
+            rec = {"status": "invalid_jpeg", "sourcePath": None}
+            manifest[att_id] = rec
+            return rec, False
         if ext == ".webp" and not (len(data) >= 12 and data.startswith(b"RIFF") and data[8:12] == b"WEBP"):
             rec = {"status": "invalid_webp", "sourcePath": None}
             manifest[att_id] = rec
@@ -688,6 +714,8 @@ def fetch_class_announcements(client, student_id, course_id, course_title, limit
             if att_id and surl and ext:
                 att_entry["_signedUrl"] = surl
                 att_entry["_ext"] = ext
+            elif att_id and surl and mime:
+                att_entry["_unsupported"] = True
             atts.append(att_entry)
         out.append({
             "id": n.get("id"),
@@ -788,6 +816,10 @@ def fetch_course_plan(client, course_id, student_id):
                 entry["attachmentId"] = att_id
                 entry["_signedUrl"] = surl
                 entry["_ext"] = ext
+            elif att_id and surl and mime:
+                # A real file of a type the sync does not save (audio, video, ...).
+                # Text notes carry no file type; their text is already in the title.
+                entry["_unsupported"] = True
             hydrated.append(entry)
     return hydrated
 
@@ -852,7 +884,7 @@ def write_updates_if_changed(path, base_payload):
     return write_if_changed(p, json.dumps(full_payload, indent=2, ensure_ascii=False) + "\n")
 
 
-def build_summary_md(grade_data):
+def build_summary_md(grade_data, report=None):
     lines = [
         "# Latest School Updates (Sanitized)",
         "",
@@ -891,6 +923,17 @@ def build_summary_md(grade_data):
             for subj, label in skipped:
                 lines.append(f"- **{subj}** — {label}")
             lines.append("")
+        for key, heading in (
+            ("errors", "### Download Errors (retried next run)"),
+            ("unsupported", "### Attachments Not Saved (file type not archived)"),
+        ):
+            rows = [r for r in (report or {}).get(key, []) if r["grade"] == grade]
+            if rows:
+                lines.append(heading)
+                for r in rows:
+                    detail = r["status"] if key == "errors" else (r["mimeType"] or "unknown type")
+                    lines.append(f"- **{r['subject']}** — {r['title']} ({detail})")
+                lines.append("")
         lines.append("### Course Plan Item Counts")
         for c in g["courses"]:
             lines.append(f"- **{c['title']}**: {len(c.get('items', []))} items")
@@ -903,6 +946,14 @@ def main():
     tracked_paths = load_tracked_paths()
     grade_data = {}
     new_pdfs = []
+    report = {"unsupported": [], "errors": []}
+
+    def note_outcome(grade, subject, label, mime, status):
+        entry = {"grade": grade, "subject": subject, "title": label or "", "mimeType": mime or "", "status": status}
+        if status == "unsupported_type":
+            report["unsupported"].append(entry)
+        elif status.startswith("error:"):
+            report["errors"].append(entry)
 
     for grade, sid in STUDENTS.items():
         # Only subject courses are synced; posts from courses that map to no subject are skipped.
@@ -935,6 +986,10 @@ def main():
                 for att in a.get("attachments") or []:
                     surl = att.pop("_signedUrl", None)
                     ext = att.pop("_ext", ".pdf")
+                    if att.pop("_unsupported", False):
+                        att["pdfStatus"] = "unsupported_type"
+                        note_outcome(grade, subj, att.get("name") or a.get("title"), att.get("mimeType"), "unsupported_type")
+                        continue
                     if surl and att.get("id"):
                         att_subj = resolve_attachment_subject(subj, a.get("title") or "", att.get("name") or "")
                         rec, added = archive_pdf(
@@ -944,6 +999,7 @@ def main():
                         )
                         if rec:
                             att["pdfStatus"] = rec["status"]
+                            note_outcome(grade, att_subj, att.get("name") or a.get("title"), att.get("mimeType"), rec["status"])
                             if rec.get("sourcePath"):
                                 att["sourcePath"] = rec["sourcePath"]
                             if added:
@@ -979,6 +1035,7 @@ def main():
                 )
                 if rec:
                     it["pdfStatus"] = rec["status"]
+                    note_outcome(grade, it_subj, it.get("title") or it.get("fileName"), it.get("mimeType"), rec["status"])
                     if rec.get("sourcePath"):
                         it["sourcePath"] = rec["sourcePath"]
                     if added:
@@ -986,6 +1043,9 @@ def main():
             for it in items:
                 it.pop("_signedUrl", None)
                 it.pop("_ext", None)
+                if it.pop("_unsupported", False):
+                    it["pdfStatus"] = "unsupported_type"
+                    note_outcome(grade, subj, it.get("title") or it.get("fileName"), it.get("mimeType"), "unsupported_type")
             c["items"] = items
 
         previous = load_previous_updates(grade)
@@ -1012,11 +1072,13 @@ def main():
         grade_data[grade] = payload
         write_updates_if_changed(ROOT / grade / "updates.json", payload)
 
-    write_if_changed(ROOT / "latest-summary.md", build_summary_md(grade_data))
+    write_if_changed(ROOT / "latest-summary.md", build_summary_md(grade_data, report))
 
     print(json.dumps({
         "new_pdfs_count": len(new_pdfs),
         "new_pdfs": new_pdfs,
+        "unsupported_count": len(report["unsupported"]),
+        "errors": report["errors"],
     }, ensure_ascii=False))
 
 
