@@ -3,7 +3,7 @@
   "weekStart": "2026-12-20",
   "grades": {
     "grade-5": {
-      "lastFeedChange": "2026-12-21T08:13:53Z",
+      "lastFeedChange": "2026-12-21T11:13:57Z",
       "staleWarning": false,
       "newestNote": {
         "title": "دراسات اجتماعية",
@@ -89,35 +89,74 @@
       "upcomingAssessments": [],
       "newestObservedCourseNotes": [
         {
-          "title": "FINAL Revision prim5",
+          "title": "Monthly exam november",
           "subject": "prim5 A Computer",
-          "date": "2026-12-21T08:14:33.000Z",
+          "date": "2026-12-21T11:14:26.000Z",
           "dateSource": "first observed in Git",
-          "sourcePath": "grade-5/computer/toddle/general/FINAL Revision prim5_855531.pdf",
-          "docTextPath": "grade-5/computer/toddle/general/FINAL Revision prim5_855531.pdf.md",
-          "docTextLine": 1,
+          "docTextPath": "grade-5/updates.json",
+          "docTextLine": 1194,
           "needsManualSourceUpload": false,
-          "needsVerification": false,
-          "hasExtraction": true
+          "needsVerification": true,
+          "hasExtraction": false
         },
         {
-          "title": "FINAL Revision prim5 term 1 answers",
+          "title": "H.W &C.W Copybook",
           "subject": "prim5 A Computer",
-          "date": "2026-12-21T08:14:33.000Z",
+          "date": "2026-12-21T11:14:26.000Z",
           "dateSource": "first observed in Git",
-          "sourcePath": "grade-5/computer/toddle/general/FINAL Revision prim5 term 1 answers_398093.pdf",
-          "docTextPath": "grade-5/computer/toddle/general/FINAL Revision prim5 term 1 answers_398093.pdf.md",
-          "docTextLine": 1,
+          "docTextPath": "grade-5/updates.json",
+          "docTextLine": 1201,
           "needsManualSourceUpload": false,
-          "needsVerification": false,
-          "hasExtraction": true
+          "needsVerification": true,
+          "hasExtraction": false
+        },
+        {
+          "title": "Attendance & Behavior",
+          "subject": "prim5 A Computer",
+          "date": "2026-12-21T11:14:26.000Z",
+          "dateSource": "first observed in Git",
+          "docTextPath": "grade-5/updates.json",
+          "docTextLine": 1232,
+          "needsManualSourceUpload": false,
+          "needsVerification": true,
+          "hasExtraction": false
         }
       ],
       "recentCourseNotes": [
         {
+          "title": "Monthly exam november",
+          "course": "prim5 A Computer",
+          "date": "2026-12-21T11:14:26.000Z",
+          "docTextPath": "grade-5/updates.json",
+          "docTextLine": 1194,
+          "hasExtraction": false,
+          "needsManualSourceUpload": false,
+          "needsVerification": true
+        },
+        {
+          "title": "H.W &C.W Copybook",
+          "course": "prim5 A Computer",
+          "date": "2026-12-21T11:14:26.000Z",
+          "docTextPath": "grade-5/updates.json",
+          "docTextLine": 1201,
+          "hasExtraction": false,
+          "needsManualSourceUpload": false,
+          "needsVerification": true
+        },
+        {
+          "title": "Attendance & Behavior",
+          "course": "prim5 A Computer",
+          "date": "2026-12-21T11:14:26.000Z",
+          "docTextPath": "grade-5/updates.json",
+          "docTextLine": 1232,
+          "hasExtraction": false,
+          "needsManualSourceUpload": false,
+          "needsVerification": true
+        },
+        {
           "title": "FINAL Revision prim5",
           "course": "prim5 A Computer",
-          "date": "2026-12-21T08:14:33.000Z",
+          "date": "2026-12-21T08:14:44.000Z",
           "sourcePath": "grade-5/computer/toddle/general/FINAL Revision prim5_855531.pdf",
           "docTextPath": "grade-5/computer/toddle/general/FINAL Revision prim5_855531.pdf.md",
           "docTextLine": 1,
@@ -128,7 +167,7 @@
         {
           "title": "FINAL Revision prim5 term 1 answers",
           "course": "prim5 A Computer",
-          "date": "2026-12-21T08:14:33.000Z",
+          "date": "2026-12-21T08:14:44.000Z",
           "sourcePath": "grade-5/computer/toddle/general/FINAL Revision prim5 term 1 answers_398093.pdf",
           "docTextPath": "grade-5/computer/toddle/general/FINAL Revision prim5 term 1 answers_398093.pdf.md",
           "docTextLine": 1,
@@ -190,36 +229,6 @@
           "hasExtraction": true,
           "needsManualSourceUpload": false,
           "needsVerification": false
-        },
-        {
-          "title": "Weekly Assessment 8",
-          "course": "Prim5 A Science",
-          "date": "2026-12-14T16:14:43.000Z",
-          "docTextPath": "grade-5/updates.json",
-          "docTextLine": 2522,
-          "hasExtraction": false,
-          "needsManualSourceUpload": false,
-          "needsVerification": true
-        },
-        {
-          "title": "Weekly Assessment 9",
-          "course": "Prim5 A Science",
-          "date": "2026-12-14T16:14:43.000Z",
-          "docTextPath": "grade-5/updates.json",
-          "docTextLine": 2529,
-          "hasExtraction": false,
-          "needsManualSourceUpload": false,
-          "needsVerification": true
-        },
-        {
-          "title": "Monthly Test 2",
-          "course": "Prim5 A Science",
-          "date": "2026-12-14T16:14:43.000Z",
-          "docTextPath": "grade-5/updates.json",
-          "docTextLine": 2536,
-          "hasExtraction": false,
-          "needsManualSourceUpload": false,
-          "needsVerification": true
         }
       ]
     },
@@ -312,7 +321,7 @@
         {
           "title": "final revision prim 6 term 1",
           "subject": "prim6 G Computer",
-          "date": "2026-12-21T08:14:33.000Z",
+          "date": "2026-12-21T08:14:44.000Z",
           "dateSource": "first observed in Git",
           "sourcePath": "grade-6/computer/toddle/general/final revision prim 6 term 1_991804.pdf",
           "docTextPath": "grade-6/computer/toddle/general/final revision prim 6 term 1_991804.pdf.md",
@@ -324,7 +333,7 @@
         {
           "title": "final revision prim 6 term 1 answers",
           "subject": "prim6 G Computer",
-          "date": "2026-12-21T08:14:33.000Z",
+          "date": "2026-12-21T08:14:44.000Z",
           "dateSource": "first observed in Git",
           "sourcePath": "grade-6/computer/toddle/general/final revision prim 6 term 1 answers_932133.pdf",
           "docTextPath": "grade-6/computer/toddle/general/final revision prim 6 term 1 answers_932133.pdf.md",
@@ -338,7 +347,7 @@
         {
           "title": "final revision prim 6 term 1",
           "course": "prim6 G Computer",
-          "date": "2026-12-21T08:14:33.000Z",
+          "date": "2026-12-21T08:14:44.000Z",
           "sourcePath": "grade-6/computer/toddle/general/final revision prim 6 term 1_991804.pdf",
           "docTextPath": "grade-6/computer/toddle/general/final revision prim 6 term 1_991804.pdf.md",
           "docTextLine": 1,
@@ -349,7 +358,7 @@
         {
           "title": "final revision prim 6 term 1 answers",
           "course": "prim6 G Computer",
-          "date": "2026-12-21T08:14:33.000Z",
+          "date": "2026-12-21T08:14:44.000Z",
           "sourcePath": "grade-6/computer/toddle/general/final revision prim 6 term 1 answers_932133.pdf",
           "docTextPath": "grade-6/computer/toddle/general/final revision prim 6 term 1 answers_932133.pdf.md",
           "docTextLine": 1,

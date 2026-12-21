@@ -44,7 +44,7 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 
 ### Course Plan Item Counts
 - **prim5 A Arabic**: 31 items
-- **prim5 A Computer**: 18 items
+- **prim5 A Computer**: 21 items
 - **Prim5 A English AL**: 69 items
 - **prim5 A English OL**: 4 items
 - **prim5 A German**: 15 items
