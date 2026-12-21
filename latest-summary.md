@@ -17,9 +17,18 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 - **2026-12-10 · social-studies** — الاسبوع الثاني عشر / الصف السادس / دراسات اجتماعية
 - **2026-12-08 · english** — Prompt 3- Classwork ([PDF](grade-6/english/toddle/announcements/2026-12/Social Media- Argumentative_542878.pdf))
 
+### Attachments Not Saved (file type not archived)
+- **english** — Crossing the Creek (video/mp4)
+- **english** — Gr. 6 Home Dictation 3- Normal Speed (audio/x-m4a)
+- **english** — Gr. 6 Home Dictation 3- Slow Speed (audio/x-m4a)
+- **english** — Gr. 6 Home Dictation 2- Normal Speed (audio/x-m4a)
+- **english** — Gr. 6 Home Dictation 2- Slow Speed (audio/x-m4a)
+- **english** — Gr. 6 Home Dictation 1- Regular Speed (audio/x-m4a)
+- **english** — Gr. 6 Home Dictation 1- Slow Speed (audio/x-m4a)
+
 ### Course Plan Item Counts
 - **prim6 G Arabic**: 38 items
-- **prim6 G Computer**: 21 items
+- **prim6 G Computer**: 22 items
 - **Prim6 G English AL**: 73 items
 - **prim6 G English OL**: 3 items
 - **prim6 G Mathematics**: 52 items
@@ -41,6 +50,15 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 - **2026-12-11 · english** — Grammar Quiz Next Tuesday
 - **2026-12-10 · science** — Weekly Materials Covered
 - **2026-12-10 · social-studies** — دراسات اجتماعية
+
+### Attachments Not Saved (file type not archived)
+- **english** — Unit 1 Week 1 Finding a Way (audio/mpeg)
+- **english** — Gr. 5 Home Dictation 3- Normal Speed (audio/x-m4a)
+- **english** — Gr. 5 Home Dictation 3- Slow Speed (audio/x-m4a)
+- **english** — Gr. 5 Home Dictation 2 - Regular Speed (audio/x-m4a)
+- **english** — Gr. 5 Home Dictation 2- Regular Speed (audio/x-m4a)
+- **english** — Gr. 5 Home Dictation 1- Slow Speed (audio/x-m4a)
+- **english** — Gr. 5 Home Dictation 1- Regular Speed (audio/x-m4a)
 
 ### Course Plan Item Counts
 - **prim5 A Arabic**: 31 items

@@ -3,7 +3,7 @@
   "weekStart": "2026-12-20",
   "grades": {
     "grade-5": {
-      "lastFeedChange": "2026-12-21T11:13:57Z",
+      "lastFeedChange": "2026-12-21T18:13:56Z",
       "staleWarning": false,
       "newestNote": {
         "title": "دراسات اجتماعية",
@@ -233,7 +233,7 @@
       ]
     },
     "grade-6": {
-      "lastFeedChange": "2026-12-21T08:13:59Z",
+      "lastFeedChange": "2026-12-21T18:14:04Z",
       "staleWarning": false,
       "newestNote": {
         "title": "Spelling Bee Competition",
@@ -319,31 +319,28 @@
       "upcomingAssessments": [],
       "newestObservedCourseNotes": [
         {
-          "title": "final revision prim 6 term 1",
+          "title": "Attendance & Behavior",
           "subject": "prim6 G Computer",
-          "date": "2026-12-21T08:14:44.000Z",
+          "date": "2026-12-21T18:15:13.000Z",
           "dateSource": "first observed in Git",
-          "sourcePath": "grade-6/computer/toddle/general/final revision prim 6 term 1_991804.pdf",
-          "docTextPath": "grade-6/computer/toddle/general/final revision prim 6 term 1_991804.pdf.md",
-          "docTextLine": 1,
+          "docTextPath": "grade-6/updates.json",
+          "docTextLine": 1387,
           "needsManualSourceUpload": false,
-          "needsVerification": false,
-          "hasExtraction": true
-        },
-        {
-          "title": "final revision prim 6 term 1 answers",
-          "subject": "prim6 G Computer",
-          "date": "2026-12-21T08:14:44.000Z",
-          "dateSource": "first observed in Git",
-          "sourcePath": "grade-6/computer/toddle/general/final revision prim 6 term 1 answers_932133.pdf",
-          "docTextPath": "grade-6/computer/toddle/general/final revision prim 6 term 1 answers_932133.pdf.md",
-          "docTextLine": 1,
-          "needsManualSourceUpload": false,
-          "needsVerification": false,
-          "hasExtraction": true
+          "needsVerification": true,
+          "hasExtraction": false
         }
       ],
       "recentCourseNotes": [
+        {
+          "title": "Attendance & Behavior",
+          "course": "prim6 G Computer",
+          "date": "2026-12-21T18:15:13.000Z",
+          "docTextPath": "grade-6/updates.json",
+          "docTextLine": 1387,
+          "hasExtraction": false,
+          "needsManualSourceUpload": false,
+          "needsVerification": true
+        },
         {
           "title": "final revision prim 6 term 1",
           "course": "prim6 G Computer",
@@ -442,17 +439,6 @@
           "hasExtraction": true,
           "needsManualSourceUpload": false,
           "needsVerification": false
-        },
-        {
-          "title": "مراجعة الدين للترم الأول",
-          "course": "prim6 G Arabic",
-          "date": "2026-12-10T10:14:50.000Z",
-          "sourcePath": "grade-6/religion/R04-grade-6-religion-term-1-review-071799.pdf",
-          "docTextPath": "grade-6/religion/R04-grade-6-religion-term-1-review-071799.pdf.md",
-          "docTextLine": 1,
-          "hasExtraction": true,
-          "needsManualSourceUpload": false,
-          "needsVerification": true
         }
       ]
     }

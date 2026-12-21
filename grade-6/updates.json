@@ -1382,6 +1382,13 @@
           "attachmentId": "461691350945932133",
           "pdfStatus": "archived",
           "sourcePath": "grade-6/computer/toddle/general/final revision prim 6 term 1 answers_932133.pdf"
+        },
+        {
+          "id": "461835372263933781",
+          "type": "ASSESSMENT",
+          "depth": 1,
+          "parentId": null,
+          "title": "Attendance & Behavior"
         }
       ]
     },
@@ -1583,7 +1590,8 @@
           "parentId": "428819528122669395",
           "title": "Crossing the Creek",
           "mimeType": "video/mp4",
-          "fileName": "Crossing the Creek"
+          "fileName": "Crossing the Creek",
+          "pdfStatus": "unsupported_type"
         },
         {
           "id": "428819828791351641",
@@ -2073,7 +2081,8 @@
           "parentId": "442327405743342250",
           "title": "Gr. 6 Home Dictation 3- Normal Speed",
           "mimeType": "audio/x-m4a",
-          "fileName": "Gr. 6 Home Dictation 3- Normal Speed"
+          "fileName": "Gr. 6 Home Dictation 3- Normal Speed",
+          "pdfStatus": "unsupported_type"
         },
         {
           "id": "442327633103979180",
@@ -2082,7 +2091,8 @@
           "parentId": "442327405743342250",
           "title": "Gr. 6 Home Dictation 3- Slow Speed",
           "mimeType": "audio/x-m4a",
-          "fileName": "Gr. 6 Home Dictation 3- Slow Speed"
+          "fileName": "Gr. 6 Home Dictation 3- Slow Speed",
+          "pdfStatus": "unsupported_type"
         },
         {
           "id": "442327633103979181",
@@ -2110,7 +2120,8 @@
           "parentId": "433125985089526143",
           "title": "Gr. 6 Home Dictation 2- Normal Speed",
           "mimeType": "audio/x-m4a",
-          "fileName": "Gr. 6 Home Dictation 2- Normal Speed"
+          "fileName": "Gr. 6 Home Dictation 2- Normal Speed",
+          "pdfStatus": "unsupported_type"
         },
         {
           "id": "433126150395435394",
@@ -2119,7 +2130,8 @@
           "parentId": "433125985089526143",
           "title": "Gr. 6 Home Dictation 2- Slow Speed",
           "mimeType": "audio/x-m4a",
-          "fileName": "Gr. 6 Home Dictation 2- Slow Speed"
+          "fileName": "Gr. 6 Home Dictation 2- Slow Speed",
+          "pdfStatus": "unsupported_type"
         },
         {
           "id": "433126150395435395",
@@ -2147,7 +2159,8 @@
           "parentId": "429263463613774640",
           "title": "Gr. 6 Home Dictation 1- Regular Speed",
           "mimeType": "audio/x-m4a",
-          "fileName": "Gr. 6 Home Dictation 1- Regular Speed"
+          "fileName": "Gr. 6 Home Dictation 1- Regular Speed",
+          "pdfStatus": "unsupported_type"
         },
         {
           "id": "429263851456871219",
@@ -2156,7 +2169,8 @@
           "parentId": "429263463613774640",
           "title": "Gr. 6 Home Dictation 1- Slow Speed",
           "mimeType": "audio/x-m4a",
-          "fileName": "Gr. 6 Home Dictation 1- Slow Speed"
+          "fileName": "Gr. 6 Home Dictation 1- Slow Speed",
+          "pdfStatus": "unsupported_type"
         },
         {
           "id": "429263851456871220",
@@ -2538,7 +2552,10 @@
           "parentId": "429861156757209955",
           "title": "School is Cool Crosswords - Week (1)",
           "mimeType": "image/jpeg",
-          "fileName": "School is Cool Crosswords - Week (1)"
+          "fileName": "School is Cool Crosswords - Week (1)",
+          "attachmentId": "428719633655170602",
+          "pdfStatus": "existing",
+          "sourcePath": "grade-6/mathematics/W01-week-01-school-is-cool-crosswords-week-1.jpeg"
         },
         {
           "id": "428719796612271216",
@@ -3759,5 +3776,5 @@
       ]
     }
   ],
-  "syncedAt": "2026-12-21T08:13:59Z"
+  "syncedAt": "2026-12-21T18:14:04Z"
 }
