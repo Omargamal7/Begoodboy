@@ -1,0 +1,733 @@
+{
+  "kind": "lesson-practice",
+  "grade": "grade-6",
+  "subject": "computer",
+  "taughtThrough": "2026-12-21",
+  "slug": "term-1-final-revision",
+  "title": "ICT Term 1 final revision (Primary 6)",
+  "lang": "en",
+  "scope": "End-of-term ICT revision. Every question below comes from the school's sheet \"final revision prim 6 term 1\" and its answer sheet, posted on Toddle on 21 December 2026 (exam date not announced). The sheet has no printed page numbers, so \"printed\" repeats the sheet's page order. The sheet's question numbers skip in places; the order here follows the sheet. Statements with words like not, only or without are spoken practice, so they aren't scored.",
+  "source": "grade-6/computer/toddle/general/final revision prim 6 term 1 answers_932133.pdf",
+  "warmup": [],
+  "cards": [
+    {
+      "prompt": "Worked example: The tag ____ is used for the subheading. (a. <h1>  b. <h2>  c. <h6>)",
+      "answer": "b. <h2>. Tags have three main parts, and a link uses the a href tag.",
+      "pdf": 5,
+      "printed": 5,
+      "verifiedBy": "image"
+    },
+    {
+      "prompt": "Together: True or false? Cloud storage is often a free service.",
+      "answer": "False. The sheet marks this statement ✗.",
+      "pdf": 2,
+      "printed": 2,
+      "verifiedBy": "image"
+    },
+    {
+      "prompt": "Your turn: What converts the signals from the internet service provider (ISP) into digital signals?",
+      "answer": "A modem.",
+      "pdf": 4,
+      "printed": 4,
+      "verifiedBy": "image"
+    }
+  ],
+  "items": [
+    {
+      "type": "tf",
+      "prompt": "Wireless networks use physical wiring and cables.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "pdf": 1,
+      "printed": 1,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "prompt": "Say it aloud: true or false? Devices can be connected without wiring (Wireless or Wi-Fi).",
+      "answer": "True. The sheet marks this ✓.",
+      "pdf": 1,
+      "printed": 1,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "prompt": "A switch is a device that connects a local area network to the internet.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "pdf": 1,
+      "printed": 1,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "prompt": "Switches help to make connections easier and faster.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "pdf": 1,
+      "printed": 1,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "prompt": "Copy, paste, and cut are some of the most commonly used word processing commands.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "pdf": 1,
+      "printed": 1,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "prompt": "Limiting a search range by specifying dates helps you find the most up-to-date research.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "pdf": 1,
+      "printed": 1,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "prompt": "Search engines are user-friendly, very fast, and often provide several results.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "pdf": 1,
+      "printed": 1,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "prompt": "To limit the dangers of electronic games, use personal information in the username.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "pdf": 1,
+      "printed": 1,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "prompt": "Microsoft Windows is the standard programming language used to create web pages.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "pdf": 1,
+      "printed": 1,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "prompt": "To make the font bold on a web page, use the tag <strong>.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "pdf": 1,
+      "printed": 1,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "prompt": "Apple computer device runs on Microsoft Windows.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "pdf": 1,
+      "printed": 1,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "prompt": "iOS is considered an open source.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "pdf": 2,
+      "printed": 2,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "prompt": "An Operating System (OS) is the software that manages a computer’s functions.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "pdf": 2,
+      "printed": 2,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "prompt": "Both Android and iOS perform the same basic functions.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "pdf": 2,
+      "printed": 2,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "prompt": "A Robot Operating System (ROS) is closed source.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "pdf": 2,
+      "printed": 2,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "prompt": "Most popular mobile operating system is Microsoft Windows.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "pdf": 2,
+      "printed": 2,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "prompt": "Fingerprint authentication involves scanning your face using your camera.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "pdf": 2,
+      "printed": 2,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "prompt": "Say it aloud: true or false? Multi-factor authentication requires only one way to identify you.",
+      "answer": "False. The sheet marks this ✗.",
+      "pdf": 2,
+      "printed": 2,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "prompt": "Passwords that consist of at least eight letters, numbers, and random symbols or more are the most secure.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "pdf": 2,
+      "printed": 2,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "prompt": "Cloud computing enables users to access files easily from anywhere and at any time.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "pdf": 2,
+      "printed": 2,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "prompt": "Remote servers connect users who are on the local area network (LAN) to access data via the internet.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "pdf": 2,
+      "printed": 2,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "prompt": "One of the advantages of cloud computing is that it frees up space on your devices.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "pdf": 2,
+      "printed": 2,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "prompt": "Say it aloud: true or false? Cloud computing doesn’t require you to have an internet connection.",
+      "answer": "False. The sheet marks this ✗.",
+      "pdf": 2,
+      "printed": 2,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "prompt": "Cloud storage is often a free service.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "pdf": 2,
+      "printed": 2,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "prompt": "If the cloud service you are using is a victim of a data breach, you may become a victim too.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "pdf": 3,
+      "printed": 3,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "prompt": "Say it aloud: true or false? AR, VR, and AI are not used in our lives yet.",
+      "answer": "False. The sheet marks this ✗.",
+      "pdf": 3,
+      "printed": 3,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "prompt": "In the classroom, VR can take you to a world where insects are smaller than you.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "pdf": 3,
+      "printed": 3,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "prompt": "AI is the ability of the computer to think, learn, and deduce.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "pdf": 3,
+      "printed": 3,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "prompt": "The Egyptian stock exchange allows citizens to invest in a few market sectors.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "pdf": 3,
+      "printed": 3,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "prompt": "Use antivirus software to do a sweep of your computer and remove any viruses.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "pdf": 3,
+      "printed": 3,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Augmented reality can be done through ____.",
+      "options": [
+        "smartphone cameras",
+        "tablets",
+        "(a and b)"
+      ],
+      "answer": 2,
+      "pdf": 3,
+      "printed": 3,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "____ technology is the latest and most advanced version of a service or a product.",
+      "options": [
+        "Cutting-edge",
+        "Smart",
+        "Application"
+      ],
+      "answer": 0,
+      "pdf": 3,
+      "printed": 3,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Examples of cutting-edge technology: ____",
+      "options": [
+        "AI",
+        "AR",
+        "VR",
+        "all the previous"
+      ],
+      "answer": 3,
+      "pdf": 3,
+      "printed": 3,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Egypt states that no creator permission is needed in the public domain if the creator has been deceased for at least ____ years.",
+      "options": [
+        "10",
+        "50",
+        "100"
+      ],
+      "answer": 1,
+      "pdf": 4,
+      "printed": 4,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Search engines help people to search the internet websites based on the ____ and phrases.",
+      "options": [
+        "comments",
+        "hints",
+        "keywords"
+      ],
+      "answer": 2,
+      "pdf": 4,
+      "printed": 4,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Databases are a collection of ____.",
+      "options": [
+        "information",
+        "photos",
+        "websites"
+      ],
+      "answer": 0,
+      "pdf": 4,
+      "printed": 4,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "____ is an example of a general database that covers many subjects.",
+      "options": [
+        "WWW",
+        "EKB",
+        "ICT"
+      ],
+      "answer": 1,
+      "pdf": 4,
+      "printed": 4,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "____ are groups of devices that are connected to each other.",
+      "options": [
+        "Keyboards",
+        "Networks",
+        "Computers"
+      ],
+      "answer": 1,
+      "pdf": 4,
+      "printed": 4,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "A ____ converts the signals from the internet service provider (ISP) into digital signals.",
+      "options": [
+        "modem",
+        "port",
+        "router"
+      ],
+      "answer": 0,
+      "pdf": 4,
+      "printed": 4,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "____ performs complex tasks that simulate the thinking of the human element.",
+      "options": [
+        "AI",
+        "IoT",
+        "ICT"
+      ],
+      "answer": 0,
+      "pdf": 4,
+      "printed": 4,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "AI stands for ____.",
+      "options": [
+        "artificial information",
+        "electronic intelligence",
+        "artificial intelligence"
+      ],
+      "answer": 2,
+      "pdf": 5,
+      "printed": 5,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "____ is the standard programming language used to create web pages.",
+      "options": [
+        "HTML",
+        "Java",
+        "Visual basic"
+      ],
+      "answer": 0,
+      "pdf": 5,
+      "printed": 5,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Tags have ____ main parts.",
+      "options": [
+        "two",
+        "three",
+        "four"
+      ],
+      "answer": 1,
+      "pdf": 5,
+      "printed": 5,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "The tag ____ is used for the subheading.",
+      "options": [
+        "<h1>",
+        "<h2>",
+        "<h6>"
+      ],
+      "answer": 1,
+      "pdf": 5,
+      "printed": 5,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "To add a link use the following tag ____.",
+      "options": [
+        "p",
+        "a href",
+        "strong"
+      ],
+      "answer": 1,
+      "pdf": 5,
+      "printed": 5,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Facial recognition software will scan your face using your device’s ____.",
+      "options": [
+        "camera",
+        "microphone",
+        "screen"
+      ],
+      "answer": 0,
+      "pdf": 5,
+      "printed": 5,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Passwords with at least ____ random letters, numbers and symbols are the most secure.",
+      "options": [
+        "5",
+        "8",
+        "3"
+      ],
+      "answer": 1,
+      "pdf": 5,
+      "printed": 5,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "MFA stands for ____.",
+      "options": [
+        "Multi-Files Authentication",
+        "Multi-Factor Authentication",
+        "Many-Factor Authentication"
+      ],
+      "answer": 1,
+      "pdf": 5,
+      "printed": 5,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Use ____ passwords for your accounts.",
+      "options": [
+        "strong",
+        "weak",
+        "simple"
+      ],
+      "answer": 0,
+      "pdf": 6,
+      "printed": 6,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Change your passwords every three ____.",
+      "options": [
+        "days",
+        "months",
+        "years"
+      ],
+      "answer": 1,
+      "pdf": 6,
+      "printed": 6,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Verify information you find to make sure it is ____.",
+      "options": [
+        "wrong",
+        "accurate",
+        "old"
+      ],
+      "answer": 1,
+      "pdf": 6,
+      "printed": 6,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "____ means the protection of systems, networks, devices and data from electronic attacks.",
+      "options": [
+        "Cyber security",
+        "Buildings security",
+        "anti-virus"
+      ],
+      "answer": 0,
+      "pdf": 6,
+      "printed": 6,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "____ is a type of malware that pretends to be a virus alert.",
+      "options": [
+        "E-mail",
+        "Hacking",
+        "Scareware"
+      ],
+      "answer": 2,
+      "pdf": 6,
+      "printed": 6,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "A ____ occurs when unauthorized parties gain access to confidential data and information.",
+      "options": [
+        "data breach",
+        "data encryption",
+        "database"
+      ],
+      "answer": 0,
+      "pdf": 6,
+      "printed": 6,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Label ____ and subfolders clearly, so it’s easy to find what you are looking for.",
+      "options": [
+        "programs",
+        "folders",
+        "applications"
+      ],
+      "answer": 1,
+      "pdf": 6,
+      "printed": 6,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Microsoft e-mail platform is ____.",
+      "options": [
+        "Outlook",
+        "Gmail",
+        "Yahoo mail"
+      ],
+      "answer": 0,
+      "pdf": 6,
+      "printed": 6,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "PowerPoint helps you create a ____.",
+      "options": [
+        "mail",
+        "presentation",
+        "folder"
+      ],
+      "answer": 1,
+      "pdf": 6,
+      "printed": 6,
+      "verifiedBy": "image"
+    }
+  ]
+}
