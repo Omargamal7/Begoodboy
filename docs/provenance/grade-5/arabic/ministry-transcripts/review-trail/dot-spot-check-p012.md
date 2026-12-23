@@ -1,0 +1,2 @@
+# Dot spot-check: PDF page 12 (printed page 11)
+I checked the three adjacent «شُكْرًا» lines directly at high zoom. The middle line omits the sukūn on the mīm of «لَكُم» (the line above and the line below include it). The middle «لِأَنَّكْمُ» visibly puts sukūn on kāf and ḍamma on mīm, unlike «لِأَنَّكُمْ» above and below. This appears to be a printing slip, not an unreadable mark. Record it as printed in the audit; do not silently change the transcript.

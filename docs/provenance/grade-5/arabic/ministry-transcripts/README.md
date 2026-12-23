@@ -9,5 +9,6 @@ Notes for the two transcripts beside the PDFs in `grade-5/arabic/`. Page numbers
 | assessment-book-known-mistakes.md | 224 mistakes found in the A01 draft; all were corrected in the transcript on 2026-12-23 |
 | assessment-book-fixes-report.md | Result of applying those corrections |
 | assessment-book-unclear-marks.md | Unclear marks and printing slips in A01 |
+| review-trail/ | The working review notes from 17 to 22 December 2026, kept as history |
 
 The file names inside the copied notes are the names of the original working files, which are not in this repository. Only the page headers and page separators changed when the transcripts were joined.
