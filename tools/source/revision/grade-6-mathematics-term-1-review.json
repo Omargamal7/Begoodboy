@@ -6,7 +6,7 @@
   "slug": "term-1-review",
   "title": "Mathematics Term 1 review: weekly quizzes, weeks 1 to 15 (Grade 6)",
   "lang": "en",
-  "scope": "End-of-term maths practice built from the school's weekly quiz models (Teacher Hanan's assessments book with model answers), weeks 1 to 15. Choose-the-answer questions are scored; written and worked questions are paper practice with the book's answer on the card. Questions that need a graph from the page are left out. Also left out because the book's answer has a slip: week 10 model A question 5 (it names the discount as the dependent variable), week 15 model B question 3 (the range of 14, 9, 10, 6, 7 is 8, not 7) and week 15 model C question 1 (the median is labelled as the mean).",
+  "scope": "End-of-term maths practice built from the school's weekly quiz models (Teacher Hanan's assessments book with model answers), weeks 1 to 15. Choose-the-answer questions are scored; written and worked questions are paper practice with the book's answer on the card. Questions that need a graph from the page are left out. Three printed answers had slips and are corrected here: week 10 model A question 5 (the dependent variable is the price after the discount, not the total discount), week 15 model B question 3 (the range of 14, 9, 10, 6, 7 is 8, not 7) and week 15 model C question 1 (2.5 is the median, not the mean).",
   "source": "grade-6/mathematics/M02-grade-6-math-term-1-assessments-model-answers-teacher-hanan.pdf",
   "warmup": [],
   "cards": [
@@ -1018,6 +1018,14 @@
       "verifiedBy": "image"
     },
     {
+      "type": "recall",
+      "prompt": "Week 10 quiz, model A: Work it out on paper, then open the card: A store takes 10 pounds off every product. What is the dependent variable? If the original price is x, write an equation for the price after the discount, d.",
+      "answer": "The price after the discount (d) is the dependent variable; x − 10 = d. The book names 'the total discount', which is a slip.",
+      "pdf": 44,
+      "printed": 44,
+      "verifiedBy": "image"
+    },
+    {
       "type": "mcq",
       "prompt": "Week 10 quiz, model B: \"The distance a car travels depends on the fuel in its tank.\" The independent variable is ____",
       "options": [
@@ -1396,6 +1404,14 @@
       "verifiedBy": "image"
     },
     {
+      "type": "recall",
+      "prompt": "Week 15 quiz, model B: Work it out on paper, then open the card: Find the range of 14, 9, 10, 6, 7.",
+      "answer": "14 − 6 = 8. The book writes 14 − 7 = 7, a slip: the smallest value is 6.",
+      "pdf": 69,
+      "printed": 69,
+      "verifiedBy": "image"
+    },
+    {
       "type": "mcq",
       "prompt": "Week 15 quiz, model C: When there is an outlier, the best measure of central tendency is the ____",
       "options": [
@@ -1405,6 +1421,14 @@
         "median"
       ],
       "answer": 3,
+      "pdf": 70,
+      "printed": 70,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "prompt": "Week 15 quiz, model C: Work it out on paper, then open the card: Find the median and the mode of 2, 3, 2, 4, 5, 1.",
+      "answer": "Sorted 1, 2, 2, 3, 4, 5: median 2.5, mode 2. The book labels 2.5 as the mean, a slip: it is the median.",
       "pdf": 70,
       "printed": 70,
       "verifiedBy": "image"

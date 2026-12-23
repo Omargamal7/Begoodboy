@@ -6,7 +6,7 @@
   "slug": "term-1-final-revision",
   "title": "ICT Term 1 final revision (Primary 5)",
   "lang": "en",
-  "scope": "End-of-term ICT revision. Every question below comes from the school's sheet \"FINAL Revision prim5\" and its answer sheet, posted on Toddle on 21 December 2026 (exam date not announced). The sheet has no printed page numbers, so \"printed\" repeats the sheet's page order. Q1 item 9 is left out: the sheet marks \"The World Wide Web is the gateway that connects a computer to the Internet\" as true, but its own Q2 item 8 names the router as the gateway. Statements with words like not, no, always or cannot are spoken practice, so they aren't scored.",
+  "scope": "End-of-term ICT revision. Every question below comes from the school's sheet \"FINAL Revision prim5\" and its answer sheet, posted on Toddle on 21 December 2026 (exam date not announced). The sheet has no printed page numbers, so \"printed\" repeats the sheet's page order. Q1 item 9 (\"The World Wide Web is the gateway that connects a computer to the Internet\") is scored as false here. The answer sheet prints it as true, but that is a slip: the sheet's own Q2 item 8 names the router as the gateway. Statements with words like not, no, always or cannot are spoken practice, so they aren't scored.",
   "source": "grade-5/computer/toddle/general/FINAL Revision prim5 term 1 answers_398093.pdf",
   "warmup": [],
   "cards": [
@@ -117,6 +117,18 @@
       "type": "recall",
       "prompt": "Say it aloud: true or false? There are no solutions to the problems that you may face while using the computer.",
       "answer": "False. The sheet marks this ✗.",
+      "pdf": 1,
+      "printed": 1,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "prompt": "The World Wide Web is the gateway that connects a computer to the Internet.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
       "pdf": 1,
       "printed": 1,
       "verifiedBy": "image"

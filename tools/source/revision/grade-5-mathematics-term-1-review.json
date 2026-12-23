@@ -6,7 +6,7 @@
   "slug": "term-1-review",
   "title": "Mathematics Term 1 review: weekly quizzes, weeks 1 to 15 (Primary 5)",
   "lang": "en",
-  "scope": "End-of-term maths practice built from the school's weekly quiz models (Teacher Hanan's assessments book with model answers), weeks 1 to 15. Choose-the-answer questions are scored; written and worked questions are spoken or paper practice with the book's answer on the card. Left out: week 9 model C question 3, which says 954 ÷ 15 is 63 (15 × 63 is 945), and the week 15 model B cycling question, whose answer says 'meters / hour' for a per-minute question.",
+  "scope": "End-of-term maths practice built from the school's weekly quiz models (Teacher Hanan's assessments book with model answers), weeks 1 to 15. Choose-the-answer questions are scored; written and worked questions are spoken or paper practice with the book's answer on the card. Two printed answers had slips and are corrected here: week 9 model C question 3 says 954 ÷ 15 is 63, but 15 × 63 is 945; the week 15 model B cycling answer says 'meters / hour', but it is 236.7 meters a minute.",
   "source": "grade-5/mathematics/M01-primary-5-math-term-1-assessments-model-answers-zakroly.pdf",
   "warmup": [],
   "cards": [
@@ -1051,6 +1051,14 @@
     },
     {
       "type": "recall",
+      "prompt": "Week 9 quiz, model C: Work it out on paper, then open the card: The book asks: if 954 ÷ 15 is 63, what is 15 × 63? Work out 15 × 63.",
+      "answer": "15 × 63 = 945. The book prints 954, but 954 ÷ 15 is 63.6, so its first line has a slip.",
+      "pdf": 45,
+      "printed": 45,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
       "prompt": "Week 9 quiz, model C: Work it out on paper, then open the card: Find 5,490 ÷ 45 with the standard division algorithm.",
       "answer": "122",
       "pdf": 45,
@@ -1605,6 +1613,14 @@
         "subtraction"
       ],
       "answer": 0,
+      "pdf": 74,
+      "printed": 74,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "prompt": "Week 15 quiz, model B: Work it out on paper, then open the card: Munir cycles 42.6 km in three hours at the same rate. How many meters does he cover in a minute?",
+      "answer": "42.6 ÷ 3 = 14.2 km an hour; 14.2 × 1000 = 14200 m; 14200 ÷ 60 = 236.7 m in a minute. The book writes 'meters / hour', which is a slip: it is per minute.",
       "pdf": 74,
       "printed": 74,
       "verifiedBy": "image"
