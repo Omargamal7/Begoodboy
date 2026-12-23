@@ -6,7 +6,7 @@
   "slug": "term-1-review",
   "title": "Mathematics Term 1 review: weekly quizzes, weeks 1 to 15 (Primary 5)",
   "lang": "en",
-  "scope": "End-of-term maths practice built from the school's weekly quiz models (Teacher Hanan's assessments book with model answers), weeks 1 to 15. Choose-the-answer questions are scored; written and worked questions are spoken or paper practice with the book's answer on the card. Left out: week 9 model C question 3, which says 954 ÷ 15 is 63 (15 × 63 is 945), and the week 15 model B and C cycling questions, whose answers end in 'meters / hour' for a per-minute question.",
+  "scope": "End-of-term maths practice built from the school's weekly quiz models (Teacher Hanan's assessments book with model answers), weeks 1 to 15. Choose-the-answer questions are scored; written and worked questions are spoken or paper practice with the book's answer on the card. Left out: week 9 model C question 3, which says 954 ÷ 15 is 63 (15 × 63 is 945), and the week 15 model B cycling question, whose answer says 'meters / hour' for a per-minute question.",
   "source": "grade-5/mathematics/M01-primary-5-math-term-1-assessments-model-answers-zakroly.pdf",
   "warmup": [],
   "cards": [
@@ -1635,6 +1635,14 @@
       "type": "recall",
       "prompt": "Week 15 quiz, model C: Work it out on paper, then open the card: Write the expression and find its value: subtract 2.3 from 4.7, then divide the result by 2.",
       "answer": "(4.7 − 2.3) ÷ 2 = 2.4 ÷ 2 = 1.2",
+      "pdf": 75,
+      "printed": 75,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "prompt": "Week 15 quiz, model C: Work it out on paper, then open the card: Mohamed cycles 42.4 km in 4 hours at the same rate. How many meters does he cover in a minute?",
+      "answer": "42.4 ÷ 4 = 10.6 km an hour; 10.6 × 1000 = 10600 m; 10600 ÷ 60 = 176.7 m in a minute",
       "pdf": 75,
       "printed": 75,
       "verifiedBy": "image"
