@@ -1,0 +1,78 @@
+# Temporary test: Nuqta OCR 0.8B and 4B on Grade 5 Arabic pages 28 and 32.
+# Runs only on pushes to the ocr-nuqta-test branch. Not part of main.
+name: Nuqta OCR test (temporary)
+on:
+  push:
+    branches: [ocr-nuqta-test]
+    paths: ['ocr-test/**', '.github/workflows/nuqta-ocr-test.yml']
+permissions:
+  contents: write
+concurrency:
+  group: nuqta-ocr-test
+  cancel-in-progress: false
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        model: ['0.8b', '4b']
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - name: Free disk space (remove unused preinstalled toolchains)
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL /usr/local/share/boost
+          df -h /
+          free -h
+      - uses: actions/checkout@v4
+        with:
+          ref: ocr-nuqta-test
+          sparse-checkout: ocr-test
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+          pip install -q torch torchvision --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "nuqta-ocr[torch]==0.4.0"
+          pip list 2>/dev/null | grep -iE '^(torch|transformers|accelerate|nuqta-ocr) '
+      - name: Get the book PDF from main
+        run: curl -sSfL -o b01.pdf "https://raw.githubusercontent.com/${{ github.repository }}/main/grade-5/arabic/B01-ministry-arabic-language-grade-5-t1.pdf"
+      - name: Run Nuqta ${{ matrix.model }}
+        run: python3 -I ocr-test/nuqta_test.py ${{ matrix.model }} "$PWD/b01.pdf" "$PWD/out-${{ matrix.model }}"
+      - name: Memory and disk after
+        if: always()
+        run: free -h; df -h /
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: nuqta-${{ matrix.model }}
+          path: out-${{ matrix.model }}/*.txt
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: nuqta-${{ matrix.model }}-report
+          path: out-${{ matrix.model }}/*.json
+          if-no-files-found: warn
+  save:
+    needs: test
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ocr-nuqta-test
+          sparse-checkout: ocr-test
+      - uses: actions/download-artifact@v4
+        with:
+          path: ocr-test/results
+          merge-multiple: true
+      - name: Commit results to the test branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ocr-test/results
+          git commit -m "Nuqta OCR test results" || echo "nothing to commit"
+          git push origin HEAD:ocr-nuqta-test
