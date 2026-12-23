@@ -1,0 +1,1405 @@
+{
+  "kind": "lesson-practice",
+  "grade": "grade-6",
+  "subject": "mathematics",
+  "taughtThrough": "2026-12-17",
+  "slug": "term-1-review",
+  "title": "Mathematics Term 1 review: weekly quizzes, weeks 1 to 15 (Grade 6)",
+  "lang": "en",
+  "scope": "End-of-term maths practice built from the school's weekly quiz models (Teacher Hanan's assessments book with model answers), weeks 1 to 15. Choose-the-answer questions are scored; written and worked questions are paper practice with the book's answer on the card. Questions that need a graph from the page are left out. Also left out because the book's answer has a slip: week 7 model B questions 4 and 5 (the printed expressions do not match the worked answers), week 10 model A question 5 (it names the discount as the dependent variable), week 15 model B question 3 (the range of 14, 9, 10, 6, 7 is 8, not 7) and week 15 model C question 1 (the median is labelled as the mean).",
+  "source": "grade-6/mathematics/M02-grade-6-math-term-1-assessments-model-answers-teacher-hanan.pdf",
+  "warmup": [],
+  "cards": [
+    {
+      "prompt": "Worked example: find the LCM of 10 and 12.",
+      "answer": "Multiples of 12: 12, 24, 36, 48, 60. The first that 10 also divides is 60.",
+      "pdf": 2,
+      "printed": 2,
+      "verifiedBy": "image"
+    },
+    {
+      "prompt": "Together: simplify 5 + 3 × 3² − 5.",
+      "answer": "Exponent first: 3² = 9. Then 3 × 9 = 27. Then 5 + 27 − 5 = 27.",
+      "pdf": 27,
+      "printed": 27,
+      "verifiedBy": "image"
+    },
+    {
+      "prompt": "Your turn: find the mean of 15, 20, 16, 7, 2.",
+      "answer": "Sum 60 ÷ 5 values = 12.",
+      "pdf": 63,
+      "printed": 63,
+      "verifiedBy": "image"
+    }
+  ],
+  "items": [
+    {
+      "type": "mcq",
+      "prompt": "Week 1 quiz, model A: The number ____ is divisible by both 3 and 6.",
+      "options": [
+        "33",
+        "21",
+        "12",
+        "9"
+      ],
+      "answer": 2,
+      "pdf": 2,
+      "printed": 2,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 1 quiz, model A: The GCF of 9 and 12 is ____",
+      "options": [
+        "3",
+        "4",
+        "9",
+        "109"
+      ],
+      "answer": 0,
+      "pdf": 2,
+      "printed": 2,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "prompt": "Week 1 quiz, model A: Work it out on paper, then open the card: Find the LCM of 10 and 12.",
+      "answer": "60",
+      "pdf": 2,
+      "printed": 2,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "prompt": "Week 1 quiz, model A: Work it out on paper, then open the card: Find the numbers divisible by 4 between 10 and 50.",
+      "answer": "12, 16, 20, 24, 28, 32, 36, 40, 44, 48",
+      "pdf": 2,
+      "printed": 2,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 1 quiz, model B: The number ____ is divisible by both 2 and 5.",
+      "options": [
+        "51",
+        "10",
+        "21",
+        "12"
+      ],
+      "answer": 1,
+      "pdf": 3,
+      "printed": 3,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 1 quiz, model B: The GCF of 7 and 28 is ____",
+      "options": [
+        "4",
+        "8",
+        "7",
+        "9"
+      ],
+      "answer": 2,
+      "pdf": 3,
+      "printed": 3,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "prompt": "Week 1 quiz, model B: Work it out on paper, then open the card: Find the prime factors of 35 and 60.",
+      "answer": "35: 5 × 7. 60: 2 × 2 × 3 × 5.",
+      "pdf": 3,
+      "printed": 3,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "prompt": "Week 1 quiz, model B: Work it out on paper, then open the card: Find the LCM of 14 and 18.",
+      "answer": "126",
+      "pdf": 3,
+      "printed": 3,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 1 quiz, model C: The number ____ is divisible by both 3 and 5.",
+      "options": [
+        "15",
+        "10",
+        "21",
+        "12"
+      ],
+      "answer": 0,
+      "pdf": 4,
+      "printed": 4,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 1 quiz, model C: The GCF of 15 and 35 is ____",
+      "options": [
+        "3",
+        "5",
+        "7",
+        "35"
+      ],
+      "answer": 1,
+      "pdf": 4,
+      "printed": 4,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "prompt": "Week 1 quiz, model C: Work it out on paper, then open the card: Find the numbers divisible by 3 between 5 and 25.",
+      "answer": "6, 9, 12, 15, 18, 21, 24",
+      "pdf": 4,
+      "printed": 4,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 2 quiz, model A: 2/5 − 4/15 = ____",
+      "options": [
+        "2/15",
+        "3/5",
+        "6/15",
+        "6/5"
+      ],
+      "answer": 0,
+      "pdf": 7,
+      "printed": 7,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 2 quiz, model A: The GCF of 4 and 8 is ____",
+      "options": [
+        "4",
+        "8",
+        "12",
+        "32"
+      ],
+      "answer": 0,
+      "pdf": 7,
+      "printed": 7,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "prompt": "Week 2 quiz, model A: Work it out on paper, then open the card: Ahmed has 28 apples and 35 oranges to share on plates, each plate the same. What is the largest number of plates?",
+      "answer": "The GCF of 28 and 35 is 7, so 7 plates.",
+      "pdf": 7,
+      "printed": 7,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "prompt": "Week 2 quiz, model A: Work it out on paper, then open the card: Use the GCF to write 12 + 36.",
+      "answer": "GCF is 12: 12 (1 + 3)",
+      "pdf": 7,
+      "printed": 7,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 2 quiz, model B: 2/3 − 4/12 = ____",
+      "options": [
+        "4/12",
+        "8/12",
+        "10/12",
+        "1/12"
+      ],
+      "answer": 0,
+      "pdf": 8,
+      "printed": 8,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 2 quiz, model B: The GCF of 6 and 9 is ____",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "18"
+      ],
+      "answer": 2,
+      "pdf": 8,
+      "printed": 8,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "prompt": "Week 2 quiz, model B: Work it out on paper, then open the card: Maha has 32 cans of tuna and 40 cartons of milk to share in bags, each bag the same. What is the largest number of bags?",
+      "answer": "The GCF of 32 and 40 is 8, so 8 bags.",
+      "pdf": 8,
+      "printed": 8,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "prompt": "Week 2 quiz, model B: Work it out on paper, then open the card: Use the distributive property to write 18 + 24.",
+      "answer": "GCF is 6: 6 (3 + 4)",
+      "pdf": 8,
+      "printed": 8,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 2 quiz, model C: 3/4 − 7/24 = ____",
+      "options": [
+        "4/4",
+        "4/24",
+        "2/4",
+        "11/24"
+      ],
+      "answer": 3,
+      "pdf": 9,
+      "printed": 9,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 2 quiz, model C: The GCF of 5 and 10 is ____",
+      "options": [
+        "1",
+        "2",
+        "4",
+        "5"
+      ],
+      "answer": 3,
+      "pdf": 9,
+      "printed": 9,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "prompt": "Week 2 quiz, model C: Work it out on paper, then open the card: Use the distributive property to write 42 + 28.",
+      "answer": "GCF is 14: 14 (3 + 2)",
+      "pdf": 9,
+      "printed": 9,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 3 quiz, model A: The largest negative integer is ____",
+      "options": [
+        "−10",
+        "0",
+        "1",
+        "−1"
+      ],
+      "answer": 3,
+      "pdf": 11,
+      "printed": 11,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 3 quiz, model A: The number at the balance point of the number line is ____",
+      "options": [
+        "−1",
+        "1",
+        "0",
+        "10"
+      ],
+      "answer": 2,
+      "pdf": 11,
+      "printed": 11,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "prompt": "Week 3 quiz, model A: Work it out on paper, then open the card: Which is greater, −9 or −20? Which integer is directly to the left of −7?",
+      "answer": "−9 is greater. −8 is directly left of −7.",
+      "pdf": 11,
+      "printed": 11,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 3 quiz, model B: The smallest positive integer is ____",
+      "options": [
+        "0",
+        "−1",
+        "1",
+        "2"
+      ],
+      "answer": 2,
+      "pdf": 12,
+      "printed": 12,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 3 quiz, model B: The additive inverse of 5 is ____",
+      "options": [
+        "−5",
+        "5",
+        "0",
+        "55"
+      ],
+      "answer": 0,
+      "pdf": 12,
+      "printed": 12,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "prompt": "Week 3 quiz, model B: Work it out on paper, then open the card: Which integer expresses a loss of 3,000 pounds? Which integer is directly to the right of −5?",
+      "answer": "−3,000. −4.",
+      "pdf": 12,
+      "printed": 12,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 3 quiz, model C: ____ is neither positive nor negative.",
+      "options": [
+        "zero",
+        "1",
+        "−1",
+        "100"
+      ],
+      "answer": 0,
+      "pdf": 13,
+      "printed": 13,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 3 quiz, model C: The additive inverse of 7 is ____",
+      "options": [
+        "7",
+        "−7",
+        "0",
+        "−77"
+      ],
+      "answer": 1,
+      "pdf": 13,
+      "printed": 13,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "prompt": "Week 3 quiz, model C: Work it out on paper, then open the card: Which integer shows 3 floors under ground? Which integer is directly to the right of −11?",
+      "answer": "−3. −10.",
+      "pdf": 13,
+      "printed": 13,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 4 quiz, model A: Which number belongs to the set of integers?",
+      "options": [
+        "−1/4",
+        "−4",
+        "0.5",
+        "−1 1/2"
+      ],
+      "answer": 1,
+      "pdf": 16,
+      "printed": 16,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 4 quiz, model A: The number 3.28 belongs to the set of ____",
+      "options": [
+        "integers",
+        "natural numbers",
+        "rational numbers",
+        "counting numbers"
+      ],
+      "answer": 2,
+      "pdf": 16,
+      "printed": 16,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "prompt": "Week 4 quiz, model A: Work it out on paper, then open the card: Arrange in ascending order: 1, −2.9, −0.8, 1.8, 0.",
+      "answer": "−2.9, −0.8, 0, 1, 1.8",
+      "pdf": 16,
+      "printed": 16,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 4 quiz, model B: Which number belongs to the set of natural numbers?",
+      "options": [
+        "2.25",
+        "−5",
+        "0",
+        "−1 1/2"
+      ],
+      "answer": 2,
+      "pdf": 17,
+      "printed": 17,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 4 quiz, model B: The number 1 1/4 belongs to the set of ____",
+      "options": [
+        "integers",
+        "natural numbers",
+        "rational numbers",
+        "counting numbers"
+      ],
+      "answer": 2,
+      "pdf": 17,
+      "printed": 17,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "prompt": "Week 4 quiz, model B: Work it out on paper, then open the card: Write 0.25 in the form a/b. Then arrange 3.4, −3.4, 2.28, −0.5 in ascending order.",
+      "answer": "25/100. −3.4, −0.5, 2.28, 3.4",
+      "pdf": 17,
+      "printed": 17,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 4 quiz, model C: Which number belongs to the set of counting numbers?",
+      "options": [
+        "0",
+        "1/2",
+        "4",
+        "−1"
+      ],
+      "answer": 2,
+      "pdf": 18,
+      "printed": 18,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 4 quiz, model C: The number −1.5 belongs to the set of ____",
+      "options": [
+        "integers",
+        "natural numbers",
+        "rational numbers",
+        "counting numbers"
+      ],
+      "answer": 2,
+      "pdf": 18,
+      "printed": 18,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "prompt": "Week 4 quiz, model C: Work it out on paper, then open the card: Arrange in ascending order: 3.4, 3.5, 2.8, −2.3.",
+      "answer": "−2.3, 2.8, 3.4, 3.5",
+      "pdf": 18,
+      "printed": 18,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 5 quiz, model A: |8| + |−9| = ____",
+      "options": [
+        "−17",
+        "17",
+        "−1",
+        "16"
+      ],
+      "answer": 1,
+      "pdf": 20,
+      "printed": 20,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 5 quiz, model A: |−4| < ____",
+      "options": [
+        "4",
+        "−4",
+        "5",
+        "−5"
+      ],
+      "answer": 2,
+      "pdf": 20,
+      "printed": 20,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "prompt": "Week 5 quiz, model A: Work it out on paper, then open the card: Find x if |x| = 24.",
+      "answer": "24 or −24",
+      "pdf": 20,
+      "printed": 20,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "prompt": "Week 5 quiz, model A: Work it out on paper, then open the card: Arrange in ascending order: |−2.6|, 0, −4.3, 2.25, −2.6.",
+      "answer": "−4.3, −2.6, 0, 2.25, |−2.6|",
+      "pdf": 20,
+      "printed": 20,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 5 quiz, model B: ____ < |−2|",
+      "options": [
+        "2",
+        "−2",
+        "4",
+        "5"
+      ],
+      "answer": 1,
+      "pdf": 21,
+      "printed": 21,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 5 quiz, model B: The additive inverse of |−5| is ____",
+      "options": [
+        "10",
+        "−10",
+        "5",
+        "−5"
+      ],
+      "answer": 3,
+      "pdf": 21,
+      "printed": 21,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "prompt": "Week 5 quiz, model B: Work it out on paper, then open the card: Arrange in descending order: 5, −5, |−11|, |7|, 0, −|11|.",
+      "answer": "|−11|, |7|, 5, 0, −5, −|11|",
+      "pdf": 21,
+      "printed": 21,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 5 quiz, model C: |2| + |−3| = ____",
+      "options": [
+        "1",
+        "5",
+        "2",
+        "−1"
+      ],
+      "answer": 1,
+      "pdf": 22,
+      "printed": 22,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 5 quiz, model C: |−3| < ____",
+      "options": [
+        "−3",
+        "3",
+        "1/3",
+        "6"
+      ],
+      "answer": 3,
+      "pdf": 22,
+      "printed": 22,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "prompt": "Week 5 quiz, model C: Work it out on paper, then open the card: Write two negative numbers whose absolute values are each greater than 6.",
+      "answer": "For example −7 and −8.",
+      "pdf": 22,
+      "printed": 22,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 7 quiz, model A: The exponential form of a number with base 2 and exponent 3 is ____",
+      "options": [
+        "2³",
+        "3²",
+        "1³",
+        "6³"
+      ],
+      "answer": 0,
+      "pdf": 27,
+      "printed": 27,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 7 quiz, model A: The value of 9² is ____",
+      "options": [
+        "81",
+        "99",
+        "64",
+        "16"
+      ],
+      "answer": 0,
+      "pdf": 27,
+      "printed": 27,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "prompt": "Week 7 quiz, model A: Work it out on paper, then open the card: Simplify 5 + 3 × 3² − 5.",
+      "answer": "5 + 3 × 9 − 5 = 5 + 27 − 5 = 27",
+      "pdf": 27,
+      "printed": 27,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "prompt": "Week 7 quiz, model A: Work it out on paper, then open the card: Find the value of 16 ÷ (10x − 3) when x = 0.5.",
+      "answer": "16 ÷ (10 × 0.5 − 3) = 16 ÷ 2 = 8",
+      "pdf": 27,
+      "printed": 27,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 7 quiz, model B: The additive inverse of 5² is ____",
+      "options": [
+        "−5",
+        "10",
+        "−25",
+        "25"
+      ],
+      "answer": 2,
+      "pdf": 28,
+      "printed": 28,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 7 quiz, model B: 5³ is equivalent to ____",
+      "options": [
+        "5 + 3",
+        "5 × 3",
+        "5 + 5 + 5",
+        "5 × 5 × 5"
+      ],
+      "answer": 3,
+      "pdf": 28,
+      "printed": 28,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "prompt": "Week 7 quiz, model B: Work it out on paper, then open the card: Write base 2 with exponent 4 in exponential form, and find its value.",
+      "answer": "2⁴ = 16",
+      "pdf": 28,
+      "printed": 28,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 7 quiz, model C: The exponential form of a number with base 5 and exponent 3 is ____",
+      "options": [
+        "5³",
+        "3⁵",
+        "15",
+        "3³"
+      ],
+      "answer": 0,
+      "pdf": 29,
+      "printed": 29,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 7 quiz, model C: The additive inverse of 6² is ____",
+      "options": [
+        "−6",
+        "12",
+        "36",
+        "−36"
+      ],
+      "answer": 3,
+      "pdf": 29,
+      "printed": 29,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "prompt": "Week 7 quiz, model C: Work it out on paper, then open the card: Simplify 5 × 2² − [8 − (5 + 3)].",
+      "answer": "5 × 4 − (8 − 8) = 20 − 0 = 20",
+      "pdf": 29,
+      "printed": 29,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "prompt": "Week 7 quiz, model C: Work it out on paper, then open the card: Find the value of (z² − 4) ÷ 7 when z = 5.",
+      "answer": "(25 − 4) ÷ 7 = 21 ÷ 7 = 3",
+      "pdf": 29,
+      "printed": 29,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 8 quiz, model A: Which is equivalent to 3 (x + 5)?",
+      "options": [
+        "2x + 5",
+        "3x + 15",
+        "2x + 15",
+        "3x + 5"
+      ],
+      "answer": 1,
+      "pdf": 32,
+      "printed": 32,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 8 quiz, model A: A shirt costs p pounds and trousers cost q pounds. Ahmed buys 3 shirts and 2 trousers. The total cost is ____",
+      "options": [
+        "3p + q",
+        "3p + 2q",
+        "p + 2q",
+        "3(p + q)"
+      ],
+      "answer": 1,
+      "pdf": 32,
+      "printed": 32,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "prompt": "Week 8 quiz, model A: Work it out on paper, then open the card: Find the value of 20 ÷ (6x − 1) when x = 0.5.",
+      "answer": "20 ÷ (3 − 1) = 20 ÷ 2 = 10",
+      "pdf": 32,
+      "printed": 32,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "prompt": "Week 8 quiz, model A: Work it out on paper, then open the card: Toys cost 80 pounds each with 30 pounds off the whole bill. Write the expression and find the cost of 5 toys.",
+      "answer": "80x − 30; 80 × 5 − 30 = 370 pounds",
+      "pdf": 32,
+      "printed": 32,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 8 quiz, model B: Which is equivalent to 2 (y + 4)?",
+      "options": [
+        "2y + 4",
+        "y + 8",
+        "2y + 8",
+        "y + 4 + 2"
+      ],
+      "answer": 2,
+      "pdf": 33,
+      "printed": 33,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 8 quiz, model B: A bicycle costs R pounds an hour and a helmet costs H pounds. Sara rents a bicycle for 4 hours and a helmet. The cost is ____",
+      "options": [
+        "4R + H",
+        "R + 4H",
+        "4(R + H)",
+        "4R × H"
+      ],
+      "answer": 0,
+      "pdf": 33,
+      "printed": 33,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "prompt": "Week 8 quiz, model B: Work it out on paper, then open the card: Are 3 (a + 2) and 2a + 6 equivalent? Test with a = 3.",
+      "answer": "No: 3 × 5 = 15 but 2 × 3 + 6 = 12.",
+      "pdf": 33,
+      "printed": 33,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "prompt": "Week 8 quiz, model B: Work it out on paper, then open the card: Find the value of 18 − (4k + 2) when k = 3.",
+      "answer": "18 − 14 = 4",
+      "pdf": 33,
+      "printed": 33,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 8 quiz, model C: Which is equivalent to 5 (z − 2)?",
+      "options": [
+        "5z − 2",
+        "z − 10",
+        "5z − 10",
+        "5z + 10"
+      ],
+      "answer": 2,
+      "pdf": 34,
+      "printed": 34,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "prompt": "Week 8 quiz, model C: Work it out on paper, then open the card: Omar has 20 stamps and buys 5 each week. Write the expression and find how many he has after 6 weeks.",
+      "answer": "5x + 20; 5 × 6 + 20 = 50 stamps",
+      "pdf": 34,
+      "printed": 34,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "prompt": "Week 8 quiz, model C: Work it out on paper, then open the card: Find the value of (12 + 3x) ÷ 5 when x = 1.",
+      "answer": "15 ÷ 5 = 3",
+      "pdf": 34,
+      "printed": 34,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 9 quiz, model A: Which of these is an equation?",
+      "options": [
+        "x > 5",
+        "y < 10",
+        "m + 5 = 12",
+        "z ≥ 3"
+      ],
+      "answer": 2,
+      "pdf": 38,
+      "printed": 38,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 9 quiz, model A: The smallest integer that satisfies x ≥ −6 is ____",
+      "options": [
+        "−7",
+        "−6",
+        "−5",
+        "0"
+      ],
+      "answer": 1,
+      "pdf": 38,
+      "printed": 38,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "prompt": "Week 9 quiz, model A: Work it out on paper, then open the card: Solve m + 5 = 12.",
+      "answer": "m = 12 − 5 = 7",
+      "pdf": 38,
+      "printed": 38,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 9 quiz, model B: Which of these is an inequality?",
+      "options": [
+        "x + 7 = 15",
+        "z = 213",
+        "y < 12",
+        "y − 3 = 10"
+      ],
+      "answer": 2,
+      "pdf": 39,
+      "printed": 39,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 9 quiz, model B: The value of a that satisfies a + 5 = 15 is ____",
+      "options": [
+        "3",
+        "5",
+        "10",
+        "15"
+      ],
+      "answer": 2,
+      "pdf": 39,
+      "printed": 39,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "prompt": "Week 9 quiz, model B: Work it out on paper, then open the card: Which of 3, 6, 1, 0, 5, 15 satisfy x + 4 > 9?",
+      "answer": "6 and 15",
+      "pdf": 39,
+      "printed": 39,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "prompt": "Week 9 quiz, model B: Work it out on paper, then open the card: The maximum height allowed under a bridge is 2.8 m. Write the inequality.",
+      "answer": "A ≤ 2.8",
+      "pdf": 39,
+      "printed": 39,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 9 quiz, model C: The solution of x + 85 = 120 in Z is ____",
+      "options": [
+        "30",
+        "35",
+        "40",
+        "45"
+      ],
+      "answer": 1,
+      "pdf": 40,
+      "printed": 40,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "prompt": "Week 9 quiz, model C: Work it out on paper, then open the card: An inequality is a sentence that contains one of which signs? (equals; expressions; variables; comparison signs)",
+      "answer": "Comparison signs: greater than, less than, greater than or equal, less than or equal.",
+      "pdf": 40,
+      "printed": 40,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "prompt": "Week 9 quiz, model C: Work it out on paper, then open the card: Solve n − 10 = 3 in Z, and write \"y is greater than or equal to 6\".",
+      "answer": "n = 13. y ≥ 6.",
+      "pdf": 40,
+      "printed": 40,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 10 quiz, model A: \"Water temperature depends on the heating time.\" The dependent variable is ____",
+      "options": [
+        "heating time",
+        "water temperature",
+        "amount of water",
+        "vessel type"
+      ],
+      "answer": 1,
+      "pdf": 44,
+      "printed": 44,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 10 quiz, model A: The equation for the total cost t of n apples at 5 pounds each is ____",
+      "options": [
+        "t = 5 + n",
+        "t = n − 5",
+        "t = n × 5",
+        "t = n + 5"
+      ],
+      "answer": 2,
+      "pdf": 44,
+      "printed": 44,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "prompt": "Week 10 quiz, model A: Work it out on paper, then open the card: A tree grows 10 cm every month. What is the independent variable?",
+      "answer": "The number of months.",
+      "pdf": 44,
+      "printed": 44,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 10 quiz, model B: \"The distance a car travels depends on the fuel in its tank.\" The independent variable is ____",
+      "options": [
+        "distance travelled",
+        "car type",
+        "amount of fuel",
+        "car speed"
+      ],
+      "answer": 2,
+      "pdf": 45,
+      "printed": 45,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 10 quiz, model B: In y = 2x + 1, the independent variable is ____",
+      "options": [
+        "y",
+        "2",
+        "x",
+        "1"
+      ],
+      "answer": 2,
+      "pdf": 45,
+      "printed": 45,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "prompt": "Week 10 quiz, model B: Work it out on paper, then open the card: A museum ticket is 15 pounds per student. Name the variables and write the total cost k for n students.",
+      "answer": "Independent: number of students. Dependent: total cost. k = 15n",
+      "pdf": 45,
+      "printed": 45,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 10 quiz, model C: \"A plant's growth depends on the water it gets.\" The dependent variable is ____",
+      "options": [
+        "amount of water",
+        "plant type",
+        "plant growth",
+        "sunlight"
+      ],
+      "answer": 2,
+      "pdf": 46,
+      "printed": 46,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 10 quiz, model C: In y = 3x + 5, the independent variable is ____",
+      "options": [
+        "y",
+        "35",
+        "x",
+        "3"
+      ],
+      "answer": 2,
+      "pdf": 46,
+      "printed": 46,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "prompt": "Week 10 quiz, model C: Work it out on paper, then open the card: A tank has 500 liters and 20 liters are used each day. Write the water left m after d days.",
+      "answer": "Independent: days. Dependent: water left. m = 500 − 20d",
+      "pdf": 46,
+      "printed": 46,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 12 quiz, model A: A question with many different possible answers is called a ____ question.",
+      "options": [
+        "statistical",
+        "numerical non-statistical",
+        "categorical non-statistical",
+        "non-statistical"
+      ],
+      "answer": 0,
+      "pdf": 53,
+      "printed": 53,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 12 quiz, model A: Largest value − smallest value = ____",
+      "options": [
+        "frequency",
+        "range",
+        "interval",
+        "dot plot"
+      ],
+      "answer": 1,
+      "pdf": 53,
+      "printed": 53,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 12 quiz, model B: Which of these is numerical data?",
+      "options": [
+        "favorite color",
+        "number of brothers",
+        "name",
+        "job"
+      ],
+      "answer": 1,
+      "pdf": 54,
+      "printed": 54,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 12 quiz, model B: A histogram shows data in ____",
+      "options": [
+        "intervals",
+        "gaps",
+        "a key",
+        "a graduated scale"
+      ],
+      "answer": 0,
+      "pdf": 54,
+      "printed": 54,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 12 quiz, model C: Which of these is categorical data?",
+      "options": [
+        "height",
+        "number of brothers",
+        "favorite sport",
+        "temperature"
+      ],
+      "answer": 2,
+      "pdf": 55,
+      "printed": 55,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 12 quiz, model C: A question that has only one answer is called a ____ question.",
+      "options": [
+        "statistical",
+        "numerical statistical",
+        "non-statistical",
+        "categorical statistical"
+      ],
+      "answer": 2,
+      "pdf": 55,
+      "printed": 55,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 13 quiz, model A: The median of 5, 7, 6, 4, 6 is ____",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "answer": 2,
+      "pdf": 58,
+      "printed": 58,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 13 quiz, model A: The graph that makes the median easiest to find is ____",
+      "options": [
+        "histogram",
+        "line plot",
+        "columns",
+        "box plot"
+      ],
+      "answer": 3,
+      "pdf": 58,
+      "printed": 58,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 13 quiz, model B: The median of 1, 4, 9, 5, 3 is ____",
+      "options": [
+        "4",
+        "5",
+        "3",
+        "1"
+      ],
+      "answer": 0,
+      "pdf": 59,
+      "printed": 59,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 13 quiz, model B: The graph that displays single values is ____",
+      "options": [
+        "histogram",
+        "line plot",
+        "box plot",
+        "a and c together"
+      ],
+      "answer": 1,
+      "pdf": 59,
+      "printed": 59,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 13 quiz, model C: The median of 1, 5, 8, 4, 7 is ____",
+      "options": [
+        "4",
+        "5",
+        "8",
+        "7"
+      ],
+      "answer": 1,
+      "pdf": 60,
+      "printed": 60,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 13 quiz, model C: The graph that best answers \"which interval is least common?\" is ____",
+      "options": [
+        "histogram",
+        "line plot",
+        "columns",
+        "box plot"
+      ],
+      "answer": 0,
+      "pdf": 60,
+      "printed": 60,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 14 quiz, model A: The point that divides data so the numbers are balanced on both sides is the ____",
+      "options": [
+        "absolute value",
+        "range",
+        "balance point",
+        "minimum value"
+      ],
+      "answer": 2,
+      "pdf": 63,
+      "printed": 63,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 14 quiz, model A: ____ = sum of values ÷ their number",
+      "options": [
+        "range",
+        "mean",
+        "median",
+        "upper quartile"
+      ],
+      "answer": 1,
+      "pdf": 63,
+      "printed": 63,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "prompt": "Week 14 quiz, model A: Work it out on paper, then open the card: Find the mean of 15, 20, 16, 7, 2.",
+      "answer": "(15 + 20 + 16 + 7 + 2) ÷ 5 = 12",
+      "pdf": 63,
+      "printed": 63,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 14 quiz, model B: ____ is a measure of central tendency.",
+      "options": [
+        "range",
+        "mean",
+        "maximum value",
+        "upper quartile"
+      ],
+      "answer": 1,
+      "pdf": 64,
+      "printed": 64,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "prompt": "Week 14 quiz, model B: Work it out on paper, then open the card: Find the mean of 27, 15, 30, 12.",
+      "answer": "21",
+      "pdf": 64,
+      "printed": 64,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "prompt": "Week 14 quiz, model C: Work it out on paper, then open the card: Find the mean of 12, 8, 2, 3, 6, 5.",
+      "answer": "6",
+      "pdf": 65,
+      "printed": 65,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 15 quiz, model A: A value much greater or smaller than the other values in a data set is called ____",
+      "options": [
+        "absolute value",
+        "range",
+        "balance point",
+        "an outlier"
+      ],
+      "answer": 3,
+      "pdf": 68,
+      "printed": 68,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 15 quiz, model A: ____ = largest value − smallest value",
+      "options": [
+        "range",
+        "mean",
+        "median",
+        "mode"
+      ],
+      "answer": 0,
+      "pdf": 68,
+      "printed": 68,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "prompt": "Week 15 quiz, model A: Work it out on paper, then open the card: Find the median and the mode of 1, 0, 3, 0, 7, 5. Then find the range of 12, 10, 7, 13, 8.",
+      "answer": "Sorted 0, 0, 1, 3, 5, 7: median 2, mode 0. Range 13 − 7 = 6.",
+      "pdf": 68,
+      "printed": 68,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 15 quiz, model B: ____ is the most frequent value or values in a data set.",
+      "options": [
+        "range",
+        "mean",
+        "mode",
+        "median"
+      ],
+      "answer": 2,
+      "pdf": 69,
+      "printed": 69,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 15 quiz, model B: Which is a measure of spread?",
+      "options": [
+        "range",
+        "mean",
+        "median",
+        "mode"
+      ],
+      "answer": 0,
+      "pdf": 69,
+      "printed": 69,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "prompt": "Week 15 quiz, model B: Work it out on paper, then open the card: Find the median and the mode of 4, 8, 6, 7, 4, 5.",
+      "answer": "Sorted 4, 4, 5, 6, 7, 8: median 5.5, mode 4.",
+      "pdf": 69,
+      "printed": 69,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Week 15 quiz, model C: When there is an outlier, the best measure of central tendency is the ____",
+      "options": [
+        "range",
+        "mean",
+        "mode",
+        "median"
+      ],
+      "answer": 3,
+      "pdf": 70,
+      "printed": 70,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "prompt": "Week 15 quiz, model C: Work it out on paper, then open the card: Find the range of 20, 11, 8, 7, 9.",
+      "answer": "20 − 7 = 13",
+      "pdf": 70,
+      "printed": 70,
+      "verifiedBy": "image"
+    }
+  ]
+}
