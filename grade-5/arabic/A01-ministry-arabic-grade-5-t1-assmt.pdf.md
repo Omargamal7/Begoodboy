@@ -1,6 +1,6 @@
 # grade-5/arabic/A01-ministry-arabic-grade-5-t1-assmt.pdf
 
-All 74 PDF pages in order. The draft of 2026-12-09 is kept unchanged; its 224 known mistakes are listed, not fixed, in docs/provenance/grade-5/arabic/ministry-transcripts/assessment-book-known-mistakes.md. Check that list and the page image before use.
+All 74 PDF pages in order. This is the draft of 2026-12-09 with the 224 corrections of 2026-12-23 applied; they are listed in docs/provenance/grade-5/arabic/ministry-transcripts/assessment-book-known-mistakes.md. Unclear marks are in assessment-book-unclear-marks.md beside it. Check the page image before use.
 
 ## PDF page 1
 

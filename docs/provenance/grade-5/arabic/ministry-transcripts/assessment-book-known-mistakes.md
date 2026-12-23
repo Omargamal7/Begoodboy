@@ -1,5 +1,7 @@
 # Grade 5 Arabic Term 1 assessment book: known mistakes
 
+**Update, 2026-12-23: all 224 corrections below are now applied to the A01 transcript, by the owner's decision. The older text below describes the draft before that.**
+
 **Accepted as-is.** Keep the December 9 merged transcript `arabic_prim5_t1_assmt.md` unchanged (Omar, 2026-12-19: "we leave a note with the mistakes"). This is the record of differences from the printed book. No finding was applied. Page numbers are physical PDF pages.
 
 ## Status
