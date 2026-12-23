@@ -6,7 +6,7 @@
   "slug": "term-1-review",
   "title": "Mathematics Term 1 review: weekly quizzes, weeks 1 to 15 (Grade 6)",
   "lang": "en",
-  "scope": "End-of-term maths practice built from the school's weekly quiz models (Teacher Hanan's assessments book with model answers), weeks 1 to 15. Choose-the-answer questions are scored; written and worked questions are paper practice with the book's answer on the card. Questions that need a graph from the page are left out. Also left out because the book's answer has a slip: week 7 model B questions 4 and 5 (the printed expressions do not match the worked answers), week 10 model A question 5 (it names the discount as the dependent variable), week 15 model B question 3 (the range of 14, 9, 10, 6, 7 is 8, not 7) and week 15 model C question 1 (the median is labelled as the mean).",
+  "scope": "End-of-term maths practice built from the school's weekly quiz models (Teacher Hanan's assessments book with model answers), weeks 1 to 15. Choose-the-answer questions are scored; written and worked questions are paper practice with the book's answer on the card. Questions that need a graph from the page are left out. Also left out because the book's answer has a slip: week 10 model A question 5 (it names the discount as the dependent variable), week 15 model B question 3 (the range of 14, 9, 10, 6, 7 is 8, not 7) and week 15 model C question 1 (the median is labelled as the mean).",
   "source": "grade-6/mathematics/M02-grade-6-math-term-1-assessments-model-answers-teacher-hanan.pdf",
   "warmup": [],
   "cards": [
@@ -689,6 +689,22 @@
       "type": "recall",
       "prompt": "Week 7 quiz, model B: Work it out on paper, then open the card: Write base 2 with exponent 4 in exponential form, and find its value.",
       "answer": "2⁴ = 16",
+      "pdf": 28,
+      "printed": 28,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "prompt": "Week 7 quiz, model B: Work it out on paper, then open the card: Simplify 15 ÷ 3 − 2 (4² − 15).",
+      "answer": "15 ÷ 3 − 2 × 1 = 5 − 2 = 3",
+      "pdf": 28,
+      "printed": 28,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "prompt": "Week 7 quiz, model B: Work it out on paper, then open the card: Find the value of 8 − 5 (m³ − 7) when m = 2.",
+      "answer": "8 − 5 × 1 = 8 − 5 = 3",
       "pdf": 28,
       "printed": 28,
       "verifiedBy": "image"
