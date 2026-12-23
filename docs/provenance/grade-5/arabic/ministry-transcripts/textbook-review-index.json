@@ -1,0 +1,431 @@
+{
+  "schema": "begoodboy.arabic-review-index/1",
+  "entrypoint": "grade-5-arabic-t1-review-index.json",
+  "reviewer_guide": "grade-5-arabic-AI-REVIEW-START-HERE.md",
+  "supplemental_exceptions": "grade-5-arabic-ai-review-exceptions.json",
+  "entrypoint_note": "Start with this index for the official file list, checksums, and leave-unchanged decisions. Use the reviewer guide for the method and supplemental exceptions for per-mark evidence. Any conflict in notes is reported, not automatically edited.",
+  "book": "Grade 5 Arabic, Egyptian Ministry, Term 1",
+  "pdf_pages": 154,
+  "built": "2026-12-19",
+  "how_to_read": [
+    "review_copies is the source of truth: 13 files that together cover PDF pages 1 to 154 once each, in order.",
+    "Each review copy holds only vowel and letter fixes that both Claude and Dot checked against the page images.",
+    "Page headers inside the copies are \"# PDF NNN | المطبوعة n\" or, in part of 141-144, \"# PDF page NNN • Printed page n\".",
+    "judgment_calls lists places deliberately NOT changed. Do not \"fix\" them: the text matches the book or the mark cannot be read.",
+    "The original transcripts and zips were never edited."
+  ],
+  "decision": "Omar, 2026-12-19: keep printing slips as printed; leave unclear marks unchanged; note both separately.",
+  "review_copies": [
+    {
+      "file": "grade-5-arabic-p001-020-reviewed-copy.md",
+      "pdf_first": 1,
+      "pdf_last": 20,
+      "pages_found_in_headers": 20,
+      "sha256": "cebf6d89e357b43d44ce587f6a2bd56b89cc132ff68b5b88dd52568b458d42c3"
+    },
+    {
+      "file": "grade-5-arabic-p021-040-reviewed-copy.md",
+      "pdf_first": 21,
+      "pdf_last": 40,
+      "pages_found_in_headers": 20,
+      "sha256": "d541f502de1b395dcd86b17f6ce8e1035b48486fabd7f3894732978589cabe17"
+    },
+    {
+      "file": "grade-5-arabic-p041-060-reviewed-copy.md",
+      "pdf_first": 41,
+      "pdf_last": 60,
+      "pages_found_in_headers": 20,
+      "sha256": "ff1aa3cca28f51486d032b4bf9671248ce5c15ee811fc0e55a1d038deb27b3d8"
+    },
+    {
+      "file": "grade-5-arabic-p061-069-reviewed-copy.md",
+      "pdf_first": 61,
+      "pdf_last": 69,
+      "pages_found_in_headers": 9,
+      "sha256": "b2a56e17b2f4cef5cbbb6c93f5eb9ac900da047675549ed47e5990c7425b4742"
+    },
+    {
+      "file": "grade-5-arabic-p070-075-reviewed-copy.md",
+      "pdf_first": 70,
+      "pdf_last": 75,
+      "pages_found_in_headers": 6,
+      "sha256": "51c29380318a8d4fc86d210a4c98d7c25761a36138bfc6b00edbc0f710d4e249"
+    },
+    {
+      "file": "grade-5-arabic-p076-081-reviewed-copy.md",
+      "pdf_first": 76,
+      "pdf_last": 81,
+      "pages_found_in_headers": 6,
+      "sha256": "541ca19cb0b9a0e31a250479e729e22cb604e329860205286e1e9980c88589a3"
+    },
+    {
+      "file": "grade-5-arabic-p082-089-reviewed-copy.md",
+      "pdf_first": 82,
+      "pdf_last": 89,
+      "pages_found_in_headers": 8,
+      "sha256": "bef22607afb421552d5352a1927feef5ca4a1f8d325a4513f7c1d80bbbc4a117"
+    },
+    {
+      "file": "grade-5-arabic-p090-098-reviewed-copy.md",
+      "pdf_first": 90,
+      "pdf_last": 98,
+      "pages_found_in_headers": 9,
+      "sha256": "cd45b9024f6501c779bed3b80d514b8e315ad75917b333cae4ddb65664369439"
+    },
+    {
+      "file": "grade-5-arabic-p099-115-reviewed-copy.md",
+      "pdf_first": 99,
+      "pdf_last": 115,
+      "pages_found_in_headers": 17,
+      "sha256": "2e5b1b73131d71d323d4543c11b1310d66ec02665cff488d3e3f553509161763"
+    },
+    {
+      "file": "grade-5-arabic-p116-121-reviewed-copy.md",
+      "pdf_first": 116,
+      "pdf_last": 121,
+      "pages_found_in_headers": 6,
+      "sha256": "06bdf6026dae112fc73067c6d5e41d021a88e0e79f458d0ed1c7215844a71337"
+    },
+    {
+      "file": "grade-5-arabic-p122-132-reviewed-copy.md",
+      "pdf_first": 122,
+      "pdf_last": 132,
+      "pages_found_in_headers": 11,
+      "sha256": "b42448e5cb744b4e952f3e9aa7796cb621de75e177c57c0339aa95b314f74c79"
+    },
+    {
+      "file": "grade-5-arabic-p133-144-reviewed-copy.md",
+      "pdf_first": 133,
+      "pdf_last": 144,
+      "pages_found_in_headers": 12,
+      "sha256": "8d93f2286e7d3ef0f6abd07035b593a7a1335836928dcc63cd5d3bcd1a88c448"
+    },
+    {
+      "file": "grade-5-arabic-p145-154-reviewed-copy.md",
+      "pdf_first": 145,
+      "pdf_last": 154,
+      "pages_found_in_headers": 10,
+      "sha256": "28d49eda6869be648d7130e19b4094cb15144aaa2085220e9882059d0ca83312"
+    }
+  ],
+  "judgment_calls": [
+    {
+      "pdf_page": 1,
+      "text": "وزارة، التربية، والتعليم، والتعليم، الفنى",
+      "kind": "unclear",
+      "action": "leave_unchanged",
+      "note": "Cover ministry seal is a low-resolution image; marks and dots not readable.",
+      "source_file": "claude-arabic-p001-020-unclear.md"
+    },
+    {
+      "pdf_page": 1,
+      "text": "ص",
+      "kind": "unclear",
+      "action": "leave_unchanged",
+      "note": "Orange cover letter reads more like a second ع than ص; not confirmed.",
+      "source_file": "claude-arabic-p001-020-unclear.md"
+    },
+    {
+      "pdf_page": 2,
+      "text": "وَزَارة",
+      "kind": "unclear",
+      "action": "leave_unchanged",
+      "note": "Thuluth seal; a damma-like stroke over ر or ة may make it وَزَارَةُ.",
+      "source_file": "claude-arabic-p001-020-unclear.md"
+    },
+    {
+      "pdf_page": 2,
+      "text": "التربية",
+      "kind": "unclear",
+      "action": "leave_unchanged",
+      "note": "Seal strokes cannot be tied to letters.",
+      "source_file": "claude-arabic-p001-020-unclear.md"
+    },
+    {
+      "pdf_page": 2,
+      "text": "وَالتعلِيم",
+      "kind": "unclear",
+      "action": "leave_unchanged",
+      "note": "Seal line 2: kasra strokes cannot be placed with certainty.",
+      "source_file": "claude-arabic-p001-020-unclear.md"
+    },
+    {
+      "pdf_page": 2,
+      "text": "وَالتعليم",
+      "kind": "unclear",
+      "action": "leave_unchanged",
+      "note": "Seal line 3: print seems to have more marks than the file.",
+      "source_file": "claude-arabic-p001-020-unclear.md"
+    },
+    {
+      "pdf_page": 2,
+      "text": "الفنى",
+      "kind": "unclear",
+      "action": "leave_unchanged",
+      "note": "Cannot tell whether the last letter is ى or ي.",
+      "source_file": "claude-arabic-p001-020-unclear.md"
+    },
+    {
+      "pdf_page": 12,
+      "text": "لِأَنَّكْمُ",
+      "kind": "printing_slip",
+      "action": "keep_as_printed",
+      "note": "Middle «شُكْرًا لَكُم» line prints sukun on ك and damma on م; lines above and below print لِأَنَّكُمْ. Kept as printed with a note.",
+      "source_file": "dot-spot-check-p012.md"
+    },
+    {
+      "pdf_page": 21,
+      "text": "مسئول (8 occurrences, pages 21-40)",
+      "kind": "printed_spelling",
+      "action": "keep_as_printed",
+      "note": "Book prints مسئول; proposed change to مسؤول was dropped.",
+      "source_file": "dot-arabic-review-p021-040-second-check.md"
+    },
+    {
+      "pdf_page": 24,
+      "text": "-",
+      "kind": "printed_on_purpose",
+      "action": "keep_as_printed",
+      "note": "Deliberately misspelled exercise answers; keep (also pages 33 and 39).",
+      "source_file": "dot-arabic-review-p021-040.md"
+    },
+    {
+      "pdf_page": 26,
+      "text": "-",
+      "kind": "unclear",
+      "action": "leave_unchanged",
+      "note": "Small illustrated or handwriting samples (also page 34); left alone.",
+      "source_file": "dot-arabic-review-p021-040.md"
+    },
+    {
+      "pdf_page": 31,
+      "text": "-",
+      "kind": "unclear",
+      "action": "leave_unchanged",
+      "note": "Fine marks in the stems on pages 31-32; left alone.",
+      "source_file": "dot-arabic-review-p021-040.md"
+    },
+    {
+      "pdf_page": 53,
+      "text": "مَسْئُولُونَ، مَسْؤُولُونَ، الْمَسْئُولَةِ",
+      "kind": "not_printed",
+      "action": "leave_unchanged",
+      "note": "Not printed on page 53 (unit cover); looks like a hamza spelling note. Kept in review notes.",
+      "source_file": "claude-arabic-p041-060-unclear.md"
+    },
+    {
+      "pdf_page": 90,
+      "text": "حبُّ",
+      "kind": "printing_slip",
+      "action": "keep_as_printed",
+      "note": "Image shows damma above shadda, not the draft kasra; possibly irregular case. Preserve print.",
+      "source_file": "dot-arabic-review-p090-098-second-check.md"
+    },
+    {
+      "pdf_page": 90,
+      "text": "الأوَّلِ",
+      "kind": "unclear",
+      "action": "leave_unchanged",
+      "note": "Gloss heading: exact mark above hamza needs closer placement check.",
+      "source_file": "dot-arabic-review-p090-098-second-check.md"
+    },
+    {
+      "pdf_page": 91,
+      "text": "النَّصِّ",
+      "kind": "unclear",
+      "action": "leave_unchanged",
+      "note": "Lower rubric and ra placement in a neighbouring adjective; no reliable change.",
+      "source_file": "dot-arabic-review-p090-098-second-check.md"
+    },
+    {
+      "pdf_page": 93,
+      "text": "-",
+      "kind": "layout",
+      "action": "leave_unchanged",
+      "note": "Repeated unit-assessment heading may reflect layout; no deletion.",
+      "source_file": "dot-arabic-review-p090-098-second-check.md"
+    },
+    {
+      "pdf_page": 94,
+      "text": "رَمْزٌ",
+      "kind": "unclear",
+      "action": "leave_unchanged",
+      "note": "Dot or shape over ra, and handwriting model details, need closer review.",
+      "source_file": "dot-arabic-review-p090-098-second-check.md"
+    },
+    {
+      "pdf_page": 97,
+      "text": "-",
+      "kind": "unclear",
+      "action": "leave_unchanged",
+      "note": "Some story line ends cropped in the enlarged view; marks not certified.",
+      "source_file": "dot-arabic-review-p090-098-second-check.md"
+    },
+    {
+      "pdf_page": 104,
+      "text": "لافتة في الصورة",
+      "kind": "not_printed",
+      "action": "leave_unchanged",
+      "note": "Bracketed editorial label, not printed; the sign reads مصر تستقبل العالم.",
+      "source_file": "dot-arabic-review-p099-115-second-check.md"
+    },
+    {
+      "pdf_page": 106,
+      "text": "يلي",
+      "kind": "unclear",
+      "action": "leave_unchanged",
+      "note": "A kasra is printed; Dot reads it under lam (يلِي), Claude could not settle the letter. Not applied.",
+      "source_file": "dot-arabic-review-p099-115-second-check.md"
+    },
+    {
+      "pdf_page": 113,
+      "text": "التَّالي",
+      "kind": "unclear",
+      "action": "leave_unchanged",
+      "note": "A kasra is printed at the lam-ya junction; letter not settled. Not applied.",
+      "source_file": "dot-arabic-review-p099-115-second-check.md"
+    },
+    {
+      "pdf_page": 127,
+      "text": "مُوضِّحًا",
+      "kind": "printing_slip",
+      "action": "keep_as_printed",
+      "note": "Book prints مُوضحًا (no shadda); transcript left as is.",
+      "source_file": "claude-arabic-p122-154-unclear.md"
+    },
+    {
+      "pdf_page": 127,
+      "text": "عناصِر كتابةِ اليوميَّاتِ",
+      "kind": "missing_text",
+      "action": "leave_unchanged",
+      "note": "Circle graphic label printed on the page but not in the transcript.",
+      "source_file": "claude-arabic-p122-154-unclear.md"
+    },
+    {
+      "pdf_page": 130,
+      "text": "نَفْسِي",
+      "kind": "printing_slip",
+      "action": "keep_as_printed",
+      "note": "Book prints نَفْسَي; transcript left as is.",
+      "source_file": "claude-arabic-p122-154-unclear.md"
+    },
+    {
+      "pdf_page": 130,
+      "text": "اقيَمُ",
+      "kind": "printing_slip",
+      "action": "keep_as_printed",
+      "note": "Banner prints «اقيَمُ ذَاتِي»; transcript copies the print.",
+      "source_file": "claude-arabic-p122-154-unclear.md"
+    },
+    {
+      "pdf_page": 134,
+      "text": "بِيَدٍ",
+      "kind": "printing_slip",
+      "action": "keep_as_printed",
+      "note": "Bullet prints بَيَدٍ (poem on 133 has بِيَدٍ); transcript left as is.",
+      "source_file": "claude-arabic-p122-154-unclear.md"
+    },
+    {
+      "pdf_page": 134,
+      "text": "الْحُرُوفُ",
+      "kind": "printing_slip",
+      "action": "keep_as_printed",
+      "note": "Bullet prints الْحُرُوفِ (poem on 133 has الْحُرُوفُ); transcript left as is.",
+      "source_file": "claude-arabic-p122-154-unclear.md"
+    },
+    {
+      "pdf_page": 137,
+      "text": "الشعريَّةِ",
+      "kind": "printing_slip",
+      "action": "keep_as_printed",
+      "note": "Row 4 prints no shadda (row 3 has it); transcript left as is.",
+      "source_file": "claude-arabic-p122-154-unclear.md"
+    },
+    {
+      "pdf_page": 137,
+      "text": "الجماليَّةَ",
+      "kind": "printing_slip",
+      "action": "keep_as_printed",
+      "note": "Row 6 prints no shadda; transcript left as is.",
+      "source_file": "claude-arabic-p122-154-unclear.md"
+    },
+    {
+      "pdf_page": 140,
+      "text": "أهمِّيَّةُ",
+      "kind": "printing_slip",
+      "action": "keep_as_printed",
+      "note": "Prints أهمِّيةُ (no shadda on ya); transcript left as is.",
+      "source_file": "claude-arabic-p122-154-unclear.md"
+    },
+    {
+      "pdf_page": 140,
+      "text": "لَكَنْ",
+      "kind": "printing_slip",
+      "action": "keep_as_printed",
+      "note": "Poem prints لَكَنْ where لَكِنْ is usual; transcript copies the print.",
+      "source_file": "claude-arabic-p122-154-unclear.md"
+    },
+    {
+      "pdf_page": 144,
+      "text": "الآْخَرِ",
+      "kind": "unclear",
+      "action": "leave_unchanged",
+      "note": "Position of the printed sukun inside the lam-alif ligature not settled. Held.",
+      "source_file": "dot-arabic-review-p122-154-second-check.md"
+    },
+    {
+      "pdf_page": 154,
+      "text": "غذائيَّةٍ",
+      "kind": "printing_slip",
+      "action": "keep_as_printed",
+      "note": "Back cover prints غذائيةٍ (no shadda); low-resolution image; transcript left as is.",
+      "source_file": "claude-arabic-p122-154-unclear.md"
+    },
+    {
+      "pdf_page": 154,
+      "text": "والديكُم",
+      "kind": "unclear",
+      "action": "leave_unchanged",
+      "note": "Extra small round mark above ya not resolved at this resolution. Held.",
+      "source_file": "dot-arabic-review-p122-154-second-check.md"
+    }
+  ],
+  "kinds": {
+    "printing_slip": "The book itself looks wrong; the transcript follows the print or keeps the regular form as noted.",
+    "printed_spelling": "A spelling the book prints on purpose; keep it.",
+    "printed_on_purpose": "Deliberate errors in exercises; keep them.",
+    "unclear": "The printed mark cannot be read with confidence; left unchanged.",
+    "not_printed": "Text in the transcript that is not printed on the page.",
+    "missing_text": "Text printed on the page that the transcript lacks.",
+    "layout": "Layout repetition, not a text error."
+  },
+  "supporting_reports": [
+    "CHANGES.md",
+    "claude-arabic-p001-020-fixes.md",
+    "claude-arabic-p001-020-unclear.md",
+    "claude-arabic-p041-060-fixes.md",
+    "claude-arabic-p041-060-unclear.md",
+    "claude-arabic-p122-154-fixes.md",
+    "claude-arabic-p122-154-unclear.md",
+    "claude-spotcheck-dot-p021-040.md",
+    "claude-spotcheck-dot-p061-069.md",
+    "claude-spotcheck-dot-p082-089.md",
+    "claude-vowel-mark-check-p070-081-p099-121.md",
+    "dot-arabic-review-p021-040-checkpoint.md",
+    "dot-arabic-review-p021-040-second-check.md",
+    "dot-arabic-review-p021-040.md",
+    "dot-arabic-review-p061-069-addendum.md",
+    "dot-arabic-review-p061-069.md",
+    "dot-arabic-review-p070-075-second-check.md",
+    "dot-arabic-review-p076-081-second-check.md",
+    "dot-arabic-review-p082-089-second-check.md",
+    "dot-arabic-review-p082-089.md",
+    "dot-arabic-review-p090-098-HOLD.md",
+    "dot-arabic-review-p090-098-crosscheck.md",
+    "dot-arabic-review-p090-098-second-check.md",
+    "dot-arabic-review-p099-115-second-check.md",
+    "dot-arabic-review-p116-121-second-check.md",
+    "dot-arabic-review-p122-154-second-check.md",
+    "dot-spot-check-p012.md"
+  ]
+}
