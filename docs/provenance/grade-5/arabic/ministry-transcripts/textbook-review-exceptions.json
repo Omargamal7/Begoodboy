@@ -1,0 +1,567 @@
+{
+  "schema_version": 1,
+  "pdf": {
+    "title": "Grade 5 Ministry Arabic, Term 1",
+    "physical_pages": 154,
+    "sha256": "9d09641b074b40d93ba2d8f9560bc5d91cfe717d80f90fc15d05b8539c5065d8",
+    "page_numbering": "1-based physical PDF, not printed footer"
+  },
+  "review_copies": [
+    {
+      "pdf_first": 1,
+      "pdf_last": 20,
+      "file": "grade-5-arabic-p001-020-reviewed-copy.md"
+    },
+    {
+      "pdf_first": 21,
+      "pdf_last": 40,
+      "file": "grade-5-arabic-p021-040-reviewed-copy.md"
+    },
+    {
+      "pdf_first": 41,
+      "pdf_last": 60,
+      "file": "grade-5-arabic-p041-060-reviewed-copy.md"
+    },
+    {
+      "pdf_first": 61,
+      "pdf_last": 69,
+      "file": "grade-5-arabic-p061-069-reviewed-copy.md"
+    },
+    {
+      "pdf_first": 70,
+      "pdf_last": 75,
+      "file": "grade-5-arabic-p070-075-reviewed-copy.md"
+    },
+    {
+      "pdf_first": 76,
+      "pdf_last": 81,
+      "file": "grade-5-arabic-p076-081-reviewed-copy.md"
+    },
+    {
+      "pdf_first": 82,
+      "pdf_last": 89,
+      "file": "grade-5-arabic-p082-089-reviewed-copy.md"
+    },
+    {
+      "pdf_first": 90,
+      "pdf_last": 98,
+      "file": "grade-5-arabic-p090-098-reviewed-copy.md"
+    },
+    {
+      "pdf_first": 99,
+      "pdf_last": 115,
+      "file": "grade-5-arabic-p099-115-reviewed-copy.md"
+    },
+    {
+      "pdf_first": 116,
+      "pdf_last": 121,
+      "file": "grade-5-arabic-p116-121-reviewed-copy.md"
+    },
+    {
+      "pdf_first": 122,
+      "pdf_last": 132,
+      "file": "grade-5-arabic-p122-132-reviewed-copy.md"
+    },
+    {
+      "pdf_first": 133,
+      "pdf_last": 144,
+      "file": "grade-5-arabic-p133-144-reviewed-copy.md"
+    },
+    {
+      "pdf_first": 145,
+      "pdf_last": 154,
+      "file": "grade-5-arabic-p145-154-reviewed-copy.md"
+    }
+  ],
+  "scope": "Curated exceptions and open items from the handoff notes; not an exhaustive page or mark certification. These records authorize no edits.",
+  "marks": [
+    {
+      "id": "M001",
+      "pdf_page": 12,
+      "file": "grade-5-arabic-p001-020-reviewed-copy.md",
+      "location": "Middle of three adjacent شُكْرًا lines",
+      "word": "لَكُم",
+      "letter": "م",
+      "mark": "sukun",
+      "decision": "keep_as_printed",
+      "detail": "No sukūn printed on mīm here; adjacent lines differ.",
+      "source": "dot-spot-check-p012.md"
+    },
+    {
+      "id": "M002",
+      "pdf_page": 12,
+      "file": "grade-5-arabic-p001-020-reviewed-copy.md",
+      "location": "Middle of three adjacent شُكْرًا lines",
+      "word": "لِأَنَّكْمُ",
+      "letter": "ك",
+      "mark": "sukun",
+      "decision": "keep_as_printed",
+      "detail": "Sukūn printed on kāf in this occurrence.",
+      "source": "dot-spot-check-p012.md"
+    },
+    {
+      "id": "M003",
+      "pdf_page": 12,
+      "file": "grade-5-arabic-p001-020-reviewed-copy.md",
+      "location": "Middle of three adjacent شُكْرًا lines",
+      "word": "لِأَنَّكْمُ",
+      "letter": "م",
+      "mark": "damma",
+      "decision": "keep_as_printed",
+      "detail": "Ḍamma printed on mīm in this occurrence.",
+      "source": "dot-spot-check-p012.md"
+    },
+    {
+      "id": "M004",
+      "pdf_page": 86,
+      "file": "grade-5-arabic-p082-089-reviewed-copy.md",
+      "location": "First goal bullet",
+      "word": "يستَخدِمَ",
+      "letter": "ت",
+      "mark": "fatha",
+      "decision": "separate_candidate",
+      "detail": "Earlier addendum proposes removing fatḥa from tāʾ. Not included in the delivered edit set; recheck independently.",
+      "source": "dot-arabic-review-p082-089-second-check.md"
+    },
+    {
+      "id": "M005",
+      "pdf_page": 86,
+      "file": "grade-5-arabic-p082-089-reviewed-copy.md",
+      "location": "First goal bullet",
+      "word": "يستَخدِمَ",
+      "letter": "خ",
+      "mark": "sukun",
+      "decision": "separate_candidate",
+      "detail": "Earlier addendum proposes adding sukūn to khāʾ. Not included in the delivered edit set; recheck independently.",
+      "source": "dot-arabic-review-p082-089-second-check.md"
+    },
+    {
+      "id": "M006",
+      "pdf_page": 86,
+      "file": "grade-5-arabic-p082-089-reviewed-copy.md",
+      "location": "Third goal bullet",
+      "word": "مُتَّفِقَينِ",
+      "letter": "ق",
+      "mark": "fatha",
+      "decision": "separate_candidate",
+      "detail": "Earlier addendum proposes removing qāf fatḥa. Not included in the delivered edit set; recheck independently.",
+      "source": "dot-arabic-review-p082-089-second-check.md"
+    },
+    {
+      "id": "M007",
+      "pdf_page": 89,
+      "file": "grade-5-arabic-p082-089-reviewed-copy.md",
+      "location": "كيف تنجح في التحدي؟ card, line 1",
+      "word": "افهَمْ السؤالَ جيِّدًا.",
+      "letter": "م",
+      "mark": "sukun",
+      "decision": "separate_candidate",
+      "detail": "Earlier addendum proposes removing mīm sukūn. Not included in the delivered edit set; recheck independently.",
+      "source": "dot-arabic-review-p082-089-second-check.md"
+    },
+    {
+      "id": "M008",
+      "pdf_page": 89,
+      "file": "grade-5-arabic-p082-089-reviewed-copy.md",
+      "location": "Same card, line 1",
+      "word": "افهَمْ السؤالَ جيِّدًا.",
+      "letter": "ل",
+      "mark": "fatha",
+      "decision": "separate_candidate",
+      "detail": "Earlier addendum proposes removing final lām fatḥa. Not included in the delivered edit set; recheck independently.",
+      "source": "dot-arabic-review-p082-089-second-check.md"
+    },
+    {
+      "id": "M009",
+      "pdf_page": 89,
+      "file": "grade-5-arabic-p082-089-reviewed-copy.md",
+      "location": "Same card, line 2",
+      "word": "أعِدْ قراءةَ الأبياتِ.",
+      "letter": "ة",
+      "mark": "fatha",
+      "decision": "separate_candidate",
+      "detail": "Earlier addendum proposes removing tāʾ marbūṭa fatḥa. Not included in the delivered edit set; recheck independently.",
+      "source": "dot-arabic-review-p082-089-second-check.md"
+    },
+    {
+      "id": "M010",
+      "pdf_page": 89,
+      "file": "grade-5-arabic-p082-089-reviewed-copy.md",
+      "location": "Same card, line 2",
+      "word": "أعِدْ قراءةَ الأبياتِ.",
+      "letter": "ت",
+      "mark": "kasra",
+      "decision": "separate_candidate",
+      "detail": "Earlier addendum proposes removing final tāʾ kasra. Not included in the delivered edit set; recheck independently.",
+      "source": "dot-arabic-review-p082-089-second-check.md"
+    },
+    {
+      "id": "M011",
+      "pdf_page": 89,
+      "file": "grade-5-arabic-p082-089-reviewed-copy.md",
+      "location": "Same card, line 3",
+      "word": "أجِبْ بدِقَّةٍ ووضوح.",
+      "letter": "ة",
+      "mark": "kasratan",
+      "decision": "separate_candidate",
+      "detail": "Earlier addendum proposes removing kasratan from tāʾ marbūṭa. Not included in the delivered edit set; recheck independently.",
+      "source": "dot-arabic-review-p082-089-second-check.md"
+    },
+    {
+      "id": "M012",
+      "pdf_page": 89,
+      "file": "grade-5-arabic-p082-089-reviewed-copy.md",
+      "location": "Same card, line 4",
+      "word": "راجِعْ إجابتَك دائمًا.",
+      "letter": "ت",
+      "mark": "fatha",
+      "decision": "separate_candidate",
+      "detail": "Earlier addendum proposes removing tāʾ fatḥa. Not included in the delivered edit set; recheck independently.",
+      "source": "dot-arabic-review-p082-089-second-check.md"
+    },
+    {
+      "id": "M013",
+      "pdf_page": 90,
+      "file": "grade-5-arabic-p090-098-reviewed-copy.md",
+      "location": "Prose, original Markdown line 12",
+      "word": "حبُّ",
+      "letter": "ب",
+      "mark": "damma",
+      "decision": "keep_as_printed",
+      "detail": "Ḍamma above shadda; do not regularize the case.",
+      "source": "dot-arabic-review-p090-098-second-check.md"
+    },
+    {
+      "id": "M014",
+      "pdf_page": 90,
+      "file": "grade-5-arabic-p090-098-reviewed-copy.md",
+      "location": "Gloss heading",
+      "word": "الأوَّلِ",
+      "letter": "أ",
+      "mark": "unresolved",
+      "decision": "hold",
+      "detail": "Exact mark above hamza needs closer image evidence.",
+      "source": "dot-arabic-review-p090-098-second-check.md"
+    },
+    {
+      "id": "M015",
+      "pdf_page": 94,
+      "file": "grade-5-arabic-p090-098-reviewed-copy.md",
+      "location": "Word رَمْزٌ",
+      "word": "رَمْزٌ",
+      "letter": "ر",
+      "mark": "unresolved",
+      "decision": "hold",
+      "detail": "Unclear shape above rāʾ; do not infer a mark.",
+      "source": "dot-arabic-review-p090-098-second-check.md"
+    },
+    {
+      "id": "M016",
+      "pdf_page": 106,
+      "file": "grade-5-arabic-p099-115-reviewed-copy.md",
+      "location": "Q5 blue heading, ما يلي",
+      "word": "يلي",
+      "letter": "ل",
+      "mark": "kasra",
+      "decision": "separate_candidate",
+      "detail": "Enlarged crop supports kasra under lām; not included in approved correction list. Report independently before proposing يلِي.",
+      "source": "dot-arabic-review-p099-115-second-check.md"
+    },
+    {
+      "id": "M017",
+      "pdf_page": 113,
+      "file": "grade-5-arabic-p099-115-reviewed-copy.md",
+      "location": "Self-assessment instruction, بالجَدولِ التَّالي",
+      "word": "التَّالي",
+      "letter": null,
+      "mark": "kasra",
+      "decision": "hold",
+      "detail": "Kasra visible near lām–yāʾ junction; attachment unresolved.",
+      "source": "dot-arabic-review-p099-115-second-check.md"
+    },
+    {
+      "id": "M018",
+      "pdf_page": 115,
+      "file": "grade-5-arabic-p099-115-reviewed-copy.md",
+      "location": "Blue opening instruction, أَكتُبُ الكلماتِ التي",
+      "word": "الكلماتِ",
+      "letter": "ت",
+      "mark": "kasra",
+      "decision": "keep_as_printed",
+      "detail": "Kasra printed here; the robot-note occurrence has none.",
+      "source": "dot-arabic-review-p099-115-second-check.md"
+    },
+    {
+      "id": "M019",
+      "pdf_page": 115,
+      "file": "grade-5-arabic-p099-115-reviewed-copy.md",
+      "location": "Robot note, اكتُب الكلمات التي تريد",
+      "word": "الكلمات",
+      "letter": "ت",
+      "mark": "kasra",
+      "decision": "keep_as_printed",
+      "detail": "No kasra in this occurrence; the blue heading has one.",
+      "source": "dot-arabic-review-p099-115-second-check.md"
+    },
+    {
+      "id": "M020",
+      "pdf_page": 127,
+      "file": "grade-5-arabic-p122-132-reviewed-copy.md",
+      "location": "Diary prompt, value of difference",
+      "word": "مُوضِّحًا",
+      "letter": "ض",
+      "mark": "shadda",
+      "decision": "known_print_difference",
+      "detail": "Review copy kept shadda; enlarged image shows no shadda here. Report separately, do not patch automatically.",
+      "source": "claude-arabic-p122-154-unclear.md"
+    },
+    {
+      "id": "M021",
+      "pdf_page": 127,
+      "file": "grade-5-arabic-p122-132-reviewed-copy.md",
+      "location": "Diary prompt, value of difference",
+      "word": "مُوضِّحًا",
+      "letter": "ض",
+      "mark": "kasra",
+      "decision": "known_print_difference",
+      "detail": "Second image check saw no kasra on ḍād in مُوضحًا; review copy retained draft. Verify exact locus.",
+      "source": "claude-arabic-p122-154-unclear.md"
+    },
+    {
+      "id": "M022",
+      "pdf_page": 130,
+      "file": "grade-5-arabic-p122-132-reviewed-copy.md",
+      "location": "Self-assessment instruction, أُقَيِّمُ نَفْسِي فيما",
+      "word": "نَفْسِي",
+      "letter": "س",
+      "mark": "kasra",
+      "decision": "known_print_difference",
+      "detail": "Second check describes printed fatḥa instead of this kasra (نَفْسَي). Review copy was not changed here.",
+      "source": "claude-arabic-p122-154-unclear.md"
+    },
+    {
+      "id": "M023",
+      "pdf_page": 130,
+      "file": "grade-5-arabic-p122-132-reviewed-copy.md",
+      "location": "Red/yellow banner",
+      "word": "اقيَمُ",
+      "letter": "ي",
+      "mark": "fatha",
+      "decision": "keep_as_printed",
+      "detail": "Keep printed اقيَمُ ذَاتِي; do not copy أُقَيِّمُ from body.",
+      "source": "claude-arabic-p122-154-unclear.md"
+    },
+    {
+      "id": "M024",
+      "pdf_page": 131,
+      "file": "grade-5-arabic-p122-132-reviewed-copy.md",
+      "location": "Yellow grammar heading",
+      "word": "النَّحوِيةُ",
+      "letter": "ي",
+      "mark": "shadda",
+      "decision": "keep_as_printed",
+      "detail": "No shadda on yāʾ. The second check supersedes the earlier note saying the shadda was retained.",
+      "source": "dot-arabic-review-p122-154-second-check.md"
+    },
+    {
+      "id": "M025",
+      "pdf_page": 134,
+      "file": "grade-5-arabic-p133-144-reviewed-copy.md",
+      "location": "First illustration bullet, not p133 poem",
+      "word": "بِيَدٍ",
+      "letter": "ب",
+      "mark": "kasra",
+      "decision": "known_print_difference",
+      "detail": "Image shows fatḥa instead of kasra in this bullet (بَيَدٍ); p133 differs.",
+      "source": "claude-arabic-p122-154-unclear.md"
+    },
+    {
+      "id": "M026",
+      "pdf_page": 134,
+      "file": "grade-5-arabic-p133-144-reviewed-copy.md",
+      "location": "Second illustration bullet, not p133 poem",
+      "word": "الْحُرُوفُ",
+      "letter": "ف",
+      "mark": "damma",
+      "decision": "known_print_difference",
+      "detail": "Image shows kasra instead of ḍamma in this bullet (الْحُرُوفِ); p133 differs.",
+      "source": "claude-arabic-p122-154-unclear.md"
+    },
+    {
+      "id": "M027",
+      "pdf_page": 137,
+      "file": "grade-5-arabic-p133-144-reviewed-copy.md",
+      "location": "Checklist row 4, not row 3",
+      "word": "الشعريَّةِ",
+      "letter": "ي",
+      "mark": "shadda",
+      "decision": "known_print_difference",
+      "detail": "Report sees no printed shadda here; current copy retained draft.",
+      "source": "claude-arabic-p122-154-unclear.md"
+    },
+    {
+      "id": "M028",
+      "pdf_page": 137,
+      "file": "grade-5-arabic-p133-144-reviewed-copy.md",
+      "location": "Checklist row 6, التعبيراتِ الجماليَّةَ",
+      "word": "الجماليَّةَ",
+      "letter": "ي",
+      "mark": "shadda",
+      "decision": "known_print_difference",
+      "detail": "Report sees no printed shadda here; current copy retained draft.",
+      "source": "claude-arabic-p122-154-unclear.md"
+    },
+    {
+      "id": "M029",
+      "pdf_page": 140,
+      "file": "grade-5-arabic-p133-144-reviewed-copy.md",
+      "location": "Question (أ), ما أهمِّيَّةُ تعلُّمِ",
+      "word": "أهمِّيَّةُ",
+      "letter": "ي",
+      "mark": "shadda",
+      "decision": "known_print_difference",
+      "detail": "Report sees no printed shadda on yāʾ; current copy retained draft.",
+      "source": "claude-arabic-p122-154-unclear.md"
+    },
+    {
+      "id": "M030",
+      "pdf_page": 140,
+      "file": "grade-5-arabic-p133-144-reviewed-copy.md",
+      "location": "Poem line, بِجَمَالٍ تَتَّصِفُ",
+      "word": "لَكَنْ",
+      "letter": "ك",
+      "mark": "fatha",
+      "decision": "keep_as_printed",
+      "detail": "Kāf takes printed fatḥa, not normalized kasra.",
+      "source": "claude-arabic-p122-154-unclear.md"
+    },
+    {
+      "id": "M031",
+      "pdf_page": 144,
+      "file": "grade-5-arabic-p133-144-reviewed-copy.md",
+      "location": "Story line, عَلَى الْجَانِبِ",
+      "word": "الآْخَرِ",
+      "letter": null,
+      "mark": "sukun",
+      "decision": "hold",
+      "detail": "Printed sukūn in joined lām–alif; exact attachment unclear. Keep the copy as is.",
+      "source": "dot-arabic-review-p122-154-second-check.md"
+    },
+    {
+      "id": "M032",
+      "pdf_page": 154,
+      "file": "grade-5-arabic-p145-154-reviewed-copy.md",
+      "location": "Back cover, ساعِدُوا ... في الأعمال",
+      "word": "والديكُم",
+      "letter": "ي",
+      "mark": "unresolved",
+      "decision": "hold",
+      "detail": "Fatḥa over dāl is visible, but a separate round shape above yāʾ is not resolved. Proposed whole-word change held.",
+      "source": "dot-arabic-review-p122-154-second-check.md"
+    },
+    {
+      "id": "M033",
+      "pdf_page": 154,
+      "file": "grade-5-arabic-p145-154-reviewed-copy.md",
+      "location": "Back cover, وعناصرَ غذائيَّةٍ",
+      "word": "غذائيَّةٍ",
+      "letter": "ي",
+      "mark": "shadda",
+      "decision": "known_print_difference",
+      "detail": "Low-resolution print appears to lack the shadda. Keep separate from confirmed changes.",
+      "source": "claude-arabic-p122-154-unclear.md"
+    }
+  ],
+  "regions": [
+    {
+      "id": "R001",
+      "pdf_page": 1,
+      "file": "grade-5-arabic-p001-020-reviewed-copy.md",
+      "location": "Ministry seal",
+      "decision": "hold",
+      "detail": "Low-resolution seal: marks and dots in وزارة، التربية، والتعليم، والتعليم، الفنى cannot be located reliably. Keep existing readings.",
+      "source": "claude-arabic-p001-020-unclear.md"
+    },
+    {
+      "id": "R002",
+      "pdf_page": 1,
+      "file": "grade-5-arabic-p001-020-reviewed-copy.md",
+      "location": "Orange cover exercise letter",
+      "decision": "hold",
+      "detail": "ص versus ع unresolved; this is a base-letter issue, not a vowel mark.",
+      "source": "claude-arabic-p001-020-unclear.md"
+    },
+    {
+      "id": "R003",
+      "pdf_page": 2,
+      "file": "grade-5-arabic-p001-020-reviewed-copy.md",
+      "location": "Ministry seal and its lines",
+      "decision": "hold",
+      "detail": "Ornamental strokes and final ى/ي are not resolved. Do not invent individual marks for the seal.",
+      "source": "claude-arabic-p001-020-unclear.md"
+    },
+    {
+      "id": "R004",
+      "pdf_page": 53,
+      "file": "grade-5-arabic-p041-060-reviewed-copy.md",
+      "location": "Unit cover",
+      "decision": "editorial_note",
+      "detail": "Hamza-spelling comparison belongs to notes and not to the cover text.",
+      "source": "claude-arabic-p041-060-unclear.md"
+    },
+    {
+      "id": "R005",
+      "pdf_page": 91,
+      "file": "grade-5-arabic-p090-098-reviewed-copy.md",
+      "location": "Lower rubric and nearby adjective",
+      "decision": "hold",
+      "detail": "النَّصِّ and exact rāʾ placement in nearby adjective not resolved.",
+      "source": "dot-arabic-review-p090-098-second-check.md"
+    },
+    {
+      "id": "R006",
+      "pdf_page": 93,
+      "file": "grade-5-arabic-p090-098-reviewed-copy.md",
+      "location": "Repeated unit-assessment heading",
+      "decision": "editorial_note",
+      "detail": "Repetition may reflect layout. Do not delete based on repetition.",
+      "source": "dot-arabic-review-p090-098-second-check.md"
+    },
+    {
+      "id": "R007",
+      "pdf_page": 94,
+      "file": "grade-5-arabic-p090-098-reviewed-copy.md",
+      "location": "Handwriting models",
+      "decision": "hold",
+      "detail": "Handwriting fidelity needs a separate visual review.",
+      "source": "dot-arabic-review-p090-098-second-check.md"
+    },
+    {
+      "id": "R008",
+      "pdf_page": 97,
+      "file": "grade-5-arabic-p090-098-reviewed-copy.md",
+      "location": "Story line endings",
+      "decision": "hold",
+      "detail": "Some ends cropped in prior check. Do not certify beyond image evidence.",
+      "source": "dot-arabic-review-p090-098-second-check.md"
+    },
+    {
+      "id": "R009",
+      "pdf_page": 104,
+      "file": "grade-5-arabic-p099-115-reviewed-copy.md",
+      "location": "Illustration sign",
+      "decision": "editorial_note",
+      "detail": "لافتة في الصورة is an editorial label; sign itself prints مصر تستقبل العالم.",
+      "source": "dot-arabic-review-p099-115-second-check.md"
+    },
+    {
+      "id": "R010",
+      "pdf_page": 127,
+      "file": "grade-5-arabic-p122-132-reviewed-copy.md",
+      "location": "Center circle of diary diagram",
+      "decision": "content_flag",
+      "detail": "Graphic label عناصِر كتابةِ اليوميَّاتِ is not in transcript. Treat separately, not as missing harakat on surrounding prose.",
+      "source": "claude-arabic-p122-154-unclear.md"
+    }
+  ]
+}
