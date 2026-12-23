@@ -1,0 +1,2073 @@
+{
+  "kind": "lesson-practice",
+  "grade": "grade-5",
+  "subject": "science",
+  "taughtThrough": "2026-12-17",
+  "slug": "term-1-review",
+  "title": "Science Term 1 review: Chapters 1 to 9 (Primary 5)",
+  "lang": "en",
+  "scope": "End-of-term science practice (exam date not announced; the school has posted no science revision sheet). Chapters 1–3 and 7–9 use the Try and Exercise questions in the Ministry science textbook; lessons 3-4 to 6-3 reuse the November review bank (school binder and assessment book). Chapter 9 was taught up to 17 December. Two textbook questions on page 85 are left out: the book says cloud cover 7 to 8 is cloudy (page 81), but question 1 offers only 1, 6 or 9 as the minimum and question 2 calls cover 8 sunny. Written answers, and options where the right one is much longer, are spoken practice and not scored.",
+  "sources": {
+    "t": "grade-5/science/B01-ministry-science-grade-5-term-1-2026-2027-english-textbook.pdf",
+    "b": "grade-5/science/B02-mls-science-binder-grade-5-term-1-partial.pdf",
+    "a": "grade-5/science/A03-ministry-science-grade-5-term-1-english-assessment-book.pdf"
+  },
+  "warmup": [],
+  "cards": [
+    {
+      "sourceKey": "t",
+      "prompt": "Worked example: what is evaporation?",
+      "answer": "Water changing into invisible water vapor from its surface. It happens faster when the temperature is high, it is sunny, and there is wind.",
+      "pdf": 93,
+      "printed": 93,
+      "verifiedBy": "image"
+    },
+    {
+      "sourceKey": "t",
+      "prompt": "Together: what is condensation?",
+      "answer": "Invisible water vapor in the air cooling and changing back into liquid water.",
+      "pdf": 95,
+      "printed": 95,
+      "verifiedBy": "image"
+    },
+    {
+      "sourceKey": "t",
+      "prompt": "Your turn: the cloud cover is 7. Sunny or cloudy?",
+      "answer": "Cloudy. Cover 0 to 6 is sunny and 7 to 8 is cloudy; rain or snow is always called rain or snow.",
+      "pdf": 81,
+      "printed": 81,
+      "verifiedBy": "image"
+    }
+  ],
+  "items": [
+    {
+      "type": "mcq",
+      "sourceKey": "t",
+      "prompt": "Lesson 1-2 (Structure of Bones): When you bend your arm, what happens to the inner muscle (the biceps)?",
+      "options": [
+        "It relaxes and becomes thin.",
+        "It contracts and becomes thick and hard."
+      ],
+      "answer": 1,
+      "pdf": 10,
+      "printed": 10,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "t",
+      "prompt": "Lesson 1-2 (Structure of Bones): Muscles pull bones and move the body by ____.",
+      "options": [
+        "relaxing",
+        "contracting",
+        "expanding"
+      ],
+      "answer": 1,
+      "pdf": 10,
+      "printed": 10,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "sourceKey": "t",
+      "prompt": "Say it aloud, then open the card: Lesson 1-2 (Structure of Bones): What do you call the place where two bones meet and allow movement?",
+      "answer": "A joint.",
+      "pdf": 10,
+      "printed": 10,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "t",
+      "prompt": "Lesson 1-2 (Structure of Bones): Which statement correctly explains the movement of joints?",
+      "options": [
+        "All joints in the body can be rotated in any direction.",
+        "The direction and range of bending are decided by the location of the joint."
+      ],
+      "answer": 1,
+      "pdf": 10,
+      "printed": 10,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "sourceKey": "t",
+      "prompt": "Say it aloud, then open the card: Lesson 1-2 (Structure of Bones): Joints have ____, which acts as a cushion so that bones do not rub directly against each other.",
+      "answer": "Cartilage.",
+      "pdf": 10,
+      "printed": 10,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "t",
+      "prompt": "Lesson 1-2 (Structure of Bones): Which is correct about the muscles when you stretch your arm?",
+      "options": [
+        "The outer muscle contracts, and the inner muscle relaxes.",
+        "The inner muscle contracts, and the outer muscle relaxes."
+      ],
+      "answer": 0,
+      "pdf": 11,
+      "printed": 11,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "t",
+      "prompt": "Lesson 1-2 (Structure of Bones): Which statement correctly explains the movement of the human body?",
+      "options": [
+        "Muscles move the body by “pushing” the bones.",
+        "Muscles move the body by “pulling” the bones."
+      ],
+      "answer": 1,
+      "pdf": 11,
+      "printed": 11,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "t",
+      "prompt": "Lesson 1-2 (Structure of Bones): Which of the following is NOT a role of bones?",
+      "options": [
+        "Supports the body firmly.",
+        "Protects important organs like the brain and heart.",
+        "Can contract and move by itself, just like muscles."
+      ],
+      "answer": 2,
+      "pdf": 11,
+      "printed": 11,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "sourceKey": "t",
+      "prompt": "Say it aloud, then open the card: Lesson 1-4 (Animal Bodies): What do you call the framework of bones that forms the shape of the body?",
+      "answer": "The skeleton.",
+      "pdf": 16,
+      "printed": 16,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "sourceKey": "t",
+      "prompt": "Say it aloud, then open the card: Lesson 1-4 (Animal Bodies): Which two organs do the ribs protect in a cage-like shape? (brain, heart, lungs, stomach)",
+      "answer": "The heart and the lungs.",
+      "pdf": 16,
+      "printed": 16,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "t",
+      "prompt": "Lesson 1-4 (Animal Bodies): Animals like dogs and horses also move by ____ contracting and pulling bones, just like humans.",
+      "options": [
+        "muscles",
+        "skin"
+      ],
+      "answer": 0,
+      "pdf": 16,
+      "printed": 16,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "t",
+      "prompt": "Lesson 1-4 (Animal Bodies): What does the difference in bone length and shape among animals depend on?",
+      "options": [
+        "Body color",
+        "How they live (how they run, fly, etc.)"
+      ],
+      "answer": 1,
+      "pdf": 16,
+      "printed": 16,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "sourceKey": "t",
+      "prompt": "Say it aloud, then open the card: Lesson 1-4 (Animal Bodies): What is the main role of the skull? To protect the ____.",
+      "answer": "The brain.",
+      "pdf": 17,
+      "printed": 17,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "t",
+      "prompt": "Lesson 1-4 (Animal Bodies): Which sentence is correct about the backbone?",
+      "options": [
+        "The backbone is made of one long, unbendable bone.",
+        "The backbone is made of many small connected bones, so you can bend your body."
+      ],
+      "answer": 1,
+      "pdf": 17,
+      "printed": 17,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "t",
+      "prompt": "Lesson 1-4 (Animal Bodies): Which statement correctly explains the structure of a dog’s front legs?",
+      "options": [
+        "It has joints (bending parts) just like humans.",
+        "It is made of one connected hard bone and does not bend anywhere."
+      ],
+      "answer": 0,
+      "pdf": 17,
+      "printed": 17,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "t",
+      "prompt": "Lesson 1-4 (Animal Bodies): Which statement correctly explains the body structure of animals?",
+      "options": [
+        "The reason bone shapes differ by animal is that each is adapted to specific types of movement.",
+        "The mechanism of muscles moving bones follows completely different rules for humans and animals."
+      ],
+      "answer": 0,
+      "pdf": 17,
+      "printed": 17,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "t",
+      "prompt": "Lesson 2-2 (Animals and Temperature): When does a plant sprout and start growing fast?",
+      "options": [
+        "When the temperature gets lower",
+        "When the temperature gets higher"
+      ],
+      "answer": 1,
+      "pdf": 24,
+      "printed": 24,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "sourceKey": "t",
+      "prompt": "Say it aloud, then open the card: Lesson 2-2 (Animals and Temperature): What is left behind after the luffa withers in the winter to produce the next generation?",
+      "answer": "Seeds.",
+      "pdf": 24,
+      "printed": 24,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "t",
+      "prompt": "Lesson 2-2 (Animals and Temperature): When do lizards become most active?",
+      "options": [
+        "When the temperature is high",
+        "When the temperature is low"
+      ],
+      "answer": 0,
+      "pdf": 24,
+      "printed": 24,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "t",
+      "prompt": "Lesson 2-2 (Animals and Temperature): Where do lizards and similar animals often spend their time during the cold winter?",
+      "options": [
+        "Moving around actively.",
+        "Staying still in the soil or in rock crevices."
+      ],
+      "answer": 1,
+      "pdf": 24,
+      "printed": 24,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "sourceKey": "t",
+      "prompt": "Say it aloud, then open the card: Lesson 2-2 (Animals and Temperature): In summer, the temperature gets ____, so many plants spread their leaves wide and ____ their flowers. (higher / lower; produce / scatter)",
+      "answer": "higher / produce",
+      "pdf": 25,
+      "printed": 25,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "t",
+      "prompt": "Lesson 2-2 (Animals and Temperature): Which is the correct order for a plant’s yearly cycle?",
+      "options": [
+        "Fruit grows → Flowers bloom → Seeds sprout",
+        "Seeds sprout → Flowers bloom → Fruit grows",
+        "Seeds sprout → Fruit grows → Flowers bloom"
+      ],
+      "answer": 1,
+      "pdf": 25,
+      "printed": 25,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "sourceKey": "t",
+      "prompt": "Say it aloud, then open the card: Lesson 2-2 (Animals and Temperature): Lizards become slow when the temperature gets ____, and they move quickly when it gets ____.",
+      "answer": "low / high",
+      "pdf": 25,
+      "printed": 25,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "sourceKey": "t",
+      "prompt": "Say it aloud, then open the card: Lesson 2-2 (Animals and Temperature): What is it called when animals stay still to save energy during the cold winter?",
+      "answer": "Hibernation.",
+      "pdf": 25,
+      "printed": 25,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "sourceKey": "t",
+      "prompt": "Say it aloud, then open the card: Lesson 3-2 (Water and Germination): What is the part inside a kidney bean seed that holds the nutrients (starch) for growth?",
+      "answer": "The cotyledon.",
+      "pdf": 32,
+      "printed": 32,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "sourceKey": "t",
+      "prompt": "Say it aloud, then open the card: Lesson 3-2 (Water and Germination): Which chemical shows if there is starch? What is it called when a seed sprouts?",
+      "answer": "Iodine solution. Germination.",
+      "pdf": 32,
+      "printed": 32,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "t",
+      "prompt": "Lesson 3-2 (Water and Germination): In the water and germination experiment, what is the “condition to change” between the two cups?",
+      "options": [
+        "Presence or absence of water",
+        "Presence or absence of air",
+        "Temperature (high or low)"
+      ],
+      "answer": 0,
+      "pdf": 32,
+      "printed": 32,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "t",
+      "prompt": "Lesson 3-2 (Water and Germination): In the water and germination experiment, which cup will sprout?",
+      "options": [
+        "The cup that was not given water",
+        "The cup that was given water",
+        "Neither sprouts"
+      ],
+      "answer": 1,
+      "pdf": 32,
+      "printed": 32,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "t",
+      "prompt": "Lesson 3-2 (Water and Germination): What color does the kidney bean cotyledon change to when iodine solution is applied?",
+      "options": [
+        "Red",
+        "Blue-black",
+        "Green"
+      ],
+      "answer": 1,
+      "pdf": 33,
+      "printed": 33,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "t",
+      "prompt": "Lesson 3-4 (Temperature and Germination): In the air and germination experiment, what do you do with the seeds in cup B?",
+      "options": [
+        "Submerge them in water",
+        "Place them in a dry place",
+        "Put them in the refrigerator"
+      ],
+      "answer": 0,
+      "pdf": 38,
+      "printed": 38,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "t",
+      "prompt": "Lesson 3-4 (Temperature and Germination): In the temperature and germination experiment, what is the “condition to change”?",
+      "options": [
+        "Presence or absence of water",
+        "Presence or absence of air",
+        "Temperature (high or low)"
+      ],
+      "answer": 2,
+      "pdf": 38,
+      "printed": 38,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "t",
+      "prompt": "Lesson 3-4 (Temperature and Germination): Why did the seeds submerged in water not germinate?",
+      "options": [
+        "Because the water was cold.",
+        "Because they were not exposed to air.",
+        "Because there was no nutrition in the water."
+      ],
+      "answer": 1,
+      "pdf": 39,
+      "printed": 39,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "t",
+      "prompt": "Lesson 3-4 (Temperature and Germination): Why did you cover the seeds in a warm place with a box?",
+      "options": [
+        "To make the temperature even higher",
+        "To keep the light conditions the same as the refrigerator",
+        "To prevent them from being exposed to air"
+      ],
+      "answer": 1,
+      "pdf": 39,
+      "printed": 39,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "t",
+      "prompt": "Lesson 3-4 (Temperature and Germination): Which statement correctly explains germination and temperature?",
+      "options": [
+        "Seeds germinate even in a place as cold as ice.",
+        "An appropriate warmth is necessary for seeds to germinate.",
+        "Germination and temperature have no relationship."
+      ],
+      "answer": 1,
+      "pdf": 39,
+      "printed": 39,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "sourceKey": "t",
+      "prompt": "Say it aloud, then open the card: Lesson 3-5 (Summary of Germination): Write the three conditions needed for seed germination.",
+      "answer": "Water, air and an appropriate temperature.",
+      "pdf": 42,
+      "printed": 42,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "t",
+      "prompt": "Lesson 3-5 (Summary of Germination): Which statement correctly explains the conditions for germination?",
+      "options": [
+        "If even one of the three conditions is missing, it will not germinate.",
+        "As long as there is water, it will germinate regardless of air or temperature."
+      ],
+      "answer": 0,
+      "pdf": 42,
+      "printed": 42,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "sourceKey": "t",
+      "prompt": "Say it aloud, then open the card: Lesson 3-5 (Summary of Germination): Sunlight and ____ are needed for growth after germination, but not for germination itself.",
+      "answer": "Fertilizer.",
+      "pdf": 42,
+      "printed": 42,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "sourceKey": "b",
+      "prompt": "November review bank: Seeds need an appropriate temperature to germinate.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "pdf": 54,
+      "printed": 80,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "b",
+      "prompt": "November review bank: Plants need ___ to grow healthy after germination.",
+      "options": [
+        "darkness",
+        "sunlight",
+        "stones"
+      ],
+      "answer": 1,
+      "pdf": 57,
+      "printed": 83,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "b",
+      "prompt": "November review bank: Sunlight helps plants make their own ___ needed for growth.",
+      "options": [
+        "water",
+        "food",
+        "soil"
+      ],
+      "answer": 1,
+      "pdf": 57,
+      "printed": 83,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "b",
+      "prompt": "November review bank: Plants that get enough sunlight usually have ___ leaves.",
+      "options": [
+        "white",
+        "colorless",
+        "dark green"
+      ],
+      "answer": 2,
+      "pdf": 57,
+      "printed": 83,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "b",
+      "prompt": "November review bank: Plants that get enough sunlight usually develop ___ stems.",
+      "options": [
+        "thin and weak",
+        "thick and strong",
+        "soft and yellow"
+      ],
+      "answer": 1,
+      "pdf": 57,
+      "printed": 83,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "b",
+      "prompt": "November review bank: Which plant is expected to grow healthier?",
+      "options": [
+        "A plant kept in complete darkness",
+        "A plant kept in a refrigerator",
+        "A plant that gets enough sunlight"
+      ],
+      "answer": 2,
+      "pdf": 57,
+      "printed": 83,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "b",
+      "prompt": "November review bank: Plants use the food they make for ___.",
+      "options": [
+        "making sunlight",
+        "keeping warm",
+        "growth"
+      ],
+      "answer": 2,
+      "pdf": 57,
+      "printed": 83,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "sourceKey": "b",
+      "prompt": "November review bank: Plants that receive enough sunlight usually have dark green leaves.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "pdf": 58,
+      "printed": 84,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "sourceKey": "b",
+      "prompt": "November review bank: Sunlight is important for healthy plant growth.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "pdf": 58,
+      "printed": 84,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "b",
+      "prompt": "November review bank: What happens when a plant receives enough sunlight?",
+      "options": [
+        "It develops greener leaves and stronger stems",
+        "It develops paler leaves and weaker stems",
+        "It stops making its own food"
+      ],
+      "answer": 0,
+      "pdf": 58,
+      "printed": 84,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "b",
+      "prompt": "November review bank: Plants need ___ from the soil to grow bigger and stronger.",
+      "options": [
+        "darkness",
+        "nutrients",
+        "stones"
+      ],
+      "answer": 1,
+      "pdf": 59,
+      "printed": 85,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "b",
+      "prompt": "November review bank: What does fertilizer help plants do?",
+      "options": [
+        "Stop growing",
+        "Become smaller",
+        "Grow bigger and stronger"
+      ],
+      "answer": 2,
+      "pdf": 59,
+      "printed": 85,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "b",
+      "prompt": "November review bank: Plants grown with the right amount of fertilizer may develop ___ leaves.",
+      "options": [
+        "fewer",
+        "larger",
+        "smaller"
+      ],
+      "answer": 1,
+      "pdf": 59,
+      "printed": 85,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "b",
+      "prompt": "November review bank: Plants grown with fertilizer may develop ___ stems.",
+      "options": [
+        "weaker",
+        "thinner",
+        "stronger"
+      ],
+      "answer": 2,
+      "pdf": 59,
+      "printed": 85,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "b",
+      "prompt": "November review bank: Which plant is expected to grow bigger?",
+      "options": [
+        "A plant kept in a refrigerator",
+        "A plant kept without sunlight",
+        "A plant that gets the right amount of fertilizer"
+      ],
+      "answer": 2,
+      "pdf": 59,
+      "printed": 85,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "b",
+      "prompt": "November review bank: Fertilizer provides plants with ___.",
+      "options": [
+        "darkness",
+        "shadows",
+        "nutrients"
+      ],
+      "answer": 2,
+      "pdf": 59,
+      "printed": 85,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "b",
+      "prompt": "November review bank: Which term fits: substances that plants need to grow bigger and stronger?",
+      "options": [
+        "nutrients",
+        "pollen",
+        "stamen"
+      ],
+      "answer": 0,
+      "pdf": 59,
+      "printed": 85,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "sourceKey": "b",
+      "prompt": "November review bank: Fertilizer provides nutrients for plants.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "pdf": 60,
+      "printed": 86,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "sourceKey": "b",
+      "prompt": "November review bank: Fertilizer can help plants develop larger leaves and stronger stems.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "pdf": 60,
+      "printed": 86,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "b",
+      "prompt": "November review bank: What happens when a plant receives the right amount of fertilizer along with water and sunlight?",
+      "options": [
+        "It develops smaller leaves and weaker stems",
+        "It develops larger leaves and stronger stems",
+        "It stops growing taller"
+      ],
+      "answer": 1,
+      "pdf": 60,
+      "printed": 86,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "b",
+      "prompt": "November review bank: The male flower has a ___ in its center.",
+      "options": [
+        "pistil",
+        "fruit",
+        "stamen"
+      ],
+      "answer": 2,
+      "pdf": 61,
+      "printed": 87,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "b",
+      "prompt": "November review bank: The female flower has a ___ in its center.",
+      "options": [
+        "stamen",
+        "pollen",
+        "pistil"
+      ],
+      "answer": 2,
+      "pdf": 61,
+      "printed": 87,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "b",
+      "prompt": "November review bank: The yellow powder made by the male flower is called ___.",
+      "options": [
+        "nectar",
+        "pollen",
+        "soil"
+      ],
+      "answer": 1,
+      "pdf": 61,
+      "printed": 87,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "b",
+      "prompt": "November review bank: Which flower has a swelling at its base?",
+      "options": [
+        "Male flower",
+        "Both flowers",
+        "Female flower"
+      ],
+      "answer": 2,
+      "pdf": 61,
+      "printed": 87,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "b",
+      "prompt": "November review bank: What will the swelling at the base of the female flower become?",
+      "options": [
+        "A fruit",
+        "A leaf",
+        "A root"
+      ],
+      "answer": 0,
+      "pdf": 61,
+      "printed": 87,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "b",
+      "prompt": "November review bank: A microscope is used to make very ___ things look bigger.",
+      "options": [
+        "heavy",
+        "tiny",
+        "loud"
+      ],
+      "answer": 1,
+      "pdf": 63,
+      "printed": 89,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "b",
+      "prompt": "November review bank: The ___ lens magnifies the sample.",
+      "options": [
+        "reflector",
+        "objective",
+        "clips"
+      ],
+      "answer": 1,
+      "pdf": 63,
+      "printed": 89,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "b",
+      "prompt": "November review bank: Which microscope part supports the slide?",
+      "options": [
+        "Reflector",
+        "Adjustment knob",
+        "Stage"
+      ],
+      "answer": 2,
+      "pdf": 63,
+      "printed": 89,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "b",
+      "prompt": "November review bank: Which term fits: something to observe held between two pieces of glass?",
+      "options": [
+        "eyepiece lens",
+        "stage",
+        "prepared slide"
+      ],
+      "answer": 2,
+      "pdf": 64,
+      "printed": 90,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "b",
+      "prompt": "November review bank: Pollen comes from which kind of flower?",
+      "options": [
+        "The female flower",
+        "A young flower",
+        "The male flower"
+      ],
+      "answer": 2,
+      "pdf": 65,
+      "printed": 91,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "b",
+      "prompt": "November review bank: Pollen attaches to the ___ of the female flower.",
+      "options": [
+        "petal",
+        "pistil",
+        "sepal"
+      ],
+      "answer": 1,
+      "pdf": 65,
+      "printed": 91,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "b",
+      "prompt": "November review bank: What can carry pollen from one luffa flower to another?",
+      "options": [
+        "Bees",
+        "Rocks",
+        "Roots"
+      ],
+      "answer": 0,
+      "pdf": 65,
+      "printed": 91,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "b",
+      "prompt": "November review bank: After pollination, the swelling at the base of the female flower develops into a ___.",
+      "options": [
+        "root",
+        "fruit",
+        "leaf"
+      ],
+      "answer": 1,
+      "pdf": 65,
+      "printed": 91,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "b",
+      "prompt": "November review bank: What grows inside the fruit after pollination?",
+      "options": [
+        "Seeds",
+        "Roots",
+        "Flowers"
+      ],
+      "answer": 0,
+      "pdf": 65,
+      "printed": 91,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "b",
+      "prompt": "November review bank: Seeds can sprout and grow into new ___.",
+      "options": [
+        "fruits",
+        "plants",
+        "bags"
+      ],
+      "answer": 1,
+      "pdf": 66,
+      "printed": 92,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "b",
+      "prompt": "November review bank: In the steps of how a fruit grows, which step comes first?",
+      "options": [
+        "Pollen reaches the pistil",
+        "Seeds develop inside the fruit",
+        "Seeds sprout and grow into new plants"
+      ],
+      "answer": 0,
+      "pdf": 66,
+      "printed": 92,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "b",
+      "prompt": "November review bank: Which step comes right before the base of the pistil grows into a fruit?",
+      "options": [
+        "Seeds develop inside the fruit",
+        "Pollen reaches the pistil",
+        "Pollination happens"
+      ],
+      "answer": 2,
+      "pdf": 66,
+      "printed": 92,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "sourceKey": "b",
+      "prompt": "November review bank: Bees help with pollination.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "pdf": 66,
+      "printed": 92,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "b",
+      "prompt": "November review bank: As time passes, how do the bodies of living organisms change?",
+      "options": [
+        "They become bigger, stronger, and more complex",
+        "They become smaller and weaker",
+        "They stay unchanged"
+      ],
+      "answer": 0,
+      "pdf": 67,
+      "printed": 93,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "b",
+      "prompt": "November review bank: In which stage are humans very small and depend on their mothers for food, care, and protection?",
+      "options": [
+        "Infancy",
+        "Childhood",
+        "Adulthood"
+      ],
+      "answer": 0,
+      "pdf": 67,
+      "printed": 93,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "b",
+      "prompt": "November review bank: What happens to bones and muscles during childhood?",
+      "options": [
+        "They stop growing",
+        "They get stronger",
+        "They get weaker"
+      ],
+      "answer": 1,
+      "pdf": 67,
+      "printed": 93,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "b",
+      "prompt": "November review bank: Why is reproduction important?",
+      "options": [
+        "It makes humans younger",
+        "It keeps the body small",
+        "It helps life continue across generations"
+      ],
+      "answer": 2,
+      "pdf": 67,
+      "printed": 93,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "sourceKey": "b",
+      "prompt": "November review bank: Growth happens to humans, animals, and plants.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "pdf": 67,
+      "printed": 93,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "sourceKey": "b",
+      "prompt": "November review bank: The human body stays the same throughout life.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "pdf": 67,
+      "printed": 93,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "b",
+      "prompt": "November review bank: A change in living organisms as their bodies become bigger, stronger, and more complex. Which term fits?",
+      "options": [
+        "infancy",
+        "growth",
+        "reproduction"
+      ],
+      "answer": 1,
+      "pdf": 68,
+      "printed": 94,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "b",
+      "prompt": "November review bank: Which stage comes right after childhood?",
+      "options": [
+        "Infancy",
+        "Youth",
+        "Old age"
+      ],
+      "answer": 1,
+      "pdf": 68,
+      "printed": 94,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "b",
+      "prompt": "November review bank: Which is the last stage in the list of human growth stages?",
+      "options": [
+        "Childhood",
+        "Old age",
+        "Adulthood"
+      ],
+      "answer": 1,
+      "pdf": 68,
+      "printed": 94,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "b",
+      "prompt": "November review bank: The stage that starts at birth is called ___.",
+      "options": [
+        "infancy",
+        "childhood",
+        "youth"
+      ],
+      "answer": 0,
+      "pdf": 67,
+      "printed": 93,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "b",
+      "prompt": "November review bank: Why may family members look alike?",
+      "options": [
+        "They eat the same food",
+        "They inherit features from their parents",
+        "They wear the same clothes"
+      ],
+      "answer": 1,
+      "pdf": 70,
+      "printed": 96,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "b",
+      "prompt": "November review bank: From whom do children inherit features?",
+      "options": [
+        "Their friends",
+        "Their teachers",
+        "Their father and mother"
+      ],
+      "answer": 2,
+      "pdf": 70,
+      "printed": 96,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "sourceKey": "b",
+      "prompt": "November review bank: Parents care for and protect their children as they grow.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "pdf": 70,
+      "printed": 96,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "b",
+      "prompt": "November review bank: Every human life begins from ___.",
+      "options": [
+        "a father and a mother",
+        "a seed and soil",
+        "a baby and a child"
+      ],
+      "answer": 0,
+      "pdf": 70,
+      "printed": 96,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "b",
+      "prompt": "November review bank: Why do we need a healthy diet?",
+      "options": [
+        "To get the nutrients the body needs",
+        "To stay awake at night",
+        "To make the body tired"
+      ],
+      "answer": 0,
+      "pdf": 71,
+      "printed": 97,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "b",
+      "prompt": "November review bank: What happens in the body while we sleep?",
+      "options": [
+        "The body loses nutrients",
+        "The brain rests and the body is built",
+        "The body stops growing"
+      ],
+      "answer": 1,
+      "pdf": 71,
+      "printed": 97,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "b",
+      "prompt": "November review bank: We need enough ___ to allow the brain to rest.",
+      "options": [
+        "sweets",
+        "television",
+        "sleep"
+      ],
+      "answer": 2,
+      "pdf": 71,
+      "printed": 97,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "b",
+      "prompt": "November review bank: Which condition for healthy growth includes eating different food groups, such as vegetables, fruits and dairy?",
+      "options": [
+        "Healthy diet",
+        "Enough sleep",
+        "Proper exercise"
+      ],
+      "answer": 0,
+      "pdf": 72,
+      "printed": 98,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "b",
+      "prompt": "November review bank: Which condition for healthy growth means moving your body?",
+      "options": [
+        "Proper exercise",
+        "Healthy diet",
+        "Enough sleep"
+      ],
+      "answer": 0,
+      "pdf": 72,
+      "printed": 98,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "a",
+      "prompt": "November review bank: Seeds on moist cotton are kept in a refrigerator with air around them. Which germination condition is missing?",
+      "options": [
+        "A suitable temperature",
+        "Water supply",
+        "Air supply"
+      ],
+      "answer": 0,
+      "pdf": 23,
+      "printed": 23,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "a",
+      "prompt": "November review bank: For seeds to germinate they need water, air and ___.",
+      "options": [
+        "sunlight and soil",
+        "some fertilizer",
+        "appropriate temperature"
+      ],
+      "answer": 2,
+      "pdf": 24,
+      "printed": 24,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "a",
+      "prompt": "November review bank: When comparing two cups in an experiment, what should stay the same?",
+      "options": [
+        "Every condition except the one being compared",
+        "Only the condition being compared",
+        "Nothing needs to stay the same"
+      ],
+      "answer": 0,
+      "pdf": 25,
+      "printed": 25,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "sourceKey": "a",
+      "prompt": "November review bank: Seeds need water alone to germinate.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "pdf": 27,
+      "printed": 27,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "a",
+      "prompt": "November review bank: Bean seeds are placed in completely dry cotton with air and light. Which germination condition is missing?",
+      "options": [
+        "Air",
+        "Light",
+        "Water"
+      ],
+      "answer": 2,
+      "pdf": 28,
+      "printed": 28,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "a",
+      "prompt": "November review bank: Bean seeds are completely submerged in water so that air access is blocked. Which condition is missing?",
+      "options": [
+        "Air",
+        "Water",
+        "Warmth"
+      ],
+      "answer": 0,
+      "pdf": 28,
+      "printed": 28,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "a",
+      "prompt": "November review bank: Plants that receive enough sunlight usually have what kind of leaves?",
+      "options": [
+        "Pale yellow leaves",
+        "Dark green leaves",
+        "Small brown leaves"
+      ],
+      "answer": 1,
+      "pdf": 29,
+      "printed": 29,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "a",
+      "prompt": "November review bank: Which of these is like a nutrient boost for plants?",
+      "options": [
+        "Bright sunlight",
+        "Fresh air",
+        "Fertilizer"
+      ],
+      "answer": 2,
+      "pdf": 29,
+      "printed": 29,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "a",
+      "prompt": "November review bank: Which factor helps the plant make its own food?",
+      "options": [
+        "Sunlight",
+        "Water alone",
+        "Sandy soil"
+      ],
+      "answer": 0,
+      "pdf": 30,
+      "printed": 30,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "a",
+      "prompt": "November review bank: One plant gets water only and another gets water and fertilizer. The fertilized plant is expected to be:",
+      "options": [
+        "shorter and weaker",
+        "just the same",
+        "taller and stronger"
+      ],
+      "answer": 2,
+      "pdf": 30,
+      "printed": 30,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "a",
+      "prompt": "November review bank: After germination a plant needs sunlight and ___.",
+      "options": [
+        "fertilizer",
+        "pollen",
+        "a refrigerator"
+      ],
+      "answer": 0,
+      "pdf": 30,
+      "printed": 30,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "a",
+      "prompt": "November review bank: What is in the center of a male luffa flower?",
+      "options": [
+        "A pistil",
+        "A sepal",
+        "A stamen"
+      ],
+      "answer": 2,
+      "pdf": 32,
+      "printed": 32,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "a",
+      "prompt": "November review bank: A luffa flower has a small fruit-like swelling just below the petals. Which flower is it?",
+      "options": [
+        "A male flower",
+        "A female flower",
+        "A wilted flower"
+      ],
+      "answer": 1,
+      "pdf": 34,
+      "printed": 34,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "sourceKey": "a",
+      "prompt": "November review bank: The center of a male luffa flower has a pistil.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "pdf": 34,
+      "printed": 34,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "sourceKey": "a",
+      "prompt": "November review bank: The objective lens is the part of the microscope where you look.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "pdf": 34,
+      "printed": 34,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "a",
+      "prompt": "November review bank: What should you do with the extra water around the cover glass on a slide?",
+      "options": [
+        "Add more drops of water",
+        "Lift the cover glass up",
+        "Soak it up gently with filter paper"
+      ],
+      "answer": 2,
+      "pdf": 34,
+      "printed": 34,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "a",
+      "prompt": "November review bank: Which microscope part magnifies the sample?",
+      "options": [
+        "Eyepiece lens",
+        "Stage",
+        "Objective lens"
+      ],
+      "answer": 2,
+      "pdf": 34,
+      "printed": 34,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "a",
+      "prompt": "November review bank: Pollen grains from the male flower land on which part of the female flower?",
+      "options": [
+        "The pistil",
+        "The sepal",
+        "The petal"
+      ],
+      "answer": 0,
+      "pdf": 35,
+      "printed": 35,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "a",
+      "prompt": "November review bank: After pollination, the base of the pistil becomes a ___.",
+      "options": [
+        "fruit",
+        "new flower",
+        "leaf"
+      ],
+      "answer": 0,
+      "pdf": 36,
+      "printed": 36,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "sourceKey": "a",
+      "prompt": "November review bank: After pollination, the pistil turns directly into seeds.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "pdf": 38,
+      "printed": 38,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "a",
+      "prompt": "November review bank: A female luffa flower never receives pollen. What happens to it?",
+      "options": [
+        "It grows into a fruit anyway",
+        "It cannot become a fruit",
+        "It turns into a male flower"
+      ],
+      "answer": 1,
+      "pdf": 38,
+      "printed": 38,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "tf",
+      "sourceKey": "a",
+      "prompt": "November review bank: A human passes through the old age stage before the youth stage.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "pdf": 39,
+      "printed": 39,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "a",
+      "prompt": "November review bank: Which food group is shown as giving vitamins and minerals?",
+      "options": [
+        "Grains",
+        "Vegetables",
+        "Dairy"
+      ],
+      "answer": 1,
+      "pdf": 40,
+      "printed": 40,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "a",
+      "prompt": "November review bank: Which food group is shown as giving energy?",
+      "options": [
+        "Dairy",
+        "Protein",
+        "Grains"
+      ],
+      "answer": 2,
+      "pdf": 40,
+      "printed": 40,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "a",
+      "prompt": "November review bank: Healthy growth needs a healthy diet, enough sleep and ___.",
+      "options": [
+        "more sugar",
+        "proper exercise",
+        "sunlight"
+      ],
+      "answer": 1,
+      "pdf": 41,
+      "printed": 41,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "a",
+      "prompt": "November review bank: During ___, the human brain rests and the body builds itself.",
+      "options": [
+        "sleep",
+        "exercise",
+        "a meal"
+      ],
+      "answer": 0,
+      "pdf": 43,
+      "printed": 43,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "a",
+      "prompt": "November review bank: The process of turning the flower into a fruit starts after ___.",
+      "options": [
+        "germination",
+        "pollination",
+        "exercise"
+      ],
+      "answer": 1,
+      "pdf": 42,
+      "printed": 42,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "a",
+      "prompt": "November review bank: The flower that receives pollen grains is called the ___ flower.",
+      "options": [
+        "male",
+        "wilted",
+        "female"
+      ],
+      "answer": 2,
+      "pdf": 42,
+      "printed": 42,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "a",
+      "prompt": "November review bank: Reproduction is a way for life to continue and ___ to be preserved.",
+      "options": [
+        "the species",
+        "the weather",
+        "the soil"
+      ],
+      "answer": 0,
+      "pdf": 43,
+      "printed": 43,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "a",
+      "prompt": "November review bank: The swollen part at the bottom of the female flower grows larger to become a fruit. Which term fits?",
+      "options": [
+        "Stamen",
+        "Petal",
+        "Ovary"
+      ],
+      "answer": 2,
+      "pdf": 43,
+      "printed": 43,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "t",
+      "prompt": "Lesson 7-3 (Comparing Animals): How do cats have their babies?",
+      "options": [
+        "They grow from seeds like plants.",
+        "They lay eggs.",
+        "They give birth to babies."
+      ],
+      "answer": 2,
+      "pdf": 78,
+      "printed": 78,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "sourceKey": "t",
+      "prompt": "Say it aloud, then open the card: Lesson 7-3 (Comparing Animals): What do newborn kittens drink to grow?",
+      "answer": "Their mother’s milk.",
+      "pdf": 78,
+      "printed": 78,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "t",
+      "prompt": "Lesson 7-3 (Comparing Animals): How do fish like Tilapia reproduce?",
+      "options": [
+        "They give birth to babies.",
+        "They lay eggs.",
+        "They multiply by dividing."
+      ],
+      "answer": 1,
+      "pdf": 78,
+      "printed": 78,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "sourceKey": "t",
+      "prompt": "Say it aloud, then open the card: Lesson 7-3 (Comparing Animals): What do you call it when baby fish come out of eggs?",
+      "answer": "Hatching.",
+      "pdf": 78,
+      "printed": 78,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "sourceKey": "t",
+      "prompt": "Say it aloud, then open the card: Lesson 7-3 (Comparing Animals): Group camel, snake, cat and frog: which give birth to babies, and which lay eggs?",
+      "answer": "Give birth: camel, cat. Lay eggs: snake, frog.",
+      "pdf": 78,
+      "printed": 78,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "sourceKey": "t",
+      "prompt": "Say it aloud, then open the card: Lesson 7-3 (Comparing Animals): What do you call it when a new life is born from a father (male) and a mother (female)?",
+      "answer": "Reproduction.",
+      "pdf": 79,
+      "printed": 79,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "t",
+      "prompt": "Lesson 7-3 (Comparing Animals): Where does a mother cat protect and raise her babies until they are born?",
+      "options": [
+        "In the water.",
+        "In the soil.",
+        "Inside her own body."
+      ],
+      "answer": 2,
+      "pdf": 79,
+      "printed": 79,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "t",
+      "prompt": "Lesson 7-3 (Comparing Animals): Why do fish lay a huge amount of eggs in the water?",
+      "options": [
+        "Because the water is safe, so it is easy to raise them even if they lay many.",
+        "To make sure that as many small fish as possible can survive in the open water.",
+        "To give them as a present to other fish in the water."
+      ],
+      "answer": 1,
+      "pdf": 79,
+      "printed": 79,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "sourceKey": "t",
+      "prompt": "Say it aloud, then open the card: Lesson 7-3 (Comparing Animals): Reproduction is the ability of living organisms to create new individuals of the ____ kind as themselves, ensuring their ____ and continuation on Earth.",
+      "answer": "same / survival (page 77 says reproduction leads to preserving the species).",
+      "pdf": 79,
+      "printed": 79,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "t",
+      "prompt": "Lesson 7-3 (Comparing Animals): What do you call places protected by countries so animals can safely pass on life?",
+      "options": [
+        "Amusement parks",
+        "Museums",
+        "Nature reserves"
+      ],
+      "answer": 2,
+      "pdf": 79,
+      "printed": 79,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "sourceKey": "t",
+      "prompt": "Say it aloud, then open the card: Lesson 8-2 (Cloud Movement): When we consider the whole sky as 8, what do we call the part of the sky covered by clouds?",
+      "answer": "The cloud cover.",
+      "pdf": 84,
+      "printed": 84,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "t",
+      "prompt": "Lesson 8-2 (Cloud Movement): You checked the cloud cover and it was 5. What is the weather?",
+      "options": [
+        "Sunny",
+        "Cloudy",
+        "Rain"
+      ],
+      "answer": 0,
+      "pdf": 84,
+      "printed": 84,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "sourceKey": "t",
+      "prompt": "Say it aloud, then open the card: Lesson 8-2 (Cloud Movement): When checking which way clouds move, it is easier if you choose a ____ like a tree or a building.",
+      "answer": "A reference point.",
+      "pdf": 84,
+      "printed": 84,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "t",
+      "prompt": "Lesson 8-2 (Cloud Movement): In most cases, which direction do clouds move?",
+      "options": [
+        "From east to west",
+        "From west to east",
+        "From north to south",
+        "From south to north"
+      ],
+      "answer": 1,
+      "pdf": 84,
+      "printed": 84,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "t",
+      "prompt": "Lesson 8-2 (Cloud Movement): Which statement correctly explains cloud movement and weather change?",
+      "options": [
+        "When there are clouds in the west that look like they will bring rain, those rain clouds will soon come here.",
+        "When rain clouds are seen in the east, those rain clouds will come here right away."
+      ],
+      "answer": 0,
+      "pdf": 85,
+      "printed": 85,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "t",
+      "prompt": "Lesson 8-2 (Cloud Movement): Which is an incorrect method for observing cloud movement?",
+      "options": [
+        "Observing clouds from inside a moving car.",
+        "Observing every 15 minutes to see which side of a reference point the clouds appear from and disappear to.",
+        "Placing a compass on the ground and watching clouds pass over a building."
+      ],
+      "answer": 0,
+      "pdf": 85,
+      "printed": 85,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "sourceKey": "t",
+      "prompt": "Say it aloud, then open the card: Lesson 8-3 (Weather Forecast): What do the white areas in weather satellite pictures show?",
+      "answer": "Clouds.",
+      "pdf": 88,
+      "printed": 88,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "t",
+      "prompt": "Lesson 8-3 (Weather Forecast): A big mass of clouds is coming from the west. What will tomorrow’s weather be?",
+      "options": [
+        "The weather will get worse (cloudy or rain).",
+        "Clear, sunny weather with no clouds will continue."
+      ],
+      "answer": 0,
+      "pdf": 88,
+      "printed": 88,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "t",
+      "prompt": "Lesson 8-3 (Weather Forecast): What is an important principle when predicting weather changes?",
+      "options": [
+        "Clouds always move randomly, so we cannot predict.",
+        "Use the rule that clouds move from west to east.",
+        "Predict by watching the movements of birds and animals."
+      ],
+      "answer": 1,
+      "pdf": 88,
+      "printed": 88,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "t",
+      "prompt": "Lesson 8-3 (Weather Forecast): When there are no clouds at all over Egypt in the satellite image, what is the weather likely to be?",
+      "options": [
+        "Sunny",
+        "Cloudy",
+        "Rain or snow"
+      ],
+      "answer": 0,
+      "pdf": 88,
+      "printed": 88,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "sourceKey": "t",
+      "prompt": "Say it aloud, then open the card: Lesson 9-2 (Water in the Air): What do you call water changing from its surface into invisible water vapor?",
+      "answer": "Evaporation.",
+      "pdf": 96,
+      "printed": 96,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "t",
+      "prompt": "Lesson 9-2 (Water in the Air): Under what weather does laundry dry quickly?",
+      "options": [
+        "A day when the temperature is high and it’s sunny.",
+        "A day when the temperature is low and it’s heavily cloudy.",
+        "A rainy day."
+      ],
+      "answer": 0,
+      "pdf": 96,
+      "printed": 96,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "sourceKey": "t",
+      "prompt": "Say it aloud, then open the card: Lesson 9-2 (Water in the Air): What do you call water vapor in the air cooling and changing into liquid water?",
+      "answer": "Condensation.",
+      "pdf": 96,
+      "printed": 96,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "t",
+      "prompt": "Lesson 9-2 (Water in the Air): Why did water drops form on the outside of a glass of ice water? What was cooled?",
+      "options": [
+        "The water inside the glass.",
+        "The water vapor in the surrounding air."
+      ],
+      "answer": 1,
+      "pdf": 96,
+      "printed": 96,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "sourceKey": "t",
+      "prompt": "Say it aloud, then open the card: Lesson 9-2 (Water in the Air): Why did the water in the puddle disappear? Choices: a. The water disappeared by magic.; b. The water turned into water vapor and went out into the air.; c. It was all absorbed into the soil.",
+      "answer": "b. The water turned into water vapor and went out into the air.",
+      "pdf": 97,
+      "printed": 97,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "t",
+      "prompt": "Lesson 9-2 (Water in the Air): The process of water changing into ____ water vapor from its surface is called evaporation.",
+      "options": [
+        "visible",
+        "invisible"
+      ],
+      "answer": 1,
+      "pdf": 97,
+      "printed": 97,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "t",
+      "prompt": "Lesson 9-2 (Water in the Air): Which of these is an example of condensation?",
+      "options": [
+        "Water turns into ice when put in a freezer.",
+        "Hot water in a pot boils and steam comes out.",
+        "On a cold winter morning, the window glass becomes foggy and water drops form."
+      ],
+      "answer": 2,
+      "pdf": 97,
+      "printed": 97,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "t",
+      "prompt": "Lesson 9-2 (Water in the Air): The invisible water vapor in the air appears as water drops when the temperature ____.",
+      "options": [
+        "rises",
+        "falls",
+        "stays the same"
+      ],
+      "answer": 1,
+      "pdf": 97,
+      "printed": 97,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "recall",
+      "sourceKey": "t",
+      "prompt": "Say it aloud, then open the card: Lesson 9-3 (Where Does Water Go?): Water going around from sea → clouds → rain → river → sea is called the water ____.",
+      "answer": "Cycle.",
+      "pdf": 100,
+      "printed": 100,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "t",
+      "prompt": "Lesson 9-3 (Where Does Water Go?): When water from the sea and rivers goes up into the sky, what shape does it take?",
+      "options": [
+        "It stays as visible water.",
+        "Hard ice.",
+        "Invisible water vapor."
+      ],
+      "answer": 2,
+      "pdf": 100,
+      "printed": 100,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "t",
+      "prompt": "Lesson 9-3 (Where Does Water Go?): Which is the correct order of the water cycle?",
+      "options": [
+        "Evaporates from the sea → Flows into a river → Rains → Returns to clouds",
+        "Evaporates from the sea → Becomes clouds → Rains → Returns to the sea",
+        "Rains → Evaporates from the sea → Returns to the sea → Becomes clouds"
+      ],
+      "answer": 1,
+      "pdf": 101,
+      "printed": 101,
+      "verifiedBy": "image"
+    },
+    {
+      "type": "mcq",
+      "sourceKey": "t",
+      "prompt": "Lesson 9-3 (Where Does Water Go?): When water goes up into the sky and evaporates, what is needed?",
+      "options": [
+        "Heat from the sun (warmth)",
+        "Coldness of a pitch-black night",
+        "Light from the stars"
+      ],
+      "answer": 0,
+      "pdf": 101,
+      "printed": 101,
+      "verifiedBy": "image"
+    }
+  ]
+}
