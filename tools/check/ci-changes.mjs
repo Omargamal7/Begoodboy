@@ -65,6 +65,7 @@ const REVISION = new Map(Object.entries({
   'grade-5-arabic-2026-11-29-school-revision-sheet': 'grade-5/arabic/assessments/2026-11-29-school-revision-sheet.html',
   'grade-5-arabic-unit3-lessons-2-3-review': 'grade-5/arabic/packs/unit3-lessons-2-3-review.html',
   'grade-5-computer-2026-12-06-monthly-review': 'grade-5/computer/assessments/2026-12-06-monthly-review.html',
+  'grade-5-english-mid-year-reading-vocabulary': 'grade-5/english/packs/mid-year-reading-vocabulary.html',
   'grade-5-english-mid-year-grammar-revision': 'grade-5/english/packs/mid-year-grammar-revision.html',
   'grade-5-computer-term-1-final-revision': 'grade-5/computer/packs/term-1-final-revision.html',
   'grade-5-science-2026-12-02-monthly-review': 'grade-5/science/assessments/2026-12-02-monthly-review.html',
