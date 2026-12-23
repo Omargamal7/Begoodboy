@@ -1,0 +1,47 @@
+{
+ "model": "0.8b",
+ "load_seconds": 22.9,
+ "pages": {
+  "28": {
+   "reference_marks": 190,
+   "full_seconds": 80.6,
+   "full": {
+    "marks": 147,
+    "letters_similarity": 0.836,
+    "mark_sequence_similarity": 0.837,
+    "flags": []
+   },
+   "crops": {
+    "right": {
+     "seconds": 7.1,
+     "marks": 25
+    },
+    "left": {
+     "seconds": 8.7,
+     "marks": 41
+    }
+   }
+  },
+  "32": {
+   "reference_marks": 280,
+   "full_seconds": 104.1,
+   "full": {
+    "marks": 246,
+    "letters_similarity": 0.821,
+    "mark_sequence_similarity": 0.776,
+    "flags": []
+   },
+   "crops": {
+    "right": {
+     "seconds": 8.8,
+     "marks": 32
+    },
+    "left": {
+     "seconds": 7.4,
+     "marks": 34
+    }
+   }
+  }
+ },
+ "warnings": []
+}
