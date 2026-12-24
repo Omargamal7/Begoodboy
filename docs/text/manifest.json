@@ -18281,11 +18281,26 @@
       },
       {
         "page": 16,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "differences",
+          "differences": [
+            "Differences found:",
+            "- Line 9 (d) | 37 | 3.7 | mark. The handwritten answer has a decimal point. The transcription dropped it.",
+            "- Footer, right edge | not transcribed | a faint page number (looks like \"14\") after \"ASSESSMENTS 2021\" | missing text. I'm not sure of the digits.",
+            "- Line 5 (b) | 10 | handwritten \"1.0\" or \"10\" | mark. The stroke between the 1 and the 0 may be a decimal point. I'm not sure of this one."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "needs-review"
       }
     ],
     "pageMap": null,
@@ -18304,7 +18319,8 @@
       12,
       13,
       14,
-      15
+      15,
+      16
     ],
     "sourceBlob": "95550cb35c3c45c9bab54fd8a31aa0fcbf3ff560"
   },
