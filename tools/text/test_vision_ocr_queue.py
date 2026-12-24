@@ -21,8 +21,8 @@ class VisionQueueTest(unittest.TestCase):
         self.manifest_file = self.dest / "manifest.json"
         self.manifest = {}
 
-    def add(self, name, count=1, stale=False):
-        rel = f"grade-5/science/sources/{name}.pdf"
+    def add(self, name, count=1, stale=False, grade="grade-5", subject="science"):
+        rel = f"{grade}/{subject}/sources/{name}.pdf"
         src = self.root / rel
         src.parent.mkdir(parents=True, exist_ok=True)
         src.write_bytes(name.encode())
@@ -74,16 +74,74 @@ class VisionQueueTest(unittest.TestCase):
         self.assertEqual(sections[2], "New transcription")
         self.assertEqual(result[rel]["pages"][0], self.manifest[rel]["pages"][0])
 
-    def test_changed_source_or_text_does_not_inherit_protection(self):
+    def test_changed_review_pin_fails_closed(self):
         rel = self.add("a")
+        md = self.root / self.manifest[rel]["textPath"]
+        before = md.read_bytes()
         for policy in (self.review_policy(rel, source_sha="f" * 64),
                        self.review_policy(rel, text="previous corrected text")):
             with self.subTest(policy=policy):
+                result, calls = self.invoke(lambda *_: "Fresh transcription",
+                                            "--no-image-check", policy=policy, expected_exit=1)
+                self.assertEqual(calls, 0)
+                self.assertEqual(result[rel], self.manifest[rel])
+                self.assertEqual(md.read_bytes(), before)
+
+    def test_reviewed_non_arabic_pages_survive_targeted_force_with_unresolved_neighbor(self):
+        for grade, subject, provenance in (
+                ("grade-5", "science", {"ocrStatus": "source-reviewed"}),
+                ("grade-6", "mathematics", {"verifiedBy": "image"}),
+                ("grade-6", "english", {"reasons": ["direct-visual-transcription"]}),
+                ("grade-5", "social-studies", {"reasons": ["listed-corrections-applied"]}),
+        ):
+            with self.subTest(grade=grade, subject=subject, provenance=provenance):
+                rel = self.add(f"review-{subject}", count=2, grade=grade, subject=subject)
+                page = self.manifest[rel]["pages"][0]
+                page.update(method="vision-llm", quality="ok", **provenance)
                 md = self.root / self.manifest[rel]["textPath"]
-                md.write_text(ocr.render_markdown(rel, True, 1, {1: "native"}))
-                _, calls = self.invoke(lambda *_: "Fresh transcription",
-                                       "--no-image-check", policy=policy)
+                md.write_text(md.read_text().replace("\n\n## PDF page 1", "\n\nReviewed note.\n\n## PDF page 1", 1))
+                result, calls = self.invoke(lambda *_: "Fresh transcription",
+                                            "--source", rel, "--pages", "1-2", "--force",
+                                            "--no-image-check", policy=self.review_policy(rel))
                 self.assertEqual(calls, 1)
+                self.assertEqual(result[rel]["pages"][0], page)
+                self.assertEqual(ocr.parse_sections(md)[1], "native")
+                self.assertEqual(ocr.parse_sections(md)[2], "Fresh transcription")
+                self.assertIn("Reviewed note.", md.read_text())
+
+    def test_explicit_review_without_pin_does_not_run_ocr(self):
+        rel = self.add("manual", grade="grade-6", subject="english")
+        self.manifest[rel]["pages"][0].update(ocrStatus="source-reviewed", quality="check")
+        result, calls = self.invoke(lambda *_: "Replacement", "--force", expected_exit=1)
+        self.assertEqual(calls, 0)
+        self.assertEqual(result[rel], self.manifest[rel])
+
+    def test_review_only_can_compare_pinned_text_without_replacing_it(self):
+        rel = self.add("review", grade="grade-6", subject="science")
+        self.manifest[rel]["pages"][0].update(method="vision-llm", quality="ok", ocrStatus="verified")
+        md = self.root / self.manifest[rel]["textPath"]
+        original = md.read_bytes()
+        def compare(image, mime, model, transcription=None):
+            self.assertEqual(transcription, "native")
+            return "NONE"
+        result, calls = self.invoke(compare, "--source", rel, "--pages", "1", "--force",
+                                    "--check-only", policy=self.review_policy(rel))
+        self.assertEqual(calls, 1)
+        self.assertEqual(md.read_bytes(), original)
+        self.assertEqual(result[rel]["pages"][0]["imageCheck"]["result"], "none")
+
+    def test_checkpoint_refuses_intervening_review_edit(self):
+        rel = self.add("racing", count=2)
+        policy = self.review_policy(rel)
+        md = self.root / self.manifest[rel]["textPath"]
+        def cli(*_):
+            md.write_text(md.read_text().replace("native", "New human correction", 1))
+            return "Fresh transcription"
+        with self.assertRaisesRegex(ValueError, "Reviewed transcription protected"):
+            self.invoke(cli, "--force", "--no-image-check", policy=policy)
+        self.assertEqual(ocr.parse_sections(md)[1], "New human correction")
+        self.assertEqual(ocr.parse_sections(md)[2], "native")
+        self.assertEqual(json.loads(self.manifest_file.read_text())[rel], self.manifest[rel])
 
     def test_stale_materialized_source_is_not_hidden_by_review_pin(self):
         rel = self.add("a")
@@ -95,19 +153,15 @@ class VisionQueueTest(unittest.TestCase):
         self.assertEqual(result[rel], self.manifest[rel])
 
     def test_repository_reviewed_transcripts_stay_out_of_the_queue(self):
-        """Editing a reviewed page changes its hash, so its policy pin must be refreshed too."""
+        """Every explicit review and existing pin must match source and text."""
         manifest = json.loads((ocr.DEST / "manifest.json").read_text(encoding="utf-8"))
         policy = ocr.load_policy()
-        reviewed_tags = {"listed-corrections-applied", "direct-visual-transcription"}
-        exposed = {}
+        for rel in policy.get("sourceReviewedPages", {}):
+            self.assertIn(rel, manifest, "Reviewed source needs explicit reconciliation")
         for rel, record in manifest.items():
-            queued = {page["page"] for page in record["pages"]
-                      if reviewed_tags & set(page.get("reasons") or [])
-                      and ocr.page_matches(page, "claude-cli", None, True, targeted=True)}
-            missing = queued - ocr.source_reviewed_pages(policy, rel, record) if queued else set()
-            if missing:
-                exposed[rel] = sorted(missing)
-        self.assertEqual(exposed, {}, "Refresh sourceReviewedPages in docs/text/ocr-policy.json")
+            with self.subTest(source=rel):
+                claimed = extract.review_claims(policy, rel, record)
+                self.assertEqual(ocr.source_reviewed_pages(policy, rel, record), claimed)
 
     def test_two_sources_use_workers_in_parallel(self):
         a, b = self.add("a"), self.add("b")

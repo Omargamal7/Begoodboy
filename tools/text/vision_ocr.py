@@ -34,7 +34,8 @@ import urllib.request
 import zlib
 
 from arabic_qa import inspect_page
-from extract import DEST, ROOT, atomic, parse_sections, parse_section_text, resolve_text_path, sparse_text_path, hydrate_sparse_text
+from extract import (DEST, ROOT, atomic, parse_sections, resolve_text_path,
+                     hydrate_sparse_text, review_protection, preserve_reviewed_markdown)
 
 IMAGE_EXTS = {".png": "image/png", ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".webp": "image/webp"}
 SUPPORTED_OCR_EXTS = {".pdf", ".png", ".jpg", ".jpeg", ".webp"}
@@ -105,29 +106,8 @@ def load_policy():
 
 
 def source_reviewed_pages(policy, source_rel, record):
-    """Protect only the exact source and page text that were visually reviewed."""
-    entry = (policy.get("sourceReviewedPages") or {}).get(source_rel)
-    if not entry or not entry.get("sourceSha256") or entry["sourceSha256"] != record.get("sha256"):
-        return set()
-    source_path = ROOT / source_rel
-    # A materialized PDF can have changed before its manifest was refreshed.
-    if source_path.is_file():
-        with source_path.open("rb") as stream:
-            if hashlib.file_digest(stream, "sha256").hexdigest() != entry["sourceSha256"]:
-                return set()
-    md_path = resolve_text_path(source_rel, record["textPath"])
-    if sparse_text_path(md_path):
-        # Preserve dry-run behavior: read committed/staged text without hydration.
-        content = subprocess.check_output(
-            ["git", "show", ":" + md_path.relative_to(ROOT).as_posix()], cwd=ROOT,
-        ).decode("utf-8")
-        sections = parse_section_text(content)
-    else:
-        sections = parse_sections(md_path)
-    hashes = entry.get("pageTextSha256") or {}
-    return {page for page, section in sections.items()
-            if section and hashes.get(str(page)) ==
-            hashlib.sha256(section.encode("utf-8")).hexdigest()}
+    """Protect every explicitly reviewed page; mismatched pins fail closed."""
+    return review_protection(policy, source_rel, record)
 
 
 def parse_page_spec(spec):
@@ -685,7 +665,15 @@ def main():
             continue
 
         upcoming_page_set = upcoming_targets.get(source_rel) if args.from_upcoming else None
-        reviewed = set() if args.check_only else source_reviewed_pages(policy, source_rel, rec)
+        try:
+            reviewed = source_reviewed_pages(policy, source_rel, rec)
+        except ValueError as exc:
+            print(f"ERROR: {exc}", file=sys.stderr)
+            sys.exit(1)
+        if args.check_only:
+            # Image-only checks may inspect existing machine-verified text.
+            # The checkpoint still validates and preserves reviewed sections.
+            reviewed = set()
         matched_metas = []
         for pm in rec.get("pages", []):
             pnum = pm["page"]
@@ -769,8 +757,7 @@ def main():
         if source_rel not in dirty:
             return
         src_path, _, _, md_path, sections, rec, _ = states[source_rel]
-        manifest[source_rel] = rec
-        _checkpoint(source_rel, src_path, md_path, rec, sections, manifest, manifest_path)
+        _checkpoint(source_rel, src_path, md_path, rec, sections, manifest, manifest_path, policy)
         dirty.remove(source_rel)
 
     def check_settings(page_engine, page_model):
@@ -802,6 +789,9 @@ def main():
                 md_path = resolve_text_path(source_rel, rec["textPath"])
                 hydrate_sparse_text(md_path)
                 sections = parse_sections(md_path)
+                reviewed = source_reviewed_pages(policy, source_rel, rec)
+                if not args.check_only and reviewed.intersection(page_nums):
+                    raise ValueError("reviewed pages entered OCR queue; refusing to transcribe")
             except (OSError, ValueError, subprocess.SubprocessError) as exc:
                 failed_pages += len(page_nums)
                 print(f"ERROR: {source_rel}: {exc}", file=sys.stderr)
@@ -1102,11 +1092,15 @@ def _evaluate_page(pnum, raw_text, subject, provider, img_bytes, mime_type, chec
     }
 
 
-def _checkpoint(source_rel, src_path, md_path, rec, sections, manifest, manifest_path):
+def _checkpoint(source_rel, src_path, md_path, rec, sections, manifest, manifest_path, policy):
     md_out = render_markdown(source_rel, src_path.suffix.lower() == ".pdf", len(rec["pages"]), sections)
-    atomic(md_path, md_out)
+    # Validate against the old record and actual current text, not the newly
+    # generated metadata. Refuse a stale write even if a review flag drifted.
+    reviewed = source_reviewed_pages(policy, source_rel, manifest[source_rel])
+    atomic(md_path, preserve_reviewed_markdown(md_path, md_out, reviewed))
     qualities = {p["quality"] for p in rec["pages"]}
     rec["quality"] = "ok" if qualities == {"ok"} else "failed" if not qualities or qualities == {"failed"} else "check"
+    manifest[source_rel] = rec
     atomic(manifest_path, json.dumps(manifest, ensure_ascii=False, indent=2) + "\n")
 
 

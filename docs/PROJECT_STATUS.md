@@ -35,13 +35,23 @@ or use this probe to approve the output.
 
 ### Reviewed pages kept out of OCR
 
-`sourceReviewedPages` in `docs/text/ocr-policy.json` stops OCR from replacing
-reviewed text. A pin holds only while both the PDF and that page's text match
-their recorded SHA-256. It does not mark a page verified: quality and review
-flags stay in the manifest. The Grade 5 Arabic assessment book (74 pages) and
-the 27 textbook pages with open review exceptions are pinned this way. After
-correcting a pinned page, refresh its hash; `test_vision_ocr_queue.py` fails if
-a page tagged as reviewed in the manifest would be queued again.
+`sourceReviewedPages` in `docs/text/ocr-policy.json` protects source-reviewed
+text from automatic extraction and OCR, including targeted force runs, in
+both grades and every subject. Explicit page provenance (`source-reviewed`,
+`verifiedBy: image`, `sourceReview`, `direct-visual-transcription`, or
+`listed-corrections-applied`) must have a matching source and page-text
+SHA-256 pin. Machine-produced `ok`/`verified` alone is not manual review.
+All known explicit reviews and prior pins are covered (442 pages across
+nine sources); no quality or review flags are promoted by protection.
+Missing or changed pins stop the writer before replacement, not reopen the
+OCR queue. When correcting a reviewed page or changing the source, re-review
+it and deliberately refresh the appropriate hashes. The test checks every
+explicit review and pin, not just queue candidates. On a mixed-page write,
+the original preamble and reviewed sections are kept. An existing nonempty
+companion with no manifest record also stops native extraction; reconcile
+its provenance before admitting it to the manifest. This prevents a generated
+placeholder from replacing an unregistered manual transcription or note.
+Unreviewed pages remain eligible under the existing OCR policy.
 
 Independent offline Tesseract and PaddleOCR line-crop trials also failed the
 fidelity gate: they misstated or omitted printed vowel marks and, on new pages,

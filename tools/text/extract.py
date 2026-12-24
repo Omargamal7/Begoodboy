@@ -94,6 +94,104 @@ def parse_section_text(raw):
     return out
 
 
+# A machine-produced "ok"/"verified" is not a source review. These are
+# explicit provenance markers recorded by the existing manual review flows.
+MANUAL_REVIEW_REASONS = {"direct-visual-transcription", "listed-corrections-applied"}
+
+
+def explicitly_reviewed(page):
+    return (page.get("ocrStatus") == "source-reviewed"
+            or page.get("verifiedBy") == "image"
+            or bool(page.get("sourceReview"))
+            or bool(MANUAL_REVIEW_REASONS & set(page.get("reasons") or [])))
+
+
+def review_claims(policy, source, record):
+    entry = (policy.get("sourceReviewedPages") or {}).get(source) or {}
+    return ({p["page"] for p in record.get("pages", []) if explicitly_reviewed(p)}
+            | {int(n) for n in (entry.get("pageTextSha256") or {})})
+
+
+def review_protection(policy, source, record, *, source_digest=None):
+    """Fail closed on reviewed text drift; a missing pin is not permission to OCR."""
+    claimed = review_claims(policy, source, record)
+    if not claimed:
+        return set()
+    entry = (policy.get("sourceReviewedPages") or {}).get(source) or {}
+    hashes = entry.get("pageTextSha256") or {}
+    expected_sha = entry.get("sourceSha256")
+    def reject(reason):
+        raise ValueError(f"Reviewed transcription protected: {source}: {reason}. "
+                         "Re-review the source/page and update its pin deliberately")
+
+    if not expected_sha or expected_sha != record.get("sha256"):
+        reject("missing or changed source SHA-256 pin")
+    source_path = ROOT / source
+    if source_digest is None and source_path.is_file():
+        with source_path.open("rb") as stream:
+            source_digest = hashlib.file_digest(stream, "sha256").hexdigest()
+    if source_digest is not None and source_digest != expected_sha:
+        reject("source SHA-256 changed")
+    if source_digest is None and record.get("sourceBlob"):
+        # A sparse checkout must not bless an updated staged source with an old pin.
+        listing = output("git", "--literal-pathspecs", "ls-files", "-s", "--", source)
+        if not listing or listing.split()[1] != record["sourceBlob"]:
+            reject("staged source blob changed")
+
+    md_path = resolve_text_path(source, record["textPath"])
+    if sparse_text_path(md_path):
+        raw = output("git", "show", ":" + md_path.relative_to(ROOT).as_posix())
+    elif md_path.is_file():
+        raw = md_path.read_text(encoding="utf-8")
+    else:
+        reject("reviewed text file is missing")
+    sections = parse_section_text(raw)
+    section_numbers = [int(m.group(1)) for m in SECTION_RE.finditer(raw)]
+    manifest_pages = {p["page"] for p in record.get("pages", [])}
+    bad = sorted(n for n in claimed if n not in manifest_pages or n not in sections
+                 or section_numbers.count(n) != 1 or not hashes.get(str(n))
+                 or hashes[str(n)] != hashlib.sha256(sections[n].encode("utf-8")).hexdigest())
+    if bad:
+        reject("missing or changed page text pin(s) " + ", ".join(map(str, bad)))
+    return claimed
+
+
+def reject_unregistered_companion(source, prior_entry):
+    """Never treat a manually created, unregistered companion as disposable."""
+    if prior_entry:
+        return
+    target = resolve_text_path(source)
+    if target.is_file():
+        raw = target.read_text(encoding="utf-8")
+    elif sparse_text_path(target):
+        raw = output("git", "show", ":" + target.relative_to(ROOT).as_posix())
+    else:
+        return
+    if raw.strip():
+        raise ValueError(f"Existing transcription has no manifest record: {source}. "
+                         "Preserve it and reconcile its provenance before extraction")
+
+
+def preserve_reviewed_markdown(target, generated, protected):
+    """Keep original preamble and full reviewed section bytes on mixed-page writes."""
+    if not protected:
+        return generated
+    existing = target.read_text(encoding="utf-8")
+    old_matches = list(SECTION_RE.finditer(existing))
+    new_matches = list(SECTION_RE.finditer(generated))
+    old_sections = parse_section_text(existing)
+    new_sections = parse_section_text(generated)
+    if any(n not in old_sections or n not in new_sections
+           or old_sections[n] != new_sections[n] for n in protected):
+        raise ValueError(f"Refusing to overwrite or remove reviewed sections: {target}")
+    old_raw = {int(m.group(1)): existing[m.start():old_matches[i + 1].start()
+               if i + 1 < len(old_matches) else len(existing)] for i, m in enumerate(old_matches)}
+    return existing[:old_matches[0].start()] + "".join(
+        old_raw[int(m.group(1))] if int(m.group(1)) in protected else
+        generated[m.start():new_matches[i + 1].start() if i + 1 < len(new_matches) else len(generated)]
+        for i, m in enumerate(new_matches))
+
+
 def pdf_large_image_pages(path):
     """Return set of 1-based PDF page numbers containing a large embedded raster image."""
     if path.suffix.lower() != ".pdf":
@@ -162,20 +260,19 @@ def extract(path, digest, ocr_pages, prior_entry=None, run_ocr=False):
     sections, metadata = [], []
     relative = path.relative_to(ROOT)
     target = resolve_text_path(relative, (prior_entry or {}).get("textPath"))
+    reject_unregistered_companion(relative.as_posix(), prior_entry)
     hydrate_sparse_text(target)
 
-    # Preserve already-OCR'd pages when sha256 matches
+    policy_file = DEST / "ocr-policy.json"
+    policy = json.loads(policy_file.read_text()) if policy_file.is_file() else {}
+    protected = review_protection(policy, relative.as_posix(), prior_entry or {}, source_digest=digest)
+
+    # Preserve already-OCR'd pages when sha256 matches. Reviewed pages are
+    # also preserved even when a native extraction/OCR selection is changed.
     preserved_meta = {}
     preserved_text = {}
     if prior_entry and prior_entry.get("sha256") == digest:
         preserved_text = parse_sections(target)
-        policy_file = DEST / "ocr-policy.json"
-        policy = json.loads(policy_file.read_text()) if policy_file.is_file() else {}
-        reviewed = (policy.get("sourceReviewedPages") or {}).get(relative.as_posix(), {})
-        hashes = reviewed.get("pageTextSha256") or {}
-        protected = {num for num, text in preserved_text.items()
-                     if reviewed.get("sourceSha256") == digest and text and hashes.get(str(num)) ==
-                     hashlib.sha256(text.encode("utf-8")).hexdigest()}
         for p in prior_entry.get("pages", []):
             if p.get("page") in preserved_text and (
                     p.get("method") in ("ocr", "vision-llm")
@@ -202,7 +299,11 @@ def extract(path, digest, ocr_pages, prior_entry=None, run_ocr=False):
         sections.append(f"## {label} {number}\n\n{text}\n")
         metadata.append(dict(page=number, quality=quality, method=method, reasons=reasons))
 
-    atomic(target, f"# {relative.as_posix()}\n\n" + "\n".join(sections))
+    generated = f"# {relative.as_posix()}\n\n" + "\n".join(sections)
+    # Recheck at the write boundary (including any intervening manual edit).
+    protected = review_protection(policy, relative.as_posix(), prior_entry or {})
+    reject_unregistered_companion(relative.as_posix(), prior_entry)
+    atomic(target, preserve_reviewed_markdown(target, generated, protected))
     qualities = {p["quality"] for p in metadata}
     quality = "ok" if qualities == {"ok"} else "failed" if not qualities or qualities == {"failed"} else "check"
     return dict(sha256=digest, version=VERSION, textPath=target.relative_to(ROOT).as_posix(),
@@ -311,6 +412,14 @@ def main():
         print("true" if any(not reusable_sparse_entry(name, blob, excluded, old.get(name, {}))
                             for name, (blob, excluded) in sources.items()) else "false")
         return
+    # Preflight all protected tracked sources before writing any transcription.
+    # This also validates reviewed pages on the sparse-cache fast path.
+    policy_file = DEST / "ocr-policy.json"
+    policy = json.loads(policy_file.read_text()) if policy_file.is_file() else {}
+    for filename in sources:
+        review_protection(policy, filename, old.get(filename, {}))
+        reject_unregistered_companion(filename, old.get(filename, {}))
+
     dirty = set(output("git", "ls-files", "-m", "-z", "--", SOURCE_PATHSPEC, *FLAT_PATHSPECS).split("\0"))
     current = {}
     overrides = ROOT / "docs/indexes/overrides.json"
