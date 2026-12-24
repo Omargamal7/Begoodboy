@@ -23191,7 +23191,7 @@
     "sha256": "c49c98bbbaa07a6080b8c663fd99751929f895cc665f623888d2ad36cffc400f",
     "version": 2,
     "textPath": "grade-5/science/A03-ministry-science-grade-5-term-1-english-assessment-book.pdf.md",
-    "quality": "failed",
+    "quality": "check",
     "pages": [
       {
         "page": 1,
@@ -23211,259 +23211,793 @@
       },
       {
         "page": 3,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "[7 Week/Date line] | Week Date (no dotted fill) | Week …… / Date …… (dotted blanks) | count",
+            "[17 1a, first blank] | the inner muscle (relaxed / contracted) (no dotted blank) | the inner muscle ……… (relaxed / contracted) | count",
+            "[17 1a, second blank] | and its length become (longer / shorter) (no dotted blank) | and its length become ………………… (longer / shorter) | count",
+            "[19 1b, blank] | the inner muscle becomes (harder and bulges / less hard) (no dotted blank) | the inner muscle becomes ………………… (harder and bulges / less hard) | count"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 4,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "I did not count the dots on the dotted answer lines, so the dotted-line counts are unverified."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 5,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "5 | a. A joint that moves in one direction only: | dotted answer line follows the colon (not transcribed) | count",
+            "7 | b. A joint that moves in a circular motion in all directions: | dotted answer line follows the colon (not transcribed) | count",
+            "21 | observations | dotted answer line follows \"observations\" (not transcribed) | count",
+            "23 | b. The joint he used when bending at the waist | dotted answer line follows \"waist\" (not transcribed) | count"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 6,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "- Chapter number \"1\" in the orange circle, top-left | (not transcribed) | \"1\" | missing text",
+            "- Figure labels \"(A)\", \"(B)\", \"(C)\" with arrows on the skeleton diagram | (not transcribed) | \"(A)\", \"(B)\", \"(C)\" | missing text",
+            "- Header \"Science G5\" | transcription places it at the bottom (line 43) | printed at top-right in the orange bar | missing text (position only; the words match)",
+            "- Q1 answer dotted line, after \"connected?\" (line 5) | no dotted line | one dotted line | count",
+            "- Q2 answer dotted line, after \"daily life?\" (line 9) | no dotted line | one dotted line | count",
+            "- 3a and 3b answer lines (lines 13, 15) | no dotted leaders | dotted leaders after \"The joint:\" and \"The cartilage:\" | count",
+            "- 4a and 4b brackets (lines 19, 21) | \"( )\" | \"( ........................... )\" with a dotted leader inside each bracket | count",
+            "- Conclusion, second line (line 33-34) | one line, no second line | a second dotted line below \"Conclusion:\" | count",
+            "- Week and Date (line 25) | \"______\" | dotted leaders, short | mark",
+            "- (A), (B), (C) answer lines (lines 37, 39, 41) | \"______\" before and after \"its function\" | dotted leaders before \"its function\" and, after it, dotted leaders continuing past the end of the words | count",
+            "No letter, diacritic, look-alike, or word-ending differences were found in the printed text. Every printed sentence and heading matches the transcription word for word, and nothing in the transcription is missing from the page."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 7,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "[Week / Date blanks] | ____________ (underscore leaders) | dotted leader lines (short after \"Week\", longer after \"Date\") | mark"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 8,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "- 1. Line 21 | A dog's limbs | A dog’s limbs (curly apostrophe) | mark",
+            "- Header | (not in transcription) | Science G5 | missing text",
+            "- Dotted answer lines | (none in transcription) | 5 dotted answer lines: 3 after questions 1–3, 2 after Homework Q1 | count"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 9,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "Line 11 (header) | Human's elbow joint | Human’s elbow joint | mark (straight apostrophe vs. curly apostrophe)",
+            "Line 11 (header) | Dog's leg joint | Dog’s leg joint | mark (straight apostrophe vs. curly apostrophe)",
+            "I could not verify the exact number of dots in the answer-blank and \"Complete\" dotted lines (lines 19, 27 and the Week blank) at this image resolution, so those counts are unchecked."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 10,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "[Q1 / dotted blank after \"within\"] | `within ,` | `within .................... ,` | missing text",
+            "[Q1 / second dotted line on wrapped line] | (absent) | `....................` on the line below | missing text",
+            "[Q2 / parenthesized blank] | `( )` | `( ............................. )` | missing text",
+            "[Q3 / answer line below \"a single long bone.\"] | (absent) | full-width dotted answer line | missing text",
+            "[Q4 / answer line below \"able to contract?\"] | (absent) | full-width dotted answer line | missing text",
+            "[Q5 / answer line below \"wear.\"] | (absent) | full-width dotted answer line | missing text"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 11,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "- [header] | Science G5 | printed: \"Science G5\" at top right | missing text",
+            "- [header] | 2 | printed: large chapter number \"2\" in the blue circle at top left | missing text",
+            "- [Week line, l.5] | Week | printed: \"Week\" followed by a dotted fill-in line | missing text",
+            "- [Date line, l.6] | Date | printed: \"Date\" followed by a dotted fill-in line | missing text",
+            "- [l.21] | Stage number ( ) | printed: dotted fill-in line inside the parentheses | count (transcription shows an empty parenthesis with no dots; the printed answer line is present)",
+            "- [l.23–24] | blank line after \"pale brown?\" | printed: a full dotted answer line below question b | missing text",
+            "- [l.27] | ( ) | printed: dotted fill-in line inside the parentheses | count (transcription shows an empty parenthesis with no dots)",
+            "- [l.27] | life.... So who am I? | printed: \"life…. So who am I?»\" (single ellipsis character, not four periods) | mark",
+            "- [l.29] | Who am I? ( | printed: \"Who am I? ( ..................... )\" with a closing parenthesis | missing text (closing \")\" is absent)",
+            "- [l.29] | Who am I? ( | printed: dotted fill-in line inside the parentheses | count"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 12,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "- [3 / \"yar\"] | yar | year | letter",
+            "- [3 / dotted answer blank] | (______ underscores) | dotted answer line of roughly the same length | count (dot leader length not verified exactly)",
+            "- [after 11 / answer line] | (no line) | a full-width dotted answer line below \"sprout immediately? And why?\" | missing text",
+            "- [27 / header 3rd column] | Plant | \"……………… Plant\" (dotted blank before \"Plant\") | missing text",
+            "- [header badge] | (absent) | large circled \"2\" in the top-left corner | missing text"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 13,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "- [line 8 / Homework Q1 answer row] | no dotted answer line | 1 dotted answer line printed under \"Explain this statement…\" | count",
+            "- [line 10 / Homework Q2 answer rows] | no dotted answer lines | 2 dotted answer lines printed | count",
+            "- [line 12 / Homework Q3 answer rows] | no dotted answer lines | 2 dotted answer lines printed | count",
+            "- [line 14 / Homework Q4 answer row] | no dotted answer line | 1 dotted answer line printed | count",
+            "- [line 15 / separator] | no separator | orange dashed horizontal rule between Homework and the 2-2 section title | mark",
+            "- [line 24 / photograph block] | \"[Four photographs of birds: …]\" | no printed text; four photographs only, no caption | invented text (bracketed description, not printed)",
+            "- [line 26 / Classroom Q1 answer row] | no dotted answer line | 1 dotted answer line printed | count",
+            "All printed words, letters, headers (\"First term\", \"2-2 Animals and Temperature\"), and the page number (13) match the transcription."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 14,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "[line 1 / header] | (no header text) | \"Science G5\" running header and chapter number \"2\" | missing text",
+            "[line 2, 8, 10 / dotted answer lines] | blank lines, no dotted lines transcribed | five dotted lines printed: after item 2 (intro), after Homework item 1, after Homework item 2, a blue dotted rule below the table, and after Test item 3 | count"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 15,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "Differences found (letters and words match; the differences are in placeholder marks and answer-line counts):",
+            "- [line 11 / answer blank] | `( )` | `(......................)` dotted parenthesis | mark",
+            "- [line 23 / answer blank] | `( )` | `(......................)` dotted parenthesis | mark",
+            "- [line 9 / blank] | `____________________` underscore leader | dotted leader `.........................` | mark",
+            "- [line 21 / blank] | `____________________` underscore leader | dotted leader `.....................................` | mark",
+            "- [lines 4, 6, 16, 16, 18, 26 / answer lines] | no dotted answer lines transcribed | 6 printed dotted answer lines (1 after Test 1 item 4, 1 after Test 1 item 5, 2 after Test 2 item 4, 1 after Test 2 item 5, 1 after Test 3 item 3) | count",
+            "Checked with no difference: the header \"First term\", the \"Test (2)\" and \"Test (3)\" headings, the page number 15, and all item wording."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 16,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "[line 6 / dotted answer line after Q4] | (no dotted line transcribed) | 1 dotted line printed | missing text",
+            "[line 8 / dotted answer lines after Q5] | (no dotted lines transcribed) | 2 dotted lines printed | missing text",
+            "No letter, diacritic, look-alike, header, footer, or page-number differences. The header \"Science G5\", section number \"2\", both questions, and page number \"16\" match the image."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 17,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "Line 19 | ( ) | ( ..................................... ) | missing text (answer dotted line omitted)",
+            "Line 23 | \"3. Function of the two cotyledons:\" with no following dotted line | printed dotted answer line below the item | missing text",
+            "Line 29 | ( ) | ( .................................... ) | missing text (answer dotted line omitted)",
+            "Line 33 | **Reason:** (no dots) | \"Reason:\" followed by a dotted line on the same row | missing text",
+            "Line 34 | empty | second dotted line below \"Reason:\" | missing text",
+            "Words and letters match the image throughout, including « », the \"seed›s\" spelling, and the header and page number 17. I did not count the dots after \"Week\" and \"Date\" because I could not measure them reliably from the image."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 18,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "- [page / chapter marker \"3\"] | (absent) | printed large \"3\" in red circle, top left | missing text",
+            "- [line 32 / running header] | \"Science G5 — 18\" placed as a single footer line, with an em dash | \"Science G5\" is a red header bar at top right; \"18\" is a page number centered at bottom | placement, invented text (\"—\")",
+            "- [line 5, Q1 answer lines] | no dotted answer lines | two dotted answer lines below Q1 | missing text",
+            "- [line 7, Q2 answer lines] | no dotted answer lines | two dotted answer lines below Q2 | missing text",
+            "- [line 9, Q3 answer lines] | no dotted answer lines | two dotted answer lines below Q3 | missing text"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 19,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "- [3] | `( )` | `( .............................. )` (dotted answer leader) | missing text",
+            "- [12] | `1. Essential condition for germination:` | dotted answer leader after the colon | missing text",
+            "- [13] | `2. Nutritive element inside the seed:` | dotted answer leader after the colon | missing text",
+            "- [17] | `( )` | `( .............................. )` (dotted answer leader) | missing text",
+            "- [19] | `( )` | `( .............................. )` (dotted answer leader) | missing text",
+            "- [21] | `( )` | `( .............................. )` (dotted answer leader) | missing text",
+            "- [23] | `( )` | `( .............................. )` (dotted answer leader) | missing text",
+            "- [29] | no answer line | one full-width dotted answer line below 1a | count",
+            "- [31] | no answer line | one full-width dotted answer line below 1b | count",
+            "- [33] | no answer line | three full-width dotted answer lines below item 2 | count",
+            "The letters, diacritics, look-alike endings, headers (\"First term\"), and page number (\"19\") all match the image. The only differences are the dotted leaders and answer-line counts, which the transcription omits."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 20,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "1. [line 23 / \"seed's\"] | seed's (apostrophe) | seed›s (single right-angle mark) | mark",
+            "2. [top header] | (absent) | \"Science G5\" red header bar | missing text",
+            "3. [top-left badge] | (absent) | large red circle with \"3\" (chapter number) | missing text",
+            "4. [line 1–2 / item 3 answer lines] | no dotted answer lines | two dotted answer lines after item 3 | count",
+            "5. [line 3–4 / item 4 answer line] | no dotted answer line | one dotted answer line after item 4, plus a blue dotted separator line below it | count",
+            "6. [line 5 / \"Week\"] | Week ______ | Week ........ (dotted leader) | mark",
+            "7. [line 9 / Test 1 Q1] | ______ | dotted leader, followed by no answer line | count",
+            "8. [line 11 / Test 1 Q2] | (______) | (.......) dotted leader | mark",
+            "9. [line 13, 15, 17 / Test 1 Q3–Q5 answer lines] | no dotted answer lines | one dotted answer line under each of Q3, Q4 and Q5 | count",
+            "10. [line 21 / Test 2 Q1] | ______ | dotted leader, no answer line | count",
+            "11. [line 23 / Test 2 Q2] | (______) | (.......) dotted leader | mark",
+            "12. [line 25, 27 / Test 2 Q3–Q4 answer lines] | no dotted answer lines | one dotted answer line under each of Q3 and Q4 | count",
+            "13. [line 29 / page footer] | 20 | 20 (inside red circle) | none, matches",
+            "The printed text otherwise matches the transcription word for word, including \"its grow.\", \"seed experiments.\", \"(without water)?\" and \"starch?\"."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 21,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "[dotted answer rows (after item 5 first sentence, item 3, item 4, item 5, and two under \"Predict the results:\")] | not transcribed | 6 printed dotted answer lines | count / missing text"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 22,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "[Header / top] | (not in transcription) | \"Science G5\" printed in red bar | missing text",
+            "[Header / top] | (not in transcription) | red circle with chapter number \"3\" | missing text",
+            "[Answer lines after a. and b.] | (no dotted lines in transcription) | 2 dotted answer lines, one after a. and one after b. | count",
+            "[Between table and section 3-4] | (no dotted separator in transcription) | orange dashed horizontal divider line | count"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 23,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "7 | `Cup number: () because it provides:` | `Cup number: (......) because it provides: ..........` | missing text (dot fill in parentheses and on the answer line)",
+            "9 | `c. What does cup number (1) lack? ()` | `c. What does cup number (1) lack? (.....................)` | missing text (dot fill inside parentheses)",
+            "16 | `- Environment ()` | `- Environment (.....................)` | missing text (dot fill inside parentheses)",
+            "21 | `- The missing factor:` | `- The missing factor: ..........` | missing text (dotted answer line)",
+            "22 | `- Represents the seed:` | `- Represents the seed: ..........` | missing text (dotted answer line)",
+            "28 | `1. Briefly explain: ... two similar setups?` (no answer lines) | Two dotted answer lines follow the question | missing text (two dotted answer lines)"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 24,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "Differences between the image and the transcription (transcription line numbers in brackets). Dotted fill-in lines are the main omission.",
+            "- [13] to ___ (dotted line after \"relaxes to\") | (none) | dotted line | missing text",
+            "- [14] about ___ bones (dotted line after \"about\") | (none) | dotted line | missing text",
+            "- [15] allow ___ the body (dotted line after \"allow\") | (none) | dotted line | missing text",
+            "- [16] covered with ___, which (dotted line after \"with\") | (none) | dotted line | missing text",
+            "- [17] and ___ (dotted line after \"and\", plus a second dotted line on the next line) | (none) | dotted lines | count",
+            "- [18] temperature is ___ very much (dotted line after \"is\") | (none) | dotted line | missing text",
+            "- [19] to begin to ___»** (dotted line after \"to begin to\") | (none) | dotted line | missing text",
+            "- [20] state is called ___ process (dotted line after \"called\") | (none) | dotted line | missing text",
+            "- [21] food ___ inside it (dotted line after \"food\") | (none) | dotted line | missing text",
+            "- [22] need ___ to carry out (dotted line after \"need\") | (none) | dotted line | missing text",
+            "- [22] seed's | seed' (straight apostrophe) | seed’ (curly apostrophe) | mark",
+            "- [26] (___) | () | dotted line inside parentheses | missing text",
+            "- [27] (___) | () | dotted line inside parentheses | missing text",
+            "- [28] (___) | () | dotted line inside parentheses | missing text",
+            "- [5–7, page top] item 3 has two dotted answer lines and item 4 has one dotted answer line | none in transcription | three dotted lines | count",
+            "No letter-level differences were found in the words themselves. Headers, the page number \"24\", the \"3\" badge, \"Science G5\", and \"Monthly Exercise (1)\" all match."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 25,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "Checked in the requested order. All letters, diacritics, and the printed symbols (including the \"›\" in \"organism›s\") match. The header \"First term\" and page number \"25\" match. The only differences are in the answer-blank placeholders, which the transcription does not reproduce:",
+            "[Lines 3–11, parentheses for items 4–8] | ( ) | (.............................) | mark",
+            "[Lines 15–25, \"Give reasons\" answer lines] | no dotted-line rows transcribed | 6 dotted answer lines printed | count",
+            "[Lines 29–37, \"What happens if...?\" answer lines] | no dotted-line rows transcribed | 5 dotted answer lines printed | count"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 26,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "- [19 / Week and Date blanks] | ______ | dotted leader lines (…… ) | mark",
+            "- [19 / Date blank] | ______ | dotted leader line after \"Date\" | mark",
+            "- [5, 7, 9, 11, 13, 15 / after items 6–11] | no answer-line text present | 6 dotted answer lines (one under each of items 6–11) | count",
+            "- [1 / header] | \"Science G5\" | \"Science G5\" | none (matches; listed for completeness, no difference)"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 27,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "Line 3 | (no dotted-line rows in transcription) | 6 dotted answer lines printed (2 after item 2, 1 each after 2a, 2b, 2c, and 3) | count"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 28,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "Three differences, all in the answer-space dotted lines and one dot count. The printed text otherwise matches the transcription.",
+            "[line 15 / answer lines after the \"Simulating «Light Lab»\" paragraph] | no dotted answer lines | two dotted answer lines are printed below the paragraph | missing text",
+            "[line 34 / \"Cup No. (...............)\"] | 15 dots inside the parentheses | about 11 dots printed (estimate from the 1407px-wide display) | count",
+            "[line 36-37 / answer line after item b] | no dotted answer line | one dotted answer line is printed below item b | missing text",
+            "I could not verify the \"t\" in \"moist\" (line 28) at this resolution, so I did not list it as a difference."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 29,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "[3 / c. answer line] | (no dotted line in transcription) | 1 dotted answer line printed below item c | count",
+            "[9 / Q1 answer line] | (no dotted line in transcription) | 1 dotted answer line printed below question 1 | count",
+            "[22 / Date field] | (no dotted blank in transcription) | dotted blank printed in the name box and after \"Date\" | count",
+            "[28 / debate answer line] | (no dotted line in transcription) | 1 dotted answer line printed below the debate question | count",
+            "[42 / Expected result] | (no dotted line in transcription) | dotted answer line printed after \"Expected result:\" | count",
+            "All letters, diacritics, marks, look-alike letters and word endings match the image. The headers (\"First term\", \"4-2: Fertilizer and Growth\", \"Homework Performance\", \"Classroom Performance\"), the table headers and rows, and the page number 29 also match. Nothing in the transcription is absent from t"
+          ],
+          "truncated": true,
+          "reportLineCount": 6
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 30,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "Differences between the image and the transcription:",
+            "- [line 27] Week | Week ...................... (dotted fill after \"Week\") | missing text",
+            "- [lines 9, 11, 21, 23–25, 31, 33, 35, 37, 39] dotted answer lines | none in transcription; the page prints 9 dotted lines (after 1a, 1b, the blue separator after 2c, the Week field, Q1 short line, Q3, Q4, Q5, plus the Q2 bracket) | count",
+            "- [line 33] (.....................) | (.....................) | count (the transcription's dot count inside the bracket is not verified against the image; the image shows a bracket with dots)",
+            "No letter, diacritic, look-alike, or word-ending differences found. Header (\"4\", \"Science G5\") and footer (\"30\") match. No invented text found."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 31,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "- line 7 (Test 2, item 2) | `( )` | `(.....................)` | missing text (dotted fill inside the brackets)",
+            "- line 9 (Test 2, item 3) | `soil.»` | `soil.».` | mark (trailing period after the closing guillemet)",
+            "- line 19 (Test 3, item 2) | `( )` | `(......................)` | missing text (dotted fill inside the brackets)",
+            "- line 5 (Test 2, item 1) | `\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_` | dotted fill, about 28 dots | count (blank length is a fixed placeholder, not the printed dot run)",
+            "- line 17 (Test 3, item 1) | `\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_` | dotted fill, about 20 dots | count (same placeholder issue)",
+            "- lines 9, 11, 13 (Test 2, items 3–5) | no line | one dotted answer row after each item | missing text (3 dotted answer rows)",
+            "- lines 21, 23, 25 (Test 3, items 3–5) | no line | one dotted answer row after each item | missing text (3 dotted answer rows)",
+            "Everything else matches: all words, letters, and guillemets in the question text, the \"First term\" header, the \"Test (2)\" and \"Test (3)\" titles, and the page number 31."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 32,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "- [line 17-18 / (1), (2) answer lines] | (1) (2) with no leader | dotted leader after each label, 2 lines | missing text",
+            "- [line 24-27 / (1)-(4) answer lines] | (1) (2) (3) (4) with no leader | dotted leader after each label, 4 lines | missing text",
+            "- [line 33 / answer line] | no answer line | dotted answer line below question 1 | missing text",
+            "- [line 43 / answer line] | no answer line | dotted answer line below question 3 | missing text",
+            "- [figure 1 / callouts] | no callouts | printed \"(1)\" and \"(2)\" beside the top flower image | missing text",
+            "- [figure 2 / callouts] | no callouts | printed \"(1)\", \"(2)\", \"(3)\", \"(4)\" on the lower flower image | missing text",
+            "- [line 7 / Week and Date fields] | \"Week ............ Date ............\" | Week and Date each have a dotted leader; the dot counts are not verifiable at this resolution | count (unverified)"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 33,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "- [line 9] | - (hyphen bullet) | • (bullet) | mark",
+            "- [line 21] | - (hyphen bullet) | • (bullet) | mark",
+            "- [line 25] | - (hyphen bullet) | • (bullet) | mark",
+            "- [diagram labels (1)–(8)] | not transcribed | printed as callout labels on the microscope image | missing text"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 34,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "I checked every printed line against the transcription, including the header \"5 Science G5\" and the page number \"34.\" The letters, marks, and word endings all match, including the literal \"\\times\" in Test (2) Q1. The transcription does not add any text that isn't printed, and the item counts (two li",
+            "The only thing I didn't compare exactly is the length of the dotted answer blanks, such as the one after \"Week\" and the ones after each question. The transcription uses shorter dot runs than the image shows. That is a layout difference, not a text difference, so I didn't count it."
+          ],
+          "truncated": true,
+          "reportLineCount": 2
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 35,
@@ -23715,7 +24249,40 @@
       }
     ],
     "pageMap": null,
-    "ocrPages": [],
+    "ocrPages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+    ],
     "sourceBlob": "d85ff4407be37dc933ef0be18df2feff19f2f4b6"
   },
   "grade-5/science/B01-ministry-science-grade-5-term-1-2026-2027-english-textbook.pdf": {
