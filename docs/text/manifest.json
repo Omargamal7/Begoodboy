@@ -11604,11 +11604,18 @@
       },
       {
         "page": 86,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "verified"
       },
       {
         "page": 87,
@@ -11810,6 +11817,7 @@
       32,
       48,
       74,
+      86,
       113
     ],
     "sourceBlob": "fc756a5615704c278b14f11c81950705cad50371"
