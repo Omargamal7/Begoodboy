@@ -5817,251 +5817,640 @@
       },
       {
         "page": 37,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "2 (item 6) | ( ) on the same line as the sentence | ( ) on its own line below the sentence | mark (placement only)"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 38,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "I compared every line of the transcription against the page image. The English headings, body text, and notes match, as do the Arabic captions, the Arabic paragraphs, the four numbered input devices, and the page footer \"38 ICT Prim. 5 – First Term.\" The faint background text behind the page is blee"
+          ],
+          "truncated": true,
+          "reportLineCount": 1
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 39,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "[11 / \"main place\"] | no underline | underlined | mark",
+            "[17 / \"save\" and \"transfer\"] | no underline | both underlined | mark",
+            "[sidebar / \"Lesson 5\"] | absent | printed vertically on the right edge | missing text"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 40,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "The image is the same page as the transcription, and every word matches. The differences are all marks, numerals, or the Unit tab. I found no letter, diacritic, or word-ending differences.",
+            "[30] | Organize them inside the folder by date or event. | \"date\" and \"event\" are underlined | mark",
+            "[18] | **1 Creating a folder:** | circled numeral \"1\" in pink | mark",
+            "[22] | **2 Naming files:** | circled numeral \"2\" in pink | mark",
+            "[25] | **3 Moving files:** | circled numeral \"3\" in pink | mark",
+            "[28] | **4 Saving photos and videos:** | circled numeral \"4\" in pink | mark",
+            "[34] | 1 إنشاء المجلدات | circled numeral \"1\" | mark",
+            "[37] | 2 تسمية الملفات | circled numeral \"2\" | mark",
+            "[39] | 3 نقل الملفات | circled numeral \"3\" | mark",
+            "[41] | 4 حفظ الصور والفيديو | circled numeral \"4\" | mark",
+            "[Sidebar, p.1] | (not in transcription) | vertical red tab reading \"Unit\" with a circled \"1\" | missing text",
+            "[43] | ICT Prim. 5 - First Term | dash may be an en dash (\"–\") in print | mark (low confidence, the image is small)"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 41,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "Compared the image against the transcription, checking letters and marks first, then look-alikes, counts, headers, footers, and extra text. The Arabic text, English steps, table, header, and footer all match.",
+            "- [line 9] | \"...with the name \"New Folder\".\" | printed \"Nev\" is visible, then the screenshot covers the rest | missing text (obscured, cannot verify \"Folder\")",
+            "- [line 13] | \"A main folder can contain...\" (no underline marked) | \"main folder\" is underlined in print | mark",
+            "- [sidebar, right edge] | not transcribed | vertical \"Lesson 5\" tab is printed | missing text",
+            "- [top-left margin] | not transcribed | faint \"5\" near the top-left edge, possibly bleed-through from the reverse side | missing text (uncertain)",
+            "I did not count faint background show-through (e.g., the ghosted \"Choose the correct answer\" text and other lines behind the table and steps) as printed text on this page."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 42,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "verified"
       },
       {
         "page": 43,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "Line 9 (Arabic parenthetical) | `مدينة نصر 2026` | `مدينةنصر2026` (no space visible) | letter (spacing)",
+            "Sidebar tab \"Lesson 5\" (right margin) | not in transcription | printed \"Lesson 5\" | missing text"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 44,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "verified"
       },
       {
         "page": 45,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "- [dotted lines, items 1–4] | transcription has no answer lines | printed: 4 dotted answer lines (after items 1, 2, 3, 4) | count",
+            "- [footer, bottom right] | transcription has no footer | printed: a faint line of small text, illegible at this resolution | missing text",
+            "The title, instruction line, the four picture labels (QR Code, Flash memory, HDD, Web camera), and the four item sentences match the image letter for letter, including punctuation and hyphens."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 46,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "verified"
       },
       {
         "page": 47,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "[Lesson 6 tab] | (not transcribed) | \"Lesson 6\" vertical tab, with the circled 6, on the right margin | missing text",
+            "[line 36] | 1 Click on the cell you want to set a formula in. | Step number is a filled circled numeral ❶, not a plain \"1\" | mark",
+            "[line 37] | 2 Type \"=\" in this cell. This tells Excel you are creating a formula. | Step number is a filled circled numeral ❷, not a plain \"2\" | mark"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 48,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "- Line 1 (side tab) | transcription has no \"Unit 1\" | printed: vertical \"Unit\" with a circled \"1\" on the red side tab | missing text",
+            "- Line 20 (screenshot ribbon) | transcription: \"[Screenshot… Ribbon labels are too small to transcribe reliably.]\" | printed: legible ribbon labels such as \"Get External Data\", \"Refresh All\", \"Queries & Connections\", \"Sort\", \"Filter\", \"Text to Columns\", \"Flash Fill\", \"Remove Duplicates\", \"Data Valid",
+            "- Table, right of \"Closed network\" row (approx. y≈1640) | transcription has no such text | printed: faint show-through of \"You can set a formula to\" (likely bleed-through from the reverse side, not clearly printed on this page) | missing text (uncertain)",
+            "All other lines match the image: the formula examples (lines 5–8), the notes in English and Arabic (lines 12–16), the section heading (line 18), the instruction line and its Arabic translation (lines 22–24), the vocabulary table (lines 28–34, including Arabic column), the table header, and the foote"
+          ],
+          "truncated": true,
+          "reportLineCount": 4
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 49,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "verified"
       },
       {
         "page": 50,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "The transcription matches the printed page in every question, option, parenthetical, the header, and the footer (\"ICT Prim. 5 - First Term\" and page number 50). I did not find any letter, mark, count, or invented-text differences.",
+            "There is a small dark speck above the \"o\" in \"formula\" in question 16. It looks like a scan artifact rather than a printed diacritic, so I did not list it."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 51,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "Line 3 (item 20 leader) | `.........` (9 dots) | about 25 dots, from the display width (approximate) | count",
+            "Line 12 (item 21 leader) | `......` (6 dots) | about 20 dots, from the display width (approximate) | count",
+            "The letters, diacritics, Arabic annotations, item numbering, option labels, header, and footer all match the image. The two dot counts are visual estimates because the leaders are too fine to count exactly at this resolution, so treat them as likely differences to confirm at higher zoom."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 52,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "Caveats, which are not text differences: the transcription uses underscores and \"1.\" numbering where the page shows dotted lines and circled numbers. The Arabic annotations on items 2 and 3 are low-resolution, so I couldn't confirm the order of the Arabic text and \"2025\" against the image with certa"
+          ],
+          "truncated": true,
+          "reportLineCount": 1
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 53,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "Line 1 of the title is a logo, so I've treated \"Play with PONY\" as a header, not a difference.",
+            "[footer / page number] | (absent) | \"52 ... ICT Grade 5 ... Pupil book\" (small, faint, partly illegible at this resolution; I can't read it exactly) | missing text"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 54,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "I could not verify the exact dotted-line lengths (the blanks in items 1, 2, 3, 4, 5, 6, and 7 of section 1). They look consistent with the transcription at this resolution, but I did not count them precisely."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 55,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "verified"
       },
       {
         "page": 56,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "verified"
       },
       {
         "page": 57,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "Line 5 | 1. | ① | mark",
+            "Line 6 | 2. | ② | mark",
+            "Line 7 | 3. | ③ | mark",
+            "Line 8 | 4. | ④ | mark",
+            "The other differences were checked and none found: the letters, diacritics, and word endings in the table and Lesson 2 match, the row and item counts match, and the header and footer (\"ICT Prim. 5 – First Term 57\") match. The transcription does not include the faint ghosted background text, which is"
+          ],
+          "truncated": true,
+          "reportLineCount": 5
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 58,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "Notes, not counted as differences:",
+            "- The footer dash between \"Prim. 5\" and \"First Term\" may be an en dash (–) in the image, while the transcription has a hyphen (-). The image is too small to be sure.",
+            "- Faint show-through text from the reverse side is visible behind the table header and near the top of the Solution column. It is not printed content on this page, so I did not list it."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 59,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "[32 / footer] | ICT Prim. 5 - First Term 59 | ICT Prim. 5 – First Term 59 (dash appears to be an en dash, not a hyphen; low confidence) | mark",
+            "[Flash Memory icon / missing] | (no \"USB\" text in transcription) | USB (printed on the drive icon beside line 17) | missing text",
+            "All other lines match the image: the letters, diacritics, list counts (4 input devices, 2 storage devices, 3 bullets, 2 folder steps), the header \"SUMMARY of Unit 1\", \"Lesson 5\", and the underlined \"subfolders.\" I did not count the faint show-through text from the reverse side (e.g., the ghosted \"Le"
+          ],
+          "truncated": true,
+          "reportLineCount": 3
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 60,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "Line 25 is the only difference I found in the transcription's text. The other differences are in the image's faint background, not the printed page.",
+            "[25 / caption] | (Illustration caption: INTRANET (SCHOOL NETWORK)) | INTRANET (SCHOOL NETWORK) appears only as the curved banner inside the illustration; no caption is printed | invented text (the \"Illustration caption:\" label is not printed)",
+            "Not transcribed, and I judged it not printed on this side: faint show-through near the top right (a mirrored \"Lesson 5\") and faint ghosting around y≈1260. These look like bleed-through from the reverse side, not print."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 61,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "verified"
       },
       {
         "page": 62,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "I compared the transcription against the page image in the order you specified. Every letter, mark, and word matches, including the Column A and Column B entries, the four multiple-choice questions and their options, the exam-year tags, the \"Model Exam 2\" banner, and the \"62 ICT Prim. 5 – First Term"
+          ],
+          "truncated": true,
+          "reportLineCount": 1
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 63,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "Faint show-through text from the reverse side (such as \"d. Internet\" and \"Complete the ... Network - Internet - LAN\") is visible in the image but is not printed on this page, so it is not counted as a difference."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 64,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "[footer / page number] | (absent) | \"64\" and \"ICT Prim. 5 – First Term\" | missing text",
+            "[5 (last line) / end of line] | \"called ..........................\" (no final period) | \"called ........................ .\" with a period after the dotted line | mark"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 65,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "- [header / line 0] | (not in transcription) | \"REVISION on Unit 1\" | missing text",
+            "- [title / line 0] | (not in transcription) | \"Model Exam 4\" | missing text",
+            "- [section 1 / line 1] | \"## Choose the correct answer:\" | red circled \"1\" section marker precedes heading, not transcribed | missing text",
+            "- [section 2 / line 14] | \"## Put (✔) or (✘):\" | red circled \"2\" section marker precedes heading, not transcribed | missing text"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 66,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "Line 1 is the page header, and the transcription omits the footer:",
+            "footer / page number (line 1-36 region, end of page) | (absent) | \"66 ICT Prim. 5 – First Term\" | missing text"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 67,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "verified"
       },
       {
         "page": 68,
@@ -6073,11 +6462,26 @@
       },
       {
         "page": 69,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "The transcription matches the printed page on every line I checked: the lesson title, all English and Arabic body text, the numbered lists, the NOTE box label, the \"2 Use strong and unique passwords\" heading, and the footer \"ICT Prim. 5 – First Term 69\".",
+            "Two things I did not count as differences:",
+            "- The faint, ghosted text at the top right and along the right edge is show-through from the opposite side of the page, so I left it out.",
+            "- The circled list numerals in the image are transcribed as plain digits (1, 2, 3, 4). That is a formatting choice, not a difference in the text."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 70,
@@ -6905,7 +7309,39 @@
       33,
       34,
       35,
-      36
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      69
     ],
     "sourceBlob": "0a25976e50b8cd1687e3acafa7527e92c4935ed8"
   },

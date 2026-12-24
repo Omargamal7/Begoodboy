@@ -1183,127 +1183,1188 @@ Go through potential solutions.
 
 ## PDF page 37
 
+# Test Yourself on Lessons 3&4
 
+## 1 Choose the correct answer:
+
+1. The intranet is a/an ______________ network. (الدقهلية - بلقاس 2024)
+   - a. public  b. WWW  c. open  d. closed
+2. ______________ is/are one of the Internet of Things devices. (القاهرة - المستقبل 2024)
+   - a. Digital refrigerators  b. Watches  c. Cars  d. WWW
+3. If there is no Internet connection, check if the ______________ is connected first.
+   - a. app  b. computer  c. router  d. camera
+4. One solution for the problem of slow downloads is to ______________.
+   - a. download the program  b. restart the computer
+   - c. delete the program  d. prize
+5. To use the Internet in your home, you need ______________. (الإسكندرية - المنتزه ثان 2025)
+   - a. a computer or mobile phone  b. a router
+   - c. a service provider  d. all of them (القاهرة - الشروق 2024)
+6. A weak Wi-Fi signal affects the ______________.
+   - a. video conference  b. storage space
+   - c. graphic storage  d. keyboard speed
+7. The first step in the problem-solving process is to ______________.
+   - a. identify the problem  b. plan a solution
+   - c. try the solution  d. review the solution (شبين الكوم 2026)
+
+## 2 Put (✔) or (✘):
+
+1. IoT technology enables wireless data transfer between devices. ( )
+2. Restarting the router can fix the slow download speed. ( )
+3. The Internet is an open network. ( )
+4. A LAN may consist of a computer connected to a printer. ( )
+5. The World Wide Web (WWW) is a closed network. (القاهرة-الشروق 2024) ( )
+6. Scientists use emails only to share their discoveries and researches. ( )
+7. The intranet is a public and open network. ( )
+8. A Bluetooth speaker is an example of the Internet of Things. ( )
+
+(الجيزة - الشيخ زايد 2024)
+
+ICT Prim. 5 – First Term 37
 
 ## PDF page 38
 
+# Lesson 5: Digital Files and How to Deal with Them
 
+»» We can find information from:
+
+| 1 QR Codes | 2 Libraries | 3 Trusted websites |
+|---|---|---|
+| ![QR code image](image) | ![Libraries image](image) | ![Egyptian Knowledge Bank logo](image) |
+| رمز الاستجابة السريعة | المكتبات | مواقع الإنترنت الموثوقة |
+
+»» **Note:** QR Code: It helps us access the information easily and quickly by scanning the code with a camera phone.
+
+»» يساعدنا رمز الاستجابة السريعة في الوصول إلى المعلومات بسهولة وبسرعة عن طريق مسح الرمز باستخدام هاتف مزود بكاميرا.
+
+## Computer Accessories (Input Devices)
+
+»» A computer can be connected to devices that help us perform tasks.
+
+»» These devices are called accessories.
+
+»» Examples: Input devices, such as:
+
+1 Keyboard  2 Microphone
+3 Scanner  4 Web camera
+
+**Note:** A scanner: It is used to save images and documents on a computer.
+
+**الأجهزة الملحقة (وحدات الإدخال):**
+
+«« يتم توصيل جهاز الكمبيوتر بأجهزة أخرى تساعدنا على إنجاز المهام، وهذه الأجهزة نسميها الملحقات.
+
+«« ومن أمثلة وحدات الإدخال: لوحة المفاتيح والميكروفون والماسح الضوئي وكاميرا الويب.
+
+«« يستخدم الماسح الضوئي لإدخال صور ومستندات إلى الكمبيوتر.
+
+38 ICT Prim. 5 – First Term
 
 ## PDF page 39
 
+# Digital Files and How to Deal with Them
 
+**Storage Devices:**
+
+- After the data entry stage, the computer processes the data.
+- When we finish preparing our files, we need to save the files so we don't lose them.
+- Files can be saved on:
+
+**1 A Hard Disk Drive (HDD):**
+
+- The main place for saving files on the computer.
+- It has a very large storage capacity to save all your files.
+
+**2 A Flash Memory:**
+
+- It is a small portable device that can be connected to the computer.
+- It is used to save and transfer the files to another device.
+- Unsing a flash memory from someone you don't know can be dangerous. It may contain viruses or steal your personal information.So, never connect an unknown flash drive to your computer or mobile phone.
+- Always use a flash memory from a trusted person. Before using flash memory, scan it with an updated antivirus program to make sure it is safe.
+
+أجهزة التخزين: بعد إدخال البيانات ومعالجتها على جهاز الكمبيوتر، نحتاج إلى حفظ ملفاتنا حتى لا نفقدها ويتم
+
+حفظ البيانات على:
+
+القرص الصلب: هو المكان الرئيسي لحفظ الملفات داخل الكمبيوتر، ويتميز بمساحة تخزينية كبيرة جدًا تحفظ كل الملفات.
+
+ذاكرة الفلاش: هو جهاز صغير متنقل بإمكان توصيله بالحاسب الآلي، ويستخدم لحفظ ملفاتك ونقلها إلى أي جهاز آخر.
+
+عزيزي الطالب؛ استخدام flash memory مجهولة المصدر قد يعرض الأجهزة والبيانات لخطر الفيروسات أو سرقة المعلومات، لذلك يجب تجنب توصيل أي وحدة تخزين غير معروفة بجهازك الحاسوب أو الهاتف. من الضروري استخدام flash memory موثوقة ومن أشخاص معروفين، وفحصها ببرنامج مكافحة فيروسات محدث قبل فتح الملفات الموجودة عليها.
+
+ICT Prim. 5 – First Term 39
 
 ## PDF page 40
 
+# The Role of Technology in Our Lives
 
+## Organizing Information:
+
+>> Organizing information on the computer is like organizing books in a library.
+
+>> إن تنظيم المعلومات على الكمبيوتر يشبه تنظيم الكتب في المكتبة.
+
+### File Management
+
+- It means creating folders and putting each type of file in the right place.
+- This makes it easy to find files quickly.
+
+إدارة الملفات: تعني إنشاء مجلدات ووضع كل نوع من الملفات في مكانه الصحيح. وهذا يسهل العثور على الملفات بسرعة.
+
+>> The operating system (such as Windows) helps us in file management by:
+
+**1 Creating a folder:**
+- A folder is like a box where you can store similar files.
+- Example: Create a folder called "**Family Photos**" to keep all your photos, or "School Homework" for your assignments.
+
+**2 Naming files:**
+- Give a clear name for the files so their content is easy to recognize.
+
+**3 Moving files:**
+- Files can be moved from one place to another on the computer.
+
+**4 Saving photos and videos:**
+- Using the web cam to take photos and videos, then save them in a special folder such as "Photos and Videos"
+- Organize them inside the folder by date or event.
+
+يساعدنا نظام التشغيل (مثل ويندوز) في إدارة الملفات من خلال:
+
+1 إنشاء المجلدات: المجلد مثل الصندوق، يمكنك وضع ملفات متشابهة داخله.
+مثل: أنشئ مجلدًا باسم "صور العائلة" لحفظ جميع صورك، أو "واجبات المدرسة" لواجباتك.
+
+2 تسمية الملفات: يجب أن نختار اسمًا واضحًا للملفات ليسهل التعرف على محتواها.
+
+3 نقل الملفات: يمكن نقل الملفات من مكان لآخر داخل الكمبيوتر.
+
+4 حفظ الصور والفيديو: يمكن استخدام كاميرا الويب لالتقاط الصور أو الفيديوهات وحفظها داخل مجلد خاص (مثل "صور وفيديوهات") وتنظيمها حسب التاريخ أو الحدث.
+
+40 ICT Prim. 5 - First Term
 
 ## PDF page 41
 
+# Digital Files and How to Deal with Them
 
+## Steps to Create a New Folder
+
+1. Go to the place where you want to create the folder (e.g., Desktop, Documents, or Pictures).
+2. **Right click** on any empty space.
+3. A menu will appear. Click on **New**.
+4. Another menu will appear. Choose **Folder**.
+5. A new folder will appear with the name "New Folder".
+6. Type the name you want for the folder, for example: "Math Homework" or "Family Photos".
+7. Press **Enter** on the keyboard to confirm the name.
+
+**Note:** A main folder can contain one or more **subfolders**.
+
+خطوات إنشاء مجلد جديد:
+
+1. اذهب إلى المكان الذي تريد إنشاء المجلد فيه (مثل سطح المكتب، أو المستندات، أو الصور).
+2. اضغط بزر الفأرة الأيمن في أي مساحة فارغة.
+3. ستظهر قائمة، ضع مؤشر الفأرة على كلمة جديد (New).
+4. ستظهر قائمة فرعية أخرى، اختر منها مجلد (Folder).
+5. سيظهر المجلد الجديد باسم مؤقت "مجلد جديد" (New Folder).
+6. اكتب الاسم الذي تريده مثل "واجبات الرياضيات" أو "صور العائلة."
+7. اضغط على زر Enter من لوحة المفاتيح لتثبيت الاسم.
+
+ملاحظة: يمكن أن يحتوي المجلد الرئيسي على مجلد فرعي واحد أو أكثر.
+
+## أهم الكلمات والمصطلحات
+
+| English | Arabic | English | Arabic |
+|---|---|---|---|
+| QR Code | رمز الاستجابة السريع | Main folder | ملف رئيسي |
+| Libraries | المكتبات | Subfolder | ملف فرعي |
+| Access | الوصول | Button | زر |
+| Scanner | الماسح الضوئي | Take a photo | يلتقط صورة |
+
+ICT Prim. 5 - First Term 41
 
 ## PDF page 42
 
+# Exercises on Lesson 5
 
+**1** Choose the correct answer:
+
+1. You can get information from the ............................
+   a. school library   b. websites   c. QR Codes   d. all of them
+
+2. A ............................. is used to input pictures and files on the computer.
+   a. keyboard   b. printer   c. scanner   d. CPU
+
+   (القاهرة - مصر القديمة 2024)
+
+3. We can share and store information using a/an ....................... .
+   a. flash memory   b. HDD   c. keyboard   d. both a and b
+
+   (القليوبية 2025)
+
+4. The ............................ is the main place for saving the files on the computer.
+   a. hard disk drive   b. router   c. scanner   d. box
+
+5. You can organize files on your device using ........................... .
+   a. folders   b. copy   c. paste   d. limited space
+
+   (الإسكندرية - المنتزه ثانٍ 2025) (الإسكندرية - وسط 2026)
+
+6. The ....................... is used to insert images and use them later. (الجيزة - الهرم 2024)
+   a. keyboard   b. printer   c. microphone   d. scanner
+
+7. When you click on .............................. then "Folder", a folder is created.
+   a. Exit   b. Save   c. New   d. File
+
+   (القاهرة - الشروق 2025) (الاسماعيلية 2026)
+
+8. To create a main folder, press ............................, then select "New Folder".
+   a. right click   b. left click   c. both a and b   d. none of them
+
+9. We can create a main folder and add ........................... to it.
+   a. subfolders   b. printers   c. deleted folder   d. speakers
+
+10. The folder on your computer can contain ............................ .
+    a. images and video files   b. paper books
+    c. paper letters   d. pens and printed pictures
+
+(القاهرة - شرق مدينة نصر 2026)
+
+ICT Prim. 5 – First Term
+42
 
 ## PDF page 43
 
+# Digital Files and How to Deal with Them
 
+**11** .............................. is one of the ways used to save and store information.
+
+a. Keyboard  b. Printer  c. Flash memory  d. Screen
+
+(الإسكندرية - شرق 2026) (الجيزة - 6 أكتوبر 2026) (القاهرة - المعادي 2026) (الإسكندرية - وسط 2026)
+
+(القاهرة - شرق مدينة نصر 2026) (المنوفية - شبين الكوم 2026) (الإسكندرية - برج العرب 2026) (الإسكندرية - وسط 2026)
+
+(الإسكندرية - منتزه ثان 2026) (الإسكندرية - منتزه أول 2026)
+
+**12** Using a flash memory device from an unknown source may lead to ......................
+
+a. file theft  b. repairing the printer
+c. connecting devices safely  d. protecting your computer from viruses
+
+## 2 Put (✔) or (✘):
+
+**1** A QR Code is used to get information quickly. (الإسكندرية - وسط 2025) ( )
+
+**2** Files can be saved on a flash memory or a hard disk drive. ( )
+
+**3** [icon] The main folder can contain one or more subfolders. ( )
+
+(سوهاج 2025) (الإسكندرية - شرق 2026) (الإسكندرية - منتزه ثان 2026) (المنوفية - شبين الكوم 2026)
+
+**4** The operating system helps in file management. ( )
+
+**5** You can add a main folder inside subfolders to manage files. ( )
+
+(الإسكندرية - شرق 2024)
+
+**6** To create a new folder, left-click on an empty space. ( )
+
+**7** Data must be organized on the computer for easy retrieval. ( )
+
+(الإسكندرية - المنتزه أول 2023)
+
+**8** It is preferable to give each folder an appropriate name. ( )
+
+**9** The main folder contains subfolders and files. (الإسكندرية - المنتزه ثان 2023) ( )
+
+**10** An operating system does not allow you to add a subfolder inside a main folder. (دمياط 2025) (الإسكندرية - إدارة وسط 2023) ( )
+
+**11** Printer is used to insert images to the computer. ( )
+
+(القاهرة - المعادي 2026)
+
+**12** The scanner is used to input images into the computer. ( )
+
+(الإسكندرية - برج العرب 2026) (الإسكندرية - المنتزه أول 2026) (القاهرة - شرق مدينة نصر 2026)
+
+**13** Flash memory is one method (way) of saving information. ( )
+
+(الجيزة العمرانية 2026) (الإسكندرية - منتزه أول 2026)
+
+ICT Prim. 5 – First Term  43
 
 ## PDF page 44
 
+# The Role of Technology in Our Lives
 
+14. We use folders to organize your information. ( )
+15. We use folders to organize files on the computer. ( )
+16. Using files help you organize your information. ( )
+
+**3 Arrange the following steps:**
+
+a. ( ) Type a name for the main folder (Books).
+b. ( ) Add subfolders.
+c. ( ) Put the books in the correct folder.
+d. ( ) Type the names of the folders (Science – Math – History).
+e. ( ) Create the main folder.
+
+**4 Complete the missing parts using the words between the brackets:**
+
+(QR Codes – scanner – computers – flash memory – camera – Libraries)
+
+1. ____ is used to store and share information between devices.
+2. A ____ helps us get images, while a ____ helps us save them on the computer.
+3. ____ contain printed books, while ____ contain digital books.
+4. ____ help us access the information by scanning them with a phone camera.
+
+**5 Choose from column (A) what suits it in column (B):**
+
+| Column (A) | Column (B) |
+|---|---|
+| 1 A digital camera | a. helps us enter and store images into a computer. |
+| 2 A QR Code | b. takes pictures and videos during video chats. |
+| 3 A scanner | c. is a quick and easy way to share information. |
+
+1 ____  2 ____  3 ____
+
+44 ICT Prim. 5 – First Term
 
 ## PDF page 45
 
+# Play with PONY
 
+**Help the robot match each tool with its function:**
+
+**QR Code**
+**Flash memory**
+**HDD**
+**Web camera**
+
+1- It is the main place for saving files on the computer.
+2- It is used to store and share information and data.
+3- It helps us access the information easily and quickly by scanning the code with a phone camera.
+4- It is an input computer accessory.
 
 ## PDF page 46
 
+# Lesson 6
 
+# Information Sharing: When, Where, and How?
+
+>> Sharing information is like giving a gift; we must know to whom we give it, when, and how.
+
+<< مشاركة المعلومات تشبه إعطاء هدية، يجب أن نعرف لمن نعطيها، ومتى، وكيف.
+
+## 1 Sharing information on the Intranet
+
+>> Imagine you have a secret, would you share it with everyone in the street? Of course not.
+
+>> An intranet is a school or home network.
+
+>> It is like a safe place for sharing information with people we know and trust (such as your teacher, or your classmate, or your school).
+
+[Image text on banner: INTRANET (SCHOOL NETWORK)]
+
+مشاركة المعلومات عبر الإنترانت:
+
+<< تخيل أن لديك سرًّا، هل ستشاركه مع كل الناس في الشارع؟ بالطبع لا
+
+<< إن الشبكة الداخلية (Intranet) مثل شبكة المدرسة أو المنزل تشبه مكانًا آمنًا لمشاركة المعلومات مع أشخاص نعرفهم ونثق بهم (مثل معلمك أو زميلك أو المدرسة).
+
+**When to share on the intranet?**
+
+>> **In school:** To send a homework to your teacher or share a school project with your classmates.
+
+>> **At home:** To send a family photo to your brother or sister using the home computer.
+
+متى نشارك المعلومات على الإنترانت؟
+
+<< في المدرسة: عندما تريد إرسال واجب لمعلمك أو مشاركة مشروع مدرسي مع زملائك في الفصل.
+
+<< في المنزل: عندما تريد إرسال صورة عائلية لأخيك أو أختك على جهاز الكمبيوتر في المنزل.
+
+46 ICT Prim. 5 - First Term
 
 ## PDF page 47
 
+# Information Sharing: When, Where, and How?
 
+## 2 Sharing information on the Internet
+
+» The Internet is a huge world, full of all kinds of people, including strangers.
+» It is less secure; you must be careful when sharing on it.
+
+مشاركة المعلومات على الإنترنت:
+
+» يعتبر الإنترنت العالم الكبير الذي يضم جميع أنواع الناس، بما فيهم الغرباء.
+» هي أقل أمانًا لذلك يجب أن تكون حذرًا عند مشاركة أي شيء عليه.
+
+**When to share on the Internet?**
+
+» General useful information: Sharing scientific facts about space or nature in a blog.
+» Public information: Sharing a video of a trip to the zoo for friends around the world to see.
+
+متى نشارك المعلومات على الإنترنت؟
+
+» معلومات مفيدة عامة: مشاركة حقائق علمية عن الفضاء أو الطبيعة في مدونة.
+» معلومات عامة: نشر فيديو عن رحلة إلى حديقة الحيوان ليشاهده أصدقاؤك حول العالم.
+
+**Note:** Don't share personal information such as your full name, home address, or phone number on the Internet.
+
+ملاحظة: لا تشارك أبدًا معلوماتك الشخصية مثل اسمك بالكامل، أو عنوان منزلك، أو رقم هاتفك على الإنترنت.
+
+## Spreadsheets and Sharing information
+
+» Spreadsheets programs such as MS Excel are powerful tools to help us organize numbers and calculations.
+
+» برامج الجداول الحسابية مثل MS Excel هي أدوات رائعة تساعدنا في تنظيم الأرقام والعمليات الحسابية.
+
+## 1 Setting formulas in Excel
+
+» You can set a formula to add (+), subtract (-), multiply (*), or divide (/):
+1 Click on the cell you want to set a formula in.
+2 Type "=" in this cell. This tells Excel you are creating a formula.
+
+ICT Prim. 5 – First Term 47
 
 ## PDF page 48
 
+# The Role of Technology in Our Lives
 
+**Examples of formulas:**
+
+1. **Addition:** To add the values of cells A1 and B1, we write: = A1 + B1
+2. **Subtraction:** To subtract the value of cell B1 from A1, we write: = A1 - B1
+3. **Multiplication:** To multiply the values of cells A1 by B1, we write: = A1 * B1
+4. **Division:** To divide the values of cells A1 by B1, we write: = A1/B1
+
+**NOTES:**
+
+- In Excel, a cell is named using a combination of a letter and a number.
+- The letters are at the top of the columns and the numbers are on the left side of the rows.
+
+- في Excel، يتم تسمية الخلية باستخدام مزيج مُكوَّن من حرف ورقم.
+- الأحرف في أعلى الأعمدة، والأرقام على الجانب الأيسر من الصفوف.
+
+## 2 Sorting information in an alphabetical order
+
+[Screenshot of the Excel ribbon with callouts 1, 2, and 3 pointing to "Data" tab, "Sort" button, and the Get External Data area. Ribbon labels are too small to transcribe reliably.]
+
+» Go to the toolbar and click on "Data". Then click on "Sort".
+
+« اذهب إلى شريط الأدوات (Toolbar)، وانقر على علامة التبويب «بيانات» (Data)، ثم على «فرز» (Sort).
+
+**أهم الكلمات والمصطلحات**
+
+| English | Arabic | English | Arabic |
+|---|---|---|---|
+| Secure | أمان | Alphabetical order | ترتيب أبجدي |
+| Closed network | شبكة مغلقة | Columns | أعمدة |
+| Open network | شبكة مفتوحة | Rows | صفوف |
+| Toolbar | شريط الأدوات | Cells | خلايا |
+| Data | البيانات | Formula | صيغة (معادلة) |
+
+48 ICT Prim. 5 – First Term
 
 ## PDF page 49
 
+# Exercises on Lesson 6
 
+## 1 Choose the correct answer:
+
+1. The Internet is a/an ___ network. (أشمون 2025) (الإسكندرية - المنتزه ثانٍ 2025)
+   a. open  b. closed  c. private  d. all of them
+
+2. ___ is a private network that connects people at work or home only. (الجيزة - العمرانية 2024)
+   a. Global Network  b. EKB  c. WWW  d. Intranet
+
+3. The ___ is used to share in a closed network and is more secure. (القاهرة - عين شمس 2025)
+   a. camera  b. intranet  c. word  d. photo
+
+4. ___ is a network used to share information, and is less secure. (المنوفية - السادات 2023) (دمياط الجديدة 2024) (الغربية - طنطا 2024) (القاهرة - مصر القديمة 2024)
+   a. Email  b. Internet  c. Intranet  d. Network
+
+5. Sharing information via the Internet is considered ___. (القاهرة - المعادي 2026) (الإسكندرية - شرق 2026)
+   a. less safety  b. more safety  c. more accutate  d. more reliable
+
+6. We use ___ program to create a simple formula and graph. (أبناؤنا في الخارج 2025) (الإسماعيلية 2026)
+   a. PowerPoint  b. Excel  c. Windows  d. Paint
+
+7. To create a simple formula in Excel you must start with ___. (شرق مدينة نصر 2026) (الإسكندرية - وسط 2026) (الدقهلية 2025) (الإسماعيلية 2025) (بورسعيد 2025)
+   a. $  b. @  c. =  d. &
+
+8. When arranging information alphabetically in Excel, go to the ___. (الشرقية – شرق الزقازيق 2024) (الإسكندرية - المنتزه أول 2023)
+   a. copying  b. toolbar  c. layout  d. cells
+
+9. To multiply the values in cells A8, B8, we use the formula ___. (الدقهلية 2025)
+   a. = A8 * B8  b. = A8 / B8  c. = A4 + B4  d. = A4 + B4+C8
+
+ICT Prim. 5 – First Term 49
 
 ## PDF page 50
 
+# The Role of Technology in Our Lives
 
+**10.** The letters A, B and C in Excel program refer to ............................
+
+a. row titles  b. column headings
+c. cell titles  d. keyboard
+
+(الإسكندرية - المنتزه أول 2025) (الإسماعيلية 2026)
+
+**11.** The left side of the rows in Excel are ............................
+
+a. numbers  b. letters  c. both of them  d. none of them
+
+**12.** To arrange information alphabetically in Excel, go to the toolbar, and click on "Data", then click on "............................".
+
+a. Layout  b. Format  c. Sort  d. Save
+
+**13.** A cell in column B and the third row of the cell is called ............................
+
+a. A3  b. 3B  c. B3  d. 5B
+
+(العبور 2025) (القاهرة - الزيتون 2024)
+
+**14.** To sum the values inside columns A, B, C in row 3 the correct formula is ............................
+
+(أسيوط 2025) (الإسكندرية - برج العرب 2026)
+
+a. = A1 + B2 + C3  b. = A3 + B3 + C3
+c. = A1 + B2  d. = A1 + B2 + A3
+
+**15.** Cell A9 in Excel refers to ............................
+
+(القاهرة - الشروق 2025)
+
+a. column A and row 9  b. the nine row
+c. column A  d. row A and column 9
+
+**16.** If you want to calculate the sum of values in cells, A1, A2 and A3 we write the formula ............................
+
+(القليوبية 2025)
+
+a. = A1 + 2 + 3  b. = AAA + 123
+c. = A1 + A2 + A3  d. = A1 + A2 + A3
+
+**17.** A cell in Excel can contain text or ............................
+
+(الإسكندرية - المنتزه ثانٍ 2025)
+
+a. Numbers  b. Equations  c. a and b  d. prize
+
+**18.** To sum the values in cells A1, B1we use the formula ............................
+
+(الإسكندرية - منتزه أول 2026) (الإسكندرية - العجمي 2026)
+
+a. A1 + B1  b. A1 * B1  c. A1 / B1  d. A1 - B1
+
+**19.** To add cell A8 and cell B8, write the formula ............................
+
+a. A8 + B8  b. A8 - B8  c. A8 + B9  d. C8 + B
+
+(الإسكندرية - منتزه أول 2026) (القاهرة - شرق مدينة نصر 2026) (المنوفية - شبين الكوم 2025)
+
+ICT Prim. 5 - First Term  50
 
 ## PDF page 51
 
+**Information Sharing: When, Where, and How?**
 
+20\. ......... helps in performing calculations.
+
+a. Paint program  b. Excel program
+c. Antiviruses program  d. Operating system software
+
+(القاهرة - شرق مدينة نصر 2026) (الجيزة - الدقي 2026) (الجيزة - 6 أكتوبر 2026) (الإسكندرية - شرق 2026)
+
+(الإسكندرية - منتزه ثان 2026) (الإسكندرية - وسط 2026)
+
+21\. Sharing information through an intranet network is considered ......
+
+a. less secure  b. more secure
+c. more accurate  d. more reliable
+
+**2 Put (✔) or (✘):**
+
+1. Excel helps perform mathematical calculations.
+(الإسكندرية - الجمرك 2025) ( )
+2. Intranet is used to share in a closed network and is more secure.
+(الإسماعيلية 2026) (الشرقية - فاقوس 2026) (الإسكندرية - وسط 2025) ( )
+3. Sharing information via Internet is more secure.
+(الإسماعيلية 2026) (الجيزة - 6 أكتوبر 2026) (الإسكندرية - شرق 2025) ( )
+4. You can add or subtract any numeric data using Microsoft Excel. ( )
+5. Information cannot be arranged alphabetically in Excel.
+(الإسكندرية - شرق 2026) (الإسكندرية - منتزه أول 2026) ( )
+6. To create a formula in Excel, we use the "#" sign. (الإسكندرية - وسط 2025) ( )
+7. The left side of the rows in Excel are numbers. (الإسكندرية - وسط 2025) ( )
+8. In excel program, cell A5 is the intersection of column 5 and row A.
+(شبين الكوم 2025) ( )
+9. Columns in Excel are labeled with numbers. (الإسماعيلية - دمنهور 2024) ( )
+10. The cell in Excel can contain only numbers. (القاهرة - النزهة 2023) ( )
+11. We can arrange the information alphabetically in Excel using the Sort property. ( )
+12. Virus programs help to perform mathematical operation.
+(الإسماعيلية 2026) ( )
+13. In Excel program the rows are labeled by letters. (الشرقية - فاقوس 2026) ( )
+
+ICT Prim. 5 – First Term 51
 
 ## PDF page 52
 
+# The Role of Technology in Our Lives
 
+**3** **Complete the missing parts using the words between the brackets:**
+
+(+ - subtraction - = - letters - numbers - Sort)
+
+1. The information can be arranged alphabetically by the ______ property.
+2. Formulas in Excel must begin with the ______ sign. (الدقهلية 2025)
+3. The perform addition in Excel, use the ______ sign. (الإسكندرية - وسط 2025)
+4. The rows are labeled with ______, while the columns are labeled with ______.
+
+**4** **Choose from column (A) what suits it in column (B):**
+
+| Column (A) | Column (B) |
+|---|---|
+| 1. The Internet | a. can help in arranging the information alphabetically. |
+| 2. The intranet | b. is used to subtract two or more cells in Excel. |
+| 3. Sort | c. is used to share information in an open network. |
+| 4. + | d. is used to start any formula using Excel. |
+| 5. - | e. is used to share information in a closed network. |
+| 6. = | f. is used to add two or more cells in Excel. |
+
+1. ______ 2. ______ 3. ______
+4. ______ 5. ______ 6. ______
+
+52 ICT Prim. 5 – First Term
 
 ## PDF page 53
 
+# Play with PONY
 
+Guide the robot to use Excel for the first time by choosing true or false for the following sentences.
+
+1- In Excel, the cell is named using a combination of a letter and a number.
+✓ ✗
+
+2- A cell in column C and the second row is called 2C.
+✓ ✗
+
+3- Columns in Excel are labeled with numbers.
+✓ ✗
+
+4- We can sort numeric data in Excel.
+✓ ✗
+
+5- To create a formula, we use the "=" sign.
+✓ ✗
+
+6- We can not arrange data alphabetically in Excel.
+✓ ✗
+
+7- You can add or subtract any numeric data using Excel.
+✓ ✗
 
 ## PDF page 54
 
+# Test Yourself on Lessons 5&6
 
+## 1 Choose the correct answer:
+
+1. The folder on the computer can contain ........................ . (شبين الكوم 2025)
+   a. Image file  b. Video file  c. Text file  d. All of them
+
+2. .................. is used to create math tables and graphs. (الجيزة - الهرم 2024)
+   a. Word  b. Excel  c. PowerPoint  d. None of them
+
+3. ........................ helps us to access the information by capture it. (القليوبية 2025)
+   a. Quick code  b. QRR  c. RQ  d. QR Code
+
+4. When a cell in Excel sheet is in B column and in the second row, this cell is labeled ........................ .
+   a. C2  b. 2C  c. B2  d. A2
+
+5. ........................ is the main storage location inside the computer.
+   a. Flash memory  b. HDD  c. QR Code  d. Router
+
+6. A folder can contain ........................ .
+   a. Files  b. subfolders  c. both a and b  d. none of them
+
+7. You can arrange information alphabetically in Excel from ........................ .
+   a. Cells  b. toolbar  c. taskbar  d. Save (القاهرة - الزيتون 2024)
+
+## 2 Put (✔) or (✘):
+
+1. A webcam is an input device used to capture images and videos. ( )
+2. To arrange your different files, you should use folders. ( ) (أسيوط 2025) (الجيزة - 6 أكتوبر 2026) (الإسماعيلية 2026)
+3. Outdated apps never affect the browser speed. ( )
+4. File management on the computer is limited to video only. ( ) (الإسكندرية - المنتزه ثانٍ 2025)
+5. Email is used to create tables and graphs. ( )
+6. To organize our files, we shouldn't name each folder. ( )
+7. Left click is used to create a new folder. ( )
+8. Intranet is a closed network used to schools or companies. ( )
+
+ICT Prim. 5 – First Term
+54
 
 ## PDF page 55
 
+## October Exam on Lessons (1-6)
 
+**1 Choose the correct answer:**
+
+1. Sharing your full name and address on the Internet is ........................ .
+   a. safe   b. unsafe   c. important   d. recommended
+
+2. One of the steps to solve a problem is to ........................ . (القاهرة - الزيتون 2024)
+   a. search through the email   b. copy the problem
+   c. identify the problem   d. ignore the problem
+
+3. To create a folder, choose "............", then "Folder". (القاهرة-الشروق 2024)
+   a. Save   b. File   c. Open   d. New
+
+4. We use ........................ to measure the speed of a network. (أسيوط 2024)
+   a. GB   b. Ghz   c. Mbps   d. terabyte
+
+5. A school's computer lab could have ........................ . (الإسكندرية - المنتزه أول 2024)
+   a. an open computer network   b. WWW
+   c. a closed computer network   d. a public network
+
+6. An intranet is considered a/an ........................ network.
+   a. open   b. global   c. public   d. closed
+
+7. A/An ........................ connects the laptop to the router. (الإسكندرية - العجمي 2024)
+   a. Bluetooth   b. HDMI   c. CPU   d. Ethernet cable
+
+**2 Put (✔) or (✘):**
+
+1. A gigabyte equals 1,024 bits. (دمياط الجديدة 2024) ( )
+2. Folders help organize files on the computer. (شرق مدينة نصر 2026) ( )
+3. Checking the Wi-Fi signal on your device is one solution to the browser running slow. (القاهرة - المعادي 2024) ( )
+4. An Ethernet is more stable and faster than Wi-Fi. (القليوبية 2024) ( )
+5. The main folder contains subfolders and files. (الإسكندرية - المنتزه أول 2024) ( )
+6. The review step is the first step in solving a computer problem. ( )
+7. An external hard drive is like an HDD but much faster. ( )
+(القاهرة - عين شمس 2024)
+
+ICT Prim. 5 – First Term 55
 
 ## PDF page 56
 
+# Summary of Unit 1 The Role of Technology in Our Lives
 
+## Lesson 1
+
+- **External Hard Drive:** Like HDD, but much faster, It connects directly to the computer ports
+- **Ethernet Cable:** It connects a computer or laptop to a router.
+- **Ethernet Port:** It connects an Ethernet cable.
+- **Ethernet** is more stable and faster than Wi-Fi.
+- **Router:** It is a device that connects a computer to the Internet via Ethernet or Wi-Fi.
+- **HDMI:** It transmits audios and videos from/to devices.
+
+| | | |
+|---|---|---|
+| 1 Bit | The smallest unit of data | 0 or 1 |
+| 2 Byte | 1 Byte = 8 bits = 1 character | "Cat" = 3 characters = 3 bytes |
+| 3 Kilobyte (KB) | 1 KB = 1024 B | |
+| 4 Megabyte (MB) | 1 MB = 1024 KB | |
+| 5 Gigabyte (GB) | 1 GB = 1024 MB | |
+| 6 Terabyte (TB) | 1 TB = 1024 GB | |
+
+- **Megabits per second (Mbps):** It measures the speed of a network or the Internet connection.
+- **Hertz (Hz):** It measures the number of cycles your CPU carries out per second.
+
+56 ICT Prim. 5 – First Term
 
 ## PDF page 57
 
+# SUMMARY of Unit 1
 
+| Problem | Reason | Solution |
+|---|---|---|
+| 1. The computer is connected to the screen, but no image is displayed. | • The HDMI cable may be poor connected or damaged. | • Make sure the HDMI cable is security connected at both end, or try using a different cable. |
+| 2. Not able to store files | • Not enough space | • Move old files to an external drive. |
+| 3. A poor video-conference connection | • Slow wireless Internet connection | • Try an Ethernet connection. |
+| 4. The home Internet connection is not working. | • Connection interrupted | • Use the Ethernet or contact your ISP. (Internet Service Provider) |
+
+# Lesson 2
+
+**Networks:** They are things that are connected to each other for a common purpose.
+
+**Computer network:** connects computers together to exchange information.
+
+**Local Area Network (LAN):** It connects computers inside a house or a small office
+- It can also connect printer and router.
+
+**Internet:** It connects millions of computers from all around the world.
+- To connect a computer to the Internet, we need a gateway, such as a router.
+
+**Router:** It connects your computer to an ISP to provide Internet access.
+
+**The ISP:** It is a company that provides the Internet service to the customers.
+
+**Example of a useful website:** Egyptian Knowledge Bank.
+
+**Open Network:** It is open and accessible to all, such as (Internet - WWW).
+
+**Closed Network:** It is a private network such as (Internet – School computer lab)
+
+ICT Prim. 5 – First Term 57
 
 ## PDF page 58
 
+SUMMARY of Unit 1
 
+# Lesson 3
+
+» We use closed networks to share private information.
+» We use open networks to share public information.
+» Internet of Things (IoT): can connect digital devices to the Internet using Wi-Fi
+» IoT allows you to control devices such as Bluetooth speakers from anywhere.
+» IoT is useful for people of determination.
+» The Importance of the Computer Networks for People with Disabilities: • •
+  • Provide greater independene and self-confidence.
+  • Help access information and shop online.
+  • Support people with visual impairments in studying and using screen readers and Braille.
+
+# Lesson 4
+
+» Scientists use office programs, email and video conference to share their discoveries with other.
+» Five steps to solve computer Problems:
+  1 Identify the problem. 2 Plan solutions.
+  3 Try the solutions. 4 Review. 5 Ask for help.
+
+| Problem | Solution |
+|---|---|
+| 1 The computer slows down when opening an app. | • Shut it down and restart it.<br>• Check for software updates.<br>• Delete unwanted apps. |
+| 2 The browser is running slow. | • Check the Wi-Fi signal.<br>• Make sure apps are up-to-date on your device. |
+| 3 No Internet connection | • Use the software to troubleshoot your Wi-Fi connection.<br>• Check that the router is connected.<br>• Restart your router.<br>• Try a new Ethernet cable.<br>• Contact the customer service of your ISP for help. |
+| 4 Slow to download | • Restart your computer and router.<br>• Check the Internet speed. |
+
+58 ICT Prim. 5 - First Term
 
 ## PDF page 59
 
+SUMMARY of Unit 1
 
+Lesson 5
+
+» There are many ways to find information, such as QR Codes, libraries, the trusted websites.
+
+» Input devices such as:
+
+1. Keyboard.
+2. Microphone.
+3. Scanner.
+4. Web Camera.
+
+» Storage Devices such as:
+
+1. Hard Disk Drive (HDD): The main place for saving files on computer, it has a very large storage capacity.
+2. Flash Memory: A small portable device, used to save and transfer files to another device.
+
+- Unknown Flash Memory devices may contain viruses or steal information.
+- Use only trusted Flash Memory devices.
+- Scan them with an updated antivirus program before opening files.
+
+» File Management: It means creating folders and putting each type of file in the right place. This makes it easy to find files quickly.
+
+» Create the main folder:
+
+- Press the right click >>> New >>> Folder
+- Then, type a name for the folder.
+
+» A main folder can contain one or more subfolders.
+
+ICT Prim. 5 - First Term 59
 
 ## PDF page 60
 
+SUMMARY of Unit 1
 
+# Lesson 6
+
+>> **Intranet:** It is used to share information in a closed network, and it's more secure such as : school or home network.
+
+>> **Internet:** It is used to share information over the web in an open network, so it's less secure.
+
+>> **Note:** Don't share personal information such as your full name, home address, or phone number on the Internet.
+
+**1 Sorting information in Excel:**
+
+• Go to the toolbar and click on "Data", then click on "Sort".
+
+**2 Setting formulas in cells:**
+
+• Type (=) in this cell. This tells Excel you are creating a formula.
+
+• You can set formula to add (+), subtract (-), multiply (x), or divide (/).
+
+>> In Excel, a cell is named using a combination of a letter and a number.
+
+>> The letters are at the top of the columns and the numbers are on the left side of the row.
+
+(Illustration caption: INTRANET (SCHOOL NETWORK))
+
+60 ICT Prim. 5 – First Term
 
 ## PDF page 61
 
+# Revision on Unit 1: The Role of Technology in Our Lives
 
+## Model Exam 1
+
+### 1 Choose the correct answer:
+
+1. The World Wide Web (WWW) is ............................. (2025 القاهرة - الشروق)
+   - a. a closed network
+   - b. a LAN network
+   - c. an open network
+   - d. a private network
+
+2. An external hard disk is ............................. than an HDD.
+   - a. slower
+   - b. faster
+   - c. smaller
+   - d. none
+
+3. We use ............................. to measure the speed of a network. (2025 القليوبية)
+   - a. gigabytes
+   - b. bits
+   - c. terabytes
+   - d. Mbps
+
+4. To make a formula in Excel by adding A1 and B1, type ............................. .
+   - a. = A1*B1
+   - b. = A1+B1
+   - c. = A1/B1
+   - d. none of them
+
+5. The ............................. is used to share information over the World Wide Web and is less secure. (2025 العبور)
+   - a. Internet
+   - b. Bluetooth
+   - c. Ethernet cable
+   - d. Intranet
+
+### 2 Put (✓) or (✗):
+
+1. A folder on the computer device can contain pens and printed images. (2025 الإسكندرية - وسط) (    )
+2. Ethernet is more stable and faster than Wi-Fi. (2024 الجيزة - الهرم) (    )
+3. Gigabytes are used to measure the number of cycles. (2024 الجيزة-كرداسة) (    )
+4. File management is supported by the operating system. (    )
+5. A LAN is a network that connects computers from all over the world. (    )
+
+**ICT Prim. 5 - First Term 61**
 
 ## PDF page 62
 
+# REVISION on Unit 1
 
+### 3 Choose from column (A) what suits it in column (B):
+
+| Column (A) | Column (B) |
+|---|---|
+| 1 A bit | a. is a useful source available for free to all Egyptians. |
+| 2 EKB | b. connects devices through Wi-Fi. |
+| 3 ISP | c. is a company that provides Internet service to customers. |
+| 4 IoT | d. is a network used to share information and is more secure. |
+| 5 Intranet | e. is the smallest unit of data stored in a computer. |
+
+1 ............ 2 ............ 3 ............ 4 ............ 5 ............
+
+**Model Exam 2**
+
+### 1 Choose the correct answer:
+
+1. A gigabyte equals ............................... megabytes. (الإسماعيلية - إدارة شمال 2024)
+   a. 1,025   b. 1,028   c. 1,024   d. 1,030
+
+2. A folder on the computer can contain ............................ . (القاهرة - المستقبل 2025)
+   a. paper books   b. paper letters
+   c. image and video files   d. pens and printed pictures
+
+3. We can store and share information through a ............................ . (الجيزة - العمرانية 2024)
+   a. screen   b. flash memory
+   c. printer   d. QR Code
+
+4. A poor video conference connection happens due to ............................ .
+   a. lack of enough graphics storage
+   b. lack of enough space
+   c. slow wireless Internet connection
+   d. trouble processing large files
+
+62 ICT Prim. 5 – First Term
 
 ## PDF page 63
 
+REVISION on Unit 1
 
+5. To add the values inside columns A, B, C in row 3, the correct formula is ............................. (بندر دمنهور 2025)
+   a. = A1 + B2 + C3          b. = A3 + B3 + C3
+   c. = A1 + B2               d. = A1 + A2 + A3
+
+6. Select " ............................. " from the shortcut menu to create a new folder. (الإسكندرية - المنتزه أول 2023)
+   a. Paste     b. Copy
+   c. New       d. Open
+
+7. You have to identify the problem you want to solve and this is the ............................. step. (العبور 2025)
+   a. first     b. second     c. third     d. last
+
+**2 Put (✔) or (✘):**
+
+1. You can call your service provider if the Internet is not working. (الإسكندرية - المنتزه أول 2025) ( )
+2. The Internet is a network that connects computers and their users around the world. (الإسكندرية - شرق 2025) ( )
+3. A school's computer lab could have its own closed network. ( )
+4. Restarting the router may solve the Internet problems. ( )
+5. The top of the columns in Excel are numbers. (الغربية - طنطا 2025) ( )
+6. To organize your different files, you must use folders. (القاهرة - المستقبل 2025) ( )
+7. To connect a computer to the Internet, you should use a gateway. ( )
+8. A LAN connects devices worldwide. ( )
+
+**Model Exam 3**
+
+**1 Choose the correct answer:**
+
+1. Smart systems are used when we ............................. .
+   a. watch TV          b. send messages
+   c. sleep             d. eat
+2. Files can be saved on ............................. .
+   a. a flash memory   b. an HDD   c. both a and b   d. none of them
+
+ICT Prim. 5 - First Term 63
 
 ## PDF page 64
 
+# REVISION on Unit 1
 
+3\. ...................... help(s) you by using Wi-Fi to control the connected devices. (الغردقة 2025)
+
+- a. Emails
+- b. Search engines
+- c. The Internet of Things
+- d. Social media sites
+
+4\. We use the ............................. program to create graphs and charts to share information. (القاهرة - عين شمس 2025)
+
+- a. Paint
+- b. Excel
+- c. virus
+- d. operating system
+
+5\. ............................. is considered a closed network.
+
+- a. Intranet
+- b. Internet
+- c. Wireless
+- d. WWW
+
+## 2 Put (✔) or (✗):
+
+1. A QR Code helps in accessing information. (الإسكندرية - المنتزه أول 2025) ( )
+2. Studying the suggested solutions is the second step in problem solving. (القاهرة - المستقبل 2025 ) (القاهرة - شرق مدينة نصر 2025) ( )
+3. The rows in Excel are labeled with letters. (دمياط 2024) ( )
+4. 1 bit = 8 bytes ( )
+5. The Internet is a safe place to share personal information. ( )
+
+## 3 Complete the missing parts using the words between the brackets:
+
+(Networks – intranet – LAN – personal information – Mbps)
+
+1. ............................. measure the speed of a network or Internet connection.
+2. The ............................. is a private and more secure network.
+3. ............................. are groups of people or things connected to each other.
+4. A ............................. connects devices within a home or small office.
+5. Your full name, home address, or phone number are called ..........................
 
 ## PDF page 65
 
+## Choose the correct answer:
 
+1. ........................... is a device that connects a computer to the Internet via Wi-Fi or Ethernet. (المنوفية - تلا 2024)
+   a. A cable  b. A router  c. An Ethernet cable  d. HDMI
+2. Sharing information with strangers is ........................... .
+   a. safe  b. useful  c. dangerous  d. none of them
+3. The first step in solving computer problems is to ........................... the problem.
+   a. plan  b. review  c. solve  d. identify
+4. ........................... is used to sort data alphabetically and organize data. (القاهرة - مصر القديمة 2024)
+   a. Word  b. PowerPoint  c. Paint  d. Excel
+5. ........................... is a network that is restricted to specific people of a business. (الإسكندرية - العجمي 2025)
+   a. ISP  b. Internet  c. Intranet  d. Open network
+
+## Put (✔) or (✘):
+
+1. A closed computer network is part of the Internet. (الإسكندرية - الجمرك 2025) (        )
+2. We need three bytes to store the word "cat" on the computer. (العبور 2025) (        )
+3. The first step to solve a problem is to identify it. (القاهرة - عين شمس 2024) (        )
+4. A flash memory is the main place to save files on the computer. (        )
+5. You can't add a subfolder inside a main folder to manage files. (        )
+
+(الإسكندرية - وسط 2024)
+
+ICT Prim. 5 – First Term  65
+
+[illegible]
 
 ## PDF page 66
 
+# REVISION on Unit 1
 
+### 3 Choose from column (A) what suits it in column (B):
+
+| Column (A) | Column (B) |
+|---|---|
+| 1 Excel | a. contains a huge amount of information. |
+| 2 Gateway | b. is used to arrange information alphabetically in Excel. |
+| 3 Sort | c. is used to divide the values of two cells in Excel. |
+| 4 / | d. is essential for connecting your computer to the Internet. |
+| 5 The Internet | e. is a software program that is used to perform simple formulas. |
+
+1 ......... 2 ......... 3 ......... 4 ......... 5 .........
+
+**Model Exam 5**
+
+### 1 Choose the correct answer:
+
+1. .................................... is used to make attractive presentations.
+   a. Internet   b. A scanner   c. Paint   d. PowerPoint
+   (أبناؤنا في الخارج 2024)
+
+2. A/An ........................... is a gateway that connects a computer to the Internet via Wi-Fi.
+   a. router   b. HDMI   c. Ethernet cable   d. Ethernet port
+   (الإسكندرية - شرق 2024)
+
+3. The first step of problem solving is .................................... .
+   a. the Internet   b. a router
+   c. defining the problem   d. getting a solution
+
+4. An Ethernet cable connects the computer to the ........................... .
+   a. printer   b. router   c. keyboard   d. scanner
+
+5. .................................... measures the number of cycles your CPU carries out per second.
+   a. GHz   b. Mbps   c. A byte   d. A bit
+   (البحيرة - دمنهور 2024)
 
 ## PDF page 67
 
+**REVISION on Unit 1**
 
+**2** **Put (✔) or (✘):**
+
+1. The cell B5 is located in column (5) and row (B). (2025 القليوبية) ( )
+2. A kilobyte is a unit of measuring the network speed. (2024 أسيوط - إدارة الفتح) ( )
+3. The school computer lab is an example of a closed network. ( )
+4. The row title has a number. (2023 الفيوم - شرق) ( )
+5. You must type (=) to create a formula in Excel. (2024 الإسكندرية - وسط) ( )
+
+**3** **Complete the missing parts using the words between the brackets:**
+
+**(Ethernet – IoT – router – intranet – flash memory)**
+
+1. A [blank] helps us store and transfer data and information. (2024 الإسماعيلية - إدارة شمال)
+2. The [blank] gives a more stable connection than Wi-Fi.
+3. Sharing a family photo at home can be done on the [blank].
+4. The [blank] can control a set of devices linked to the Internet via Wi-Fi. (2025 الدقهلية)
+5. A [blank] enables you to connect your laptop to the Internet. (2024 الجيزة - 6 أكتوبر)
+
+ICT Prim. 5 – First Term 67
+
+[Faint show-through text from the reverse side is not transcribed.]
 
 ## PDF page 68
 
@@ -1311,7 +2372,49 @@ Go through potential solutions.
 
 ## PDF page 69
 
+# Lesson 1
 
+# Methods of Data and Information Protection
+
+» Hackers can steal your personal information, such as:
+
+1 Your name. 2 Passwords.
+
+3 Bank account details.
+
+» Hackers may use this information to steal your money or spread viruses.
+
+» You should protect your personal information and never share it.
+
+**5 Ways to Protect Yourself and Information**
+
+**1 Share less personal information online:**
+
+• The less information you share, the safer you are.
+
+**NOTE:**
+
+» Personal Information includes:
+
+1 شارك قدرًا أقل من معلوماتك الشخصية على الإنترنت: كلما قلت المعلومات التي تشاركها، كنت في أمان أكثر.
+
+ملاحظة: المعلومات الشخصية تشمل:
+
+1 اسمك. 2 عنوانك. 3 تاريخ ميلادك. 4 كلمات مرورك.
+
+**2 Use strong and unique passwords:**
+
+**Remember:** Strong passwords contain:
+
+1 Letters. 2 Numbers.
+
+3 Symbols. 4 Not less than 8 characters.
+
+2 استخدم كلمات مرور قوية وفريدة.
+
+• كلمات المرور القوية تحتوي على أحرف وأرقام ورموز، ولا تقل عن ٨ أحرف.
+
+ICT Prim. 5 – First Term ○ 69 ○
 
 ## PDF page 70
 
