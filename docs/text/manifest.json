@@ -17986,27 +17986,55 @@
       },
       {
         "page": 68,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 69,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 70,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "differences",
+          "differences": [
+            "Line 41 is the only difference I found.",
+            "[41, bar models] | \"all left blank\" | each of the two models has a dotted line in every box (a top box and two bottom boxes, so 3 dotted lines per model and 6 in total) | missing text / count",
+            "I found no other differences. The 10×10 grid, the three empty table rows, the headers and footers, and the text and numbers on each line all match."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 71,
@@ -18016,11 +18044,26 @@
       },
       {
         "page": 72,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "differences",
+          "differences": [
+            "58 (part a boxes) | \"2×2 table of empty boxes\" | each of the 4 boxes holds a dotted line (.........) | missing text / count",
+            "58 (part b boxes) | \"2×3 table of empty boxes\" | each of the 6 boxes holds a dotted line (.........) | missing text / count",
+            "59 (0.62 × 6.4) | \"- 0.62 × 6.4\" (bulleted) | no bullet. It sits in the right column of the first row, beside the bulleted 3.52 × 1.7 | mark",
+            "I found no other differences in letters, marks, numbers, headers, footers or the page number."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 73,
@@ -18072,7 +18115,11 @@
       51,
       52,
       60,
-      61
+      61,
+      68,
+      69,
+      70,
+      72
     ],
     "sourceBlob": "e8bfd4ea0f5e60efcfe6256efeab89ebb033da46"
   },

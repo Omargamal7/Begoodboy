@@ -3307,15 +3307,190 @@ Primary Five                                                                Math
 
 ## PDF page 68
 
+Mathematics — Performances and Assessments
 
+# Exercises on the First Term
+
+**First: Choose the correct answer from the given options:**
+
+(1) The number lies on the hundredth position in the decimal fraction 0.594 is ......
+(a) 4  (b) 8  (c) 9  (d) 1
+
+(2) If the decimal number 9.32 is multiplied by 10, the result will be .......
+(a) 0.932  (b) 9.32  (c) 93.2  (d) 932
+
+(3) 7+ 0.3 + 0.05 + 0.009 =...............
+(a) 9.537  (b) 9.735  (c) 7.359  (d) 5.379
+
+(4) 7 + 0.2 + 6/100 + 9/1000 = ........
+(a) 9.627  (b) 7.269  (c) 7.962  (d) 9.726
+
+(5) 3.405 < .........
+(a) 2.678  (b) 5.240  (c) 3.240  (d) 3.333
+
+(6) Which of the following decimal fractions is the greatest:
+(a) 0.9  (b) 0.91  (c) 0.09  (d) 9.5
+
+(7) 24.671 ≈ ........... (to the nearest tenth)
+(a) 24.6  (b) 24  (c) 24.7  (d) 25
+
+(8) When estimated the addition operation of the two decimal numbers: 4.33 + 6.789 using the first digit on the left estimation strategy equals .......
+(a) 4  (b) 10  (c) 11  (d) 11.119
+
+(9) Determine which of the following represents an equation?
+(a) 2x+6  (b) 3x - 9  (c) 4x +2=16  (d) x+36-z
+
+(10) The number whose prime factors are: 2 , 2 and 5 is .......
+(a) 9  (b) 12  (c) 15  (d) 54
+
+(11) Which of the following is not a multiple of 4
+(a) 8  (b) 16  (c) 26  (d) 48
+
+(12) 45 is the greatest common factor (GCF) of the two numbers .........
+(a) 4 and 7  (b) 5 and 9  (c) 4 and 5  (d) 2 and 3
+
+(13) ( 39 × 4 ) + ( 39 ×10 ) + ( 39 ×100 ) = 39 ×.................
+(a) 411  (b) 141  (c) 114  (d) 4.11
+
+(14) The number in which it divided by 15, the quotient is 381 with reminder 7 is ...
+(a) 7,522  (b) 7,225  (c) 5,722  (d) 5,227
+
+(15) If : 123× 3 = 4,182 ,then 7,182 ÷ 34 = ...........
+(a) 123  (b) 132  (c) 321  (d) 231
+
+(16) 9.6 × ....... = 960
+(a) 10  (b) 100  (c) 1,000  (d) 0.1
+
+(17) 5 kg = ...... gm
+(a) 5  (b) 50  (c) 500  (d) 5,000
+
+(18) 7.124 mL = ......... liter
+(a) 71.24  (b) 7.124  (c) 712.4  (d) 0.7124
+
+(19) The first step in evaluating the value of the numerical expression: 5.5 × 3 + 5 – 8 is to perform the ....................... operation
+(a) addition  (b) subtraction  (c) multiplication  (d) Division
+
+**Second: Answer each of the following:**
+
+1) Find the result of: 4.372 + 3.584
+2) Find the result of 57 hundredth – 15 thousandths
+3) What the value of B in the equation: 3.217 + B = 5.402 ?
+
+First Term  67
 
 ## PDF page 69
 
+Primary Five — Mathematics
 
+4) Find the greatest common factor (GCF) of the two numbers: 6 and 9 ?
+
+5) Find the result: 36 × 48 ?
+
+6) Find the result: 421 × 55 ?
+
+7) Find the result of estimation of 42 × 88 using rounding to the nearest ten?
+
+8) Farah bought a shirt from a store for 425 pounds, and her friend Farida bought 12 shirts of the same type from another store for 6,744 pounds. Find the increase in the price of the two shirts ?
+
+9) Find 45 ×0.1 ?
+
+10) Omar bought 8 notebooks, the price of each notebook is 67.5 pounds, then what Omar paid = ............ pounds
+
+11) Find the resul :0.3 × 0.7 = ...........
+
+12) Write the fraction 257/1,000 in a form of decimal number
+
+13) Find the result of the following: 1.238 × 100
+
+14) Find the result of the following: 8.45 ÷ 10
+
+15) A fruit seller distributes 8.945 kg of orange equally into 10 bags. Calculate the number of kilograms in each bag.
+
+16) Write the decimal number 3.702 in the extended form
+
+17) Decompose the decimal number 2.981
+
+18) Form the number: (2 × 1) + (4 × 1/100) + (7 × 1/1,000)
+
+19) Compare between the two decimal numbers: 7.342 and 7.234
+
+20) Compare between: (8 tenths, 5hundredth and 1 thousandth) and 8.501
+
+21) Arrange ascendingly the numbers: 4.236 , 6.432 , 4.632 and 6.234
+
+22) Round the number 9.487 to the nearest hundredth
+
+23) Round the number 25.824 to the nearest unit
+
+24) Round the number 8.3459 to the nearest thousandth
+
+25) Estimate the addition operation: 5.345 + 9.123 using your preferred strategy, then find the sum.
+
+26) Find the result of addition using the model:
+0.25 + 0.35
+
+[Blank 10×10 grid]
+
+27) Find the result of addition using the place value table: 4.523 + 5.213
+
+| Ones | | Decimals | | |
+|---|---|---|---|---|
+| T | O | . | Tenths | Hundredths | Thousandths |
+| | | . | | | |
+| | | . | | | |
+| | | . | | | |
+
+68
+
+First Term
 
 ## PDF page 70
 
+Mathematics — Performances and Assessments
 
+28) Find the result of addition using the standard algorism:
+a) 6.308 + 3.51
+b) 34.234 + 25.56
+
+29) Find the result of subtraction of the following using the model:0.83 – 0.33
+
+[10×10 grid]
+
+30) Find the result of a subtraction of the following using the place value table:
+55.834 - 45.234
+
+| Ones | . | Decimals | | |
+|---|---|---|---|---|
+| T / O | . | Tenths | Hundredths | Thousandths |
+| | . | | | |
+| | . | | | |
+| | . | | | |
+
+(The table's first header row shows "Ones" over the columns T and O, and "Decimals" over Tenths, Hundredths and Thousandths. Below the headers are three empty rows, each with a dot in the decimal-point column.)
+
+31) Find the result of subtraction of the following using the standard algorism:
+a) 4.321 – 2.61
+b) 47.328 – 12.17
+
+32) Mona bought 5.75 kg of apple; Laila bought 7.32 kg of orange. Estimate the difference between the two masses, then find the actual difference between the two masses.
+
+33) If the distance between the school of Samir and his house is 45.924 km , and he covered a distance 24.532 km of them by bus, calculate the remaining distance from his road.
+
+34) Write the equation that expresses the sum of the two numbers 23.194 and 15.06
+
+35) Find the value of the variable in each of the following:
+a) X – 1.56 = 2.67
+b) 6.234 + N = 9.145
+
+36) Find the value of the unknown in the following equations using the model:
+a) D – 2.405 = 3.712
+b) 5.391 + N = 8.207
+
+[Two bar models, one per equation. Each has a top box and two bottom boxes, all left blank.]
+
+37) Decompose the following numbers, then find the greatest common factor
+
+First Term — 69
 
 ## PDF page 71
 
@@ -3361,7 +3536,64 @@ Primary Five                                                    Mathematics
 
 ## PDF page 72
 
+Mathematics — Performances and Assessments
 
+52) What is the number, when it divided by 33, the quotient equals 546?
+
+53) If the price of one pen is 34.55 pounds, what is the price of 100 pens of the same type?
+
+54) Compare the results of the following multiplication:
+(563 × 0.01) and (5.63 × 100)
+
+55) Find the result of the following:
+- 3.5 × 5
+- 7.31 × 8
+- 2.71 × 24
+- 0.3 × 0.2
+- 0.6 × 0.3
+- 0.9 × 0.5
+
+56) Compare the results of the following multiplication:
+a) 65 and (23.91 × 3)
+b) (4.23 ×3 ) and (32.4 × 2)
+
+57) Use the models to find the result of each of the following:
+n a) 1.3 × 0.8
+b) 1.8 × 0.6
+
+[Two hundred-grid models are shown for each part.]
+
+58) Find the result of the following using the rectangle area model:
+a) 5.1 × 4.7
+b) 7.31 × 3.1
+
+[Part a has a 2×2 table of empty boxes. Part b has a 2×3 table of empty boxes.]
+
+59) Find the result of the following using the standard algorism:
+- 3.52 × 1.7
+- 0.62 × 6.4
+- 4.53 × 3.2
+
+60) Find the result of the following:
+a) 589.5 ÷ 30
+b) 36.327 ÷ 0.1
+
+61) A car covered a distance of 678.23 km per day. What is the w covered in 10 days?
+
+62) Laila needs to fill cups of water each of capacity 0.6 liter. How many cups can she fill using a bottle of water of capacity 3.6 liter?
+
+63) Write the numerical expression that represents the following problem and then evaluate it: Subtract 3.4 from 5.8, then divide the result by 3.
+
+64) Walid says that the rule for the pattern: 5, 10, 15, 20, 25, 30, ..... is n + 5.
+Do you agree or disagree with him? why?
+
+65) Find the result : 80 ÷ 0.8 ?
+
+66) Find the result: (8 – 7) × 6 + 3 ?
+
+First Term
+
+71
 
 ## PDF page 73
 
