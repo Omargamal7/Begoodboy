@@ -14709,11 +14709,25 @@
     "pages": [
       {
         "page": 1,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "Comparing the image with the transcription, the words, punctuation and line order all match. The differences are typographic and one small credit line:",
+            "[line 3–9 / quotation marks and apostrophes] | straight quotes (\") and apostrophes (') | printed curly quotes (“ ”) and curly apostrophes (’) | mark",
+            "[right of page, vertical text near the column gutter, beside line 7–9] | not transcribed | small vertical credit text, roughly \"Valeria Docheva\" (hard to read at this resolution) | missing text"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 2,
@@ -14740,6 +14754,7 @@
     ],
     "pageMap": null,
     "ocrPages": [
+      1,
       2
     ],
     "sourceBlob": "b0b99007c993a9cc2ba2f539e0e7c218d2723b86"

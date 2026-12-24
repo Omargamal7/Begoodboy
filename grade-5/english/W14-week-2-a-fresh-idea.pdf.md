@@ -2,7 +2,21 @@
 
 ## PDF page 1
 
+# A Fresh Idea
 
+One bright Saturday morning, Mali and her mom walked around the neighborhood. That is, her mom walked, but Mali ran, skipped, jumped over puddles, and visited the neighbors' dogs. Mali paused to look at the budding trees on her block. "I can't wait until summer," she said, "especially for Mrs. Fair's great tomatoes at her market stand." She pointed.
+
+Mali's mom stood looking at the empty lot where the market set up every summer weekend. She looked at Mali. "Honey, Mrs. Fair told me last week that she had to close her stand. She's really getting too old to run it anymore."
+
+Mali turned, stared, and put her hands on her hips. "But Mrs. Fair's stand can't close!" she said. "It's the only place in the neighborhood we can buy fresh, delicious tomatoes." Then she added, to show she wasn't being selfish, "Everyone needs fruits and vegetables for a healthy diet."
+
+After they got home, Mali headed out to her backyard swing to think. "If only I could plant a garden," she thought, "but our yard is way too small." Just then, she noticed her neighbor, Mr. Taylor, looking at his daffodils. Mali knew he was thinking about how he had planted those flowers with his wife. This was the first spring since his wife had died, and Mali saw the sadness on his face. Then she had an idea.
+
+**Essential Question**
+
+**How do we get the things we need?**
+
+Read about how one girl meets a need in her neighborhood.
 
 ## PDF page 2
 
