@@ -15746,59 +15746,139 @@
       },
       {
         "page": 2,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "verified"
       },
       {
         "page": 3,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "\"white sheep\" | \"white sheep\" (straight double quotes) | \"white sheep\" (curly/typographic double quotes) | mark",
+            "\"blue hill\" | \"blue hill\" (straight double quotes) | \"blue hill\" (curly/typographic double quotes) | mark",
+            "All letters, words, item counts (3 items in section 2, 3 in section 3, 2 blanks), the Metaphor box text, headers, and the Think! prompt match the image. The only differences are the quotation mark style, which is typographic and may not matter for your purposes."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 4,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "verified"
       },
       {
         "page": 5,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "1 | [illegible] | partial header text cut off at top edge (\"Poetry Corner\", only the bottom of the letters visible) | missing text",
+            "18 | [illegible] | partial text cut off at bottom edge (only the tops of letters visible) | missing text",
+            "No differences found in the poem body (lines 3–16). The four box words, the title, the poem lines, and the three blanks all match the image. The decorative marks in the right margin are outside the page content and are not transcribed."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 6,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "[table header row] | No. | Word | Word | ☐ | not printed | invented text"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 7,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "[title] | Sky's | Sky’s | mark (apostrophe appears curly in the image; transcription uses a straight apostrophe)"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 8,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "The transcription matches the printed text word for word, including the instructions, the sentence in the grey box, and the answer choices. Two things are not text differences: the two ruled answer lines under Exercise 4 are not represented in the transcription, and the decorative letters and stars "
+          ],
+          "truncated": true,
+          "reportLineCount": 1
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 9,
@@ -15810,7 +15890,15 @@
       }
     ],
     "pageMap": null,
-    "ocrPages": [],
+    "ocrPages": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
     "sourceBlob": "5d81c1523e1607ae24755c902cd71389d185a8d7"
   },
   "grade-5/german/B01-booklet-term1.pdf": {
