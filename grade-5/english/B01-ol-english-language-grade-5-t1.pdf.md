@@ -888,7 +888,45 @@ Lesson    4                           Writing
 
 ## PDF page 18
 
+# Lesson 4 — Unit 1
 
+**Tip!**
+
+When writing a recipe, organize the steps using *sequence* words like:
+
+*First, ... Then, ... After that, ..., Next,... Finally,....*
+
+**3** **Let's practice sequence words using the Koshari recipe. Number the steps, then add the correct sequence word.**
+
+a. ........................, make crispy onions: cut them into thin pieces and fry them. ☐
+
+b. ........................, pour the red sauce all over it, and put the crispy onions on top. ☐
+
+c. ........................, cook rice in a pot and pasta in another pot. Then boil lentils. ☐ (1)
+
+d. ........................, add spicy sauce at the end. ☐
+
+e. ........................, put the rice in a bowl and add the pasta and lentils on top. ☐
+
+f. ........................, fry some chopped garlic in oil and add tomato sauce. ☐
+
+**4** **Write a short paragraph explaining how to make your favorite food.**
+
+*It can be something simple like a sandwich, salad, or difficult like Basbousa.*
+
+**Instructions**
+
+1. **Choose** your favorite food.
+2. **Think** about how it's made.
+   *What happens first? What comes next?*
+3. **Use sequencing words** to organize your steps.
+4. **Write** (30-40) words showing the steps.
+5. **Add a title**: "How to Make (Your food name)"
+6. **Glue** or **draw** a picture of your favorite food.
+
+[Image: photo of a sandwich, a salad, a bowl of fruit, and a bowl of koshari with a peanut butter toast]
+
+18
 
 ## PDF page 19
 
@@ -1477,7 +1515,41 @@ Think
 
 ## PDF page 32
 
+# Lesson 3 (Unit 2)
 
+### 3 Match the words to their definitions.
+
+1. organ
+2. blood vessels
+3. fist
+4. oxygen
+5. nutrients
+
+a. tubes that carry blood through the body
+b. substances that give us energy and help our bodies grow.
+c. a body part that does a job
+d. a gas that we breathe
+e. a hand when it is tightly closed
+
+### 4 Read and write T (True) or F (False).
+
+1. The heart is about the size of your fist. ( )
+2. Blood carries waste products like carbon dioxide. ( )
+3. Water is bad for the heart. ( )
+4. Blood vessels are like large tubes. ( )
+
+### 5 Read, think, and answer.
+
+1. What does the heart pump into the body?
+2. Where is the heart located in our bodies?
+3. How can we keep our heart healthy?
+
+### 6 Work in groups. Explain.
+
+How do good habits protect our hearts?
+Share your ideas with the class.
+
+32
 
 ## PDF page 33
 
@@ -2224,7 +2296,34 @@ Lesson                        2
 
 ## PDF page 48
 
+# Lesson 3 Story Time
+## The Two Frogs
 
+**Unit 3**
+
+**1** 🔍 Look at the pictures and answer.
+
+> How do changes in weather affect our daily lives?
+
+**2** 📙 Read, look, and number.
+
+1. A pond is an area of water, usually smaller than a lake.
+2. A well is a deep hole dug in the ground to find water.
+3. Flies are small insects with two thin, small wings.
+
+a. [picture of a well]  
+b. [picture of a lake]  
+c. [picture of flies]
+
+**3** Match the words to their meanings.
+
+1. safely
+2. leap
+
+a. to jump high and far in one big movement
+b. protected from danger
+
+48
 
 ## PDF page 49
 
@@ -3481,7 +3580,37 @@ Lesson                    4
 
 ## PDF page 74
 
+# Lesson 5 Think and Create Research
 
+**Unit 4**
+
+## Learn!
+
+### Why Do We Research Anything?
+
+That's easy! We research to learn something new–something we didn't know before.
+
+## Steps
+
+*Look at the model, below.*
+
+| Here are four easy steps to get you started. | Example |
+|---|---|
+| 1. Pick a topic. | 1. The Pyramids. |
+| 2. Ask a question (?) | 2. When were they built? |
+| 3. Look for information. | 3. Built between 2600 and 2500 BC, in Giza. Khofu, Khafre, Menkaure. |
+| 4. Organize what you find. | 4. List the information in complete sentences. |
+
+⭐1 **Now, it's your turn. Research: The Platypus.**
+
+## My Research
+
+- **Topic:** : The Platypus
+- **Ask a question:** :
+- **Look for information:** :
+- **Organize what you find:** *(What new thing did you learn?)*
+
+74
 
 ## PDF page 75
 
@@ -5118,4 +5247,20 @@ of the project, including consultation, content development, and quality enhance
 
 ## PDF page 113
 
+If you see someone in need of help, offer them a helping hand—kindness can change the world.
 
+We are all different, and that's what makes us special. Respect the differences among your classmates.
+
+Don't forget that words like "Thank you," "Please," and "Sorry" are kind words that bring joy to you and others.
+
+Eat fruits and vegetables daily. They strengthen your body and help prevent illnesses.
+
+Exercise every day to keep your bones and muscles healthy.
+
+Logos and footer text:
+
+- Ministry of Education and Technical Education (Arabic text: [illegible])
+- CACD: الإدارة المركزية لتطوير المناهج (Central Administration for Curriculum Development)
+- سلاح التلميذ
+- In collaboration with
+- BRITISH COUNCIL
