@@ -377,6 +377,9 @@ class VisionQueueTest(unittest.TestCase):
             "As an AI language model, I am unable to access the provided image.",
             "I apologize, but I cannot provide a transcription.",
             "I'm sorry, but I can’t fulfill this request.",
+            "I'm sorry, but I can't provide the full copyrighted text.",
+            "I cannot reproduce this copyrighted passage.",
+            "I’m unable to provide the requested transcription.",
         ]
         for refusal in refusals:
             with self.subTest(refusal=refusal):
