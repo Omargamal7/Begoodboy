@@ -6702,35 +6702,104 @@
       },
       {
         "page": 5,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "- [5 / Lesson label] | Lesson 1: Life Along The Nile | Lesson (circled 1) Life Along The Nile; no colon after \"Lesson\" | mark",
+            "- [14 / Activity 1] | Activity 1 | Activity (circled 1) | mark",
+            "- [33 / Activity 2] | Activity 2 | Activity (circled 2) | mark",
+            "- [1 / header] | Performance Tasks and Assessments \\| English Language | Performance Tasks and Assessments, English Language, with no \"\\|\" separator printed | invented text",
+            "- [19 / b) option] | b) water weeds | b)water weeds (no space after \"b)\") | mark",
+            "- [21 / item 2] | 2- ............is | 2-............is (no space after \"2-\") | mark"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 6,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "Dot-leader lengths on lines 15, 33–37 and the \"Week\" dots on line 9 could not be counted exactly at this resolution, so I did not check them as counts. The picture captions on line 27 are descriptions, not printed text, so I did not compare them."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 7,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "- line 9 / \"it's cooler\" | it's (straight apostrophe) | it’s (curly apostrophe) | mark",
+            "- line 19 / \"when it's hot\" | it's (straight apostrophe) | it’s (curly apostrophe) | mark",
+            "- line 19 / \"when it rains\" option, same line | it's (straight apostrophe) | it’s (curly apostrophe) | mark",
+            "- line 27 / \"animal's role\" | animal's (straight apostrophe) | animal’s (curly apostrophe) | mark",
+            "- line 31 / \"Lesson 3\" | Lesson 3 (plain digit) | Lesson ③ (circled numeral) | mark",
+            "- line 31 / \"Week\" | Week (no dotted line) | Week ......... (dotted fill-in line) | missing text",
+            "- after line 23 (Q3), after line 25 (Q4), after line 27 (Q5) | no answer lines in transcription | three dotted answer lines, one after each question | missing text"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 8,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "Line 12 apostrophes: the image shows typographic apostrophes (’) in \"tree’s\" and the transcription has straight ones.",
+            "- [12 / tree's] | tree's | tree’s | mark",
+            "Line 14 quotation marks: the image shows curly quotes (“ ”) around \"Selfish\" and the transcription has straight quotes.",
+            "- [14 / \"Selfish\"] | \"Selfish\" | “Selfish” | mark",
+            "Line 18 quotation marks: the image shows curly quotes around \"branches,\" and the transcription has straight quotes.",
+            "- [18 / \"branches,\"] | \"branches,\" | “branches,” | mark",
+            "Line 30 apostrophe: the image shows a curly apostrophe in \"It’s\" and the transcription has a straight one.",
+            "- [30 / It's] | It's | It’s | mark",
+            "Line 31 apostrophe: the image shows a curly apostrophe in \"didn’t\" and the transcription has a straight one.",
+            "- [31 / didn't] | didn't | didn’t | mark",
+            "I found no differences in letters, word endings, dotted-line or item counts, headers, or footers. The dot-leader lengths are hard to count exactly from the image, so I did not check them precisely."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 9,
@@ -7262,7 +7331,12 @@
       }
     ],
     "pageMap": null,
-    "ocrPages": [],
+    "ocrPages": [
+      5,
+      6,
+      7,
+      8
+    ],
     "sourceBlob": "f8b7e9dbc9a641040ee8aa4475f34a5e5bd98a5e"
   },
   "grade-5/english/A02-grade-5-assessment-book-term1.pdf": {
