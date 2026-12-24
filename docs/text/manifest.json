@@ -21224,15 +21224,36 @@
     "sha256": "c607e9f8315abe64fcc5f9739a58e2efeb327c3e3bb5f12f316c253c76af03b8",
     "version": 2,
     "textPath": "grade-5/mathematics/M02-revision-2026-11-november-revision-model-answers.pdf.md",
-    "quality": "failed",
+    "quality": "check",
     "pages": [
       {
         "page": 1,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "differences",
+          "differences": [
+            "These are the differences I found. Several are omissions rather than wrong text.",
+            "Line 8 (item 1) | \"(40 x 7)\" | \"(40 x ..7...)\", a dotted blank with a handwritten 7 | mark / missing text (dots)",
+            "Line 12 (item 2) | \"closer to 200 x 50 = 10,000\" | \"closer to ……….\" as a dotted blank, with \"200 x 50 = 10,000\" handwritten in red over it | missing text (dots)",
+            "Line 16 (item 3) | \"21 x 300 = 6300\" | \"21 x 300 =……….\", a dotted blank with 6300 handwritten | missing text (dots)",
+            "Line 24 (item 5) | \"= 6 x 85\" | \"= ……6…. x 85\", a dotted blank with a handwritten 6 | missing text (dots)",
+            "Line 24 (item 5) | no mention | red handwritten \"+\" and a curved underline beneath \"(4 x 85) + (2 x 85)\" | missing text (mark)",
+            "Line 28 (item 6) | \"is 2 x 2 x 5 = 20\" | \"is ……….\" as a dotted blank, with \"2 X 2 X 5 = 20\" handwritten in red | missing text (dots)",
+            "Line 1 (header) | \"National Division\" only | also has the \"MLS\" logo, plus a right-hand logo with Arabic text and \"MISR LANGUAGE SCHOOLS\" | missing text",
+            "Footer | no mention | \"Scanned with CamScanner\" watermark at bottom right | missing text",
+            "I found no letter or diacritic differences in the printed question and answer text. The circled answers match the image."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 2,
@@ -21244,11 +21265,25 @@
       },
       {
         "page": 3,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "differences",
+          "differences": [
+            "Line 1 / footer | not transcribed | \"Scanned with CamScanner\" watermark, bottom right | missing text",
+            "Line 21 / \"+\" in the first area model | listed as printed | the \"+\" is red handwriting, not print | mark",
+            "I found no other differences. I couldn't count the dotted lines exactly at this resolution, so I only checked them roughly."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 4,
@@ -21260,11 +21295,27 @@
       },
       {
         "page": 5,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "differences",
+          "differences": [
+            "I found one difference between the image and the transcription:",
+            "[footer, bottom-right corner] | (not transcribed) | \"Scanned with CamScanner\" watermark | missing text",
+            "I found no other differences. I checked the printed question text, the numbers and the handwritten working. The handwritten working includes the area model, the 640 + 128 = 768 sum, the long division, the 219 x 41 multiplication and the factor trees. The two blocks of dotted answer lines under \"Answ"
+          ],
+          "truncated": true,
+          "reportLineCount": 3
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 6,
@@ -21284,7 +21335,11 @@
       }
     ],
     "pageMap": null,
-    "ocrPages": [],
+    "ocrPages": [
+      1,
+      3,
+      5
+    ],
     "sourceBlob": "57fcb68f813fb9a1b703a66369a1341c49cddb50"
   },
   "grade-5/mathematics/R01-2026-10-primary-5-math-el-moasser-october-monthly-tests.pdf": {
