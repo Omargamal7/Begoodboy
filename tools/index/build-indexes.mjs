@@ -37,6 +37,8 @@ for(const [grade,list] of Object.entries(overrides)) for(const a of list){
     if(!slice.some(l=>l.trimStart().startsWith(label))) throw Error(where+'row "'+label+'" is not inside lines '+from+'-'+to+' of '+a.noticeTextRef);
   }
 }
+const ocrPolicyPath='docs/text/ocr-policy.json';
+const deferred=fs.existsSync(ocrPolicyPath)?JSON.parse(read(ocrPolicyPath)).deferredSources||{}:{};
 const manifestPath='docs/text/manifest.json';
 const manifest=fs.existsSync(manifestPath)?JSON.parse(read(manifestPath)):{};
 // Extracted Markdown beside a source is textPath metadata, not an original.
@@ -199,7 +201,8 @@ for(const grade of ['grade-5','grade-6']){
 write('docs/indexes/catalog.json',json(catalog));
 write('docs/indexes/sources.json',json(books.map(source=>{
   const entry=manifest[source];
-  return entry?{source,textPath:entry.textPath,quality:entry.quality,pageMap:entry.pageMap}:{source};
+  const row=entry?{source,textPath:entry.textPath,quality:entry.quality,pageMap:entry.pageMap}:{source};
+  return Object.hasOwn(deferred,source)?{...row,ocrDisposition:"deferred",ocrDeferralReason:deferred[source]}:row;
 })));
 write('docs/indexes/now.json',json(now));
 const marker='<!-- AUTO:NOW -->',end='<!-- END AUTO:NOW -->';

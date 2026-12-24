@@ -1,5 +1,7 @@
 """Exercise the production Vision OCR CLI offline with fixture sources."""
 import hashlib
+import io
+from contextlib import redirect_stdout
 import json
 from pathlib import Path
 import tempfile
@@ -55,6 +57,27 @@ class VisionQueueTest(unittest.TestCase):
                     ocr.main()
                 self.assertEqual(exit_error.exception.code, expected_exit)
         return json.loads(self.manifest_file.read_text()), request.call_count
+
+    def test_deferred_sources_only_reenter_queue_on_exact_request(self):
+        first, second, other = (self.add(x) for x in ("one", "two", "other"))
+        policy = {"deferredSources": {first: "Deferred", second: "Deferred"}}
+        for options, queued, deferred in (
+            ((), 1, 2),
+            (("--force",), 1, 2),
+            (("--source", "one.pdf"), 0, 1),
+            (("--source", first), 1, 0),
+        ):
+            with self.subTest(options=options):
+                out = io.StringIO()
+                with redirect_stdout(out):
+                    result, calls = self.invoke(None, "--dry-run", *options, policy=policy)
+                self.assertIn(f"deferred={deferred}", out.getvalue())
+                if queued:
+                    self.assertIn(f"Queued: {queued} files, {queued} pages", out.getvalue())
+                else:
+                    self.assertNotIn("Queued: 1 files", out.getvalue())
+                self.assertEqual(calls, 0)
+                self.assertEqual(result, self.manifest)
 
     def review_policy(self, rel, *, source_sha=None, text="native"):
         return {"sourceReviewedPages": {rel: {
