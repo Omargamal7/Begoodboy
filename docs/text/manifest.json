@@ -7719,203 +7719,487 @@
       },
       {
         "page": 135,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "The transcription matches the page on letters, marks, item and option counts, the header, and the footer (\"ICT Prim. 5 – First Term 135\"). I didn't count the dotted-line leaders exactly, since they're hard to measure at this resolution. The faint, out-of-focus text showing through from the reverse s"
+          ],
+          "truncated": true,
+          "reportLineCount": 1
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 136,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "Lines 3, 9 and 15 differ on the dotted-line blanks. Every letter, mark, option, item and footer matches.",
+            "line 3 (Q8 answer blank) | \"as .\" | \"as ........................ .\" | missing text (dotted leader omitted)",
+            "line 9 (Q9 blank) | \"........\" | \"............................\" | count (dotted leader is about 3x longer than transcribed)",
+            "line 15 (Q10 answer blank) | \"is to .\" | \"is to............ .\" | missing text (dotted leader omitted)"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 137,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "header (top right) | (absent) | Final Exams | missing text"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 138,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "1. [line 16 / banner numeral] | `2026 محافظة الجيزة - إدارة العمرانية التعليمية` (no \"6\") | \"6\" in the orange badge beside \"2026\" | missing text",
+            "2. [line 12 / trailing period] | `used ..........` (no period) | `used ............ .` (period printed after the dots) | mark",
+            "3. [line 14 / trailing period] | `to be .........` (no period) | `to be ............ .` (period printed after the dots) | mark",
+            "4. [line 20 / trailing period] | `copyright is .........` (no period) | `copyright is ............ .` (period printed after the dots) | mark",
+            "5. [line 24 / trailing period] | `called .........` (no period) | `called ............ .` (period printed after the dots) | mark",
+            "6. [line 26 / trailing period] | `data is .........` (no period) | `data is ............ .` (period printed after the dots) | mark",
+            "All other letters, diacritics, choices, check/cross items, the header and footer, and the \"138\" page number match the image. The dotted-blank counts and the Arabic banner text otherwise match."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 139,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "6 | 1 | transcription: numbered \"1\" to \"5\" | printed: numbered \"6\" to \"10\" | count",
+            "6 | Final Exams header | transcription: absent | printed: \"Final Exams\" at top right | missing text",
+            "7 | \"7\" in the Arabic banner | transcription: absent | printed: \"7\" in the orange tab | missing text",
+            "8 | footer | transcription: absent | printed: \"ICT Prim. 5 – First Term 139\" | missing text"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 140,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "verified"
       },
       {
         "page": 141,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "verified"
       },
       {
         "page": 142,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "- [line 1 / blank before \"is one of the ways\"] | (no dotted blank) | dotted blank line (\"……………\") before \"is one of the ways\" | missing text",
+            "- [line 4 / blank before \"is the smallest unit\"] | (no dotted blank) | dotted blank line before \"is the smallest unit of data.\" | missing text",
+            "- [line 7 / blank before \"is a type of networks\"] | (no dotted blank) | dotted blank line before \"is a type of networks\" | missing text",
+            "- [line 11 / blank before \"connect(s)\"] | (no dotted blank) | dotted blank line before \"connect(s) computers\" | missing text",
+            "- [line 15 / blank before \"are programs\"] | (no dotted blank) | dotted blank line before \"are programs that help\" | missing text",
+            "- [line 19 / \"considered .\"] | \"considered .\" | \"considered …………….\" (dotted blank before the period) | missing text",
+            "- [line 23 / \"on .\"] | \"on .\" | \"on …………….\" (dotted blank before the period) | missing text",
+            "- [header] | (none) | \"Final Exams\" | missing text",
+            "- [footer] | (none) | \"142\" page number and \"ICT Prim. 5 – First Term\" | missing text"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 143,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "verified"
       },
       {
         "page": 144,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "[3] | 6. | 6 | mark",
+            "[7] | 7. | 7 | mark",
+            "[11] | 8. | 8 | mark",
+            "[16] | 9. | 9 | mark",
+            "[21] | 10. | 10 | mark",
+            "[25] | 11. | 11 | mark",
+            "[29] | 12. | 12 | mark",
+            "[38] | 1. | 1 | mark",
+            "[43] | 2. | 2 | mark",
+            "[47] | 3. | 3 | mark",
+            "[51] | 4. | 4 | mark",
+            "The letters, diacritics, look-alike endings, options, headers, footer, and the Arabic banner all match the image. The only differences I can see are the periods after the question numbers. The printed numbers appear without a period, but the image is small, so please check these against a higher-res"
+          ],
+          "truncated": true,
+          "reportLineCount": 12
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 145,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "[footer / page number] | 145 | 145 (possibly followed by a ring-shaped ornament) | mark (uncertain)",
+            "The page number appears inside an oval with a small ring ornament beside it, and the last glyph is hard to separate from that ornament at this resolution. I could not confirm a difference, so treat this as unverified. All other words, options, dotted lines, item counts, headers and the \"Final Exams\""
+          ],
+          "truncated": true,
+          "reportLineCount": 2
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 146,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "verified"
       },
       {
         "page": 147,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "verified"
       },
       {
         "page": 148,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "verified"
       },
       {
         "page": 149,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "verified"
       },
       {
         "page": 150,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "verified"
       },
       {
         "page": 151,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "[Put (✔) or (✗) heading] | \"## Put (✔) or (✗):\" with no section number | \"2\" printed in red diamond before \"Put\" | missing text",
+            "[page header, top right] | no \"Final Exams\" line | \"Final Exams\" printed in yellow banner | missing text",
+            "[Choose the correct answer blanks, items 1–5] | \"______\" | dotted leader lines (…………) | mark",
+            "I checked all letters, diacritics, and word endings in the eight true/false statements and the five multiple-choice questions and their options, including \"Mpbs\", \"compute.\", \"web sit\", and \"the web site\". They match the image. The footer \"ICT Prim. 5 - First Term 151\" and the red \"14\" page badge al"
+          ],
+          "truncated": true,
+          "reportLineCount": 4
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 152,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "The transcription matches the page in every checked category: letters and marks, look-alike letters and word endings, item and row counts, headers, footers, and page number (152 / ICT Prim. 5 – First Term). I could not verify the exact number of dots in the blank lines of section 2 at character leve"
+          ],
+          "truncated": true,
+          "reportLineCount": 1
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 153,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "verified"
       },
       {
         "page": 154,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "verified"
       },
       {
         "page": 155,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "- [header / block] | (absent) | \"16\", \"A\", \"2026\", and Arabic \"محافظة الإسماعيلية\" in the red header bar | missing text",
+            "- [header / top right] | (absent) | \"Final Exams\" | missing text"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 156,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "verified"
       },
       {
         "page": 157,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "verified"
       },
       {
         "page": 158,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "verified"
       },
       {
         "page": 159,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "[7 / leader] | ____ (4 underscores) after \"need\" | ............................ (dotted leader, about 30 dots) | mark",
+            "[8 / leader] | ____ before \"gives\" | ............................ (dotted leader) | mark",
+            "[2.3 / bracket placement] | \"( )\" on the same line as item 3's text | \"( )\" printed on its own line below item 3, right-aligned | mark (layout only, no character difference)",
+            "No other differences. Header \"Final Exams\", footer \"ICT Prim. 5 – First Term 159\", the item counts (7 multiple-choice items, 7 true/false items), and all printed words match the transcription."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 160,
@@ -7927,59 +8211,133 @@
       },
       {
         "page": 161,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "[header] | (absent) | Model Answers | missing text"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 162,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "verified"
       },
       {
         "page": 163,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "verified"
       },
       {
         "page": 164,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "[heading, top of left column] | ### Left column | not printed | invented text",
+            "[heading, top of right column] | ### Right column | not printed | invented text",
+            "Every letter, mark, count, header, and footer matches the page. The only differences are the two section labels above, which the transcription adds but the page does not print."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 165,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "Line 3 | `**1** ✗ **2** ✗ …` (no section marker) | red diamond \"2\" printed before the first row of the top-left block | missing text",
+            "Line 40 | `### Test Yourself: Lessons 5&6` | \"Test Yourself\" and \"Lessons 5&6\" appear on the same line with no colon | mark (invented colon)"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 166,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "- [45 / word \"memory\"] | Flash memory | Flash momory | letter",
+            "- [34-35 / Final 4, section 2 row] | **2** 1 ✓ 2 ✓ 3 ✓ 4 ✗ 5 ✓ 6 ✗ 7 ✓ 8 ✗ 9 ✓ 10 ✓ | (no section 2 printed under block 4) | invented text",
+            "- [37 / note] | *(Note: the section 4 block in the layout is partly obscured...)* | (not printed; block 4 is fully visible) | invented text"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 167,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "verified"
       },
       {
         "page": 168,
@@ -8119,7 +8477,39 @@
       131,
       132,
       133,
-      134
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167
     ],
     "sourceBlob": "0a25976e50b8cd1687e3acafa7527e92c4935ed8"
   },

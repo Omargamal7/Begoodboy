@@ -4966,103 +4966,978 @@ ICT Prim. 5 – First Term 133
 
 ## PDF page 135
 
+محافظة القاهرة – إدارة شرق مدينة نصر 2026
+4
 
+Final Exams
+
+**1 Choose the correct answer:**
+
+1. Flash memory is used to ..............................
+   a. print files  b. backup your files
+   c. photographing files  d. delete files
+
+2. Programs help visually impaired people write research papers on a computer ..............................
+   a. printer  b. scanner
+   c. screen reader  d. microphone
+
+3. Egyptian Knowledge Bank website (EKB) is available on ..................................... free of charge to all Egyptians.
+   a. various applications
+   b. the World Wide Web Global (WWW)
+   c. offers presentation  d. tables calculation
+
+4. If you are a victim of a scam website, ..............................
+   a. you shouldn't tell anyone about that
+   b. you should report that
+   c. you should deal with it more  d. you should trust the site
+
+5. Banks use networks ............................. to share their information.
+   a. open network  b. social media
+   c. closed network  d. graphic programs
+
+6. The folder on your computer can contain ..............................
+   a. images and video files  b. paper books
+   c. paper letters  d. pens and printed pictures
+
+7. ............................. a device that connects a computer to the Internet.
+   a. Router  b. Flash memory
+   c. Microphone  d. Gigahertz
+
+ICT Prim. 5 – First Term  135
 
 ## PDF page 136
 
+# Final Exams
 
+8. To collect the cell A8 and cell B8 the formula is written as .
+   - a. = A8 + B8
+   - b. = A8 - B8
+   - c. = A8 + B9
+   - d. = C8 + B8
+
+9. ........ is a cable that connects the computers to the router.
+   - a. Ethernet
+   - b. Wi-Fi
+   - c. USB
+   - d. Flash memory
+
+10. Multi-Factor Identification (MFA) is to .
+    - a. provide one way to introduce yourself
+    - b. offer at least two ways to identify yourself
+    - c. not identifying yourself
+    - d. provide a weak password
+
+**2. Put (✔) or (✘):**
+
+1. One of the online scam methods is to offer fake rewards or prizes. ( )
+2. Facts are based on a person's perspectives and experiences. ( )
+3. The main folder can contain one or more subfolders. ( )
+4. To access reliable digital resources, it is recommended to follow the sites suggested by your teacher, such as the EKB. ( )
+5. In phishing, email is used. ( )
+6. Copyright law protects both print and digital content. ( )
+7. Identifying the problem is the first step in discovering and solving problems. ( )
+8. Password manager generates weak passwords. ( )
+9. One of the proposed solutions to solve the problem slow computer, is checking the Wi-Fi connection. ( )
+10. Usually private publishing rights show on the Electronic sites in lowers of the main page. ( )
+
+136 ICT Prim. 5 – First Term
 
 ## PDF page 137
 
+محافظة الجيزة - إدارة الدقي التعليمية 2026
+5
 
+**1 Put (✔) or (✘):**
+
+1. Identifying the problem is the first step to discover and solve a problem. ( )
+2. Checking the connection with Wi-Fi is one of the proposed solutions in case the search engine is slow. ( )
+3. We use folders to organize files on a computer. ( )
+4. MFA is to offer one way to identify yourself. ( )
+5. If a message has been sent that you have won a prize, you must send your bank account to receive it. ( )
+6. Hacking is the use of your email address and password to send a virus to all the email addresses in your email. ( )
+
+**2 Choose the correct answer:**
+
+1. ............................ is a cable that connects the computers to the router.
+   a. Ethernet  b. Flash memory
+   c. USB  d. HDMI
+
+2. Computers connect each other to exchange important information and data ............................ .
+   a. digital fingerprint  b. computer networks
+   c. Word processor
+
+3. Online shopping is called ............................ .
+   a. search  b. router  c. E-commerce
+
+4. If you are a victim of a scam website, ............................ .
+   a. you shouldn't tell anyone  b. you should report that
+   c. you should trust the site
+
+5. It helps in performing calculations ............................ .
+   a. Paint program  b. Excel program
+   c. Antivirus software
+
+ICT Prim. 5 – First Term 137
 
 ## PDF page 138
 
+# Final Exams
 
+6\. ......... uses screen reader software to complete their school work online.
+   a. People with physical disabilities
+   b. Hearing impairments   c. Visually impaired
+
+**3** **Choose the correct answer from the box below:**
+
+(Bluetooth - The World Wide Web - Flash memory - bit)
+
+1\. ......... is used to back up your files.
+2\. To transfer data between wireless mobile device, network technology is used ..........
+3\. ......... is a part of the internet.
+4\. The smallest unit of data is considered to be .........
+
+2026 محافظة الجيزة - إدارة العمرانية التعليمية
+
+**1** **Choose the correct answer:**
+
+1\. The international symbol for copyright is .........
+   a. ©   b. @   c. $   d. &
+2\. Password management programs help in creating ......... passwords.
+   a. strong   b. weak   c. similar   d. short
+3\. Shopping online is called .........
+   a. search   b. router   c. E-commerce   d. speaker
+4\. The smallest data unit to store data is .........
+   a. GHz   b. Bit   c. Byte   d. Gigabyte
+5\. When you ........., you must write your research paper in your own style.
+   a. send a message   b. take notes   c. search online   d. open hyperlinks
+
+**2** **Put (✔) or (✗):**
+
+1\. The Internet is considered a closed computer network. ( )
+2\. To protect our devices, we must download games programs. ( )
+3\. Opinions are based on people's views and differ from facts. ( )
+4\. Cell data can be arranged alphabetically in Microsoft Excel. ( )
+5\. Copyright law protects both printed and digital content equally. ( )
+
+138 ICT Prim. 5 – First Term
 
 ## PDF page 139
 
+Flash memory is one method of saving information. ( )
+All websites are fraudulent sites. ( )
+The router is used to connect the computer to the Internet. ( )
+Checking the Wi-Fi connection is one of the potential solutions for a slow computer. ( )
+It is preferable to subscribe to websites that ask you for a lot of personal information. ( )
 
+محافظة الجيزة - إدارة 6 أكتوبر التعليمية 2026
+
+## 1 Put (✔) or (✘):
+
+1. Computer network connects computers to each other to exchange important information and data. ( )
+2. Online shopping is called E-commerce. ( )
+3. Internet of Things allows controlling devices connected to the Internet.( )
+4. Identifying the problem is the second step in the steps of discovering and solving problems. ( )
+5. The byte is considered the smallest unit of data. ( )
+6. A strong password management program creates weak passwords.( )
+7. One way to keep your personal identification information secure is to limit the personal information you share online. ( )
+8. Sharing information over the Internet is considered more secure. ( )
+9. The international copyright symbol is letter C and a circle around it.( )
+10. To organize your different files, you must use folders. ( )
+
+## 2 Choose the correct answer:
+
+1. The school's computer lab network is a computer network .............................. .
+   - a. opened network
+   - b. closed network
+   - c. WWW
+   - d. Internet
 
 ## PDF page 140
 
+**Final Exams**
 
+2. The _____ device connects the computer to the Internet.
+   a. router  b. flash memory
+   c. microphone  d. Gigahertz
+
+3. _____ network connects computers and their users around the world.
+   a. Local  b. Internet
+   c. Closed  d. Digital footprint
+
+4. A cable _____ connects computers to the router.
+   a. Ethernet  b. Wi-Fi  c. USB  d. flash memory
+
+5. Multi-Factor authentication (MFA) is _____.
+   a. Providing one way to identify yourself
+   b. Providing at least two ways to identify yourself
+   c. Not identifying yourself
+   d. Providing a weak password
+
+6. One of the suggested solutions in case the search engine is slow is to _____.
+   a. check the Wi-Fi connection  b. buy a screen
+   c. change the keyboard  d. buy a printer
+
+7. _____ programs help the visually impaired write research papers on the computer.
+   a. Printers  b. Scanner  c. Screen readers  d. Microphone
+
+8. _____ helps in performing calculations.
+   a. Paint program  b. Excel program
+   c. Antivirus program  d. Operating system
+
+9. Scare ware websites _____.
+   a. includes fake warning  b. shopping website
+   c. trusted website  d. are websites
+
+10. One of the ways to save and store information _____.
+    a. keyboard  b. printer  c. screen  d. flash memory
+
+140 | ICT Prim. 5 – First Term
 
 ## PDF page 141
 
+# Final Exams
 
+**8** 2026 محافظة الإسكندرية - إدارة شرق التعليمية
+
+## 1 Put (✔) or (✗):
+
+1. Phishing is one of the ways through which hackers get your password. ( )
+2. The hacker can use the bank account number of an adult to steal his money. ( )
+3. The main folder can contain one or more subfolders. ( )
+4. The trusted website has spelling errors. ( )
+5. The scare software includes fake warnings about a problem with the computer. ( )
+6. Studying the proposed solutions is the second step of the discovering and solving problems steps. ( )
+7. A password manager is used to create strong proven passwords. ( )
+8. Multi-Factor Identification (MFA) is used to offer one way to identify yourself. ( )
+9. The international copyright symbol is the letter C and a circle around it. ( )
+10. Opinions are the result of research and observation and can be proven. ( )
+
+## 2 Choose the correct answer:
+
+1. ............................ is a program that helps to perform calculations.
+   a. Paint  b. Operating system
+   c. Antivirus  d. Excel
+
+2. ............................ is a device that connects a computer to the internet.
+   a. Speaker  b. Router  c. Microphone  d. Camera
+
+3. ............................ is the drive similar to a hard drive, but it works faster.
+   a. External hard drive  b. Ethernet cable
+   c. Mouse  d. Scanner
+
+ICT Prim. 5 – First Term  141
 
 ## PDF page 142
 
+4. is one of the ways used to save and store information.
+a. Keyboard  b. Printer  c. Flash memory  d. Screen
 
+5. is the smallest unit of data.
+a. Byte  b. Bit  c. Mega byte  d. Gega byte
+
+6. is a type of networks used by banks to share their information.
+a. Open network  b. Social media
+c. Closed network  d. Graphics programs
+
+7. connect(s) computers each other to exchange important information and data.
+a. Digital fingerprint  b. Computer networks
+c. Word processor  d. Calculation tables
+
+8. are programs that help visually impaired people write research papers on a computer.
+a. Digital camera  b. Ethernet port
+c. Bluetooth  d. Screen readers
+
+9. Sharing information via the internet is considered .
+a. less Safety  b. more Safety
+c. more accurate  d. more reliable
+
+10. EKB website is available free of charge to all Egyptians on .
+a. various applications  b. LAN
+c. The World Wide Web Global  d. presentations
 
 ## PDF page 143
 
+9
 
+**محافظة الإسكندرية - إدارة وسط التعليمية 2026**
+
+Final Exams
+
+**1 Put (✓) or (✗):**
+
+1. Screen Reader helps visually impaired people write research papers on a computer. ( )
+2. One method of saving and storing information is flash memory. ( )
+3. One possible solution of the internet interruption is to change the Ethernet cable. ( )
+4. Weak password should be used to keep your personally identifiable information secure. ( )
+5. Multi Factor identification (MFA) provides one way to identify yourself. ( )
+6. Usually private publishing rights show on the electronic sites in the bottom of home page. ( )
+7. Bluetooth is a network technology used to transfer data between wireless mobile devices. ( )
+8. Some applications and software automatically create backups of files. ( )
+
+**2 Choose the correct answer:**
+
+1. Computers connect each other to exchange important information and data ............................. .
+   - a. Excel sheet
+   - b. computer networks
+   - c. digital footprint
+   - d. Word processor
+
+2. To create simple formula in Excel program you must type the symbol ............................. in the cell .
+   - a. $
+   - b. =
+   - c. ©
+   - d. &
+
+3. Sharing information via the Internet is considered to ............................. .
+   - a. More Safety
+   - b. Less Safety
+   - c. More reliable
+   - d. More accurate
+
+4. The smallest unit of data is considered to be ............................. .
+   - a. Terabyte (TB)
+   - b. Megabyte (MB)
+   - c. Byte
+   - d. Bit
+
+5. ..................... used to organize files on a computer.
+   - a. Printer
+   - b. Keyboard
+   - c. Folders
+   - d. Screen
+
+ICT Prim. 5 - First Term ○ 143
 
 ## PDF page 144
 
+# Final Exams
 
+6. Online shopping is called ..............................
+
+   a. router   b. E-commerce   c. speaker   d. search
+
+7. Sending message via internet or social media that looks real, but it is not considered to ..............................
+
+   a. password   b. spying   c. text message   d. phishing
+
+8. The first step in discovering and solving problems steps is to ..............................
+
+   a. ignore the problem   b. study solutions
+   c. ask your teacher   d. identify the problem
+
+9. ................ is program including fake warnings about a computer problem.
+
+   a. Antivirus programs   b. Trusted web sites
+   c. Scare ware   d. Shopping websites
+
+10. ........................ are resources on the Internet networks are not covered by copy right law.
+
+    a. Public domain   b. Copy rights   c. Online content   d. books
+
+11. A device that connects a computer to the internet ........................
+
+    a. flash memory   b. Gigahertz   c. router   d. microphone
+
+12. Program helps in performing calculations ........................
+
+    a. Antivirus   b. operating System
+    c. Paint   d. Excel
+
+محافظة الإسكندرية - إدارة العجمي 2026
+
+**1 Choose the correct answer:**
+
+1. One of the solution when the Internet connection not working is to ..........
+
+   a. restart your router   b. not enough space
+   c. replace the key board   d. connect new printer
+
+2. To sum the values in cells A1, B1 we use the formula ........................
+
+   a. A1+B1   b. A1*B1   c. A1/B1   d. A1-B1
+
+3. ........................ is sending a message via email that looks real, but isn't.
+
+   a. phishing   b. smishing   c. Wi-Fi   d. MFA
+
+4. ........................ used to measure the speed of a network.
+
+   a. GB   b. GHZ   c. Mbps   d. terabyte
+
+144 | ICT Prim. 5 – First Term
 
 ## PDF page 145
 
+**Final Exams**
 
+5. We can share and store information using ...................
+   a. flash memory   b. music   c. keyboard   d. games
+
+6. We can add .................... inside main folder to manage files.
+   a. router   b. advice   c. mouse   d. sub folder
+
+7. .................... connects the computer to the router.
+   a. Ethernet cable   b. Camera   c. Scanner   d. Flash memory
+
+8. The school computer lab network is a ............... computer network.
+   a. keyboard   b. open   c. close   d. scanner
+
+9. ........................... is the first step to solve problems.
+   a. Plan solution   b. Identify the problem
+   c. Try the solution   d. Nothing
+
+10. ........................ allows you to control connected devices using Wi-Fi.
+    a. Search engine   b. Email   c. Internet of Things   d. Word
+
+**2 Put (✓) or (✗):**
+
+1. MFA provides at least two ways of identifying yourself. ( )
+2. You must back up important file to prevent it from losing. ( )
+3. A trusted web site has spelling errors. ( )
+4. To keep your data safe update devices regularly. ( )
+5. Anti virus program helps create unique and strong password. ( )
+6. Files cannot be moved from one place to another on the computer. ( )
+7. Using copyrighted content never requires a permission. ( )
+8. Opinion can be proven and debated. ( )
+9. Reliable sources are text sites only. ( )
+10. We can arrange information alphabetically in Excel. ( )
+
+ICT Prim. 5 – First Term ○ 145
 
 ## PDF page 146
 
+Final Exams
 
+محافظة الإسكندرية - إدارة المنتزه أول 2026
+11
+
+# 1 Put (✔) or (✘):
+
+1. Identifying the problem is considered as the first step in problem solving. ( )
+2. One of the suggested solutions for computer is running slow is checking the Wi-Fi connection. ( )
+3. One of the suggested solutions for internet is disconnected is to change the Ethernet cable. ( )
+4. You can ask for teacher assist or one of your family members if you can't solve a problem. ( )
+5. Scanner is used to insert images to the computer. ( )
+6. To organize your different types of files you must use folders. ( )
+7. Flash memory is one of the ways to save information. ( )
+8. Main folder can contain one sub-folder or more. ( )
+9. Hacker can use the bank account of an adult to steal his money. ( )
+10. You should use weak password to secure your personal identifiable information. ( )
+
+# 2 Choose the correct answer:
+
+1. A cable _____ connects computers to the router.
+   a. Ethernet   b. Wi-Fi   c. USB   d. flash memory
+2. To solve the problem of not being able to store files on the computer, you can _____.
+   a. move old files to an external drive
+   b. move the computer to another location
+   c. connect the computer to the router
+   d. connect the computer to the Internet
+3. The unit of measurement _____ is used to measure the speed of the network.
+   a. Megabits per second Mbps   b. Gigabyte GB
+   c. Gigahertz GHz   d. Bit
+
+146 ICT Prim. 5 – First Term
 
 ## PDF page 147
 
+# Final Exams
 
+4. The Egyptian Knowledge Bank EKB website is available on ....................... for free to all Egyptians.
+   - a. various Applications
+   - b. World Wide Web
+   - c. presentations
+   - d. spreadsheets
+
+5. Banks use ....................................... networks to share their information.
+   - a. opened networks
+   - b. social networking sites
+   - c. closed networks
+   - d. graphic programs
+
+6. To add cell A8 and cell B8, write the formula ........................................ .
+   - a. = A8+B8
+   - b. = A8-B8
+   - c. = A8+B9
+   - d. = C8+B8
+
+7. One of the ways to save and store information is ................................. .
+   - a. keyboard
+   - b. printer
+   - c. screen
+   - d. flash memory
+
+8. If you fall victim to a Scam website, ....................................... .
+   - a. you should not tell anyone about it
+   - b. you should report the matter
+   - c. you should deal with them more
+   - d. you should trust the site
+
+9. ......................................... is a technology that improve the life of people of determinations.
+   - a. Assistive technology
+   - b. Traditional technology
+   - c. Digital fingerprint
+   - d. Piracy
+
+10. ........................................ helps to perform mathematical operations.
+    - a. Paint program
+    - b. Excel program
+    - c. Virus program
+    - d. Operating system
+
+ICT Prim. 5 – First Term 147
 
 ## PDF page 148
 
+# Final Exams
 
+**12** محافظة الإسكندرية - إدارة المنتزه ثان 2026
+
+**1 Put (✓) or (✗):**
+
+1. Weak passwords should be used to keep your personally identifiable information secure. ( )
+2. A message has been sent that you have won a prize, you must send your bank account to receive it. ( )
+3. It is preferable to subscribe to websites that ask you for a lot of personal information. ( )
+4. if you cannot find a solution to the problem, you can tell you teacher or involve a member of your family. ( )
+5. One possible solution because of the Internet interruption, he changes a wire of the Ethernet. ( )
+6. The main folder can contain one or more subfolders. ( )
+7. Some applications and software automatically create backups of files. ( )
+8. Copyright law protects both print and digital content. ( )
+
+**2 Choose the correct answer:**
+
+1. Phishing is to.......................... .
+   - a. send a text message
+   - b. send a message via email and social media
+   - c. communicate with calls
+   - d. spying on call
+
+2. All of the following works are not covered by copyright except ............................ .
+   - a. works that have obtained the International Copyright Code ©
+   - b. facts
+   - c. creative works whose author has been dead for 50 years
+   - d. public domain
+
+148 ICT Prim. 5 – First Term
 
 ## PDF page 149
 
+**Final Exams**
 
+3. Step 1 of the steps of the problem solving is to ___.
+   - a. determine the problem
+   - b. study Possible solutions to the problem
+   - c. find the appropriate solution to the problem
+   - d. ask for teacher or family member
+
+4. To transfer data between wireless mobile devices, network technology used is ___.
+   - a. Scanner
+   - b. Index
+   - c. Bluetooth
+   - d. Control panel
+
+5. One of the suggested solutions in case of a slow search engine is to ___.
+   - a. buy a printer
+   - b. check the connection with Wi-Fi
+   - c. change keyboard
+   - d. buy a screen
+
+6. It helps ___ to perform calculations.
+   - a. Paint program
+   - b. Excel program
+   - c. operating system software
+   - d. operating system software
+
+7. A cable ___ that connects the computers to the router.
+   - a. Ethernet
+   - b. for-Wi-Fi
+   - c. USB
+   - d. flash memory
+
+8. The smallest unit of data is considered to be ___.
+   - a. Bit
+   - b. Terabyte
+   - c. Giga hertz GH
+   - d. Byte
+
+9. One method of saving and storing information we use is a ___.
+   - a. keyboard
+   - b. printer
+   - c. flash memory
+   - d. screen
+
+10. The network connects ___ computers and their users around the world.
+    - a. local
+    - b. Internet
+    - c. closed
+    - d. bluetooth
+
+11. Egyptian Knowledge Bank website EKB Available on ___ free of charge to all Egyptians.
+    - a. various applications
+    - b. The World Wide Web Global
+    - c. offers Presentation
+    - d. Excel
+
+12. Online shopping is called ___.
+    - a. search
+    - b. router
+    - c. E-commerce
+    - d. speakers
+
+ICT Prim. 5 – First Term 149
 
 ## PDF page 150
 
+Final Exams
 
+13 محافظة الإسكندرية – إدارة برج العرب 2026
+
+**1 Choose the correct answer:**
+
+1. When you connect a computer to another computer in the same location you have ............................
+   a. scanner  b. ISP
+   c. CPU  d. local network LAN
+2. Programs help visually impaired people write research papers on a computer ............................
+   a. microphone  b. printers  c. screen readers  d. scanner
+3. To collect the values in columns A, B, and C of row 3, we write the formula ............................
+   a. =A1+A2+A3  b. =A1+B2  c. =A3+B3+C3  d. =A1+B2+C3
+4. One method of saving and storing information is ............................
+   a. keyboard  b. flash memory
+   c. printer  d. screen
+5. Scareware websites ............................
+   a. include fake warnings about a computer problem
+   b. are sites offer you a fake prize
+   c. are hopping websites
+   d. are trusted websites
+6. Public property and creative commons ............................
+   a. is sources on network Internet no located under enormous rights Publishing
+   b. cannot be used without the owner's permission
+   c. falls under copyright law
+   d. takes the international copyright symbol
+7. Facts (facts) ............................
+   a. produces on search and the observation, and it is possible to prove it
+   b. cannot be proven
+   c. is based on the person's views and experiences  d. is unbelievable
+
+150 ICT Prim. 5 – First Term
 
 ## PDF page 151
 
+## Put (✔) or (✗):
 
+1. Checking the connection with- Wi-Fi is one of the proposed solutions in case of the browser is slow. ( )
+2. The scanner is used to input images into the compute. ( )
+3. It is preferable to subscribe to websites that ask you for a lot of personal information. ( )
+4. The password manager can't alert you if any of your passwords are stolen. ( )
+5. Multi-factor authentication (MFA) is one way to enhance your security so prevent hackers from accessing your account. ( )
+6. The trusted website has spelling errors. ( )
+7. You should use multiple sources during your research to ensure you know the important facts. ( )
+8. Copyright law protects both print and digital content. ( )
+
+محافظة الشرقية - فاموس 2026
+
+14
+
+## 1 Choose the correct answer:
+
+1. ______ the problem is the first step to solve any problem.
+   a. Plan  b. Identify
+   c. Test  d. Study
+
+2. ______ is a unit used to measure the network connection speed.
+   a. Mpbs  b. Gigabyte  c. Gigahertz  d. Bit
+
+3. ______ is a part of internet network made up of webpages that people can navigate.
+   a. Video chat  b. Browser
+   c. World wide web  d. Computer applications
+
+4. The Uniform Resource Locator (address of web sit) ends with the______.
+   a. file path  b. protocol
+   c. resource name  d. hacker
+
+5. To avoid scam websites, you should check the ______ of the web site.
+   a. books  b. password  c. URL  d. printed messages
+
+ICT Prim. 5 - First Term 151
 
 ## PDF page 152
 
+# Final Exams
 
+## 2 Complete from the following words:
+
+MS Excel - Facts - Hackers - HDMI - Router
+
+1. Devices connected to the internet via Wi-Fi or Ethernet using ............................
+2. ........................... use the internet to break into your computer to steal personal information.
+3. ........................... can't be debated but can prove and they come from a research and observation.
+4. ........................... is a cable that transmits audio and video to and from the devices.
+5. ........................... is a program used to create bar graph and set formula.
+
+## 3 Choose from column (A) what suits it in column (B):
+
+| Column A | Column B |
+|---|---|
+| 1. One of the information source scanned by mobile camera | a. Cable |
+| 2. The smallest unit of data, its value is 1 or 0. | b. Flash memory |
+| 3. A long connector that transmits data or power between devices. | c. Internet of things |
+| 4. Consists of home devices linked to the internet via Wi-Fi. | d. QR code |
+| 5. It is used to store and share information between devices. | e. The bit |
+
+## 4 Put (✔) or (✘):
+
+1. By the intranet we publish private information and more secure network. ( )
+2. Connection device by Wi-Fi is more stable and faster than Ethernet cable. ( )
+3. In Excel program the rows is labeled by letters. ( )
+4. GHz unit measures the number of cycles your CPU carries out per second. ( )
+5. Braille method allows blind people to read text by touch. ( )
+
+152 ICT Prim. 5 – First Term
 
 ## PDF page 153
 
+# Final Exams
 
+**15** محافظة المنوفية - إدارة شبين الكوم التعليمية 2026
+
+**1 Put (✔) or (✘):**
+
+1. You should use multiple sources during your research to ensure you know all the important facts. ( )
+2. The international copyright symbol is the letter C And a circle around it ©. ( )
+3. MFA provides only one way to identifying yourself. ( )
+4. The trusted website has spelling errors. ( )
+5. You should backup important files to prevent them from being lost from your device. ( )
+6. You should use weak password to secure your personally identifiable information secure. ( )
+7. The main folder can contain one or more subfolders. ( )
+8. If you cannot find a solution to the problem, you can tell your teacher or involve a member of your family. ( )
+9. Opinions are the result of research and observation and can be proven. ( )
+10. Copyright law protects both print and digital content. ( )
+
+**2 Choose the correct answer:**
+
+1. A device that connects a computer to the internet ____________.
+   a. router  b. flash memory
+   c. microphone  d. gigahertz
+2. The smallest unit of data is considered to be ____________.
+   a. Bit  b. Byte  c. Megabyte  d. Terabyte
+3. ____________ is part of the Internet.
+   a. Closed computer network  b. The World Wide Web (WWW).
+   c. Spam messages  d. Router
+
+ICT Prim. 5 – First Term 153
 
 ## PDF page 154
 
+# Final Exams
 
+4. We use ______ to communicate with each other.
+   a. scanner        b. the mouse
+   c. computer networks        d. the printer
+
+5. Step 1 of the problem-solving steps is to ______.
+   a. determine the problem
+   b. study possible solutions to the problem
+   c. find the appropriate solution to the problem
+   d. seek help with your teacher or a member of your family
+
+6. The folder on your computer can contain ______.
+   a. image and video files        b. paper books
+   c. paper letters        d. pens and printed pictures
+
+7. To collect the cell "A8" and the cell "B8" the formula is written as ______.
+   a. =A8+B8.        b. =A8-B8
+   c. =A8+B9        d. =C8+B8
+
+8. One method of saving and storing information, we use ______.
+   a. keyboard        b. printer        c. screen        d. flash memory
+
+9. Flash memory is used to ______.
+   a. print files        b. back up your files
+   c. photographing files        d. delete files
+
+10. Phishing is to ______.
+   a. send a text message
+   b. send a message via email and social media
+   c. communicate with calls        d. spying on calls
+
+154 ICT Prim. 5 – First Term
 
 ## PDF page 155
 
+# Choose the correct answer:
 
+1. When you choose the ........................... command and then Folder, a folder is created.
+   a. Exit   b. Save   c. New   d. File
+
+2. The ............................. cable connects the computer to the router.
+   a. Ethernet   b. Wi-Fi   c. HDMI   d. ISP
+
+3. To multiply the values in cell A8 and cell B8, the correct formula is ..................... .
+   a. = A8 * B8   b. = A4 + B4
+   c. = A4 / B4   d. = A8 – B8 + C4
+
+4. ............................ programs help the visually impaired write research papers on the computer.
+   a. Screen reader   b. Printer   c. Scanner   d. Microphone
+
+5. ............................ is to send an email that looks real but isn't.
+   a. Phishing   b. Smishing   c. Instant messaging   d. Megabyte
+
+6. A URL (Uniform Resource Locator) starts with the .............................. .
+   a. resource name   b. file path   c. protocol   d. site
+
+7. Slow downloads may be caused due to low ............................. speed.
+   a. monitor   b. Internet   c. memory   d. keyboard
+
+8. It's a good decision to use ............................. source(s) in your research.
+   a. multiple   b. one   c. fake   d. unreliable
+
+# Put (✔) or (✘):
+
+1. Intranet is used to share in a closed network and is more secure. ( )
+2. Password manager creates a strong and unique password. ( )
+3. The copyright law does not protect image and music. ( )
+4. It is difficult to back up your photos to an external hard drive. ( )
+5. A main folder can contain one or more sub-folders. ( )
+6. Virus programs help to perform mathematical operations. ( )
+7. MFA provides only one way to identify yourself. ( )
+
+ICT Prim. 5 – First Term 155
 
 ## PDF page 156
 
+# 17 2026 محافظة الإسماعيلية B
 
+## 1 Choose the correct answer:
+
+1. ______ are based on someone's views and experiences.
+   a. Facts  b. Reliable sources
+   c. Opinions  d. Unreliable sources
+
+2. It's a good decision to use ______ source(s) in your searches.
+   a. multiple  b. a few
+   c. one  d. the same
+
+3. You can go to the site you want by typing ______.
+   a. the URL  b. file path
+   c. resource name  d. your name
+
+4. A/An ______ is one computer accessory used for saving files in a secure.
+   a. external hard disk  b. mouse
+   c. keyboard  d. screen
+
+5. Creative works that are not covered by copyright are ______.
+   a. websites  b. public domain
+   c. copyrights  d. books
+
+6. ______ result(s) from research and observation; they can be proven.
+   a. Opinions  b. Lies
+   c. Information  d. Facts
+
+7. A ______ is used to communicate with each other.
+   a. scanner  b. mouse
+   c. computer network  d. printer
+
+8. ______ is considered the smallest unit for data.
+   a. Bit  b. Byte
+   c. MB  d. TB
+
+ICT Prim. 5 – First Term
+156
 
 ## PDF page 157
 
+## Final Exams
 
+**2 Put (✔) or (✗):**
+
+1. Copyright law protects both printed and digital content. ( )
+2. To arrange your different files, you should use folders. ( )
+3. URL is the trusted website that has spelling errors. ( )
+4. Phishing is one of the ways hackers get your password. ( )
+5. Hackers can use the bank account of an adult to steal his money. ( )
+6. A trusted website has spelling errors. ( )
+7. Opinions are based on someone's views and experiences. ( )
+
+**3 Complete the following sentences using the words between the brackets:**
+
+(=A8*B8 – Opinions – Mbps – © – Internet of Things – U73$mool)
+
+1. ______________________ is the measuring unit of the speed of a network.
+2. ______________________ are based on a person's views and experiences.
+3. ______________________ consists of devices connected to the internet via Wi-Fi.
+4. ______________________ is a strong password.
+5. To multiply the values in cell A8 and cell B8, the correct formula is ______________________.
+
+ICT Prim. 5 – First Term 157
 
 ## PDF page 158
 
+# Final Exams
 
+**18** 2026 محافظة الإسماعيلية C
+
+## 1 Choose the correct answer:
+
+1. Sharing information over the internet is considered ______.
+   - a. more secure
+   - b. less secure
+   - c. more accurate
+   - d. more reliable
+
+2. To transfer data between wireless mobile devices, ______ network technology is used.
+   - a. scanner
+   - b. pointer
+   - c. control panel
+   - d. bluetooth
+
+3. The letters A, B, and C in Excel program refer to ______.
+   - a. row titles
+   - b. column headings
+   - c. cell titles
+   - d. keyboard
+
+4. ______ is to send an email that looks real but isn't.
+   - a. Phishing
+   - b. Smishing
+   - c. Instant messaging
+   - d. Megabyte
+
+5. ______ use the Internet to break into computer systems and steal personal information.
+   - a. Programmers
+   - b. Hackers
+   - c. Data loggers
+   - d. Friends
+
+6. ______ is used to create spreadsheets and charts.
+   - a. PowerPoint
+   - b. Excel
+   - c. Word
+   - d. Scratch
+
+158 ICT Prim. 5 – First Term
 
 ## PDF page 159
 
+## Final Exams
 
+7. The word "Cat" has three letters and would need ____.
+   a. 5 bits  b. 5 Kbytes  c. 3 bytes  d. 6 bytes
+
+8. ____ gives creators legal protection for the things they create.
+   a. Hybrid backup  b. Hard disk
+   c. Copyright  d. Creating
+
+**2** **Put (✔) or (✘):**
+
+1. A password manager software creates weak passwords. ( )
+2. Sharing information through the Internet is more secure. ( )
+3. Some programs and applications automatically make a backup of data. ( )
+4. One of the methods of online scam is offering fake rewards or prizes. ( )
+5. You can use an external hard drive to back up and save your files. ( )
+6. Bluetooth is a short distance wireless technology. ( )
+7. The top of the columns in Excel are numbers. ( )
+
+ICT Prim. 5 – First Term 159
 
 ## PDF page 160
 
@@ -5070,31 +5945,522 @@ ICT Prim. 5 – First Term 133
 
 ## PDF page 161
 
+# Unit 1
 
+## Lesson 1
+
+**1.** 1 a, 2 d, 3 b, 4 a, 5 a, 6 c, 7 d, 8 d, 9 a, 10 c, 11 c, 12 c, 13 c, 14 b, 15 a, 16 c, 17 c, 18 a, 19 a, 20 b
+
+**2.** 1 ✓, 2 ✗, 3 ✓, 4 ✓, 5 ✗, 6 ✓, 7 ✗, 8 ✓, 9 ✗, 10 ✓, 11 ✗, 12 ✓, 13 ✗, 14 ✗, 15 ✓, 16 ✗, 17 ✓, 18 ✓, 19 ✗
+
+**3.** 1 Gigahertz, 2 Ethernet cable, 3 router, 4 Mbps
+
+**4.** (A) 1 e, 2 a, 3 d, 4 b
+(B) 1 b, 2 c, 3 a
+
+## Play with Pony
+
+TB → GB → MB → KB → Byte → Bit
+
+## Lesson 2
+
+**1.** 1 d, 2 b, 3 b, 4 a, 5 c, 6 b, 7 b, 8 a, 9 a, 10 d, 11 b, 12 b, 13 a, 14 c, 15 a
+
+**2.** 1 ✓, 2 ✗, 3 ✓, 4 ✗, 5 ✓, 6 ✗, 7 ✓, 8 ✓, 9 ✓, 10 ✗, 11 ✓
+
+**3.** 1 A router, 2 A LAN, 3 An ISP, 4 closed
+
+**4.** 1 c, 2 d, 3 b, 4 a
+
+## Play with Pony
+
+– Answer by yourself.
+
+## Test Yourself (Lessons 1&2)
+
+**1.** 1 ✗, 2 ✗, 3 ✗, 4 ✓, 5 ✓, 6 ✗, 7 ✓, 8 ✗
+
+**2.** 1 c, 2 c, 3 c, 4 c, 5 c, 6 b, 7 c
+
+## Lesson 3
+
+**1.** 1 c, 2 d, 3 b, 4 b, 5 c, 6 b, 7 b, 8 b, 9 c, 10 c, 11 a, 12 c, 13 b, 14 c, 15 b, 16 b, 17 c, 18 d, 19 c
+
+**2.** 1 ✓, 2 ✓, 3 ✗, 4 ✓, 5 ✗, 6 ✓, 7 ✓, 8 ✓, 9 ✓, 10 ✓, 11 ✓
+
+## Play with Pony
+
+– Answer by yourself.
+
+## Lesson 4
+
+**1.** 1 d, 2 a, 3 d, 4 a, 5 d, 6 d, 7 a, 8 c, 9 a, 10 a, 11 b, 12 d, 13 c, 14 d, 15 b, 16 d
+
+**2.** 1 ✓, 2 ✓, 3 ✗, 4 ✓, 5 ✓, 6 ✓, 7 ✓, 8 ✓, 9 ✓, 10 ✓, 11 ✗, 12 ✓, 13 ✓, 14 ✗, 15 ✓, 16 ✗, 17 ✓
+
+**3.** e – a – b – d – c
+
+**4.** 1 b, 2 c, 3 a
+
+ICT Prim. 5 – First Term 161
 
 ## PDF page 162
 
+# Model Answers
 
+**Play with Pony**
+– Answer by yourself.
+
+**Test Yourself** Lessons 3&4
+
+- Q1: 1 d, 2 a, 3 c, 4 b, 5 d, 6 a, 7 a
+- Q2: 1 ✓, 2 ✓, 3 ✓, 4 ✓, 5 ✗, 6 ✗, 7 ✗, 8 ✓
+
+**Lesson 5**
+
+- Q1: 1 d, 2 c, 3 d, 4 a, 5 a, 6 d, 7 c, 8 a, 9 a, 10 a, 11 c, 12 a
+- Q2: 1 ✓, 2 ✓, 3 ✓, 4 ✓, 5 ✗, 6 ✗, 7 ✓, 8 ✓, 9 ✓, 10 ✗, 11 ✗, 12 ✓, 13 ✓, 14 ✓, 15 ✓
+- Q3: e – a – b – d – c
+- Q4: 1 flash memory; 2 digital camera – scanner; 3 Libraries – computers; 4 QR Codes
+- Q5: 1 b, 2 c, 3 a
+
+**Play with Pony**
+– Answer by yourself.
+
+**Lesson 6**
+
+- Q1: 1 a, 2 d, 3 b, 4 b, 5 a, 6 b, 7 c, 8 b, 9 a, 10 b, 11 a, 12 c, 13 c, 14 b, 15 a, 16 c, 17 c, 18 a, 19 a, 20 b, 21 b
+
+---
+
+- Q2: 1 ✓, 2 ✓, 3 ✗, 4 ✓, 5 ✗, 6 ✗, 7 ✓, 8 ✗, 9 ✗, 10 ✗, 11 ✓, 12 ✗, 13 ✗
+- Q3: 1 Sort, 2 =, 3 +, 4 numbers – letters
+- Q4: 1 c, 2 e, 3 a, 4 f, 5 b, 6 d
+
+**Play with Pony**
+
+- Q1: 1 ✓, 2 ✗, 3 ✗, 4 ✓, 5 ✓, 6 ✗, 7 ✓
+
+**Test Yourself** Lessons 5&6
+
+- Q1: 1 d, 2 b, 3 d, 4 c, 5 b, 6 c, 7 b
+- Q2: 1 ✓, 2 ✓, 3 ✗, 4 ✗, 5 ✗, 6 ✗, 7 ✗, 8 ✓
+
+**October Exam**
+
+- Q1: 1 b, 2 c, 3 d, 4 c, 5 c, 6 d, 7 d
+- Q2: 1 ✗, 2 ✓, 3 ✓, 4 ✓, 5 ✓, 6 ✗, 7 ✓
+
+**Model Exam 1**
+
+- Q1: 1 c, 2 b, 3 d, 4 b, 5 a
+- Q2: 1 ✗, 2 ✓, 3 ✗, 4 ✓, 5 ✗
+- Q3: 1 e, 2 a, 3 c, 4 b, 5 d
+
+162 ICT Prim. 5 – First Term
 
 ## PDF page 163
 
+# Model Answers
 
+## Model Exam 2
+
+**1.** 1 c  2 c  3 b  4 c
+5 b  6 c  7 a
+
+**2.** 1 ✓  2 ✓  3 ✓  4 ✓
+5 ✗  6 ✓  7 ✓  8 ✗
+
+## Model Exam 3
+
+**1.** 1 b  2 c  3 c  4 b
+5 a
+
+**2.** 1 ✓  2 ✗  3 ✗  4 ✗
+5 ✗
+
+**3.** 1 Mbps  2 intranet
+3 Networks  4 LAN
+5 personal information
+
+## Model Exam 4
+
+**1.** 1 b  2 c  3 d  4 d
+5 c
+
+**2.** 1 ✗  2 ✓  3 ✓  4 ✗
+5 ✗
+
+**3.** 1 e  2 d  3 b  4 c
+5 a
+
+## Model Exam 5
+
+**1.** 1 d  2 a  3 c  4 b
+5 a
+
+**2.** 1 ✗  2 ✗  3 ✓  4 ✓
+5 ✓
+
+**3.** 1 flash memory  2 Ethernet
+3 intranet  4 IoT
+5 router
+
+## Unit 2
+
+### Lesson 1
+
+**1.** 1 a  2 a  3 d  4 b
+5 b  6 d  7 c  8 b
+9 a  10 b  11 b  12 b
+13 b  14 a  15 d  16 c
+17 c
+
+**2.** 1 ✓  2 ✓  3 ✗  4 ✓
+5 ✓  6 ✓  7 ✓  8 ✓
+9 ✗  10 ✓  11 ✓  12 ✓
+13 ✓  14 ✓  15 ✗  16 ✓
+17 ✗  18 ✓
+
+**3.** 1 virus
+2 personal information
+3 password
+4 flash memory – external hard disk
+5 Hackers
+
+## Play with Pony
+
+– Answer by yourself.
+
+### Lesson 2
+
+**1.** 1 b  2 b  3 b  4 a
+5 b  6 b  7 b  8 a
+9 a  10 d  11 d  12 d
+13 d  14 b  15 b  16 a
+17 a  18 d
+
+**2.** 1 ✓  2 ✗  3 ✗  4 ✗
+5 ✗  6 ✗  7 ✓  8 ✗
+9 ✓  10 ✗  11 ✗  12 ✗
+13 ✓  14 ✓  15 ✗  16 ✓
+17 ✗  18 ✓  19 ✓  20 ✓
+21 ✓  22 ✓  23 ✗
+
+ICT Prim. 5 – First Term 163
 
 ## PDF page 164
 
+### Left column
 
+**Model Answers**
+
+3. 1 password manager
+   2 MFA 3 Phishing
+   4 Smishing
+
+**Play with Pony**
+– Password Manager
+
+**Test Yourself** Lessons 1&2
+
+1. 1 d 2 b 3 b 4 b
+   5 a 6 c 7 d
+
+2. 1 ✗ 2 ✗ 3 ✓ 4 ✓
+   5 ✗ 6 ✓ 7 ✗ 8 ✓
+
+**November Exam**
+
+1. 1 b 2 c 3 b 4 d
+   5 d 6 c 7 d
+
+2. 1 ✓ 2 ✗ 3 ✗ 4 ✗
+   5 ✓ 6 ✓ 7 ✓ 8 ✗
+
+**Lesson 3**
+
+1. 1 c 2 a 3 a 4 d
+   5 c 6 c 7 a 8 b
+   9 a 10 b 11 d 12 c
+   13 d 14 b 15 b 16 a
+   17 c 18 a
+
+2. 1 ✓ 2 ✗ 3 ✓ 4 ✗
+   5 ✗ 6 ✓ 7 ✗ 8 ✓
+   9 ✗ 10 ✓ 11 ✗ 12 ✓
+   13 ✓ 14 ✓ 15 ✓ 16 ✓
+   17 ✗ 18 ✗ 19 ✓
+
+### Right column
+
+**Play with Pony**
+– Answer by yourself.
+
+**Lesson 4**
+
+1. 1 a 2 d 3 b 4 d
+   5 c 6 b 7 a 8 d
+   9 d 10 d 11 c 12 b
+   13 d 14 d 15 c 16 a
+   17 a
+
+2. 1 ✓ 2 ✗ 3 ✓ 4 ✗
+   5 ✓ 6 ✓ 7 ✗ 8 ✓
+   9 ✓ 10 ✓ 11 ✓ 12 ✗
+   13 ✗ 14 ✗ 15 ✗ 16 ✗
+   17 ✗ 18 ✗
+
+3. Copyrighted: 1 – 2 – 4 – 5
+   Non-copyrighted: 3 – 6
+
+4. 1 Images – videos
+   2 Facts – discoveries
+   3 licenses
+   4 bottom
+
+5. 1 c 2 a 3 b
+
+**Play with Pony**
+– Answer by yourself.
+
+**Test Yourself** Lessons 3&4
+
+1. 1 a 2 d 3 a 4 b
+   5 d 6 a 7 c
+
+2. 1 ✓ 2 ✗ 3 ✗ 4 ✓
+   5 ✗ 6 ✓ 7 ✓ 8 ✗
+
+**Lesson 5**
+
+1. 1 d 2 d 3 a 4 d
+   5 b 6 d 7 d 8 a
+   9 b 10 b 11 c 12 a
+   13 c
+
+164 ICT Prim. 5 – First Term
 
 ## PDF page 165
 
+## Model Answers
 
+**1** ✗ **2** ✗ **3** ✓ **4** ✓
+**5** ✓ **6** ✗ **7** ✗ **8** ✓
+**9** ✓ **10** ✗ **11** ✓ **12** ✓
+**13** ✗ **14** ✗ **15** ✓ **16** ✓
+**17** ✓ **18** ✓ **19** ✓
+
+**3**
+1. Facts
+2. Opinions
+3. URL
+4. EKB
+
+**Play with Pony**
+– Answer by yourself.
+
+### Lesson 6
+
+**1** 1 c, 2 a, 3 d, 4 b, 5 a, 6 b, 7 b, 8 d, 9 a, 10 c, 11 a, 12 b, 13 b
+
+**2** 1 ✓, 2 ✓, 3 ✓, 4 ✗, 5 ✓, 6 ✓, 7 ✓, 8 ✗, 9 ✓, 10 ✓, 11 ✓, 12 ✗, 13 ✗, 14 ✓, 15 ✓, 16 ✗, 17 ✓, 18 ✓
+
+**3**
+1. quotation marks
+2. URL
+3. the uploader's name
+4. Paraphrasing
+5. Taking notes
+
+**Play with Pony**
+1. Paraphrasing
+2. permalink
+3. Quotes
+4. author's last name
+5. Works Cited
+6. uploader's name
+7. title of the article
+
+### Test Yourself: Lessons 5&6
+
+**1** 1 b, 2 d, 3 b, 4 a, 5 a, 6 b, 7 a
+
+---
+
+**2** 1 ✗, 2 ✓, 3 ✓, 4 ✗, 5 ✓, 6 ✗, 7 ✗, 8 ✓
+
+**Model Exam 1**
+
+**1** 1 b, 2 b, 3 b, 4 b, 5 d
+
+**2** 1 ✓, 2 ✗, 3 ✗, 4 ✗, 5 ✓
+
+**3**
+1. flash memory
+2. Copyrights
+3. opinions
+4. password manager
+5. Public domains
+
+**Model Exam 2**
+
+**1** 1 b, 2 a, 3 a, 4 a, 5 c
+
+**2** 1 ✓, 2 ✗, 3 ✓, 4 ✗, 5 ✓
+
+**3**
+1. Facts
+2. Public domain
+3. Opinions
+4. Creative Commons Licenses
+5. “ ”
+
+**Model Exam 3**
+
+**1** 1 b, 2 a, 3 d, 4 c, 5 a
+
+**2** 1 ✗, 2 ✓, 3 ✗, 4 ✗, 5 ✗
+
+**3** 1 d, 2 e, 3 b, 4 c, 5 a
+
+**Model Exam 4**
+
+**1** 1 a, 2 b, 3 d, 4 a, 5 a
+
+**2** 1 ✗, 2 ✓, 3 ✓, 4 ✓, 5 ✓
+
+**3** 1 c, 2 d, 3 a, 4 b, 5 e
+
+ICT Prim. 5 – First Term 165
 
 ## PDF page 166
 
+# Model Answers
 
+## Model Exam 5
+
+**1** 1 a  2 a  3 d  4 b  5 b
+
+**2** 1 ✓  2 ✓  3 ✓  4 ✓  5 ✓
+
+**3** 1 Sweepstakes  2 Scareware  3 Child Helpline  4 Smishing  5 Preventive security
+
+## Final Exams Answers
+
+### 1 محافظة القاهرة – إدارة المعادي التعليمية 2026
+
+**1** 1 ✗  2 ✓  3 ✗  4 ✗  5 ✓  6 ✓  7 ✗
+
+**2** 1 b  2 c  3 b  4 b  5 b  6 c  7 a  8 a
+
+### 2 محافظة القاهرة – إدارة شرق مدينة نصر 2026
+
+**1** 1 a  2 c  3 b  4 a  5 c  6 d  7 a  8 b  9 a  10 b
+
+**2** 1 ✗  2 ✗  3 ✓  4 ✗  5 ✓  6 ✓  7 ✓  8 ✗  9 ✗  10 ✓
+
+### 3 محافظة القاهرة – إدارة شرق مدينة نصر 2026
+
+**1** 1 d  2 c  3 b  4 b  5 c  6 a  7 a  8 c  9 a  10 b
+
+**2** 1 ✓  2 ✗  3 ✓  4 ✓  5 ✗  6 ✓  7 ✓  8 ✗  9 ✗  10 ✓
+
+### 4 محافظة القاهرة – إدارة شرق مدينة نصر 2026
+
+**1** 1 b  2 c  3 b  4 b  5 c  6 a  7 a  8 a  9 a  10 b
+
+**2** 1 ✓  2 ✓  3 ✓  4 ✗  5 ✓  6 ✗  7 ✓  8 ✗  9 ✓  10 ✓
+
+*(Note: the section 4 block in the layout is partly obscured at the page edge; the values above are as visible.)*
+
+### 5 محافظة الجيزة – إدارة الدقي التعليمية 2026
+
+**1** 1 ✓  2 ✓  3 ✓  4 ✗  5 ✗  6 ✓
+
+**2** 1 a  2 b  3 c  4 b  5 b  6 c
+
+**3** 1 Flash memory  2 Bluetooth  3 The world wide web  4 bit
+
+### 6 محافظة الجيزة – إدارة العمرانية التعليمية 2026
+
+**1** 1 a  2 a  3 c  4 b  5 b
+
+**2** 1 ✗  2 ✗  3 ✓  4 ✓  5 ✓  6 ✓  7 ✗  8 ✓  9 ✗  10 ✗
+
+### 7 محافظة الجيزة – إدارة 6 أكتوبر التعليمية 2026
+
+**1** 1 ✓  2 ✓  3 ✓  4 ✗  5 ✗  6 ✗  7 ✓  8 ✗  9 ✓  10 ✓
+
+**2** 1 b  2 a  3 b  4 a  5 b  6 a  7 c  8 b  9 a  10 d
+
+### 8 محافظة الإسكندرية – إدارة شرق التعليمية 2026
+
+**1** 1 ✓  2 ✓  3 ✓  4 ✗  5 ✓  6 ✗  7 ✓  8 ✗  9 ✓  10 ✗
+
+**2** 1 d  2 b  3 a  4 c  5 b  6 c  7 b  8 d  9 a  10 c
+
+ICT Prim. 5 – First Term
+166
 
 ## PDF page 167
 
+Model Answers
 
+**9** محافظة الإسكندرية - إدارة وسط التعليمية 2026
+
+1. 1 ✓ 2 ✓ 3 ✓ 4 ✗ 5 ✗ 6 ✓ 7 ✓ 8 ✓
+2. 1 b 2 b 3 b 4 d 5 c 6 b 7 d 8 d 9 c 10 a 11 c 12 d
+
+**10** محافظة الإسكندرية - إدارة العجمي التعليمية 2026
+
+1. 1 a 2 a 3 a 4 c 5 a 6 d 7 a 8 c 9 b 10 c
+2. 1 ✓ 2 ✓ 3 ✗ 4 ✓ 5 ✗ 6 ✗ 7 ✗ 8 ✗ 9 ✗ 10 ✓
+
+**11** محافظة الإسكندرية - إدارة المنتزه أول التعليمية 2026
+
+1. 1 ✓ 2 ✗ 3 ✓ 4 ✓ 5 ✓ 6 ✓ 7 ✓ 8 ✓ 9 ✓ 10 ✗
+2. 1 a 2 a 3 a 4 b 5 c 6 a 7 d 8 b 9 a 10 b
+
+**12** محافظة الإسكندرية - إدارة المنتزه ثان التعليمية 2026
+
+1. 1 ✗ 2 ✗ 3 ✗ 4 ✓ 5 ✓ 6 ✓ 7 ✓ 8 ✓
+2. 1 b 2 a 3 a 4 c 5 b 6 b 7 a 8 a 9 c 10 b 11 b 12 c
+
+**13** محافظة الإسكندرية - إدارة برج العرب التعليمية 2026
+
+1. 1 d 2 c 3 c 4 b 5 a 6 a 7 a
+2. 1 ✓ 2 ✓ 3 ✗ 4 ✗ 5 ✗ 6 ✗ 7 ✓ 8 ✓
+
+**14** محافظة الشرقية - إدارة فاقوس التعليمية 2026
+
+1. 1 b 2 a 3 c 4 a 5 c
+2. 1 Router 2 Hackers 3 Facts 4 HDMI 5 MS Excel
+3. 1 d 2 e 3 a 4 c 5 b
+4. 1 ✓ 2 ✗ 3 ✗ 4 ✓ 5 ✓
+
+**15** محافظة المنوفية - إدارة شبين الكوم التعليمية 2026
+
+1. 1 ✓ 2 ✓ 3 ✗ 4 ✗ 5 ✓ 6 ✗ 7 ✓ 8 ✓ 9 ✗ 10 ✓
+2. 1 a 2 a 3 b 4 c 5 a 6 a 7 a 8 d 9 b 10 b
+
+**16** محافظة الإسماعيلية A 2026
+
+1. 1 c 2 a 3 a 4 a 5 a 6 c 7 b 8 a
+2. 1 ✓ 2 ✓ 3 ✗ 4 ✗ 5 ✓ 6 ✗ 7 ✗
+
+**17** محافظة الإسماعيلية B 2026
+
+1. 1 c 2 a 3 a 4 a 5 b 6 d 7 c 8 a
+2. 1 ✓ 2 ✓ 3 ✗ 4 ✓ 5 ✓ 6 ✗ 7 ✓
+3. 1 Mbps 2 Opinions 3 IoT 4 U73$mool 5 = A8 * B8
+
+**18** محافظة الإسماعيلية C 2026
+
+1. 1 b 2 d 3 b 4 a 5 b 6 b 7 c 8 c
+2. 1 ✗ 2 ✗ 3 ✓ 4 ✓ 5 ✓ 6 ✓ 7 ✗
+
+ICT Prim. 5 – First Term 167
 
 ## PDF page 168
 
