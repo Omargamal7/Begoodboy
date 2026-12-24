@@ -3444,131 +3444,1171 @@ Lesson 3: Multiplying Tenths by Tenths | 97
 
 ## PDF page 106
 
+UNIT 5 | CONCEPT 1
+# Multiplying Decimals
 
+3. 0.5 × 0.2 =
+
+5. 0.9 × 0.5 =
+
+4. 0.7 × 0.8 =
+
+6. 0.5 × 0.6 =
+
+## CONNECT
+
+**Writing About Math** Your friend was absent and missed today's math lesson. Explain why the product is in the Hundredths when multiplying Tenths by Tenths. Use Whiteboard: Base 10 Grids or create two grids in your journal to provide an example to help your friend understand the concept.
+
+**Whiteboard: Writing About Math** Use the given Base 10 grids or create two grids in your journal for use in the next task.
+
+## Check Your Understanding
+
+Follow your teacher's instructions to complete this activity.
+
+98
 
 ## PDF page 107
 
+LESSON 4
 
+# Multiply decimals using the area model
+
+**Learning Target**
+
+- I can use the area model to multiply decimals.
+
+## ACCESS
+
+**Extending Multiplication Patterns** Look for patterns in each set of problems. Use the patterns to complete the unanswered problems.
+
+**1.**
+80 × 3 = 240
+8 × 30 = 240
+8 × 3 =
+0.8 × 3 =
+8 × 0.3 = 2.4
+0.8 × 0.3 =
+0.08 × 0.3 =
+0.8 × 0.03 =
+0.08 × 0.03 =
+
+**2.**
+7 × 600 = 4,200
+7 × 60 =
+7 × 6 = 42
+7 × 0.6 =
+7 × 0.06 = 0.42
+0.7 × 0.6 =
+0.7 × 0.06 =
+0.07 × 0.06 =
+
+## BUILD
+
+**Area Model Puzzles** Look at the area models. Some of the numbers are missing. Use the information provided to fill in the blanks.
+Write the problem, and then find the product. Be prepared to share your reasoning or strategy for finding what was missing in each diagram.
+
+**1.**
+
+| | 20 | 8 |
+|---|---|---|
+| 50 | 1,000 | ? |
+| ? | 80 | 32 |
+
+Product:
+
+**2.**
+
+| | ? | 6 |
+|---|---|---|
+| 60 | 1,200 | 360 |
+| ? | 80 | 24 |
+
+Product:
+
+Lesson 4: Multiply decimals using the area model | 99
 
 ## PDF page 108
 
+UNIT 5 | CONCEPT 1
+# Multiplying Decimals
 
+**Decimal Area Models** Use an area model to complete each problem.
+
+1. 1.3 × 6.8 =
+
+[Empty area model grid: 2 rows × 2 columns]
+
+5. 5.7 × 9.1 =
+
+2. 29.3 × 0.34 =
+
+[Empty area model grid: 2 rows × 3 columns]
+
+6. 18.2 × 2.8 =
+
+3. 4.2 × 5.6 =
+
+6. 3.55 × 0.75 =
+
+4. 7.3 × 0.49 =
+
+7. 70.9 × 4.6 =
+
+## CONNECT
+
+**Math at Work** Malak works for a construction company. The company had 12 pallets of cinder blocks delivered for a building project. Each pallet weighed 1.36 metric tons.
+
+Help Malak revise and complete the area model to figure out how much the cinder blocks weighed all together. If necessary, place a decimal point in the partial products. Use estimation to explain why your answer is reasonable.
+
+|    | 1  | 0.3 | 0.06 |
+|----|----|-----|------|
+| 10 | 10 | 30  | 6    |
+| 2  | 2  | 6   | 12   |
+
+**Check Your Understanding**
+Follow your teacher's instructions to complete this activity.
+
+100
 
 ## PDF page 109
 
+LESSON 5
 
+# Multiplying Decimals through the Hundredths Place
+
+**Learning Targets**
+
+- I can use the standard algorithm to multiply decimals through the Hundredths place.
+- I can use estimation to check the reasonableness of my answers.
+
+## ACCESS
+
+**Place the Decimal Point** Math is important to doctors. Doctors must be precise in their calculations and measurements, especially when prescribing medicine for their patients. Misplacing a decimal point can be problematic.
+
+*Measuring Blood Pressure*
+
+The digits of the product for each problem have been provided, but the decimal point is missing. Without multiplying, use your reasoning to place the decimal point correctly in the product.
+
+1. 5.8 × 7.4 =
+
+   4,292
+
+3. 11.68 × 2.4 =
+
+   28,032
+
+2. 32.4 × 5.3 =
+
+   17,172
+
+4. 15.4 × 0.49 =
+
+   7,546
+
+## BUILD
+
+**Same and Different** Review both completed problems shown. Identify what is the same and what is different in the problems. Be prepared to share your thinking with the class.
+
+```
+   43          4.3
+ × 18        × 0.18
+ ----        ------
+  344          344
++ 430        + 430
+ ----        ------
+  774          0.774
+```
+
+Lesson 5: Multiplying Decimals through the Hundredths Place | 101
 
 ## PDF page 110
 
+UNIT 5 | CONCEPT 1
+# Multiplying Decimals
 
+**Using the Standard Algorithm for Decimal Numbers** Find the product for each multiplication problem using the standard algorithm.
+
+1. 29.35 × 3.4
+
+2. 43.2 × 0.24
+
+3. 2.43 × 6.9
+
+4. 12.87 × 7.3
+
+5. 8.92 × 0.17
+
+6. 1.74 × 35
+
+7. 10.21 × 0.64
+
+8. 47.8 × 5.2
+
+## CONNECT
+
+**Writing About Math** Two students are having a discussion based on the student work shown here. Read their discussion and respond to the prompt.
+
+**Dalal:** I know the student placed the decimal correctly because 143.344 is close to her estimate of 126.
+
+**Doha:** I know she placed the decimal correctly because the final product has three decimal places and there are three decimal places altogether in both factors of the problem.
+
+Do you agree with Dalal or Doha? Can you count decimal places in the factors to place the decimal in the product? Explain your thinking.
+
+Handwritten work, left:
+
+```
+  42.16
+x   3.4
+--------
+estimate
+42 x 3 = 126
+```
+
+Handwritten work, right:
+
+```
+   42.16
+x    3.4
+--------
+   16864
+  126480
+--------
+  143.344
+```
+
+Thought bubble:
+
+42.16 x 3.4 (with 12 written in red under 42.16 and 3 in red under 3.4)
+3 decimals
+= 143.344 (with 123 written in red under it)
+
+## Check Your Understanding
+Follow your teacher's instructions to complete this activity.
+
+102
 
 ## PDF page 111
 
+LESSON 6
 
+# Multiplying Decimals through the Thousandths Place
+
+**Learning Targets**
+
+- I can use the standard algorithm to multiply decimals through the Thousandths place.
+
+## ACCESS
+
+**Place the Decimal Points** Math is important to architects. Architects draw blueprints to design buildings that are safe and beautiful. Misplacing a decimal point can cause problems during construction.
+
+The correct product for each problem has been given. Without multiplying, use reasoning to place the decimal point correctly in one or both factors. More than one correct answer is possible.
+
+1. 38 × 64 = 24.32
+
+2. 532 × 17 = 9.044
+
+3. 18 × 145 = 261
+
+4. 826 × 43 = 3,551.8
+
+Lesson 6: Multiplying Decimals through the Thousandths Place | 103
 
 ## PDF page 112
 
+UNIT 5 | CONCEPT 1
+# Multiplying Decimals
 
+## BUILD
+
+**Making Sense of the Standard Algorithm** Use the standard algorithm to find the products.
+
+1. 7.184 × 6.3
+
+4. 8.108 × 0.45
+
+2. 2.607 × 41
+
+5. 6.429 × 1.9
+
+3. 5.328 × 7.9
+
+6. 8.375 × 20
+
+## CONNECT
+
+**Writing About Math** Reflect on the Essential Question: How does understanding place value help to multiply decimals more efficiently?
+
+**Check Your Understanding**
+Follow your teacher's instructions to complete this activity.
+
+104
 
 ## PDF page 113
 
+LESSON 7
+# Decimals and the Metric System
 
+**Learning Targets**
+
+- I can explain relationships between the metric system and decimals.
+- I can use decimals to represent **equivalent** measurements.
+
+## ACCESS
+
+**What Would You Use?** Look at each image. Select the most appropriate unit of measurement from the given terms to measure the length of each object. Then, answer the question.
+
+| millimeters | centimeters | meters | kilometers |
+|---|---|---|---|
+
+1. Pencil: Unit of measure
+
+2. Height of building: Unit of measure
+
+3. Length of dinner table: Unit of measure
+
+4. Length of the Nile River: Unit of measure
+
+5. Length of insect: Unit of measure
+
+6. Describe the relationship between millimeters, centimeters, meters, and kilometers.
+
+## BUILD
+
+**Back-to-Back, Front-To-Front** Follow your teacher's directions to play Back-to-Back, Front-to-Front with your classmates.
+
+Lesson 7: Decimals and the Metric System | 105
 
 ## PDF page 114
 
+UNIT 5 | CONCEPT 1
+# Multiplying Decimals
 
+**Metric Measurements as Decimals** Complete the chart. Use whole numbers and decimals to write equivalent measurements.
+
+**1.** Measurements for Length
+
+| Unit of Measurement | In Millimeters | In Centimeters | In Meters |
+|---|---|---|---|
+| Millimeter | 1 | | |
+| Centimeter | | 1 | |
+| Meter | | | 1 |
+
+**2.** Measurements for Mass
+
+| Unit of Measurement | In Grams | In Kilograms |
+|---|---|---|
+| Gram | 1 | |
+| Kilogram | | 1 |
+
+**3.** Measurements for Capacity
+
+| Unit of Measurement | In Milliliters | In Liters |
+|---|---|---|
+| Milliliter | 1 | |
+| Liter | | 1 |
+
+106
 
 ## PDF page 115
 
+**Metric Match** Select the equivalent measurement.
 
+| # | Question | A | B | C | D |
+|---|---|---|---|---|---|
+| 1. | 10,870 g = ______ kg | 1,087 | 108.7 | 10.87 | 1.087 |
+| 2. | 3,465 mL = ______ L | 0.3465 | 3.465 | 34.65 | 346.5 |
+| 3. | 22 cm = ______ m | 2,200 | 220 | 2.2 | 0.22 |
+| 4. | 0.7 m = ______ cm | 7 | 70 | 700 | 7,000 |
+| 5. | 17.6 kg = ______ g | 0.176 | 1.76 | 1,760 | 17,600 |
+| 6. | 95 mm = ______ cm | 9.5 | 950 | 9,500 | 95,000 |
+| 7. | 19,629 mL = ______ L | 1,962.9 | 196.29 | 19.629 | 1.9629 |
+| 8. | 3.3 m = ______ cm | 33 | 330 | 3,300 | 33,000 |
+| 9. | 700 g = ______ kg | 7,000 | 70 | 7 | 0.7 |
+| 10. | 694 mm = ______ cm | 6,940 | 69.4 | 6.94 | 0.694 |
+| 11. | 2.5 L = ______ mL | 2,500 | 250 | 25 | 0.25 |
+| 12. | 7.8 cm = ______ 78 mm | 0.078 | 0.78 | 78 | 780 |
+
+## CONNECT
+
+**Math at Work** Yousra is a veterinarian. She needs to weigh a cat to see if it is healthy.
+
+Yousra records that the cat weighs 3.648 kilograms. Her assistant records that the cat weighs 3,648.0 grams.
+
+Do you agree with Yousra or her assistant? Why?
+
+**Check Your Understanding**
+Follow your teacher's instructions to complete this activity.
+
+Lesson 7: Decimals and the Metric System | 107
 
 ## PDF page 116
 
+UNIT 5 | CONCEPT 1
+# Multiplying Decimals
 
+LESSON 8
+# Measurement, Decimals, and Powers of Ten
+
+**Learning Target**
+
+- I can relate converting measurements in the metric system to multiplying by powers of ten.
+
+## ACCESS
+
+**Powers of Ten** Complete each equation. Discuss the difference between powers of 10 and multiples of 10.
+
+1. 425 × 10 = ______
+2. 3.7 × 100 = ______
+3. 0.94 × 0.1 = ______
+4. 425 × ______ = 0.425
+5. 3.7 × ______ = 0.37
+6. 0.94 × ______ = 940
+7. ______ × 1,000 = 1,800
+8. ______ × 0.1 = 0.6512
+9. ______ × 100 = 89.3
+
+## BUILD
+
+**Converting Measurements** Use multiplication and powers of 10 to convert the measurements.
+
+1. Amgad is a weightlifter. He needs to drink about 4,230 milliliters of water every day. How many liters of water does he need? Select the multiplication problem that could be used to answer the question.
+
+   A. 4,230 × 1,000
+   B. 4,230 × 100
+   C. 4,230 × 0.01
+   D. 4,230 × 0.001
+
+2. 142 centimeters = ? meters
+
+   142 cm × ______ = ______ m
+
+3. 317 kilograms = ? grams
+
+   317 kg × ______ = ______ g
+
+108
 
 ## PDF page 117
 
+**Identify the Correct Conversion** Study each problem. In each problem, mark whether the multiplication given to complete the conversion is correct. Select Y for yes and N for no. Then, complete all conversions by filling in each blank with the equivalent measurement (even if the conversion is incorrect).
 
+| | | | |
+|---|---|---|---|
+| A. 0.007 kg = ______ g<br>0.007 × 1,000 Y / N | G. 4 cm = ______ m<br>4 × 0.01 Y / N | M. 1.5 m = ______ cm<br>1.5 × 0.01 Y / N | T. 0.8 cm = ______ mm<br>0.8 × 0.1 Y / N |
+| B. 51 mm = ______ cm<br>51 × 10 Y / N | H. 500 mL = ______ L<br>500 × 1,000 Y / N | N. 6,410 cm = ______ m<br>6,410 × 0.01 Y / N | U. 10.3 m = ______ cm<br>10.3 × 0.01 Y / N |
+| C. 230 cm = ______ m<br>230 × 0.01 Y / N | I. 5.67 m = ______ cm<br>5.67 × 10 Y / N | P. 6,410 m = ______ km<br>6,410 × 0.001 Y / N | V. 9,320 mm ______ cm<br>9,320 × 10 Y / N |
+| D. 4,800 mL = ______ L<br>4,800 × 0.1 Y / N | J. 782 mm = ______ cm<br>782 × 10 Y / N | Q. 350 cm = ______ m<br>350 × 0.01 Y / N | W. 9,320 cm = ______ m<br>9,320 × 0.01 Y / N |
+
+## CONNECT
+
+**Math at Work** There are two categories of weightlifting: the Snatch and the Clean and Jerk. World Champion Egyptian weightlifter Mohamed Ehab wants to compare his personal best in these two categories. In the Snatch, he was able to lift 173 kilograms. He was able to lift 201,000 grams in the Clean and Jerk. Use multiplication and powers of 10 to explain which measurement is greater.
+
+**Check Your Understanding**
+Follow your teacher's instructions to complete this activity.
+
+Lesson 8: Measurement, Decimals, and Powers of Ten | 109
 
 ## PDF page 118
 
+UNIT 5 | CONCEPT 1
+# Multiplying Decimals
 
+LESSON 9
+# Solving Multistep Story Problems
+
+**Learning Target**
+
+- I can solve multistep story problems involving addition, subtraction, and multiplication of decimals.
+
+## ACCESS
+
+**Write a Story Problem** Write a story problem for 342 × 0.001. Your problem must include a measurement conversion, so be sure to include the units in your scenario.
+
+## BUILD
+
+**What Do You Know?** Read each story problem. Discuss with your partner how to solve each problem. Once you agree on a plan, work together to answer the question. Be sure to label your answers with the correct unit of measure.
+
+1. Marwan is a computer engineer. The computer he is repairing is currently in three pieces that have a mass of 2 kilograms, 600 grams, and 0.03 kg. His manager is waiting for the last piece, which has a mass of 1,750 g, to arrive. What will the mass of the computer be when it is completely assembled?
+
+*Repairing a Computer*
+
+110
 
 ## PDF page 119
 
+**2.** Dalia made a liter of sugar cane juice. She drank 320 milliliters. Her father drank 0.25 liters. How much sugar cane juice is remaining?
 
+**3.** Ehab wants to know how much he has grown this year. In January, he was 138.2 centimeters. By the end of the year, he was 1.5 meters tall. How much did Ehab grow this year?
+
+**4.** Ehab's twin sister Eman also wants to know how much she grew. In January, she was 1.34 meters. At the end of the year, she was 145 centimeters. Who grew more—Ehab or Eman? How much more?
+
+**5.** Rania is a nurse in a hospital. She is getting wrap bandages from the storage closet for her patients. She needs 1.35 meters of bandages for each of her 4 patients. There are 250 centimeters in each package. How many packages does she need?
+
+How many, if any, will be left over?
+
+## CONNECT
+
+**Math at Work** Read the story problem. Record your problem-solving plan. Use words, numbers, or pictures to explain how to solve the problem.
+
+Marwan is designing a new circuit board for the computer he is repairing. The old circuit board measured 7.25 centimeters by 36 millimeters. He planned for the new circuit board to be 80 mm by 5.5 cm. What is the difference in area of the circuit boards?
+
+## Check Your Understanding
+
+Follow your teacher's instructions to complete this activity.
+
+Lesson 9: Solving Multistep Story Problems | 111
 
 ## PDF page 120
 
+UNIT 5 | CONCEPT 2
+# Dividing Decimals
 
+LESSON 10
+# Dividing by Powers of Ten
+
+**Learning Target**
+
+- I can explain patterns I notice when dividing by powers of 10.
+
+## ACCESS
+
+**Division Practice** Use any division strategy to find the quotients.
+
+1. 515 ÷ 5 =
+
+2. 690 ÷ 7 =
+
+3. 2,402 ÷ 21 =
+
+4. 812 ÷ 13 =
+
+5. 7,633 ÷ 32 =
+
+## BUILD
+
+**Dividing by Powers of Ten** Complete each division problem mentally. Look for patterns to predict the placement of the decimal point.
+
+1. 2,500 ÷ 100 =
+
+2. 2,500 ÷ 10 =
+
+3. 2,500 ÷ 1 =
+
+4. 2,500 ÷ 0.1 =
+
+5. 2,500 ÷ 0.01 =
+
+6. 2,500 ÷ 0.001 =
+
+**Challenge** 2,500 ÷ 1,000 =
+
+112
 
 ## PDF page 121
 
+**Fill It In** Use the patterns you have just discovered to complete the division.
 
+1. 800 ÷ 100 = ______
+   800 ÷ 10 = ______
+   800 ÷ 1 = ______
+   800 ÷ 0.1 = ______
+   800 ÷ 0.01 = ______
+
+2. 6,700 ÷ 1,000 = ______
+   6,700 ÷ 100 = ______
+   6,700 ÷ 10 = ______
+   6,700 ÷ 1 = ______
+   6,700 ÷ 0.1 ______
+   6,700 ÷ 0.01 = ______
+
+3. 32 ÷ 10 = ______
+
+4. 5.7 ÷ 0.1 = ______
+
+5. 5.7 ÷ 100 = ______
+
+6. 2.16 ÷ 0.01 = ______
+
+7. 71 ÷ 1,000 = ______
+
+8. 12.8 ÷ 0.01 = ______
+
+9. 0.4 ÷ 10 = ______
+
+10. 0.4 ÷ 0.001 = ______
+
+11. 29.08 ÷ 0.1 = ______
+
+12. 102.3 ÷ 0.01 = ______
+
+## CONNECT
+
+**How Hot?** Temperatures must reach at least 1,100°C for glass to be blown or for earthenware clay to harden. Water boils at about one-tenth of that temperature. Select the choice that is closest to the temperature at which water boils.
+
+A. 1,100 × 10  B. 1,100 ÷ 10  C. 1,100 × 0.1  D. 1,100 ÷ 0.1
+
+**Check Your Understanding**
+Follow your teacher's instructions to complete this activity.
+
+Lesson 10: Dividing by Powers of Ten | 113
 
 ## PDF page 122
 
+UNIT 5 | CONCEPT 2
+# Dividing Decimals
 
+LESSON 11
+# Patterns and Relationships in Powers of Ten
+
+**Learning Target**
+
+- I can make connections between multiplying and dividing by powers of ten.
+
+## ACCESS
+
+**Human Equations** Follow your teacher's directions to create and solve multiplication and division problems with your classmates.
+
+## BUILD
+
+**The Answer Is . . .** Your teacher will assign you to a group. Evaluate the expressions in the set for your assigned group. Think about how you knew which way to move the decimal point.
+
+| Group 1 | Group 2 |
+|---|---|
+| 510.05 × 0.001 = | 510.05 ÷ 0.001 = |
+| 510.05 × 0.01 = | 510.05 ÷ 0.01 = |
+| 510.05 × 0.1 = | 510.05 ÷ 0.1 = |
+| 510.05 × 10 = | 510.05 ÷ 10 = |
+| 510.05 × 100 = | 510.05 ÷ 100 = |
+| 510.05 × 1,000 = | 510.05 ÷ 1,000 = |
+
+**Same Answer, Inverse Operation** Complete each equation with the correct power of 10. Be sure to look carefully at the given operation.
+
+1. 14.6 × ____ = 146  |  14.6 ÷ ____ = 146
+2. 387.23 × ____ = 3.8723  |  387.23 ÷ ____ = 3.8723
+3. 9.102 × ____ = 910.2  |  9.102 ÷ ____ = 910.2
+4. 65 × ____ = 6,500  |  65 ÷ ____ = 6,500
+5. 0.39 × ____ = 0.039  |  0.39 ÷ ____ = 0.039
+6. 0.75 × ____ = 750  |  0.75 ÷ ____ = 750
+
+114
 
 ## PDF page 123
 
+7. 28.4 × ______ = 0.284  28.4 ÷ ______ = 0.284
 
+8. 150.8 × ______ = 150,800  150.8 ÷ ______ = 150,800
+
+**Metric Conversions with Multiplication and Division** Complete each conversion. Then, write a multiplication equation and a division equation with the same answer.
+
+Example: 357 cm = 3.57 m  357 × 0.01 = 3.57  357 ÷ 100 = 3.57
+
+1. 712 mL = ______ L
+   712 × ______ = ______
+   712 ÷ ______ = ______
+
+2. 23 m = ______ cm
+   23 × ______ = ______
+   23 ÷ ______ = ______
+
+3. 300 g = ______ kg
+   300 × ______ = ______
+   300 ÷ ______ = ______
+
+4. 5,200 mm = ______ m
+   5,200 × ______ = ______
+   5,200 ÷ ______ = ______
+
+5. 5,200 mm = ______ cm
+   5,200 × ______ = ______
+   5,200 ÷ ______ = ______
+
+## CONNECT
+
+**Math at Work** Nour is making a new drink to sell at his juice stall by combining mango juice, orange juice, and guava juice. Look at the recipe to help him decide which container you think he should use to mix his new drink. Explain your choice using multiplication and division.
+
+2,250 mL of mango juice  0.95 L of orange juice
+650 mL of guava juice
+
+Identify the container you think it is best for Nour to use:  3 L  4 L  5 L
+
+**Check Your Understanding**
+Follow your teacher's instructions to complete this activity.
+
+Lesson 11: Patterns and Relationships in Powers of Ten | 115
 
 ## PDF page 124
 
+UNIT 5 | CONCEPT 2
+# Dividing Decimals
 
+LESSON 12
+## Dividing Decimals by Whole Numbers
+
+**Learning Targets**
+
+- I can use the standard algorithm to divide decimals through the Thousandths place.
+
+## ACCESS
+
+**What Does the Remainder Mean?** Use the standard algorithm for division to find the quotients.
+
+1. An electrician has a wire of 150 m. He wants to divide it into 40 parts of equal length, such that the length of each part is a whole number.
+What is the length of one part? How many meters will be left?
+
+2. The city council planted trees on a side of a 2,050-meter road. If 75 trees are planted at equal distances, such that the distance between each two trees represents a whole number. What is the distance between each two trees? and what is the remaining distance?
+
+## BUILD
+
+**Getting Rid of Remainders** Use the standard algorithm to find the quotients.
+(Note: The quotient is a decimal ) Check your answer for reasonableness.
+
+1. An electrician has a wire of 150 m. He wants to divide it into 40 parts of equal length. What is the length of one part?
+
+2. The city council planted trees on a side of a 2,050-meter road. If 75 trees are planted at equal distances. What is the distance between each two trees?
+
+3. Emad, the electrician, has 4.5 meters of wire that is cut into 30 pieces that are all the same length. Find the length of each piece of wire.
+
+116
 
 ## PDF page 125
 
+1. 9)121.1
 
+3. 16)62.24
+
+5. 30)589.5
+
+2. 5)51.65
+
+4. 6)73.02
+
+## CONNECT
+
+**No Hibiscus Left Over** Read the problem carefully. Then, use the standard algorithm for division to find the quotients.
+
+Dalia wants to pour 20 liters of hibiscus equally into 50 cups. How much hibiscus (in liters) will be in each cup?
+
+[Image caption: Hibiscus Leaves]
+
+**Check Your Understanding**
+Follow your teacher's instructions to complete this activity.
+
+Lesson 12: Dividing Decimals by Whole Numbers | 117
+
+Photo Credit: (a) Shutterstock.com, (b) Sun_Shine / Shutterstock.com
 
 ## PDF page 126
 
+UNIT 5 | CONCEPT 2
+# Dividing Decimals
 
+LESSON 13
+# Dividing Decimals by Decimals
+
+**Learning Target**
+
+- I can use the standard algorithm to divide decimals through the Thousandths place.
+
+## ACCESS
+
+**Missing Numbers** Complete each equation by choosing from the given values. Choices may be used more than one time or not at all.
+
+3 10 12 30 100 120 300 1,200
+
+1. 15 ÷ ______ = 5
+2. 150 ÷ ______ = 5
+3. 1,500 ÷ ______ = 5
+4. 144 ÷ ______ = 12
+5. 1,440 ÷ ______ = 12
+6. 14,400 ÷ ______ = 12
+7. 0.3 × ______ = 3
+8. 0.14 × ______ = 14
+9. 6.09 × ______ = 609
+10. 157.4 × ______ = 1,574
+11. 0.07 × ______ = 7
+12. 4.9 × ______ = 49
+
+## BUILD
+
+**Make It a Whole Number** Work with your teacher to complete each division problem. Estimate the quotients. Then, use the standard algorithm for division to find the quotient.
+
+1. 2.2)26.4  Quotient: ______
+2. 0.4)99  Quotient: ______
+3. 0.04)1.5  Quotient: ______
+
+118
 
 ## PDF page 127
 
+**Let's Try It Together** Use the standard algorithm for division to find the quotients. Stop dividing at the Thousandths place..
 
+| | |
+|---|---|
+| 1. 1.9)9.956 Quotient: ______ | 6. 0.7)70 Quotient: ______ |
+| 2. 7.3)3.431 Quotient: ______ | 7. 0.03)90 Quotient: ______ |
+| 3. 0.04)0.51 Quotient: ______ | 8. 0.04)57.6 Quotient: ______ |
+| 4. 0.05)1.43 Quotient: ______ | 9. 0.5)0.91 Quotient: ______ |
+| 5. 0.5)44 Quotient: ______ | 10. 0.5)1.3 Quotient: ______ |
+
+## CONNECT
+
+**Error Analysis** Evaluate the student's work below. Explain the error (or errors) the student made. Then, perform the division correctly to find the quotient.
+
+Divide: 0.3)77.43
+
+Student's work: 77.43 ÷ 0.3 will have the same quotient as 7.743 ÷ 3.
+
+```
+    2.581
+  3)7.743
+    6
+    17
+    15
+      24
+      24
+        3
+        3
+```
+
+**Check Your Understanding**
+Follow your teacher's instructions to complete this activity.
+
+Lesson 13: Dividing Decimals by Decimals | 119
 
 ## PDF page 128
 
+UNIT 6
 
+Theme 2 | Mathematical Operations and Algebraic Thinking
+
+# Unit 6
+# Numerical Expressions and Patterns
+
+Video
+
+Calculating Meals
+
+## Unit Video Questions
+
+The Unit 6 Opener Video, Calculating Meals, explores math around Egypt through numerical expressions and patterns. In this unit, you will learn to apply the order of operations to evaluate numerical expressions. You will use expressions to identify and extend numerical patterns.
+
+Quick Code
+egm5129
+
+- ☐ How did the students use numerical expressions to make sense of the world around them?
+- ☐ What did the students discover about numerical expressions?
+
+MINISTRY OF EDUCATION AND TECHNICAL EDUCATION
+وزارة التربية والتعليم والتعليم الفني
 
 ## PDF page 129
 
+LESSON 1
+# Ordering of Mathematical Operations
 
+**Learning Target**
+
+- I can use the order of operations to evaluate expressions with whole numbers and decimals.
+
+## ACCESS
+
+**Fill in the Blank** Record the missing value to complete each equation.
+
+1. 45.9 – ________ = 32.57
+
+2. ________ ÷ 9.2 = 4.8
+
+3. 105.7 + ________ = 213.2
+
+4. 202.83 – 40.2 × 2 – 0.33 ÷ 0.01 + 67.05 = ________
+
+## BUILD
+
+**Order Matters** Use the order of operations to evaluate each expression.
+
+**Basic Order of Operations**
+
+1. Multiply or divide from left to right.
+2. Add or subtract from left to right.
+
+1. 82.43 × 3.1 + 4.05 ÷ 0.01 – 2.5
+
+2. 56.5 × 2.3 – 15 + 12.7
+
+3. 597.8 ÷ 6.1 + 13 × 1.7
+
+4. 90.7 + 116.6 × 0.1 × 2 – 20
+
+5. 1,403.5 – 12.3 ÷ 0.01 + 9.8
+
+**One Step at a Time** Evaluate each expression, one step at a time, with your class or group. Be sure to rewrite the expression after each step.
+
+1. 145.42 – 7.11 × 10 + 13.2
+
+2. 35 × 0.1 + 89.14 ÷ 0.1
+
+3. 102.15 + 6 ÷ 1.2 – 34 × 2.3
+
+Lesson 1: Ordering of Mathematical Operations | 121
 
 ## PDF page 130
 
+UNIT 6 | CONCEPT 1
+# Evaluating Numerical Expressions and Patterns
 
+## CONNECT
+
+**The Right Route** Ali drives a bus route through the city. His stops follow the order of operations for evaluating the expression.
+
+300.53 – 11.04 × 0.2 ÷ 0.01 + 13.07
+
+| STOP 1 | STOP 2 | STOP 3 | STOP 4 |
+|---|---|---|---|
+| A. 300.53 – 11.04 | E. 2.208 ÷ 0.01 | J. 57.898 ÷ 0.01 | N. 5,789.8 + 13.07 |
+| B. 11.04 × 0.2 | F. 0.2 ÷ 13.08 | K. 220.8 + 13.07 | P. 79.73 + 13.07 |
+| C. 0.2 ÷ 0.01 | G. 289.49 × 0.2 | L. 289.49 × 20 | Q. 300.53 – 233.87 |
+| D. 0.01 + 13.07 | H. 11.04 × 20 | M. 300.53 – 220.8 | R. 57.898 + 13.07 |
+
+Record the letters of the correct stops along his route to show the steps for evaluating the expression.
+
+1. Stop 1:
+
+2. Stop 2:
+
+3. Stop 3:
+
+4. Stop 4:
+
+[Photo caption: Tour Bus]
+
+## Check Your Understanding
+
+Follow your teacher's instructions to complete this activity.
+
+122
 
 ## PDF page 131
 
+LESSON 2
+# Numerical Expressions with Parentheses
 
+**Learning Targets**
+
+- I can identify how grouping symbols affect the order of operations.
+- I can evaluate an expression with grouping symbols.
+
+## ACCESS
+
+**Make It Smaller** Work with a partner to describe how you could apply operations to the expressions so that they evaluate to the least possible value. You do not have to follow the standard order of operations.
+
+1. 10 × 4 – 3
+
+2. 15 ÷ 3 + 2
+
+3. 12 + 24 ÷ 4 + 8
+
+4. 34 × 28 ÷ 2 + 5
+
+## BUILD
+
+**Grouping Symbols** Evaluate the set of expressions. Pay attention to the grouping symbols and how they change the order in which the operations are performed.
+
+**Expanded Order of Operations**
+
+1. For operations within parentheses
+   a. multiply or divide from left to right
+   b. add or subtract from left to right
+2. For operations outside parentheses
+   a. multiply or divide from left to right
+   b. add or subtract from left to right
+
+Lesson 2: Numerical Expressions with Parentheses | 123
 
 ## PDF page 132
 
+UNIT 6 | CONCEPT 1
+# Evaluating Numerical Expressions and Patterns
 
+**Set A**
+
+1. 45.84 + 13.05 ÷ 5 + 20.32 – 1.14 × 2.1
+
+2. (45.84 + 13.05) ÷ 5 + 20.32 – 1.14 × 2.1
+
+**Grouping Symbols, Advanced** Evaluate the set of expressions. Pay attention to the grouping symbols and how they change the order in which the operations are performed.
+
+**Advanced Order of Operations**
+
+1. For operations within parentheses
+   a. multiply or divide from left to right
+   b. add or subtract from left to right
+2. For operations within brackets
+   a. multiply or divide from left to right
+   b. add or subtract from left to right
+3. For operations outside of parentheses or brackets
+   a. multiply or divide from left to right
+   b. add or subtract from left to right
+
+**Set B**
+
+1. 30 × 2.5 + 47.18 – 3.12 ÷ 0.1
+
+124
 
 ## PDF page 133
 
+2. 30 × (2.5 + 47.18 − 3.12 ÷ 0.1)
 
+**How Many Values?** Use grouping symbols to create as many expressions with different values as you can.
+
+1. 29.2 + 43 × 0.01 + 15 ÷ 0.1
+
+2. 158 ÷ 2 + 6 × 10.5 − 5
+
+3. 57 − 11 × 1.2 + 3.4 + 1.9 ÷ 10
+
+## CONNECT
+
+**Place the Grouping Symbols** Kamal placed grouping symbols in the expression. When he evaluated the expression, he found a value of 6.45.
+
+What grouping symbols did he use? Where did he place them?
+
+15.25 ÷ 2 + 3 + 6.8 ÷ 2
+
+**Check Your Understanding**
+Follow your teacher's instructions to complete this activity.
+
+Lesson 2: Numerical Expressions with Parentheses | 125
 
 ## PDF page 134
 
+UNIT 6 | CONCEPT 1
+# Evaluating Numerical Expressions and Patterns
 
+LESSON 3
+## Writing Expressions to Represent Scenarios
+
+**Learning Target**
+
+- I can write an expression to represent a written scenario.
+
+## ACCESS
+
+**With or Without** Evaluate each set of expressions. Think about how and when the parentheses change the value of the expression.
+
+1. 1.3 + 3.45 × 8 – 2.02
+   (1.3 + 3.45) × 8 – 2.02
+
+2. 350 + 450.9 ÷ 2 + 23.7
+   350 + (450.9 ÷ 2) + 23.7
+
+3. 64 ÷ 0.32 + 0.1 × 3.2
+   64 ÷ (0.32 + 0.1 × 3.2)
+
+4. 50.6 × 12 – 6.8 ÷ 0.2
+   (50.6 × 12) – 6.8 ÷ 0.2
+
+## BUILD
+
+**Writing Expressions** For each problem, work with a partner to write an expression that matches the clues. Then, evaluate the expression.
+
+1. Subtract 3.1 from 4.62. Then, multiply the result by 2.
+
+2. Divide 93 by 0.3 and then add 114.7. After, divide the result by 5.
+
+3. Add 30.4, 87, and 17.5. Then, subtract the result from 224.7. Multiply by 100.
+
+4. Multiply 7.6 by 100. Next, subtract 34.3. Then, add 12.4. Last, divide the result by 0.1.
+
+126
 
 ## PDF page 135
 
+5. Find the difference between 10 and 9.27. Multiply by the sum of 54 and 46. Then, divide 1,168 by the result.
 
+**Expressions and Story Problems** For each problem, write an expression that matches the scenario. Then, evaluate the expression.
+
+1. Kamel is saving money to buy a car. He currently has 1,000 LE. He begins working two jobs. At his first job, he saves 50 LE a week. At his second job, he saves 30 LE a week. He saves the money from his jobs for 4 weeks to add to his savings. How much does Kamel have saved at the end of the 4 weeks?
+
+2. As part of his fitness training, Mounir cycles 38.7 kilometers in 2 hours. If he cycles at the same rate the entire time, how many meters does he cycle per minute?
+
+3. Hoda is filling identical vases with water for flower arrangements at the florist. She starts with 15.75 liters and pours an equal amount into 16 vases. When she is finished, Hoda still has 3.75 L of water left. How much water is in each vase? Give your answer in liters.
+
+## CONNECT
+
+**Writing About Math** Reflect on how the order of operations is used to represent real-world situations.
+
+**Check Your Understanding**
+Follow your teacher's instructions to complete this activity.
+
+Lesson 3: Writing Expressions to Represent Scenarios | 127
 
 ## PDF page 136
 
+UNIT 6 | CONCEPT 1 Evaluating Numerical Expressions and Patterns
 
+LESSON 4
+# Identifying Numerical Patterns
+
+**Learning Targets**
+
+- I can identify a **numerical pattern**.
+- I can explain the **rule** for a numerical pattern.
+- I can use letters to represent unknown quantities in a rule for a numerical pattern.
+
+## ACCESS
+
+**Tile Pattern** Yaseen is laying floor tiles in the pattern shown. Each picture represents one stage of the pattern, and the pattern grows consistently between stages. Answer the questions about the pattern.
+
+**Stage 1**  **Stage 2**  **Stage 3**
+
+[Figure: three stages of a plus-shaped pattern of orange diamond tiles. Stage 1 has 5 tiles, with 1 tile in each arm around the center. Stage 2 has 9 tiles, with 2 tiles in each arm. Stage 3 has 13 tiles, with 3 tiles in each arm.]
+
+Draw Stage 4 and Stage 5. How many tiles do you think will be in Stage 10? Explain how you came up with your answer.
+
+128
 
 ## PDF page 137
 
+# BUILD
 
+**Numerical Patterns** Look at each set of numbers and identify whether the numbers form a pattern. If yes, then identify the rule.
+
+| | Set | Pattern? (Y / N) | Rule |
+|---|---|---|---|
+| 1. | 5, 10, 20, 40, 80 . . . | | |
+| 2. | 3, 6, 9, 15, 21, 28 . . . | | |
+| 3. | 1.5, 3, 4.5, 6, 7.5 . . . | | |
+| 4. | 5, 3, 6, 1, 7, 5 . . . | | |
+| 5. | 1, 3, 9, 18, 54 . . . | | |
+| 6. | 85, 73, 61, 49, 37 . . . | | |
+
+**What's the Rule?** Look at each table and determine the rule. Use a variable to write the rule.
+
+**1.**
+
+| Input | Output |
+|---|---|
+| 1 | 8 |
+| 2 | 16 |
+| 3 | 24 |
+| 4 | 32 |
+| 5 | 40 |
+
+Rule:
+
+**2.**
+
+| Input | Output |
+|---|---|
+| 1 | 8 |
+| 2 | 9 |
+| 3 | 10 |
+| 4 | 11 |
+
+Rule:
+
+Lesson 4: Identifying Numerical Patterns | 129
 
 ## PDF page 138
 
