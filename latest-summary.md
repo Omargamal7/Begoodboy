@@ -4,6 +4,8 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 
 ## GRADE-6
 ### Recent Class Announcements
+- **2026-12-24 · science** — Weekly material covered
+- **2026-12-24 · mathematics** — Classwork & Homework Binder Submissions
 - **2026-12-24 · mathematics** — Primary 6G Math Update: Final Chapter 7 Lesson & Revision Schedule
 - **2026-12-17 · social-studies** — الاسبوع الرابع عشر / الصف السادس / دراسات اجتماعية
 - **2026-12-17 · science** — Weekly material covered
@@ -14,8 +16,6 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 - **2026-12-10 · science** — Weekly material covered
 - **2026-12-10 · arabic** — امتحان تجربة لمادة اللغة العربية يوم الثلاثاء 15/12
 - **2026-12-10 · arabic** — مراجعات اللغة العربية والتربية الإسلامية للفصل الدراسي الأول
-- **2026-12-10 · social-studies** — الاسبوع الثالث عشر / الصف السادس / دراسات اجتماعية
-- **2026-12-10 · social-studies** — الاسبوع الثاني عشر / الصف السادس / دراسات اجتماعية
 
 ### Attachments Not Saved (file type not archived)
 - **english** — Crossing the Creek (video/mp4)
@@ -29,7 +29,7 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 ### Course Plan Item Counts
 - **prim6 G Arabic**: 38 items
 - **prim6 G Computer**: 22 items
-- **Prim6 G English AL**: 76 items
+- **Prim6 G English AL**: 78 items
 - **prim6 G English OL**: 3 items
 - **prim6 G Mathematics**: 52 items
 - **prim6 G Religion**: 4 items
@@ -63,7 +63,7 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 ### Course Plan Item Counts
 - **prim5 A Arabic**: 31 items
 - **prim5 A Computer**: 21 items
-- **Prim5 A English AL**: 72 items
+- **Prim5 A English AL**: 74 items
 - **prim5 A English OL**: 4 items
 - **prim5 A German**: 15 items
 - **prim5 A Mathematics**: 0 items
