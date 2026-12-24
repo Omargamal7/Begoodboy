@@ -3674,111 +3674,1095 @@ Color all non-copyrighted content in red.
 
 ## PDF page 102
 
+## Test Yourself on Lessons 3&4
 
+### 1 Choose the correct answer:
+
+1. Hackers can get your password by .................. . (القاهرة 2024 المستقبل)
+   - a. phishing  b. updating  c. chatting  d. none of them
+2. Common fraudulent websites include ........................... .
+   - a. online shopping scams  b. scarweare sites
+   - c. sweepstakes scam  d. all of them
+3. One type of the scam websites that try to get your personal data is ............. . (المنوفية - شبين الكوم 2024)
+   - a. online shopping site  b. EKB
+   - c. YouTube  d. all of them
+4. Passwords must be ..................... . (الجيزة - 6 أكتوبر 2024)
+   - a. short  b. strong  c. weak  d. the same
+5. Copyright protects ............................ .
+   - a. books  b. movies  c. images  d. all of them
+6. The international copyright symbol is ..................................... . (الجيزة - العمرانية 2026)
+   - a. ©  b. ′′ ′′  c. TM  d. #
+7. Checking the ........................ helps you avoid phishing sites. (الإسكندرية - المنتزه أول 2024)
+   - a. email  b. password  c. URL  d. MFA
+
+### 2 Put (✓) or (✗):
+
+1. We should be careful when we visit new websites. (الإسكندرية - العجمي 2024) ( )
+2. Use different, weak passwords to keep your data safe. (السويس 2024) ( )
+3. The URL consists of 3 parts, and the protocol is the last one. ( )
+4. Facts and public domain works are not subject to copyright. ( )
+5. When paraphrasing written content, you do not need to mention the author. ( )
+6. One of the online scam methods is to offer fake rewards or prizes. ( )
+   (الإسماعيلية 2026) (القاهرة - شرق مدينة نصر 2026)
+7. Sweepstakes sites offer you a prize that you never get. (دمياط الجديدة 2024) ( )
+8. A trusted website has spelling errors. (القاهرة - المعادي 2026) ( )
+
+(سوهاج 2025) (الإسماعيلية 2026) (المنوفية - شبين الكوم 2026) (القاهرة - المعادي 2026)
+
+102 ICT Prim. 5 – First Term
 
 ## PDF page 103
 
+# Lesson 5
 
+# Preventive Security And Selecting Digital Sources
+
+**Preventive Security**
+
+- It's a set of precedures and actions taken before a problem happens to protect people, organizations, or computer systems from risks and threats.
+- It's goal is to prevent problems and reduce the risk of accidents or cyberattacks by:
+  - Good Planning.
+  - Raising Security awareness.
+  - Using suitable protection methods.
+
+الأمن الوقائي: هو مجموعة الإجراءات والتدابير التي يتم اتخاذها مسبقا لحماية الأفراد أو المؤسسات أو الأنظمة من المخاطر والتهديدات قبل حدوثها، بهدف منع المشكلات وتقليل فرص وقوع الحوادث أو الاختراقات من خلال التخطيط الجيد، ونشر الوعي، واستخدام وسائل الحماية المناسبة.
+
+- The importance of preventive security:
+  - Keeping information, devices, and people safe.
+  - Reducing financial and moral losses.
+  - Creating a safe and stable environment in daily life or when using technology and the internet.
+  - Digital sources are connected to preventive security by providing correct information and guidelines that help protect individuales and organizations from digital risks.
+
+أهمية الأمن الوقائي:
+
+- الحفاظ على سلامة المعلومات والأجهزة والأشخاص، وتقليل الخسائر المادية والمعنوية، وتحقيق بيئة آمنة ومستقرة سواء في الحياة اليومية أو عند استخدام التكنولوجيا والإنترنت.
+- كما ترتبط المصادر الرقمية بالأمن الوقائي من خلال توفير المعلومات الصحيحة والإرشادات التي تساهم في حماية الأفراد والمؤسسات من المخاطر الرقمية.
+
+ICT Prim. 5 – First Term 103
 
 ## PDF page 104
 
+# Digital Safety and Security Precautions
 
+## How to use digital sources in your research?
+
+- The first step is to choose **reliable sources**; this may include websites recommended by your teacher, such as **EKB**.
+- Or, you can enter a URL directly. If it is difficult to find a good source, ask your teacher or a family member to help you.
+
+Egyptian Knowledge Bank
+بنك المعرفة المصري
+
+كيف تستخدم المصادر الرقمية عند إجراء البحث؟
+
+- الخطوة الأولى هي اختيار المصادر المعتمدة والموثوقة لبحثك. يمكن أن تكون مصادرك عبارة عن مواقع إلكترونية أوصى بها معلمك، مثل بنك المعرفة.
+- أو يمكنك إدخال عنوان إلكتروني URL مباشرة وإن واجهتك صعوبة في العثور على مصدر جيد فاسأل معلمك أو أحد أفراد أسرتك لمساعدتك.
+
+## Facts and Opinions
+
+**FACT** / **OPINION** (icons)
+
+### Facts
+
+1. They can be proven.
+2. They **cannot** be debated.
+3. They are true for everyone.
+
+يمكن إثباتها. 1
+لا تحتمل الجدل. 2
+تنطبق على الجميع. 3
+
+### Opinions
+
+1. They are based on someone's **views** and **experiences**.
+2. They can be debated.
+3. They are **not true** for everyone.
+
+تستند إلى وجهات نظر الشخص وخبراته. 1
+تحتمل الجدل. 2
+لا تنطبق على الجميع. 3
+
+>> Therefore, your research should focus on **facts**.
+
+لذا يجب أن يركز بحثك على الحقائق.
+
+## Using multiple sources and facts:
+
+استخدام مصادر وحقائق متعددة:
+
+>> If you use several sources, make sure they agree with each other.
+
+>> If one source mentions something, it doesn't mean it is a fact and you accept it.
+
+>> Always make sure all your sources are **reliable**, and based on **facts**, not opinions.
+
+إذا استخدمت عدة مصادر، فتأكد من تَوافُقُها.
+إذا ذكر مصدر واحد معلومة، فهذا لا يعني أنها حقيقة يجب قبولها.
+تأكد دائمًا من أن جميع مصادرك موثوقة، ومبنية على حقائق، لا آراء.
+
+Unit 2 (side tab)
+
+104 ICT Prim. 5 – First Term
 
 ## PDF page 105
 
+# Preventive Security And Selecting Digital Sources
 
+## Types of reliable digital sources: أنواع المصادر الرقمية الموثوقة:
+
+» The reliable sources are not just text websites.
+» They can also be:
+
+1. Maps.
+2. Graphs.
+3. Tables.
+4. Charts.
+5. Infographics.
+6. Images.
+7. Videos.
+8. Records.
+9. Databases.
+
+» المصادر الموثوقة ليست مجرد مواقع نصية.
+» يمكن أن تكون أيضًا:
+1 خرائط. 2 رسوم بيانية. 3 جداول. 4 مخططات بيانية. 5 مخططات معلوماتية. 6 صور. 7 فيديوهات. 8 سجلات. 9 قواعد البيانات.
+
+» All of these can be useful for presenting ideas clearly and reliably.
+
+## Finally, when doing research: وأخيرًا، عند إجراء البحث:
+
+1. Use reliable digital sources.
+2. Distinguish between facts and opinions.
+3. Check the accuracy of your information from more than one reference.
+
+1 استخدم المصادر الرقمية الموثوقة.
+2 ميز بين الحقائق والآراء.
+3 تأكد من صحة معلوماتك من أكثر من مرجع.
+
+Lesson 5
+ICT Prim. 5 – First Term ○105
 
 ## PDF page 106
 
+# Digital Safety and Security Precautions
 
+## Guidelines for Staying Safe on Websites
+
+- Check that the website is real before entering any personal or financial information.
+- Check the website address and make sure there is a padlock icon [padlock icon] next to it.
+- Do not click on links form unknown sources or suspicious messages.
+- Use security software and keep your web browser up to date.
+- Never share your passwords or bank card details except on trusted and well-known websites.
+
+إرشادات للحفاظ على أمانك عند استخدام المواقع الإلكترونية.
+
+- تأكد من أن الموقع الإلكتروني حقيقي قبل إدخال أي معلومات شخصية أو مالية.
+- تحقق من عنوان الموقع الإلكتروني وتأكد من وجود رمز القفل [padlock icon] بجواره.
+- لا تنقر على الروابط الواردة من مصادر غير معروفة أو في الرسائل المشبوهة.
+- استخدم برامج الحماية واحرص على تحديث متصفح الإنترنت بانتظام.
+- لا تشارك كلمات المرور أو بيانات بطاقتك البنكية إلا على المواقع الموثوقة والمعروفة.
+
+## أهم الكلمات والمصطلحات
+
+| | | | |
+|---|---|---|---|
+| Digital sources | المصادر الرقمية | Observation | ملاحظة |
+| Reliable sources | المصادر الموثوقة | Experiences | خبرات |
+| Can be proven | يمكن إثباتها | Maps | الخرائط |
+| Facts | حقائق | Databases | قواعد البيانات |
+| Opinions | آراء | Can be debated | تحتمل الجدل |
+
+106 ICT Prim. 5 - First Term
 
 ## PDF page 107
 
+**Exercises on Lesson 5**
 
+**1 Choose the correct answer:**
+
+1. Research should primarily focus on ______.
+ a. reliable data  b. facts  c. opinions  d. both a and b
+
+2. Information that results from research and observation, can be proven, and cannot be disputed is called a/an ______.
+ a. data  b. opinion  c. digital footprint  d. fact
+
+(الإسماعيلية 2026) (الدقهلية - بلقاس 2024) (الشرقية 2024) (القاهرة - المستقبل 2024)
+
+3. Identifying ______ is crucial while searching for information.
+ a. reliable sources  b. files and records
+ c. databases  d. social media
+
+4. ______ is considered one of the reliable sources.
+ a. Facebook  b. Application X (Twitter)
+ c. Data and information  d. EKB
+
+(الإسكندرية - العجمي 2025)
+
+5. ______ is/are based on someone's views and experiences.
+ a. Facts  b. Opinions  c. Reliable  d. Data
+
+(دمياط 2025) (المنوفية- تلا 2024) (البحيرة - دمنهور 2024) (الجيزة - كرداسة 2024) (الإسماعيلية 2026)
+
+6. Reliable digital sources include ______.
+ a. graphs  b. tables  c. maps  d. all of them
+
+7. The Egyptian Knowledge Bank is a/an ______ source.
+ a. false  b. unreliable  c. bad  d. reliable
+
+(الإسكندرية - العجمي 2023)
+
+8. Facts ______.
+ a. can be proven
+ b. can't be proven
+ c. are based on someone's views and experiences
+ d. can be debated
+
+(القاهرة - شرق مدينة نصر 2026)
+(الإسكندرية - برج العرب 2026)
+
+9. ______ cannot be proven, but they can be debated.
+ a. Problems  b. Opinions  c. Facts  d. Limited spaces
+
+(الإسكندرية - المنتزه ثان 2025)
+
+ICT Prim. 5 – First Term 107
 
 ## PDF page 108
 
+Unit 2
 
+# Digital Safety and Security Precautions
+
+10. ________ can't be debated and are true for everyone.
+   a. Opinions   b. Facts   c. Digital sources   d. Blogs
+   (الإسكندرية - المنتزه ثانٍ 2023)
+
+11. Opinions ________.
+   a. can't be debated
+   b. can be proven
+   c. are based on someone's views and experiences
+   d. none of them
+
+12. It's a good decision to use ________ source(s) in your research.
+   a. multiple   b. one   c. face   d. unreliable
+   (الإسماعيلية 2026)
+
+13. ________ is defined as the procedures and measures taken in advance to protect you from digital risks.
+   a. Malware   b. Scareware
+   c. Preventive security   d. Digital footprint
+
+**2 Put (✓) or (✗):**
+
+1. A reliable source contains misspellings or bad grammar. ( )
+   (الإسكندرية – المنتزه أول 2024)
+
+2. Facts are based on someone's views and experiences. ( )
+   (بورسعيد 2025) (الإسكندرية - المنتزه ثانٍ 2024) (الجيزة - الهرم 2024) (الجيزة - 6 أكتوبر 2024)
+
+3. When doing a research, make sure the information is based on facts instead of opinions ( )
+   (دمياط 2024)
+
+4. Facts are statements that can be proven. ( )
+   (القاهرة - المستقبل 2024) (الجيزة - العمرانية 2024)
+
+5. To get reliable websites, it is preferable to follow the sites recommended by your teacher such as the Egyptian knowledge Bank. ( )
+
+6. If one source includes information, it should be accepted as a fact. ( )
+
+7. Facts are based on someone's views and experiences. They cannot be proven, but they can be debated. ( )
+   (المنوفية - شبين الكوم 2024)
+
+8. The Egyptian Knowledge Bank (EKB) is a trusted source. ( )
+
+9. You should use multiple sources during your research to ensure that you know all the important facts. ( )
+   (شرق مدينة نصر 2025)
+
+108 ICT Prim. 5 – First Term
 
 ## PDF page 109
 
+# Selecting Digital Sources
 
+**Lesson 5**
+
+10 Opinions result from research and observation and can be proven. ( ) (الإسكندرية - شرق 2026) (المنوفية - شبين الكوم 2026)
+
+11 The information is often correct if found in two reliable sources. ( )
+
+12 An example of a reliable source is the Egyptian Knowledge Bank. ( ) (القاهرة - المعادي 2024)
+
+13 All information from the Internet is true and trusted. ( ) (الإسكندرية - وسط 2024)
+
+14 When doing a research, make sure the information is based on opinions instead of facts. (القليوبية 2026) ( )
+
+15 Charts, tables, and maps are used to obtain measurable facts. ( ) (الإسكندرية - الجمرك 2025)
+
+16 Opinions are based on people's views and different from facts. ( ) (الجيزة - العمرانية 2026)
+
+17 You should use multiple sources during your research to ensure you know the important facts. ( ) (القاهرة - شرق مدينة نصر 2026) (الإسكندرية - برج العرب 2026) (المنوفية - شبين الكوم 2026)
+
+18 Opinions are based on someone's views and experiences. ( ) (الإسماعيلية 2026)
+
+19 To access a website, the URL (Uniform Resource Locator) is entered into a search engine. ( )
+
+**3 Complete the missing parts using the words between the brackets:**
+
+(URL - Opinions - Facts - EKB - book)
+
+1 ........................ are based on research and observation and can be proven.
+
+2 ........................ are based on a person's views and experiences. (2025 سوهاج)
+
+3 You can type the ........................ in the search engine.
+
+4 The ........................ is one of the reliable digital sources. (الإسكندرية - وسط 2025)
+
+[Poster text: احرص على اقتناء كتاب الأستاذ — MATH في — PONY — للصف الخامس الابتدائي]
+
+ICT Prim. 5 – First Term 109
 
 ## PDF page 110
 
+# Play with PONY
 
+Help the robot decide if each statement is a **fact** or an **opinion**.
+
+| | Facts | Opinions |
+|---|---|---|
+| 1 They cannot be debated. | | |
+| 2 They are not true for everyone. | | |
+| 3 They can be debated. | | |
+| 4 They are true for everyone. | | |
+| 5 They can be proven. | | |
+| 6 They are based on someone's views and experiences. | | |
+| 7 They cannot be proven. | | |
 
 ## PDF page 111
 
+# Lesson 6 Citing Information
 
+When conducting a research, you should document the sources you use in your research.
+
+عند إجراء بحث، يجب عليك توثيق المصادر التي تستخدمها في بحثك.
+
+## Ways to Document Information
+
+### 1 Write notes in your own words:
+
+- Always include the author's name and the website link (URL).
+- If you copy exact words, put them between quotation marks " ".
+
+أولًا: اكتب ملاحظاتك بحيث تتضمن اسم المؤلف وعنوان الموقع الإلكتروني (URL) الذي تستخدمه. وإذا نسخت أي كلمات حرفيًا، فتأكد من وضعها بين علامتي اقتباس " ".
+
+### 2 Paraphrasing:
+
+- It's using your own words to explain the ideas of the writer (author).
+- Some ways to do paraphrasing:
+  - 1 Change some of the vocabulary words.
+  - 2 Change the order of the ideas.
+  - 3 Change the sentence structure.
+- Make sure to respect the original source.
+- If you also want to use a direct quotation from the text, use quotation marks.
+- For every quote, explain where it came from (the source) and why you used it.
+
+ثانيًا: استخدم كلماتك الخاصة لشرح أفكار الكاتب (المؤلف).
+
+بعض الطرق لإعادة الصياغة:
+
+1 تغيير بعض مفردات الكلمات. 2 تغيير ترتيب الأفكار. 3 تغيير هيكل الجملة.
+
+- تأكد من احترام المصدر الأصلي. إذا أردت استخدام اقتباس مباشر من النص، فاستخدم علامات الاقتباس.
+- لكل اقتباس، قم بتوضيح من أين جاء الاقتباس (مصدر المعلومة) ولماذا استخدمته.
+
+ICT Prim. 5 - First Term 111
 
 ## PDF page 112
 
+# Digital Safety and Security Precautions
 
+### 3 Citing the Sources:
+
+- At the end of your research report, you list your sources on a 'Works Cited' page.
+- Arrange this list alphabetically by the author's last name.
+ - 1 If there is no author, arrange it by the title.
+ - 2 Include the source name, date, and URL.
+ - 3 If a permalink is available, use it instead of the URL.
+
+ثالثًا: في نهاية تقريرك، ضع مصادرك في صفحة "قائمة المراجع".
+
+رتِّب هذه القائمة أبجديًا حسب اسم عائلة المؤلف:
+
+1 إذا لم يكن هناك مؤلف فرتِّبها حسب العنوان.
+
+2 أضف اسم المصدر والتاريخ وعنوان الموقع الإلكتروني URL.
+
+3 إذا كان الرابط الدائم متاحًا، فاستخدمه بدلًا من رابط URL.
+
+**Citing a YouTube video:**
+
+1 Use the uploader as the author (creator) of the video.
+2 Include the date the video was uploaded.
+3 Include the video title followed by the word "video".
+4 Include the name of the site (YouTube) and the URL of the video.
+
+**Example:** RTV, 2019. Very Nile video. YouTube, https://www.youtube.com/watch?v=yH5SVlgN_gY
+
+استخدم اسم المُحمِّل كمؤلِّف.
+
+قم بتضمين تاريخ تحميل الفيديو.
+
+قم بتضمين عنوان الفيديو وأضف كلمة «فيديو» بعده.
+
+قم بتضمين اسم الموقع (YouTube) وعنوان URL الخاص بالفيديو.
+
+**أهم الكلمات والمصطلحات**
+
+| | | | |
+|---|---|---|---|
+| Taking notes | تدوين الملاحظات | Using quotes | استخدام الاقتباسات |
+| Documenting | التوثيق | Permanent hyperlink | وصلة تشعبية دائمة |
+| Author | مُؤلِّف | Citing sources | الاستشهاد بالمصادر |
+| Paraphrasing | إعادة صياغة نص | Permalink | رابط ثابت |
+| Citations | الاقتباسات | | |
+
+112 ICT Prim. 5 – First Term
 
 ## PDF page 113
 
+# Exercises on Lesson 6
 
+## 1 Choose the correct answer:
+
+1. If you copied words from a source, you should place them between ........................ .
+   a. brackets   b. parentheses
+   c. quotation marks   d. none of them
+
+2. When citing a YouTube video, use the ........................ as the author of the video.
+   a. uploader   b. video title   c. signature   d. none of them
+
+3. You should include your ........................ at the end of your research.
+   a. introduction   b. password   c. PII   d. citation
+
+4. Paraphrasing an author's ideas means changing the ........................ .
+   a. original meaning   b. words and sentence structure
+   c. author's name   d. publication date
+
+5. When writing your research, you ........................ .
+   a. have to include your sources in the list of quotes
+   b. don't have to include the sources
+   c. don't have to paraphrase   d. none of them (المنوفية - شبين الكوم 2024)
+
+6. The references in a 'Work Cited' list are usually sorted by the author's ........................ .
+   a. first name   b. last name   c. birth date   d. age
+
+7. At the end of a research report, you list your sources on a/an ........................ page.
+   a. Acknowledgment   b. Works Cited
+   c. Introduction   d. none of them
+
+8. You have to show your respect for the author's work by ........................ his text.
+   a. deleting   b. copying
+   c. stealing   d. paraphrasing
+
+ICT Prim. 5 - First Term 113
 
 ## PDF page 114
 
+# Digital Safety and Security Precautions
 
+9. We use the ............................ marks when the author's statements are important and memorable in order to include them as they are in the notes.
+ a. " "  b. # #  c. @@  d. &&
+ (أبناؤنا في الخارج 2025)
+
+10. ............. is a highlighted word or picture you click on to take you to another web page. (القليوبية 2025)
+ a. URL  b. A quote  c. A permalink  d. Home page
+
+11. 📖 When documenting the source of information quoted from a YouTube video, we use .................... as the author.
+ a. the uploader's name  b. the owner's name
+ c. the name of the person who watched the video
+ d. the name of the person who deleted the video
+
+12. If the source has an author, the citations should be ordered by the .................... .
+ a. author's name  b. author's last name
+ c. date  d. author's address
+
+13. When you ....................., you must write your research paper in your own style. (الجيزة - العمرانية 2026)
+ a. send a message  b. take notes
+ c. search online  d. open hyperlinks
+
+## 2 Put (✔) or (✘):
+
+1. The citations should be in alphabetical order. ( )
+2. For each source, add the URL and author's name at the top of your notes. (الجيزة - العمرانية 2024) ( )
+3. You can use sentence starters to share the needed information. ( ) (أسيوط - إدارة الفتح 2024)
+4. Quotes don't support your ideas and arguments. ( ) (الجيزة - جنوب 2024)
+5. You must show respect for the author by paraphrasing their text. ( ) (البحيرة - دمنهور 2024) (الشرقية - شرق الزقازيق 2024)
+6. If there are important sayings or information in your research, put them between quotation marks "     ". (القاهرة - الشروق 2024) ( )
+7. 📖 If there is a permalink, use it instead of the website URL. ( )
+8. When taking notes, put important words from an author in parentheses. ( )
+9. If the information is missing in your research, go back to the source. ( )
+
+114 ICT Prim. 5 – First Term
 
 ## PDF page 115
 
+# Citing Information
 
+10. When you paraphrase, use your own words to explain the ideas of the writer. ( )
+
+11. When you quote a statement, you must state its source and why you are using it. (2025 بورسعيد) ( )
+
+12. Vocabulary or sentence structure shouldn't be changed when paraphrasing a text. ( )
+
+13. Listing your sources at the end of the research paper is not important. ( )
+
+14. Paraphrasing means you can change some of the vocabulary and/or, the order of ideas. (2025 القليوبية) ( )
+
+15. When the source is from YouTube, the author is the name of the person who uploaded the video. (2025 القليوبية) ( )
+
+16. At the beginning of a research report, sources are included on the Works Cited page. ( )
+
+17. Changing some vocabulary, rearranging ideas, and modifying sentence structure are considered paraphrasing the text. ( )
+
+18. Online sources use a permanent link to the website from which the information was cited. ( )
+
+## 3. Complete the missing parts using the words between the brackets:
+
+(the uploader's name – quotation marks – Paraphrasing – URL – Taking notes)
+
+1. You can use ............................. to write the author's important sayings.
+
+2. Add the ............................. and the author's name at the top of your notes.
+
+3. When documenting the source of research quoted from YouTube, we use ............................. as the author. (2025 بورسعيد)
+
+4. ............................. shows respect for the author's work.
+
+5. ............................. from a source is easier to do if they are written in your own words.
+
+ICT Prim. 5 – First Term 115
 
 ## PDF page 116
 
+# Play with PONY
 
+**Fill in the blanks using the words below:**
+
+(uploader's name – author's last name – Paraphrasing – title of the article – Quotes – Works Cited – permalink)
+
+1. "[blank] is using your own words to explain the ideas of the writer."
+2. "A [blank] is a highlighted word or picture you click on to take you to another web location."
+3. "[blank] support your ideas and arguments."
+4. "If the source has an author, the citation should be ordered by the [blank]."
+5. "At the end of a research report, you list your sources on a '[blank]' page."
+6. "Use the [blank] as the author of the video."
+7. "If the source doesn't have an author, the citation should be ordered by the [blank]."
 
 ## PDF page 117
 
+# Test Yourself on Lessons 5&6
 
+## 1 Choose the correct answer:
+
+1. A list of sources at the end of a report is organized ............................
+   a. randomly  b. alphabetically
+   c. by the date  d. both a and b
+
+2. You can use ........................... to write the author's important sayings.
+   a. bold font  b. underlining  c. italics font  d. quotation marks
+
+3. ........................... are true for everyone.
+   a. Opinions  b. Facts  c. Both a and b  d. Lies
+
+4. Facts are statements that ............................
+   a. can be proven  b. can be debated
+   c. are based on experiences  d. all of them
+
+5. When citing a YouTube video, use the ........................... as the author of the video.
+   a. uploader's name  b. video title  c. signature  d. none of them
+
+6. ........................... is/are based on the person's views and experiences.
+   a. Facts  b. Opinions  c. Reliable  d. Data
+
+7. It's a good decision to use ........................... source(s) in your searches.
+   a. multiple  b. a few  c. one  d. the same
+
+(الإسماعيلية - إدارة شمال 2024) (البحيرة - دمنهور 2024) (الإسماعيلية 2026)
+
+(الإسماعيلية 2026)
+
+## 2 Put (✓) or (✗):
+
+1. Facts can be debated and proven. ( )
+2. The first step in your research is choosing reliable sources. ( )
+3. Direct quotes should be placed between quotation marks. ( )
+4. Using a single source in your research is enough to confirm the information. ( )
+5. A permalink means a permanent link of the website. ( )
+6. Opinions are always the same as facts. ( )
+7. Digital sources only include websites with written text. ( )
+8. When paraphrasing, you can reorder the ideas. (الجيزة - الدقي 2024) ( )
+
+ICT Prim. 5 – First Term 117
 
 ## PDF page 118
 
+# Summary of Unit 2: Digital Safety and Security Precautions
 
+## Lesson 1
+
+- You should share less personal information online.
+- **Personal information:** It includes your name, address, date of birth, and passwords.
+  1. Use strong passwords that are different and contain letters, numbers, and special signs.
+  2. Use antivirus software on all of your devices.
+  3. Update your devices regularly and automatically through an application, or manually using a flash memory or an external hard drive.
+- You should protect your files from viruses, software problems, human errors.
+- **How to back up your data?**
+  1. Some apps and software programs back up data automatically.
+  2. You can manually use a data-storage device, such as:
+     - A flash memory
+     - An external hard drive
+- The hard disk has more space than the flash memory.
+
+## Lesson 2
+
+- **Phishing:** It is sending a message via email or social media applications that looks real but isn't.
+- **Smishing:** It is the same as phishing, but it is a text message instead of an email.
+- **How to identify phishing messages?**
+  1. They include misspelled words and grammar errors.
+  2. They request too much personal data.
+
+118 ICT Prim. 5 – First Term
 
 ## PDF page 119
 
+**SUMMARY of Unit 2**
 
+**Password manager:**
+
+1. It creates **strong** and **unique** passwords for each of your accounts.
+2. It also tells you if the passwords you already have are too weak or if you've reused them.
+3. It can even tell you if one of your passwords has been stolen online.
+
+**Multi-factor authentication (MFA):**
+
+- **MFA** is used to **strengthen** your passwords.
+- You provide at least **two ways** of identifying yourself.
+
+---
+
+# Lesson 3
+
+**The most common phishing methods:**
+
+1. Fake messages about prizes or updating personal information.
+2. Fake websites that steal passwords or banking information.
+3. Harmful messages sent through an email or social media.
+
+**There are many types of scam websites, such as:**
+
+1. **Online shopping scams:** They never send you the correct items you bought.
+2. **Scareware scams:** They say your computer has a problem and you need to download something.
+3. **Sweepstakes scams:** They offer you a **prize** that never comes.
+
+**How to avoid scam websites?**
+
+1. Check that the **URL** of the website is **credible**.
+2. Scam websites usually contain **misspellings** or **bad grammar**.
+3. Search online to see if it is a known scam.
+
+**If you are a victim of a scam website:**
+
+1. Report it. Tell a **trusted adult**.
+2. Contact the **Child Helpline** or **The General Department for Combating Internet Crimes**.
+
+**All URLs are made up of <u>three</u> main parts:**
+
+1. The protocol
+2. The resource name
+3. The file path
+
+ICT Prim. 5 – First Term 119
 
 ## PDF page 120
 
+SUMMARY of Unit 2
 
+# Lesson 4
+
+- **Copyright** protects creators' work.
+- The international **symbol** for copyright is ©.
+- **When you use copyrighted content:**
+  1. Ask for permission to use it.
+  2. Credit the sources.
+- **Creative works that are NOT covered by copyright:**
+  1. Works in the public domain
+  2. Facts
+  3. Official documents, such as laws
+  4. Discoveries
+  5. Creative works whose owner has been dead for 50 years
+- Public domain and Creative Commons do not fall under copyright.
+- **Public domain:** It includes all creative works that are not covered by copyright law.
+- **Creative Commons:** It means that the owner of a creative work gives permission to reuse their work anytime and anywhere.
+- **There are two ways to use the writings of others:**
+  1. Use the exact words without changes (direct quotation).
+  2. Paraphrase ideas in your own style.
+
+# Lesson 5
+
+- **Preventive security:** It is a set of procedures and measures taken in advance to protect individuals, organizations, or systems from risks and threats before they happen.
+- **Importance:** Keeping information, devices and people safe.
+- **Reducing losses:** Creating a safe environment protecting from digital risks.
+- **Facts and Opinions:**
+
+| Facts | Opinions |
+|---|---|
+| 1. They come from research and observations. | 1. They are based on someone's views and experiences. |
+| 2. They can be proven. | 2. They cannot be proven. |
+| 3. They cannot be debated. | 3. They can be debated. |
+| 4. They are true for everyone. | 4. They are not true for everyone. |
+
+120 ICT Prim. 5 – First Term
 
 ## PDF page 121
 
+**SUMMARY of Unit 2**
 
+»» Guidlines to avoid entering your data on untrusted websites:
+
+- Verify websites before sharing information.
+- Check the website address and padlock icon.
+- Avoid unknown links.
+- Use security software and updated browsers.
+- Do not share passwords or bank details on untrusted websites.
+
+»» If two online sources have the same information, it often means that the information is a fact.
+
+»» Online sources include maps, graphs, tables, and charts.
+
+»» The EKB is the best way to find reliable digital sources.
+
+---
+
+**Lesson 6**
+
+1 Write notes in your own words, including the author's name and URL.
+- If you copy exact words, put them between quotation marks " ".
+
+2 **Paraphrasing:** It's using your own words to explain the ideas of the writer (author). For every quote, explain where it came from (the source) and why you used it.
+
+»» **Ways of doing paraphrasing:**
+1 Change some of the vocabulary words.
+2 Change the order of the ideas.
+3 Change the sentence structure.
+
+»» **Using quotes:** State the source of the quote.
+
+»» **Citing sources:**
+- At the end of your research, list your sources on a 'Works Cited' page.
+
+»» **When you cite a source,** the citations should be in alphabetical order.
+
+1 **If the source has an author:**
+- The citations should be ordered by the author's last name.
+
+2 **If the source doesn't have an author:**
+- The citations should be ordered by the title of the article.
+  a. Write the source: The name of the book, journal, or website.
+  b. Write the date: The year the source was published.
+  c. Mention the URL.
+
+»» **When citing a YouTube video,** use the uploader's name as the author (creator) of the video.
+
+ICT Prim. 5 – First Term ○ 121 ○
 
 ## PDF page 122
 
+# Revision On Unit 2 Digital Safety and Security Precautions
 
+## Model Exam 1
+
+## 1 Choose the correct answer:
+
+1. A flash memory is used to ........................... .
+   a. print files  b. make a backup of files
+   c. image files  d. delete files
+2. Phishing is ........................... .
+   a. sending a text message
+   b. sending a message via email or social media
+   c. making fake phone calls  d. spying on calls
+3. The ........................... program alerts the user if their passwords have been stolen online. (الإسكندرية - المنتزه أول 2025)
+   a. phishing  b. password management
+   c. Internet  d. viruses
+4. ........................... are based on someone's views and experiences.
+   a. Facts  b. Opinions
+   c. Reliable sources  d. Unreliable sources (البحيرة - دمنهور 2024)
+5. All the following works are not covered by copyright, except ........................... .
+   a. works classified as public domain  b. facts
+   c. creative works whose owner has been dead for 50 years
+   d. works that have the international copyright symbol
+
+## 2 Put (✓) or (✗):
+
+1. Research papers should be written in your own words. ( )
+2. A password can't be strengthened through (Multi-Factor Authentication) MFA. (القليوبية 2025) ( )
+3. Scareware websites offer you a prize that you never get. ( )
+4. Creative works protected by copyright are works classified as public domain and facts. ( )
+5. A backup must be created for important data to prevent data loss on your device. (بورسعيد 2025) ( )
+
+122 ICT Prim. 5 – First Term
 
 ## PDF page 123
 
+# REVISION on Unit 2
 
+### 3 Complete the missing parts using the words between the brackets:
+
+(Opinions – flash memory – Copyrights – password manager – Public domains)
+
+1. A ........................ is one of the ways to save and store information. (2025 بندر دمنهور)
+2. ........................ protect both printed and digital content.
+3. ........................ are based on a person's views and experiences.
+4. The ........................ tells you if one of your passwords has been stolen online.
+5. ........................ are creative works that are not covered by copyright.
+
+**Model Exam 2**
+
+### 1 Choose the correct answer:
+
+1. One of the ways to protect your data from hackers is ........................ .
+   - a. making a backup
+   - b. using strong passwords
+   - c. using the flash drive
+   - d. cleaning (2025 الإسكندرية - المنتزه أول)
+
+2. It's a good decision to use ........................ source(s) in your searches.
+   - a. multiple
+   - b. a few
+   - c. one
+   - d. the same
+
+3. You can go to the site you want by typing ........................ . (2024 الإسكندرية - شرق)
+   - a. the URL
+   - b. file path
+   - c. resource name
+   - d. your name
+
+4. Creative works that aren't covered by copyrights are called ........................ .
+   - a. public domains
+   - b. copyrights
+   - c. websites
+   - d. computer software (2025 العبور)
+
+5. Websites that include fake warnings indicating a computer problem are called ........................ .
+   - a. site addresses (URLs)
+   - b. office software
+   - c. scareware sites
+   - d. protection software
+
+### 2 Put (✓) or (✗):
+
+1. Using multiple sources during your research is a good decision. ( ) (2025 الجيزة - العمرانية)
+
+ICT Prim. 5 – First Term 123
 
 ## PDF page 124
 
+**REVISION on Unit 2**
 
+2. Sweepstakes sites say that your computer has a problem. ( )
+   (الإسكندرية - العجمي 2025)
+
+3. Password management software is used to create strong passwords. ( )
+   (أسيوط 2024)
+
+4. Facts are based on someone's views and can be debated. ( )
+
+5. Copyright law protects both printed and digital content. ( )
+   (أسيوط 2025)
+
+**3** **Complete the missing parts using the words between the brackets:**
+
+(Public domain – Creative commons Licenses – Facts – " " – Opinions)
+
+1. ______________ are true for everyone and can't be debated.
+2. ______________ includes all creative works not covered by copyright law.
+3. ______________ are based on someone's views and can be debated.
+4. ______________ give permission to reusing the works at any time or any place, so we can use them freely. (بندر دمنهور 2025)
+5. We use the ______________ when the author's statements are important.
+
+**Model Exam 3**
+
+**1** **Choose the correct answer:**
+
+1. Phishing is ______________ . (شرق مدينة نصر 2025)
+   a. sending a text message
+   b. sending a message via email and social media applications
+   c. phone calls                    d. spying on phone calls
+
+2. The URL (Uniform Resource Locator) starts with the ______________ .
+   a. protocol          b. file path          c. resource name          d. MFA
+   (الإسكندرية - المنتزه ثانٍ 2024)
+
+3. The Egyptian Knowledge Bank is a/an ______________ source.
+   a. false          b. unreliable          c. bad          d. reliable
+
+ICT Prim. 5 – First Term
+124
 
 ## PDF page 125
 
+REVISION on Unit 2
 
+4 You can use ........................ to write the author's important sayings.
+a. a bold font  b. underlining
+c. quotation marks  d. # #
+
+5 A/An ........................ is one computer accessory used for saving files in a secure way. (بورسعيد 2025)
+a. external hard disk  b. mouse
+c. keyboard  d. screen
+
+**2 Put (✓) or (✗):**
+
+1 Smishing is sending a message via email or social media applications that looks real but isn't. (الشرقية - الزقازيق 2023) ( )
+
+2 One of the ways of online phishing scam is to offer fake rewards and prizes. ( )
+
+3 A reliable source contains misspelling or bad grammar ( )
+
+4 Multi-Factor Authentication is providing one way to identify yourself. (الإسكندرية - المنتزه أول 2024) ( )
+
+5 The screen is a computer accessory used for saving files in a secure way. ( )
+
+**3 Choose from column (A) what suits it in column (B):**
+
+| Column (A) | Column (B) |
+|---|---|
+| 1 Citations | a. may be words or pictures that you click on to access the site. |
+| 2 URL | b. is the international symbol for copyrights. |
+| 3 © | c. sites contain fake situations to steal your data. |
+| 4 Scam | d. should be included at the end of your research. |
+| 5 A permalink | e. is the abbreviation of "Uniform Resource Locator". |
+
+1 ........... 2 ........... 3 ........... 4 ........... 5 ...........
+
+ICT Prim. 5 – First Term 125
 
 ## PDF page 126
 
+REVISION on Unit 2
 
+# Model Exam 4
+
+## 1 Choose the correct answer:
+
+1. It's a good decision to use source(s) in your searches.
+   a. multiple  b. few  c. two  d. one
+   (الجيزة - جنوب 2024)
+
+2. Creative works that are not covered by copyright are .
+   a. websites  b. public domains
+   c. copyrights  d. discoveries
+   (الجيزة - الدقي 2024)
+
+3. Hackers can get your password through .
+   a. updating  b. bullying
+   c. planning  d. phishing
+   (الجيزة - الدقي 2024)
+
+4. Public domain and creative commons .
+   a. are resources not subject to copyright
+   b. cannot be used without the owner's permission
+   c. are subject to copyright
+   d. have the international copyright symbol
+
+5. When writing your research, you have to .
+   a. include your sources on a 'Works Cited' page.
+   b. not include the sources
+   c. both a and b  d. none of them
+   (شبين الكوم 2025)
+
+## 2 Put (✓) or (✗):
+
+1. The antivirus software mustn't be installed on your computer. ( )
+   (المنوفية - السادات 2023)
+
+2. To access a website, type the URL into your browser. ( )
+
+3. Facts are statements that can be proven. ( )
+   (الجيزة - العمرانية 2024)
+
+4. To avoid scam websites, you should search for them online to ensure they are trusted. (الغردقة 2025) ( )
+
+5. Using multiple sources when researching gives us all the important facts. ( )
+   (القاهرة - الشروق 2025)
+
+126 ICT Prim. 5 - First Term
 
 ## PDF page 127
 
+### REVISION on Unit 2
 
+**3** **Choose from column (A) what suits it in column (B):**
+
+| Column (A) | Column (B) |
+|---|---|
+| 1 The protocol | a. is one of the reliable digital sources. |
+| 2 Opinions | b. can be proven. |
+| 3 The EKB | c. is the first part of the URL. |
+| 4 Facts | d. are based on someone's views and experiences. |
+| 5 The file path | e. is the last part of the URL. |
+
+1 ____ 2 ____ 3 ____ 4 ____ 5 ____
+
+**Model Exam 5**
+
+**1** **Choose the correct answer:**
+
+1. You can store files on the computer's hard disk, and they can also be stored on ........................ .
+   a. a flash memory  b. a processing unit
+   c. software  d. Zoom (القاهرة - الشروق 2024)
+
+2. Public domains and Creative Commons ........................ . (بندر دمنهور 2025)
+   a. are resources not subjected to copyright
+   b. are subject to copyright
+   c. neither a nor b
+   d. both a and b
+
+3. ........................ result(s) from research and observation; they can be proven.
+   a. Opinions  b. Lies  c. Information  d. Facts (الجيزة - العمرانية 2025) (القاهرة - المستقبل 2024)
+
+4. Some online source include a ........................ to use it as the websites may change. (العبور 2025)
+   a. write  b. permalink  c. save  d. IoT
+
+5. You can check websites by the ........................, which is the address of the website. (الدقهلية 2024)
+   a. fact  b. URL  c. PII  d. MFA
+
+ICT Prim. 5 - First Term  127
 
 ## PDF page 128
 
+**REVISION on Unit 2**
 
+**2** Put (✓) or (✗):
+
+1. The international symbol of copyright is the letter c with a cricle around it ©. (الإسكندرية - شرق 2025) ( )
+2. We should be careful when we visit new websites. ( )
+(الإسكندرية - العجمي 2024)
+3. You must show respect for the author by paraphrasing the text. ( )
+4. The Egyptian Knowledge Bank is available for free to all Egyptians who register on the site. (الإسكندرية - وسط 2025) ( )
+5. Scam websites try to breach your privacy by obtaining your personal information. (القاهرة - المستقبل 2025) ( )
+
+**3** Complete the missing parts using the words between the brackets:
+
+(Scareware – Preventive Security – Sweepstakes – Child Helpline – Smishing)
+
+1. ______ are scam websites that offers you a prize that never comes.
+2. ______ refers to scam websites that contain fake warnings to trick you into downloading a malicious program.
+3. If you are exposed to a scam website, you should contact the ______.
+4. ______ is a scam text message that looks real but isn't.
+5. ______ is defined as the procedures and measures taken in advance to protect you from digital risks.
+
+[Banner image: في اللغة العربية للصف الخامس الابتدائي | احرص على اقتناء كتاب الأستاذ]
+
+128 ICT Prim. 5 – First Term
 
 ## PDF page 129
 
@@ -3786,23 +4770,199 @@ Color all non-copyrighted content in red.
 
 ## PDF page 130
 
+# Final Exams
 
+**محافظة القاهرة – إدارة المعادي التعليمية 2026**
+
+## 1 Put (✔) or (✗):
+
+1. Printer is used to insert images to the computer. ( )
+2. Checking the Wi-Fi connection is from one of the suggested solutions for slow search engine browser. ( )
+3. It's preferable to register on websites that ask for too much personal information. ( )
+4. Microphone is a device that connects computer to the internet. ( )
+5. Some application and software create an automatic backup of files. ( )
+6. Copyright law protects both printed and digital content. ( )
+7. A trusted website has spelling errors. ( )
+
+## 2 Choose the correct answer:
+
+1. ........................... is considered as the smallest unit of data.
+   a. MB  b. Bit  c. Byte  d. TB
+
+2. To multiply the values in cell A8 and cell B8 the correct formula is ........................... .
+   a. A4 + B4  b. A8 / B8  c. A8 * B8  d. A4 + B4 + C8
+
+3. ........................... is considered as a part of network.
+   a. Closed network  b. WWW  c. Spam  d. Router
+
+4. When you connect your device with another device, than you have ........................... .
+   a. Scanner  b. LAN  c. CPU  d. ISP
+
+5. ........................... helps on doing mathematical operations.
+   a. Paint program  b. Excel program
+   c. Virus  d. Operating system
+
+6. Using ........................... is one of the ways to save and store information.
+   a. keyboard  b. printer  c. flash memory  d. monitor
+
+130 | ICT Prim. 5 – First Term
 
 ## PDF page 131
 
+**Final Exams**
 
+7. sharing information Via internet is .................................
+   a. less secure   b. more secure   c. more trusted   d. more accuracy
+
+8. .................................... is from the computer accessory that used for saving files in a secure way.
+   a. External H.D.D   b. keyboard   c. screen   d. mouse
+
+2026 محافظة القاهرة – إدارة شرق مدينة نصر
+
+**1 Choose the correct answer:**
+
+1. The smallest unit of data is considered to be .................................
+   a. Bit   b. Byte   c. MB   d. TB
+
+2. Online Shopping is called .................................
+   a. Search   b. Router   c. E-Commerce   d. Speakers
+
+3. .................................... network connects computers around the world.
+   a. Local   b. Internet   c. Closed   d. Digital Fingerprint
+
+4. Facts .................................
+   a. are produced on search and observation, and  possible to prove it
+   b. cannot be proven
+   c. are based on the person's views and experiences  d. can be proven
+
+5. To transfer data between wireless mobile devices, network technology is used .................................
+   a. Scanner   b. Index
+   c. Bluetooth   d. Control panel
+
+6. A method of saving and storing information is .................................
+   a. keyboard   b. printer   c. screen   d. flash memory
+
+7. The drive is similar to hard drive, but it works faster .................................
+   a. external hard drive   b. screen
+   c. key face   d. Ethernet cable
+
+ICT Prim. 5 – First Term 131
 
 ## PDF page 132
 
+# Final Exams
 
+8\. helps in performing calculations.
+
+a. Paint program  b. Excel program
+c. Antiviruses program  d. Operating system software
+
+9\. Unit of measurement is used to measure network speed or internet connection.
+
+a. Megabits per second (Mbps)  b. Gigabyte (GB)
+c. Gigahertz (GHz)  d. Bit
+
+10\. Multi-Factor Identification (MFA) is to .
+
+a. provide one way to introduce yourself
+b. offer at least two ways to identify yourself
+c. not identifying yourself  d. provide a weak password
+
+**2 Put (✔) or (✗):**
+
+1\. The trusted website has spelling errors. ( )
+
+2\. It is preferable to subscribe to websites that ask you for a lot of personal information. ( )
+
+3\. We use folders to organize files on a computer. ( )
+
+4\. Password manager generate weak passwords. ( )
+
+5\. Phishing is one of the ways hackers get your password. ( )
+
+6\. You should backup important files to prevent them from being lost you're your device. ( )
+
+7\. Checking the connection with Wi-Fi it is from one of the proposed solution case the search engine is slow. ( )
+
+8\. A message has been sent that you have won a prize, you must send your bank account to receive it. ( )
+
+9\. Studying the proposed solutions is the second step of the discovering and solving problem steps. ( )
+
+10\. The international copyright symbol is the letter C and a circle around it ©. ( )
+
+132 | ICT Prim. 5 – First Term
 
 ## PDF page 133
 
+محافظة القاهرة – إدارة شرق مدينة نصر 2026
 
+# 1 Choose the correct answer:
+
+1. To create formula simple within the Excel program you must start by typing the symbol ........................ in the cell.
+   a. &  b. $  c. @  d. =
+
+2. We use ........................ to communicate with each other.
+   a. scanner  b. the mouse
+   c. computer networks  d. the printer
+
+3. When you connect a computer to another computer in the same location, you have ........................ .
+   a. Scanner  b. Local network (LAN)
+   c. CPU  d. ISP
+
+4. If you are a victim of a scam website, ........................ .
+   a. you shouldn't tell anyone about that
+   b. you should report that
+   c. you should deal with it more  d. you should trust the site
+
+5. It allows you to ........................ through Wi-Fi by controlling devices connected the internet.
+   a. E-mail  b. search engines
+   c. Internet of Things  d. social media
+
+6. One of the suggested solutions in case of a slow search engine is to ........................ .
+   a. check the connection with Wi-Fi  b. buy a screen
+   c. change keyboard  d. buy a printer
+
+7. ........................ is a cable that connects the computers to the router.
+   a. Ethernet  b. Wi-Fi  c. USB  d. Flash memory
+
+[Faint show-through text from the reverse side of the page (a "Put (√) or (×)" exercise and other lines) is not transcribed.]
+
+ICT Prim. 5 – First Term 133
 
 ## PDF page 134
 
+# Final Exams
 
+8. To multiply the values in the two cells A8, B8 we use the formula ............................ .
+
+   a. =A4+B4   b. =A4/B4   c. =A8*B8   d. =A8-B8+C4
+
+9. The smallest unit of data is considered to be ............................ .
+
+   a. Bit   b. Byte   c. MB   d. TB
+
+10. Phishing is to ............................ .
+
+    a. send text message
+
+    b. send message via email and social media
+
+    c. communicate with calls   d. spy on calls
+
+**2 Put (✔) or (✗):**
+
+1. The scare software includes fake warnings about a problem with the computer. ( )
+2. The trusted website has spelling errors. ( )
+3. The scanner is used to input images into the computer. ( )
+4. You should use multiple sources during your research to ensure you know the important facts. ( )
+5. Password manager generate weak passwords. ( )
+6. Flash memory is considered one way to store information. ( )
+7. If you can't find a solution to the problem, you can tell your teacher or involve a member of your family. ( )
+8. MFA is to offer one way to identify yourself. ( )
+9. Studying the proposed solutions is the second step of discovering and solving problem steps. ( )
+10. Copyright law protects both print and digital content. ( )
+
+134 ICT Prim. 5 – First Term
 
 ## PDF page 135
 
