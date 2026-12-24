@@ -6485,259 +6485,638 @@
       },
       {
         "page": 70,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "Image-to-text comparison of page 70 (the coordinate note doesn't change the task):",
+            "[header] | (absent) | Digital Safety and Security Precautions | missing text",
+            "[sidebar] | (absent) | Unit 2 vertical tab | missing text",
+            "[1 / heading] | 3 Install antivirus software: | circled ③ numeral | mark",
+            "[22 / list item] | 1 Automatically: using an app. | circled ① numeral | mark",
+            "[23 / list item] | 2 Manually: using a flash memory or an external hard drive. | circled ② numeral | mark"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 71,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "[line 12 / Q2] | A/An (no icon) | A/An preceded by an open-book icon | mark",
+            "[line 25 / Q5] | A flash memory (no icon) | A flash memory preceded by an open-book icon | mark"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 72,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "verified"
       },
       {
         "page": 73,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "verified"
       },
       {
         "page": 74,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "[side tab] | (absent) | Unit 2 (vertical tab, left margin) | missing text"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 75,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "verified"
       },
       {
         "page": 76,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "verified"
       },
       {
         "page": 77,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "- [8 / heading] | How to identify phishing messages؟ | How to identify phishing messages? (Latin \"?\", shown as a large red graphic) | mark",
+            "- [19 / heading] | How to be safe online؟ | How to be safe online? (Latin \"?\") | mark",
+            "- [12–13 / list items] | 1. / 2. | red circled ❶ / ❷ | mark",
+            "- [missing, right margin] | (no \"Lesson 2\" tab) | vertical green \"Lesson 2\" side tab | missing text"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 78,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "verified"
       },
       {
         "page": 79,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "verified"
       },
       {
         "page": 80,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "Q9–Q17 options, stems, header, footer, and the Arabic annotations' text all match the image. The differences are below.",
+            "- Unit 2 side tab | (no mention in transcription) | printed \"Unit 2\" vertical tab on the left edge | missing text",
+            "- Q11 annotation \"(شرق مدينة نصر 2026)\" | transcription line 17, after the Q11 options | printed beside the Q11 heading row | placement (not a letter, mark, count, or text difference)",
+            "- Q15 annotation \"(الإسماعيلية 2025)\" | transcription line 36, after the Q15 options | printed beside \"identify yourself\", before the options | placement",
+            "- Dotted-line lengths | transcription uses fixed-length dot runs | printed dot runs differ in length | count (not verified exactly; I compared visually only)",
+            "Notes:",
+            "- The 📖 in transcription line 11 stands in for the printed book icon beside Q11. It is not a text difference.",
+            "- Letters, diacritics, and look-alike endings in the English and Arabic text match the image."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 81,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "[4 / annotation] | المنتزه ثان 2025 | المنتزه ثانٍ 2025 | mark (the printed \"ثان\" appears to carry a tanween/kasratan mark, which the transcription omits; the scan is small, so confirm at higher zoom)",
+            "[footer, bottom right] | (not transcribed) | small Arabic footer line \"م ٢ - I.C.T - الصف الخامس الابتدائي - ترم أول - ٢٠٢٦\" | missing text"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 82,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "verified"
       },
       {
         "page": 83,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "[1] | Dotted answer lines not represented in transcription | 3 dotted lines printed (below robot, under PASS, under man) | count"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 84,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "Only annotation placement differs. The printed question and option text matches the transcription word for word, including the diacritics and look-alike endings, and the header and footer match. The differences are where five pink annotations sit relative to their lines:",
+            "- 11 (question 2) | \"(القاهرة - شرق مدينة نصر 2026)\" on the question line | printed on option a's line | mark",
+            "- 12 (option a) | \"(الجيزة - 6 أكتوبر 2026)\" on option a's line | printed on option b's line | mark",
+            "- 50 (section 2, item 2) | \"(2026 الإسماعيلية)\" on the item's text line | printed on its own line below the text, before \"( )\" | mark",
+            "- 51 (section 2, item 3) | \"(2026 الإسكندرية - برج العرب)\" on the item's text line | printed on its own line below the text, before \"( )\" | mark",
+            "- 55 (section 2, item 7) | \"(2024 القاهرة - الزيتون)\" on the item's text line | printed on its own line below the text, before \"( )\" | mark",
+            "- 56 (section 2, item 8) | \"(2025 شبين الكوم)\" on the item's text line | printed on its own line below the text, before \"( )\" | mark",
+            "I did not count the dotted blanks precisely, so the dot-count check is approximate. The annotation text itself is legible and matches."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 85,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "verified"
       },
       {
         "page": 86,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "verified"
       },
       {
         "page": 87,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "Unverified at this resolution: the faint line under \"GIVEAWAY\" (transcribed as \"[illegible]\") and the small print in the warning box. I could not confirm either against the image."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 88,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "verified"
       },
       {
         "page": 89,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "[header] | (not in transcription) \"Dealing with Fraudulent Websites\" running header, top right | printed \"Dealing with Fraudulent Websites\" | missing text",
+            "[side tab] | (not in transcription) \"Lesson 3\" tab and circled \"3\" on the right edge | printed \"Lesson 3\" | missing text"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 90,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "[Q2 / icon before \"Scareware\"] | (no book icon in transcription) | printed book-symbol icon | mark"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 91,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "Q13 | \"calling the [illegible] with\" | \"calling the ........ with\" (dotted blank with a small stray pen mark near its left end) | mark / missing text",
+            "Q10 | \"10. If you fall victim\" | a book/lesson icon printed before \"If\" | mark (non-text icon, not transcribed)"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 92,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "Differences found:",
+            "- [header] | (none) | \"Digital Safety and Security Precautions\" | missing text",
+            "- [side tab] | (none) | \"Unit 2\" | missing text",
+            "- [item 2] | (none) | book icon before \"A trusted website has spelling errors.\" | mark",
+            "- [item 8] | (none) | book icon before \"Phishing websites try to invade...\" | mark",
+            "- [item 9] | (none) | book icon before \"If you received a message...\" | mark",
+            "- [item 10] | (none) | book icon before \"Scareware includes fake warnings...\" | mark",
+            "- [item 15] | (none) | book icon before \"To avoid scam websites...\" | mark",
+            "- [item 18, footer parenthetical] | \"(شرق مدينة نصر 2026)\" | \"(شرق مدينة نصر2026)\" | mark (missing space before \"2026\")",
+            "Every letter, diacritic, and parenthetical in the numbered items 1–19 matches the image, and the item count (19) and footer (\"ICT Prim. 5 – First Term\", \"92\") match. The parenthetical order in the item 2 and item 18 header lines is reversed in the transcription, but that is just the right-to-left re"
+          ],
+          "truncated": true,
+          "reportLineCount": 10
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 93,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "- [header] | (absent) | \"Play with PONY\" (title banner) | missing text",
+            "- [header] | (absent) | \"Word Puzzle\" (subtitle) | missing text",
+            "- [background] | (absent) | Faint, washed-out lesson text behind the puzzle (e.g., \"In this lesson, we will…\", \"Copyright\") | missing text",
+            "No differences found in the letters, marks, word endings, or the nine word-search rows. The three fill-in sentences and the 18 transcribed lines match the image. I did not rewrite the transcription."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 94,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "I could not verify Arabic diacritics (tashkeel) at this scan resolution, so those were not checked."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 95,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "Line 2, 1 Copyrights header... no. Differences found:",
+            "- [19 / \"not\"] | not | underlined in print | mark",
+            "- [30 / \"a small part\"] | a small part | underlined in print | mark",
+            "- [34 / \"mention the names\"] | mention the names | underlined in print | mark",
+            "- [sidebar / \"Lesson 4\"] | (absent) | vertical \"Lesson\" label with \"4\" circle on the right edge | missing text"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 96,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "34 | \"Term | Arabic | Term | Arabic\" (table header row) | no column header row is printed above the table | invented text",
+            "Faint background text sits behind the Images box, near the top right, and is not in the transcription. It is too faint to read reliably, so I have not counted it as a difference."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 97,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "[footer / bottom right] | [illegible] | Arabic footer line, roughly \"ICT - الصف الخامس الابتدائي - ترم أول - ٢٠٢٧\", faint but readable in the image | missing text"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 98,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "[Q-section / side tab] | (absent) | \"Unit 2\" | missing text",
+            "[line 39 / icon] | (absent) | book icon before \"The public domain and Creative Commons\" | missing text",
+            "[line 45 / icon] | (absent) | book icon before \"All of the following works\" | missing text"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 99,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "[line 1] | Copyrights | Copyrights (yellow tab) | OK, no difference",
+            "[header] | (no \"Lesson 4\" text) | \"Lesson 4\" printed on green side tab | missing text",
+            "[line 2] | 2 (red diamond badge) | stray red mark just below circled \"2\" | mark (low confidence, may be a scan artifact)",
+            "No letter, diacritic, word-ending, look-alike, item-count (18 items, 18 bracket pairs), or footer differences found. Item 17 \"origianl\" matches the printed spelling. The Arabic annotations match in every line I checked."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 100,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "verified"
       },
       {
         "page": 101,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "The title, both instruction lines, and all 16 list items match the printed page in wording, spelling, and count. The faint reverse-side text (including the faint page number and footer near the top and bottom edges) is show-through and is excluded, as the transcription's own note says."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 102,
@@ -7341,7 +7720,39 @@
       65,
       66,
       67,
-      69
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101
     ],
     "sourceBlob": "0a25976e50b8cd1687e3acafa7527e92c4935ed8"
   },

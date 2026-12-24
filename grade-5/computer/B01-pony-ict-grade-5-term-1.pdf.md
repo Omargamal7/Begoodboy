@@ -2418,131 +2418,1259 @@ ICT Prim. 5 – First Term ○ 69 ○
 
 ## PDF page 70
 
+### 3 Install antivirus software:
 
+- It detects and removes **viruses** from you devices **automatically** through an application, or **manually** using a flash memory or an external hard drive.
+
+3 ثبّت برنامج مكافحة فيروسات:
+
+- هذا البرنامج يكشف الفيروسات ويزيلها من أجهزتك تلقائيًّا عبر التطبيق أو يدويًّا باستخدام وحدة ذاكرة (فلاش) أو قرص صلب خارجي.
+
+### 4 Keep your information and files safe:
+
+- **Updates** your devices regularly to protect them from online threats.
+- **Security** updates fix security weaknesses that hackers can use to attack your device.
+
+4 حافظ على أمان معلوماتك وملفاتك:
+
+- حدّث الأجهزة بانتظام لحمايتها من التهديدات عبر الإنترنت.
+- تعمل التحديثات الأمنية على إصلاح الثغرات الأمنية التي قد يستغلها القراصنة لمهاجمة جهازك.
+
+### 5 Back up your data:
+
+- A backup can be done:
+- 1 **Automatically:** using an app.
+- 2 **Manually:** using a flash memory or an external hard drive.
+- An external hard drive has more space than a flash memory and keep your important files safe from viruses.
+
+5 انسخ بياناتك احتياطيًّا:
+
+- يمكن إجراء النسخ الاحتياطي:
+  - 1 تلقائيًّا باستخدام تطبيق.
+  - 2 أو يدويًّا باستخدام ذاكرة فلاش أو قرص صلب خارجي.
+- مساحة القرص الصلب الخارجي أكبر من مساحة ذاكرة الفلاش وتحافظ على ملفاتك المهمة من الفيروسات.
+
+#### أهم الكلمات والمصطلحات
+
+| English | Arabic | English | Arabic |
+|---|---|---|---|
+| Personal information | بيانات شخصية | Antivirus software | برامج مكافحة الفيروسات |
+| Hackers | المخترقون | Backup | نُسَخ احتياطية |
+| Virus | فيروس | Accessories | ملحقات |
+| Weaknesses | نقاط الضعف (الثغرات) | Private | خاصة |
+| Manually | يدويًا | | |
+
+70 ICT Prim. 5 - First Term
 
 ## PDF page 71
 
+# Exercises on Lesson 1
 
+**1 Choose the correct answer:**
+
+1. Your name, address, date of birth, and password are called ............................
+   a. personal identification information
+   b. backups
+   c. computer hackers
+   d. email
+   (أبناؤنا في الخارج 2024)
+
+2. A/An .................................. is the computer accessory used for saving files in a secure way.
+   a. external HDD  b. keyboard  c. mouse  d. screen
+
+3. .................................. is considered a strong password.
+   a. Ahmed123  b. ictbook895
+   c. abcd895  d. Ac#78#sd
+   (الفيوم - شرق 2024)
+
+4. You can protect your files from viruses or loss by creating .................................. .
+   a. device shutdown  b. backups
+   c. personal data  d. none of them
+   (أشمون 2025) (الجيزة - الهرم 2024) (الإسكندرية - وسط 2023)
+
+5. A flash memory is used for .................................. .
+   a. printing files  b. making a backup of files
+   c. imaging files  d. deleting files
+   (المنوفية - شبين الكوم 2026)
+
+6. Passwords must be .................................. for each website you register on.
+   a. similar  b. weak  c. easy  d. different
+   (القليوبية 2024) (الفيوم - شرق 2023)
+
+7. Backup copies of files are created on .................................. .
+   a. a flash memory  b. an external hard disk
+   c. both a and b  d. none of them
+   (القاهرة - المستقبل 2024) (المنوفية - السادات 2023)
+
+8. To keep your data safe, use .................................. programs on all your devices.
+   a. social media  b. antivirus  c. browser  d. MS Excel
+   (القليوبية 2024) (بندر دمنهور 2024)
+
+9. The hard disk usually has .................................. space (than/as) the flash memory.
+   a. more  b. less  c. the same  d. none of them
+
+ICT Prim. 5 – First Term  71
 
 ## PDF page 72
 
+# Digital Safety and Security Precautions
 
+10. All of the following methods enable you to keep your personal information safe, except ______. (شبين الكوم 2025)
+    a. limiting the personal information you share online
+    b. using a weak password
+    c. using antivirus software on all of your devices
+    d. updating your devices regularly
+
+11. ______ your devices regularly keeps your data safe. (الدقهلية - بلقاس 2024)
+    a. Uploading    b. Updating
+    c. Deleting    d. Restarting
+
+12. Your personal information is protected by ______. (القاهرة - الشروق 2025)
+    a. an external hard drive    b. a strong password
+    c. a router    d. a flash memory
+
+13. ______ means making another copy of your work to keep it safe. (الإسكندرية - العجمي 2025) (القاهرة - مصر القديمة 2024)
+    a. Copyright    b. Backup    c. Save    d. Pll
+
+14. Sharing less personal information onilne is ______.
+    a. safer    b. risky    c. useless    d. none of them
+
+15. Using ______ passwords help protect your accounts.
+    a. strong    b. different    c. weak    d. both a and b
+
+16. ______ is one of the peripheral devices used to save file safely.
+    a. Keyboard    b. Mouse
+    c. External hard drive    d. Screen
+
+17. Keeping your devices updated regularly helps you ______.
+    a. change the keyboard    b. delete programs
+    c. face possible risks    d. increase file storage space
+
+## 2 Put (✓) or (✗):
+
+1. You should limit the personal information you share online. ( )
+   (الإسكندرية - شرق 2024) (الشرقية - شرق الزقازيق 2024) (الجيزة - الشيخ زايد 2023)
+
+2. The antivirus software must be installed on your computer. ( )
+   (الإسكندرية - المنتزه ثانٍ 2024) (المنوفية - السادات 2023) (السويس 2024)
+
+72 ICT Prim. 5 - First Term
 
 ## PDF page 73
 
+Methods of Data and Information Protection
 
+3. An external hard disk is always smaller in space than a flash memory. ( )
+(الإسكندرية - المنتزه ثانٍ 2025)
+
+4. 📖 A backup must be created for important data to prevent data loss on your device. ( )
+(القاهرة - شرق مدينة نصر 2026) (المنوفية - شبين الكوم 2026) (الإسكندرية - العجمي 2026)
+
+5. Strong passwords contain letters, numbers, and special signs. ( )
+(الإسكندرية - وسط 2025)
+
+6. 📖 The flash memory can be used to create a backup of your files and save them. ( )
+(شرق مدينة نصر 2025)
+
+7. 📖 An external HDD is used to create a backup of your files and save them. ( )
+(الإسماعيلية 2026)
+
+8. 📖 Using a flash memory and an external HDD is considered a more secure way to save your files and create backups. ( )
+
+9. There is only one way to backup data using a flash memory. ( )
+(الإسكندرية - شرق 2024)
+
+10. Use antivirus software on all your devices and update your devices regularly to protect your files. ( )
+(القليوبية 2024)
+
+11. An external hard drive is used to store large files. ( )
+(الإسكندرية - وسط 2023)
+
+12. One way to keep your personal information secure is to limit the personal information you share online. ( )
+(الجيزة - 6 أكتوبر 2026)
+
+13. You must back up important files to prevent the possibility of losing them on your device. ( )
+(القاهرة - المستقبل 2025)
+
+14. To keep your data safe, update devices regularly. ( )
+(الإسكندرية - عجمي 2026)
+
+15. To protect our devices, we must download games programs. ( )
+(الجيزة - العمرانية 2026)
+
+ICT Prim. 5 – First Term 73
 
 ## PDF page 74
 
+# Digital Safety and Security Precautions
 
+16 Some applications and software automatically create backup of files. ( )
+
+(الإسكندرية - منتزه ثان 2026) (القاهرة - المعادي 2026) (الإسماعيلية 2026)
+
+17 It is not important to make backup copies of important files to prevent losing them on your device. ( )
+
+18 Computer hackers use your personal information, such as your name and address, to break into your computer system. ( )
+
+**3 Complete the missing parts using the words between the brackets:**
+
+(flash memory – virus – password – personal information – Hackers – external hard disk)
+
+1 Hackers can send a ____ to all the email addresses in your email.
+(أشمون 2025)
+
+2 Your ____ includes your name, address, date of birth, and passwords.
+
+3 A ____ should include letters, numbers, and special signs.
+
+4 The ____ has less space than the ____, but they are used for the same purpose.
+
+5 ____ use the internet to break into your computer to steal personal information.
+(الجيزة - الدقي 2026)
+
+74 ICT Prim. 5 – First Term
 
 ## PDF page 75
 
+# Play with PONY
 
+**Guide the robot to keep his PII safe from hackers.**
+
+- Use similar strong passwords for each website. ✗ ✓
+- Limit the personal information you share online. ✗ ✓
+- Updating your devices regularly keep your data unsafe. ✗ ✓
+- If a website asks for too much PII, do not proceed. ✗ ✓
+- The antivirus software is useless. ✗ ✓
+
+[Faint background bleed-through text from the reverse side: illegible]
 
 ## PDF page 76
 
+# Lesson 2 Password Management
 
+## Reasons to Protect Your Password
+
+» Last year, you studied some ways to protect your personal data.
+
+» In this lesson, you will learn the methods hackers use to steal your passwords.
+
+« في العام الماضي، درست بعض الطرق لحماية بياناتك الشخصية.
+
+« في هذا الدرس، ستتعلم الأساليب التي يستخدمها الهاكرز لسرقة كلمات مرورك.
+
+**Hacking**
+
+» It is using your email address and password to send a virus to all the addresses in your email.
+
+**1 Phishing**
+
+• It is sending a message via email or social media applications that looks real but isn't.
+
+التصيد الاحتيالي: هو إرسال رسالة عبر البريد الإلكتروني أو تطبيقات التواصل الاجتماعي تبدو حقيقية، ولكنها ليست كذلك.
+
+» Hackers try to trick you to click a link, so they can steal your personal or financial information.
+
+» They can also use your email and password to send a virus to all the addresses in your email.
+
+الهاكرز يحاولون خداعك للضغط على رابط، حتى يتمكنوا من سرقة بياناتك الشخصية أو المالية.
+
+هم يمكنهم أيضًا استخدام بريدك الإلكتروني وكلمة السر لإرسال فيروس إلى كل العناوين في بريدك.
+
+76 ICT Prim. 5 – First Term
 
 ## PDF page 77
 
+## Password Management
 
+**2 Smishing**
+
+- It is the same as phishing but is a text message instead of an email.
+- هو مثل التصيد الاحتيالي: ولكنه عبارة عن رسالة نصية بدلًا من البريد الإلكتروني.
+
+**How to identify phishing messages؟**
+
+كيفية التعرُّف على رسائل التصيد
+
+1. They include misspelled words or grammar errors.
+2. They ask for too much personal data.
+
+يمكن التعرُّف على مثل هذه الرسائل، من خلال احتوائها على:
+
+1 أخطاء إملائية ونحوية. 2 طلبات للحصول على الكثير من البيانات الشخصية.
+
+**How to be safe online؟ كيف تكون آمنًا على الإنترنت؟**
+
+**1 Password Manager برنامج إدارة كلمات المرور**
+
+1. It creates a strong, unique password for each of your accounts.
+2. It also checks if your passwords are too weak or used by someone else.
+3. It tells you if one of your passwords has been stolen online.
+
+1 ينشئ لك كلمات مرور قوية وفريدة لكل حساب من حساباتك.
+
+2 يفحص أيضًا ما إذا كانت كلمات المرور التي لديك ضعيفة جدًّا، أو مستخدمة من قِبل شخص آخر.
+
+3 يخبرك أيضًا إذا كانت إحدى كلمات المرور الخاصة بك قد سُرقت عبر الإنترنت.
+
+ICT Prim. 5 – First Term 77
 
 ## PDF page 78
 
+# Digital Safety and Security Precautions
 
+## 2 Multi-Factor Authentication (MFA) المصادقة متعددة العوامل
+
+» Multi-factor authentication (MFA) is used to strengthen your passwords.
+
+» You provide at least two ways of identifying yourself, such as:
+
+1 Something the user knows (a password).
+
+2 Something the user has (a code sent to their phone).
+
+» Even if hackers steel your password, they cannot access your account without the code.
+
+«المصادقة متعددة العوامل تُستخدم لتقوية كلمات المرور الخاصة بك، وهي تعني تقديم طريقتين على الأقل لتعريف نفسك، مثل:
+
+1 شيء يعرفه المستخدم (كلمة المرور). 2 شيء يمتلكه المستخدم (يتم إرسال الرمز إلى الهاتف).
+
+«حتى إذا سرق الهاكرز كلمة المرور الخاصة بك، فلن يتمكنوا من الوصول إلى حسابك بدون الرمز.
+
+## أهم الكلمات والمصطلحات
+
+| | | | |
+|---|---|---|---|
+| Password | كلمة المرور | Misspelled words | أخطاء إملائية |
+| Phishing | التصيد الاحتيالي | Grammar errors | أخطاء نحوية |
+| Social media | التواصل الاجتماعي | Password managers | برنامج إدارة كلمات المرور |
+| Attachment | ملحقات | Unique | فريد |
+| Verifying | التحقق | Multi-factor authentication | المصادقة متعددة العوامل |
+
+78 ICT Prim. 5 – First Term
 
 ## PDF page 79
 
+# Exercises on Lesson 2
 
+**1** Choose the correct answer:
+
+1. One of the ways that computer hackers use to obtain passwords is called .................................. (أبناؤنا في الخارج 2024)
+   - a. digital footprint
+   - b. phishing
+   - c. creating an account
+   - d. protection
+
+2. .................................. is sending a message via email that looks real but isn't. (الإسماعيلية 2026) (الإسكندرية - العجمي 2026) (الإسكندرية - العجمي 2025)
+   - a. Tagging
+   - b. Phishing
+   - c. Blocking
+   - d. Banning
+
+3. Smishing is the same thing as phishing, but it is sent by .................................. 
+   - a. an email
+   - b. a text message
+   - c. Facebook
+   - d. none of them
+
+4. .................................. tells you if one of your passwords has been stolen online. (الفردقة 2023) (شرق الزقازيق 2024) (الجيزة - الهرم 2024) (القليوبية 2025)
+   - a. A password manager
+   - b. MFA
+   - c. PIN
+   - d. A scam (القاهرة - مصر القديمة 2024)
+
+5. Multi-factor authentication (MFA) is .................................. .
+   - a. using one way of identifying yourself
+   - b. using at least two ways of identifying yourself
+   - c. never identifying yourself
+   - d. providing weak passwords
+
+6. Passwords are reinforced and strengthened through .................................. .
+   - a. phishing
+   - b. multi-factor authentication
+   - c. deleting programs
+   - d. creating an account (أبناؤنا في الخارج 2025)
+
+7. If a text message encourages you to act quickly, it is a type of .................................. .
+   - a. phishing
+   - b. smishing
+   - c. emails
+   - d. both a and b
+
+8. Password management programs help in creating .................................. passwords. (الجيزة - العمرانية 2026)
+   - a. strong
+   - b. weak
+   - c. similar
+   - d. short
+
+ICT Prim. 5 – First Term 79
 
 ## PDF page 80
 
+# Digital Safety and Security Precautions
 
+9. Phishing is done by sending ............................
+   a. fake emails  b. games  c. videos  d. photos
+
+10. The ............................. provides at least two ways of identifying yourself.
+    a. password  b. phishing  c. hacker  d. MFA
+
+(دمياط 2025)
+
+11. 📖 Phishing is ............................
+    a. spying on calls  (الإسكندرية - المنتزه ثان 2026)
+    b. sending a text message  (المنوفية - شبين الكوم 2026)
+    c. making fake phone calls
+    d. sending a message via email or social media
+
+(شرق مدينة نصر 2026)
+
+12. You can identify phishing messages by the presence of ............................
+    a. bad grammar  b. misspelling
+    c. requesting personal data  d. all of them
+
+(القاهرة - الشروق 2024)
+
+13. Asking for too much personal information is a sign of ............................
+    a. backup  b. security  c. safety  d. phishing
+
+14. You must use ............................. passwords for the websites that you use.
+    a. short  b. different  c. expected  d. similar
+
+(الجيزة - العمرانية 2025)
+
+15. Multi-factor authentication is providing at least ............................. way(s) to identify yourself.
+    a. one  b. two  c. three  d. four
+
+(الإسماعيلية 2025)
+
+16. All of the following help you keep your personal information safe except ............................
+    a. sharing your name and address with all websites that ask for them
+    b. using antivirus software
+    c. using strong passwords that include letters, numbers, and symbols
+    d. limiting the personal information you share online
+
+(الإسماعيلية 2025)
+
+17. A hacker can send a virus to all the addresses in your email if they know your ............................
+    a. email address and password  b. your friend's email addresses
+    c. bank account number  d. date of birth
+
+80 ICT Prim. 5 – First Term
 
 ## PDF page 81
 
+# Methods of Data and Information Protection
 
+**18** You can safely browse all of the following website except ..........
+
+a. the Ministry of Education websites
+b. Egypt Digital Portal
+c. Bibliotheca Alexandria  d. advertising websites
+
+**2 Put (✓) or (✗):**
+
+1. Phishing is one of the ways that hackers use to get your password. ( )
+   *(القاهرة - شرق مدينة نصر 2026) (القاهرة 2025) (الغردقة 2025) (أسيوط 2025) (القاهرة - المستقبل 2025)*
+2. MFA provides only one way to identify yourself. ( )
+   *(القاهرة - المستقبل 2025) (شرق مدينة نصر 2026) (الجيزة - الدقي 2026) (الإسكندرية - شرق 2026) (الإسكندرية - وسط 2026)*
+3. Smishing is sending a message via email or social media application that looks real but isn't. ( )
+   *(القليوبية 2025)*
+4. Strong passwords contain letters and numbers only. ( )
+   *(الإسكندرية - المنتزه ثان 2025)*
+5. The password manager provides at least two ways of identifying yourself. ( )
+   *(القاهرة - عين شمس 2024)*
+6. Phishing is sending a text message that looks real but isn't. ( )
+7. Password managers create strong and unique passwords. ( )
+   *(الإسماعيلية 2026) (الإسكندرية 2026 - شرق) (الإسكندرية - وسط 2024)*
+8. Phishing messages are free from grammar errors. ( )
+   *(الإسكندرية - شرق 2024) (الدقهلية - بلقاس 2024) (المنوفية - السادات 2023)*
+9. MFA is an abbreviation for multi-factor authentication. ( )
+10. Use weak passwords to keep your personal identification information safe. ( )
+    *(القاهرة - المستقبل 2025)*
+    *(المنوفية - شبين الكوم 2025) (الإسكندرية - منتزه ثان 2026) (الإسكندرية - وسط 2026) (الإسكندرية - منتزه أول 2026)*
+11. The Password managers can't alert you if any of your passwords are stolen. ( )
+    *(الإسكندرية - برج العرب 2026)*
+12. The antivirus can tell you if one of your passwords has been stolen online. ( )
+    *(شرق الزقازيق 2024)*
+13. MFA provides at least two ways of identifying yourself. ( )
+    *(الإسكندرية - العجمي 2025) (الدقهلية - بلقاس 2024) (دمياط الجديدة 2024)*
+    *(القاهرة - الزيتون 2024) (الإسكندرية - العجمي 2026)*
+
+ICT Prim. 5 – First Term  81
 
 ## PDF page 82
 
+Digital Safety and Security Precautions
 
+14. Phishing attacks ask for a lot of personal information. ( )
+15. Password manager creates weak passwords. ( )
+(القاهرة - شرق مدينة نصر 2026) (الجيزة - 6 أكتوبر 2026) (الإسماعيلية 2026)
+16. A password combined with a phone code is an example of MFA. ( )
+17. Anti-virus program helps create unique and strong password. ( )
+(الإسكندرية - العجمي 2026)
+18. In phishing, email is used. ( )
+(القاهرة - شرق مدينة نصر 2026)
+19. It is important to have a strong password to safe your online accounts. ( )
+(القاهرة - شرق مدينة نصر 2026)
+20. Multi-factor authentication (MFA) is one way to enhance your security so prevent hackers from accessing your account. ( )
+(الإسكندرية - برج العرب 2026) (الإسماعيلية 2026)
+21. One way to keep your personal identifying information safe is to limit the personal information you share online. ( )
+22. Hacking is using your email address and password to send a virus to all the addresses in your email. ( )
+23. It is better to sign up for websites that ask for a lot of personal information. ( )
+
+**3** **Complete the missing parts using the words between the brackets:**
+
+(Phishing – Smishing – Multi-factor authentication – password manager)
+
+1. The   tells you if one of your passwords has been stolen online.
+(بورسعيد 2025)
+
+2.   provides at least two ways of identifying yourself.
+(الغربية - طنطا 2024) (الجيزة - الدقي 2024)
+
+3.   is sending a message via email or social media applications that looks real but isn't.
+(الغربية - طنطا 2025)
+
+4.   is sending a message via text messages to steal your data.
+(الجيزة - الشيخ زايد 2024)
+
+82 ICT Prim. 5 – First Term
 
 ## PDF page 83
 
+Play with PONY
 
+**Guess what is it?**
+
+> It creates a strong and unique passwords for each of your accounts.
+
+> It tells you if the passwords you have are too weak or reused.
+
+> It can tell you if one of your passwords has been stolen online.
+
+**Guess the word !!!!**
+
+[Image: "PASS" logo]  [Image: Microsoft Word icon]  [Image: cartoon man at a laptop]
 
 ## PDF page 84
 
+# Test Yourself on Lessons 1&2
 
+## 1 Choose the correct answer:
+
+1. A password manager checks if the passwords are .................. .
+   a. weak
+   b. stolen
+   c. reused
+   d. all of them
+
+2. Multi-factor indentifications (MFA) is to .................. . (القاهرة - شرق مدينة نصر 2026)
+   a. provide one way to introduce yourself (الجيزة - 6 أكتوبر 2026)
+   b. offer at least two ways to identify yourself
+   c. not identifying yourself
+   d. provide a weak password
+
+3. .................. is considered a strong password. (2024 القاهرة - الزيتون)
+   a. 12345679
+   b. Cdf#$@32
+   c. mnbv12
+   d. 20/01/2012
+
+4. Hackers can send .................. . (2024 الإسكندرية - شرق)
+   a. antivirus
+   b. a virus
+   c. a backup
+   d. prizes
+
+5. Smishing is like phishing but it's sent through .................. .
+   a. text messages
+   b. emails
+   c. routers
+   d. all of them
+
+6. The antivirus software helps in .................. viruses from your devices
+   a. spreading
+   b. creating
+   c. removing
+   d. ignoring
+
+7. To create a backup form the files, we use .................. .
+   a. a flash memory
+   b. an external hard drive
+   c. a printer
+   d. both a and b (2024 الإسكندرية - المنتزه ثانٍ)
+
+## 2 Put (✔) or (✘):
+
+1. Smishing is phishing but using phone calls. ( )
+2. It is difficult to back up your photos to an external hard drive. (2026 الإسماعيلية) ( )
+3. Multi-factor authentication provides an additional layer of security. (2026 الإسكندرية - برج العرب) ( )
+4. Hackers can send viruses. (2024 الجيزة - الهرم) ( )
+5. MFA allows hackers to access accounts more easily. ( )
+6. The updates include changes that keep your data safe. (2024 الإسكندرية - العجمي) ( )
+7. It is not recommended to use antivirus software on your devices. (2024 القاهرة - الزيتون) ( )
+8. Your personal information include your name and password. (2025 شبين الكوم) ( )
+
+**84** ICT Prim. 5 – First Term
 
 ## PDF page 85
 
+# November Exam on Lessons (5&6, 1&2)
 
+## 1 Choose the correct answer:
+
+1. The ............................ is a network used to share information and it is more secure. (دمياط 2024)
+   a. Internet   b. intranet   c. email   d. none of them
+2. The main place to save files inside a computer is the ............................ .
+   a. flash memory   b. external drive
+   c. hard disk drive   d. cloud storage
+3. The cell B7 is the intersection of ............................ .
+   a. row B and column 7   b. column B and row 7
+   c. both of them   d. none of them
+4. To perform simple formulas, use............................ . (الإسكندرية- شرق 2024)
+   a. PowerPoint   b. a scanner   c. Word   d. Excel
+5. Hackers can get your password through ..................... . (الإسكندرية - شرق 2025)
+   a. updating   b. uploading   c. chatting   d. phishing
+6. Grouping similar files into dedicated folders is called ..................... .
+   a. data backup   b. network setup
+   c. file management   d. software installation
+7. ........................ is the same thing as phishing, but it is sent by text messages. (الشرقية 2024)
+   a. A virus   b. Bullying   c. Facebook   d. Smishing
+
+## 2 Put (✓) or (✗):
+
+1. The password manager helps create unique passwords. (    ) (الإسكندرية - شرق 2026)
+2. PIN means you provide at least two ways to identify yourself. (    ) (دمياط 2024)
+3. You must share the bank account details online. (الجيزة- 6 أكتوبر 2024) (    )
+4. A password manager doesn't tell you if one of your passwords has been stolen online. (القليوبية 2024) (الإسكندرية - برج العرب 2026) (    )
+5. MFA requires more than one verification method. (    )
+6. To set a formula, we can use Excel. (الفيوم شرق 2024) (    )
+7. Strong passwords contain letters, numbers, and special signs. (    ) (الجيزة- كرداسة 2024)
+8. The Internet has a limited amount of information. (    )
+
+ICT Prim. 5 – First Term 85
 
 ## PDF page 86
 
+Lesson 3
+Dealing with Fraudulent Websites
 
+## Common Ways to Trick Users
+
+Some hackers use different methods to trick users and steal their personal information or money such as:
+
+- Sending fake messages that pretend you have won a prize or ask you to update your personal information.
+- Creating fake websites or web pages that look like official websites.
+- Tricking users into entering their passwords or bank account details.
+- Sending harmful messages through email or social media applications.
+
+أشهر أساليب خداع المستخدمين
+
+يستخدم بعض القراصنة أساليب مختلفة لخداع المستخدمين وسرقة معلوماتهم الشخصية أو أموالهم مثل:
+
+- إرسال رسائل مزيفة تدعي أنك فزت بجائزة أو تطلب منك تحديث معلوماتك الشخصية
+- إنشاء مواقع إلكترونية أو صفحات ويب مزيفة تبدو وكأنها مواقع رسمية
+- خداع المستخدمين لإدخال كلمات المرور أو بيانات حساباتهم البنكية
+- إرسال رسائل ضارة عبر البريد الإلكتروني أو تطبيقات التواصل الاجتماعي
+
+## Some Types of Scam Websites
+بعض أنواع المواقع الإلكترونية الاحتيالية
+
+Fraudulent websites may try to trick you and steal your personal data, money, or even gain access to your devices.
+
+المواقع الاحتيالية قد تحاول خداعك، وسرقة بياناتك الشخصية أو أموالك، أو الوصول إلى أجهزتك.
+
+86 ICT Prim. 5 – First Term
 
 ## PDF page 87
 
+# Dealing with Fraudulent Websites
 
+| Online Shopping Scam Websites | Scareware Scam Websites | Sweepstakes Scam Websites |
+|---|---|---|
+| They never send you the correct items you bought. | They say your computer has a problem and you need to download something. | They offer you a prize that never comes. |
+| [Illustration: online shopping cart and delivery scene] | [Illustration: warning message box reading "WARNING! Your computer has been infected by a virus" with small print: "In order to be protected from hacker attacks and fraud please run antivirus diagnostics immediately"] | [Illustration: "GIVEAWAY" banner with faint text "[illegible]"] |
+| المواقع الاحتيالية للتسوق عبر الإنترنت لا ترسل إليك أبدًا الأغراض التي اشتريتها بشكل صحيح. | المواقع الاحتيالية لبرمجيات التخويف تتضمن تحذيرات مزيفة تشير إلى وجود مشكلة ما في الكمبيوتر الخاص بك، وأنك في حاجة لتحميل تطبيق معين. | المواقع الاحتيالية عبر الجوائز في هذه الحالة تُعرض عليك جائزة لا تحصل عليها مطلقًا. |
+
+## How do scam websites operate
+
+كيفية عمل المواقع الاحتيالية
+
+Phishing sites operate on the same principles.
+
+- **First,** they try to bait you with something that attracts your attention or excites you.
+- **Next,** they expose you to risk by making you click on a link or a button, which allows them to collect your personal data or gain access to your device.
+- **Finally,** they exploit you by using your data to make money or harm you through scareware.
+
+كيفية عمل المواقع الاحتيالية:
+
+- المواقع الإلكترونية الاحتيالية تعمل وفقًا للمبادئ نفسها:
+  - أولاً، تحاول استدراجك؛ حيث تسعى إلى إثارة حماسك أو جذب انتباهك إليها.
+  - ثانيًا، تعرِّضك للخطر بدَفْعك إلى الضغط على رابط أو زر، مما يسمح لها بجمع بياناتك الشخصية أو الوصول إلى جهازك.
+  - وأخيرًا، تستغلك باستخدام بياناتك لجني المال أو إلحاق الضرر بك من خلال برمجيات التخويف scareware.
+
+Lesson 3
+
+ICT Prim. 5 - First Term 87
 
 ## PDF page 88
 
+# Digital Safety and Security Precautions
 
+## How to avoid scam websites
+
+كيفية تجنب المواقع الاحتيالية
+
+1. Check that the URL (Uniform Resource Locator) of the website is credible.
+2. Check for misspelling or bad grammar.
+3. Do a search online to see if it is a known scam.
+
+1. تحقَّق من عنوان الموقع الإلكتروني (URL).
+2. تحقَّق من وجود أخطاء إملائية أو نحوية.
+3. إجراء بحث عبر شبكة الإنترنت لمعرفة ما إذا كان الموقع الذي تستخدمه هو موقع احتيالي معروف.
+
+**If you are a victim of a scam website:**
+
+1. Report it to your parents or teacher.
+2. You can also contact the Child Helpline or The General Department for Combating Internet Crimes.
+
+إذا وقعتَ ضحية لأحد المواقع الإلكترونية الاحتيالية، فعليك:
+
+1. الإبلاغ عن الأمر. أخبر والديك أو معلمك.
+2. الاتصال بخط مساعدة الطفل، أو بالإدارة العامة لمكافحة جرائم الإنترنت.
+
+88 ICT Prim. 5 – First Term
 
 ## PDF page 89
 
+# The URL
 
+>> All URLs are made up of three main parts:
+
+>> تتكوَّن جميع عناوين URLs من ثلاثة أجزاء رئيسية:
+
+1. The protocol
+2. The resource name
+3. The file path
+
+`https://www.ekb.com/index.html`
+
+PROTOCOL | RESOURCE NAME | FILE PATH
+
+### أهم الكلمات والمصطلحات
+
+| | | | |
+|---|---|---|---|
+| Situations | مواقف | Bait you | استدراجك |
+| Be careful | كن حريصًا | Compromise | اختراق |
+| Scam websites | مواقع التصيد الاحتيالي | Privacy | خصوصية |
+| Online shopping sites | مواقع للتسوق عبر الإنترنت | Exploit | استغلال |
+| The General Department for Combating Internet Crimes | الإدارة العامة لمكافحة جرائم الإنترنت | Uniform Resource Locator (URL) | محدِّد موقع المعلومات |
+| Sweepstakes | مواقع الاحتيال عبر الجوائز | Scareware websites | برمجيات التخويف |
+| Child Helpline | خط مساعدة الطفل | | |
+
+ICT Prim. 5 - First Term 89
 
 ## PDF page 90
 
+# Exercises on Lesson 3
 
+## 1 Choose the correct answer:
+
+1. Fraudulent websites may steal your ____.
+   a. data   b. money   c. both of them   d. none of them
+
+2. Scareware websites are ____.
+   a. sites that show fake warnings   b. sites that offer fake prizes
+   c. shopping websites   d. trusted websites
+   (الجيزة - 6 أكتوبر 2026) (الإسكندرية - برج العرب 2025)
+
+3. You can go to the site you want by typing ____.
+   a. the URL   b. file path
+   c. resource name   d. your name
+   (الإسماعيلية 2026)
+
+4. ____ is/are scam websites that offer you a prize that never comes.
+   a. Online shopping   b. Scarewares
+   c. Protocols   d. Sweepstakes
+   (القليوبية 2025) (الدقهلية - بلقاس 2024) (شرق الزقازيق 2024 ) (الجيزة - الشيخ زايد 2023)
+
+5. Websites that include fake warnings indicating a computer problem are called ____.
+   a. site address (URL)   b. office software
+   c. scareware   d. protection software
+   (أبناؤنا في الخارج 2024) (الإسكندرية - وسط 2026)
+
+6. ____ can be a scam website that never sends you the correct items you bought.
+   a. Sweepstakes   b. Scareware
+   c. Online shopping   d. A hacker
+   (القاهرة - الزيتون 2024) (القاهرة - المعادي 2024)
+
+7. If someone is exposed to ____, they should contact the Child Helpline.
+   a. scam websites   b. educational websites
+   c. government   d. all of them
+   (الإسكندرية - المنتزه أول 2023)
+
+8. The URL (Uniform Resource Locator) begins with the ____.
+   a. file path   b. protocol   c. resource name   d. blog
+   (الإسماعيلية 2026) (العبور 2025) (الإسكندرية - المنتزه ثانٍ 2025) (الجيزة - الشيخ زايد 2024) (المنوفية - تلا 2024)
+
+9. Fraudulent websites work to obtain your ____.
+   a. personal information   b. opinions
+   c. file path   d. URL
+   (القاهرة - مصر القديمة 2024) (القليوبية 2024) (الإسكندرية - وسط 2023)
+
+90 ICT Prim. 5 – First Term
 
 ## PDF page 91
 
+# Dealing with Fraudulent Websites
 
+10. If you fall victim to a scam website, you must ............... .
+ a. not tell anyone about that  b. report what happened
+ c. deal with them more  d. trust that site (الجيزة - الدقي 2026)
+(القاهرة - شرق مدينة نصر 2026) (القاهرة - المستقبل 2025) (الإسكندرية - المنتزه أول 2026) (شرق مدينة نصر 2025)
+
+11. You can check out (verify) websites using ............................, which is the address of the website.
+ a. personal opinions  b. blogs
+ c. MFA  d. a URL (القليوبية 2024) (الإسكندرية - وسط 2023)
+
+12. To avoid fraudulent websites, check the ............................. of a website.
+ a. page background  b. contacts
+ c. URL  d. password (الشرقية - فاقوس 2026)
+
+13. Mohamed fell victim to one of the scam websites. He could report it by calling the [illegible] with his father's help.
+ a. Child Helpline  b. doctor
+ c. General Department for Combating Internet Crimes
+ d. both a and c (المنوفية - شبين الكوم 2024)
+
+14. The scam websites that say your computer has a problem are ..................... .
+ a. sweepstakes  b. scareware
+ c. online shopping  d. Child Helpline (الإسكندرية - شرق 2024)
+
+15. You want to access the Egyptian Knowledge Bank. You look at the URL, and it says https://www.ekkbb.com. What is wrong with the URL?
+ a. The protocol  b. The resource name
+ c. The file Path  d. Blog (القليوبية 2025) (المنوفية - شبين الكوم 2024)
+
+16. The Uniform Resource Locator (address of web site) ends with the ..................... .
+ a. file path  b. protocol
+ c. resource name  d. hacker (الشرقية - فاقوس 2026)
+
+17. Scareware websites are considered ........................ websites.
+ a. trusted  b. educational  c. fraudulent  d. scientific
+
+18. Most methods of tricking internet users depend on ........................... .
+ a. fake messages claiming you have won prizes
+ b. official messages from trusted organizations
+ c. Office programs  d. Paint program
+
+Lesson 3
+
+ICT Prim. 5 - First Term  91
 
 ## PDF page 92
 
+**2 Put (✔) or (✘):**
 
+**1.** You can use a URL to access the site you want. (القاهرة - الزيتون 2024) ( )
+
+**2.** A trusted website has spelling errors. ( )
+(القاهرة - المعادي 2026) (الإسكندرية - شرق 2026) (الإسكندرية - العجمي 2026) (الإسماعيلية 2026)
+
+**3.** There are three types of scam websites: online shopping, scareware, and sweepstakes. (الجيزة - العمرانية 2024) ( )
+
+**4.** All URLs are made up of two main parts. (الجيزة - العمرانية 2024) ( )
+
+**5.** Government websites are examples of fraudulent websites. (الجيزة - العمرانية 2025) ( )
+
+**6.** You should avoid accessing scam websites. (الإسكندرية - المنتزه أول 2023) ( )
+
+**7.** If you fall victim to a fake website, you should not tell anyone. ( ) (الجيزة - كرداسة 2024)
+
+**8.** Phishing websites try to invade your privacy by accessing your personal information. ( )
+
+**9.** If you received a message saying that you won a prize, you should send your bank account to receive it. (الجيزة - الدقي 2026) ( )
+
+**10.** Scareware includes fake warnings about a problem on the computer. (الإسكندرية - شرق 2026) (شرق مدينة نصر 2026) (الإسكندرية - الجمرك 2025) ( )
+
+**11.** Sweepstakes are sites that say your computer has a problem and you need to download something. (الجيزة - جنوب 2024) ( )
+
+**12.** If you are a victim of a scam website, report it and tell a trusted adult. (دمياط الجديدة 2024) ( )
+
+**13.** The last part of the URL is the file path. (القليوبية 2025) ( )
+
+**14.** To avoid fraudulent websites, you should search for them online to make sure they are trustworthy. (دمنهور 2023) ( )
+
+**15.** To avoid scam websites, you should check the URL of the websites. (القاهرة - عين شمس 2024) ( )
+
+**16.** If you click a link of a phishing site, it can access your device. (الشرقية - شرق الزقازيق 2024) ( )
+
+**17.** All websites are fraudulent sites. (الجيزة - العمرانية 2026) ( )
+
+**18.** It is preferable to subscribe to websites that ask you for a lot of personal information. ( )
+(القاهرة - المعادي 2026) (شرق مدينة نصر 2026) (الجيزة - العمرانية 2026) (الاسكندرية - برج العرب 2026)
+
+**19.** One method of online fraud is offering fake rewards or prizes. ( )
+
+ICT Prim. 5 – First Term
+92
 
 ## PDF page 93
 
+A ______ scam website say your computer has a problem and you need to download something.
 
+A ______________ scam website never sends you the correct items you bought.
+
+______________________ scam websites offer you a prize that never comes.
+
+E A R C
+R
+W E A S
+
+G P E O I
+N I H
+O L N S
+N
+
+E A E
+W K P
+S T E S
 
 ## PDF page 94
 
+# Lesson 4 Copyrights
 
+>> In this lesson, we will know how to use copyrighted materials without facing legal consequences.
+
+في هذا الدرس سوف نتعلم كيفية استخدام المواد المحمية بحقوق الطبع والنشر دون مواجهة عواقب قانونية.
+
+**Copyright** حقوق النشر
+
+>> The international symbol for copyright is © (letter C with a circle around it).
+
+>> Copyright protects creators' work including:
+
+1. Books
+2. Images
+3. Music
+4. Movies
+5. Games
+6. Software
+7. Websites
+
+الرمز الدولي لحقوق النشر هو © مع دائرة حوله.
+
+تحمي حقوق الطبع والنشر عمل المبدعين بما في ذلك:
+
+1. الكتب
+2. الصور
+3. الموسيقى
+4. الأفلام
+5. الألعاب
+6. البرامج
+7. المواقع الإلكترونية
+
+>> These rights prevent people from copying or using content without permission.
+
+**When you use copyrighted content:**
+
+1. You should ask for permission to use it.
+2. Credit the sources.
+
+عند استخدامك محتوى محميًا بحقوق النشر:
+
+1. اطلب الإذن قبل استخدام أي محتوى.
+2. اذكر المصادر.
+
+94 ICT Prim. 5 – First Term
 
 ## PDF page 95
 
+Copyrights
 
+What creative works are NOT covered by copyright
+
+ما هي الأعمال الإبداعية التي لا تغطيها حقوق النشر؟
+
+1 Works in the public domain  2 Facts
+3 Discoveries  4 Official documents
+5 Creative works whose owner has been dead for 50 years in Egypt
+6 Creative common licenses also allow the use of some works for free.
+
+1 الأعمال التي تُصنَّف ملكية عامة.  2 الحقائق والوقائع.
+3 الاكتشافات.  4 الوثائق الرسمية.
+5 الأعمال الإبداعية التي مر على وفاة صاحبها 50 عامًا في مصر.
+6 كما أن رخصة المشاع الإبداعي Creative commons تسمح باستخدام بعض الأعمال مجانًا.
+
+Public Domain
+
+- It includes all creative works that are not covered by copyright law.
+- الملكية العامة: تشمل جميع الأعمال الإبداعية التي لا يغطيها قانون حقوق النشر.
+
+Creative Commons Reuse License
+
+- It means the owner of a creative work gives permission to reuse his work anytime and anywhere for free.
+- رخصة المشاع الإبداعي: تعني أن صاحب العمل الإبداعي يُعطي الإذن بإعادة استخدام عمله في أي وقت وفي أي مكان مجانًا.
+
+Written Content المحتوى المكتوب
+
+During writing a research paper:
+» You should only use a small part of someone's writing (few words or a few sentences).
+» This can be done through:
+1 Direct quotation.
+2 Paraphrasing the ideas in your own style.
+» In both cases, you must mention the names of the writers.
+
+عند إعداد ورقتك البحثية: لا يجوز أن تستعين إلا بجزء صغير فقط من كتابات الشخص (بعض الكلمات أو الجمل).
+ويمكن عمل ذلك من خلال:
+1 الاقتباس المباشر.
+2 إعادة صياغة الأفكار بأسلوبك الخاص.
+« وفي الحالتين يجب أن تذكر أسماء الكُتَّاب.
+
+ICT Prim. 5 – First Term 95
 
 ## PDF page 96
 
+# Digital Safety and Security Precautions
 
+**Unit 2**
+
+## Images
+
+- Images are also protected by copyright.
+- When you use an image, you should mention:
+  1. The title
+  2. The artist's or photographer's name
+  3. A link to the image
+  4. The kind of copyright it is protected by
+
+الصور أيضًا مشمولة بحماية حقوق النشر.
+عندما تريد استخدام صورة، اذكر: عنوانها، واسم الرسام أو المصور الفوتوغرافي، ورابط النسخة الأصلية من الصورة، ونوع حقوق النشر التي تحميها.
+
+- If you don't want to deal with all these copyright issues, you can use public domain sources or creative common works.
+- Copyright protects the works for creators and authors and covers many types of creative works.
+
+إذا لم ترغب في التعامل مع كل هذه الأمور المتعلقة بحقوق النشر، يمكنك استخدام مصادر الملكية العامة، ضمن المشاع الإبداعي.
+تحمي حقوق النشر أعمال المبدعين والمؤلفين، وتغطي أنواعًا متعددة من الإبداعات والأعمال.
+
+## Test Yourself
+
+**Complete the following sentences:**
+
+1. ________ and ________ are not covered by copyrights.
+2. In Egypt, you can use a creator's work without permission ________ years after their death.
+3. The international symbol for copyright is ________.
+4. The copyright law protects ________ and ________ content.
+
+## أهم الكلمات والمصطلحات
+
+| Term | Arabic | Term | Arabic |
+|---|---|---|---|
+| Digital content | محتوى رقمي | Credit the source | اذكر المصدر |
+| Printed content | محتوى مطبوع | Public domain | ملكية عامة |
+| Paraphrase | إعادة صياغة | Creative Commons Reuse License | رخصة المشاع الإبداعي |
+| Get permission | الحصول على إذن | | |
+
+**96** ICT Prim. 5 - First Term
 
 ## PDF page 97
 
+# Exercises on Lesson 4
 
+**1 Choose the correct answer:**
+
+1. Copyright protects ..................... .
+   a. creative works  b. old devices
+   c. random data  d. toy
+
+2. Copyright protects all the following, except ..................... .
+   a. books  b. websites  c. images  d. discoveries
+   *(المنوفية - السادات 2023) (الجيزة - جنوب 2024)*
+
+3. To use someone else's work, you must ..................... .
+   a. share it  b. ask for permission
+   c. change it  d. print it
+   *(الإسماعيلية 2025) (القليوبية 2025) (المنوفية - تلا 2024)*
+
+4. The international symbol for copyright is ..................... .
+   a. "R"  b. *  c. @  d. ©
+   *(الإسكندرية - وسط 2025) (الجيزة - العمرانية 2026) (الدقهلية 2024) (الغربية - طنطا 2024)*
+
+5. ..................... gives creators legal protection for the things they create.
+   a. Hybrid backup  b. Hard disk  c. Copyright  d. Creating
+   *(الإسكندرية - العجمي 2025) (الإسماعيلية 2026)*
+
+6. Creative works that are not covered by copyright are ..................... .
+   a. websites  b. public domain
+   c. copyrights  d. books
+   *(أسيوط 2024) (الإسكندرية - وسط 2026) (دمياط 2024) (الجيزة - الدقي 2024) (الإسماعيلية 2026)*
+
+7. ..................... protects creators' work.
+   a. Copyright  b. Internet  c. Image  d. MFA
+   *(الإسكندرية - العجمي 2023)*
+
+8. ..................... sources do not fall under copyrights.
+   a. Public domain  b. Discoveries  c. Facts  d. All of them
+
+9. The Egyptian law gives freedom to use a creator's creative work ............... years after their death.
+   a. 20  b. 30  c. 40  d. 50
+   *(أسيوط 2024)*
+
+ICT Prim. 5 – First Term 97
+
+[Arabic footer text at bottom right: [illegible]]
 
 ## PDF page 98
 
+Digital Safety and Security Precautions
 
+10. When using copyrighted content, you should ______ .
+    a. ask for permission
+    b. credit the source
+    c. commit piracy
+    d. both a and b
+
+11. ______ are not covered by copyright.
+    a. Films
+    b. Books
+    c. Facts
+    d. Programs
+
+12. Creative Commons Licenses allow ______ .
+    a. source protection
+    b. free use of creators' works
+    c. exclusive rights
+    d. none of them
+
+13. Which sources can be used without a creator's permission?
+    a. Public domain sources
+    b. Creative Commons sources
+    c. Documents like laws
+    d. all of them
+
+14. When a creator gives a permission for their work to be used anytime and anywhere, this is called ______ . (الإسكندرية - المنتزه ثانٍ 2023)
+    a. discovers
+    b. official documents (laws)
+    c. facts
+    d. Creative Commons License
+
+15. Creative works enter the public domain ______ .
+    a. when you download them
+    b. when the creator dies
+    c. after 50 years of the creator's death
+    d. none of them
+
+16. The public domain and Creative Commons ______ .
+    a. are resources not covered by copyright (الإسكندرية - برج العرب 2026)
+    b. cannot be used without the owner's permission (الإسكندرية - شرق 2025)
+    c. are subject to copyright
+    d. have the international copyright symbol
+
+17. All of the following works are not covered by copyright except ______ . (الإسكندرية - برج العرب 2026)
+    a. works that have the copyright symbol
+    b. facts (الإسكندرية - شرق 2025)
+    c. creative works whose author has been dead for 50 years
+    d. public domain
+
+ICT Prim. 5 - First Term
+98
 
 ## PDF page 99
 
+Copyrights
 
+**2 Put (✓) or (✗):**
+
+1. The international symbol for copyright is ©. ( ) (بندر دمنهور 2025)
+   (شرق مدينة نصر 2026) (الجيزة - 6 أكتوبر 2026) (المنوفية - شبين الكوم 2026)
+2. The copyright law does not protect images and music. ( )
+   (الإسكندرية - وسط 2025)
+3. The copyright law protects both printed and digital content. ( )
+   (الإسكندرية - الجمرك 2025) (الغردقة 2024) (الإسكندرية - المنتزه أول 2023)
+   (شرق مدينة نصر 2026) (المنوفية - شبين الكوم 2026) (القاهرة - المعادي 2026) (الإسكندرية - برج العرب 2026)
+4. Images protected by copyright are public property. ( )
+   (القاهرة - الشروق 2025)
+5. Discoveries and facts are not covered by copyrights. ( )
+6. The Egyptian law gives freedom to use a creator's creative work 50 years after their death. ( ) (الإسكندرية - وسط 2025)
+7. Using copyrighted content never requires a permission. ( )
+   (الإسكندرية - العجمي 2026)
+8. Creative commons means that the creator gives permission to reuse their work at any time. ( )
+9. When using a photo, you must credit the photographer. ( )
+10. Others' writings can be used after paraphrasing. ( ) (الدقهلية 2023)
+11. Creative works that are not covered by copyright are public domains. ( )
+    (القليوبية 2025)
+12. When using an image, only the title needs to be mentioned. ( )
+13. Creative works enter the public domains immediately when the creator dies. ( )
+14. The copyright law does not protect images and artworks. ( )
+    (الإسكندرية - المنتزه أول 2023)
+15. It is not necessary to ask for permission before using any copyrighted content. ( )
+16. Official documents are covered by copyright. ( )
+17. When using copyrighted images, you should not mention the link to the origianl image. ( )
+18. Creative works protected by copyright are works that are classified as public domain and facts. ( )
+
+ICT Prim. 5 – First Term 99
 
 ## PDF page 100
 
+# Digital Safety and Security Precautions
 
+### 3 Which of the following items are copyrighted?
+
+1. A Nike ad with a photo in a magazine
+2. A photo you took in front of a Nike store
+3. A 200-year-old book about desert life
+4. An online article about cactus plants
+5. An article about the development of Algebra
+6. The mathematical equation: 5/2 x + 5 = 10
+
+### 4 Complete the missing parts using the words between the brackets:
+
+(top - videos - discoveries - licenses - Facts - Images - bottom)
+
+1. ........................... and ........................... are covered by the copyright law.
+2. ........................... and ........................... are not covered by the copyright law.
+3. You can filter your results to show only images with ........................... .
+4. The copyright for a website is usually at the ................... of the home page.
+
+### 5 Choose from column (A) what suits it in column (B):
+
+| Column (A) | Column (B) |
+|---|---|
+| 1 Public domains | a. protect both printed and digital content. |
+| 2 Copyrights | b. is the international symbol for copyright. |
+| 3 © | c. are creative works that are not covered by the copyright law. |
+
+1 ..........  2 ..........  3 ..........
+
+[Advertisement: احرص على اقتناء كتاب / الأستاذ / MATH / PONY / للصف الخامس الابتدائي]
+
+ICT Prim. 5 - First Term
+100
 
 ## PDF page 101
 
+# Play with PONY
 
+Color all copyrighted content in green.
+Color all non-copyrighted content in red.
+
+- 🔍 | Discoveries
+- 🔍 | Movies
+- 🔍 | Music
+- 🔍 | Laws
+- 🔍 | Official documents
+- 🔍 | Public domains
+- 🔍 | Websites
+- 🔍 | Games
+- 🔍 | Search Google or type a URL
+- 🔍 | Its owner has been dead for 50 years
+- 🔍 | Books
+- 🔍 | TV episodes
+- 🔍 | Images
+- 🔍 | Creative Commons
+- 🔍 | Facts
+- 🔍 | Computer software
+
+[Faint show-through text from the reverse side of the page, including quiz questions and answer options, is not transcribed.]
 
 ## PDF page 102
 
