@@ -4017,7 +4017,33 @@ Lesson   3
 
 ## PDF page 86
 
+**Lesson 3** Pronunciation **Unit 5**
 
+**1 Read and learn.**
+
+A **prefix** is a group of letters that is added **before a word** to change its meaning.
+
+- The prefix **"dis-"** means **"not"**.
+- The prefix **"bi-"** means **"two"**.
+- The prefix **"mis-"** means **"wrongly"**.
+- If the base word has one syllable, the *stress* is on the base word.
+- If the base word has two syllables, the stress is often on the prefix.
+
+**2 Listen, repeat, and underline the stressed syllable in the words in bold.**
+
+1. [Picture: a notepad with the printed word "ncessary" underlined in red.] I always **misspell** the word "necessary".
+2. [Picture: a pair of glasses on a sofa.] I often **misplace** my glasses.
+3. [Picture: a girl riding a bicycle.] I rode my **bicycle** to the park yesterday.
+4. [Picture: a boy holding a football, frowning.] He **dislikes** playing football.
+
+**3 Complete the sentences using the words in Exercise 2.**
+
+1. My old was red.
+2. I my book. Now, I can't find it.
+3. She traveling by plane. she is scared of heights.
+4. Check your homework so you don't any words.
+
+86
 
 ## PDF page 87
 

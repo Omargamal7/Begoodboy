@@ -16146,11 +16146,26 @@
       },
       {
         "page": 86,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "Line 22 | My old was red. | My old ……………… was red. | missing text (dotted blank)",
+            "Line 23 | I my book. Now, I can't find it. | I ……………… my book. Now, I can't find it. | missing text (dotted blank)",
+            "Line 24 | She traveling by plane. she is scared of heights. | She ……………… traveling by plane. she is scared of heights. | missing text (dotted blank)",
+            "Line 25 | Check your homework so you don't any words. | Check your homework so you don't ……………… any words. | missing text (dotted blank)"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 87,
@@ -16343,6 +16358,7 @@
       32,
       48,
       74,
+      86,
       103
     ],
     "sourceBlob": "54510aee9a68f37f9a1933fb3b54a2760fe9431a"
