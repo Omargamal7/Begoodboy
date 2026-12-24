@@ -6803,259 +6803,812 @@
       },
       {
         "page": 9,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "[16 / punctuate item 1 (Group A)] | no dotted answer line | one dotted answer line printed below it | missing text",
+            "[18 / punctuate item 2 (Group A)] | no dotted answer line | one dotted answer line printed below it | missing text",
+            "[30 / punctuate item 1 (Group B)] | no dotted answer line | one dotted answer line printed below it | missing text",
+            "[32 / punctuate item 2 (Group B)] | no dotted answer line | one dotted answer line printed below it | missing text",
+            "I found no letter, mark, look-alike, header, footer, or page-number differences. The dot-leader lengths in the fill-in blanks are hard to count exactly at this resolution, so I did not flag them."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 10,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "Line 7 | He (never) washes | He (never) ……..washes | mark",
+            "Line 8 | She (rarely ) drinks | She (rarely ) ………………..drinks | mark",
+            "Line 9 | (Insects) eat | (Insects)…………eat | mark",
+            "Line 13 (answer line after item 1-) | no dotted answer line | dotted answer line printed below the item | count",
+            "Line 15 (answer line after item 2-) | no dotted answer line | dotted answer line printed below the item | count"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 11,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "Line 9 | (blank) | one dotted answer line under the warm-up question | missing text"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 12,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "- [Warm up / line 8] | (no dotted answer line after \"Why do you like it?\") | dotted answer line present, full width | count",
+            "- [Activity 1 / lines 16-20] | \"1- is a photo or drawing .\" (and items 2-5) | \"1-…………………is a photo or drawing .\" (dotted fill-in leader before each \"is\"/\"attracts\") | count",
+            "- [Activity 2 / lines 26-34] | \"1- Koshari / meal / …\" (no answer line after each item) | dotted answer line after each of the 5 items | count",
+            "- [Homework / line 40] | \"1-Bees and butterflies are types of **(birds)**\" | followed by dotted fill-in leader \"…………\" | missing text",
+            "- [Homework / line 41] | \"…colorful **(map)** to attract customers.\" | dotted fill-in leader \"…………\" between \"(map)\" and \"to attract customers.\" | missing text",
+            "- [Footer / line 43] | \"Primary 5 — 11\" | \"Primary 5\" then page number \"11\" in a diamond, with no dash | invented text",
+            "Checked with no differences: header (\"English Language\", \"Unit 1: Food, Nature, and Culture\"), title \"A FLAYER\", \"Lesson 5\", \"Date: / /\", \"Week ………\", \"Class performance:\", \"Warm up\", Activity 1 box wording, all Activity 2 word sequences, and Homework instructions. Letters, diacritics, and word endin"
+          ],
+          "truncated": true,
+          "reportLineCount": 7
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 13,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "Transcription vs. image, checked in the requested order:",
+            "1. **Letters and marks:** No differences found in any word, including the capitals, the hyphens after item numbers, and the question mark in \"What?\".",
+            "2. **Look-alikes and endings:** None found. \"flyer\", \"lentils\", \"egyptian\", and \"Koshari\" all match.",
+            "3. **Dotted lines, rows, and items:**",
+            "- Dotted answer lines | not transcribed | 8 answer lines printed (Group A: 3 after sentence-ordering, 2 after punctuation; Group B: 3) | count",
+            "- Inline dot leaders in items 3–5 (top of page) | ............ / ............ / ............. | the exact number of dots could not be verified from the image at this resolution | count (unverified)",
+            "- Item counts match: 5 top items, 3 + 2 Group A items, 3 Group B items.",
+            "4. **Headers, footers, page numbers:** \"Performance Tasks and Assessments\", \"English Language\", \"Weekly Assessment\", \"12\", and \"First Term\" all match.",
+            "5. **Text in transcription but not printed:** None found."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 14,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "I checked every line in the transcription against the image: the header, all punctuation and word-order items, the item-level punctuation marks, the group label, and the footer (\"Primary 5\" and page \"13\"). Each matches the printed page."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 15,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "- [answer lines, Activity 2, items 1–5] | (no answer dotted lines in transcription) | 5 dotted answer lines printed, one under each sentence | count",
+            "- [Week line, header] | Week ........ (8 dots) | Week ......... (about 9 dots; low confidence at this resolution) | count"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 16,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "- [16 / answer lines after \"1.\", \"2.\", \"3.\"] | \"1. 2. 3.\" (no dotted lines) | \"1. ....... 2. ....... 3. .......\" with dotted write-in lines | missing text",
+            "- [9 / \"Lesson 2\"] | \"Lesson 2\" | \"Lesson\" followed by a circled numeral ② | mark",
+            "- [18 / \"Activity 1\"] | \"Activity 1\" | \"Activity\" followed by a circled numeral ① | mark",
+            "- [37 / \"Activity 2\"] | \"Activity 2\" | \"Activity\" followed by a circled numeral ② | mark",
+            "- [4 (Activity 1, item 4) / \"aren't\"] | \"aren't\" (straight apostrophe) | \"aren’t\" (curly apostrophe) | mark",
+            "- [43 / \"doesn't\"] | \"doesn't\" (straight apostrophe) | \"doesn’t\" (curly apostrophe) | mark",
+            "- [12–14 / \"Healthy Habits\" banner, right of \"Warm up\"] | not transcribed | printed \"Healthy Habits\" banner | missing text"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 17,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "- line 3 | \"I saw (an) bird\" | \"I saw ............... (an) bird\" | missing text (dotted blank absent)",
+            "- line 4 | \"Do you have (some) pictures\" | \"Do you have ................ (some) pictures\" | missing text (dotted blank absent)",
+            "- line 5 | \"She wants to become (an) doctor.\" | \"She wants to become................... (an) doctor.\" | missing text (dotted blank absent)",
+            "- line 9-11 | one blank line after the guiding-elements prompt | four dotted writing lines | count (4 dotted lines printed, 0 transcribed)",
+            "- line 14 | \"Week\" | \"Week .........\" | missing text (dotted blank absent)",
+            "- line 19 | blank line | one dotted answer line under \"Do you think heart is import organ ? Why ?\" | count (dotted line missing)",
+            "- line 24 | \"carries and nutrients\" | \"carries .............. and nutrients\" | missing text (dotted blank absent)",
+            "- line 27 | \"2. are tubes\" | \"2..................are tubes\" | mark (printed \"2\" followed by dot leader, no period after 2) and missing text (dotted blank absent)",
+            "- line 30 | \"3. Blood carries products\" | \"3.Blood carries ................. products\" | missing text (dotted blank absent) and mark (no space after \"3.\")",
+            "- line 33 | \"4. The heart is a strong that keeps\" | \"4.The heart is a strong ................. that keeps\" | missing text (dotted blank absent) and mark (no space after \"4.\")",
+            "- line 36 | \"5. Take care of your heart by eating food.\" | \"5. Take care of your heart by eating................food.\" | missing text (dotted blank absent)"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 18,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "- [line 15 / item 1] | `(**oxygen**)` with no answer line | `(oxygen)` followed by a dotted answer line | missing text",
+            "- [line 16 / item 2] | `(**electricity**)` with no answer line | `(electricity)` followed by a dotted answer line | missing text",
+            "- [line 17 / item 3] | `(**two syllabus**)` with no answer line | `(two syllabus)` followed by a dotted answer line | missing text",
+            "- [line 18 / item 4] | `(**can't hurt**) your heart .` with no answer line | `(can’t hurt)` followed by a dotted answer line, then `your heart .` | missing text",
+            "- [line 18 / \"can't\"] | `can't` (straight apostrophe) | `can’t` (curly apostrophe) | mark",
+            "- [line 17 / \"jump\"] | `\"jump\"` (straight quotes) | “jump” (curly quotes) | mark",
+            "- [line 19 / item 5] | `( **three syllabus**)` with no answer line | `( three syllabus)` followed by a dotted answer line | missing text",
+            "- [line 19 / \"fish\"] | `\"fish\"` (straight quotes) | “fish” (curly quotes) | mark",
+            "Checked with no difference found: header and footer text, page number 17, the activity and homework titles, the word box, the letters in the cloze paragraph, and its five blanks. I could not count the dots in each blank exactly, so the dot-length comparison is approximate. The quote and apostrophe m"
+          ],
+          "truncated": true,
+          "reportLineCount": 9
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 19,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "[Q3 answer line / blank line after \"How do sports help people?\"] | (blank line, no dotted line) | dotted answer line printed | missing text",
+            "[Q4 answer line / blank line after \"What is the benefit of regular physical activity?\"] | (blank line, no dotted line) | dotted answer line printed | missing text",
+            "[Q5 answer line / blank line after \"Do you think playing any sports is important? Why?\"] | (blank line, no dotted line) | dotted answer line printed | missing text",
+            "Not verified: the dot counts in the fill-in blanks (Group A Q1 and Q2, Group B Q1). The transcription uses 20, 18, and 20 dots, but I can't count the dots reliably from the rendered image, so I can't confirm or rule out a count difference there.",
+            "Everything else matches: the header, the \"Weekly Assessment\" title, both group labels, the page number 18, the footer \"First Term\", all letters and words in both passages, and all answer options."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 20,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "verified"
       },
       {
         "page": 21,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "- [8 / blank line] | (no dotted fill-in lines after \"Mention only three 1. 2. 3.\") | three dotted blanks after \"1.\", \"2.\", \"3.\" | missing text",
+            "- [16 / blank] | ______ | dotted leader \"……………..\", not underscores | mark",
+            "- [18 / blank] | ______ | dotted leader \"……………..\", not underscores | mark",
+            "- [20 / blank] | ______ | dotted leader \"……………..\", not underscores | mark",
+            "- [22 / blank] | ______ | dotted leader \"……………..\", not underscores | mark",
+            "- [24 / blank] | ______ | dotted leader \"……………..\", not underscores | mark",
+            "- [30 / \"adel's\"] | adel's (straight apostrophe) | adel’s (curly apostrophe) | mark",
+            "- [30 / after line 30] | (no answer line) | dotted answer line after item 1 | missing text",
+            "- [32 / after line 32] | (no answer line) | dotted answer line after item 2 | missing text",
+            "- [34 / \"don't\"] | don't (straight apostrophe) | don’t (curly apostrophe) | mark",
+            "- [34 / after line 34] | (no answer line) | dotted answer line after item 3 | missing text",
+            "All other letters, words, headers, the word box, and the footer (\"20\", \"First Term\") match the image."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 22,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "- [line 4-8 / dotted answer lines under Homework] | no dotted lines (blank lines 4, 6, 8) | three dotted writing lines | count",
+            "- [line 14 / dotted answer line under Warm up] | no dotted line | one dotted writing line | count"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 23,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "- [line 12 / quotation marks] | \"What are you doing to stay healthy?\" (straight quotes) | “What are you doing to stay healthy?” (curly quotes) | mark",
+            "- [line 19 / quotation marks] | \" Sports help us stay fit and happy\" (straight quotes) | “ Sports help us stay fit and happy” (curly quotes) | mark",
+            "- [line 24 / quotation marks] | \" The role of sports help stay healthy\" (straight quotes) | “ The role of sports help stay healthy” (curly quotes) | mark",
+            "- [line 29 / quotation marks] | \" How sports help the heart\" (straight quotes) | “ How sports help the heart” (curly quotes) | mark",
+            "- [lines 10–12, Homework / dotted answer lines] | 0 dotted lines | 2 dotted answer lines | count",
+            "- [lines 16–19, Group (A) / dotted answer lines] | 0 dotted lines | 3 dotted answer lines | count",
+            "- [lines 21–24, Group (B) / dotted answer lines] | 0 dotted lines | 3 dotted answer lines | count",
+            "- [lines 26–29, Group (C) / dotted answer lines] | 0 dotted lines | 3 dotted answer lines | count",
+            "All letters, words, and the header (\"Performance Tasks and Assessments\", \"English Language\"), the footer (\"22\", \"First Term\"), and the items 3–5 match the printed text. I did not count the dot leaders in items 3–5 precisely, so their lengths are unverified."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 24,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "- Line 9 | no dotted answer line after \"What is the weather today?\" | dotted answer line present after \"What is the weather today?\" | missing text",
+            "- Line 38 | there's (straight apostrophe) | there’s (curly apostrophe) | mark",
+            "- Line 44 | no dotted answer line after item 1 | dotted answer line present below \"1. A / thunderstorm / loud / very / be / can.\" | missing text"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 25,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "- [line 4 / dotted row] | (blank) | dotted answer row under item 2 | missing text",
+            "- [line 6 / dotted row] | (blank) | dotted answer row under item 3 | missing text",
+            "- [line 8 / dotted row] | (blank) | dotted answer row under item 4 | missing text",
+            "- [line 10 / dotted row] | (blank) | dotted answer row under item 5 | missing text",
+            "- [line 11 / \"Week\"] | Week | Week ......... (dotted fill after \"Week\") | missing text",
+            "- [line 23 / blank 1] | built | built ..................... (dotted blank) | missing text",
+            "- [line 23 / blank 2] | Nile's | Nile's ..................... (dotted blank) | missing text",
+            "- [line 23 / blank 3] | used | used ..................... (dotted blank) | missing text",
+            "- [line 23 / blank 4] | of a | of a ..................... (dotted blank) | missing text",
+            "- [line 23 / blank 5] | mud | mud ..................... (dotted blank) | missing text",
+            "- [line 29 / \"(go)\"] | (go) to | (go)........ (dotted blank) | missing text",
+            "- [line 30 / \"(didn't ate)\"] | (didn't ate) her | (didn't ate)............ (dotted blank) | missing text",
+            "- [line 31 / \"(Was)\"] | (Was) you | (Was)......... (dotted blank) | missing text",
+            "- [line 32 / \"(was)\"] | (was) at | (was).......... (dotted blank) | missing text",
+            "- [line 33 / \"(do)\"] | (do) you | (do)............ (dotted blank) | missing text",
+            "No letter, diacritic, look-alike, count of items, header, footer, or invented-text differences were found on the printed words. All lines 3, 5, 7, 9, 15, 21, 29–33 words match the printed text. The differences are all dotted fill-in blanks that the transcription drops, plus the dotted fill after \"We"
+          ],
+          "truncated": true,
+          "reportLineCount": 16
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 26,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "- [line 9 / \"there's\"] | there's (straight apostrophe) | there’s (curly apostrophe) | mark",
+            "- [line 9 / \"it's\"] | it's (straight apostrophe) | it’s (curly apostrophe) | mark",
+            "- [line 29 / \"Lesson 3\"] | 3 (plain digit) | ③ (digit inside a circle) | mark",
+            "- [lines 23–33 / answer lines] | no dotted answer lines in transcription | 4 dotted answer lines (after Q3, Q4, Q5, and the Two Frogs question) | count"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 27,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "[Activity 2, answer lines after items 1–5] | (no dotted lines transcribed) | 5 dotted answer lines, one after each sentence-ordering item | count"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 28,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "[1 / Mazen's] | Mazen's (straight apostrophe) | Mazen’s (curly apostrophe) | mark",
+            "[15 / Nile's / 27 Nile's] | Nile's (straight apostrophe) | Nile’s (curly apostrophe) | mark",
+            "[Homework, Group (A) punctuate, Group (B) punctuate / answer dotted lines] | no dotted answer lines transcribed | 6 dotted answer lines printed: 2 under Homework, 2 under Group (A) punctuate items, 2 under Group (B) punctuate items | count"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 29,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "Line 7 | The Nile's | The Nile’s (curly apostrophe) | mark",
+            "Lines 16 and 18 (blank in transcription) | no answer line | two dotted answer lines printed after \"1-is it safe…\" and \"2-ancient egyptians…\" | missing text",
+            "Lines 15 and 17 | no ending punctuation | nothing printed after \"sandstorm\" or \"sandstorms\" in the image either | none, matches image",
+            "I could not reliably count the dots in the ellipses on lines 7, 9 and 11 at this resolution, so I have not listed them as count differences. The header, the \"Group (C):\" label, the footer (\"28\" and \"First Term\") and all other letters match."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 30,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "[3 / Week field] | Week (no dotted fill-in) | Week ........ (dotted fill-in) | missing text",
+            "[7 / dotted writing line 1 after question] | (absent) | dotted line | count",
+            "[7 / dotted writing line 2 after question] | (absent) | dotted line | count",
+            "[13 / dotted line after sentence 1] | (absent) | dotted line | count",
+            "[15 / dotted line after sentence 2] | (absent) | dotted line | count",
+            "[17 / dotted line after sentence 3] | (absent) | dotted line | count",
+            "[19 / dotted line after sentence 4] | (absent) | dotted line | count",
+            "[21 / dotted line after sentence 5] | (absent) | dotted line | count",
+            "[27 / dotted fill-in after \"(build)\"] | (absent) | dotted fill-in before \"canals\" | count",
+            "[29 / dotted fill-in after \"(can't)\"] | (absent) | dotted fill-in before \"grow\" | count",
+            "[31 / dotted fill-in after \"(flood)\"] | (absent) | dotted fill-in before \"every\" | count",
+            "[33 / dotted fill-in after \"(ocean)\"] | (absent) | dotted fill-in before \"in\" | count",
+            "[35 / dotted fill-in after \"(walk)\"] | (absent) | dotted fill-in before \"across\" | count",
+            "[37 / footer separator] | \"Primary 5 | 29\" with \"|\" | \"Primary 5\" and page number \"29\" in a diamond, no \"|\" printed | invented text",
+            "All letters, diacritics, and word endings match the printed text (headers, instructions, sentences, and bracketed words such as \"can't\" and \"made-up\"). The differences are the missing dotted fill-in lines and the Week dotted field, plus the \"|\" separator in the footer."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 31,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "- Line 10 | Lesson 5 — A COLLAGE | Lesson (5) A COLLAGE | invented text (the em dash is not printed; the \"5\" is a circled numeral)",
+            "- Line 12 | Week | Week ……… | missing text (the dotted fill-in line after \"Week\" is omitted)",
+            "- Line 6–8 area | no dotted answer lines in transcription | three dotted answer lines under the homework prompt, one dotted line under \"How many pieces can you see in this picture:\" | missing text (dotted-line count: printed 4, transcribed 0)"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 32,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "1. [line 9] | \"a terrible hit our town\" | \"a terrible ..................... hit our town\" | missing text (blank 1 of 5 dotted lines omitted)",
+            "2. [line 9] | \"causing a We also heard\" | \"causing a ..................... We also heard\" | missing text (blank 2 of 5 omitted)",
+            "3. [line 9] | \"a spreading in a forest\" | \"a spreading ..................... in a forest\" | missing text (blank 3 of 5 omitted)",
+            "4. [line 9] | \"was very It's important\" | \"was very ..................... It's important\" | missing text (blank 4 of 5 omitted)",
+            "5. [line 9] | \"to stay indoors.\" | \"to stay ..................... indoors.\" | missing text (blank 5 of 5 omitted)",
+            "6. [line 15] | \"Glue them here\" | \"Glue them here\" followed by a drawn box containing a down arrow | missing text (box with arrow mark omitted)"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 33,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "Line 9 | `(**sea**) where` | `(sea)..........where` | count (dotted leader missing)",
+            "Line 10 | `(**noisy**) at` | `(noisy)..........at` | count (dotted leader missing)",
+            "Line 11 | `(**didn't wanted**) to` | `(didn't wanted)......................to` | count (dotted leader missing)",
+            "Line 22 | `(**Birds**) are` | `(Birds).............are` | count (dotted leader missing)",
+            "Line 23 | `(**drought** ) water.` | `(drought )............water.` | count (dotted leader missing)",
+            "Line 24 | `(**go**) to` | `(go).........to` | count (dotted leader missing)",
+            "Line 35 | `(**heatwave**) the` | `(heatwave).............the` | count (dotted leader missing)",
+            "Line 36 | `(**thunderstorm**) brought` | `(thunderstorm)................brought` | count (dotted leader missing)",
+            "Line 37 | `(**do**) the` | `(do)..........the` | count (dotted leader missing)",
+            "No letter, mark, look-alike, header, footer, or page-number differences. The words and punctuation match the image. The only difference is that the transcription omits the dotted answer lines after each bracketed word, which the image shows on all nine blanks."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 34,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "Line 32 | you're | you’re | mark"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 35,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "- Line 2 (Being \"fit\" means) | “fit” with straight quotes | “fit” with curly quotes | mark",
+            "- Read-and-write item 5 (We (doesn't)) | doesn't with straight apostrophe | doesn’t with curly apostrophe (bold) | mark",
+            "- Answer-line dotted rows after questions 3, 4, 5 and after the 5 ordering items (13 rows total) | not represented in transcription | printed as dotted answer lines | missing text",
+            "Everything else matches: header, footer (\"34\", \"First Term\"), all question and ordering wording, the bracket items, and the dot leaders after the bracketed items. The two mark differences are from my reading of the image at this resolution, so check them against the original if the curly/straight di"
+          ],
+          "truncated": true,
+          "reportLineCount": 4
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 36,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "[Lines 15–21 of transcription] | (no dotted answer lines transcribed) | 5 dotted answer lines after the punctuation items, 5 under the writing task (10 total) | count",
+            "[Dotted-line group after item 5] | (no dotted lines transcribed) | 5 dotted lines printed, one per item (after items 1–5) | missing text"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 37,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "- [line 15 / blank after \"the\"] | \"from the\" (no leader) | \"from the\" + dotted leader | count",
+            "- [line 18 / blank after \"fitness\"] | \"at the fitness\" (no leader) | \"fitness\" + dotted leader | count",
+            "- [line 21 / blank after \"Italian\"] | \"a nice Italian\" (no leader) | \"Italian\" + dotted leader | count",
+            "- [line 24 / blank after \"at the\"] | \"at the\" (no leader) | \"at the\" + dotted leader | count",
+            "- [line 27 / blank after \"the\"] | \"go to the to buy\" (no leader) | \"the\" + dotted leader, then \"to buy groceries.\" | count",
+            "- [line 9 / answer line below question] | (no answer line) | dotted answer line below \"Where do you go to have your lunch?\" | missing text",
+            "- [line 36 / first blank after \"the\"] | \"went to the to buy\" (no leader) | \"the\" + dotted leader | count",
+            "- [line 36 / second blank after \"visited a\"] | \"visited a\" (no leader) | \"a\" + dotted leader | count",
+            "- [line 37 / blank after \"a sports\"] | \"sports and\" (no leader) | \"sports\" + dotted leader, then \"and\" | count",
+            "- [line 38 / blank after \"a nice\"] | \"a nice near the\" (no leader) | \"nice\" + dotted leader | count",
+            "- [line 38 / blank after \"near the\"] | \"near the\" (no leader) | \"the\" + dotted leader | count",
+            "- [line 45 / answer line] | (empty line) | dotted answer line below \"1. drink / at / I / hot tea / the coffee shop\" | missing text",
+            "- [line 5 / Week field] | \"Week\" (no leader) | \"Week .........\" | missing text",
+            "No letter, diacritic, look-alike, header, footer, page-number, or invented-text differences found. The header, unit title, lesson title, instructions, all five multiple-choice items and their options, the word box, and the footer \"36 | First Term\" match the image."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 38,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "- [Activity 2 / items 2–5] | \"2. The meeting\", \"3. She\", \"4. We\", \"5. My\" (space after period) | \"2.The meeting\", \"3.She\", \"4.We\", \"5.My\" (no space after period) | mark",
+            "- [Lesson header] | \"Lesson 2\" | \"Lesson ②\" (circled numeral) | mark",
+            "- [Activity 1 and Activity 2 headers] | \"Activity 1\", \"Activity 2\" | \"Activity ①\", \"Activity ②\" (circled numerals) | mark",
+            "All other letters, diacritics, word endings, item and dotted-line counts (4 dotted lines in the first block, 3 blanks in \"Mentions three places\", 5 items in each activity), header, footer and page number (37) match the image. No text in the transcription is absent from the page."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 39,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "- L9 blank 1 (after \"In the village\") | `____` | dotted leader (\"......\") | mark",
+            "- L9 (after \"Date\") | — | — | —",
+            "- L11 | `Lesson 3: Multiply it with Words!` | `Lesson ③` (circled 3, no colon) and `Multiply it with Words !` (space before \"!\") | invented text (colon) and mark (spacing before \"!\")",
+            "- L13 | `Week` | `Week .........` (dotted line) | missing text",
+            "- L17 | `What's your favorite place ?` | dotted writing line running to the right margin after \"?\" | missing text",
+            "- L17 | `What's` | `What’s` (curly apostrophe) | mark",
+            "- L21 | `Don't` (L24) | `Don’t` (curly apostrophe) | mark",
+            "- L23 | `ca___` | `ca` followed by a dotted leader (longer than 3 underscores) | count",
+            "- L24 | `e___` | `e` followed by a dotted leader | count",
+            "- L25 | `bri___` | `bri` followed by a dotted leader | count",
+            "- L26 | `br___t` | `br` followed by a dotted leader, then `t` | count",
+            "- L27 | `h___` | `h` followed by a dotted leader | count",
+            "Checked and matching: the word box, all words in the cloze paragraph (5 blanks), Homework/Activity headings, the Activity 1 instruction, the five sentences' letters, the Activity 2 prompt, the answer-box letters (`L…t`, `Ma…`, `Ba…`, `Fl…t`), the header and footer (\"Performance Tasks and Assessments",
+            "Caveat: at this resolution I could not reliably count the dashes in the Activity 2 answer boxes, so I have not flagged them. The dotted-leader counts for Activity 1 are estimates from the image, not exact counts."
+          ],
+          "truncated": true,
+          "reportLineCount": 14
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 40,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "Differences between the image and the transcription:",
+            "- Homework quote marks | \"A place you want to visit\" (straight quotes) | “ A place you want to visit ” (curly quotes) | mark",
+            "- Homework answer lines | no dotted lines transcribed | 4 dotted lines printed | count",
+            "- Punctuate section answer lines | no dotted lines transcribed | 2 dotted lines printed (one after each sentence) | count",
+            "- Footer | Primary 5 | 39 | Primary 5 and page number 39 separated by a diamond graphic, not \"|\" | mark",
+            "All other letters, words, and endings match the printed page, including the headers, section titles, and the Group (A) and Group (B) items."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 41,
@@ -7335,7 +7888,39 @@
       5,
       6,
       7,
-      8
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
     ],
     "sourceBlob": "f8b7e9dbc9a641040ee8aa4475f34a5e5bd98a5e"
   },

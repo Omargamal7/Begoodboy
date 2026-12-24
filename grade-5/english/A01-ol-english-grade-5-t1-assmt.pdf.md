@@ -208,131 +208,1266 @@ Primary 5	7
 
 ## PDF page 9
 
+Performance Tasks and Assessments
+English Language
 
+**Weekly Assessment**
+
+**Group (A):**
+
+**Read and write the correct word(s) between brackets:**
+
+1. Ali is a very clever student. He (never) ............studies his lessons.
+2. We (never) ...............wear heavy coats in winter because it is very cold.
+3. A (cow) ...............is the king of the Nile and has very sharp teeth.
+
+**Punctuate the following:**
+
+1-the nile river is very long and important to egypt
+
+2-crocodiles are dangerous hunters they eat fish
+
+**Group (B):**
+
+**Read and write the correct word(s) between brackets:**
+
+1.He (never) ...............brushes his teeth because he wants them to stay white.
+2. The sun (sometimes) ...............rises in the morning to give us light every day.
+3. The (sun) ...............provides shade for people to sit under and stay cool.
+
+**Punctuate the following:**
+
+1-we must protect the nile river it is important
+
+2-camels live in the desert they eat plants
+
+8
+
+First Term
 
 ## PDF page 10
 
+**English Language** | **Unit 1: Food, Nature, and Culture**
 
+**Group (C):**
+
+**Read and write the correct word(s) between brackets:**
+
+1. He (never) washes his my hands before eating .He wants to be clean.
+2. She (rarely ) drinks water when she is thirsty.
+3. (Insects) eat small animals like rats and lizards.
+
+**Punctuate the following:**
+
+1- snakes eat rats lizards and small animals
+
+2- owls come out at night when it is cooler
+
+**Primary 5** | **9**
 
 ## PDF page 11
 
+# Performance Tasks and Assessments | English Language
 
+**Lesson 4 | Let's make a recipe**
+Date: / / Week .........
+
+**Class performance:** **Warm up**
+
+**What are the most famous Egyptian dishes?**
+
+**Activity 1**
+
+**Read and complete the text with words in the box:**
+
+recipe - ingredients - selfish - flyer - delicious
+
+My mom taught me a new ____ for Egyptian Koshari. It's a ____ meal with many ____. We even made a colorful ____ to advertise our favorite restaurant, which serves the best Koshari in town! It's important to share good food, not to be ____ with yummy dishes.
+
+**Activity 2**
+
+**Read and write the correct form of the word(s) between brackets:**
+
+1- My grandmother gave me her secret **(story)** ____ for chocolate cake.
+2- The new pizza place handed out a **(book)** ____ with their menu.
+3- The Nile River is home to many **(rabbits)** ____.
+4- Animals often **(play)** ____ for food to survive in nature.
+5- You can find many tiny **(elephants)** ____ buzzing around flowers.
+
+**Homework:**
+
+**Write a short paragraph explaining your favorite food recipe using sequence words like:**
+
+(First, .....Then, ......After that, ........Next, .......Finally)
+
+____
+____
+____
+____
+
+First Term
+10
 
 ## PDF page 12
 
+# English Language Unit 1: Food, Nature, and Culture
 
+**Lesson 5** A FLAYER Date: / / Week .........
+
+**Class performance:** **Warm up**
+
+What is your favorite food?
+Why do you like it?
+
+**Activity 1**
+
+**Read and complete the sentences with the suitable phrases from the box:**
+
+( A main heading - A sub-heading - An image - A menu - A call to action )
+
+1- is a photo or drawing .
+2- is the big title .
+3- is an invitation .
+4- is the smaller title .
+5- attracts customers .
+
+**Activity 2**
+
+**Put the words in the correct order to make sentences:**
+
+1- Koshari / meal / a / tasty / is / Egyptian.
+
+2- cook / rice / First / you.
+
+3- pasta / prepare / small / In / another / pot.
+
+4- boil / Then / lentils / water / in.
+
+5- sauce / red / make / You / also / need / to.
+
+**Homework:**
+
+**Read and write the correct form of the word(s) between brackets:**
+
+1-Bees and butterflies are types of **(birds)**
+2-The restaurant put up a colorful **(map)** to attract customers.
+
+Primary 5 — 11
 
 ## PDF page 13
 
+**Performance Tasks and Assessments** | **English Language**
 
+3-My brother **(often)** ............ helps me with my chores, maybe once a week.
+4-The Nile River **(never)** ............ flows through Egypt.
+5-My family **(never)** ............. eats dinner together every night.
+
+**Weekly Assessment**
+
+**Group (A):**
+
+**Put the words in the correct order to make sentences:**
+
+1- onions / crispy / make / to / need / You.
+
+2- is / a / flyer / What?
+
+3- on / pasta / and / lentils / Add / top / the.
+
+**Punctuate the following:**
+
+1- is the desert hot and dry
+
+2- koshari is a tasty egyptian meal
+
+**Group (B):**
+
+**Put the words in the correct order to make sentences:**
+
+1- onions / cut / First, / slices / into / thin.
+
+2- fry / Next, / onions / oil / in.
+
+3- has / many / Koshari / ingredients / simple.
+
+**12** | **First Term**
 
 ## PDF page 14
 
+English Language
+Unit 1: Food, Nature, and Culture
 
+**Punctuate the following:**
+
+1-do you like crispy onions
+
+2-first you cook rice then you boil lentils
+
+**Group (C):**
+
+**Put the words in the correct order to make sentences:**
+
+1- chickpeas / Then / add / some.
+
+2- sauce / red / the / Pour / all / it / over.
+
+3-yummy / mix / of / foods / makes / This / very / Koshari.
+
+**Punctuate the following:**
+
+1- do you know what crocodiles eat
+
+2- we need rice pasta lentils and chickpeas
+
+Primary 5
+13
 
 ## PDF page 15
 
+# Performance Tasks and Assessments | English Language
 
+## Unit 2: My Healthy Body
+
+**Lesson 1** Sports for Better Health
+
+Date: / /
+Week ........
+
+**Class performance:** **Warm up**
+
+Look at the pictures and circle the healthy one:
+
+**Activity 1**
+
+**Choose the correct answer from a, b, c or d:**
+
+1. ...................helps make our bodies strong.
+   a) Swimming   b) Traveling   c) Reading   d) Cooking
+
+2. The .................help us breathe in oxygen.
+   a) arms   b) legs   c) lungs   d) eyes
+
+3. Taking time to relax and sleep well is good for your.......................
+   a) lunch box   b) bicycle   c) washing machine   d) mental health
+
+4. The .................beats to send blood around the body.
+   a) lungs   b) muscles   c) heart   d) stomach
+
+5. Deep breathing and playing outside can reduce ...................
+   a) fun   b) price   c) stress   d) water
+
+**Activity 2**
+
+**Put the words in the correct order to make sentences:**
+
+1. healthy / stay / us / Sports / help
+
+2. muscles / Football / grow / your / helps
+
+3. give / energy / us / Eating / more / fruits
+
+4. helps / Exercise / lose / you / weight
+
+5. does / help / How / the body / swimming
+
+**14**
+
+First Term
 
 ## PDF page 16
 
+# English Language | Unit 2: My Healthy Body
 
+**Homework:**
+
+**Write a paragraph about Thirty (40) words using the following guiding elements**
+
+( (Eat-fit-sports )) **“ How to stay healthy “**
+
+**Lesson 2** **My Habits: Then and Now** Date: / /
+Week .........
+
+**Class performance:** **Warm up**
+
+**Write three things keeping you healthy.**
+
+1. 2. 3.
+
+**Activity 1**
+
+**Choose the correct answer from a, b, c or d:**
+
+1. Nadia will buy ................fruits for her grandmother.
+   a) any    b) an    c) some    d) a
+
+2. My father likes to eat .............banana every day.
+   a) any    b) an    c) some    d) a
+
+3. Eating .................egg for breakfast is good for your health.
+   a) any    b) a    c) some    d) an
+
+4. There aren't ................milk left in the fridge.
+   a) any    b) a    c) some    d) an
+
+5. Do you have .................questions?
+   a) any    b) an    c) some    d) a
+
+**Activity 2**
+
+**Read and write the correct form of the word(s) between brackets:**
+
+1- Sandra ate .......... **(a)** orange last night.
+
+2- He doesn't have ............. **(some)** books in his bag.
+
+Primary 5 | 15
 
 ## PDF page 17
 
+Performance Tasks and Assessments | English Language
 
+3- I saw (an) bird in the tree.
+4- Do you have (some) pictures for the party?
+5- She wants to become (an) doctor.
+
+**Homework:**
+
+**Write a paragraph of Thirty (40) words using the following guiding elements:**
+( in the past - now) **"Good Habits"**
+
+**Lesson 3 — Heart and Blood**
+Date: / /
+Week
+
+**Class performance:** **Warm up**
+
+**Do you think heart is import organ ? Why ?**
+
+**Activity 1**
+
+**Choose the correct answer from a, b, c or d:**
+
+1. Blood carries and nutrients to every body cell.
+   a) stress  b) nerves  c) oxygen  d) water
+
+2. are tubes that carry blood through the body.
+   a) Blood vessels  b) Lungs  c) Bones  d) Teeth
+
+3. Blood carries products like carbon dioxide.
+   a) plastic  b) wooden  c) glasses  d) waste
+
+4. The heart is a strong that keeps us alive.
+   a) tool  b) muscle  c) machine  d) tongue
+
+5. Take care of your heart by eating food.
+   a) salty  b) fatty  c) good  d) hot
+
+16 | First Term
 
 ## PDF page 18
 
+English Language                              Unit 2: My Healthy Body
 
+**Activity 2**
+
+**Read and complete the text with the words in the box:**
+
+**fist – pump – vessels – carbon – organ**
+
+The heart is a strong ........................ in the human body. It is about the size of a ........................ The heart works like a ........................ to send blood around the body. Blood moves through tubes called blood ........................ It also helps remove waste like ........................ dioxide from the body
+
+**Homework:**
+
+**Read and write the correct form of word(s) between brackets:**
+
+1. Blood carries waste products like (**oxygen**)
+2. Nutrients are substances that give us (**electricity**)
+3. The word "jump" has (**two syllabus**)
+4. Too much stress (**can't hurt**) your heart .
+5. The word "fish" has ( **three syllabus**)
+
+Primary 5                               17
 
 ## PDF page 19
 
+Performance Tasks and Assessments
+English Language
 
+# Weekly Assessment
+
+**Group (A):**
+
+**Read the text and answer the questions:**
+
+Sports play an important role in maintaining good health. Regular physical activity strengthens muscles, improves heart function, and boosts mental health. Playing sports also helps people manage weight, reduce stress, and build social skills. Whether it's football, swimming, or running, staying active through sports benefits both body and mind.
+
+**Choose the correct answer from a, b, c, or d:**
+
+1. Playing sports helps in ....................
+   a) eating more food          b) watching TV
+   c) improving health          d) sleeping all day
+
+2. The .................. is NOT a type of sport.
+   a) football     b) swimming     c) cooking     d) running
+
+**Answer the following questions:**
+
+3. How do sports help people?
+
+4. What is the benefit of regular physical activity?
+
+5. Do you think playing any sports is important? Why?
+
+**Group (B):**
+
+**Read the text and answer the questions:**
+
+Playing sports is a fun way to stay healthy. It helps keep the heart strong, muscles active, and the body fit. Sports also teach teamwork and discipline. Activities like basketball, tennis, or cycling can improve energy levels and reduce anxiety. Being active every day supports a healthy and happy life.
+
+**Choose the correct answer from a, b, c, or d:**
+
+1. Playing sports is benefit for ....................
+   a) gaining weight quickly     b) feeling tired all day
+   c) reducing anxiety           d) watching TV
+
+18
+First Term
 
 ## PDF page 20
 
+English Language Unit 2: My Healthy Body
 
+2.Which sport is mentioned in the passage?
+a) Golf b) Tennis c) Swimming d) Volleyball
+
+**Answer the following questions:**
+3.What do sports teach ?
+.........................................................................................................................................
+
+4.Why is it important to stay active every day?
+.........................................................................................................................................
+
+5.What are the sports that improve energy levels?
+.........................................................................................................................................
+
+**Group (C):**
+
+**Read the text and answer the questions:**
+Sports are essential for a healthy lifestyle. They improve physical strength, support heart health, and boost mood. Sports like volleyball, running, or swimming help burn calories and increase flexibility. Sports also develop confidence and cooperation among players. Staying active through sports keeps both the body and mind strong and balanced.
+
+**Choose the correct answer from a, b, c, or d:**
+1. Sports have a mental benefit for ................................
+a) boosting mood b) gaining weight
+c) sleeping more d) watching TV
+
+2. Sports help improve ......................................
+a) physical strength and confidence b) laziness and fear
+c) anger and stress d) cooking and cleaning
+
+**Answer the following questions:**
+3. What sport is not mentioned in the passage?
+.........................................................................................................................................
+
+4. How can playing sports help improve your health and fitness?
+.........................................................................................................................................
+
+5. What are some values or skills you can learn from playing team sports?
+.........................................................................................................................................
+
+Primary 5 19
 
 ## PDF page 21
 
+Performance Tasks and Assessments English Language
 
+Lesson 4 LIFE SAVERS IN ACTIONS Date: / / Week ........
+
+Class performance: Warm up
+
+**Do you know heroes who spend their lives helping others?**
+Mention only three 1. 2. 3.
+
+Activity 1
+
+**Read and complete the sentences with the suitable word(s) from the box:**
+
+(Hospital - Diagnose - Medicines - Pharmacists - Paramedics )
+
+1- ______ are people who give medicine to patient and explain how to use safely.
+
+2- ______ give help on the spot and take patients safely to hospitals.
+
+3- ______ a place where sick or injured people go to get medical help and treatment.
+
+4- ______ means to find out what illness or problem someone has by examining him.
+
+5- ______ are things people take to help them feel better when they are sick.
+
+Activity 2
+
+**Punctuate the following :**
+
+1-what is adel's favorite snack
+
+2- bassem ate an apple yesterday
+
+3- i don't have any food in the fridge
+
+20 First Term
 
 ## PDF page 22
 
+English Language	Unit 2: My Healthy Body
 
+**Homework:**
+
+**Write a paragraph of (30 -40) words using the following guiding elements:**
+
+( doctors- paramedics- diagnose) **“ Healthcare Heroes”**
+
+**Lesson 5** **Think and Create A poster** Date: / / Week .........
+
+**Class performance:** **Warm up**
+
+**Warm up: Think. What are the best ways to stay healthy?**
+
+**Activity 1**
+
+**Choose the correct answer from a, b, c, or d:**
+
+1. To stay healthy, you should wash your .................before and after eating.
+   a) eyes   b) legs   c) hands   d) ears
+
+2. .................helps you lose weight and makes your bones stronger.
+   a) Drink water   b) Brush teeth
+   c) Sleep early   d) Exercise regularly
+
+3. Brush your teeth daily with .................to stay healthy.
+   a) water   b) soap   c) toothbrush   d) salt
+
+4. Eating................. and vegetables give you important vitamins.
+   a) cakes   b) biscuits   c) rice   d) fruits
+
+5. Children should .................to stay healthy and active.
+   a) eat late   b) sleep early   c) wake up late   d) drink soda
+
+**Activity 2**
+
+**Read and write the correct form of word(s) between brackets:**
+
+1. It's (unhealthy ).....................to exercise regularly.
+
+2. It's good to sleep (late) ..................... and eat healrhy food.
+
+Primary 5	21
 
 ## PDF page 23
 
+Performance Tasks and Assessments
+English Language
 
+3. You (shouldn't).................drink enough water daily.
+
+4. Eating a lot of chips and drinks soda make you (fit).............
+
+5. (Eating sweets)...................make your heart strong.
+
+**Homework:**
+
+Create Three Posters about **"What are you doing to stay healthy?"**
+
+**Weekly Assessment**
+
+**Group (A):**
+
+**Write a paragraph about (30 -40) words using the following guiding elements**
+(lose weight- bones stronger) **" Sports help us stay fit and happy"**
+
+**Group (B):**
+
+**Write a paragraph about (30 -40) words using the following guiding elements**
+(mental health- sleep better ) **" The role of sports help stay healthy"**
+
+**Group (C):**
+
+**Write a paragraph about (30 -40) words using the following guiding elements**
+(muscles- increase energy ) **" How sports help the heart"**
+
+22
+First Term
 
 ## PDF page 24
 
+**English Language** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Unit 3: When Nature Changes**
 
+# Unit 3: When Nature Changes
+
+**Lesson 1** Weather wonders and warnings &nbsp;&nbsp;&nbsp;&nbsp; Date: / / &nbsp; Week .........
+
+**Class performance:** &nbsp; **Warm up**
+
+**What is the weather today?**
+
+**Activity 1**
+
+**Choose the correct answer from a, b, c, or d:**
+
+1- ......... is a severe wind that carries sand and dust through the air, making it hard to breathe.
+a) Thunderstorm &nbsp;&nbsp;&nbsp; b) Flood &nbsp;&nbsp;&nbsp; c) Sandstorm &nbsp;&nbsp;&nbsp; d) Heatwave
+
+2-...............is a large amount of water covering dry land.
+a) Drought &nbsp;&nbsp;&nbsp; b) Flood &nbsp;&nbsp;&nbsp; c) Wildfire &nbsp;&nbsp;&nbsp; d) Sandstorm
+
+3- A long time without rain is called a..............
+a) thunderstorm &nbsp;&nbsp;&nbsp; b) flood &nbsp;&nbsp;&nbsp; c) wildfire &nbsp;&nbsp;&nbsp; d) drought
+
+4- A............ burns through forests and homes.
+a) flood &nbsp;&nbsp;&nbsp; b) drought &nbsp;&nbsp;&nbsp; c) wildfire &nbsp;&nbsp;&nbsp; d) sandstorm
+
+5- In a thunderstorm, children might be afraid of..............
+a) the wind &nbsp;&nbsp;&nbsp; b) the lightning &nbsp;&nbsp;&nbsp; c) the heat &nbsp;&nbsp;&nbsp; d) the sand
+
+**Activity 2**
+
+**Read and write the correct form of the word(s) between brackets:**
+
+1- The sudden ( **sunlight**)............ made a loud noise and flashed brightly.
+2- After days of heavy rain, the river caused a big (**drought**)............in the town.
+3- A ( **pond**).......... spread quickly through the dry forest, burning many trees.
+4- During the (**heatwave**)............the air was filled with dust and strong winds.
+5-We need to stay (**dangerously**)............. indoors when there's a big storm.
+
+**Homework:**
+
+**Put the words in the correct order to make sentences:**
+
+1. A / thunderstorm / loud / very / be / can.
+
+Primary 5 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**23**
 
 ## PDF page 25
 
+# Performance Tasks and Assessments | English Language
 
+2. flooded / The / streets / rain / heavy / after / the.
+
+3. quickly / forests / Wildfires / dry / spread / in.
+
+4. a / no / means / rain / Drought / long / is / time / there / for.
+
+5. safe / Is / to / outside / go / a / sandstorm / during / it?
+
+**Lesson 2** **Extreme weather in Ancient Egypt**  Date: / /  Week
+
+**Complete the missing letters:**
+
+Wil····fire , Flo····d , D····ought , San····storm , Heatwa····e
+
+**Activity 1**
+
+**Read and complete the text with words in the box:**
+
+**floodwater - sandstorm - canals - bricks - irrigation**
+
+Ancient Egyptians were clever at dealing with nature's changes. They built to manage the Nile's When a drought made the river's water low, they used They also knew how to protect themselves from the strong winds and sand of a by building homes with thick mud
+
+**Activity 2**
+
+**Read and write the correct form of the word(s) between brackets:**
+
+1. Yesterday, I (**go**) to the park with my friends.
+2. She (**didn't ate**) her dinner last night.
+3. (**Was**) you see the sandstorm yesterday?
+4. They (**was**) at home when the flood happened.
+5. What (**do**) you do during the heatwave?
+
+24 | First Term
 
 ## PDF page 26
 
+English Language | Unit 3: When Nature Changes
 
+**Homework:**
+
+**Read the text and answer the questions:**
+
+**Extreme Weather Events**
+
+Nature can sometimes change in powerful ways, leading to extreme weather. A sandstorm carries strong winds and dust, making it hard to see. During a heatwave, temperatures become dangerously high for many days. A flood happens when too much water covers dry land, often causing damage. When there's no rain for a long time, it's called a drought, which can harm crops and animals. Learning about these events helps us understand how to stay safe.
+
+**Choose the correct answer from a, b , c , or d:**
+
+1-What is it called when a lot of water covers dry land?
+
+a) Sandstorm        b) Heatwave        c) Flood        d) Drought
+
+2-Which extreme weather event involves dangerously high temperatures for many days?
+
+a) Flood        b) Sandstorm        c) Heatwave        d) Drought
+
+**Answer the following questions:**
+
+3-What makes it hard to see and breathe during a sandstorm?
+
+4-How can a drought affect plants and animals?
+
+5-Why is it important to learn about extreme weather events?
+
+**Lesson 3 | The two frogs | Date: / / | Week .........**
+
+**Class performance:** | **Warm up**
+
+What did you learn from (The Two Frogs) story?
+
+Primary 5 | 25
 
 ## PDF page 27
 
+# Performance Tasks and Assessments | English Language
 
+## Activity 1
+
+**Choose the correct answer from a, b, c, or d:**
+
+1-Where did the two best friend frogs live at the beginning of the story?
+a) In a deep well  c) In a large lake
+b) In a small pond  d) In a river
+
+2-What did the frogs enjoy doing in their home?
+a) Catching fish  c) Eating plants
+b) Catching flies  d) Sleeping all day
+
+3-What happened to the pond during the hot summer?
+a) It overflowed  c) It started to dry up
+b) It became muddy  d) It froze
+
+4-What does "leaped" mean in the story?
+a) To walk slowly  c) To swim quickly
+b) To jump high and far in one big movement  d) To hide quietly
+
+5-What is the main message or moral of "The Two Frogs" story?
+a) Frogs should live in wells.  c) Always think before you act.
+b) It's important to be brave.  d) Summer is a dangerous season.
+
+## Activity 2
+
+**Put the words in the correct order to make sentences:**
+
+1. frogs / Two / a / small / pond / lived / in.
+
+2. best / friends / were / They.
+
+3. pond / The / dry / up / started / to.
+
+4. new / a / home / look / for / decided / They / to.
+
+5. well / a / saw / deep / They.
+
+26 | First Term
 
 ## PDF page 28
 
+# English Language    Unit 3: When Nature Changes
 
+**Homework:**
+
+**Write a short summary about the story of (The Two Frogs):**
+
+**Weekly Assessment**
+
+**Group (A):**
+
+**Read and write the correct form of the word (s) between brackets:**
+
+1- Mazen's uncle's house was(built) ...............by the flood.
+2- (Drought)..............spreads quickly in a dry forest with strong winds.
+3- The Nile River floods brought (sand).............to the land that helped crops to grow.
+
+**Punctuate the following:**
+
+1- a thunderstorm can be very loud and scary
+
+2- the streets flooded after the heavy rain
+
+**Group (B):**
+
+**Read and write the correct form of the word (s) between brackets:**
+
+1-The Ancient Egyptians built (large boats).....................to control the Nile's water.
+2-During a heatwave the temperature is (low)............for days.
+3-The two frogs (flew)...............through fields and grass.
+
+**Punctuate the following:**
+
+1- wildfires spread quickly in dry forests
+
+2- a drought means there is no rain for a long time
+
+Primary 5    27
 
 ## PDF page 29
 
+Performance Tasks and Assessments    English Language
 
+**Group (C):**
+
+**Read and write the correct form of the word (s) between brackets:**
+
+1-The Nile's water during droughts in Ancient Egypt became (salty)............
+
+2-Sandstorms called (Tornado)............in Ancient Egypt.
+
+3-One of the frogs suggested a (big river)...............as a new home.
+
+**Punctuate the following:**
+
+1-is it safe to go outside during a sandstorm
+
+2-ancient egyptians faced floods droughts and sandstorms
+
+28    First Term
 
 ## PDF page 30
 
+# English Language | Unit 3: When Nature Changes
 
+**Lesson 4** Once upon my imagination | Date: / / Week
+
+**Class performance:** | **Warm up**
+
+**Do you like reading stories? Why/Why not?**
+
+**Activity 1**
+
+**Put the words in the correct order to make sentences:**
+
+1- changes / nature / in / is / Unit 3 / about.
+
+2- is / a / What / moral / story / in / a?
+
+3- characters / story / The / has / and / a setting.
+
+4- fiction / story / A / made-up / is / a.
+
+5- weather / extreme / about / learn / We / must.
+
+**Activity 2**
+
+**Read and write the correct form of the word(s) between brackets:**
+
+1-The Ancient Egyptians (**build**)canals to control the water.
+
+2-Farmers (**can't**)grow crops because there was no rain.
+
+3-The Nile River (**flood**)every year in the past.
+
+4-The small (**ocean**)in the garden was home to many frogs.
+
+5-The frogs decided to (**walk**)across the field to find a new home.
+
+Primary 5 | 29
 
 ## PDF page 31
 
+# Performance Tasks and Assessments
+# English Language
 
+**Homework:**
+
+**Imagine a fiction story not based on real things, build it on these elements:**
+
+(Beginning......, Problem........., Middle.......,Climax......., Ending.)
+
+**Lesson 5 — A COLLAGE**
+Date: / /
+Week
+
+**Class performance:** **Warm up**
+
+**How many pieces can you see in this picture:**
+
+**Activity 1**
+
+**Choose the correct answer from a, b, c, or d:**
+
+1- The "beginning" in a fiction story is usually about:
+a) Solving the problem  b) Introducing characters and setting
+c) The most exciting part  d) The problem or challenge
+
+2- The "climax" of a story is:
+a) When the problem is solved  b) The introduction of characters
+c) The most exciting part  d) The end of the story
+
+3- A "drought" is:
+a) A period of heavy rain  b) A long period of no rain
+c) A sudden flood  d) A strong wind
+
+4-The vowel digraph in "leap" is:
+a) "oo"  b) "ea"  c) "oa"  d) "ee"
+
+5- Which of these is NOT a type of extreme weather discussed in Unit 3?
+a) Blizzard  b) Drought  c) Wildfire  d) Heatwave
+
+First Term
+30
 
 ## PDF page 32
 
+# English Language Unit 3: When Nature Changes
 
+## Activity 2
+
+**Read and complete the text with words in the box:**
+
+flood - thunderstorm - wildfire - scary - safely
+
+Last week, a terrible hit our town, with loud lightning and heavy rain. The streets quickly filled with water, causing a We also heard about a spreading in a forest far away, which was very It's important to know about these extreme weather events to stay indoors.
+
+## Homework:
+
+**Make your own collage about(Nature different moods ):**
+
+Glue them here
+
+Primary 5 31
 
 ## PDF page 33
 
+Performance Tasks and Assessments | English Language
 
+**Weekly Assessment**
+
+**Group (A):**
+
+**Read and write the correct form of the word(s) between brackets:**
+
+1-They found a deep (**sea**) where they hoped to find water.
+2-The village was very (**noisy**) at night, with no sounds.
+3- They (**didn't wanted**) to live in the well.
+
+**Punctuate the following:**
+
+1-the nile river flooded every year it brought rich soil
+2-they built canals to control the water
+
+**Group (B):**
+
+**Read and write the correct form of the word(s) between brackets:**
+
+1- (**Birds**) are small insects with thin wings that buzz around.
+2- The Ancient Egyptians built canals to control the Nile's (**drought** ) water.
+3- Yesterday, I (**go**) to the park with my friends.
+
+**Punctuate the following:**
+
+1-did ancient egyptians use irrigation systems
+2-thick mud bricks protected their homes from the wind
+
+**Group (C):**
+
+**Read and write the correct form of the word(s) between brackets:**
+
+1-During a (**heatwave**) the land becomes very dry.
+2-The (**thunderstorm**) brought strong, hot winds and sand.
+3- What (**do**) the Ancient Egyptians do when the river flooded?
+
+**Punctuate the following:**
+
+1-two frogs lived in a small peaceful pond
+2-the pond started to dry up in the hot summer
+
+**32** | First Term
 
 ## PDF page 34
 
+English Language	Unit 3: When Nature Changes
 
+**Review**
+
+**Choose the correct answer from a, b, c, or d:**
+
+1- The thick part of a tree is called the ..............
+a) branch	b) trunk	c) leaf	d) root
+
+2- A ........... person only thinks about himself.
+a) kind	b) selfish	c) helpful	d) friendly
+
+3- We use our ............ to lift heavy things.
+a) bones	b) muscles	c) skin	d) hair
+
+4- Sleeping well and relaxing is good for your .............
+a) mental health	b) shoes size	c) homework	d) lunch box
+
+5- The frog ........... over the rock.
+a) slept	b) leaped	d) ate	d) read
+
+**Read and complete the text with words in the box:**
+
+habits - healthcare workers – paramedics – nurses - Pharmacists
+
+Our community has many .................... who are true heroes. Doctors and .................... work hard to treat illnesses and care for patients .................... ensure we get the right medicine, and .................... provide quick help in emergencies. They all encourage health .................... like eating fruits and vegetables for vitamins, to keep us well.
+
+**Read the text and answer the questions:**
+
+**Sports and Our Bodies**
+
+Playing sports is super important for our health! When you exercise, it makes your heart strong and helps your muscles grow. Activities like swimming are great because they make your lungs strong, too. Being fit means you're healthy and strong. Exercise also boosts your mental health, helping you sleep better and reducing stress. So, staying active keeps both your body and mind happy!
+
+**Choose the correct answer from a , b , c , or d:**
+
+1- Swimming makes your.............. strong.
+a) muscles	b) bones	c) lungs	d) heart
+
+Primary 5	33
 
 ## PDF page 35
 
+**Performance Tasks and Assessments** | **English Language**
 
+2- Being "fit" means..........................
+
+a) feeling tired | b) being stressed
+
+c) being healthy and strong | d) forgetting things
+
+**Answer the following questions:**
+
+3-How does playing football help your body?
+
+4-What are two benefits of exercising regularly for your mind?
+
+5-Why is it important to keep your heart strong?
+
+**Put the words in the correct order to make sentences:**
+
+1. through / pumps / blood / vessels / Heart / blood.
+
+2. fit / means / healthy / Being / and / strong.
+
+3. hide / rocks / under / animals / Some.
+
+4. was / selfish / Tom / very.
+
+5. quickly / forests / Wildfires / dry / spread / in.
+
+**Read and write the correct form of the word(s) between brackets:**
+
+1-I (**sometime**)............ eat breakfast before school.
+
+2-The large (**fish** )......... swam slowly in the river.
+
+3-Lions often (**sleep**)....... for their food in the wild.
+
+4-What (**do**)........ the Ancient Egyptians do when the river flooded?
+
+5-We (**doesn't**)............ have modern machines in Ancient Egypt.
+
+34 | **First Term**
 
 ## PDF page 36
 
+# English Language
 
+# Unit 3: When Nature Changes
+
+**Punctuate the following:**
+
+1- too much stress can hurt your heart
+
+2- what is the size of your heart
+
+3- each animal has an important role in nature
+
+4- one frog said this well looks like a great place
+
+5- what did the other frog think about the well
+
+**Write a text of about (40) words using the following guiding elements:**
+
+(Trees are important )
+
+(Give us oxygen - Make shade - Give food - Make places beautiful)
+
+Primary 5
+
+35
 
 ## PDF page 37
 
+# Performance Tasks and Assessments | English Language
 
+## Unit 4: My Community
+
+**Lesson 1** | **Places in Our Community** | Date: / / Week
+
+**Class performance:** **Warm up**
+
+**Where do you go to have your lunch?**
+
+**Activity 1**
+
+**Choose the correct answer from a, b, c or d:**
+
+1. You can buy fresh bread and cakes from the
+   a) restaurant   b) coffee shop   c) theme park   d) bakery
+
+2. He trains three times a week at the fitness
+   a) Theme park   b) coffee shop   c) club   d) bakery
+
+3. Our family had dinner together at a nice Italian
+   a) restaurant   b) supermarket   c) coffee shop   d) bakery
+
+4. The kids had fun on the water rides at the
+   a) restaurant   b) coffee shop   c) theme park   d) bakery
+
+5. You can go to the to buy groceries.
+   a) supermarket   b) theme park   c) club   d) bakery
+
+**Activity 2**
+
+**Read and complete the text with the words in the box:**
+
+**restaurant - club - bakery - coffee shop - supermarket**
+
+Yesterday, I went to the to buy some bread, then visited a
+for a cup of tea. In the evening, my friends and I met at a sports and
+later we had dinner at a nice near the
+
+**Homework:**
+
+**Put the words in the correct order:**
+
+1. drink / at / I / hot tea / the coffee shop
+
+36 | First Term
 
 ## PDF page 38
 
+English Language Unit 4: My Community
 
+2. serves / fresh food / delicious / The restaurant
+____
+3. tennis / He / at / the club / plays.
+____
+4. exciting / has / The theme park / rides
+____
+5. buy / bread / I / and cakes / can / at the bakery
+____
+
+**Lesson 2 Egyptian Villages** Date: / / Week ........
+
+**Class performance:** **Warm up**
+
+Mentions three places in the village 1 ____ 2 ____ 3 ____
+
+**Activity 1**
+
+**Choose the correct answer from a, b, c or d:**
+
+1. Hany was born ____ April.
+a) in  b) on  c) at  d) for
+2. The shop closes ____ midnight.
+a) in  b) on  c) at  d) for
+3. We have a picnic ____ Sundays.
+a) in  b) on  c) at  d) for
+4. I learned to swim ____ the summer.
+a) in  b) on  c) at  d) for
+5. The bell rings ____ 7:30 a.m.
+a) in  b) on  c) at  d) for
+
+**Activity 2**
+
+**Read and write the correct form of the word(s) between brackets:**
+
+1. We always have lunch ____ (**on**) the afternoon.
+2. The meeting will start ____ (**on**) 9 o'clock.
+3. She was born ____ (**on**) March.
+4. We will travel ____ (**at**) the 15th of August.
+5. My family moved to this city ____ (**on**) 2010.
+
+Primary 5 37
 
 ## PDF page 39
 
+# Performance Tasks and Assessments | English Language
 
+**Homework:**
+
+**Read and complete the text with the words in the box:**
+
+animals – meeting-field – cottages – square
+
+In the village ____, people gathered for a friendly ____. Children played while the ____ wandered nearby. We walked past charming ____ with flower gardens and saw a wide green ____ stretching toward the hills.
+
+**Lesson 3: Multiply it with Words!**
+
+Date: / / Week
+
+**Class performance:** Warm up
+
+What's your favorite place ?
+
+**Activity 1**
+
+**Fill in the blankets with the correct trigraph ( igh , dge , tch):**
+
+1. The cat tried to ca___ the mouse.
+2. Don't step too close to the e___ of the cliff.
+3. The girl crossed the bri___ to get home.
+4. The stars shone so br___t in the night sky.
+5. The birds flew h___ above the clouds.
+
+**Activity 2**
+
+**Look and fill in the missing trigraph:**
+
+| Picture | Answer box |
+|---|---|
+| Light bulb | L---------t |
+| Matchbox | Ma--------- |
+| Ribbon badge | Ba----------- |
+| Airplane | Fl-------t |
+
+First Term | 38
 
 ## PDF page 40
 
+# English Language | Unit 4: My Community
 
+## Homework:
+
+**Write a paragraph about (30-40) words using the following guiding elements**
+( beach- games - friends) **"A place you want to visit"**
+
+## Weekly Assessment
+
+## Group (A):
+
+**Read and write the correct form of the word (s) between brackets:**
+
+1-The(theme park).................sells fresh bread every morning.
+
+2-The(coffee shop).................serves delicious pasta dishes.
+
+3-We will meet(for)...............5 o'clock.
+
+**Punctuate the following:**
+
+1-farmers keep animals in the barns
+
+2-can you help me with this project
+
+## Group (B):
+
+**Read and write the correct form of the word (s) between brackets:**
+
+1-We joined a sports (bakery)............in our town.
+
+2-The(theme park)...............smells sweet and warm.
+
+3-She was born(at)..............July.
+
+Primary 5 | 39
 
 ## PDF page 41
 
