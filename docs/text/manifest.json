@@ -26446,7 +26446,7 @@
     "sha256": "b3f8be3825f17645c7b2830c0e6e2a04de0068ef0b8f06c1689d80b66f37a27a",
     "version": 2,
     "textPath": "grade-5/science/M03-science-chapter-3-homework-model-answers.pdf.md",
-    "quality": "failed",
+    "quality": "check",
     "pages": [
       {
         "page": 1,
@@ -26458,87 +26458,204 @@
       },
       {
         "page": 2,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "verified"
       },
       {
         "page": 3,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "verified"
       },
       {
         "page": 4,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "Differences between the image and the transcription:",
+            "[Model Answer / header] | Model Answer | a small stray mark sits under the \"l\" in \"Model\" | mark (uncertain: could be a scan artifact)",
+            "[Step 4 / \"Observe\"] | Observe | a short underline appears under the \"s\" in \"Observe\" | mark (uncertain: could be a scan artifact)",
+            "All other letters, words, diacritics, endings, the five answers, the table cells (4 rows per column), the four steps, the order 2 → 3 → 1 → 4, the completion sentence, and the section headings match. The printed page has no footer or page number text."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 5,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "verified"
       },
       {
         "page": 6,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "Line 33 | *Speech bubble:* Do not use too much water! | Do not use too much water! (no \"Speech bubble:\" label printed) | invented text"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 7,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "The text matches the image: the headers, all three \"Choose the Correct Answer\" questions and their options, both beaker captions, the three \"Complete the Following\" blanks (air-breathing, cotton, submerged), the scientific term (Germination), and the footer (Seeds need air to grow!). I checked lette"
+          ],
+          "truncated": true,
+          "reportLineCount": 1
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 8,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "Only one difference: the transcription omits the answer rule lines.",
+            "[Give Reasons, items 1–2 and What Happens When, item 1: dotted answer lines] | none in transcription | 6 dotted lines printed (2 under item 1, 2 under item 2, 2 under What Happens When) | count"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 9,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "verified"
       },
       {
         "page": 10,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "[Q1 options / red highlight] | transcription has no marking on the correct answer | printed: correct answers are boxed in red (Q1 a, Q2 b, Q3 d, Q4 a, Q5 d) | mark",
+            "[Complete section, items 1-6 / blanks] | transcription has no dotted blanks; the sentences are plain text | printed: 8 dotted blanks (item 1 has 3, items 2-6 have 1 each) | count",
+            "[Complete section, items 1-6 / answer fill-ins] | transcription shows the fill-ins as plain black text | printed: fill-ins (water, air, temperature, one, water, air, temperature, Sunlight) are in red over the dotted blanks | mark",
+            "[Write the Scientific Term / blanks] | transcription has no dotted answer lines | printed: 2 dotted answer lines below the prompts, with Germination and Temperature in red | count",
+            "[Write the Scientific Term / answers] | transcription shows Germination and Temperature as plain text | printed: both answers are in red | mark",
+            "[Callout: / Image labels: / Footer:] | transcription adds these labels | printed: no such labels appear on the page | invented text"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 11,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "verified"
       }
     ],
     "pageMap": null,
-    "ocrPages": [],
+    "ocrPages": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
     "sourceBlob": "59c8bb6449993e5eeebb7b71acd8387dd079a813"
   },
   "grade-5/science/sources/assessments/chapter-02/source-1.jpg": {
