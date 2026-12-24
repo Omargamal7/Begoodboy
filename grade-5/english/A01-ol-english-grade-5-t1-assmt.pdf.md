@@ -1471,67 +1471,580 @@ Primary 5 | 39
 
 ## PDF page 41
 
+# Performance Tasks and Assessments | English Language
 
+**Punctuate the following:**
+
+1-i will visit my grandmother on Sunday
+
+2-what a beautiful day it is
+
+**Group (C):**
+
+**Read and write the correct form of the word (s) between brackets:**
+
+1-I love buying cakes from the (theme park)
+
+2-They went on vacation (at) Monday.
+
+3-We have lunch at a small (bakery)
+
+**Punctuate the following:**
+
+1-we are going to the park tomorrow
+
+2-the cake is so tasty
+
+40 | First Term
 
 ## PDF page 42
 
+# English Language Unit 4: My Community
 
+**Lesson 4** The New Administrative Capital
+
+Date: / /
+Week
+
+**Class performance:** **Warm up**
+
+Think and give your opinion
+
+**What are the main goals behind building the New Administrative Capital?**
+
+## Activity 1
+
+**Choose the correct answer from a, b, c or**
+
+1. The New Administrative Capital will help ................ in Cairo by moving many services outside the city.
+   - a) reduce crowding
+   - b) increase traffic
+   - c) cause flooding
+   - d) block roads
+
+2. The city is designed as a............. place with advanced technology and modern systems.
+   - a) very smart
+   - b) very old
+   - c) poorly planned
+   - d) unsafe
+
+3. Many ministries and .............. will be relocated to the New Administrative Capital.
+   - a) government offices
+   - b) football stadiums
+   - c) beaches
+   - d) farms
+
+4. The tallest building in Africa, the .................. will be a landmark in the New Administrative Capital.
+   - a) Icon Tower
+   - b) Eiffel Tower
+   - c) Clock Tower
+   - d) Leaning Tower
+
+5. The new city's bridges and skyscrapers are built with strong .......... to ensure safety and durability.
+   - a) steel
+   - b) glass
+   - c) clay
+   - d) wood
+
+Primary 5 — 41
 
 ## PDF page 43
 
+# Performance Tasks and Assessments | English Language
 
+## Activity 2
+
+**Read and complete the text with the words in the box:**
+
+steel - government - Capital - reducing crowding - Icon Tower
+
+The New Administrative is a very smart city designed for the future. It helps in in Cairo. Many offices will move there. The famous will be built using strong
+
+**Homework:**
+
+**Write a paragraph about (30-40) words using the following guiding elements**
+
+( have fun-visit grandparents- live) **"The great city that you like"**
+
+## Lesson 5 Think and Create Research
+
+Date: / /
+Week
+
+**Class performance:** **Warm up**
+
+**What is the best place you want to visit?**
+
+## Activity 1
+
+**Put the words in the correct order to make sentences:**
+
+1. and fresh air / have / green / Most villages / fields.
+
+2. busy / Cities / and / full of people / are often.
+
+3. is / of Egypt / Cairo / The capital.
+
+42 | First Term
 
 ## PDF page 44
 
+English Language Unit 4: My Community
 
+4. calm / Life / is / and peaceful / in a village.
+
+5. in / makes travel / a city / easier / Public transport.
+
+**Activity 2**
+
+**Read and complete the text with the words in the box:**
+
+square – restaurant – community – have fun – supermarket
+
+The city is a large .................... with many places to visit. People shop at the local .................... The main .................... is always busy. You can eat at a .................... or simply .................... with friends.
+
+**Homework:**
+
+**Write a paragraph about (30-40) words using the following guiding elements** (very smart- Icon Tower- reduce crowding) **“ New Administrative Capital”**
+
+**Weekly Assessment**
+
+**Group (A):**
+
+**Read the text and answer the questions**
+
+The village is surrounded by green hills and colorful flowers. A small river flows through the center, and children play near its banks. Farmers work in the fields, growing vegetables and fruit. The market is busy on Fridays, with people selling handmade goods. Neighbors share food and stories, making life warm and friendly. The air is fresh, and the nights are full of stars.
+
+**Choose the correct answer from a, b, c, or d:**
+
+1-The village surrounds with ....................................
+
+a) tall buildings b) green hills and flowers
+
+c) deserts d) mountains of ice
+
+Primary 5 43
 
 ## PDF page 45
 
+Performance Tasks and Assessments | English Language
 
+2-The market is busy on ...
+a) Mondays  b) Fridays  c) Saturdays  d) Sundays
+
+**Answer the following quetions:**
+
+3-What do farmers grow in the village?
+
+4-What activities do children do in the village?
+
+5-How is the night described in the village?
+
+**Group (B):**
+
+**Read the text and answer the questions:**
+
+The city is full of tall buildings, bright lights, and busy streets. Cars, buses, and trains carry people to work and school. There are parks where families relax and large shopping malls with many stores. At night, the streets glow with colorful signs. People from different places live together, making the city lively and exciting.
+
+**Choose the correct answer from a, b, c, or d:**
+
+1-The city is full of...................
+a) small huts  b) tall buildings  c) fields  d) farms
+
+2-People travel by.................. in the city.
+a) horses and carts  b) cars, buses, and trains
+c) only walking  d) boat
+
+**Answer the following quetions:**
+
+3-Describe the street at night.
+
+4-Where do families relax in the city?
+
+5-Why is the city described as lively and exciting?
+
+44 | First Term
 
 ## PDF page 46
 
+English Language	Unit 4: My Community
 
+**Group (C):**
+
+**Read the text and answer the questions:**
+
+The Administrative New Capital in Egypt is a modern city designed to reduce crowding in Cairo. It has wide streets, green spaces, and smart buildings. Government offices, business centers, and schools are located there. Iconic landmarks like the Iconic Tower attract visitors. The city uses advanced technology to provide clean energy and efficient services, making it a model for future development.
+
+**Choose the correct answer from a, b, c, or d:**
+
+1-The Administrative New Capital was build to......................
+
+a) replace Alexandria	b) reduce crowding in Cairo
+c) increase tourism only	d) build more farms
+
+2-The Iconic Tower is......................
+
+a) a school	b) a landmark
+c) a park	d) a shopping mall
+
+**Answer the following quetions:**
+
+3-How do the streets look like in the Administrative New Capital?
+
+4-What services does the city provide using advanced technology?
+
+5-Why do you think green spaces are important in the Administrative New Capital?
+
+Primary 5	45
 
 ## PDF page 47
 
+# Performance Tasks and Assessments | English Language
 
+## Unit 5: Our World, Our Resources
+
+**Lesson 1 The gifts of nature** | Date: / / Week .........
+
+**Class performance:** | **Warm up**
+
+What things from nature do people use in daily life?
+
+**Activity 1**
+
+Write the suitable word from the box under its correct picture:
+
+Fossil fuel – Sunlight – Minerals – Wind – Soil - Water
+
+[Picture 1] ( )  [Picture 2] ( )  [Picture 3] ( )  [Picture 4] ( )  [Picture 5] ( )  [Picture 6] ( )
+
+**Activity 2**
+
+Read and write the correct form of the word(s) between brackets:
+
+1. The (**river**) ............ is Egypt's most important water source.
+2. (**Water**) .......... and natural gas are fossil fuels used for energy.
+3. Farmers grow (**gold**) .......... in the fertile land along the Nile.
+4. The sun provides (**wind**) ............ which is essential for plants.
+5. We need to protect our (**buildings**) .............. for the future.
+
+**Homework:**
+
+Put the words in the correct order to make sentences:
+
+1. Egypt / has / resources / natural / many / important.
+
+2. Nile / The / River / water / a / is / vital / source.
+
+3. Oil / gas / natural / and / underground / found / are / minerals.
+
+**First Term** | **46**
 
 ## PDF page 48
 
+English Language	Unit 5: Our World, Our Resources
 
+Lesson 2 Metals and minerals in our world	Date: / /
+	Week .........
+
+Class performance: Warm up
+
+What is jewelry made of?
+
+Activity 1
+
+Choose the correct answer from a, b, c, or d:
+
+1- Precious mineral resources like gold and copper found..............
+a) on trees	b) in rivers	c) under the earth	d) in the sky
+2- ________is soft, shiny, and easy to shape, often used for coins and jewelry.
+a) Iron b) Copper c) Diamond d) Gold
+3- ________is even more valuable than gold.
+a) Copper	b) Iron	c) Diamond	d) Silver
+4- Copper is a strong metal used for..............
+a) jewelry	b) electrical wires	c) cars	d) bridges
+5- What is iron mainly used to make because of its super strength?
+a) Necklaces	b) Electrical wires	c) Cars, and bridges	d) Coins
+
+Activity 2
+
+Read and write the correct form of the word(s) between brackets:
+
+1. Gold is (**more cheap**)________than diamond.
+2. This book is (**more good**)________than the movie.
+3. My new phone is (**expensiver**)________than my old one.
+4. The lion is (**more strong**)________than the fox.
+5. She is (**more happy**)________today than yesterday.
+
+Homework:
+
+Read the text and answer the questions:
+
+Egypt's Natural Gifts
+
+Egypt is rich in natural resources that help us live. The Nile River is our most important water resource , providing water for drinking and farming. We also
+
+Primary 5	47
 
 ## PDF page 49
 
+have oil and natural gas, which are used to make fuel and electricity. Our fertile land along the Nile helps us grow crops like cotton and wheat. Additionally, Egypt's deserts contain valuable minerals such as gold and iron. These treasures are vital for our country's growth.
 
+1- _______________is the most important water resource in Egypt.
+a) The Red Sea  b) Lake Nasser
+c) The Nile River  d) The Mediterranean Sea
+
+2- Oil and natural gas used to make_______________
+a) food and clothes  b) jewelry and buildings
+c) fuel and electricity  d) water and soil
+
+3-Name two natural resources found in Egypt mentioned in the text.
+
+4-How does the fertile land in Egypt help its people?
+
+5-Why are natural resources important for a country's growth?
+
+Performance Tasks and Assessments · English Language · 48 · First Term
 
 ## PDF page 50
 
+# English Language    Unit 5: Our World, Our Resources
 
+**Lesson 3 Just watch! - A story by the little digger**    Date: / /  Week ..........
+
+**Class performance:** **Warm up**
+
+**What makes someone really strong?**
+
+**Activity 1**
+
+**Read and complete the text with words in the box:**
+
+**Digger – load - give up – cargo - path**
+
+The little ____ watched the big ship get stuck in the thick mud while trying to ____ its ____. Other machines tried to help but had to give up. The small digger didn't ____ and worked hard, clearing a ____ around the ship. Its determination showed that even small helpers can solve big problems.
+
+**Activity 2**
+
+**Put the words in the correct order to make sentences:**
+
+1-little / digger / The / watched / ship / big / the.
+
+2-stuck / ship / the / mud / thick / got / in / The.
+
+3-Other / machines / help / tried / to.
+
+4-up / they / gave / But.
+
+5-digger / little / a / path / clear / Did / the?
+
+**Homework:**
+
+**Write briefly about:** (How to be strong)
+
+Primary 5    49
 
 ## PDF page 51
 
+Performance Tasks and Assessments | English Language
 
+**Weekly Assessment**
+
+**Group (A):**
+
+**Read and write the correct form of the word (s) between brackets:**
+
+1-Cotton is a natural resource used to make (jewelry).
+
+2-(Sandy)land helps us grow food along the Nile.
+
+3-The big ship got stuck in the thick, heavy (rock).
+
+**Punctuate the following:**
+
+1- egypt has many important natural resources
+
+2- the nile river is a vital water source isnt it
+
+**Group (B):**
+
+**Read and write the correct form of the word (s) between brackets:**
+
+1-The(moon)provides sunlight, which is important for life.
+
+2-The big ship trying to load (air)when it got stuck.
+
+3-(Wind)is essential for drinking and farming.
+
+**Punctuate the following:**
+
+1- oil natural gas and minerals are found underground
+
+2- do we use electricity every day
+
+50 | First Term
 
 ## PDF page 52
 
+English Language	Unit 5: Our World, Our Resources
 
+**Group (C):**
+
+**Read and write the correct form of the word (s) between brackets:**
+
+1-(Wheat)......... is a mineral found in Egypt's desert.
+
+2-Give up means to(try harder)...............
+
+3-Oil and natural gas are used to make(food)..............
+
+**Punctuate the following:**
+
+1-fertile land helps farmers grow cotton
+
+2-gold is shiny valuable and soft
+
+Primary 5	51
 
 ## PDF page 53
 
+Performance Tasks and Assessments	English Language
 
+**Lesson 4** | **Who Am I** | Date: / / Week .........
+
+**Class performance:** | **Warm up**
+
+**Can we live without water? Why?**
+
+**Activity 1**
+
+**Read and write the correct form of the word(s) between brackets:**
+
+1-The (**sand**)............in the garden is rich and good for growing vegetables.
+2- (**Minerals**)..............powers our homes and many machines.
+3- (**Trees**)............can be used to generate clean energy.
+4-Is this test (**more bad**)................than the last one?
+5-He runs (**more fast**).............than his brother.
+
+**Activity 2**
+
+**Put the words in the correct order to make sentences:**
+
+1-Water / essential / for / is / life.
+
+2-shape / has / no / It.
+
+3-can / Water / cool / clean / and / grow / things.
+
+4-animals / and / plants / water / need / People.
+
+5-is / part / always / something / greater / of / It.
+
+**Homework:**
+
+**Write a paragraph of about (40) words using the following guiding elements:**
+
+**(Treasures of Egypt)**
+
+Egypt has many treasures – Name the famous treasures – Why they are important – How can we keep them safe
+
+52	First Term
 
 ## PDF page 54
 
+English Language	Unit 5: Our World, Our Resources
 
+Lesson 5	A poster	Date: / /
+Week
+
+Class performance:	Warm up
+
+What is the most valuable thing to you?
+
+**Activity 1**
+
+**Read and complete the text with words in the box:**
+
+non-renewable – valuable – electricity – wisely - mineral resources
+
+Deep under the earth, we discover valuable ______. Gold is used for beautiful jewelry, while diamond is even more ______. Copper helps carry ______, and iron is super strong for buildings. Since these minerals are ______ and take millions of years to form, we must use them ______ and avoid waste.
+
+**Activity 2**
+
+**Put the words in the correct order to make sentences:**
+
+1-resources / natural / protect / our / We / must.
+
+2-How / minerals / we / get / do?
+
+3-story / the / little / digger / about / is / What?
+
+4-water / can / shape / the / world / How?
+
+5-What / you / did / from / the / story / learn?
+
+Primary 5	53
 
 ## PDF page 55
 
+Performance Tasks and Assessments English Language
 
+**Homework:**
+
+**Punctuate the following:**
+
+1-size doesnt matter what matters is helping others
+
+2-water is essential for life it has no shape
+
+3-plants animals and people need water
+
+4-can water clean cool and grow things
+
+5-we must use our resources wisely
+
+54 First Term
 
 ## PDF page 56
 
+English Language    Unit 5: Our World, Our Resources
 
+**Weekly Assessment**
+
+**Group (A):**
+
+**Read and complete the text with words in the box:**
+
+water – fertile - natural gas – minerals - natural resources
+
+Egypt has many important   The Nile River is a vital   source,
+and our   land helps grow cotton. We also find oil and  
+underground, which provide electricity. These gifts from nature, including various
+  like gold, they are essential for our country's development and future.
+
+**Group (B):**
+
+**Read and complete the text with words in the box:**
+
+Gold - non-renewable – iron - under the earth - wisely
+
+Deep  , we discover valuable mineral resources.   is used
+for beautiful jewelry, while diamond is even more valuable. Copper helps carry
+electricity, and   is super strong for buildings. Since these minerals are
+  and take millions of years to form, we must use them  
+and avoid waste.
+
+**Group (C):**
+
+**Read and complete the text with words in the box:**
+
+give up – path – ship – digger - cargo
+
+The little   watched the big   get stuck in the thick mud while
+trying to load its   Other machines tried to help but had to  
+The small digger didn't give up and worked hard, clearing a   around
+the ship. Its determination showed that even small helpers can solve big problems.
+
+Primary 5    55
 
 ## PDF page 57
 
@@ -1539,63 +2052,559 @@ Primary 5 | 39
 
 ## PDF page 58
 
+English Language — Unit 6: The Talking Earth
 
+# Unit 6: The Talking Earth
+
+**Lesson 1** — The talking Earth — Date: / / Week .........
+
+**Class performance:** | **Warm up**
+
+Do you want to live in an island?
+Describe how the life could be like there.
+
+## Activity 1
+
+**Read and put the events in order:**
+
+( ) Billie struggled to survive in the Everglades.
+
+( ) Billie learned how to catch fish, make a fire, and find shelter, just like the animals did.
+
+( ) Billie learned that everything in nature was connected, and if people did not take care of it, the balance would be broken.
+
+( ) Billie packed her canoe and went into the Everglades, not sure what she might find.
+
+( ) Billie Wind told the elders of her tribe that she did not believe that the Earth could talk.
+
+( ) Billie watched the animals closely and saw how they survived.
+
+## Activity 2
+
+**Choose the correct answer from a, b, c, or d:**
+
+1- Billie Wind was a young Native ................ girl who lived in Florida.
+a) Egyptian  b) American  c) French  d) Italian
+
+2- The tribe's elders were ................ when Billie shared her opinion.
+a) afraid  b) excited  c) happy  d) disappointed
+
+3- Billie's family believed that the................ could "talk"
+a) earth  b) building  c) machine  d) boat
+
+4- The elders sent Billie to...................
+a) Paris  b) China  c) Everglades  d) Turkey
+
+Primary 5  57
 
 ## PDF page 59
 
+Performance Tasks and Assessments | English Language
 
+**Homework:**
+
+**Put the words in the correct order to make a sentences :**
+
+1. in / The turtles / their / shells / hid.
+
+2. how / Billie / to / fish / learned / catch .
+
+3. alligators / the water / She / splashing / in / heard.
+
+4. dreamed of / a scientist / Billie / becoming.
+
+5. did not / Billie / to go / want / Everglades.
+
+58 | First Term
 
 ## PDF page 60
 
+English Language Unit 6: The Talking Earth
 
+# Weekly Assessment
+
+**Group (A):**
+
+**Write a paragraph about (40) words using the following guiding elements:**
+(nice experience- new place- happy) **"A journey to a place you like"**
+
+**Punctuate the following:**
+my brother plays football every Friday
+
+**Group (B):**
+
+**Write a paragraph about (40) words using the following guiding elements:**
+(new experience- interesting place- good weather)
+**"A journey to an amazing place"**
+
+**Punctuate the following:**
+do you like pizza or pasta
+
+**Group (C):**
+
+**Write a paragraph about (40) words using the following guiding elements**
+(new experience- friends- interesting) **"A journey to a favorite place"**
+
+**Punctuate the following:**
+ahmed went to Cairo last week
+
+Primary 5 59
 
 ## PDF page 61
 
+Performance Tasks and Assessments
+English Language
 
+Lesson 2 Egyptian Villages
+Date: / /
+Week .........
+
+Class performance: Warm up
+
+What do you learn from the story "The Talking Earth"?
+
+Activity 1
+
+Read and write the correct form of the word(s) between brackets:
+
+1. Billie loved ( Arabic )..................and dreamed of becoming a scientist.
+2. Billie's family believed that Earth can( sleep)...................
+3. The (rabbits)...............hid in their shells when dangers was near .
+4. The(sea )..................was full of strange sounds.
+5. Billie struggled to( escape )....................in the Everglades.
+
+Activity 2
+
+Read and complete the text with words in the box:
+
+alligators - survived - attack - shells - animals
+
+Billie watched the .................... closely and saw how they .................... The .................... waited patiently for their food instead of wasting energy. The turtles hid in their .................... when danger was near. The birds warned each other when an animal came to ....................
+
+Homework:
+
+Write a paragraph about (40 )words using the following guiding elements:
+
+(animals – plants – safe place) "How to keep the Earth safe ?"
+
+60 First Term
 
 ## PDF page 62
 
+# English Language — Unit 6: The Talking Earth
 
+## Weekly Assessment
+
+**Group (A):**
+
+**Read and complete the text with the words in the box:**
+
+survive- disappointed – scientist– earth
+
+A young ..................... studied the changes happening on our planet. She learned that the ..................... is getting warmer every year. She felt ..................... because people are not protecting nature. She hoped that all animals could ..................... and live safely in their homes.
+
+**Punctuate the following:**
+
+where are you going after school
+
+................................................................................................................................................
+
+**Group (B):**
+
+**Read and complete the text with the words in the box:**
+
+earth – disappointed – scientist – survive
+
+The ..................... worked hard to find ways to help the planet. He warned that if the ..................... keeps losing its forests, many animals will not ..................... People felt ..................... when they saw how much damage had already been done to nature.
+
+**Punctuate the following:**
+
+she bought apples oranges and bananas
+
+................................................................................................................................................
+
+**Group (C):**
+
+**Read and complete the text with the words in the box:**
+
+hooting – survive – swamp – alligators
+
+In the dark ..................... the air was thick and humid. ..................... slid silently through the water, their eyes glowing in the moonlight. The ..................... of an owl echoed in the distance. To ..................... here, one needed courage, caution, and sharp instincts.
+
+**Punctuate the following:**
+
+can you help me with this task
+
+................................................................................................................................................
+
+Primary 5 — 61
 
 ## PDF page 63
 
+# Performance Tasks and Assessments | English Language
 
+**Review**
+
+**Choose the correct answer from a, b, c, or d:**
+
+1. We enjoyed dinner at the Italian_______ .
+   a) bakery  b) theme park  c) restaurant  d) coffee shop
+
+3. _______ are natural substances found in the earth.
+   a) Wind  b) Minerals  c) Sunlight  d) Water
+
+4. _______ provides energy for plants to grow.
+   a) Wind  b) Minerals  c) Sunlight  d) Water
+
+5. _______ are used to produce electricity.
+   a) Fossil Fuel  b) Minerals  c) Sunlight  d) Water
+
+6. _______ orbits the Sun once every year.
+   a) Stars  b) Winds  c) Earth  d) Water
+
+**Read and complete the text with the words in the box:**
+
+**cottages -square- meeting- animals,**
+
+In the village _______ people gather for a weekly _______ . Farmers bring fresh produce, and children enjoy watching the _______ nearby. Small _______ surround the area, giving it a warm and welcoming feeling. It's a place where neighbors connect and share stories about their daily lives.
+
+**Read the Text and answer the questions :**
+
+Natural resources are materials we get from nature, such as water, sunlight, soil, and minerals. They are essential for life, helping plants grow, animals survive, and humans meet their needs. If we use them wisely, they will last for future generations. But wasting or damaging them can harm the balance of nature.
+
+**Choose the correct answer from a , b , c, or d :**
+
+1-The_______ is a natural resource
+   a) plastic  b) water  c) car  d) chair
+
+2-We protect natural resources_______
+   a) to make life harder  b) to save money only
+   c) to keep life healthy on Earth  d) to remove nature
+
+**62** | **First Term**
 
 ## PDF page 64
 
+**English Language** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Unit 6: The Talking Earth**
 
+**Answer the following questions:**
+
+3-Name three examples of natural resources.
+
+4-How can humans protect natural resources?
+
+5-What might happen if we waste natural resources?
+
+**Put the words in the correct order to make sentences:**
+
+1. important / Minerals / for / building / are / strong bones
+
+2. provide / for transportation / Fossil fuels / and factories / energy
+
+3. sells / bread / The bakery / every morning / fresh
+
+4. live / swamps / and hunt / Alligators / fish / in
+
+5. many / has / rides / The theme park / fun
+
+**Read and write the correct form of word(s) between brackets:**
+
+1. The weather is cold (**on**) ............. winter.
+2. The date tree is (**tall**) ................ than the apple tree.
+3. Reading is (**good**) ................ than watching TV.
+4. The (**wool**) ................ is a soft, white plant that is used to make fabric.
+5. The (**bakery**) .............. has a large swimming pool.
+
+**Punctuate the following:**
+
+1. the swamp was dark and cold
+
+2. alligators were swimming near the boat
+
+Primary 5 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 63
 
 ## PDF page 65
 
+Performance Tasks and Assessments | English Language
 
+3. are fresh fruits good for health
+
+**Write a paragraph about (40) words using the following guiding elements:**
+(fresh air – fields – calm place) **“ Egyptian Villages “**
+
+**General Revision 1**
+
+**1- Choose the correct answer from a, b, c, or d:**
+
+1- The ................. beats to send blood around the body.
+a) lungs  b) muscles  c) heart  d) stomach
+
+2-A long time without rain is called a .................
+a) thunderstorm  b) flood  c) wildfire  d) drought
+
+3- I learned to swim ............... the summer.
+a) in  b) on  c) at  d) for
+
+4- My new phone is ................. than my old one.
+a) expensive  b) more expensive  c) most expensive  d) expensiver
+
+5- .................. are people who give medicine to patients and explain how to use safely.
+a) Paramedics  b) Pharmacists  c) Doctors  d) Nurse
+
+64 | First Term
 
 ## PDF page 66
 
+# English Language
 
+2-Read and complete the text with words in the box:
+
+supermarket | bakery | restaurant | coffee shop | club
+
+Yesterday, I went to the .................... to buy some bread, then visited a .................... for a cup of tea.In the evening, my friends and I met at a sports.................... and later we had dinner at a nice ....................
+
+3-Read the text and answer the questions
+
+Egypt is rich in natural resources that help us live. The Nile River is our most important water resource, providing water for drinking and farming. We also have oil and natural gas, which are used to make fuel and electricity. Our fertile land along the Nile helps us grow crops like cotton and wheat.
+
+A. Choose the correct answer:
+
+1- .................... is the most important water resource in Egypt.
+
+a) The Red Sea          b) Lake Nasser
+c) The Nile River       d) The Mediterranean Sea
+
+2- Oil and natural gas are used to make ....................
+
+a) food and clothes     b) jewelry and buildings
+c) fuel and electricity d) water and soil
+
+B. Answer the following questions:
+
+1- How does the fertile land in Egypt help its people?
+
+2-What are oil and natural gas used for?
+
+3-Why is the Nile River important for Egypt?
+
+Primary 5
+65
 
 ## PDF page 67
 
+**Performance Tasks and Assessments** English Language
 
+**4-Read and write the correct form of the word(s) between brackets:**
+
+1. The elephant is the (big) ____________________ animal in the zoo.
+2. She (play) ____________________ tennis last weekend.
+
+**5- Put the words in the correct order to make sentences:**
+
+1- Koshari / meal / a / tasty / is / Egyptian.
+
+2- frogs / Two / a / small / pond / lived / in.
+
+3- Water / essential / for / is / life.
+
+**6- Punctuate the following sentences:**
+
+1- the nile river is very long and important to egypt
+
+2- what is adel's favorite snack
+
+**7- Writing**
+
+Write a text of about (40) words using the following guiding elements: (Give us oxygen - Make shade - Give food - Make places beautiful) "**Trees are important**".
+
+66 First Term
 
 ## PDF page 68
 
+English Language
 
+**General Revision 2**
+
+**1- Choose the correct answer from a, b, c, or d:**
+
+1-.................. is a severe wind that carries sand and dust through the air, making it hard to breathe.
+
+a) Thunderstorm  b) Flood  c) Sandstorm  d) Heatwave
+
+2-We will meet .................. 5 o'clock.
+
+a) in  b) on  c) for  d) at
+
+3-The big ship trying to load ............ when it got stuck.
+
+a) passengers  b) water  c) cargo  d) balloons
+
+4-Nadia will buy ............... fruits for her grandmother.
+
+a) any  b) an  c) some  d) a
+
+5-The .................. help us breathe in oxygen.
+
+a) arms  b) legs  c) lungs  d) eyes
+
+**2- Read and complete the text with words in the box:**
+
+animals | attack | shells | survived | alligators
+
+Billie watched the ..................... closely and saw how they ..................... 
+
+The turtles hid in their ..................... when danger was near.The birds warned each other when an animal came to ..................... 
+
+**3- Read the text and answer the questions:**
+
+Sports play an important role in maintaining good health. Regular physical activity strengthens muscles, improves heart function, and boosts mental health. Playing sports also helps people manage weight, reduce stress, and build social skills. Whether it's football, swimming, or running, staying active through sports benefits both body and mind.
+
+Primary 5  67
 
 ## PDF page 69
 
+Performance Tasks and Assessments English Language
 
+A. Choose the correct answer:
+
+1-Playing sports helps in ....................
+
+a) eating more food b) watching TV
+c) improving health d) sleeping all day
+
+2-The .................. is NOT a type of sport.
+
+a) football b) swimming
+c) cooking d) running
+
+B. Answer the following questions:
+
+1-What is the benefit of regular physical activity?
+
+2-Name three sports mentioned in the text.
+
+3-How do sports help people reduce stress?
+
+4-Read and write the correct form of the word(s) between brackets:
+
+1-Would you like (any) .................... tea?
+
+2-Yesterday, I (go)...............to the park with my friends.
+
+5-Put the words in the correct order to make sentences:
+
+1-quickly / forests / Wildfires / dry / spread / in.
+
+2-healthy / stay / us / Sports / help
+
+3-buy / bread / I / and cakes / can / at the bakery
+
+68 First Term
 
 ## PDF page 70
 
+# English Language
 
+**6-Punctuate the following sentences:**
+
+1-koshari is a tasty egyptian meal
+
+2-ancient egyptians faced floods droughts and sandstorms
+
+**7-Writing:**
+
+Write a paragraph about (40) words using the following guiding elements (very smart – Iconic Tower - reduce crowding) "**New Administrative Capital**".
+
+**General Revision 3**
+
+**1. Choose the correct answer from a, b, c, or d:**
+
+1- During a................, there is no rain for a long time, and the land becomes very dry.
+a) drought  b) sandstorm  c) flood  d) wildfire
+
+2. being healthy and strong through exercise means to be..............
+a) tired  b) fit  c) unhappy  d) unhealthy
+
+3. She ................ eats breakfast. She has it every morning.
+a) never  b) rarely  c) always  d) sometimes
+
+4. We have a test .................... Monday.
+a) in  b) on  c) at  d) by
+
+Primary 5  69
 
 ## PDF page 71
 
+# Performance Tasks and Assessments English Language
 
+**2. Read and complete the text with words in the box:**
+
+trunk - care for - shade – damage - branches
+
+Once there was a tall tree with a wide (1)..............., strong (2) ...............that spread out, and leaves that gave cool (3) ...............to everyone. Birds built nests there, and people sat under it to rest. Everyone in the village helped to (4) .............the tree, watering it and protecting it from harm.
+
+**3. Read the text and answer the questions:**
+
+Extreme weather can be very dangerous, so we must know how to stay safe. During a thunderstorm, stay inside and never stand under a tree. If there is a flood, move to high ground and avoid walking in moving water. In a heatwave, drink plenty of water and stay in the shade. Sandstorms are common in Egypt; if one happens, cover your nose and mouth and stay indoors. Always listen to the news for weather warnings and follow safety advice. Being prepared and knowing what to do can protect you, your family, and your home from harm.
+
+**A. Choose the correct answer:**
+
+1. The word "heatwave" in the text means.............................................
+
+   a) a storm with thunder.   b) a period of extremely hot weather.
+
+   c) a heavy rain.       d) a strong wind carrying sand.
+
+2. What is the main idea of the text?...........................................................
+
+   a) How extreme weather is formed.
+
+   b) The different types of extreme weather.
+
+   c) How to be safe in different kinds of extreme weather.
+
+   d) Why sandstorms are dangerous.
+
+**B. Answer the following questions:**
+
+3. What should you do during a thunderstorm, according to the text?
+
+4. Why is it important to drink plenty of water during a heatwave?
+
+5. Name two things you can do to stay safe when a sandstorm happens.
+
+70 First Term
 
 ## PDF page 72
 
+English Language	Unit 6: The Talking Earth
 
+**4.Read and write the correct form of the word(s) between brackets:**
+
+1. Omar(never)............plays tennis. He likes playing it.
+2. The book is(much)...............interesting than the movie.
+
+**5. Put the words in the correct order to make sentences:**
+
+1. has / Egypt / resources / natural / valuable / many
+2. animal / dangerous / a / is / crocodile / The
+3. nature / care / for / We / always / should
+
+**6. Punctuate the following sentences:**
+
+1. the desert is very hot and dry
+2. what did billie learn in the everglades
+
+**7- Writing**
+
+Write a paragraph of about 40 words describing a healthy meal you enjoy. Use the three guided elements below.
+
+Guided Elements:
+1. Name the meal and when you usually eat it.
+2. List at least two healthy ingredients in the meal.
+3. Explain why this meal is good for your body.
+
+Primary 5	71
 
 ## PDF page 73
 

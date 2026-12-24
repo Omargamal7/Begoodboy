@@ -7612,131 +7612,403 @@
       },
       {
         "page": 41,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "[line 6 / dotted answer line] | (blank) | dotted answer line under \"1-i will visit my grandmother on Sunday\" | count",
+            "[line 8 / dotted answer line] | (blank) | dotted answer line under \"2-what a beautiful day it is\" | count",
+            "[line 13 / dotted leader] | \"1-I love buying cakes from the (theme park)\" with no dotted leader | dotted leader after \"(theme park)\" | missing text",
+            "[line 15 / dotted leader] | \"2-They went on vacation (at) Monday.\" | dotted leader between \"(at)\" and \"Monday.\" | missing text",
+            "[line 17 / dotted leader] | \"3-We have lunch at a small (bakery)\" with no dotted leader | dotted leader after \"(bakery)\" | missing text",
+            "[line 22 / dotted answer line] | (blank) | dotted answer line under \"1-we are going to the park tomorrow\" | count",
+            "[line 24 / dotted answer line] | (blank) | dotted answer line under \"2-the cake is so tasty\" | count",
+            "All letters, marks, look-alike characters, headers, footer (\"40\", \"First Term\"), and item text match the image."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 42,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "- [3 / Lesson 4] | Lesson 4 | Lesson ④ (circled numeral) | mark",
+            "- [5 / Date: / /] | Date: / / | Date: / / with a dashed field border | mark (no text difference)",
+            "- [6 / Week] | Week | Week ......... (dotted blank) | missing text",
+            "- [12 / after question] | (no line) | a full dotted answer line below the question | missing text",
+            "- [14 / Activity 1] | Activity 1 | Activity ① (circled numeral) | mark",
+            "- [18 / Q1 dots] | ................ (16 dots) | about 16 dots, but the count is hard to verify at this resolution | count (uncertain)",
+            "- [36 / Q4 dots] | .................. (18 dots) | about 16 dots, but the count is hard to verify at this resolution | count (uncertain)",
+            "- [42 / \"city's\"] | city's (straight apostrophe) | city’s (curly apostrophe) | mark",
+            "- [48 / Primary 5 — 41] | Primary 5 — 41 (em dash separator) | Primary 5, with page number 41 in a diamond badge and no dash | invented text"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 43,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "- [line 9 / blank after \"helps in\"] | \"It helps in in Cairo\" | \"It helps in [dotted blank] in Cairo\" | missing text",
+            "- [line 9 / blank after \"Administrative\"] | \"The New Administrative is\" | \"The New Administrative [dotted blank] is\" | missing text",
+            "- [line 9 / blank after \"Many\"] | \"Many offices\" | \"Many [dotted blank] offices\" | missing text",
+            "- [line 9 / blank after \"famous\"] | \"The famous will be built\" | \"The famous [dotted blank] will be built\" | missing text",
+            "- [line 9 / blank after \"strong\"] | \"using strong\" | \"using strong [dotted blank]\" | missing text",
+            "- [line 15 / quotation marks] | \"The great city that you like\" (straight quotes) | “The great city that you like” (curly quotes) | mark",
+            "- [line 20 / \"Week\" blank] | \"Week\" | \"Week [dotted blank]\" | missing text",
+            "- [writing lines, Homework] | no dotted writing lines transcribed | 4 dotted writing lines | count",
+            "- [line 24 / answer line] | no dotted answer line transcribed | 1 dotted answer line | count",
+            "- [lines 30, 32, 34 / answer lines] | no dotted answer lines transcribed after each sentence | 3 dotted answer lines (one after each item) | count"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 44,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "- [line 4 / dotted answer row after item 4] | (blank line, no dotted row) | one dotted writing line printed | count",
+            "- [line 6 / dotted answer row after item 5] | (blank line, no dotted row) | one dotted writing line printed | count",
+            "- [line 18 / homework writing rows] | (blank line, no dotted rows) | three dotted writing lines printed under the homework instruction | count"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 45,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "[9] | (blank line, no dotted answer line) | dotted answer line present | count",
+            "[11] | (blank line, no dotted answer line) | dotted answer line present | count",
+            "[13] | (blank line, no dotted answer line) | dotted answer line present | count",
+            "[32] | (blank line, no dotted answer line) | dotted answer line present | count",
+            "[34] | (blank line, no dotted answer line) | dotted answer line present | count",
+            "[36] | (blank line, no dotted answer line) | dotted answer line present | count",
+            "The other checked items match the image: the header, the page number and footer, the misspelled \"quetions\" (printed as-is in both places), all letters and words in the passage and questions, and the answer options. The transcription's blank lines stand in for six printed dotted answer lines (three u"
+          ],
+          "truncated": true,
+          "reportLineCount": 7
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 46,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "Only the answer lines after questions 3–5 differ. The transcription has no dotted answer lines there, but the page prints one under each question.",
+            "line 24 | (blank) | dotted answer line | count (missing dotted line)",
+            "line 26 | (blank) | dotted answer line | count (missing dotted line)",
+            "line 28 | (blank) | dotted answer line | count (missing dotted line)"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 47,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "[Warm up / line 9] | (no dotted answer line) | printed: a dotted answer line follows the question | count",
+            "[Homework 1 / line 33-34] | (no dotted answer line) | printed: a dotted answer line follows the sentence | count",
+            "[Homework 2 / line 35-36] | (no dotted answer line) | printed: a dotted answer line follows the sentence | count",
+            "[Homework 3 / line 37-38] | (no dotted answer line) | printed: a dotted answer line follows the sentence | count",
+            "[Activity 2, item 1 / line 23] | Egypt's | printed: possibly a curly apostrophe (Egypt’s); low confidence at this resolution | mark"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 48,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "- [line 16 / leader] | ________ | ................ (dotted leader) | mark",
+            "- [line 18 / leader] | ________ | ................ (dotted leader) | mark",
+            "- [line 29 / leader] | ________ | ................ (dotted leader) | mark",
+            "- [line 33 / leader] | ________ | ................ (dotted leader) | mark",
+            "- [line 9 / answer line] | (empty line) | dotted answer line under \"What is jewelry made of?\" | missing text"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 49,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "- [line 1 / Egypt's] | Egypt's | Egypt’s | mark",
+            "- [line 1 / country's] | country's | country’s | mark",
+            "- [line 3 / blank] | _______________ | ........................ (dotted leader, about 22 dots) | count",
+            "- [line 7 / blank] | _______________ | .................... (dotted leader, about 20 dots) | count",
+            "- [line 12, after Q3] | (empty line) | dotted answer line | missing text",
+            "- [line 14, after Q4] | (empty line) | dotted answer line | missing text",
+            "- [line 16, after Q5] | (empty line) | dotted answer line | missing text",
+            "- [line 15 / country's] | country's | country’s | mark",
+            "- [line 17 / footer and header] | Performance Tasks and Assessments · English Language · 48 · First Term (one combined line at bottom) | header \"Performance Tasks and Assessments\" and \"English Language\" at top, page \"48\" and \"First Term\" at bottom, no middle dots | mark (layout)"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 50,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "[15 / didn't] | didn't | didn’t (curly apostrophe) | mark",
+            "[dotted answer line / Warm up] | no dotted line in transcription | 1 dotted answer line under \"What makes someone really strong?\" | count",
+            "[dotted answer lines / Activity 2] | no dotted lines in transcription | 5 dotted answer lines, one under each item 1–5 | count",
+            "[dotted answer line / Homework] | no dotted line in transcription | 1 dotted line under \"Write briefly about: (How to be strong)\" | count"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 51,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "- L9 | `(jewelry).` | `(jewelry)` followed by a dotted leader (about 14 dots) | count",
+            "- L11 | `(Sandy)land` | `(Sandy)` followed by a dotted leader (about 12 dots), then `land` | count",
+            "- L13 | `(rock).` | `(rock)` followed by a dotted leader (about 12 dots) | count",
+            "- L25 | `The(moon)provides` | `The(moon)` followed by a dotted leader (about 12 dots), then `provides` | count",
+            "- L27 | `(air)when` | `(air)` followed by a dotted leader (about 10 dots), then `when` | count",
+            "- L29 | `(Wind)is` | `(Wind)` followed by a dotted leader (about 12 dots), then `is` | count",
+            "- After L17 (Group A, Punctuate item 1) | no answer line in transcription | one full-width dotted answer line | count",
+            "- After L19 (Group A, Punctuate item 2) | no answer line in transcription | one full-width dotted answer line | count",
+            "- After L33 (Group B, Punctuate item 1) | no answer line in transcription | one full-width dotted answer line | count",
+            "- After L35 (Group B, Punctuate item 2) | no answer line in transcription | one full-width dotted answer line | count",
+            "Letters, marks, headers, footers and the punctuate-item text all match the image."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 52,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "[1 / Egypt's] | Egypt's (straight apostrophe) | Egypt’s (curly apostrophe) | mark",
+            "[Punctuate, after items 1 and 2 / dotted answer lines] | none transcribed | 2 dotted answer lines printed (one after item 1, one after item 2) | missing text (count)"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 53,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "I did not verify the exact number of dots in the dotted answer lines (for example, lines 13–17 and the Activity 2 answer lines), since the image resolution doesn't allow an exact count. Every printed word, mark, header, and footer matches the transcription."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 54,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "- [line 2 / top of page] | blank line (no dotted rows) | three dotted writing rows printed above the header rule and lesson banner | count",
+            "- [line 4 / \"Week\"] | Week | \"Week .........\" with a dotted fill-in line | missing text",
+            "- [line 9 / warm-up answer] | blank line | one dotted answer line under \"What is the most valuable thing to you?\" | count",
+            "- [lines 23, 25, 27, 29, 31 / answers 1–5] | blank lines | one dotted answer line under each of sentences 1–5 | count",
+            "The printed words, letters, diacritics, look-alike endings, headers and footer (\"Primary 5\", \"53\") all match the transcription. The paragraph blanks (\"______\") correctly stand for the dotted fill-in lines, and the box words and sentence-ordering items match exactly."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 55,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "[Homework / Punctuate header] | underline beneath \"Punctuate the following:\" not transcribed | printed: underlined | mark",
+            "[Homework label] | dashed-outline box around \"Homework:\" not transcribed | printed: dashed box | mark",
+            "[after item 1] | no dotted answer line transcribed | printed: dotted line | missing text",
+            "[after item 2] | no dotted answer line transcribed | printed: dotted line | missing text",
+            "[after item 3] | no dotted answer line transcribed | printed: dotted line | missing text",
+            "[after item 4] | no dotted answer line transcribed | printed: dotted line | missing text",
+            "[after item 5] | no dotted answer line transcribed | printed: dotted line | missing text",
+            "[dotted lines] | 0 dotted lines transcribed | printed: 5 dotted lines | count"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 56,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "[Line 14] | country's | country’s | mark (typographic apostrophe, not straight ')",
+            "[Line 36] | didn't | didn’t | mark (typographic apostrophe, not straight ')",
+            "The apostrophes are hard to resolve at this image size, so these two are my best reading. Everything else matches: the headers, the footer, the three word boxes, and the wording of all three passages. The blank counts also match the printed dotted lines: 5 in Group A, 5 in Group B, and 5 in Group C."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 57,
@@ -7748,123 +8020,351 @@
       },
       {
         "page": 58,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "[11] | (blank line) | dotted writing line spanning the full width below \"Describe how the life could be like there.\" | missing text",
+            "[35] | tribe's | tribe’s (curly apostrophe) | mark",
+            "[38] | Billie's | Billie’s (curly apostrophe) | mark",
+            "[38] | \"talk\" | “talk” (curly quotation marks) | mark"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 59,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "[dotted lines / after items 1–5] | no dotted answer lines in transcription | 5 dotted answer lines printed (one after each item) | count"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 60,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "Line 8 | \"A journey to a place you like\" (straight quotes) | “ A journey to a place you like” (curly quotes) | mark",
+            "Line 17 | \"A journey to an amazing place\" (straight quotes) | “ A journey to an amazing place” (curly quotes) | mark",
+            "Line 25 | \"A journey to a favorite place\" (straight quotes) | “ A journey to a favorite place” (curly quotes) | mark",
+            "Group (A) writing area | no dotted answer lines in transcription | 3 dotted lines after the prompt, plus 1 after \"my brother plays football every Friday\" (4 total) | count",
+            "Group (B) writing area | no dotted answer lines in transcription | 3 dotted lines after the prompt, plus 1 after \"do you like pizza or pasta\" (4 total) | count",
+            "Group (C) writing area | no dotted answer lines in transcription | 3 dotted lines after the prompt, plus 1 after \"ahmed went to Cairo last week\" (4 total) | count"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 61,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "[10 / quotes] | \"The Talking Earth\"? (straight quotes) | “The Talking Earth”? (curly quotes) | mark",
+            "[11 / dotted line] | (no dotted line) | one dotted answer line below the Warm up question | missing text",
+            "[17 / 2.Billie's] | 2. Billie's (space after period, straight apostrophe) | 2.Billie’s (no space, curly apostrophe) | mark",
+            "[18 / 3.The] | 3. The (space after period) | 3.The (no space) | mark",
+            "[19 / 4.The(sea)] | 4. The(sea ) (space after period) | 4.The(sea ) (no space) | mark",
+            "[34 / quotes] | \"How to keep the Earth safe ?\" (straight quotes) | “ How to keep the Earth safe ?” (curly quotes) | mark",
+            "[35 / dotted lines] | (no dotted lines) | two dotted answer lines below the homework prompt | missing text"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 62,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "Note: the header and footer are rendered differently in the transcription. The image has \"English Language\" on the left and \"Unit 6: The Talking Earth\" on the right, and \"Primary 5\" and \"61\" as separate footer elements, with \"61\" inside a diamond. The transcription joins them with an em dash. This i"
+          ],
+          "truncated": true,
+          "reportLineCount": 1
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 63,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "Only one kind of difference shows up, and it is a rendering difference, not a content one:",
+            "- [line 7, 10, 13, 16, 19, 26 (4 blanks), 34, 37] | underscore leaders `_______` | dotted leaders `.......` | mark",
+            "The blank counts match: 11 in the image and 11 in the transcription. Words, numbering (1, 3, 4, 5, 6), the word box, the reading passage, headers, and the footer (62 / First Term) all match. Spacing around commas and before the numbers (for example \"1. We\" vs \"1.We\") differs slightly, but I did not "
+          ],
+          "truncated": true,
+          "reportLineCount": 3
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 64,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "- [line 25] | (**on**) ............. winter. | (on ) ............. winter. | mark (space before the closing bracket in the printed text, not in the transcription)",
+            "- [lines 5-9, 13-21, 25-35] | blank lines with no dotted answer lines | 10 dotted answer lines are printed: one after each of Q3, Q4 and Q5, one after each of the 5 sentence-ordering items, and one after each of the 2 punctuation items | count"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 65,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "[line 4] | (blank line, no dotted line) | one dotted answer line under \"3. are fresh fruits good for health\" | missing text (count: 1 dotted line omitted)",
+            "[line 7] | (blank line, no dotted lines) | five dotted answer lines under the paragraph prompt | missing text (count: 5 dotted lines omitted)",
+            "I could not verify the exact number of dots in the blanks at lines 12, 15, 18, 21, and 24 from the image at this resolution, so I did not list them. All letters, marks, and options otherwise match the image, and the header and footer match."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 66,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "Line 28 | (blank) | dotted answer line under question B1 | count (missing dotted line)",
+            "Line 30 | (blank) | dotted answer line under question B2 | count (missing dotted line)",
+            "Line 32 | (blank) | dotted answer line under question B3 | count (missing dotted line)"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 67,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "Differences found, in the order you specified:",
+            "- Line 20 (6.2) | adel's (straight apostrophe) | adel’s (curly apostrophe) | mark",
+            "- Line 24 (7) | \"Trees are important\". (straight quotes) | “Trees are important”. (curly quotes) | mark",
+            "- Section 5 answer lines | none transcribed | 3 dotted answer lines below items 5.1–5.3 | missing text",
+            "- Section 6 answer lines | none transcribed | 2 dotted answer lines below items 6.1–6.2 | missing text",
+            "- Section 7 writing lines | none transcribed | 8 dotted writing lines below the prompt | missing text"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 68,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "[11 / o'clock] | o'clock (straight apostrophe) | o’clock (curly apostrophe) | mark",
+            "[37 / it's] | it's (straight apostrophe) | it’s (curly apostrophe) | mark",
+            "Both apostrophes look curly in the image, but the scan is low-resolution, so this is a judgment call. I could not verify the dot-leader counts on lines 7, 11, 15, 19, 23, 31 and 33 precisely, so I have not listed them. All letters, the word box, the options, the headers, the footer and the page numb"
+          ],
+          "truncated": true,
+          "reportLineCount": 3
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 69,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "- [line 17-18 / answer line after B.1] | (blank) | dotted answer line | count",
+            "- [line 19-20 / answer line after B.2] | (blank) | dotted answer line | count",
+            "- [line 21-22 / answer line after B.3] | (blank) | dotted answer line | count",
+            "- [line 31-32 / answer line after 5.1] | (blank) | dotted answer line | count",
+            "- [line 33-34 / answer line after 5.2] | (blank) | dotted answer line | count",
+            "- [line 35-36 / answer line after 5.3] | (blank) | dotted answer line | count",
+            "I compared every printed word, letter, capitalisation, and the section headings, and found no letter, mark, look-alike, header, footer, or invented-text differences. I could not count the dots in the fill-in blanks (lines 5, 10, 25, 27) precisely at this resolution, so I did not flag them."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 70,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "- [line 11] | `\"New Administrative Capital\"` (straight quotes) | `“New Administrative Capital”` (curly quotes) | mark",
+            "- [lines 5, 7, 11 and 17 area / dotted lines] | no dotted answer lines in transcription | 2 dotted lines after item 6.1 and 6.2, and 7 dotted writing lines after the paragraph prompt (9 total) | count (missing text)"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 71,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "line 15 / “heatwave” | \"heatwave\" (straight quotes) | “heatwave” (curly quotes) | mark",
+            "line 34 / answer line after Q3 | no dotted line | one dotted answer line | count (0 vs 1)",
+            "line 36 / answer line after Q4 | no dotted line | one dotted answer line | count (0 vs 1)",
+            "line 38 / answer line after Q5 | no dotted line | one dotted answer line | count (0 vs 1)"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 72,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "- [5.1 answer line] | (no dotted line in transcription) | one dotted line printed under \"has / Egypt / resources / natural / valuable / many\" | count",
+            "- [5.2 answer line] | (no dotted line in transcription) | one dotted line printed under \"animal / dangerous / a / is / crocodile / The\" | count",
+            "- [5.3 answer line] | (no dotted line in transcription) | one dotted line printed under \"nature / care / for / We / always / should\" | count",
+            "- [7 writing lines] | (no dotted lines in transcription) | seven dotted writing lines printed after \"3. Explain why this meal is good for your body.\" | count",
+            "Letters, marks, look-alikes, word endings, headers, footers, and page number all match. I could not verify the exact dot counts in items 4.1 and 4.2 from the image, so I have not listed them."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 73,
@@ -7920,7 +8420,38 @@
       37,
       38,
       39,
-      40
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72
     ],
     "sourceBlob": "f8b7e9dbc9a641040ee8aa4475f34a5e5bd98a5e"
   },
