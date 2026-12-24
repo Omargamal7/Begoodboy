@@ -12679,7 +12679,7 @@
     "sha256": "ad7811642d90de7beb3ee8ee4d5b28f5800759bca84906736f7ce3a973bad631",
     "version": 2,
     "textPath": "grade-5/english/W14-week-2-a-fresh-idea.pdf.md",
-    "quality": "failed",
+    "quality": "check",
     "pages": [
       {
         "page": 1,
@@ -12691,15 +12691,31 @@
       },
       {
         "page": 2,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "[right page / left edge, vertical small text] | (absent) | faint vertical credit line, likely an illustrator credit, not legible enough to transcribe confidently | missing text",
+            "[right page / bottom-right corner] | (absent) | partially cut-off text, possibly a publisher or illustrator mark (\"Ac...\"), not legible enough to transcribe confidently | missing text",
+            "I found no differences in the printed words, letters, diacritics, or punctuation. The only items are the two faint marks above, which the transcription omits. The transcription's blank lines between paragraphs reflect the page's paragraph indentation, not a text difference."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       }
     ],
     "pageMap": null,
-    "ocrPages": [],
+    "ocrPages": [
+      2
+    ],
     "sourceBlob": "b0b99007c993a9cc2ba2f539e0e7c218d2723b86"
   },
   "grade-5/english/W15-week-2-grade-5-weekly-outline-term-1-week-2.pdf": {
