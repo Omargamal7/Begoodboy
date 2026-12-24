@@ -97,6 +97,83 @@ class SparseCacheTest(unittest.TestCase):
         self.assertIn(source_review, target.read_text())
         self.assertEqual(records[self.source]["pages"][0], old_page)
 
+    def test_unregistered_companion_is_not_replaced(self):
+        target = self.root / (self.source + ".md")
+        original = "# Manual source note\n\nTyped from the source image.\n"
+        target.write_text(original)
+        result = self.run_script("extract", check=False)
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("Existing transcription has no manifest record", result.stderr)
+        self.assertEqual(target.read_text(), original)
+        self.assertFalse((self.root / "docs/text/manifest.json").exists())
+
+    def test_sparse_unregistered_companion_is_not_replaced(self):
+        target = self.root / (self.source + ".md")
+        original = "# Manual source note\n\nTyped from the source image.\n"
+        target.write_text(original)
+        self.git("add", self.source + ".md")
+        self.git("commit", "-qm", "Manual companion")
+        self.sparsify()
+        self.assertFalse(target.exists())
+        result = self.run_script("extract", check=False)
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("Existing transcription has no manifest record", result.stderr)
+        self.assertFalse(target.exists())
+        self.git("sparse-checkout", "disable")
+        self.assertEqual(target.read_text(), original)
+
+    def test_reviewed_extraction_refuses_changed_source_or_page_hash(self):
+        manifest, records = self.cache()
+        entry = records[self.source]
+        target = self.root / entry["textPath"]
+        original = target.read_text()
+        entry["pages"][0].update(ocrStatus="source-reviewed", verifiedBy="image")
+        policy = {"sourceReviewedPages": {self.source: {
+            "sourceSha256": entry["sha256"],
+            "pageTextSha256": {"1": hashlib.sha256(b"Original text").hexdigest()},
+        }}}
+        manifest.with_name("ocr-policy.json").write_text(json.dumps(policy))
+        manifest.write_text(json.dumps(records))
+        metadata = manifest.read_bytes()
+        target.write_text(original.replace("Original text", "Human correction"))
+        changed = target.read_bytes()
+        result = self.run_script("extract", check=False)
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("Reviewed transcription protected", result.stderr)
+        self.assertEqual(target.read_bytes(), changed)
+        self.assertEqual(manifest.read_bytes(), metadata)
+        target.write_text(original)
+        self.set_source("Replacement raw source")
+        result = self.run_script("extract", check=False)
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("source SHA-256 changed", result.stderr)
+        self.assertEqual(target.read_text(), original)
+        self.assertEqual(manifest.read_bytes(), metadata)
+
+    def test_sparse_reviewed_extraction_refuses_replaced_source_blob(self):
+        manifest, records = self.cache()
+        entry = records[self.source]
+        target = self.root / entry["textPath"]
+        original = target.read_bytes()
+        entry["pages"][0].update(ocrStatus="source-reviewed", verifiedBy="image")
+        policy = {"sourceReviewedPages": {self.source: {
+            "sourceSha256": entry["sha256"],
+            "pageTextSha256": {"1": hashlib.sha256(b"Original text").hexdigest()},
+        }}}
+        manifest.with_name("ocr-policy.json").write_text(json.dumps(policy))
+        manifest.write_text(json.dumps(records))
+        self.git("add", "docs/text", self.source + ".md")
+        self.git("commit", "-qm", "Reviewed source")
+        self.set_source("Replacement raw source")
+        self.git("add", self.source)
+        self.git("commit", "-qm", "Replacement source")
+        self.sparsify()
+        result = self.run_script("extract", check=False)
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("staged source blob changed", result.stderr)
+        self.git("sparse-checkout", "disable")
+        self.assertEqual(target.read_bytes(), original)
+
     def test_wrong_adjacent_path_is_rejected(self):
         manifest, records = self.cache()
         records[self.source]["textPath"] = "grade-5/arabic/sources/unrelated.pdf.md"
