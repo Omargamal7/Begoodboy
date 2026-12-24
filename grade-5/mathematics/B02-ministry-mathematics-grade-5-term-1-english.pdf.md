@@ -4612,11 +4612,92 @@ Lesson 4: Identifying Numerical Patterns | 129
 
 ## PDF page 138
 
+UNIT 6 | CONCEPT 1
+# Evaluating Numerical Expressions and Patterns
 
+**3.**
+
+| Input | Output |
+|---|---|
+| 3 | 12 |
+| 6 | 24 |
+| 9 | 36 |
+| 12 | 48 |
+
+Rule:
+
+**4.**
+
+| Input | Output |
+|---|---|
+| 5 | 1 |
+| 10 | 2 |
+| 15 | 3 |
+| 20 | 4 |
+| 25 | 5 |
+
+Rule:
+
+**5.**
+
+| Number of Bicycles (Input) | Number of Wheels (Output) |
+|---|---|
+| 1 | 2 |
+| 2 | 4 |
+| 3 | 6 |
+| 4 | 8 |
+| 5 | 10 |
+
+Rule:
+
+**Challenge:**
+
+| Input | Output |
+|---|---|
+| 2 | 3 |
+| 4 | 7 |
+| 6 | 11 |
+| 8 | 15 |
+| 10 | 19 |
+
+Rule:
+
+[Image caption: Bicycle Wheels]
+
+130
 
 ## PDF page 139
 
+# CONNECT
 
+**Writing About Math** Look at the pattern and the two students' work. Then, respond to the prompt.
+
+Write a rule using a variable and explain your thinking.
+
+| Input | Output |
+|---|---|
+| 28 | 4 |
+| 35 | 5 |
+| 42 | 6 |
+| 49 | 7 |
+| 56 | 8 |
+
+**Yahia's Work**
+Rule: n x 7
+
+I think the rule is multiply by 7 because 4 x 7 = 28 and 5 x 7 = 35 and it works for each pair.
+
+**Walid's Work**
+Rule: n ÷ 7
+
+I think the rule is divide by 7 because 28 ÷ 7 = 4 and 35 ÷ 7 = 5 and it works for each pair.
+
+Which student is correct? Explain how you know your answer is correct.
+
+**Check Your Understanding**
+Follow your teacher's instructions to complete this activity.
+
+Lesson 4: Identifying Numerical Patterns | 131
 
 ## PDF page 140
 
