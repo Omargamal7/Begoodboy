@@ -17,7 +17,40 @@ the sky
 
 ## PDF page 4
 
+# Rhyme
 
+**4.** Say the words. Match the rhyming words
+
+blows go hill slow still
+
+A rhyming word is... (side box): The last word of a line in a poem rhymes with the last word in another line.
+
+**5.** Find these words in the poem. What is the rhyming scheme of the poem?
+
+a. The rhyming scheme is regular.
+
+b. The rhyming scheme isn't regular.
+
+## Clouds
+
+A White sheep, white sheep,
+
+B On a blue hill,
+
+A When the wind stops,
+
+B You all stand still.
+
+A When the wind blows,
+
+B You walk away slow.
+
+A White sheep, white sheep,
+
+B Where do you go?
+
+**A regular rhyming scheme**
+A rhyming scheme in a poem is regular if it has the same pattern in all of the poem. If the pattern is different, the poem doesn't have a regular rhyming scheme.
 
 ## PDF page 5
 
@@ -33,7 +66,16 @@ hill
 
 ## PDF page 6
 
+## 2 Read and check (✓) the lines where the words rhyme
 
+| No. | Word | Word | Check |
+|---|---|---|---|
+| 1 | sheep | sleep | ☑ |
+| 2 | cold | cloud | ☐ |
+| 3 | sky | buy | ☑ |
+| 4 | now | blow | ☐ |
+| 5 | land | stand | ☑ |
+| 6 | shoe | blue | ☑ |
 
 ## PDF page 7
 

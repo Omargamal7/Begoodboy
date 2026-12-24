@@ -15652,11 +15652,27 @@
       },
       {
         "page": 4,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "7 | A rhyming word is... | \"Rhyme\" (faded pink header on side box) | invented text",
+            "7 | (side box header) | \"Rhyme\" (faded pink, top of box) | missing text",
+            "11 | a. | a (no period visible) | mark",
+            "13 | b. | b (no period visible) | mark",
+            "13 | isn't (straight apostrophe) | isn’t (curly apostrophe) | mark"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 5,
@@ -15668,11 +15684,23 @@
       },
       {
         "page": 6,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "[header] | \"No. | Word | Word | Check\" (table header row) | not printed; the page has no column headings | invented text"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 7,
@@ -15698,7 +15726,10 @@
       }
     ],
     "pageMap": null,
-    "ocrPages": [],
+    "ocrPages": [
+      4,
+      6
+    ],
     "sourceBlob": "2d7b870e2cc6cd4bc79f763035782bd949d99b45"
   },
   "grade-5/english/toddle/worksheets/Gr. 5 Ministry Poetry_700548.pdf": {
