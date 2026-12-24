@@ -4,6 +4,7 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 
 ## GRADE-6
 ### Recent Class Announcements
+- **2026-12-24 · social-studies** — الاسبوع الخامس عشر / الصف السادس / دراسات اجتماعية
 - **2026-12-24 · science** — Weekly material covered
 - **2026-12-24 · mathematics** — Classwork & Homework Binder Submissions
 - **2026-12-24 · mathematics** — Primary 6G Math Update: Final Chapter 7 Lesson & Revision Schedule
@@ -15,7 +16,6 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 - **2026-12-12 · mathematics** — Weekly quiz 14 December
 - **2026-12-10 · science** — Weekly material covered
 - **2026-12-10 · arabic** — امتحان تجربة لمادة اللغة العربية يوم الثلاثاء 15/12
-- **2026-12-10 · arabic** — مراجعات اللغة العربية والتربية الإسلامية للفصل الدراسي الأول
 
 ### Attachments Not Saved (file type not archived)
 - **english** — Crossing the Creek (video/mp4)
