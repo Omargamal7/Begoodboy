@@ -629,7 +629,7 @@ def main():
     by_grade_subject = defaultdict(lambda: {"files": 0, "pages": 0})
     by_tier = defaultdict(lambda: {"files": 0, "pages": 0})
     by_reason = defaultdict(int)
-    skipped_policy = {"archived": 0, "excluded": 0, "textbook_on_demand": 0}
+    skipped_policy = {"archived": 0, "excluded": 0, "textbook_on_demand": 0, "deferred": 0}
     total_pages = 0
     skipped_reviewed = 0
 
@@ -644,6 +644,11 @@ def main():
         if args.subject and subject != args.subject:
             continue
         if args.source and source_rel != args.source and not source_rel.endswith(args.source):
+            continue
+
+        # Only a full, exact source request overrides a deferral.
+        if source_rel in (policy.get("deferredSources") or {}) and args.source != source_rel:
+            skipped_policy["deferred"] += 1
             continue
 
         # Tier-0 auto-skip policy (bypassed when user explicitly targets --source)
@@ -712,7 +717,7 @@ def main():
               + (" (image check only)" if args.check_only else "")
               + (f" image-check={check_provider}" if image_check else " image-check=off"))
         print(f"Queued: {len(queue)} files, {total_pages} pages" + (f" (capped to --limit {args.limit})" if args.limit else ""))
-        print(f"Tier-0 policy skipped files: archived={skipped_policy['archived']}, excluded={skipped_policy['excluded']}, textbooks_on_demand={skipped_policy['textbook_on_demand']}")
+        print(f"Tier-0 policy skipped files: archived={skipped_policy['archived']}, excluded={skipped_policy['excluded']}, textbooks_on_demand={skipped_policy['textbook_on_demand']}, deferred={skipped_policy['deferred']}")
         print("\nBy tier:")
         for t in sorted(by_tier):
             print(f"  Tier {t}: {by_tier[t]['files']:3d} files  {by_tier[t]['pages']:4d} pages")
