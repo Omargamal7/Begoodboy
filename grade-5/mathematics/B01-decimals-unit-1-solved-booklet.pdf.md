@@ -590,4 +590,32 @@ ASSESSMENT [illegible]
 
 ## PDF page 16
 
+2) Complete the following:
 
+[Blue handwritten entries are reproduced as written in the original answer blanks.]
+
+a. Six and six hundredths = 6.06
+
+b. There are 10 tenths in a whole 1
+
+c. The standard form of three and eighty-one hundredths is 3.81
+
+d. 3.7 = 37 tenths
+
+e. The word form of 2.12 is Two and twelve hundredth
+
+f. The unit form of 31.98 is 3 tens + 1 ones + 9 tenths + 8 hundredths
+
+3) Put (√) or (x):
+
+a) 0.06 = 6/10 (X) [Handwritten: → 0.60]
+
+b) 0.08 = 0.8 (X) [Handwritten 0 appended after 0.8]
+
+c) The place value of the digit 7 in the number 45,273 is Ones (X) [Crossed-out handwritten word unclear; handwritten: Tens]
+
+d) 6 + 0.1 + 0.02 = 6.102 (X) [Handwritten: 6.12]
+
+PRIMARY 5, FIRST TERM
+
+ASSESSMENTS 2021 [partially legible footer]

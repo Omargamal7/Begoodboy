@@ -874,7 +874,43 @@ Lesson    4                           Writing
 
 ## PDF page 18
 
+**Lesson 4 — Unit 1 — 18**
 
+**Tip!**
+
+When writing a recipe, organize the steps using *sequence* words like:
+
+*First, ... Then, ... After that, ..., Next,... Finally,....*
+
+**3** Let's practice sequence words using the Koshari recipe. Number the steps, then add the correct sequence word.
+
+a. ........................, make crispy onions: cut them into thin pieces and fry them. [ ]
+
+b. ........................, pour the red sauce all over it, and put the crispy onions on top. [ ]
+
+c. ........................, cook rice in a pot and pasta in another pot. Then boil lentils. [1]
+
+d. ........................, add spicy sauce at the end. [ ]
+
+e. ........................, put the rice in a bowl and add the pasta and lentils on top. [ ]
+
+f. ........................, fry some chopped garlic in oil and add tomato sauce. [ ]
+
+**4** Write a short paragraph explaining how to make your favorite food.
+
+*It can be something simple like a sandwich, salad, or difficult like Basbousa.*
+
+**Instructions**
+
+1. **Choose** your favorite food.
+2. **Think** about how it's made.
+   *What happens first? What comes next?*
+3. **Use sequencing words** to organize your steps.
+4. **Write** (30-40) words showing the steps.
+5. **Add a title**: "How to Make (Your food name)"
+6. **Glue** or **draw** a picture of your favorite food.
+
+[Photo: a sandwich, green salad, fruit bowl, bowl of mixed food, and a slice of bread with spread.]
 
 ## PDF page 19
 
@@ -1450,7 +1486,47 @@ Think
 
 ## PDF page 32
 
+Unit 2
 
+**Lesson 3**
+
+**3** Match the words to their definitions.
+
+1. organ
+2. blood vessels
+3. fist
+4. oxygen
+5. nutrients
+
+a. tubes that carry blood through the body
+b. substances that give us energy and help our bodies grow.
+c. a body part that does a job
+d. a gas that we breathe
+e. a hand when it is tightly closed
+
+**4** Read and write T (True) or F (False).
+
+1. The heart is about the size of your fist. ( )
+2. Blood carries waste products like carbon dioxide. ( )
+3. Water is bad for the heart. ( )
+4. Blood vessels are like large tubes. ( )
+
+**5** Read, think, and answer.
+
+1. What does the heart pump into the body?
+2. Where is the heart located in our bodies?
+3. How can we keep our heart healthy?
+
+**6** Work in groups. Explain.
+
+How do good habits protect our hearts?
+Share your ideas with the class.
+
+........................................................
+........................................................
+........................................................
+
+32
 
 ## PDF page 33
 
@@ -2169,7 +2245,36 @@ Lesson                        2
 
 ## PDF page 48
 
+# Lesson 3 Story Time
+## The Two Frogs
 
+**Unit 3**
+
+**1** 🔍 Look at the pictures and answer.
+
+> How do changes in weather affect our daily lives?
+
+[Four tree photographs: top left snowy scene; top right green foliage; bottom left pink blossoms; bottom right orange foliage.]
+
+**2** 📙 Read, look, and number.
+
+1. A pond is an area of water, usually smaller than a lake.
+2. A well is a deep hole dug in the ground to find water.
+3. Flies are small insects with two thin, small wings.
+
+a. [Picture: stone circular opening with a suspended bucket] ☐
+b. [Picture: body of water surrounded by greenery and mountains] ☐
+c. [Picture: two winged insects] ☐
+
+**3** Match the words to their meanings.
+
+1. **safely**
+2. **leap**
+
+a. to jump high and far in one big movement
+b. protected from danger
+
+48
 
 ## PDF page 49
 
@@ -3382,7 +3487,47 @@ Lesson                    4
 
 ## PDF page 74
 
+# Lesson 5
 
+## Think and Create
+
+### Research
+
+**Unit 4**
+
+## Learn!
+
+### Why Do We Research Anything?
+
+That's easy! We research to learn something new–something we didn't know before.
+
+## Steps
+
+*Look at the model, below.*
+
+| Here are four easy steps to get you started. | Example |
+|---|---|
+| 1. Pick a topic. | 1. The Pyramids. |
+| 2. Ask a question (?) | 2. When were they built? |
+| 3. Look for information. | 3. Built between 2600 and 2500 BC, in Giza. Khofu, Khafre, Menkaure. |
+| 4. Organize what you find. | 4. List the information in complete sentences. |
+
+**1** Now, it's your turn. Research: The Platypus.
+
+## My Research
+
+- **Topic:** The Platypus
+- **Ask a question:** ........................................................
+- **Look for information:** ........................................................
+........................................................
+........................................................
+- **Organize what you find:** *(What new thing did you learn?)* ........................................................
+........................................................
+........................................................
+........................................................
+........................................................
+
+74
 
 ## PDF page 75
 
@@ -3886,7 +4031,33 @@ Lesson   3
 
 ## PDF page 86
 
+**Lesson 3** Pronunciation **Unit 5**
 
+**1 Read and learn.**
+
+A **prefix** is a group of letters that is added **before a word** to change its meaning.
+
+- The prefix **"dis-"** means **"not"**.
+- The prefix **"bi-"** means **"two"**.
+- The prefix **"mis-"** means **"wrongly"**.
+- If the base word has one syllable, the *stress* is on the base word.
+- If the base word has two syllables, the stress is often on the prefix.
+
+**2 Listen, repeat, and underline the stressed syllable in the words in bold.**
+
+1. [Picture: a notepad with the printed word "ncessary" underlined in red.] I always **misspell** the word "necessary".
+2. [Picture: a pair of glasses on a sofa.] I often **misplace** my glasses.
+3. [Picture: a girl riding a bicycle.] I rode my **bicycle** to the park yesterday.
+4. [Picture: a boy holding a football, frowning.] He **dislikes** playing football.
+
+**3 Complete the sentences using the words in Exercise 2.**
+
+1. My old ................ was red.
+2. I ................ my book. Now, I can't find it.
+3. She ................ traveling by plane. she is scared of heights.
+4. Check your homework so you don't ................ any words.
+
+86
 
 ## PDF page 87
 
@@ -4475,7 +4646,43 @@ Story
 
 ## PDF page 103
 
+## Story
 
+**9 Read and number the pictures.**
+
+1 Billie saw alligators, turtles, and birds and learned how they survive.
+
+2 Billie's family believed that the wind, the water, and the animals all had something to teach.
+
+3 The swamp was full of strange sounds, and Billie wished she was back home.
+
+4 Billie learned how to catch fish and make a fire.
+
+[Pictures, top to bottom, with empty numbering circles:]
+
+○ [Girl standing with her hands held in front of her in a waterside landscape, a canoe behind her.]
+
+○ [Girl kneeling by the water, holding a long stick.]
+
+○ [Girl kneeling by the water beside an orange fire, holding a long stick.]
+
+○ [Three people inside a tent-like shelter.]
+
+**10 Answer questions about the story.**
+
+1. Where did Billie Wind live?
+........................................................
+
+2. How did Billie feel when she was alone in the Everglades?
+........................................................
+
+3. What lesson did Billie learn from nature?
+........................................................
+
+4. Why did the elders send Billie into the Everglades?
+........................................................
+
+103
 
 ## PDF page 104
 
