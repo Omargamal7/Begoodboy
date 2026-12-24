@@ -1,5 +1,7 @@
 """Exercise the production Vision OCR CLI offline with fixture sources."""
 import hashlib
+import io
+from contextlib import redirect_stdout
 import json
 from pathlib import Path
 import tempfile
@@ -55,6 +57,27 @@ class VisionQueueTest(unittest.TestCase):
                     ocr.main()
                 self.assertEqual(exit_error.exception.code, expected_exit)
         return json.loads(self.manifest_file.read_text()), request.call_count
+
+    def test_deferred_sources_only_reenter_queue_on_exact_request(self):
+        first, second, other = (self.add(x) for x in ("one", "two", "other"))
+        policy = {"deferredSources": {first: "Deferred", second: "Deferred"}}
+        for options, queued, deferred in (
+            ((), 1, 2),
+            (("--force",), 1, 2),
+            (("--source", "one.pdf"), 0, 1),
+            (("--source", first), 1, 0),
+        ):
+            with self.subTest(options=options):
+                out = io.StringIO()
+                with redirect_stdout(out):
+                    result, calls = self.invoke(None, "--dry-run", *options, policy=policy)
+                self.assertIn(f"deferred={deferred}", out.getvalue())
+                if queued:
+                    self.assertIn(f"Queued: {queued} files, {queued} pages", out.getvalue())
+                else:
+                    self.assertNotIn("Queued: 1 files", out.getvalue())
+                self.assertEqual(calls, 0)
+                self.assertEqual(result, self.manifest)
 
     def review_policy(self, rel, *, source_sha=None, text="native"):
         return {"sourceReviewedPages": {rel: {
@@ -329,6 +352,54 @@ class VisionQueueTest(unittest.TestCase):
         self.assertEqual(first["reasons"], ["image-diff", "verify-ocr"])
         self.assertEqual(second, self.manifest[a]["pages"][1])
         self.assertIn(self.PAGE_TEXT, md.read_text())
+
+    def test_school_dialogue_is_not_a_model_refusal(self):
+        passages = [
+            "Now, I can't find it.",
+            "I can't wait until summer.",
+            "I cannot swim.",
+            "I'm unable to read without my glasses.",
+            "I apologize, but I was late.",
+            "My friend said, ‘I can’t go.’",
+        ]
+        for passage in passages:
+            with self.subTest(passage=passage):
+                self.assertEqual(ocr.validate_ocr_output(passage, "english"), (True, []))
+        batch = "=== PAGE 86 ===\n" + passages[0] + "\n=== PAGE 87 ===\n" + passages[1]
+        self.assertEqual(ocr.split_batch(batch, [86, 87]),
+                         {86: passages[0], 87: passages[1]})
+
+    def test_model_refusal_remains_rejected(self):
+        refusals = [
+            "I cannot transcribe this page.",
+            "I can't read the attached image.",
+            "Unable to read this document.",
+            "As an AI language model, I am unable to access the provided image.",
+            "I apologize, but I cannot provide a transcription.",
+            "I'm sorry, but I can’t fulfill this request.",
+            "I'm sorry, but I can't provide the full copyrighted text.",
+            "I cannot reproduce this copyrighted passage.",
+            "I’m unable to provide the requested transcription.",
+        ]
+        for refusal in refusals:
+            with self.subTest(refusal=refusal):
+                self.assertEqual(ocr.validate_ocr_output(refusal, "english"),
+                                 (False, ["refusal-boilerplate"]))
+                batch = "=== PAGE 1 ===\nSchool dialogue\n=== PAGE 2 ===\n" + refusal
+                self.assertIsNone(ocr.split_batch(batch, [1, 2]))
+
+    def test_structured_provider_refusal_is_not_accepted(self):
+        gemini = {"candidates": [{"finishReason": "SAFETY",
+                                  "content": {"parts": [{"text": "partial text"}]}}]}
+        claude = {"stop_reason": "refusal", "content": [{"type": "text", "text": "partial text"}]}
+        for caller, response in ((ocr.call_gemini, gemini), (ocr.call_claude, claude)):
+            with self.subTest(caller=caller), patch.object(ocr, "_post_json_with_retry",
+                                                        return_value=response):
+                with self.assertRaises(RuntimeError):
+                    caller(b"image", "image/png", "test-model", "test-key")
+        with self.assertRaises(RuntimeError):
+            ocr.parse_cli_result(json.dumps({"type": "result", "subtype": "error",
+                                            "is_error": True, "result": "partial text"}))
 
     def test_cli_accepts_single_object_or_one_terminal_result(self):
         ok = {"type": "result", "subtype": "success", "is_error": False, "result": "page text"}

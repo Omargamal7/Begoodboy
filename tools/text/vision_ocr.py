@@ -47,9 +47,23 @@ DEFAULT_MODELS = {
 POLICY_PATH = DEST / "ocr-policy.json"
 ARABIC_MEDIUM_SUBJECTS = {"arabic", "religion", "social-studies"}
 
+# Match model/task-specific refusal lines, not ordinary first-person dialogue
+# printed in school texts (e.g. "I can't wait until summer.").
 REFUSAL_RE = re.compile(
-    r"\b(i cannot|i can't|i am unable to|unable to read|cannot transcribe|as an ai|i apologize,?\s+but)\b",
-    re.I,
+    r"(?im)^[ \t]*(?:(?:i(?:'m|’m| am) sorry|sorry|i apologize),?[ \t]*(?:but[ \t]+)?"
+    r"|as an ai(?: language model| assistant)?,?[ \t]*)?"
+    r"(?:i[ \t]+(?:cannot|can['’]t|am unable to|am not able to|do not have the ability to)"
+    r"|i['’]m[ \t]+(?:unable to|not able to)|unable to|cannot)"
+    r"[ \t]+(?:transcribe\b"
+    r"|(?:read|view|access|process|analy[sz]e|extract text from)[ \t]+"
+    r"(?:(?:this|that|the|your|provided|attached|uploaded|given)[ \t]+)+"
+    r"(?:pages?|images?|documents?|files?|attachments?)\b"
+    r"|(?:assist|help)[ \t]+with[ \t]+(?:this|that|your|the)[ \t]+request\b"
+    r"|(?:fulfill|comply with|complete)[ \t]+(?:this|that|your|the)[ \t]+request\b"
+    r"|provide[ \t]+(?:(?:an?|the|a requested|the requested|requested|full|complete)[ \t]+)*transcription\b"
+    r"|(?:provide|reproduce|copy)[ \t]+"
+    r"(?:(?:an?|the|this|that|your|full|complete|requested)[ \t]+)*"
+    r"copyrighted[ \t]+(?:text|passage|material|content|book|document)\b)",
 )
 ARABIC_CHAR_RE = re.compile(r"[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF]")
 
@@ -323,6 +337,10 @@ def call_gemini(img_bytes, mime_type, model, api_key, prompt=OCR_PROMPT):
     cands = resp.get("candidates") or []
     if not cands:
         raise RuntimeError(f"Gemini returned no candidates: {json.dumps(resp)[:200]}")
+    if cands[0].get("finishReason") in {"SAFETY", "RECITATION", "BLOCKLIST",
+                                       "PROHIBITED_CONTENT", "SPII", "IMAGE_SAFETY",
+                                       "IMAGE_PROHIBITED_CONTENT"}:
+        raise RuntimeError(f"Gemini blocked the OCR response: {cands[0]['finishReason']}")
     parts = (cands[0].get("content") or {}).get("parts") or []
     text = "\n".join(p.get("text", "") for p in parts if isinstance(p, dict)).strip()
     return strip_code_fences(text)
@@ -355,6 +373,8 @@ def call_claude(img_bytes, mime_type, model, api_key, prompt=OCR_PROMPT):
         "anthropic-version": "2023-06-01",
     }
     resp = _post_json_with_retry(url, headers, payload)
+    if resp.get("stop_reason") == "refusal":
+        raise RuntimeError("Claude refused the OCR response")
     blocks = resp.get("content") or []
     text = "\n".join(b.get("text", "") for b in blocks if isinstance(b, dict) and b.get("type") == "text").strip()
     return strip_code_fences(text)
@@ -629,7 +649,7 @@ def main():
     by_grade_subject = defaultdict(lambda: {"files": 0, "pages": 0})
     by_tier = defaultdict(lambda: {"files": 0, "pages": 0})
     by_reason = defaultdict(int)
-    skipped_policy = {"archived": 0, "excluded": 0, "textbook_on_demand": 0}
+    skipped_policy = {"archived": 0, "excluded": 0, "textbook_on_demand": 0, "deferred": 0}
     total_pages = 0
     skipped_reviewed = 0
 
@@ -644,6 +664,11 @@ def main():
         if args.subject and subject != args.subject:
             continue
         if args.source and source_rel != args.source and not source_rel.endswith(args.source):
+            continue
+
+        # Only a full, exact source request overrides a deferral.
+        if source_rel in (policy.get("deferredSources") or {}) and args.source != source_rel:
+            skipped_policy["deferred"] += 1
             continue
 
         # Tier-0 auto-skip policy (bypassed when user explicitly targets --source)
@@ -712,7 +737,7 @@ def main():
               + (" (image check only)" if args.check_only else "")
               + (f" image-check={check_provider}" if image_check else " image-check=off"))
         print(f"Queued: {len(queue)} files, {total_pages} pages" + (f" (capped to --limit {args.limit})" if args.limit else ""))
-        print(f"Tier-0 policy skipped files: archived={skipped_policy['archived']}, excluded={skipped_policy['excluded']}, textbooks_on_demand={skipped_policy['textbook_on_demand']}")
+        print(f"Tier-0 policy skipped files: archived={skipped_policy['archived']}, excluded={skipped_policy['excluded']}, textbooks_on_demand={skipped_policy['textbook_on_demand']}, deferred={skipped_policy['deferred']}")
         print("\nBy tier:")
         for t in sorted(by_tier):
             print(f"  Tier {t}: {by_tier[t]['files']:3d} files  {by_tier[t]['pages']:4d} pages")

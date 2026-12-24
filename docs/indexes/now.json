@@ -3,7 +3,7 @@
   "weekStart": "2026-12-20",
   "grades": {
     "grade-5": {
-      "lastFeedChange": "2026-12-24T12:13:49Z",
+      "lastFeedChange": "2026-12-24T13:14:09Z",
       "staleWarning": false,
       "newestNote": {
         "title": "Weekly Material Covered",
@@ -89,31 +89,30 @@
       "upcomingAssessments": [],
       "newestObservedCourseNotes": [
         {
-          "title": "Gr. 5 Ministry Poetry Model Answers",
+          "title": "Gr. 5 Weekly Outline Term 1 Week 14",
           "subject": "Prim5 A English AL",
-          "date": "2026-12-22T18:15:41.000Z",
+          "date": "2026-12-24T13:15:36.000Z",
           "dateSource": "first observed in Git",
-          "sourcePath": "grade-5/english/toddle/worksheets/Gr. 5 Ministry Poetry Model Answers_700547.pdf",
-          "docTextPath": "grade-5/english/toddle/worksheets/Gr. 5 Ministry Poetry Model Answers_700547.pdf.md",
+          "sourcePath": "grade-5/english/toddle/week-14/Gr. 5 Weekly Outline Term 1 Week 14_965518.pdf",
+          "docTextPath": "grade-5/english/toddle/week-14/Gr. 5 Weekly Outline Term 1 Week 14_965518.pdf.md",
           "docTextLine": 1,
           "needsManualSourceUpload": false,
-          "needsVerification": true,
-          "hasExtraction": true
-        },
-        {
-          "title": "Gr. 5 Ministry Poetry",
-          "subject": "Prim5 A English AL",
-          "date": "2026-12-22T18:15:41.000Z",
-          "dateSource": "first observed in Git",
-          "sourcePath": "grade-5/english/toddle/worksheets/Gr. 5 Ministry Poetry_700548.pdf",
-          "docTextPath": "grade-5/english/toddle/worksheets/Gr. 5 Ministry Poetry_700548.pdf.md",
-          "docTextLine": 1,
-          "needsManualSourceUpload": false,
-          "needsVerification": true,
+          "needsVerification": false,
           "hasExtraction": true
         }
       ],
       "recentCourseNotes": [
+        {
+          "title": "Gr. 5 Weekly Outline Term 1 Week 14",
+          "course": "Prim5 A English AL",
+          "date": "2026-12-24T13:15:36.000Z",
+          "sourcePath": "grade-5/english/toddle/week-14/Gr. 5 Weekly Outline Term 1 Week 14_965518.pdf",
+          "docTextPath": "grade-5/english/toddle/week-14/Gr. 5 Weekly Outline Term 1 Week 14_965518.pdf.md",
+          "docTextLine": 1,
+          "hasExtraction": true,
+          "needsManualSourceUpload": false,
+          "needsVerification": false
+        },
         {
           "title": "Gr. 5 Ministry Poetry Model Answers",
           "course": "Prim5 A English AL",
@@ -209,52 +208,48 @@
           "hasExtraction": true,
           "needsManualSourceUpload": false,
           "needsVerification": false
-        },
-        {
-          "title": "Gr. 5 Weekly Outline Term 1 Week 13",
-          "course": "Prim5 A English AL",
-          "date": "2026-12-17T16:14:31.000Z",
-          "sourcePath": "grade-5/english/toddle/week-13/Gr. 5 Weekly Outline Term 1 Week 13_730918.pdf",
-          "docTextPath": "grade-5/english/toddle/week-13/Gr. 5 Weekly Outline Term 1 Week 13_730918.pdf.md",
-          "docTextLine": 1,
-          "hasExtraction": true,
-          "needsManualSourceUpload": false,
-          "needsVerification": false
         }
       ]
     },
     "grade-6": {
-      "lastFeedChange": "2026-12-24T11:14:24Z",
+      "lastFeedChange": "2026-12-24T13:14:18Z",
       "staleWarning": false,
       "newestNote": {
-        "title": "Primary 6G Math Update: Final Chapter 7 Lesson & Revision Schedule",
-        "date": "2026-12-24T11:06:58.537Z",
+        "title": "Weekly material covered",
+        "date": "2026-12-24T13:05:55.235Z",
         "dateSource": "publishedAt",
-        "subject": "mathematics",
-        "fullText": "Dear Parents of Class 6G, I hope you are doing well. According to the scope and sequence shared by the Ministry of Education, today ( Thursday, December 24 ) was scheduled as our final day of new instruction before starting our revision sessions next week. However, as only six students attended class today, I decided not to introduce the final part of Chapter 7 so that no one misses out. Instead, I will cover the remaining section of Chapter 7 on Sunday, December 27 , before we transition into full revision. Note: Mrs. Samar Hamdy joined today’s class and covered the range rule and introduced outliers during revision for the attending students. Thank you for your continued support and cooperation. Best regards, Ms. Mona Gehad",
+        "subject": "science",
+        "fullText": "Revision",
         "docTextPath": "grade-6/updates.json",
         "docTextLine": 10
       },
       "selectionRule": "Newest subject-specific dated academic announcement, otherwise newest observed course batch. Tied course items are listed together. Literal newest feed announcement is in newestDatedAnnouncement.",
       "newestDatedAnnouncement": {
-        "title": "Primary 6G Math Update: Final Chapter 7 Lesson & Revision Schedule",
-        "date": "2026-12-24T11:06:58.537Z",
+        "title": "Weekly material covered",
+        "date": "2026-12-24T13:05:55.235Z",
         "dateSource": "publishedAt",
-        "subject": "mathematics",
-        "fullText": "Dear Parents of Class 6G, I hope you are doing well. According to the scope and sequence shared by the Ministry of Education, today ( Thursday, December 24 ) was scheduled as our final day of new instruction before starting our revision sessions next week. However, as only six students attended class today, I decided not to introduce the final part of Chapter 7 so that no one misses out. Instead, I will cover the remaining section of Chapter 7 on Sunday, December 27 , before we transition into full revision. Note: Mrs. Samar Hamdy joined today’s class and covered the range rule and introduced outliers during revision for the attending students. Thank you for your continued support and cooperation. Best regards, Ms. Mona Gehad",
+        "subject": "science",
+        "fullText": "Revision",
         "docTextPath": "grade-6/updates.json",
         "docTextLine": 10
       },
       "newestDatedAcademicAnnouncement": {
-        "title": "Primary 6G Math Update: Final Chapter 7 Lesson & Revision Schedule",
-        "date": "2026-12-24T11:06:58.537Z",
+        "title": "Weekly material covered",
+        "date": "2026-12-24T13:05:55.235Z",
         "dateSource": "publishedAt",
-        "subject": "mathematics",
-        "fullText": "Dear Parents of Class 6G, I hope you are doing well. According to the scope and sequence shared by the Ministry of Education, today ( Thursday, December 24 ) was scheduled as our final day of new instruction before starting our revision sessions next week. However, as only six students attended class today, I decided not to introduce the final part of Chapter 7 so that no one misses out. Instead, I will cover the remaining section of Chapter 7 on Sunday, December 27 , before we transition into full revision. Note: Mrs. Samar Hamdy joined today’s class and covered the range rule and introduced outliers during revision for the attending students. Thank you for your continued support and cooperation. Best regards, Ms. Mona Gehad",
+        "subject": "science",
+        "fullText": "Revision",
         "docTextPath": "grade-6/updates.json",
         "docTextLine": 10
       },
       "pendingAssessmentNotices": [
+        {
+          "noticeRef": "grade-6/updates.json",
+          "noticeId": "462850626003441225",
+          "title": "Classwork & Homework Binder Submissions",
+          "scopeSummary": "Dear Parents of Primary 6C, 6F, and 6G, I hope you are doing well. Please note that any student who was absent and has not yet received a grade for their classwork or homework binder must bring their binders next week so their continuous assessment (coursework) grades can be recorded. For students who have missing work or deductions in their classwork or homework binders, they are welcome to complete any unfinished pages over the weekend. I will be able to update grades next week, no later than Tuesday, December 29 . Thank you for your cooperation and support. Best regards, Ms. Mona Gehad",
+          "needsVerification": true
+        },
         {
           "noticeRef": "grade-6/updates.json",
           "noticeId": "460184408561845225",
@@ -310,31 +305,30 @@
       "upcomingAssessments": [],
       "newestObservedCourseNotes": [
         {
-          "title": "Gr. 6 Ministry Poetry Model Answers",
+          "title": "Gr. 6 Weekly Outline Term 1 Week 14",
           "subject": "Prim6 G English AL",
-          "date": "2026-12-22T18:15:41.000Z",
+          "date": "2026-12-24T13:15:36.000Z",
           "dateSource": "first observed in Git",
-          "sourcePath": "grade-6/english/toddle/worksheets/Gr. 6 Ministry Poetry Model Answers_011893.pdf",
-          "docTextPath": "grade-6/english/toddle/worksheets/Gr. 6 Ministry Poetry Model Answers_011893.pdf.md",
+          "sourcePath": "grade-6/english/toddle/week-14/Gr. 6 Weekly Outline Term 1 Week 14_908785.pdf",
+          "docTextPath": "grade-6/english/toddle/week-14/Gr. 6 Weekly Outline Term 1 Week 14_908785.pdf.md",
           "docTextLine": 1,
           "needsManualSourceUpload": false,
-          "needsVerification": true,
-          "hasExtraction": true
-        },
-        {
-          "title": "Gr. 6 Ministry Poetry",
-          "subject": "Prim6 G English AL",
-          "date": "2026-12-22T18:15:41.000Z",
-          "dateSource": "first observed in Git",
-          "sourcePath": "grade-6/english/toddle/worksheets/Gr. 6 Ministry Poetry_011894.pdf",
-          "docTextPath": "grade-6/english/toddle/worksheets/Gr. 6 Ministry Poetry_011894.pdf.md",
-          "docTextLine": 1,
-          "needsManualSourceUpload": false,
-          "needsVerification": true,
+          "needsVerification": false,
           "hasExtraction": true
         }
       ],
       "recentCourseNotes": [
+        {
+          "title": "Gr. 6 Weekly Outline Term 1 Week 14",
+          "course": "Prim6 G English AL",
+          "date": "2026-12-24T13:15:36.000Z",
+          "sourcePath": "grade-6/english/toddle/week-14/Gr. 6 Weekly Outline Term 1 Week 14_908785.pdf",
+          "docTextPath": "grade-6/english/toddle/week-14/Gr. 6 Weekly Outline Term 1 Week 14_908785.pdf.md",
+          "docTextLine": 1,
+          "hasExtraction": true,
+          "needsManualSourceUpload": false,
+          "needsVerification": false
+        },
         {
           "title": "Gr. 6 Ministry Poetry Model Answers",
           "course": "Prim6 G English AL",
@@ -362,7 +356,7 @@
           "course": "prim6 G Computer",
           "date": "2026-12-21T18:15:33.000Z",
           "docTextPath": "grade-6/updates.json",
-          "docTextLine": 1397,
+          "docTextLine": 1417,
           "hasExtraction": false,
           "needsManualSourceUpload": false,
           "needsVerification": true
@@ -428,17 +422,6 @@
           "date": "2026-12-17T16:14:31.000Z",
           "sourcePath": "grade-6/english/toddle/week-13/Gr. 6 Weekly Outline Term 1 Week 13_464429.pdf",
           "docTextPath": "grade-6/english/toddle/week-13/Gr. 6 Weekly Outline Term 1 Week 13_464429.pdf.md",
-          "docTextLine": 1,
-          "hasExtraction": true,
-          "needsManualSourceUpload": false,
-          "needsVerification": false
-        },
-        {
-          "title": "Look Say Cover Write Check organizer- Spelling Bee Round 1 Grade 6 List- 26-27",
-          "course": "Prim6 G English AL",
-          "date": "2026-12-17T07:14:17.000Z",
-          "sourcePath": "grade-6/english/toddle/general/Look Say Cover Write Check organizer- Spelling Bee Round 1 Grade 6 List- 26-27_536702.pdf",
-          "docTextPath": "grade-6/english/toddle/general/Look Say Cover Write Check organizer- Spelling Bee Round 1 Grade 6 List- 26-27_536702.pdf.md",
           "docTextLine": 1,
           "hasExtraction": true,
           "needsManualSourceUpload": false,
