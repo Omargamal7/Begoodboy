@@ -47,9 +47,20 @@ DEFAULT_MODELS = {
 POLICY_PATH = DEST / "ocr-policy.json"
 ARABIC_MEDIUM_SUBJECTS = {"arabic", "religion", "social-studies"}
 
+# Match model/task-specific refusal lines, not ordinary first-person dialogue
+# printed in school texts (e.g. "I can't wait until summer.").
 REFUSAL_RE = re.compile(
-    r"\b(i cannot|i can't|i am unable to|unable to read|cannot transcribe|as an ai|i apologize,?\s+but)\b",
-    re.I,
+    r"(?im)^[ \t]*(?:(?:i(?:'m|’m| am) sorry|sorry|i apologize),?[ \t]*(?:but[ \t]+)?"
+    r"|as an ai(?: language model| assistant)?,?[ \t]*)?"
+    r"(?:i[ \t]+(?:cannot|can['’]t|am unable to|am not able to|do not have the ability to)"
+    r"|i['’]m[ \t]+(?:unable to|not able to)|unable to|cannot)"
+    r"[ \t]+(?:transcribe\b"
+    r"|(?:read|view|access|process|analy[sz]e|extract text from)[ \t]+"
+    r"(?:(?:this|that|the|your|provided|attached|uploaded|given)[ \t]+)+"
+    r"(?:pages?|images?|documents?|files?|attachments?)\b"
+    r"|(?:assist|help)[ \t]+with[ \t]+(?:this|that|your|the)[ \t]+request\b"
+    r"|(?:fulfill|comply with|complete)[ \t]+(?:this|that|your|the)[ \t]+request\b"
+    r"|provide[ \t]+(?:an?[ \t]+|the[ \t]+)?transcription\b)",
 )
 ARABIC_CHAR_RE = re.compile(r"[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF]")
 
@@ -323,6 +334,10 @@ def call_gemini(img_bytes, mime_type, model, api_key, prompt=OCR_PROMPT):
     cands = resp.get("candidates") or []
     if not cands:
         raise RuntimeError(f"Gemini returned no candidates: {json.dumps(resp)[:200]}")
+    if cands[0].get("finishReason") in {"SAFETY", "RECITATION", "BLOCKLIST",
+                                       "PROHIBITED_CONTENT", "SPII", "IMAGE_SAFETY",
+                                       "IMAGE_PROHIBITED_CONTENT"}:
+        raise RuntimeError(f"Gemini blocked the OCR response: {cands[0]['finishReason']}")
     parts = (cands[0].get("content") or {}).get("parts") or []
     text = "\n".join(p.get("text", "") for p in parts if isinstance(p, dict)).strip()
     return strip_code_fences(text)
@@ -355,6 +370,8 @@ def call_claude(img_bytes, mime_type, model, api_key, prompt=OCR_PROMPT):
         "anthropic-version": "2023-06-01",
     }
     resp = _post_json_with_retry(url, headers, payload)
+    if resp.get("stop_reason") == "refusal":
+        raise RuntimeError("Claude refused the OCR response")
     blocks = resp.get("content") or []
     text = "\n".join(b.get("text", "") for b in blocks if isinstance(b, dict) and b.get("type") == "text").strip()
     return strip_code_fences(text)
