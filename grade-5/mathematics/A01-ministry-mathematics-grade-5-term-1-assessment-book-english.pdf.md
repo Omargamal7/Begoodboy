@@ -64,7 +64,47 @@ an ambitious educational vision for the future of education in our beloved count
 
 ## PDF page 5
 
+Primary Five — Mathematics
 
+Unit : One
+
+Lesson One: Decimals to the Thousandths Place — Week ............... Date: / /
+
+Class performance
+
+**Activity (1): Adventure of Color:**
+Color according to the given decimal fraction
+
+0.24 [a 10×10 grid]  
+0.6 [a grid of 10 vertical strips]
+
+**Activity (2): Four in Four:**
+In front of you a set of number cards, share with your classmate by using all the cards to find:
+
+[Cards: 5, 4, •, 7, 2]
+
+a) Four decimal numbers, each of four digits, containing two decimal digits.
+b) Take turns with your colleague read the numbers formed in front of the teacher.
+
+**Activity (3): The Fun World of Colors:**
+In cooperation with your group members, color the fraction or the decimal number according to the color written in verbal form:
+
+| Five and forty-two thousandths | Four and fifty-two thousandths | Two hundred and forty-five thousandths |
+|---|---|---|
+
+[Boxes: 4.052, 0.245, 5.024]
+
+Home performance: ( Home Work )
+
+**Answer the following questions:**
+(1) Write the decimal fraction 0.392 in verbal form.
+(2) Write the fraction 528/1,000 as a decimal fraction.
+(3) Write each of the following ordinary fractions as a decimal fraction:
+a) 5/10  b) 52/100  c) 254/1,000  d) 1,125/1,000
+(4) Write the number ninehundred twenty-three thousandths, in standard form.
+(5) Hossam says that the decimal fraction 0.360 is equal to the decimal fraction 0.36, Do you agree with him? Explain your answer.
+
+4 — First Term
 
 ## PDF page 6
 
@@ -167,11 +207,113 @@ Answer the following questions:
 
 ## PDF page 8
 
+Mathematics
 
+Performances and Assessments
+
+# Week ....... - Weekly Assessment
+
+**Model (A)**
+
+**First: Choose the correct answer from those given:**
+
+1) 2.735 = 2 + ......+ 0.03 + 0.005
+
+a) 70  b) 7  c) 0.7  d) 0.07
+
+**Second: Answer the following questions:**
+
+2) Decompose the decimal number:
+
+a) 0.392  b) 6.923
+
+3) Write each of the following numbers in a decimal form:
+
+a) 4/10  b) 57/100
+
+4) What would happen to the value of the digit 9 if the number 3.29 multiplied by 100?
+
+5) Write the decimal number 4.205 in word form.
+
+**Model (B)**
+
+**First: Choose the correct answer from those given:**
+
+1) 125.47 = 125 + ......
+
+a) 47  b) 7  c) 4  d) 0.47
+
+**Second: Answer the following questions:**
+
+2) Decompose the decimal number:
+
+a) 0.825  b) 7.543
+
+3) Write each of the following numbers in a decimal form:
+
+a) 5/10  b) 92/100
+
+4) What would happen to the value of the digit 2 if the number 82.43 divided by 10?
+
+5) Write the decimal number 5.304 in word form.
+
+First Term
+
+7
 
 ## PDF page 9
 
+Primary Five — Mathematics
 
+Model (C)
+
+**First: Choose the correct answer from those given:**
+
+1) 34.65 = .......... + 0.65
+
+a) 34  b) 4  c) 3  d) 0.34
+
+**Second: Answer the following questions:**
+
+2) Decompose the decimal number:
+
+a) 0.741  b) 25.461
+
+3) Write each of the following numbers in a decimal form:
+
+a) 6/10  b) 43/100
+
+4) What would happen to the value of the digit 4 if the number 2.48 multiplied by 10?
+
+5) Write the decimal number 6.203 in word form.
+
+Lesson Four: Comparing Decimals
+
+Week ...............  Date: / /
+
+Class performance
+
+**Activity (1): Friends' Jumps:**
+
+The following table represents the distances that a group of students jump in P.E. session. Share it with your colleague to find:
+
+| Student | Ahmed | Khadiga | Asmaa | Ali | Omar |
+|---|---|---|---|---|---|
+| Length in meter | 2.059 | 1.9 | 1.75 | 1.900 | 2 |
+
+1) Which of them jumps the longest distance inside the group?
+
+2) Which of them jumps the shortest distance Asmaa or Khadiga?
+
+3) The teacher gives Khadiga and Ali the same prize. Why?
+
+**Activity (2): Fun Comparison:**
+
+In collaboration with your classmates in the group, write the decimal numbers that are represented by the given charts, then use one of the two cards [ > ] [ < ] to compare between them.
+
+8
+
+First Term
 
 ## PDF page 10
 
@@ -343,19 +485,209 @@ Mathematics                                                         Performances
 
 ## PDF page 13
 
+Primary Five                       Mathematics
 
+3) Round the number 9.543 to the nearest hundredths
+4) Round the number 7.96 to the nearest unit
+5) Find the estimation of the addition of the following decimal numbers using the first digit from the left strategy: 63.38 + 47.12
+
+Lesson Seven : Modeling Decimal Addition    Week ..............  Date: / /
+
+Class performance
+
+**Activity (1): Magic Fractions Colors:**
+There are two colored decimals. Write these numbers in the following place value chart.
+
+| Ones | . | Decimals |
+|---|---|---|
+| H / T / O | . | Tenths / Hundredths / Thousandths |
+| | . | |
+| | . | |
+
+**Activity (2): Story of Change:**
+Share with your classmates coloring the following empty model to add the following decimal numbers, then present your work to your teacher:
+a) 0.23 + 0.7
+b) 1.2 + 0.5
+
+**Activity (3): Towards the Goal:**
+Play with your classmates in the group using the given spinner so that each one in your group will find the sum of the decimal numbers in the small circle with the other decimal number in the middle, then write the answer as shown in the solved example in the figure, so that one of you takes on the role of the timer, and you should exchange roles each time.
+
+Spinner: outer value 1.65; inner circle values 0.45, 0.82, 1.64, 3.81, 0.94, 2.34; middle: 1.2 +
+
+12       First Term
 
 ## PDF page 14
 
+Mathematics — Performances and Assessments
 
+Home performance: ( Home Work )
+
+**Answer the following questions:**
+
+1. What is the value of the number (35 hundredths + 45 hundredths) in tenths?
+2. Find the result of the following: 4.09 + 5.9
+3. Write the mathematical expression that represents the following model.
+
+[Image: a 10×10 grid model. Orange squares fill the left part and green squares fill the right part. Three white squares are at the top right.]
+
+4. Add: 0.45 + 0.66 using the decimal model and the following place value chart:
+
+[Image: two blank 10×10 grids]
+
+| Ones | . | Decimals |
+|---|---|---|
+| H / T / O | . | Tenths / Hundredths / Thousandths |
+
+The place value chart has three empty rows. Each row has H, T and O cells, then a decimal point, then Tenths, Hundredths and Thousandths cells.
+
+5. Find the result of the following addition:
+   a) 5.14 + 3.48
+   b) 7.55 + 4.3
+   c) 12.231 + 6.52 + 0.1
+
+First Term
+
+13
 
 ## PDF page 15
 
+Primary Five — Mathematics
 
+Lesson Eight: **Modeling Decimals Subtraction**
+
+Week ...............  Date: / /
+
+**Class performance**
+
+**Activity (1): Focus Game:**
+
+In the following decimal model, there is a colored decimal fraction with a part of it removed. Write a numerical expression that represents the fraction before the removal, and a numerical expression that represents the fraction after the removal in the following place value table.
+
+[Image: decimal grid model, partly colored, with X marks on the removed part]
+
+| Ones | . | Decimals |
+|---|---|---|
+| H / T / O | . | Tenths / Hundredths / Thousandths |
+
+| H | T | O | . | Tenths | Hundredths | Thousandths |
+|---|---|---|---|---|---|---|
+| | | | . | | | |
+| | | | . | | | |
+| | | | . | | | |
+
+**Activity (2): The Adventure of Number X:**
+
+Share with your classmate to join the value of x each time from group (1) as appropriate from group (2).
+
+Group (1):
+
+| 8.74 | | x | | 6.74 | |
+|---|---|---|---|---|---|
+| x | 2.52 | 3.425 | 2.52 | 3.42 | x |
+
+Group (2):
+
+| 5.945 | 3.32 | 6.22 |
+|---|---|---|
+
+**Home performance: ( Home Work )**
+
+**Answer the following questions:**
+
+1) What is the result of subtracting: 68 hundredths - 2 tenths in the form of hundredths?
+2) Find the result: 5.8 – 4.08
+3) Find the result of the following subtractions: a) 5.14 – 3.08  b) 7.55 – 4.34
+4) Which is larger, ( 45.77 – 19 ) or ( 55.07 – 1.9 )?
+5) Find the result of the following subtraction using decimal fraction models and place value table: 1.2 – 1.02
+
+[Image: two blank 10×10 grids]
+
+| H | T | O | . | Tenths | Hundredths | Thousandths |
+|---|---|---|---|---|---|---|
+| | | | . | | | |
+| | | | . | | | |
+| | | | . | | | |
+
+14  First Term
 
 ## PDF page 16
 
+Mathematics — Performances and Assessments
 
+# Week ........ - Weekly Assessment
+
+## Model (A)
+
+**First: Choose the correct answer from those given:**
+
+1) 6 tenths – 12 hundredths = ................... hundredths
+a) 84  b) 48  c) 18  d) 6
+
+**Second: Answer the following questions:**
+
+2) Which is smaller: 2.33 + 1.12 or 4.23 ?
+
+3) What is the result of addition in the following:
+a) 3.54 + 2.13  b) 5.22 + 3.47  c) 6.3 + 2.05
+
+4) What is the result of subtraction in the following:
+a) 6.34 – 2.03  b) 8.536 – 5.304
+
+5) find the value of x :
+
+| 9.53 | |
+|---|---|
+| X | 5.41 |
+
+## Model (B)
+
+**First: Choose the correct answer from those given:**
+
+1) 46 thousandths + 13 hundredths =................... thousandths
+a) 76  b) 67  c) 167  d) 176
+
+**Second: Answer the following questions:**
+
+2) Which is greater: 5.34 – 4.12 or 0.96 ?
+
+3) What is the result of addition in the following:
+a) 3.51 +4.42  b) 5.273 + 3.031
+
+4) What is the result of subtraction in the following:
+a) 7.31 – 2.52  b) 8.54 – 4.62  c) 4.02 – 5.9
+
+5) find the value of x :
+
+| X | |
+|---|---|
+| 3.46 | 4.52 |
+
+## Model (C)
+
+**First: Choose the correct answer from those given:**
+
+1) 72 hundredths – 21 thousandths = ................... thousandths
+a) 78  b) 51  c) 708  d) 699
+
+**Second: Answer the following questions:**
+
+2) Which is smaller: 3.55 + 4.27 or 6.28 ?
+
+3) What is the result of addition in the following:
+a) 7.28 + 3.55  b) 5.242 + 4.361
+
+4) What is the result of subtraction in the following:
+a) 8.54 – 3.04  b) 9.26 – 2.34  c) 5.3 – 3.21
+
+5) find the value of x :
+
+| 8.907 | |
+|---|---|
+| 6.717 | X |
+
+First Term
+
+15
 
 ## PDF page 17
 
@@ -460,7 +792,41 @@ Answer the following questions:
 
 ## PDF page 19
 
+Primary Five                            Mathematics
 
+Lesson Eleven : **Decimal Story Problems**   Week ...............  Date: / /
+
+**Class performance**
+
+## Activity (1): The Bird and the Fruit:
+If the mass of the fruit, cage, and bird is 6.45 kg, and the mass of the fruit and cage is 6.19 kg, share with your classmate to find the mass of the bird.
+
+## Activity (2): Discovering Error Game:
+Share with your classmates in the group analyzing the error in Mohammed's answer: Basma has 12.25 pounds, and her brother Bassem has 15.75 pounds. Find the total amount they have together
+
+**Mohamed's Answer:**
+
+```
+  15.75
+- 12.25
+-------
+  30.05
+```
+
+| What is wrong? | What is the correct answer? |
+|---|---|
+| | |
+
+**Home performance: ( Home Work )**
+
+## Answer the following questions:
+1) Ahmed has 45.25 pounds and his brother Omar has 14.75 pounds, what is the difference between what they have?
+2) A truck carries 35.56 tons of fruit and 26.38 tons of vegetables, what is the total weight in tons in the truck?
+3) Two pieces of cloth, the length of the first piece is 18.5 meters and the length of the second piece is 25.8 meters, find the difference between the lengths of the two pieces.
+4) Asma went to the market and bought 6.89 kilograms of potatoes and 4.63 kg of meat. Find the total mass of what Asma bought.
+5) Samir bought trousers and a shirt, if the price of the trousers is 345.057 pounds, and the total amount he paid was 700 pounds, what is the price of the shirt?
+
+18                        **First Term**
 
 ## PDF page 20
 
@@ -571,7 +937,38 @@ is 5.9 What is the other number?
 
 ## PDF page 22
 
+Mathematics                 Performances and Assessments
 
+Lesson Two: **Variables in Equations**    Week ...............  Date: / /
+
+Class performance
+
+## Activity (1): Trip to the Amusement Park:
+Amir planned a trip to the amusement park. If he had 650 pounds and spent 235 pounds on some games and bought a meal that cost 125 pounds, express with variables and equations the remaining amount that Amir had at the end of the trip.
+
+## Activity (2): Ornamental Fish:
+If the length of fish (B) is 0.08 meters longer than the length of fish (A). Collaborate with your neighboring classmates to write the equation that expresses the length of fish (B), and what is its length?
+(Knowing that the length of fish (A) is 32 cm).
+
+## Activity (3): Billiards:
+Mohamed scored 150 points in billiards game distributed as in the following table:
+
+| Ball | White | Red | Black |
+|---|---|---|---|
+| Number of points | 35 | 77 | ........ |
+
+Collaborate with your classmates in the group to express with equations the number of points scored with the black ball.
+
+Home performance: ( Home Work )
+
+## Answer the following questions:
+1) If : h + 2.3 = 6.1 , what is the value of h?
+2) If : 348.06 – m = 100.01 , what is the value of m?
+3) Calculate the value of the variable X in the equation: X + 245 = 2,000
+4) Find the value of the variable s in the equation: 4.03 + 3.7 = s + 1.8
+5) A bag contains a bottle of mass 335 grams, two apples of mass 230 grams, and a meal. If the total masses of the bag with its contents is 1.2 kilograms, use the equations to calculate the mass of the meal.
+
+First Term                  21
 
 ## PDF page 23
 
@@ -625,11 +1022,104 @@ Answer the following questions:
 
 ## PDF page 24
 
+Mathematics — Performances and Assessments
 
+# Week ........ - Weekly Assessment
+
+## Model (A)
+
+**First: Choose the correct answer from those given:**
+
+1) The variable in the equation: 2.3+m=4.7 is ........
+
+a) 4.7  b) m  c) 2.4  d) 2. 3
+
+**Second: Answer the following questions:**
+
+2) If: 45.6 + S = 100.01 , then the value of S ?
+
+3) Identify the variable in the equation: A = 7.3 + 4.5
+
+4) Write an equation using a variable to represent this situation: The sum of two numbers is 10, and one of them is 5.3
+
+5) One house is 35.5 meters tall, while another house is 29.25 meters tall. Write the equation that expresses the difference between the heights of the two houses.
+
+## Model (B)
+
+**First: Choose the correct answer from those given:**
+
+1) The variable in the equation: s – 0.5 = 2.4 + 3 is ........
+
+a) s  b) 3  c) 2.4  d) 0.5
+
+**Second: Answer the following questions:**
+
+2) If: 46.6 + L = 100.01 , then the value of L ?
+
+3) Identify the variable in the equation: L + 0.75 = 100
+
+4) Write an equation using a variable to represent this situation: The sum of two numbers is 11, and one of them is 7.5
+
+5) One house is 33.5 meters tall, while another house is 40.25 meters tall. Write the equation that expresses the difference between the heights of the two houses.
+
+## Model (C)
+
+**First: Choose the correct answer from those given:**
+
+1) The variable in the equation: 10 – 0.5 = y + 3 is ........
+
+a) 3  b) 0.5  c) 10  d) y
+
+**Second: Answer the following questions:**
+
+2) If: 55.6 + M = 100.01 , then the value of M ?
+
+3) Identify the variable in the equation: Z + 12 = 90
+
+4) Write an equation using a variable to represent this situation: The sum of two numbers is 35, and one of them is 10.01
+
+5) One house is 25.5 meters tall, while another house is 31.25 meters tall. Write the equation that expresses the difference between the heights of the two houses.
+
+First Term — 23
 
 ## PDF page 25
 
+Primary Five — Mathematics
 
+Lesson Four: Prime Factorization    Week ...............    Date:  /  /
+
+**Class performance**
+
+## Activity (1): Observe and Color:
+Observe the number cards and color the prime number in red and the composite number in blue.
+
+| 3 | 4 | 8 | 7 | 5 | 12 |
+|---|---|---|---|---|----|
+
+## Activity (2): Primary Factors Factory:
+You and your colleague have a factory for producing prime factors, where the composite number can be broken down into its prime factors inside this factory. Collaborate with your colleague to break down the numbers 18, 28, 40 and 54 into their prime factors using a suitable strategy inside this factory.
+
+[Factor tree diagram: a blue square at the top, branching to a blue square and a green circle; the blue square branches to two green circles]
+
+## Activity (3): Treasure Box:
+To open the treasure box, you must solve the following codes:
+A) A number whose sum of prime factors equals 7
+B) A number whose sum of prime factors equals 9
+C) A number whose sum of prime factors equals 10
+In cooperation with your colleagues in the group, find a solution for the codes needed to open the treasure.
+
+[Image: treasure chest]
+
+**Home performance: ( Home Work )**
+
+## Answer the following questions:
+1) Write the prime factors of the number 8
+2) What are the prime factors of the number 18?
+3) Find the number whose prime factors are 3, 3 and 5
+4) Find the prime factors of the number 28
+5) Decompose the number 72 into its prime factors.
+
+24    First Term
 
 ## PDF page 26
 
@@ -738,15 +1228,181 @@ Answer the following questions:
 
 ## PDF page 28
 
+Mathematics — Performances and Assessments
 
+# Exercises on the end of the First Month
+
+First: Choose the correct answer from the given options:
+
+(1) The digit lies in the hundredth position in the number 0.367 is ......
+(a) 8 (b) 6 (c) 3 (d) 7
+
+(2) 9 tenths, 5 hundredth and 3 thousandth = ........
+(a) 0.359 (b) 0.539 (c) 0.935 (d) 0.953
+
+(3) If the decimal number 4.56 is multiplied by 10, the result will be .....
+(a) 0.456 (b) 45.6 (c) 40.56 (d) 4.560
+
+(4) If the decimal number 7.23 is multiplied by 10 ,then the value of the digit 2 will be .....
+(a) 20 (b) 2 (c) 0.2 (d) 0.02
+
+(5) 6 + 0.2 + 0.07 + 0.004 = .........
+(a) 6.724 (b) 6.742 (c) 7.247 (d) 6.274
+
+(6) 8 + 0.3 + 5/100 + 7/1,000 = .........
+(a) 7.538 (b) 8.753 (c) 8.357 (d) 7.835
+
+(7) 3.405 > .........
+(a) 3.504 (b) 5.240 (c) 3.240 (d) 4.530
+
+(8) Which of the following decimal numbers is the greatest?
+(a) 0.8 (b) 0.18 (c) 0.08 (d) 1.8
+
+(9) Which of the following decimal numbers is the smallest?
+(a) 12.33 (b) 12.30 (c) 12.03 (d) 12.13
+
+(10) 13.623 ≈ ............... (to the nearest hundredth)
+(a) 13.6 (b) 13.5 (c) 13.62 (d) 13
+
+(11) The result of estimating the addition of 3.08 + 7.324 using the first digit on the left estimation strategy equals .......
+(a) 4 (b) 10 (c) 11 (d) 11.382
+
+(12) The number 40 is a common multiple for the two numbers ........ , ......
+(a) 4 , 7 (b) 6 , 5 (c) 8 , 4 (d) 4 , 6
+
+First Term
+
+27
 
 ## PDF page 29
 
+Primary Five — Mathematics
 
+## Second: Answer each of the following:
+
+1) find the result of: 6.372 + 2.584 =
+
+2) find the result of: 34 hundredth – 15 hundredth =
+
+3) With Ahmed, there is a bag of oranges of mass 6.309 kilograms and a bag of apples of mass 3.932 kilograms, so find the total mass he has in kilograms
+
+4) Which of the following represent an equation?
+a) x + 24 = y        b) 2x + 8
+
+5) Find the value of A in the equation: 5.402 – A = 2.230
+
+6) Find the smallest odd prime number
+
+7) What is the number whose prime factors are 2 , 3 and 3
+
+8) Two numbers, the prime factors of the first are ( 2 , 2 , 3) and the prime factors of the second are (2 , 3 , 3), then find the greatest common factor of the two numbers
+
+9) "Mention three multiples of the number 3."
+
+10) "Mention three multiples of the number 7."
+
+11) Write the fraction 264/1,000 in a form of a decimal fraction.
+
+12) Find the result of: 0.459 × 100
+
+13) Find the result of: 7.23 ÷ 10
+
+14) A factory owner divides 9,568 pounds equally among 10 workers. Calculate the share of each worker.
+
+15) Determine what happens to the digits in the number 3.675 when multiplied by 10
+
+16) Write the decimal number 9.358 in expanded form.
+
+17) Decompose the number 0.247
+
+18) Compose the number: ( 9 × 1/1,000 ) + (5 × 1/10 ) + ( 6 × 1 )
+
+19) Express the number 4.369 in a place value table, and then decompose it in three different ways.
+
+| Ones | . | Decimals |
+|---|---|---|
+
+| T | O | . | Tenths | Hundredths | Thousandths |
+|---|---|---|---|---|---|
+| | | . | | | |
+| | | . | | | |
+| | | . | | | |
+
+20) Compare between the two decimal numbers: 4.895 and 4.598
+
+21) Compare between: ( 3 tenths, 7 hundredths and 2 thousandths) and 3.217
+
+22) Arrange ascendingly: 3.408 , 6.097 , 3.804 and 6.907
+
+23) Write a decimal number greater than the decimal number 6.324 just in hundredth.
+
+24) Round the number 22.624 to the nearest tenth
+
+28
+
+First Term
 
 ## PDF page 30
 
+Mathematics
 
+Performances and Assessments
+
+25) Round the number 12.34 to the nearest unit
+
+26) Round the number 7.346 to the nearest hundredth
+
+27) Round the number 6.9832 to the nearest thousandth
+
+28) Determine the type of rounding applied to the number 6.653 to be 6.7
+
+29) Estimating the addition operation: 4.823 + 3.157 using rounding strategy to the nearest tenth, then find the sum
+
+30) Estimating the addition operation: 6.341 + 4.912 using the first digit on the left estimation strategy, then find the sum
+
+31) Estimate the addition operation: 3.452 +7.231 using a preferred strategy, then find the sum.
+
+32) Find the result of : 0.15 + 0.45 using the given model
+
+33) Find the result of : 7.345 + 2.274 using the place value table:
+
+| Ones | | Decimals | | |
+|---|---|---|---|---|
+| T | O | . | Tenths | Hundredths | Thousandths |
+
+(The table has three empty rows below the header, each with a "." in the decimal point column.)
+
+34) Find the result of subtracting each of the following using the standard algorithm:
+
+a) 5.392 + 3.514  b) 12.631 + 34.259
+
+35) Find the result of : 0.65 – 0.22 using the given model
+
+36) Find the result of subtracting each of the following using the standard algorithm:
+
+a) 5.592 - 3.584  b) 34.259 - 12.137
+
+37) Huda bought a silver ring of mass 3.245 grams, and Mona bought a chain of mass 5.318 grams. Calculate the difference between the two masses, then find the actual difference between the masses.
+
+38) A road is 35.347 kilometers long, and the train has covered 22.192 kilometers of it. Calculate the remaining distance.
+
+39) Seham has 25.25 pounds, and her sister Asma has 19.75 pounds. Find the total amount they both have.
+
+40) Write the equation that represents: The sum of two numbers is 28.73. If the first number is 15.06, what is the other number?
+
+41) Mohamad caught a fish of mass 1.367 kilograms, and another fish of mass 1.529 kilograms. Mohamad wrote the following equation: X = 1.367 + 1.529. Write what X represents.
+
+42) Find the value of the unknown in the following equations using the part-to-whole bar model
+
+a) D – 2.405 = 3.712  b) 5.391 + N = 8.207
+
+43) Find the least common multiple of the numbers:
+
+a) 14 and 21  b) 42 and 30  c) 48 and 36  d) 5 and 11
+
+First Term
+
+29
 
 ## PDF page 31
 
@@ -796,7 +1452,60 @@ Answer the following questions:
 
 ## PDF page 32
 
+Mathematics
 
+Performances and Assessments
+
+Unit : Three
+
+Lesson One & Using the Area Model to Multiply &
+Lesson Two : The Distributive Property of Multiplication
+
+Week ...............
+
+Date: / /
+
+Class performance
+
+**Activity (1): Advertisement Board:**
+You and your colleague are dividing a rectangular advertisement board with dimensions 85 cm by 375 cm. Work with your colleague to find the area of each section of the board, then calculate its total area using the opposite rectangle area model.
+
+**Activity (2): Key to Success:**
+Analyze the errors in Model (A) and correct them using Model (B).
+
+Model A:
+
+| | 300 | 20 |
+|---|---|---|
+| 50 | 1,000 | 1,000 |
+| 6 | 1,800 | 120 |
+
+A
+
+Model B:
+
+| | 300 | 20 |
+|---|---|---|
+| 50 | | |
+| 6 | | |
+
+B
+
+**Activity (3): Using the Distributive Property:**
+Share with your colleague how to find the product of 9 × 8 using the distributive property. (Express it using colors in the corresponding grid).
+
+Home performance: ( Home Work )
+
+**Answer the following questions:**
+1) Using the model, find the product: 11 × 12
+2) Using the model, find the product: 23 × 25
+3) Using the rectangle area model, find the product: 89 × 75
+4) Find the unknown number in the following: 23 × 125 = 23 (...... + 20 + 5)
+5) Using the distributive property, find the product: 42 × 43.
+
+First Term
+
+31
 
 ## PDF page 33
 
@@ -899,7 +1608,46 @@ Mathematics                                             Performances and Assessm
 
 ## PDF page 35
 
+Primary Five — Mathematics
 
+Lesson Four & **Multiplying Multi-Digit Numbers &**
+Lesson Five : **Multiplication Problems in the Real World**
+
+Week ..............  Date: / /
+
+**Class performance**
+
+## Activity (1): The ideal model:
+Share with your colleague and complete the rectangle area model, then find the product.
+
+| | 8,000 | 200 | 20 | 2 |
+|---|---|---|---|---|
+| 50 | | | | |
+| 4 | | | | |
+
+8,222 × 54 = ------------
+
+## Activity (2): Mona's Restaurant:
+Amal and her friend Sarah solved the following problem:
+Mona owns a restaurant in the city of Al-Qusayr - a tourist city located on the Red Sea coast - in February, Mona sold 402 pieces of kebab. In March, she sold 753 pieces. Each piece of kebab contains 83 grams of meat. How many grams of meat did Mona use in February and March?
+Collaborate with your group members to discuss Amal and Sarah's solution and find out which of the solutions is correct and why?
+
+| Amal's Answer | Sarah's Answer |
+|---|---|
+| 402 × 83 = 33,366 gm<br>753 × 83 = 62,499 gm<br>Total = 33,366 + 62,499 = 95,865 gm | 83 × ( 402 + 753)<br>= 1,155 × 83 = 95,865 gm |
+
+**Home performance: ( Home Work )**
+
+## Answer the following questions:
+**Use various strategies to find the result of the following:**
+
+1) a) 234 × 53  b) 7,630 × 42
+2) Mona uses 6 lemons for every liter of lemon juice. She prepares 8 liters of juice daily. How many lemons has Mona used after 365 days?
+3) Mona uses 1,133 grams of sugar daily. How many grams of sugar does she use in 30 weeks?
+4) In a shopping visit, Omran and his friends bought 18 T-shirts, each costing 265 pounds, and 13 pants, each costing 370 pounds. What is the total shopping cost?
+5) Salem told his classmates that the following statement is true: 4,120 × 74 > 6,820 × 45. Do you agree with Salem or not? And why?
+
+34  First Term
 
 ## PDF page 36
 
@@ -953,19 +1701,211 @@ use the rectangle
 
 ## PDF page 37
 
+Primary Five
 
+Mathematics
+
+Lesson Two: Estimating Quotients
+
+Week ...............
+
+Date: / /
+
+Class performance
+
+## Activity (1): Estimation Game:
+
+Collaborate with your colleagues in the group to o ensure the accuracy of the estimate; if it's not correct, find the correct estimate.
+
+| 585 ÷ 21 | |
+|---|---|
+| Estimation | 500 ÷ 20 |
+| The result after estimation | 100 |
+| | |
+
+| 715 ÷ 11 | |
+|---|---|
+| Estimation | 700 ÷ 10 |
+| The result after estimation | 70 |
+| | |
+
+| 893 ÷ 28 | |
+|---|---|
+| Estimation | 800 ÷ 20 |
+| The result after estimation | 80 |
+| | |
+
+## Activity (2): Verification Game:
+
+Find the closest estimation for the division operation, and then find the actual result.
+
+a) 624 ÷ 13
+Estimation:
+Result:
+
+b) 3,075 ÷ 25
+Estimation:
+Result:
+
+Home performance: ( Home Work )
+
+## Answer the following questions:
+
+Find the closest estimation for the division operation, and then find the actual result.
+
+1) 726 ÷ 22
+2) 836 ÷ 44
+3) 1,134 ÷ 18
+4) 819 ÷ 21
+5) 899 ÷ 29
+
+36
+
+First Term
 
 ## PDF page 38
 
+Mathematics
 
+Performances and Assessments
+
+Week ........ -Weekly Assessment
+
+**Model (A)**
+
+**First: Choose the correct answer from those given:**
+
+1) The closest estimation for the multiplication operation: 3,324 × 12
+
+a) 60,000  b) 20,000  c) 30,000  d) 90,000
+
+**Second: Answer the following questions:**
+
+2) 75 ÷ 8,625?
+
+3) A worker in a wood factory works 128 hours monthly. If there are 12 workers in the factory work the same number of hours, how many hours do all the workers work in a month?
+
+4) Estimate the result and then find the actual result using the rectangle area model for the following problem: 9,375 ÷ 75.
+
+5) Ahmed says that 22 × 242 will give the same result as 44 × 121. Do you agree with him? Check your answer
+
+**Model (B)**
+
+**First: Choose the correct answer from those given:**
+
+1) The closest estimation for the multiplication operation:6,824 × 19
+
+a) 180,000  b) 140,000  c) 100,000  d) 6,000
+
+**Second: Answer the following questions:**
+
+2) 65 ÷ 7,605 ?
+
+3) A shipping company delivered 56 boxes, the weight of each is 135 kilograms. What is the total weight of the whole boxes?
+
+4) Estimate the result and then find the actual result using the rectangle area model for the following problem: 8,475 ÷ 75.
+
+5) Aisha says that 13 × 422 will give the same result as 26 × 211. Do you agree with her? Check your answer
+
+**Model (C)**
+
+**First: Choose the correct answer from those given:**
+
+1) The closest estimation for the multiplication operation:2,742 × 33
+
+a) 60,000  b) 10,000  c) 90,000  d) 120,000
+
+**Second: Answer the following questions:**
+
+2) 34 ÷ 7,242
+
+3) A bookstore sells a notebook for 18 pounds. A school bought 275 notebooks for the whole students. How much did the school spend?
+
+4) Estimate the result and then find the actual result using the rectangle area model for the following problem: 8,550 ÷ 75.
+
+5) Abd Elrahman says that 11 × 622 will give the same result as 22 × 311. Do you agree with him? Check your answer
+
+First Term
+
+37
 
 ## PDF page 39
 
+Primary Five                                                                 Mathematics
 
+Lesson Three : Using the Division Algorithm        Week ...............        Date:   /   /
+
+**Class performance**
+
+**Activity (1): The Answer Key:**
+Collaborate with your group members to solve the following division problems using the standard division algorithm:
+
+1) 14 ⌈1,554  |  2) 12 ⌈4,512  |  3) 34 ⌈7, 548
+
+**Activity (2): Continue your journey:**
+Using the strategy you prefer, collaborate with your nearby colleague and complete the following problems:
+1) 7,344 ÷ 18 = .......
+2) 4,554 ÷ 26 = .......
+
+**Home performance: ( Home Work )**
+
+First: Use the standard division algorithm to find the result:
+
+1) 29 ⌈7,371  |  2) 17 ⌈6,273
+
+Second: Place the appropriate sign > , < or = :
+
+3) 2,256 ÷ 12 ( ) 223
+4) 4,104 ÷ 19 ( ) 199
+5) 609 ÷ 21 ( ) 28
+
+38                                                                 First Term
 
 ## PDF page 40
 
+Mathematics — Performances and Assessments
 
+Lesson Four: The relation between division and multiplication
+
+Week ...............
+
+Date: / /
+
+**Class performance**
+
+**Activity (1): The Checking Game:**
+Collaborate with your group members to find the result of the following, check your answer using the multiplication operation:
+
+a) 4,505 ÷ 17 = .......
+
+b) 6,963 ÷ 33 = .......
+
+**Activity (2): Reliable results:**
+Collaborate with your nearby colleague to ensure the correctness of the quotient
+
+1) 3,250 ÷ 25, with quotient 130 written above the division bracket
+
+2) 5,184 ÷ 36, with quotient 144 written above the division bracket
+
+**Home performance: ( Home Work )**
+
+First: ensure the correctness of the quotient
+
+1) 4,250 ÷ 25, with quotient 130 written above the division bracket
+
+2) 5,616 ÷ 36, with quotient 156 written above the division bracket
+
+Second: Put the appropriate sign > , < or = :
+
+3) 4,642 ÷ 22 ( ) 122 × 21
+
+4) 1,995 ÷ 15 ( ) 15 × 130
+
+5) 8,480 ÷ 40 ( ) 212 × 40
+
+First Term
+
+39
 
 ## PDF page 41
 
@@ -1018,11 +1958,119 @@ Find the result of the following:
 
 ## PDF page 42
 
+Mathematics — Performances and Assessments
 
+# Week ........ - Weekly Assessment
+
+## Model (A)
+
+**First: Choose the correct answer from those given:**
+
+1) Which of the following statements is correct?
+
+a) 25 ×111 = 2,775  b) 111 ÷25 = 2,775  c) 40 ×20 = 400  d) 30 ×30 = 600
+
+**Second: Answer the following questions:**
+
+2) Find The quotient of : 935 ÷ 17
+
+3) If: 14 × 136 = 1,904, then: 1,904 ÷....... = 14
+
+4) Find the quotient of the following division using the standard division algorithm: 9,180 ÷ 18
+
+5) A total of 2,679 test papers were printed, and the papers were placed in files, each containing 25 sheets. After filling the files, some sheets remained without a file. How many complete files are there? And how many sheets are left?
+
+## Model (B)
+
+**First: Choose the correct answer from those given:**
+
+1) If: 71 × 83 = 5,893, then: 5,893÷71=........
+
+a) 38  b) 83  c) 11  d) 5
+
+**Second: Answer the following questions:**
+
+2) find the result of : 308 ÷ 7
+
+3) Find the quotient of the following division using the standard division algorithm: 504 ÷ 14
+
+4) Find the quotient of the following division using the standard division algorithm: 7,157 ÷ 23
+
+5) There are 2,520 copies of a book in the printing house, and you want to distribute them equally among 36 libraries. How many copies will each library receive?
+
+## Model (C)
+
+**First: Choose the correct answer from those given:**
+
+1) 405÷9 = ............
+
+a) 54  b) 45  c) 5  d) 4
+
+**Second: Answer the following questions:**
+
+2) Find the quotient of : 513 ÷ 19
+
+3) If the quotient of 954 ÷ 15 is 63 , then what is the result of : 15 × 63
+
+4) Find the quotient of the following division using the standard division algorithm: 5,490 ÷ 45
+
+5) There are 4,875 pieces of chocolate, and they are packed into boxes containing 24 pieces each. The seller wants to pack as many full boxes as possible. How many boxes can he pack? And how many pieces will he have left?
+
+First Term — 41
 
 ## PDF page 43
 
+Primary Five — Mathematics
 
+Unit : Five
+
+Lesson One : Multiplying by Powers of Ten
+
+Week
+
+Date: / /
+
+Class performance
+
+**Activity (1): Pay with the Power of 10:**
+
+Collaborate with the members of your group and complete the following table:
+
+| The original number | Multiplied by | The Result |
+|---|---|---|
+| 4.25 | 10 | |
+| 4.25 | 100 | |
+| 4.25 | 1,000 | |
+| 4.25 | 0.1 | |
+| 4.25 | 0.01 | |
+
+**Activity (2): Correct Understanding:**
+
+Share with your neighbor colleague and make sure you understand, then mark (✓) or (X):
+
+a) 3 × 0.1 = 0.3 ( )
+b) 13.6 × 1,000 = 136 ( )
+c) 2 × 10 = 20 ( )
+d) 8 × 0.001 = 0.008 ( )
+
+Home performance: ( Home Work )
+
+**Answer the following questions:**
+
+1) 14.5 × 0.01
+2) 14.5 × 0. 1
+3) 14.5 × 10
+4) 14.5 × 100
+
+**Check your understanding:**
+
+5) What is the difference between the results of the following?
+
+(4.12 × 0.1 ) , (4.12×10)
+
+42
+
+First Term
 
 ## PDF page 44
 
@@ -1077,35 +2125,419 @@ Second: Think then Answer:
 
 ## PDF page 45
 
+Primary Five  Mathematics
 
+Lesson Three : Multiplying Tenths by Tenths
+
+Week ...............  Date: / /
+
+Class performance
+
+**Activity (1): Challenge the Decimal Models:**
+Collaborate with your group members. Use coloring on the decimal model with two different colors to find the result.
+
+a) 0.4 × 0.6
+
+b) 0.5 × 0.7
+
+**Activity (2): The Tricky Decimal Point:**
+Share with your nearby colleague and try to solve it.
+
+1) 0.6 × 0.2 =
+
+2) 0.3 × 0.8 =
+
+3) 0.6 × 0.3 =
+
+4) 0.7 × 0.4 =
+
+Home performance: ( Home Work )
+
+Find the result of the following using the decimal model:
+
+1) 0.8 × 0.9
+
+3) 3 × 0.6
+
+2) 0.9 × 0.2
+
+4) 4 × 0.4
+
+5) 0.03 × 0.3
+
+44
+
+First Term
 
 ## PDF page 46
 
+Mathematics
 
+Performances and Assessments
+
+# Week ........ - Weekly Assessment
+
+**Model (A)**
+
+**First: Choose the correct answer from those given:**
+
+1) 0.7 × 0.7 = ......
+
+a) 0.049  b) 0.49  c) 49  d) 4.9
+
+**Second: Answer the following questions:**
+
+2) Find the result of 9 × 1.2 = ......
+
+3) How do the decimal point moves when multiplying 3.5 × 10
+
+4) Calculate the result of: 1000 × 4.25
+
+5) Explain using decimal grid , how to find the result of: 0.6 × 0.8
+
+---
+
+**Model (B)**
+
+**First: Choose the correct answer from those given:**
+
+1) 8 × 3.4 = ......
+
+a) 0.272  b) 2.72  c) 272  d) 27.2
+
+**Second: Answer the following questions:**
+
+2) Find the result of 0.4 × 0.9 ?
+
+3) How do the decimal point moves when multiplying 100 × 5.91
+
+4) Calculate the result of: 6.325 × 100 = ............
+
+5) Explain using decimal grid , how to find the result of: 0.7 × 0.4
+
+---
+
+**Model (C)**
+
+**First: Choose the correct answer from those given:**
+
+1) 6 × 0.4 = ......
+
+a) 240  a) 0.24  a) 24  a) 2.4
+
+**Second: Answer the following questions:**
+
+2) find the result of 3.2 × 6
+
+3) How do the decimal point moves when multiplying 5.81 × 0.01
+
+4) Calculate the result of: 100 × 34.19 = .........
+
+5) Explain using decimal grid , how to find the result of: 0.9 × 0.3
+
+First Term
+
+45
 
 ## PDF page 47
 
+Primary Five — Mathematics
 
+Lesson Four: Multiply decimals using the area model
+
+Week
+
+Date: / /
+
+Class performance
+
+## Activity (1): Multiplication Pattern:
+
+Collaborate with your group members to find the result of the following, then discover the pattern.
+
+1) 2 × 0.003 =
+2) 2 × 0.03 =
+3) 2 × 0.3 =
+4) 2 × 30 =
+5) 2 × 300 =
+
+## Activity (2): Complete:
+
+Share with your nearby colleague use the rectangle area model to find the result of the following questions.
+
+1) 1.2 × 4.1
+2) 1.5 × 9.7
+3) 2.9 × 26.4
+4) 13.8 × 0.17
+
+| | |
+|---|---|
+| | |
+
+46
+
+First Term
 
 ## PDF page 48
 
+Mathematics
 
+Performances and Assessments
+
+Home performance: ( Home Work )
+
+using the rectangle area model to find the result of the following questions:
+
+1) 2.7 × 1.8
+
+3) 5.14 × 0.91
+
+2) 7.2 × 3.24
+
+4) 1.2 × 6.08
+
+5) 5.0 × 2.54
+
+Lesson Five: **Multiplying Decimals through the Hundredths Place**
+
+Week ...............
+
+Date: / /
+
+Class performance
+
+**Activity (1): Secret Multiplication Code:**
+
+Collaborate with your group members to find the result of the following using the standard algorithm:
+
+1) 1.23 × 4.5
+
+2) 6.85 × 7.9
+
+3) 9.25 × 3.1
+
+4) 2.79 × 4.6
+
+**Activity (2): Challenge of Mathematical Intelligence:**
+
+Share with your neighboring colleague and choose the correct answer.
+
+(1) 2.51 × 3.8 = .......
+
+(a) 95.3  (b) 953.8  (c) 9,538  (d) 9.538
+
+(2) 4.36 × 2.3 = .......
+
+(a) 10.028  (b) 1.0028  (c) 1.008  (d) 1002.8
+
+(3) 0.75 × 22.1 = .......
+
+(a) 16.575  (b) 165  (c) 1.654  (d) 16.575
+
+Home performance: ( Home Work )
+
+1) 4.37 × 0.75
+
+2) 6.17 × 2.9
+
+3) 4.11 × 2.8
+
+4) 2.5 × 8.25
+
+5) 0.61 × 9.11
+
+First Term
+
+47
 
 ## PDF page 49
 
+Primary Five                                                                 Mathematics
 
+Lesson Six: **Multiplying Decimals through the Thousandths Place**
+
+Week ..............  Date: / /
+
+**Class performance**
+
+## Activity (1): Playing with cards:
+Using some cards, form a decimal fraction up to a thousandth and another up to a tenth and find their product
+
+[Cards: 6 | 0 | 7 | 4 | 5 | 2]
+
+## Activity (2): Tourism in Egypt:
+Omar wanted to build a tourist village, so he bought a rectangular piece of land with a length of 1.745 km and a width of 0.75 km. What is the area of the land that Omar bought? (Share with your neighboring colleague).
+
+## Activity (3): Importance of Sport:
+Mahmoud runs a distance of 1.775 km daily. What distance does Mahmoud run over 15 days? (Share the answer with your colleagues)
+
+**Home performance: ( Home Work )**
+
+Find the result of the following questions:
+
+1) Determine the position of the decimal point so that the result is correct in the factors of multiplication: 17 × 532 = 0.9044
+2) Determine the position of the decimal point so that the result is correct in the factors of multiplication: 53 × 324 =1.7172
+3) Use your preferred strategy to find the product: 7.3 × 1.287
+4) Use your preferred strategy to find the product: 8.6 × 3.463
+5) Dalia bought 1.62 kg of bananas at a price of 25 pounds per kilogram. What is the price of the bananas?
+
+48                                                                 First Term
 
 ## PDF page 50
 
+Mathematics — Performances and Assessments
 
+# Exercises on the end of the Second Month
+
+**First: Choose the correct answer from the given options:**
+
+(1) The (GCF) of the two numbers 6 and 9 is ...........
+(a) 3 (b) 6 (c) 9 (d) 45
+
+(2) The (LCM) of the two numbers 5 and 10 is ...........
+(a) 5 (b) 10 (c) 20 (d) 50
+
+(3) The multiplication question that represents the opposite model is ....
+
+| | 30 | 3 |
+|---|---|---|
+| 20 | 600 | 60 |
+| 7 | 210 | 21 |
+
+(a) 33 × 72 (b) 33 × 27 (c) 72 × 30 (d) 7 × 3
+
+(4) ( 25 × 7 ) + ( 25 × 10 ) + ( 25 × 100 ) = 25 × ..................
+(a) 711 (b) 171 (c) 117 (d) 11.7
+
+(5) 45 × 99 = ...........
+(a) 4,554 (b) 4,425 (c) 5,452 (d) 4,455
+
+(6) The result of the estimation of 88 × 42 using approximation is.....
+(a) 3,200 (b) 3,600 (c) 4,000 (d) 6,300
+
+(7) The number that when divided by 32 given a quotient of 125 and a remainder of 13 is........
+(a) 6,755 (b) 6,575 (c) 4,557 (d) 4,013
+
+(8) 4.5 × ....... = 450
+(a) 10 (b) 100 (c) 1,000 (d) 0.1
+
+(9) 34.6 × 5 = ...............
+(a) 123 (b) 132 (c) 213 (d) 173
+
+(10) 0.2 × 0.5 = ...........
+(a) 0.1 (b) 10 (c) 1,000 (d) 100
+
+(11) 56.8 kg = ........ gm
+(a) 56.8 (b) 568 (c) 5,680 (d) 56,800
+
+(12) If the capacity of a vessel is 3.700 mL ,then its capacity = ....... Liter
+(a) 37 (b) 370 (c) 3.7 (d) 7.3
+
+**Second: Answer each of the following:**
+
+1) Find the (LCM) , (GCF) for the two numbers: 6 and 12
+
+2) Seham wants to distribute 14 Notebooks and 42 pens equally among a group of her friends, what is the greatest number of friends she can distribute these items among them
+
+3) Use the opposite rectangle area model to find the result of: 12 × 35
+
+(An empty 2 × 2 table is drawn beside this question.)
+
+First Term — 49
 
 ## PDF page 51
 
+Primary Five  Mathematics
 
+4) Use the opposite rectangle area model to find the result of: 356 × 24
+
+5) Using the distributive property, find the product: 531 × 14
+
+6) Find the result of the following using the standard algorism:
+
+```
+  521        135         94         85
+×  39      ×  14      ×  40      ×  26
+```
+
+7) Find the result of the following using the standard algorism:
+   a) 39 × 45   b) 521 × 22
+
+8) Find the result of the following using three different strategies
+   a) 23 × 73   b) 381 × 47
+
+9) Estimate the following multiplication operation, then find the result and compare the actual result with the result after estimation
+
+| Estimation using the first number from the | Actual result | Estimation with approximatio |
+|---|---|---|
+| | 4,521 × 22 | |
+
+10) A garden contains 46 rows of flowers, each row has 108 flowers, how many flowers are there in this garden?
+
+11) Ahmed has 6,549 pounds; he bought 12 books each of price 429 pounds. Calculate the amount of money remains with him.
+
+12) What is the number that if it divided by 44 the quotient will be 213
+
+13) Use the rectangle area model to find the quotient of: 8,277 ÷ 31
+
+14) Find the estimation in the division operation: 9,471 ÷ 41 ,then compare the result with the actual result
+
+15) Find the estimation in the following division operation, then compare the result with the actual result using the rectangle area model   a) 5,148 ÷ 12  , b) 1,620 ÷ 36
+
+16) Find the quotient for each of the following and write the remainder if it exists using the standard algorism, then check your answer using the multiplication operation:
+
+17 ⟌1,270   25 ⟌2,750   16 ⟌4,800   32 ⟌192
+
+50  First Term
 
 ## PDF page 52
 
+Mathematics — Performances and Assessments
 
+17) Sami wants to distribute 7,617 leaves equally among 22 bags, how many leaves are there in each bag, find the remainder if exists
+
+18) If the price of one pen is 14 pounds, how many pens can be bought with 6.370 pounds?
+
+19) Hala has an amount of 4,000 pounds. She spent 400 pounds in the first month, and in the second month she spent 3 times what she spent in the first month. Calculate how much she has left.
+
+20) Mona bought 75 school bags as a donation for one of the care homes. she paid 9,225 pounds. How much would she pay when buying 66 bags?
+
+21) Ahmed purchased 22 boxes of chocolates; the total cost of the boxes was 990 pounds. If you know that the box contains 9 pieces, what is the price of one piece?
+
+22) What is the product of the multiplicative identity element and the additive identity element?
+
+23) If the price of one book is 75.75 pounds, what would be the price of 100 books of the same type?
+
+24) Compare between the two numbers: (237× 0.01) and (23.7 ×100)
+
+25) Find the result of: 98.77 × 0.1
+
+26) Use the number line to find the result of: a) 0.2 × 5  b) 0.6 × 3
+
+27) Use the repeated addition method to find the result: 0.4 × 5
+
+28) Find the result of the following:
+
+|  1.98 | 5.27 | 2.7 |
+|---|---|---|
+| × 13 | × 2 | × 3 |
+
+29) Compare the products of the following sets of numbers:
+a) (7.73 × 2) and 22  b) (6.25 × 4) and (6.5 × 3)
+
+30) Use the models to find the result of the following:
+a) 0.1 × 0.6 [10×10 grid]  b) 0.9 × 0.4 [10×10 grid]
+
+31) Find the result of following :
+
+0.4
+× 0.1
+
+×
+
+a) 3.7 × 9.1  b) 4.38 × 1.3
+
+First Term  51
 
 ## PDF page 53
 
@@ -1458,11 +2890,105 @@ Find the quotient
 
 ## PDF page 60
 
+Mathematics
 
+Performances and Assessments
+
+# Week ........ -Weekly Assessment
+
+**Model (A)**
+
+**First: Choose the correct answer from those given:**
+
+1) 147.2 cm = ........ meter
+
+a) 1.472  b) 1,472  c) 14.72  d) 147.2
+
+**Second: Answer the following questions:**
+
+2) Find the result of: 589.5 ÷ 30
+
+3) Find the result of: 36.327 ÷ 0.1
+
+4) Find the result of: 245.8 ÷ 0.1
+
+5) A car covers 36.25 km daily, what is the covered distance by this car in 10 days
+
+**Model (B)**
+
+**First: Choose the correct answer from those given:**
+
+1) 278.5 meter = ....... Km
+
+a) **2.785**  b) **2,785**  c) **0.2785**  d) **27.85**
+
+**Second: Answer the following questions:**
+
+2) Find the result of: 6.52 ÷ 0.1
+
+3) Find the result of: 230 ÷ 20
+
+4) Find the result of: 75.248 ÷ 0.1
+
+5) A car covers 25.56 km daily, what is the covered distance by this car in 10 days
+
+**Model (C)**
+
+**First: Choose the correct answer from those given:**
+
+1) 1472 mL = .......... liter
+
+a) **1.472**  a) **1,472**  a) **14.72**  a) **147.2**
+
+**Second: Answer the following questions:**
+
+2) Find the result of: 6.52 ÷ 0.1
+
+3) Find the result of: 1362.5 ÷ 50
+
+4) Find the result of: 96.237 ÷ 0.1
+
+5) A car covers 46.25 km daily, what is the covered distance by this car in 10 days
+
+First Term
+
+59
 
 ## PDF page 61
 
+Primary Five — Mathematics
 
+Lesson Thirteen: Dividing Decimals by Decimals
+
+Week ...............  Date: / /
+
+**Class performance**
+
+**Activity (1): Division Trick:**
+Find the result: 88.8 ÷ 1.11
+
+**Activity (2): Delicious Calculations:**
+If the price of a piece of candy is 4.5 pounds, and Adel paid 112.5 pounds for a number of pieces of candy. What is the number of pieces of candy that Adel bought?
+(Share with your colleague)
+
+**Activity (3): Soap World:**
+A barrel contains 81.7 liters of liquid soap, and it is intended to be emptied into bottles each with a capacity of 0.95 liters. How many bottles are needed?
+(Share your answer with your colleagues)
+
+**Home performance: ( Home Work )**
+
+**Answer the following questions:**
+Find the quotient using the standard algorithm:
+
+1) 4.2 ÷ 0.06
+2) 7.5 ÷ 1.5
+3) 28.5 ÷ 0.75
+4) 6.816 ÷ 0.32
+5) A piece of cloth is 64.5 meters long, and it is intended to be divided into pieces of equal length, each 4.3 meters long. How many pieces of cloth are there?
+
+60
+
+First Term
 
 ## PDF page 62
 

@@ -17227,11 +17227,18 @@
       },
       {
         "page": 5,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 6,
@@ -17247,19 +17254,33 @@
       },
       {
         "page": 8,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 9,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 10,
@@ -17281,35 +17302,63 @@
       },
       {
         "page": 13,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 14,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 15,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 16,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 17,
@@ -17325,11 +17374,18 @@
       },
       {
         "page": 19,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 20,
@@ -17345,11 +17401,18 @@
       },
       {
         "page": 22,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 23,
@@ -17359,19 +17422,33 @@
       },
       {
         "page": 24,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 25,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 26,
@@ -17387,27 +17464,73 @@
       },
       {
         "page": 28,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "differences",
+          "differences": [
+            "Line 40 is the only difference I found.",
+            "[line 40 / first dotted blank] | ........ (8 dots) | about 6 dots (\"…... , ......\") | count"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 29,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "differences",
+          "differences": [
+            "Two differences found:",
+            "1) line 5 (item 1), end after \"=\" | no dotted line | dotted answer line printed | missing text (dotted line)",
+            "2) line 7 (item 2), end after \"=\" | no dotted line | dotted answer line printed | missing text (dotted line)",
+            "I found no other differences. The words, numbers, diacritics and marks match in items 3–24. The table has the same three blank rows. The header, the page number 28 and the footer \"First Term\" also match."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 30,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "differences",
+          "differences": [
+            "Line 27 is the only difference I found.",
+            "[line 27] | (The table has three empty rows below the header, each with a \".\" in the decimal point column.) | not printed; this is a descriptive note about the table, not page text | invented text",
+            "I checked the rest in your order:",
+            "1. **Letters and marks:** every word and number matches.",
+            "2. **Look-alike letters and endings:** no differences.",
+            "3. **Counts:** the 19 items (25–43) and their sub-parts match. The printed table has three empty rows, as the note says, so that part of the note is accurate. It is still not page text.",
+            "4. **Headers, footers and page number:** \"Mathematics\", \"Performances and Assessments\", \"First Term\" and \"29\" all match."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 31,
@@ -17417,11 +17540,18 @@
       },
       {
         "page": 32,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 33,
@@ -17437,11 +17567,18 @@
       },
       {
         "page": 35,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 36,
@@ -17451,35 +17588,76 @@
       },
       {
         "page": 37,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "differences",
+          "differences": [
+            "Only one difference found:",
+            "lines 40, 41, 44, 45 (Estimation / Result under a) and b)) | \"Estimation:\" and \"Result:\" with nothing after them | each is followed by a dotted answer line (……………) | missing text (dotted lines)",
+            "I found no other differences. The numbers, the table contents, the headers, the page number 36 and the footer \"First Term\" all match."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 38,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 39,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 40,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "differences",
+          "differences": [
+            "[lines 21, 23, 29, 31] | \"with quotient 130 / 144 / 130 / 156 written above the division bracket\" | The page prints only the long-division diagrams. The numbers appear in the diagrams, but this wording is not printed. | invented text",
+            "I found no other differences. The page prints the first home-performance item as 4,250 ÷ 25 with quotient 130, and the transcription matches that. The arithmetic is wrong (4,250 ÷ 25 is 170), but the task is to match the print."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 41,
@@ -17489,19 +17667,38 @@
       },
       {
         "page": 42,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 43,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "differences",
+          "differences": [
+            "7 | Week | Week followed by a dotted line (about 15 dots) | missing text"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 44,
@@ -17511,67 +17708,173 @@
       },
       {
         "page": 45,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "differences",
+          "differences": [
+            "Differences found (image vs. transcription):",
+            "Lines 19–25 | `=` with nothing after it | `= ……..` (dotted answer line) | missing text",
+            "- Line 19 | `0.6 × 0.2 =` | `0.6 × 0.2 = ……..` | missing text",
+            "- Line 21 | `0.3 × 0.8 =` | `0.3 × 0.8 = …….` | missing text",
+            "- Line 23 | `0.6 × 0.3 =` | `0.6 × 0.3 = …….` | missing text",
+            "- Line 25 | `0.7 × 0.4 =` | `0.7 × 0.4 = …….` | missing text",
+            "The dotted-line counts are approximate: about 8 dots in item 1 and about 7 in items 2–4.",
+            "I found no other differences in letters, marks, headers, footers or the page number. The decimal grids have no text, so the transcription omits them without error."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 46,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 47,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "differences",
+          "differences": [
+            "Line 15 | `2 × 0.003 =` | `2 × 0.003 = ……..` (dotted answer line) | missing text",
+            "Line 16 | `2 × 0.03 =` | `2 × 0.03 = …….` (dotted answer line) | missing text",
+            "Line 17 | `2 × 0.3 =` | `2 × 0.3 = …….` (dotted answer line) | missing text",
+            "Line 18 | `2 × 30 =` | `2 × 30 = …….` (dotted answer line) | missing text",
+            "Line 19 | `2 × 300 =` | `2 × 300 = …….` (dotted answer line) | missing text",
+            "Line 5 | `Week` | `Week` followed by a dotted line (`……………`) | missing text"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 48,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 49,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 50,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "differences",
+          "differences": [
+            "[line 57] | (An empty 2 × 2 table is drawn beside this question.) | not printed text; it is only a description of the empty table graphic | invented text",
+            "[line 55–57] | no dotted line | a thin dotted line is printed under the empty table, to the right of question 3 | missing text",
+            "I found no other differences in letters, marks, numbers, options, headers or the footer. I couldn't count the dots in the dotted leaders exactly at this resolution, so I didn't flag any dot counts."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 51,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "differences",
+          "differences": [
+            "I found no letter, mark, number or word differences in the printed text. The only differences are non-text elements the transcription leaves out:",
+            "- line 3 (item 4) | no grid | a 3×2 empty rectangle grid, with a dotted line under it | missing text (count)",
+            "- lines 10–12 (item 6) | no answer lines | each of the 4 problems has dotted answer lines (a dotted line, a \"+\" and a second dotted line). The 135 × 14 problem has an extra dotted line below. | missing text (count)",
+            "- line 24 (item 9) | the table has an empty row | the three boxes sit above diagram boxes with dotted lines and arrows. The \"4,521 / 22\" is stacked vertically. | count / mark",
+            "- line 40 (item 16) | no answer lines | each of the 4 division problems has 2 dotted answer lines | missing text (count)",
+            "If the dotted lines and grid don't count as text, the answer is NONE."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 52,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "differences",
+          "differences": [
+            "Line numbers below refer to the transcription file.",
+            "- Line 27–29 (item 28, first column, 1.98 × 13) | no dotted line under the product line | a dotted answer line under the product line | missing text (dotted line)",
+            "- Line 27–29 (item 28, second column, 5.27 × 2) | no dotted line | a dotted answer line under the product line | missing text (dotted line)",
+            "- Line 27–29 (item 28, third column, 2.7 × 3) | no dotted line | a dotted answer line under the product line | missing text (dotted line)",
+            "- Line 39–40 (item 31, 0.4 × 0.1) | no dotted line | a dotted answer line under 0.1 | missing text (dotted line)",
+            "- Line 42 (item 31, the lone \"×\") | only \"×\" | a solid line and a dotted line at the far right, which look like the answer lines of a third problem | missing text (dotted line)",
+            "I found no other differences in letters, marks, numbers, headers or the footer."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 53,
@@ -17617,19 +17920,33 @@
       },
       {
         "page": 60,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 61,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 62,
@@ -17723,7 +18040,40 @@
       }
     ],
     "pageMap": null,
-    "ocrPages": [],
+    "ocrPages": [
+      5,
+      8,
+      9,
+      13,
+      14,
+      15,
+      16,
+      19,
+      22,
+      24,
+      25,
+      28,
+      29,
+      30,
+      32,
+      35,
+      37,
+      38,
+      39,
+      40,
+      42,
+      43,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      60,
+      61
+    ],
     "sourceBlob": "e8bfd4ea0f5e60efcfe6256efeab89ebb033da46"
   },
   "grade-5/mathematics/B01-decimals-unit-1-solved-booklet.pdf": {
