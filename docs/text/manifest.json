@@ -18328,7 +18328,7 @@
     "sha256": "35c0be21c6fd337b4fba2282754d587d11a8c9f9caf5e10614cd9979cb65b2fa",
     "version": 2,
     "textPath": "grade-5/mathematics/B02-ministry-mathematics-grade-5-term-1-english.pdf.md",
-    "quality": "failed",
+    "quality": "check",
     "pages": [
       {
         "page": 1,
@@ -18404,259 +18404,556 @@
       },
       {
         "page": 10,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "differences",
+          "differences": [
+            "28 | (Seal text in Arabic: وزارة التربية والتعليم والتعليم الفني) | the seal shows only the Arabic wording itself, with no \"Seal text in Arabic:\" label or parentheses | invented text (the label and parentheses are the transcriber's annotation, not printed)",
+            "I found no other differences in letters, marks, endings, counts, headers or footers. The page has no page number."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 11,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 12,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 13,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "differences",
+          "differences": [
+            "Line 19 | Thousandths | Thousandths | none (matches the printed footer \"Lesson 1: Decimals to the Thousandths Place | 5\")",
+            "Checking the footer again, the printed text is \"Thousandths Place\", so the footer matches."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 14,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 15,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 16,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "differences",
+          "differences": [
+            "[line 12] | Rows of the example chart: | not printed (it's a description added by the transcriber) | invented text",
+            "[line 19] | (Arrows run from the 5 in the top row to the 5 in the bottom row, and from the 7 in the top row to the 7 in the bottom row.) | not printed as text (the arrows are drawn in the chart) | invented text",
+            "I found no other differences in letters, marks, counts, headers or the page number. The red underlining on the filled-in answers isn't reflected in the transcription. I haven't listed that as a difference."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 17,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 18,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 19,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 20,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "differences",
+          "differences": [
+            "Line 14 and line 24 are the only clear differences. I found no letter, mark or number differences.",
+            "[line 14] | \"(Header row: Thousands | Ones | · | Decimals)\" | not printed. It is an annotation, and the header row is already in the table above it. | invented text",
+            "[line 24] | \"(Header row: Thousands | Ones | · | Decimals)\" | not printed. It is an annotation, and the header row is not a separate printed line. | invented text",
+            "[lines 30–34] | \"1^st way (expanded form):\", \"2^nd way:\", \"3^rd way:\" with no answer lines | each has a printed blank answer line after the colon. | missing text (count: 3 answer lines not shown)",
+            "[lines 8–9, 10–11] | the two-row header is split into a table with an empty header cell and a stray separator row | the printed table has a merged header row (Thousands, Ones, ·, Decimals) over the column-label row. | count (structure)"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 21,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "differences",
+          "differences": [
+            "Lines 10, 12, 14, 25, 27 and 29 | no answer line after the label | a printed blank rule follows each label (6 in all) | missing text (the blank lines are not represented)",
+            "Apart from the blank rules, I found no letter, mark, number, header, footer or page-number differences. The three tables have the same cell counts, and the footer reads \"Lesson 3: Composing and Decomposing Decimals | 13\" in both."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 22,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "differences",
+          "differences": [
+            "Line 14 and lines 16–18 are the only differences I found.",
+            "14 / \"H · T · O\" | H · T · O | H, T, O in separate cells, with no dots between them | invented text (marks)",
+            "12 / header row separator cell | empty cell | \"·\" printed in the cell between Ones and Decimals | missing text (mark)",
+            "16 / second table header row | O, H, T, O, ·, Tenths, Hundredths, Thousandths repeated as a separate table | one table with 3 rows: the header row, the place-value row (O, H, T, O, ·, Tenths, Hundredths, Thousandths) and an empty answer row | count (the place-value row appears twice and the table is"
+          ],
+          "truncated": true,
+          "reportLineCount": 4
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 23,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 24,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "differences",
+          "differences": [
+            "Line 23 | teacher's (straight apostrophe) | teacher’s (curly apostrophe) | mark",
+            "I found no other differences. I checked the letters and marks, the number lists (8 items in line 6, 8 in line 10), the 3 numbered questions, the header, the footer and the page number 16."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 25,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 26,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 27,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 28,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 29,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 30,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 31,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 32,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 33,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "differences",
+          "differences": [
+            "Line numbers refer to the transcription file.",
+            "17 / whole line | \"The header row groups the columns as follows… Both answer rows are empty.\" | not printed (it describes the table and is not page text) | invented text",
+            "11–15 / table columns | 5 columns per row (H, T, O merged into one \"H T O\" cell) | 7 columns: Thousands (O), Ones (H, T, O as three separate cells), \"·\", Tenths, Hundredths | count",
+            "11 / header row | \"Ones\" over a single merged cell, and the \"·\" header cell left empty | \"Ones\" spans three columns, and the \"·\" header cell prints a dot | mark"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 34,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 35,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "differences",
+          "differences": [
+            "Line 11 | header row has 6 cells (\"Thousands | Ones | (empty) | • | Decimals | (empty)\") | the printed header has 4 spans: Thousands, Ones, •, Decimals. The sub-header and body rows have 7 columns. | count",
+            "Line 12 | separator row has 6 columns | the printed table has 7 columns | count",
+            "I found no other differences in letters, marks, numbers, headers or footers. The two grids, the two blank chart rows and the blank answer line also match."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 36,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 37,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 38,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 39,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "differences",
+          "differences": [
+            "Only the model description in line 3 differs from the page. I read the page text, headers, footer and page number as matching.",
+            "[line 3 / right grid shaded count] | 13 shaded squares | 22 shaded squares: all of column 1 (10), all of column 2 (10), and 2 in column 3 (rows 1–2) | count",
+            "[line 3 / right grid shading description] | \"a column of 10 plus 3 more squares in the top two rows\" | Column 1 (10) and column 2 (10) are fully shaded, and column 3 has 2 shaded squares in rows 1–2. The X-marked squares sit inside the shaded area. | invented text / count",
+            "[line 3 / X marks, right grid] | X marks on 10 squares in column 1 and 7 squares in column 2 | The page matches this. Column 2 has X marks only in rows 4–10, and rows 1–3 are shaded without X marks. | no difference, noted for context"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 40,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 41,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 42,
@@ -19452,7 +19749,40 @@
       }
     ],
     "pageMap": null,
-    "ocrPages": [],
+    "ocrPages": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41
+    ],
     "sourceBlob": "5f91cc6bdd91698fec85acf4b95a686578f07076"
   },
   "grade-5/mathematics/M01-primary-5-math-term-1-assessments-model-answers-zakroly.pdf": {
