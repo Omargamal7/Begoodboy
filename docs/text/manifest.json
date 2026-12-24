@@ -13460,27 +13460,55 @@
     "sha256": "e6985b6d2c18c60fd896f9c2219e801c8f1f5c252daf283c70fb279f4a0c19ef",
     "version": 2,
     "textPath": "grade-5/english/toddle/Unit 3 Week 4 Gulf Spill Superheroes_742814.pdf.md",
-    "quality": "failed",
+    "quality": "check",
     "pages": [
       {
         "page": 1,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "[Line 1 / title area] | (no transcribed credit text) | small vertical credit/caption text along the left edge of the right page (near the \"Responders\" paragraphs) and along the right edge of the cover photo | missing text",
+            "The small vertical credit lines are printed but too small to read reliably at this resolution, so I can't confirm their exact wording. Every other word, letter, mark, heading, caption, and the Essential Question box matches the transcription, including \"Superheros\" and \"a problem.\""
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 2,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "line 15 | [illegible] (small vertical credit line) | A second vertical credit line is printed along the left edge of the right page's text column (about x≈1130, y≈730–1260). The transcription has no text for it. | missing text"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       }
     ],
     "pageMap": null,
-    "ocrPages": [],
+    "ocrPages": [
+      1,
+      2
+    ],
     "sourceBlob": "704b3feb2a4579be133f4f0688c6010ecef0c718"
   },
   "grade-5/english/toddle/announcements/2026-11/Items to be revised Primary 5 AL November Test 2026-2027- English (1)_345089.pdf": {
