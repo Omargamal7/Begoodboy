@@ -2200,131 +2200,1247 @@ Lesson 1: Using the Area Model to Multiply | 65
 
 ## PDF page 74
 
+UNIT 3 | CONCEPT 1
+# Multiplying by 2-Digit Numbers
 
+## BUILD
+
+**Expanding an Equation** Look at the area model example.
+
+Area Model Example: 234 × 27 =
+
+|  | 200 | 30 | 4 |
+|---|---|---|---|
+| 20 | 4,000 | 600 | 80 |
+| 7 | 1,400 | 210 | 28 |
+
+```
+  1 1
+ 4,000
+ 1,400
+   600
+   210
+    80
+ +  28
+ 6,318
+```
+
+**Whiteboard: Expanding Equations** Work with your teacher and classmates to create area models and find each product.
+
+**1.** 374 × 62 =
+
+374 × 62
+
+|  | 70 |  |
+|---|---|---|
+| (blank) | (blank) | (blank) |
+| 2: (blank) | 140 | 8 |
+
+**2.** 506 × 42 =
+
+506 × 42
+
+(empty box)
+
+**3.** Create your own area model for 732 × 16 = .
+
+**Using an Area Model** Solve the problems using an area model.
+
+**1.** 572 × 98 =
+
+**2.** 201 × 32 =
+
+**3.** 659 × 42 =
+
+**4.** 3,352 × 17 =
+
+66
 
 ## PDF page 75
 
+**5.** Ali walks 6 kilometers each day. If he walked 187 days a year, how many kilometers would he walk?
 
+**6.** What if Ali were to drive 60 kilometers each day? How many kilometers would he drive in 187 days?
+
+**Decompose with Area Model** Eman is planting a garden. She wants to find the area of the garden to know how much topsoil she will need. The garden is 46 meters long and 24 m wide. How many different ways can you decompose the numbers to help her find the area?
+
+46 × 24 =
+
+Example:
+
+| | 20 | 20 | 6 |
+|---|---|---|---|
+| **20** | | | |
+| **4** | | | |
+
+## CONNECT
+
+**Math around Egypt:**
+
+Omar owns a travel company that takes visitors throughout the mountains of the Eastern Desert which is a mountain range that runs parallel to the Red Sea coast. He has 12 buses. Each bus can hold 25 passengers. How many passengers can Omar take each day if every bus is full?
+
+**Check Your Understanding**
+Follow your teacher's instructions to complete this activity.
+
+Lesson 1: Using the Area Model to Multiply | 67
 
 ## PDF page 76
 
+UNIT 3 | CONCEPT 1
+# Multiplying by 2-Digit Numbers
 
+LESSON 2
+# The Distributive Property of Multiplication
+
+**Learning Target**
+
+- I can explain the relationship between the area model of multiplication and the **Distributive Property of Multiplication**.
+
+## ACCESS
+
+**Error Analysis** Read the problem and complete the error analysis.
+
+Badir thinks 206 × 45 = 11,700. Identify what Badir did correctly and incorrectly and then solve the problem.
+
+|    | 200   | 60    | 0 |
+|----|-------|-------|---|
+| 40 | 8,000 | 2,400 | 0 |
+| 5  | 1,000 | 300   | 0 |
+
+```
+  8,000
+  1,000
+  2,400
++   300
+-------
+ 11,700
+```
+
+1. What did the student do correctly?
+2. What did the student do incorrectly? Why do you think they made this error?
+3. Try to solve the problem correctly. Explain your thinking.
+
+## BUILD
+
+**Distributing Numbers** Read the information about the Distributive Property of Multiplication. Be prepared to share your thinking or questions. Then, write and solve equations to match the area models demonstrating the Distributive Property.
+
+**Model of the Distributive Property of Multiplication** The product, 8 × 9, can be represented by a rectangle consisting of 8 rows of 9 square units.
+
+68
 
 ## PDF page 77
 
+This problem can also be broken into two smaller rectangles.
 
+8 × (5 + 4)
+
+[Diagram: a grid with 8 rows. The left 5 columns are blue and the right 4 columns are yellow. The columns are labeled 5 and 4, and the rows are labeled 8.]
+
+- The rectangles show 8 × 5 = 40 and 8 × 4 = 32. These numbers are then added to recompose the rectangle: 40 + 32 = 72.
+- 8 × 9 is therefore equivalent to 8 × (5 + 4).
+- 8 × (5 + 4) is an example of the Distributive Property because we are distributing, or multiplying, both numbers in the parentheses (5 and 4) by the number 8.
+
+The Distributive Property of Multiplication allows all numbers inside parentheses to be multiplied by the number outside the parentheses.
+
+**1.** 58 × 42 = 
+
+|  | 50 | 8 |
+|---|---|---|
+| 40 | 2,000 | 320 |
+| 2 | 100 | 16 |
+
+(40 × ) + (40 × 8) + ( × 50) + (2 × ) = 
+
+**2.**
+
+|  | 30 | 7 |
+|---|---|---|
+| 20 | 600 | 140 |
+| 4 | 120 | 28 |
+
+(20 × 30) + ( × ) + ( × ) + (4 × 7) = 
+
+Lesson 2: The Distributive Property of Multiplication | 69
 
 ## PDF page 78
 
+UNIT 3 | CONCEPT 1
+# Multiplying by 2-Digit Numbers
 
+**3.**
+
+| | 60 | 3 |
+|---|---|---|
+| 20 | 1,200 | 60 |
+| 9 | 540 | 27 |
+
+**4.**
+
+| | 40 | 7 |
+|---|---|---|
+| 30 | 1,200 | 210 |
+| 9 | 360 | 63 |
+
+**5.** Complete the area model and evaluate:
+
+(40 × 40) + (40 × 8) + (9 × 40) + (9 × 8) = ________.
+
+| | 40 | |
+|---|---|---|
+| | 1,600 | |
+| 9 | | 72 |
+
+**Flexible Numbers** Solve.
+
+**1.** Here are three ways students thought to find the product: 14 × 83. Record their work in an area model and evaluate. Remember the addends on each side must equal 83 and 14, respectively.
+
+Mazen: (40 × 10) + (40 × 10) + (40 × 4) + (40 × 4) + (3 × 10) + (3 × 4)
+
+| | 40 | 40 | 3 |
+|---|---|---|---|
+| 10 | | | |
+| 4 | | | |
+
+Lamiaa: (80 × 7) + (80 × 7) + (3 × 7) + (3 × 7)
+
+| | 80 | 3 |
+|---|---|---|
+| 7 | | |
+| 7 | | |
+
+Reeda: (80 × 10) + (80 × 4) + (3 × 10) + (3 × 4)
+
+| | 80 | 3 |
+|---|---|---|
+| 10 | | |
+| 4 | | |
+
+70
 
 ## PDF page 79
 
+**2.** Here are three ways students thought. Write an expression for each model. Then, choose one of the area models to evaluate the expression.
 
+Model 1: columns 30 and 3, rows 20 and 6 (2 × 2 grid, empty cells)
+
+| | 30 | 3 |
+|---|---|---|
+| 20 | | |
+| 6 | | |
+
+Model 2: columns 20, 10 and 3, rows 20 and 6 (2 × 3 grid, empty cells)
+
+| | 20 | 10 | 3 |
+|---|---|---|---|
+| 20 | | | |
+| 6 | | | |
+
+Model 3: columns 11, 11 and 11, rows 10, 10 and 6 (3 × 3 grid, empty cells)
+
+| | 11 | 11 | 11 |
+|---|---|---|---|
+| 10 | | | |
+| 10 | | | |
+| 6 | | | |
+
+**3.** Create an area model and evaluate: 42 × 34 = ______.
+
+## CONNECT
+
+**Math around Egypt: The Fennec Fox** Work with your teacher to read the passage. Then, use a model to solve the problem.
+
+When a fennec fox builds a den, it can have up to 15 different entrances. How many entrances could 32 dens have?
+
+[Photo caption: Fennec Fox]
+
+**Check Your Understanding**
+Follow your teacher's instructions to complete this activity.
+
+Lesson 2: The Distributive Property of Multiplication | 71
 
 ## PDF page 80
 
+UNIT 3 | CONCEPT 1 Multiplying by 2-Digit Numbers
 
+LESSON 3
+
+# Multiplying by a 2-digit number using the algorithm
+
+**Learning Target**
+
+- I can multiply by a 2-digit numberusing the standard algorithm.
+
+## ACCESS
+
+**Mental Math** Follow your teacher's directions to complete the learning activity.
+
+1. Solve the problems mentally. You may record the products.
+
+   35 × 10 = ____  25 × 100 = ____  75 × 1,000 = ____
+
+2. Use the products from Problem 1 to find these products. You may record your results.
+
+   35 × 9 = ____  25 × 99 = ____
+
+3. How did the products from Problem 1 help you find the products in Problem 2?
+
+## BUILD
+
+**Comparing Multiplication Models** Look at the three strategies and discuss the questions with a Shoulder Partner:
+
+- How are the strategies similar?
+- How are the strategies different?
+- Which strategy seems most efficient to you?
+
+| Area Model | Multiplying using distribution property | Standard Algorithm for Multiplication |
+|---|---|---|
+| 40 and 5 across the top; 30 and 7 down the side. Boxes: 30 × 40 = 1,200; 30 × 5 = 150; 7 × 40 = 280; 7 × 5 = 35 (grid shown: 1,200, 150 / 280, 35) | 45 x 37<br>= (5 x 7) + (5 x 30)<br>+ (40 x 7) + (40 x 30)<br>= 35 + 150 + 280 + 1,200<br>= 1,665 | 1 (carry, with a crossed-out digit beneath)<br>45<br>× 37<br>315<br>+ 1,350<br>1,665 |
+
+72
 
 ## PDF page 81
 
+**How does the standard algorithm work?**
 
+- Work from bottom to top.
+- Work from right to left.
+- Start with the Ones place.
+- Remember place value as you multiply.
+- Line up the products by place value before you add them together.
+
+**Standard Multiplication Algorithm**
+
+**1.** Fill in the area model.
+
+| | 20 | 6 |
+|---|---|---|
+| **30** | | |
+| **3** | | |
+
+E. Final product:
+
+Lesson 3: Multiplying by a 2-digit numberusing the algorithm | 73
 
 ## PDF page 82
 
+UNIT 3 | CONCEPT 1
+# Multiplying by 2-Digit Numbers
 
+**2.** Fill in the area model. Then, explain which parts of the area model and the standard algorithm match.
+
+Area model: columns labeled 70 and 6; rows labeled 20 and 4. The four cells are empty.
+
+Standard algorithm:
+
+```
+  1
+  2̶
+  76
+× 24
+-----
+ 304
++1,520
+-----
+1,824
+```
+
+**3.** Find the final product.
+
+```
+  4
+  4̶
+  67
+× 76
+-----
+ 402
++ □69□
+-----
+ [   ]
+```
+
+(The "+" row has an empty box on each side of 69. The answer is an empty box.)
+
+**4.** 76 × 82 = 
+
+**5.** 234 × 53 = 
+
+**6.** Akram says that 34 × 69 will give you the same product as (34 × 70) – 34. Do you agree or disagree? Why?
+
+## CONNECT
+
+**Math around Egypt: Climate in the Eastern Desert** Work with your teacher to read the passage and answer the question.
+
+The Eastern Desert usually receives less than 25 millimeters of rain per year.
+
+Calculate the highest possible amount of rain in the Eastern Desert over a 25-year time span, Use words and numbers to explain your thinking.
+
+**Check Your Understanding**
+Follow your teacher's instructions to complete this activity.
+
+74
 
 ## PDF page 83
 
+LESSON 4
+# Multiplying Multi-Digit Numbers
 
+**Learning Targets**
+
+- I can multiply 4-digit numbers by 2-digit numbers using the standard algorithm.
+- I can use estimation to check the reasonableness of my answers.
+
+## ACCESS
+
+**Error Analysis** Read the problem and complete the error analysis.
+
+Ashraf evaluated 357 × 36 using the standard algorithm. Analyze Ashraf's work. Identify what Ashraf did correctly and incorrectly, and then solve the problem.
+
+```
+    1
+   3 4̶
+   357
+ ×  36
+ ------
+  2,142
++ 10,521
+ -------
+  12,663
+```
+
+1. What did Ashraf do correctly?
+
+2. What did Ashraf do incorrectly?
+
+3. Try to solve the problem correctly. Explain your thinking.
+
+## BUILD
+
+**More Digits, More Fun** Follow your teacher's directions to complete the learning activity.
+
+Lesson 4: Multiplying Multi-Digit Numbers | 75
 
 ## PDF page 84
 
+UNIT 3 | CONCEPT 1
+# Multiplying by 2-Digit Numbers
 
+**Match the Model** Solve each problem. First, estimate and record your estimate. Then, solve using the multiplication algorithm. Finally, record the letter of the matching model.
+
+**1.** 3,567 × 24
+
+My Estimate:
+
+Evaluate: 3,567 × 24 =
+
+Matching Model Letter:
+
+**2.** 2,521 × 74
+
+My Estimate:
+
+Solve: 2,521 × 74 =
+
+Matching Model Letter:
+
+**3.** 8,222 × 53
+
+My Estimate:
+
+Evaluate: 8,222 × 53 =
+
+Matching Model Letter:
+
+**4.** 6,209 × 33
+
+My Estimate:
+
+Evaluate: 6,209 × 33 =
+
+Matching Model Letter:
+
+76
 
 ## PDF page 85
 
+## Match the Model
 
+**A.**
+
+| | 3,000 | 500 | 60 | 7 |
+|---|---|---|---|---|
+| 20 | 60,000 | 10,000 | 1,200 | 140 |
+| 4 | 12,000 | 2,000 | 240 | 28 |
+
+**D.**
+
+| | 8,000 | 200 | 20 | 2 |
+|---|---|---|---|---|
+| 50 | 400,000 | 10,000 | 1,000 | 100 |
+| 3 | 24,000 | 600 | 60 | 6 |
+
+**B.**
+
+6,209
+× 33
+
+**E.**
+
+| | 8,000 | 200 | 20 | 2 |
+|---|---|---|---|---|
+| 5 | 400,000 | 1,000 | 100 | 10 |
+| 4 | 24,000 | 600 | 60 | 6 |
+
+**C.** 215 x 22 =
+(5 x 2) + (5 x 20) + (10 x 2) + 10 x 20) +
+(200 x 2) + (200 x 20)= .....
+
+**F.**
+
+| | 2,000 | 500 | 20 | 1 |
+|---|---|---|---|---|
+| 70 | 140,000 | 35,000 | 1,400 | 70 |
+| 4 | 8,000 | 2,000 | 80 | 4 |
+
+## CONNECT
+
+**Writing About Math** Respond to the prompt.
+
+When multiplying multi-digit numbers, what is your preferred strategy? Explain your reasoning. You may use words and numbers to express your ideas.
+
+## Check Your Understanding
+
+Follow your teacher's instructions to complete this activity.
+
+Lesson 4: Multiplying Multi-Digit Numbers | 77
 
 ## PDF page 86
 
+UNIT 3 | CONCEPT 1
+# Multiplying by 2-Digit Numbers
 
+LESSON 5
+# Multiplication Problems in the Real World
+
+**Learning Target**
+
+- I can solve multistep story problems involving multiplication.
+
+## ACCESS
+
+**Math around Egypt: Sandstorms** Work with your teacher to read the passage. Then, solve the problems.
+
+Sandstorms are caused by thunderstorms or strong air pressure. The storms can last minutes or hours. The sand and dust are transported thousands of kilometers away with winds up to 140 kilometers per hour.
+
+If a sandstorm lasts for 120 minutes each day for 33 days in a row, how many minutes did it storm all together?
+
+**Challenge** How many hours did the sandstorm last?
+
+## BUILD
+
+**Mona's Restaurant** Follow your teacher's directions to complete the learning activity.
+
+1. Mona has a restaurant in Al-Quesyr It is a tourist city located on the coast of the Red Sea. In February, Mona sold 402 kebabs. In March, she sold 753 kebabs. She makes each kebab with 83 grams of meat. How many grams of meat did she use in February and March?
+
+2. Mona's son Wael makes baklava to sell at his family's restaurant. His recipe calls for 170 grams each of pistachios, walnuts, and hazelnuts. In order to make enough for the customers, he needs to multiply his recipe by 18. How many total grams of nuts will he need?
+
+78
 
 ## PDF page 87
 
+3. For Wael's baklava syrup, he needs 250 milliliters of honey, 15 mL of orange extract, and 30 mL of lemon juice per recipe. How many total milliliters of liquid ingredients will he need for the sauce if he needs to make 18 batches?
 
+4. Mona uses 140 grams of sesame seeds to make 120 milliliters of tahini. She makes the recipe 20 times each week. How many grams of sesame seeds does she use each week? How many milliliters of tahini does she make in 36 weeks? Convert the amount in milliliters to liters.
+
+5. Mona uses 6 lemons for each liter of lemonade. She makes 8 liters of lemonade a day. After 365 days, how many lemons has she used? How many liters of lemonade does she make in 365 days? Mona uses 1,133 grams of sugar daily. How many grams does she use in 30 weeks?
+
+## CONNECT
+
+**Writing About Math** Write about three things you have learned about Egypt in school this year. Were you surprised to discover how much mathematics is around you in the real world? Why or why not?
+
+**Check Your Understanding**
+Follow your teacher's instructions to complete this activity.
+
+Lesson 5: Multiplication Problems in the Real World | 79
 
 ## PDF page 88
 
+UNIT 4
 
+Theme 2 | Mathematical Operations and Algebraic Thinking
+
+# Unit 4
+# Division with Whole Numbers
+
+Video
+
+Mastering Division
+
+## Unit Video Questions
+
+The Unit 4 Opener Video, Mastering Division, explores math around Egypt through division. In this unit, you will investigate the meaning of division and learn strategies for solving division problems. You will explore its relationship to multiplication and utilize your problem-solving skills.
+
+Quick Code
+egm5073
+
+☐ How did the students use division to make sense of the world around them?
+
+☐ What did the students find out about using patterns to solve division problems?
+
+MINISTRY OF EDUCATION AND TECHNICAL EDUCATION
+
+وزارة التربية والتعليم والتعليم الفني
 
 ## PDF page 89
 
+LESSON 1
+# Dividing Using Area Model
 
+**Learning Target**
+- I can use the area model to solve division problems.
+
+## ACCESS
+
+**Patterns in Multiplication** Complete each set of multiplication equations, and explain any patterns you noticed.
+
+1. 3 × 5 =
+
+   3 × 50 =
+
+   3 × 500 =
+
+2. 4 × 2 =
+
+   40 × 20 =
+
+   400 × 200 =
+
+## BUILD
+
+**Whiteboard: Using the Area Model** Work with your teacher to use the area model strategy to solve the division equations.
+
+1. 2,207 ÷ 7 =
+
+| | | |
+|---|---|---|
+| | | |
+
+2. 1,625 ÷ 13 =
+
+| | | |
+|---|---|---|
+| | | |
+
+**Model Match** Choose the correct area model that represents each problem and fill in any missing numbers. Then, use the area model to answer each problem.
+
+1. 9,234 ÷ 81 =
+
+2. 3,622 ÷ 31 =
+
+3. 1,050 ÷ 7 =
+
+Lesson 1: Dividing Using Area Model | 81
 
 ## PDF page 90
 
+UNIT 4 | CONCEPT 1
+# Models for Division
 
+A.
+
+| | 100 | 10 | 6 |
+|---|---|---|---|
+| 31 | 3,622 − 3,100 = 522 | 522 − 310 = 212 | 212 − 186 = 26 |
+
+100 + 10 + 6 = 116 R 26
+
+B.
+
+| | 100 | 50 |
+|---|---|---|
+| (blank) | 1,050 − 700 = 350 | 350 − 350 = 0 |
+
+100 + 50 = 150
+
+C.
+
+| | | | |
+|---|---|---|---|
+| 81 | 9,234 − 8,100 = 1.134 | 1,134 − 810 = 324 | 324 − 162 = 162 |
+
+The fourth box of C reads: 162 − 162 = 0.
+
+Each box above is stacked vertically on the page: the top number, then the subtraction, then the result. Four blank lines sit above the boxes in C. Below C is the line: ___ + ___ + ___ + ___ = ___
+
+## CONNECT
+
+**Writing About Math: Error Analysis** Look at the problem, and analyze the student's area model. Identify what the student did incorrectly.
+
+Divide: 2,852 ÷ 24 = ___
+
+Student's area model:
+
+24)2,852
+
+| | 10 | 5 | 100 | 3 |
+|---|---|---|---|---|
+| 24 | 2,852 − 240 = 2,612 | 2,612 − 120 = 2,492 | 2,492 − 2,400 = 92 | 92 − 72 = (20) |
+
+2,852 ÷ 24 = 20
+
+## Check Your Understanding
+Follow your teacher's instructions to complete this activity.
+
+82
 
 ## PDF page 91
 
+LESSON 2
+# Estimating Quotients
 
+**Learning Target**
+
+- I can use estimation to check the reasonableness of my answers.
+
+## ACCESS
+
+**Mental Math** Use mental math to divide.
+
+1. 5,600 ÷ 70 =
+
+2. 140 ÷ 20 =
+
+3. 8,100 ÷ 90 =
+
+4. 2,400 ÷ 80 =
+
+5. 3,600 ÷ 9 =
+
+## BUILD
+
+**Compatible Numbers** Estimate using compatible numbers. Then, solve using an area model.
+
+5,814 ÷ 47 =
+
+My Estimate:
+
+My Solution:
+
+Lesson 2: Estimating Quotients | 83
 
 ## PDF page 92
 
+UNIT 4 | CONCEPT 1
+# Models for Division
 
+## HANDS-ON ACTIVITY: Winner Takes All
+
+Play the game in groups of two to practice estimating quotients.
+
+**Object:** Collect all the cards.
+
+1. Each player shuffles a deck of 12 cards and places the cards face down.
+2. Each player places the top card in the center space at the same time, revealing each division problem.
+3. Each player estimates the **quotient** using **compatible numbers** and then shares their **estimate** with the other player. Players should check each other's work.
+4. The player with the greater estimated quotient takes both cards and adds them to the bottom of his or her own pile.
+5. If there is a tie, both players turn over the next card on their piles and repeat the process. The winner of that round takes all four cards.
+6. Play continues until one player has all the cards.
+
+## CONNECT
+
+**Writing About Math** you have been practicing rounding, estimating, using benchmark numbers, and compatible numbers. How have you used these strategies to improve your skills as a mathematician?
+
+## Check Your Understanding
+
+Follow your teacher's instructions to complete this activity.
+
+84
 
 ## PDF page 93
 
+LESSON 3
 
+# Using the division algorithm
+
+**Learning Target**
+
+- I can use the standard algorithm to divide by a 2-digit divisor.
+
+## ACCESS
+
+**Dividing Beans** Read the problem. Work with your teacher to solve the problem. Then, copy the problem and solution into your Math Notebook.
+
+Rana owns a coffee shop. She uses 1 full scoop of coffee beans to brew one cup of coffee. Her container has ________ beans. She knows her scoop holds ________ beans. Rana wants to know how many cups of coffee she can make from this container of beans. How could Rana find out how many scoops are in this container?
+
+Coffee Beans
+
+## BUILD
+
+**Find the Similarities** Copy your teacher's solution into your Math Notebook. Discuss how the standard algorithm for division is similar to and different from the area model.
+
+43)1,376
+
+Lesson 3: Using the division algorithm | 85
 
 ## PDF page 94
 
+UNIT 4 | CONCEPT 2
+# Dividing by 2-Digit Divisors
 
+**Let's Try It** Divide using the standard algorithm for division.
+
+1. 32)192
+
+2. 65)543
+
+3. 22)756
+
+4. 46)8,014
+
+## CONNECT
+
+**Making Connections** Solve the problems using the standard algorithm. Check your work using an area model.
+
+1. At her cafe, Rana sells cookies baked by a local bakery. She receives an order of 350 cookies. Rana packages the cookies in groups of 12 cookies per bag. Solve to find how many full bags, containing 12 cookies each, Rana can sell from her order of 350 cookies and how many cookies are left over.
+
+2. How could Rana package the cookies so that each bag contains the same number of cookies and she has none left over?
+
+**Check Your Understanding**
+Follow your teacher's instructions to complete this activity.
+
+86
 
 ## PDF page 95
 
+LESSON 4
 
+# The relation between division and multiplication
+
+**Learning Targets**
+
+- I can use the standard algorithm to divide by a 2-digit divisor.
+- I can use multiplication to check answers to division problems.
+
+## ACCESS
+
+**Error Analysis** Ayman says that 8,858 ÷ 43 = 26. Analyze Ayman's work. Do you agree or disagree with his solution? Explain your thinking.
+
+```
+     26
+43)8,858
+  – 86
+    258
+  – 258
+      0
+```
+
+## BUILD
+
+**HANDS-ON ACTIVITY: Keep the Leftovers**
+
+Play the game with your partner to practice checking division answers using multiplication.
+
+1. Decide who goes first.
+2. Player 1 starts with 200 and chooses a divisor from the list. Players cross out the divisor so it cannot be used again.
+3. Player 1 solves the division problem and announces the solution. Example: 200 ÷ 17 = 11 R13.
+4. Player 2 uses multiplication and addition to check. Example: 17 × 11 = 187. 187 + 13 = 200.
+5. When you and your partner agree on the solution, write the equation on the record sheet. Circle the **remainder** and write Player 1's initials next to the problem.
+
+Lesson 4: The relation between division and multiplication | 87
 
 ## PDF page 96
 
+UNIT 4 | CONCEPT 2
+# Dividing by 2-Digit Divisors
 
+## Keep the Leftovers
+(HANDS-ON ACTIVITY)
+
+6. Subtract the remainder from the original **dividend** to find the new dividend for Player 2. Example: 200 – 13 = 187. The new dividend is 187.
+
+7. Player 2 chooses from the remaining divisors and solves the division problem. Player 1 checks the solution with multiplication and addition.
+
+8. Take turns until the starting number is 0 or until the dividend is smaller than all of the remaining divisors.
+
+9. Both players find the sum of all their remainders. The player with the highest score wins.
+
+**Whiteboard: Keep the Leftovers Recording Sheet**
+
+1 2 3 4 5 6 7 8 9 10
+11 12 13 14 15 16 17 18 19 20
+
+| Starting Number | Equation | Initials |
+|---|---|---|
+| 200 | | |
+| | | |
+| | | |
+| | | |
+
+## CONNECT
+
+**Ziad's Buttons** Ziad works in a clothing factory that produces shirts. He has 100 buttons and needs 16 buttons for each shirt. After dividing, he thinks he has enough to make 6 shirts and will have 4 buttons left over. Is Ziad correct in his thinking? Why or why not? Explain your thinking.
+
+## Check Your Understanding
+Follow your teacher's instructions to complete this activity.
+
+88
 
 ## PDF page 97
 
+LESSON 5
+# Multistep Story Problems
 
+**Learning Target**
+
+- I can solve multistep story problems involving whole numbers and the four operations.
+
+## ACCESS
+
+**Making Sense of Remainders** Read the story problem, and look at the student work. Use the information provided to answer the question. Be prepared to justify your thinking.
+
+1. A baker made 140 servings of baklava for a party. If each baking tray holds 12 servings of baklava, how many trays will be needed to hold all the baklava?
+
+```
+   11 R 8
+2)140
+ −12
+   20
+  −12
+    8
+```
+
+2. Mom baked a batch of 12 balah el sham. Two balah el sham fell on the floor, leaving 10 on the platter. If 4 kids split the remaining balah el sham equally, how many balah el sham will each child get?
+
+```
+ 12
+ −2
+ 10
+```
+
+```
+   2 R 2
+4)10
+ −8
+  2
+```
+
+## BUILD
+
+**Step by Step** Read through the following problems and follow the prompts from your teacher.
+
+1. In one year, a textile factory used 11,650 meters of cotton, 4,950 fewer meters of silk than cotton, and 3,500 fewer meters of wool than silk. How many meters of fabric were used in all?
+
+Lesson 5: Multistep Story Problems | 89
 
 ## PDF page 98
 
+UNIT 4 | CONCEPT 2
+# Dividing by 2-Digit Divisors
 
+**2.** An architect is designing a bridge. The architect has two choices for materials. Mighty Steel sells 5 metric tons (t) of steel for 100,000 LE. Silver Strong Steel sells 3 t of steel for 70,000 LE.
+
+If the architect needs 15 t of steel, how much money will be saved by purchasing from Mighty Steel?
+
+**Solving Multistep Problems** Work with your group to solve each problem.
+
+**1.** Computer Depot sold 762 reams of paper. Paper Palace sold 3 times as much paper as Computer Depot and 143 reams more than Office Supply Central. How many reams of paper were sold by all three stores combined?
+
+**2.** Zeinab ordered 12 packages of fabric squares to make a quilt. Each package has 18 fabric squares, and Zeinab used all the squares for her quilt. Reem made a quilt that was 13 squares wide by 13 squares long. How many fewer squares did Reem use than Zeinab for her quilt?
+
+**3.** Nagi sold a total of 30 boxes of sports T-shirts at his store on Monday. These boxes contained only basketball T-shirts and football T-shirts. Each box contained 25 sports T-shirts. He earned 3 LE for each sports T-shirt he sold. He earned a total of 1,134 LE from the football T-shirts he sold. How much money did Nagi earn from the basketball T-shirts he sold?
+
+**4.** Malek and his family are going on a road trip to his grandmother's house, which is 465 kilometers away. On Friday, they travel 124 km. On Saturday, they traveled 210 km. How many kilometers will they need to travel on Sunday to reach his grandmother's house?
+
+## CONNECT
+
+**Writing About Math** What strategies are helpful in being a strategic and flexible problem solver?
+
+**Check Your Understanding**
+Follow your teacher's instructions to complete this activity.
+
+90
 
 ## PDF page 99
 
+UNIT 5
 
+Theme 2 | Mathematical Operations and Algebraic Thinking
+
+# Unit 5
+# Multiplication and Division with Decimals
+
+Video
+Measuring Up
+
+## Unit Video Questions
+
+The Unit 5 Opener Video, Measuring Up, explores math around Egypt through multiplication and division with decimals. In this unit, you will use strategies involving place value to multiply and divide decimals. You will utilize decimals in investigating relationships between units in the metric system.
+
+Quick Code
+egm5091
+
+- ☐ How did multiplication and division with decimals help the students make sense of the world around them?
+- ☐ What did the students discover about multiplying and dividing decimals?
+
+MINISTRY OF EDUCATION AND TECHNICAL EDUCATION
+وزارة التربية والتعليم والتعليم الفني
 
 ## PDF page 100
 
+UNIT 5 | CONCEPT 1
+# Multiplying Decimals
 
+LESSON 1
+# Multiplying by Powers of Ten
+
+**Learning Target**
+
+- I can explain patterns when multiplying by 10 , 100 and 1000
+- I can explain patterns when multiplying by 0.1 , 0.01 and 0.001 .
+
+## ACCESS
+
+**Missing Numbers** Fill in the missing numbers in each equation.
+
+| 1 | 10 | 100 | 1,000 | 10,000 | 100,000 |
+|---|---|---|---|---|---|
+
+1. 496 = 4 × (A) + 9 × (B) + 6
+
+2. 6,140 = 6 × (C) + 1 × (D) + 4 × (E)
+
+3. 20,403 = 2 × (F) + 4 × (G) + 3
+
+4. 78,594 = 7 × (H) + 8 × (I) + 5 × (J) + 9 × (K) + 4
+
+5. 8,032 × 1,000 = (L)
+
+## BUILD
+
+**Looking for Patterns** Look at the examples in Set 1.
+
+**Set 1**
+
+| Examples | Products in Standard Form |
+|---|---|
+| 3 × 2 Thousands = 6 Thousands | 6,000 |
+| 3 × 2 Hundreds = 6 Hundreds | 600 |
+| 3 × 2 Tens = 6 Tens | 60 |
+| 3 × 2 Ones = 6 Ones | 6 |
+| 3 × 2 Tenths = 6 Tenths | 0.6 |
+| 3 × 2 Hundredths = 6 Hundredths | 0.06 |
+| 3 × 2 Thousandths = 6 Thousandths | 0.006 |
+
+92
 
 ## PDF page 101
 
+Now fill in the blanks for Set 2.
 
+**Set 2**
+
+1. 25 × 1,000 =
+
+2. 25 × 100 =
+
+3. 25 × 10 =
+
+4. 25 × 1 =
+
+(Hint: What could you call the second factor in these problems?)
+
+**Pencil Problem** Look at the diagram of Manal's pencil. Read the passage and answer the questions.
+
+Manal works as an accountant helping businesses keep track of their income and expenses. Doing all this accounting wears down Manal's pencils quickly.
+
+[Diagram: a pencil lying along a centimeter ruler, labeled "15.2 centimeters". The ruler is numbered 1 to 19 and labeled "centimeters".]
+
+Answer the questions about Manal's pencil.
+
+1. Manal's pencil is ______ centimeters long.
+
+2. If her pencil were 10 times bigger, it would be ______ centimeters long.
+
+   (pencil length × 10 = ______ cm)
+
+3. If Manal were to line up 100 of the same pencils, the total length would be ______ centimeters.
+
+   (pencil length × 100 = ______ cm)
+
+Lesson 1: Multiplying by Powers of Ten | 93
 
 ## PDF page 102
 
+UNIT 5 | CONCEPT 1
+# Multiplying Decimals
 
+4. If Manal's pencil were to shrink to one tenth of its current length, it would be ________ centimeters long.
+
+(pencil length × 0.1 = ________ cm)
+
+**Let's Try It** Evaluate.
+
+1. 4.2 × 10 = ________
+2. 360 × 0.1 = ________
+3. 7.4 × 0.01 = ________
+4. 1.245 × 100 = ________
+5. 602.1 × 0.01 = ________
+6. 14.14 × 0.1 = ________
+
+**Let's Try More** Evaluate.
+
+Multiply to complete the table.
+
+| × | 1. 3 | 2. 30 | 3. 300 |
+|---|---|---|---|
+| 0.001 | A. | G. | M. |
+| 0.01 | B. | H. | N. |
+| 0.1 | C. | I. | O. |
+| 1 | D. | J. | P. |
+| 10 | E. | K. | Q. |
+| 100 | F. | L. | R. |
+
+## CONNECT
+
+**Hoda's Stride** Hoda's stride is 0.72 meters. How far, in meters, will Hoda walk after taking 1,000 paces? Use words and numbers to explain how you found your answer.
+
+**Check Your Understanding**
+Follow your teacher's instructions to complete this activity.
+
+94
 
 ## PDF page 103
 
+LESSON 2
 
+# Multiplying Decimals by Whole Numbers
+
+**Learning Target**
+
+- I can multiply a decimal by a whole number.
+
+## ACCESS
+
+**Multiplying Whole Numbers** Complete the equations.
+
+1. 773 × 2 =
+
+2. 521 × 9 =
+
+3. 385 × 43 =
+
+4. 108 × 26 =
+
+5. 497 × 85 =
+
+## BUILD
+
+**Let's Try It** Model the expressions. Then, rewrite each problem vertically and evaluate.
+
+1. 0.3 × 3
+
+ [number line from 0 to 3, labeled 0, 1, 2, 3]
+
+2. 0.3 × 4
+
+ [number line from 0 to 3, labeled 0, 1, 2, 3]
+
+3. 0.3 × 5
+
+ [number line from 0 to 3, labeled 0, 1, 2, 3]
+
+4. 2.5 × 3
+
+ [number line from 0 to 3, labeled 0, 1, 2, 3]
+
+5. 0.35 × 5
+
+ [number line from 0 to 3, labeled 0, 1, 2, 3]
+
+**HANDS-ON ACTIVITY: Make the Greatest Product**
+
+Play the game with your partner.
+
+- Player 1 spins the spinner. Both players record the digit in one of the boxes. (Players should record the digits in different boxes.)
+- Player 2 spins and both players record the digit.
+- Take turns until all of the boxes are filled. You may not move a digit once it has been written.
+
+Lesson 2: Multiplying Decimals by Whole Numbers | 95
 
 ## PDF page 104
 
+UNIT 5 | CONCEPT 1
+# Multiplying Decimals
 
+## HANDS-ON ACTIVITY: Make the Greatest Product
+
+- Players solve the multiplication problem they formed. The player with the greatest product wins the round.
+
+**Whiteboard: Make the Greatest Product** Use the Whiteboard to create and solve multiplication problems.
+
+**Make the Greatest Product**
+
+| Round | Problem | Product |
+|---|---|---|
+| 1. | □ . □ <br> × □ | |
+| 2. | 0 . □ □ <br> × □ | |
+| 3. | □ . 0 □ <br> × □ | |
+| 4. | □ . □ □ <br> × 4 | |
+| 5. | 5 . □ □ <br> × □ | |
+
+Total → □
+
+**Challenge** Add the sum of your products. The player with the greatest sum is the champion.
+
+## CONNECT
+
+**Math at Work** Ameen owns a bookstore. He uses multiplication to calculate how much he earned from selling items at his store. Sometimes, he has difficulty knowing where to place the decimal point in the product. Write an explanation to help Ameen. Use words and numbers to support your thinking.
+
+[Photo caption: Bookstore]
+
+## Check Your Understanding
+Follow your teacher's instructions to complete this activity.
+
+96
+
+Photo Credit: (a) Sun_Shine / Shutterstock.com, (b) Victor Jiang / Shutterstock.com
 
 ## PDF page 105
 
+LESSON 3
+# Multiplying Tenths by Tenths
 
+**Learning Targets**
+
+- I can use models to represent multiplying decimals.
+- I can explain patterns when multiplying tenths by tenths.
+
+## ACCESS
+
+**The Debate** Read the story. Choose the student you think is correct. Use words and numbers to explain your thinking.
+
+Asked teacher asked them what place value the product for decimal numbers in they multiplied two numbers in the Tenths place, such as 0.5 and 0.7.
+
+Kamal said the Tenths place because multiplication makes numbers greater. So Tenths times Tenths would be adding a lot of Tenths together.
+
+Nadia said the Hundredths place, because the product of two numbers in the Tenths place would have a product in the Hundredths place.
+
+Who do you think is correct? Explain your thinking.
+
+## BUILD
+
+**Multiplying with Arrays** Work with your teacher to explore multiplying decimals with arrays.
+
+**Exploring with Tenths** Use the Base 10 grids to find the products.
+
+**1.** 0.1 × 0.1 = ______
+
+[10 × 10 grid]
+
+**2.** 0.3 × 0.4 = ______
+
+[10 × 10 grid]
+
+Lesson 3: Multiplying Tenths by Tenths | 97
 
 ## PDF page 106
 
