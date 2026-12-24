@@ -60,7 +60,10 @@ REFUSAL_RE = re.compile(
     r"(?:pages?|images?|documents?|files?|attachments?)\b"
     r"|(?:assist|help)[ \t]+with[ \t]+(?:this|that|your|the)[ \t]+request\b"
     r"|(?:fulfill|comply with|complete)[ \t]+(?:this|that|your|the)[ \t]+request\b"
-    r"|provide[ \t]+(?:an?[ \t]+|the[ \t]+)?transcription\b)",
+    r"|provide[ \t]+(?:(?:an?|the|a requested|the requested|requested|full|complete)[ \t]+)*transcription\b"
+    r"|(?:provide|reproduce|copy)[ \t]+"
+    r"(?:(?:an?|the|this|that|your|full|complete|requested)[ \t]+)*"
+    r"copyrighted[ \t]+(?:text|passage|material|content|book|document)\b)",
 )
 ARABIC_CHAR_RE = re.compile(r"[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF]")
 
