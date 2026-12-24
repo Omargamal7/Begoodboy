@@ -26153,7 +26153,7 @@
     "sha256": "2305f34b4589551ec58eb1c85f9fdff665ddf1e2c0d65690c69524fe40422b3c",
     "version": 2,
     "textPath": "grade-5/science/M01-science-chapter-1-homework-model-answers.pdf.md",
-    "quality": "failed",
+    "quality": "check",
     "pages": [
       {
         "page": 1,
@@ -26173,63 +26173,139 @@
       },
       {
         "page": 3,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "[T/F 3] | When one muscle contracts, the other muscle | When one muscle contracts,the other muscle | mark"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 4,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "verified"
       },
       {
         "page": 5,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "Line 34 | `The human body contains hard and strong bones.` | `The human body contains hard and strong bones` (no period printed) | mark",
+            "Line 36 | `...because they contain cartilage.` | `...because they contain cartilage` (no period printed) | mark"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 6,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "verified"
       },
       {
         "page": 7,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "verified"
       },
       {
         "page": 8,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "verified"
       },
       {
         "page": 9,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "- [What happens 1 / answer lines] | 0 dotted answer lines in transcription | 2 dotted lines printed | count",
+            "- [Give reasons 1 / answer lines] | 0 dotted answer lines in transcription | 2 dotted lines printed | count",
+            "- [Give reasons 2 / answer lines] | 0 dotted answer lines in transcription | 2 dotted lines printed | count",
+            "All printed words, letters, and marks match the transcription, including the title, the four True marks, the table cells, and the answers. The image has no page number or footer text. The transcription omits the dotted answer lines, so these are the only differences I found."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       }
     ],
     "pageMap": null,
-    "ocrPages": [],
+    "ocrPages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
     "sourceBlob": "6a6bb712eb69b6f26629682770b7c390b348e846"
   },
   "grade-5/science/M02-science-chapter-2-homework-model-answers.pdf": {
