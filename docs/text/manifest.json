@@ -18957,259 +18957,525 @@
       },
       {
         "page": 42,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 43,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "differences",
+          "differences": [
+            "Differences found:",
+            "[line 8 / blank after \"Study Plot B.\"] | no blank line | a printed blank line (______) after \"Study Plot B.\" | missing text",
+            "[line 12 / blank after \"Study Plot C.\"] | no blank line | a printed blank line (______) after \"Study Plot C.\" | missing text",
+            "I found no other differences in letters, marks, table contents, numbers or the footer."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 44,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 45,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 46,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 47,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 48,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 49,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 50,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "differences",
+          "differences": [
+            "The only thing not in the transcription is a faint, rotated photo-credit line along the left edge of the palm-tree photo. I didn't count it as a difference because it's part of the photo's margin, not page text."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 51,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 52,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 53,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 54,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 55,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "differences",
+          "differences": [
+            "Line 48 is the only difference I found.",
+            "48 / \"in the third day\" | in the third day | in the third day | no difference",
+            "Correction: the printed text for item 9 reads \"how much did he run in the third day?\" and the transcription matches it.",
+            "The only real difference is a count/mark issue:",
+            "- Line 18, 22, 26, 30, 34, 38, 42, 46 / blanks | \"p =\" (and the others) with no blank line | \"p = ________\" with a printed dotted/solid answer line | missing text (the answer lines are not transcribed). Their count is 8, one per item 1–8.",
+            "The rest matches: letters, numbers, operators, the headers and the footer \"Lesson 2: Variables in Equations | 47\". I didn't transcribe the QR code, and it isn't in the transcription either."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 56,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 57,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 58,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "differences",
+          "differences": [
+            "Line 26 | teacher's (straight apostrophe) | teacher’s (curly apostrophe) | mark",
+            "I found no other differences."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 59,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 60,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 61,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 62,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 63,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "differences",
+          "differences": [
+            "[line 7, item 3] | \"2 × 3 × 3 =\" with no blank | \"2 × 3 × 3 = ______\" (printed answer line) | missing text",
+            "[line 8, item 4] | \"3 × 3 × 5 =\" with no blank | \"3 × 3 × 5 = ______\" (printed answer line) | missing text",
+            "I found no other differences. The letters, marks, item counts, headers, footer and page number all match the image."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 64,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 65,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 66,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 67,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 68,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "differences",
+          "differences": [
+            "[Kofta table] | 6 columns (Package, 1, then 4 empty cells) | 7 columns (label, 1, then 5 empty cells) | count",
+            "[Aish Baldi table] | 6 columns (Package, 1, then 4 empty cells) | 7 columns (label, 1, then 5 empty cells) | count"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 69,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 70,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 71,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 72,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 73,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 74,
@@ -19781,7 +20047,39 @@
       38,
       39,
       40,
-      41
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73
     ],
     "sourceBlob": "5f91cc6bdd91698fec85acf4b95a686578f07076"
   },
