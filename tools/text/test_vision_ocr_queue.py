@@ -94,6 +94,21 @@ class VisionQueueTest(unittest.TestCase):
         self.assertEqual(calls, 0)
         self.assertEqual(result[rel], self.manifest[rel])
 
+    def test_repository_reviewed_transcripts_stay_out_of_the_queue(self):
+        """Editing a reviewed page changes its hash, so its policy pin must be refreshed too."""
+        manifest = json.loads((ocr.DEST / "manifest.json").read_text(encoding="utf-8"))
+        policy = ocr.load_policy()
+        reviewed_tags = {"listed-corrections-applied", "direct-visual-transcription"}
+        exposed = {}
+        for rel, record in manifest.items():
+            queued = {page["page"] for page in record["pages"]
+                      if reviewed_tags & set(page.get("reasons") or [])
+                      and ocr.page_matches(page, "claude-cli", None, True, targeted=True)}
+            missing = queued - ocr.source_reviewed_pages(policy, rel, record) if queued else set()
+            if missing:
+                exposed[rel] = sorted(missing)
+        self.assertEqual(exposed, {}, "Refresh sourceReviewedPages in docs/text/ocr-policy.json")
+
     def test_two_sources_use_workers_in_parallel(self):
         a, b = self.add("a"), self.add("b")
         barrier = threading.Barrier(2)

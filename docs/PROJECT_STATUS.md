@@ -33,6 +33,16 @@ and altered reading order. An unchanged control page also showed these issues.
 Do not strip replacement characters to clear the queue, modify original PDFs,
 or use this probe to approve the output.
 
+### Reviewed pages kept out of OCR
+
+`sourceReviewedPages` in `docs/text/ocr-policy.json` stops OCR from replacing
+reviewed text. A pin holds only while both the PDF and that page's text match
+their recorded SHA-256. It does not mark a page verified: quality and review
+flags stay in the manifest. The Grade 5 Arabic assessment book (74 pages) and
+the 27 textbook pages with open review exceptions are pinned this way. After
+correcting a pinned page, refresh its hash; `test_vision_ocr_queue.py` fails if
+a page tagged as reviewed in the manifest would be queued again.
+
 Independent offline Tesseract and PaddleOCR line-crop trials also failed the
 fidelity gate: they misstated or omitted printed vowel marks and, on new pages,
 misread or dropped printed numbers. A separate Qwen3-VL 2B local crop trial
