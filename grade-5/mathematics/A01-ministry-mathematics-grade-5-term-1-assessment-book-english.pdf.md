@@ -89,7 +89,7 @@ b) Take turns with your colleague read the numbers formed in front of the teache
 **Activity (3): The Fun World of Colors:**
 In cooperation with your group members, color the fraction or the decimal number according to the color written in verbal form:
 
-| Five and forty-two thousandths | Four and fifty-two thousandths | Two hundred and forty-five thousandths |
+| Five and forty-two thousandths [green] | Four and fifty-two thousandths [yellow] | Two hundred and forty-five thousandths [salmon orange] |
 |---|---|---|
 
 [Boxes: 4.052, 0.245, 5.024]
@@ -311,6 +311,8 @@ The following table represents the distances that a group of students jump in P.
 
 In collaboration with your classmates in the group, write the decimal numbers that are represented by the given charts, then use one of the two cards [ > ] [ < ] to compare between them.
 
+[Image: Left decimal grid: seven full broad columns blue; in the bottom row of the next broad column a red patch covers four narrow subdivisions in its upper half and five in its lower half. The original image is required for the exact subdivision layout. Right decimal grid: 10×10, two rightmost columns green throughout and three adjacent additional cells in the bottom row green. Empty answer box beneath each grid, and an empty comparison box between them.]
+
 8
 
 First Term
@@ -498,6 +500,8 @@ Class performance
 **Activity (1): Magic Fractions Colors:**
 There are two colored decimals. Write these numbers in the following place value chart.
 
+[Image: 10×10 grid; the five left columns are green; top seven cells of the sixth column are black.]
+
 | Ones | . | Decimals |
 |---|---|---|
 | H / T / O | . | Tenths / Hundredths / Thousandths |
@@ -508,6 +512,8 @@ There are two colored decimals. Write these numbers in the following place value
 Share with your classmates coloring the following empty model to add the following decimal numbers, then present your work to your teacher:
 a) 0.23 + 0.7
 b) 1.2 + 0.5
+
+[Image: two empty 10×10 grids]
 
 **Activity (3): Towards the Goal:**
 Play with your classmates in the group using the given spinner so that each one in your group will find the sum of the decimal numbers in the small circle with the other decimal number in the middle, then write the answer as shown in the solved example in the figure, so that one of you takes on the role of the timer, and you should exchange roles each time.
@@ -528,7 +534,7 @@ Home performance: ( Home Work )
 2. Find the result of the following: 4.09 + 5.9
 3. Write the mathematical expression that represents the following model.
 
-[Image: a 10×10 grid model. Orange squares fill the left part and green squares fill the right part. Three white squares are at the top right.]
+[Image: 10×10 grid. The first six cells of each of the upper four rows and the first five cells of each of the lower six rows are orange-yellow. Three cells at the top right are white; all remaining cells are green.]
 
 4. Add: 0.45 + 0.66 using the decimal model and the following place value chart:
 
@@ -563,7 +569,7 @@ Week ...............  Date: / /
 
 In the following decimal model, there is a colored decimal fraction with a part of it removed. Write a numerical expression that represents the fraction before the removal, and a numerical expression that represents the fraction after the removal in the following place value table.
 
-[Image: decimal grid model, partly colored, with X marks on the removed part]
+[Image: 10×10 decimal grid. The first four cells of the top row and first five cells of each remaining row are yellow. X marks cover the first two columns in every row and the bottom five cells of the third column. Remaining cells are white.]
 
 | Ones | . | Decimals |
 |---|---|---|
@@ -580,6 +586,8 @@ In the following decimal model, there is a colored decimal fraction with a part 
 Share with your classmate to join the value of x each time from group (1) as appropriate from group (2).
 
 Group (1):
+
+[Three part-to-whole bar models. Each upper value spans both lower cells.]
 
 | 8.74 | | x | | 6.74 | |
 |---|---|---|---|---|---|
@@ -635,6 +643,8 @@ a) 6.34 – 2.03  b) 8.536 – 5.304
 
 5) find the value of x :
 
+[Part-to-whole model: upper box spans both lower boxes.]
+
 | 9.53 | |
 |---|---|
 | X | 5.41 |
@@ -658,6 +668,8 @@ a) 7.31 – 2.52  b) 8.54 – 4.62  c) 4.02 – 5.9
 
 5) find the value of x :
 
+[Part-to-whole model: upper box spans both lower boxes.]
+
 | X | |
 |---|---|
 | 3.46 | 4.52 |
@@ -680,6 +692,8 @@ a) 7.28 + 3.55  b) 5.242 + 4.361
 a) 8.54 – 3.04  b) 9.26 – 2.34  c) 5.3 – 3.21
 
 5) find the value of x :
+
+[Part-to-whole model: upper box spans both lower boxes.]
 
 | 8.907 | |
 |---|---|
@@ -1280,9 +1294,9 @@ Primary Five — Mathematics
 
 ## Second: Answer each of the following:
 
-1) find the result of: 6.372 + 2.584 =
+1) find the result of: 6.372 + 2.584 = ...............
 
-2) find the result of: 34 hundredth – 15 hundredth =
+2) find the result of: 34 hundredth – 15 hundredth = ...............
 
 3) With Ahmed, there is a bag of oranges of mass 6.309 kilograms and a bag of apples of mass 3.932 kilograms, so find the total mass he has in kilograms
 
@@ -1364,6 +1378,8 @@ Performances and Assessments
 
 32) Find the result of : 0.15 + 0.45 using the given model
 
+[Image: empty 10×10 grid]
+
 33) Find the result of : 7.345 + 2.274 using the place value table:
 
 | Ones | | Decimals | | |
@@ -1377,6 +1393,8 @@ Performances and Assessments
 a) 5.392 + 3.514  b) 12.631 + 34.259
 
 35) Find the result of : 0.65 – 0.22 using the given model
+
+[Image: empty 10×10 grid]
 
 36) Find the result of subtracting each of the following using the standard algorithm:
 
@@ -1470,6 +1488,8 @@ Class performance
 **Activity (1): Advertisement Board:**
 You and your colleague are dividing a rectangular advertisement board with dimensions 85 cm by 375 cm. Work with your colleague to find the area of each section of the board, then calculate its total area using the opposite rectangle area model.
 
+[Image: empty area model, two rows and three columns.]
+
 **Activity (2): Key to Success:**
 Analyze the errors in Model (A) and correct them using Model (B).
 
@@ -1494,11 +1514,15 @@ B
 **Activity (3): Using the Distributive Property:**
 Share with your colleague how to find the product of 9 × 8 using the distributive property. (Express it using colors in the corresponding grid).
 
+[Image: empty grid, nine columns and eight rows.]
+
 Home performance: ( Home Work )
 
 **Answer the following questions:**
 1) Using the model, find the product: 11 × 12
+[Image: empty 2×2 area model.]
 2) Using the model, find the product: 23 × 25
+[Image: empty 2×2 area model.]
 3) Using the rectangle area model, find the product: 89 × 75
 4) Find the unknown number in the following: 23 × 125 = 23 (...... + 20 + 5)
 5) Using the distributive property, find the product: 42 × 43.
@@ -1740,12 +1764,12 @@ Collaborate with your colleagues in the group to o ensure the accuracy of the es
 Find the closest estimation for the division operation, and then find the actual result.
 
 a) 624 ÷ 13
-Estimation:
-Result:
+Estimation: ...............
+Result: ...............
 
 b) 3,075 ÷ 25
-Estimation:
-Result:
+Estimation: ...............
+Result: ...............
 
 Home performance: ( Home Work )
 
@@ -2026,7 +2050,7 @@ Unit : Five
 
 Lesson One : Multiplying by Powers of Ten
 
-Week
+Week ...............
 
 Date: / /
 
@@ -2137,33 +2161,40 @@ Class performance
 Collaborate with your group members. Use coloring on the decimal model with two different colors to find the result.
 
 a) 0.4 × 0.6
+[Image: empty 10×10 grid]
 
 b) 0.5 × 0.7
+[Image: empty 10×10 grid]
 
 **Activity (2): The Tricky Decimal Point:**
 Share with your nearby colleague and try to solve it.
 
-1) 0.6 × 0.2 =
+1) 0.6 × 0.2 = ...............
 
-2) 0.3 × 0.8 =
+2) 0.3 × 0.8 = ...............
 
-3) 0.6 × 0.3 =
+3) 0.6 × 0.3 = ...............
 
-4) 0.7 × 0.4 =
+4) 0.7 × 0.4 = ...............
 
 Home performance: ( Home Work )
 
 Find the result of the following using the decimal model:
 
 1) 0.8 × 0.9
+[Image: empty 10×10 grid]
 
 3) 3 × 0.6
+[Image: empty 10×10 grid]
 
 2) 0.9 × 0.2
+[Image: empty 10×10 grid]
 
 4) 4 × 0.4
+[Image: empty 10×10 grid]
 
 5) 0.03 × 0.3
+[Image: empty 10×10 grid]
 
 44
 
@@ -2245,7 +2276,7 @@ Primary Five — Mathematics
 
 Lesson Four: Multiply decimals using the area model
 
-Week
+Week ...............
 
 Date: / /
 
@@ -2255,11 +2286,11 @@ Class performance
 
 Collaborate with your group members to find the result of the following, then discover the pattern.
 
-1) 2 × 0.003 =
-2) 2 × 0.03 =
-3) 2 × 0.3 =
-4) 2 × 30 =
-5) 2 × 300 =
+1) 2 × 0.003 = ...............
+2) 2 × 0.03 = ...............
+3) 2 × 0.3 = ...............
+4) 2 × 30 = ...............
+5) 2 × 300 = ...............
 
 ## Activity (2): Complete:
 
@@ -2289,14 +2320,19 @@ Home performance: ( Home Work )
 using the rectangle area model to find the result of the following questions:
 
 1) 2.7 × 1.8
+[Image: empty 2×2 area model.]
 
 3) 5.14 × 0.91
+[Image: empty two-row, three-column area model.]
 
 2) 7.2 × 3.24
+[Image: empty two-row, three-column area model.]
 
 4) 1.2 × 6.08
+[Image: empty two-row, three-column area model.]
 
 5) 5.0 × 2.54
+[Image: empty two-row, three-column area model.]
 
 Lesson Five: **Multiplying Decimals through the Hundredths Place**
 
@@ -2311,12 +2347,16 @@ Class performance
 Collaborate with your group members to find the result of the following using the standard algorithm:
 
 1) 1.23 × 4.5
+[Printed vertically, with an answer underline.]
 
 2) 6.85 × 7.9
+[Printed vertically, with an answer underline.]
 
 3) 9.25 × 3.1
+[Printed vertically, with an answer underline.]
 
 4) 2.79 × 4.6
+[Printed vertically, with an answer underline.]
 
 **Activity (2): Challenge of Mathematical Intelligence:**
 
@@ -2337,10 +2377,13 @@ Share with your neighboring colleague and choose the correct answer.
 Home performance: ( Home Work )
 
 1) 4.37 × 0.75
+[Printed vertically, with an answer underline.]
 
 2) 6.17 × 2.9
+[Printed vertically, with an answer underline.]
 
 3) 4.11 × 2.8
+[Printed vertically, with an answer underline.]
 
 4) 2.5 × 8.25
 
@@ -2450,6 +2493,7 @@ First Term — 49
 Primary Five  Mathematics
 
 4) Use the opposite rectangle area model to find the result of: 356 × 24
+[Image: empty two-row, three-column area model and dotted answer line.]
 
 5) Using the distributive property, find the product: 531 × 14
 
@@ -2458,6 +2502,11 @@ Primary Five  Mathematics
 ```
   521        135         94         85
 ×  39      ×  14      ×  40      ×  26
+ -----      -----      -----      -----
+ .....      .....      .....      .....
++.....     +.....     +.....     +.....
+ -----      -----      -----      -----
+ .....      .....      .....      .....
 ```
 
 7) Find the result of the following using the standard algorism:
@@ -2487,6 +2536,7 @@ Primary Five  Mathematics
 16) Find the quotient for each of the following and write the remainder if it exists using the standard algorism, then check your answer using the multiplication operation:
 
 17 ⟌1,270   25 ⟌2,750   16 ⟌4,800   32 ⟌192
+[Two dotted answer lines below each long-division bracket.]
 
 50  First Term
 
@@ -2521,6 +2571,7 @@ Mathematics — Performances and Assessments
 |  1.98 | 5.27 | 2.7 |
 |---|---|---|
 | × 13 | × 2 | × 3 |
+| ........ | ........ | ........ |
 
 29) Compare the products of the following sets of numbers:
 a) (7.73 × 2) and 22  b) (6.25 × 4) and (6.5 × 3)
@@ -2534,6 +2585,8 @@ a) 0.1 × 0.6 [10×10 grid]  b) 0.9 × 0.4 [10×10 grid]
 × 0.1
 
 ×
+
+[The left vertical problem has a dotted result line below it. Farther right, an isolated × and a horizontal/dotted answer line are printed; no other operands are legible.]
 
 a) 3.7 × 9.1  b) 4.38 × 1.3
 
@@ -3459,12 +3512,12 @@ b) 34.234 + 25.56
 30) Find the result of a subtraction of the following using the place value table:
 55.834 - 45.234
 
-| Ones | . | Decimals | | |
-|---|---|---|---|---|
-| T / O | . | Tenths | Hundredths | Thousandths |
-| | . | | | |
-| | . | | | |
-| | . | | | |
+| Ones | | . | Decimals | | |
+|---|---|---|---|---|---|
+| T | O | . | Tenths | Hundredths | Thousandths |
+| | | . | | | |
+| | | . | | | |
+| | | . | | | |
 
 (The table's first header row shows "Ones" over the columns T and O, and "Decimals" over Tenths, Hundredths and Thousandths. Below the headers are three empty rows, each with a dot in the decimal-point column.)
 

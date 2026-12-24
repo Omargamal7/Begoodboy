@@ -902,7 +902,7 @@ a. ........................, make crispy onions: cut them into thin pieces and f
 
 b. ........................, pour the red sauce all over it, and put the crispy onions on top. ☐
 
-c. ........................, cook rice in a pot and pasta in another pot. Then boil lentils. ☐ (1)
+c. ........................, cook rice in a pot and pasta in another pot. Then boil lentils. [1]
 
 d. ........................, add spicy sauce at the end. ☐
 
@@ -924,7 +924,7 @@ f. ........................, fry some chopped garlic in oil and add tomato sauce
 5. **Add a title**: "How to Make (Your food name)"
 6. **Glue** or **draw** a picture of your favorite food.
 
-[Image: photo of a sandwich, a salad, a bowl of fruit, and a bowl of koshari with a peanut butter toast]
+[Image: sandwich, salad, bowl of fruit, bowl of koshari and toast with a spread.]
 
 18
 
@@ -1548,6 +1548,10 @@ e. a hand when it is tightly closed
 
 How do good habits protect our hearts?
 Share your ideas with the class.
+
+........................................................
+........................................................
+........................................................
 
 32
 
@@ -2305,15 +2309,17 @@ Lesson                        2
 
 > How do changes in weather affect our daily lives?
 
+[Pictures: trees in snow, green foliage, pink blossoms, and orange foliage; see source page 48.]
+
 **2** 📙 Read, look, and number.
 
 1. A pond is an area of water, usually smaller than a lake.
 2. A well is a deep hole dug in the ground to find water.
 3. Flies are small insects with two thin, small wings.
 
-a. [picture of a well]  
-b. [picture of a lake]  
-c. [picture of flies]
+a. [Picture: stone circular opening with a suspended bucket] ☐  
+b. [Picture: body of water surrounded by greenery and mountains] ☐  
+c. [Picture: two winged insects] ☐
 
 **3** Match the words to their meanings.
 
@@ -3605,10 +3611,16 @@ That's easy! We research to learn something new–something we didn't know befor
 
 ## My Research
 
-- **Topic:** : The Platypus
-- **Ask a question:** :
-- **Look for information:** :
-- **Organize what you find:** *(What new thing did you learn?)*
+- **Topic** : The Platypus
+- **Ask a question** : ........................................................
+- **Look for information** : ........................................................
+........................................................
+........................................................
+- **Organize what you find:** *(What new thing did you learn?)* ........................................................
+........................................................
+........................................................
+........................................................
+........................................................
 
 74
 
@@ -4159,11 +4171,11 @@ A **prefix** is a group of letters that is added **before a word** to change its
 
 **2 Listen, repeat, and underline the stressed syllable in the words in bold.**
 
-1. nesessary
+1. [Picture: notepad with printed misspelling "nesessary" underlined.]
    I always **misspell** the word "necessary".
-2. I often **misplace** my glasses.
-3. I rode my **bicycle** to the park yesterday.
-4. He **dislikes** playing football.
+2. [Picture: glasses on sofa.] I often **misplace** my glasses.
+3. [Picture: girl riding bicycle.] I rode my **bicycle** to the park yesterday.
+4. [Picture: frowning boy holding football.] He **dislikes** playing football.
 
 **3 Complete the sentences using the words in Exercise 2.**
 

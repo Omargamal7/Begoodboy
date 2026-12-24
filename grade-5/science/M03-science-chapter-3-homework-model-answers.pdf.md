@@ -42,6 +42,8 @@ Model Answer
    - C. **Blue-black**
    - D. Yellow
 
+[Illustration beside MCQ 5: test tube with dark blue liquid.]
+
 **Complete the following sentences:**
 
 1. The outer covering that protects the seed and its parts is called the **seed coat**.
@@ -50,6 +52,8 @@ Model Answer
 4. The embryo develops into the **root**, **stem**, and **leaves** of the new plant.
 5. When a seed begins to grow, the process is called **germination**.
 
+[Illustration: young plant with roots below soil.]
+
 **Write the scientific term:**
 
 1. The process in which a seed begins to grow. **Germination**
@@ -57,6 +61,8 @@ Model Answer
 3. The part of a seed that stores food for the embryo. **Cotyledon**
 4. The substance stored in the cotyledon that provides nutrients during germination. **Starch**
 5. The outer covering that protects the seed. **Seed coat**
+
+[Illustration: whole and split kidney bean seed.]
 
 ## PDF page 3
 
@@ -73,6 +79,8 @@ Model Answer
 5. The embryo develops into the leaves, stem, and roots. ( ✓ )
 6. A dry kidney bean is easier to split open than a soaked one. ( ✗ )
 
+[Illustration beside true/false: seedling and roots.]
+
 **Give reasons for:**
 
 1. The cotyledon is important during germination.
@@ -82,6 +90,8 @@ Model Answer
 3. Iodine solution is added to the cut surface of a kidney bean seed.
    To test for the presence of starch in the cotyledon.
 
+[Illustration: whole/split kidney bean.]
+
 **What happens when...?**
 
 1. What happens when iodine solution is added to a part of a seed that contains starch?
@@ -90,6 +100,8 @@ Model Answer
    They are used up to provide energy for the growing plant.
 3. What happens to the embryo during germination?
    It grows into the leaves, stem, and roots of a new plant.
+
+[Illustration: tube of dark blue liquid.]
 
 **Answer the following:**
 
@@ -118,6 +130,8 @@ Model Answer
 5. What does the embryo develop into?
    *Leaves, stem, and roots.*
 
+[Illustration: whole and split kidney bean.]
+
 **Compare between:**
 
 **The embryo and the cotyledon**
@@ -126,6 +140,8 @@ In terms of their function inside the seed.
 | | Embryo | Cotyledon |
 |---|---|---|
 | **Function** | 1. *Develops into a new plant.*<br>2. *Grows into leaves, stem, and roots.*<br>3. *Uses the stored food for growth.*<br>4. *Becomes a young plant.* | 1. *Stores food (starch).*<br>2. *Provides nutrients for the embryo.*<br>3. *Helps the embryo grow.*<br>4. *Gives energy to the growing plant.* |
+
+[Illustration: seedling with roots in soil.]
 
 **Arrange the following steps in the correct order:**
 
@@ -162,7 +178,7 @@ Model Answer
    - C. Both cups
    - D. Neither cup
 
-   Cup A / Cup B (illustrations)
+   [Illustrations: Cup A contains cotton, seeds and visible water; Cup B contains cotton and seeds, without visible water.]
 
 3. What should happen to the seeds in Cup B if water is necessary for germination?
    - A. They germinate normally
@@ -180,7 +196,7 @@ Model Answer
    - A. Seeds may become too warm
    - B. Seeds may not get enough air
    - C. Seeds may get too much sunlight
-   - **D. Seeds may become dry**
+   - **D. Seeds may become dry** [Boxed in red in source.]
 
    Speech bubble: "Do not use too much water!"
 
@@ -221,6 +237,8 @@ With water
 **Cup B**
 Without water
 
+[Illustration: two cups each containing cotton and two seeds; Cup A has visible water, Cup B has none.]
+
 ## Give reasons for:
 
 1. The same type and number of seeds are used in both cups.
@@ -233,6 +251,7 @@ Without water
    Because the seeds need water to germinate.
 
 *Speech bubble:* Do not use too much water!
+[Illustration: watering can over cup.]
 
 ## What happens when...?
 
@@ -242,6 +261,8 @@ Without water
    They do not germinate.
 3. What happens if both water and temperature are changed in the experiment?
    It is not a fair test, and we cannot know which condition caused the change.
+
+[Illustrations: seed germinating on cotton, cup with dry cotton/seeds, thermometer and snowflake.]
 
 ## PDF page 7
 
@@ -254,13 +275,13 @@ Model Answer
 ## Choose the Correct Answer:
 
 1. Seeds need ........................... to germinate.
-   a) air   b) darkness only   c) soil only   d) sunlight only
+   **a) air**   b) darkness only   c) soil only   d) sunlight only
 
 2. In the experiment, the seeds in beaker B were completely submerged in water so that they were not exposed to ............................ .
-   a) light   b) air   c) cotton   d) warmth
+   a) light   **b) air**   c) cotton   d) warmth
 
 3. Which beaker contains seeds that are exposed to air?
-   a) Beaker A   b) Beaker B
+   **a) Beaker A**   b) Beaker B
    c) Both beakers   d) Neither beaker
 
 Beaker A: Seeds on moistened cotton.
@@ -268,14 +289,14 @@ Beaker B: Seeds completely submerged in water.
 
 ## Complete the Following:
 
-1. Seeds are ...................air-breathing................... , so they need air to germinate.
-2. In beaker A, the kidney bean seeds are placed on ...................cotton................... moistened with water.
-3. The seeds in beaker B are completely ...................submerged................... in water.
+1. Seeds are ...................**air-breathing**................... , so they need air to germinate.
+2. In beaker A, the kidney bean seeds are placed on ...................**cotton**................... moistened with water.
+3. The seeds in beaker B are completely ...................**submerged**................... in water.
 
 ## Write the Scientific Term:
 
 1. The process in which a seed begins to grow and sprout:
-   Germination
+   **Germination**
    ....................................................................
 
 Seeds need air to grow!
@@ -301,6 +322,7 @@ To keep the temperature the same for both beakers.
 Diagram labels: **Same conditions ... except air!**
 - Beaker A: Seeds on moistened cotton.
 - Beaker B: Seeds completely submerged in water.
+[Illustrations: Beaker A with seeds on moist cotton, Beaker B with seeds under water.]
 
 ## What Happens When:
 
@@ -360,6 +382,7 @@ Chapter 3 – Conditions for Germination
    d) Temperature does not affect germination.
 
 *Speech bubble:* Seeds need the right temperature to grow!
+[Illustration: a cup with seeds inside a refrigerator; bean seeds and a seedling.]
 *Illustration caption:* In a refrigerator, it is too cold for seeds to germinate.
 *Illustration caption:* With the right temperature, seeds can germinate.
 
@@ -395,44 +418,44 @@ Model Answer
 ## Choose the Correct Answer:
 
 1. Which three conditions are necessary for seeds to germinate?
-   a) Water, air, and an appropriate temperature
+   **a) Water, air, and an appropriate temperature**
    b) Water, sunlight, and fertilizer
    c) Air, soil, and sunlight
 
 2. What happens if one of the necessary conditions for germination is missing?
    a) The seed germinates faster.
-   b) The seed will not germinate.
+   **b) The seed will not germinate.**
    c) The seed grows larger.
 
 3. Which of the following is NOT necessary for germination?
-   a) Water  b) Air  c) Appropriate temperature  d) Sunlight
+   a) Water  b) Air  c) Appropriate temperature  **d) Sunlight**
 
 4. Which of the following is needed for growth after germination, but not for germination itself?
-   a) Sunlight  b) Air  c) Appropriate temperature  d) Water
+   **a) Sunlight**  b) Air  c) Appropriate temperature  d) Water
 
 5. Seeds have water and air but are kept at a very low temperature. What will happen?
    a) They will germinate normally.  b) They will germinate.
-   c) They will grow faster.  d) They will not need water.
+   c) They will grow faster.  **d) They will not need water.** [Boxed in red in source.]
 
 Callout: Water, air, and an appropriate temperature are all needed for germination!
 
 ## Complete the Following:
 
-1. The three conditions necessary for germination are water, air, and an appropriate temperature.
-2. If even one of the necessary conditions is missing, the seed will not germinate.
-3. Seeds need water, air, and an appropriate temperature to germinate.
-4. Seeds need air to germinate.
-5. Seeds need an appropriate temperature to germinate.
-6. Sunlight and fertilizer are needed for growth after germination, but not for germination itself.
+1. The three conditions necessary for germination are **water**, **air**, and an appropriate **temperature**.
+2. If even **one** of the necessary conditions is missing, the seed will not germinate.
+3. Seeds need **water**, air, and an appropriate temperature to germinate.
+4. Seeds need **air** to germinate.
+5. Seeds need an appropriate **temperature** to germinate.
+6. **Sunlight** and fertilizer are needed for growth after germination, but not for germination itself.
 
 Callout: A small seed can make a big change when it has the right conditions!
 
 ## Write the Scientific Term:
 
-1. The process in which a seed begins to grow and sprout: Germination
-2. How warm or cold something is: Temperature
+1. The process in which a seed begins to grow and sprout: **Germination**
+2. How warm or cold something is: **Temperature**
 
-Image labels: Water, Air, Appropriate temperature
+[Illustration: sprouting seed surrounded by icons labelled Water, Air, Appropriate temperature.]
 
 Footer: Good conditions ... bright futures!
 
@@ -489,6 +512,8 @@ Footer: Good conditions ... bright futures!
 For a seed to germinate, it needs:
 
 Water + Air + Appropriate Temperature → **a new plant**
+
+[Illustration: water droplet, wind cloud, thermometer and sprouting seed in soil.]
 
 *Side note:* Right conditions ... a new life!
 

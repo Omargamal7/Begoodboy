@@ -29,6 +29,7 @@ Week .........
 **Class performance:** **Warm up**
 
 **Do you know who I'm?**
+[Picture: cartoon animal with crossed arms; see original PDF page 5.]
 You are a .................................................
 
 **Activity 1**
@@ -75,10 +76,13 @@ part. Protecting the river helps all these amazing animals survive.
 English Language    Unit 1: Food, Nature, and Culture
 
 2. eat / water weeds / Small / fish.
+........................................................
 
 3. small / eat / and / fish / Birds / insects.
+........................................................
 
 4. protect / We / the / must / River / Nile.
+........................................................
 
 **Lesson 2** | **Food in the hot desert** | Date: / /  Week .........
 
@@ -98,7 +102,7 @@ Class performance: | Warm up
 4- To stay cool animals hide under
 5- Come out at night when it is cooler
 
-[Picture 1: rocks/hairy shape] [Picture 2: owl on branch] [Picture 3: plant with leaves] [Picture 4: mouse] [Picture 5: "ENERGY"]
+[Picture 1: rocks with tufts of grass] [Picture 2: owl on branch] [Picture 3: plant with leaves] [Picture 4: mouse] [Picture 5: "ENERGY"]
 
 **Activity 2**
 
@@ -137,14 +141,17 @@ a) during the day  b) at night  c) when it's hot  d) when it rains
 **Answer the following questions:**
 
 3-How do some animals stay cool in the desert during the day?
+........................................................
 
 4-What do camels eat to stay strong in the desert?
+........................................................
 
 5-Why is each animal's role important in the desert?
+........................................................
 
 ---
 
-**Lesson 3** | **The Giving tree** | **Date: / /** **Week**
+**Lesson 3** | **The Giving tree** | **Date: / /** **Week** .........
 
 **Class performance:** **Warm up**
 
@@ -225,7 +232,11 @@ English Language
 
 1-the nile river is very long and important to egypt
 
+........................................................
+
 2-crocodiles are dangerous hunters they eat fish
+
+........................................................
 
 **Group (B):**
 
@@ -239,7 +250,11 @@ English Language
 
 1-we must protect the nile river it is important
 
+........................................................
+
 2-camels live in the desert they eat plants
+
+........................................................
 
 8
 
@@ -253,15 +268,19 @@ First Term
 
 **Read and write the correct word(s) between brackets:**
 
-1. He (never) washes his my hands before eating .He wants to be clean.
-2. She (rarely ) drinks water when she is thirsty.
-3. (Insects) eat small animals like rats and lizards.
+1. He (never) ................washes his my hands before eating .He wants to be clean.
+2. She (rarely ) ................drinks water when she is thirsty.
+3. (Insects) ................eat small animals like rats and lizards.
 
 **Punctuate the following:**
 
 1- snakes eat rats lizards and small animals
 
+........................................................
+
 2- owls come out at night when it is cooler
+
+........................................................
 
 **Primary 5** | **9**
 
@@ -276,13 +295,15 @@ Date: / / Week .........
 
 **What are the most famous Egyptian dishes?**
 
+........................................................
+
 **Activity 1**
 
 **Read and complete the text with words in the box:**
 
 recipe - ingredients - selfish - flyer - delicious
 
-My mom taught me a new ____ for Egyptian Koshari. It's a ____ meal with many ____. We even made a colorful ____ to advertise our favorite restaurant, which serves the best Koshari in town! It's important to share good food, not to be ____ with yummy dishes.
+My mom taught me a new ____ for Egyptian Koshari. It's a ____ meal with many ____ We even made a colorful ____ to advertise our favorite restaurant, which serves the best Koshari in town! It's important to share good food, not to be ____ with yummy dishes.
 
 **Activity 2**
 
@@ -290,7 +311,7 @@ My mom taught me a new ____ for Egyptian Koshari. It's a ____ meal with many ___
 
 1- My grandmother gave me her secret **(story)** ____ for chocolate cake.
 2- The new pizza place handed out a **(book)** ____ with their menu.
-3- The Nile River is home to many **(rabbits)** ____.
+3- The Nile River is home to many **(rabbits)** ____
 4- Animals often **(play)** ____ for food to survive in nature.
 5- You can find many tiny **(elephants)** ____ buzzing around flowers.
 
@@ -300,10 +321,10 @@ My mom taught me a new ____ for Egyptian Koshari. It's a ____ meal with many ___
 
 (First, .....Then, ......After that, ........Next, .......Finally)
 
-____
-____
-____
-____
+........................................................
+........................................................
+........................................................
+........................................................
 
 First Term
 10
@@ -319,17 +340,19 @@ First Term
 What is your favorite food?
 Why do you like it?
 
+........................................................
+
 **Activity 1**
 
 **Read and complete the sentences with the suitable phrases from the box:**
 
 ( A main heading - A sub-heading - An image - A menu - A call to action )
 
-1- is a photo or drawing .
-2- is the big title .
-3- is an invitation .
-4- is the smaller title .
-5- attracts customers .
+1-................is a photo or drawing .
+2-................is the big title .
+3-................is an invitation .
+4-................is the smaller title .
+5-................attracts customers .
 
 **Activity 2**
 
@@ -337,20 +360,30 @@ Why do you like it?
 
 1- Koshari / meal / a / tasty / is / Egyptian.
 
+........................................................
+
 2- cook / rice / First / you.
+
+........................................................
 
 3- pasta / prepare / small / In / another / pot.
 
+........................................................
+
 4- boil / Then / lentils / water / in.
 
+........................................................
+
 5- sauce / red / make / You / also / need / to.
+
+........................................................
 
 **Homework:**
 
 **Read and write the correct form of the word(s) between brackets:**
 
-1-Bees and butterflies are types of **(birds)**
-2-The restaurant put up a colorful **(map)** to attract customers.
+1-Bees and butterflies are types of **(birds)** ................
+2-The restaurant put up a colorful **(map)** ................ to attract customers.
 
 Primary 5 — 11
 
@@ -370,15 +403,25 @@ Primary 5 — 11
 
 1- onions / crispy / make / to / need / You.
 
+........................................................
+
 2- is / a / flyer / What?
 
+........................................................
+
 3- on / pasta / and / lentils / Add / top / the.
+
+........................................................
 
 **Punctuate the following:**
 
 1- is the desert hot and dry
 
+........................................................
+
 2- koshari is a tasty egyptian meal
+
+........................................................
 
 **Group (B):**
 
@@ -386,9 +429,15 @@ Primary 5 — 11
 
 1- onions / cut / First, / slices / into / thin.
 
+........................................................
+
 2- fry / Next, / onions / oil / in.
 
+........................................................
+
 3- has / many / Koshari / ingredients / simple.
+
+........................................................
 
 **12** | **First Term**
 
@@ -401,7 +450,11 @@ Unit 1: Food, Nature, and Culture
 
 1-do you like crispy onions
 
+........................................................
+
 2-first you cook rice then you boil lentils
+
+........................................................
 
 **Group (C):**
 
@@ -409,15 +462,25 @@ Unit 1: Food, Nature, and Culture
 
 1- chickpeas / Then / add / some.
 
+........................................................
+
 2- sauce / red / the / Pour / all / it / over.
 
+........................................................
+
 3-yummy / mix / of / foods / makes / This / very / Koshari.
+
+........................................................
 
 **Punctuate the following:**
 
 1- do you know what crocodiles eat
 
+........................................................
+
 2- we need rice pasta lentils and chickpeas
+
+........................................................
 
 Primary 5
 13
@@ -436,6 +499,8 @@ Week ........
 **Class performance:** **Warm up**
 
 Look at the pictures and circle the healthy one:
+
+[Picture 1: a child kicking a football] [Picture 2: a child eating a slice of layered cake, holding another decorated cake]
 
 **Activity 1**
 
@@ -462,13 +527,23 @@ Look at the pictures and circle the healthy one:
 
 1. healthy / stay / us / Sports / help
 
+........................................................
+
 2. muscles / Football / grow / your / helps
+
+........................................................
 
 3. give / energy / us / Eating / more / fruits
 
+........................................................
+
 4. helps / Exercise / lose / you / weight
 
+........................................................
+
 5. does / help / How / the body / swimming
+
+........................................................
 
 **14**
 
@@ -484,14 +559,21 @@ First Term
 
 ( (Eat-fit-sports )) **“ How to stay healthy “**
 
+........................................................
+........................................................
+........................................................
+........................................................
+
 **Lesson 2** **My Habits: Then and Now** Date: / /
 Week .........
 
 **Class performance:** **Warm up**
 
+[Banner: Healthy Habits]
+
 **Write three things keeping you healthy.**
 
-1. 2. 3.
+1. ................ 2. ................ 3. ................
 
 **Activity 1**
 
@@ -526,40 +608,46 @@ Primary 5 | 15
 
 Performance Tasks and Assessments | English Language
 
-3- I saw (an) bird in the tree.
-4- Do you have (some) pictures for the party?
-5- She wants to become (an) doctor.
+3- I saw ................ (an) bird in the tree.
+4- Do you have ................ (some) pictures for the party?
+5- She wants to become ................ (an) doctor.
 
 **Homework:**
 
 **Write a paragraph of Thirty (40) words using the following guiding elements:**
 ( in the past - now) **"Good Habits"**
+........................................................
+........................................................
+........................................................
+........................................................
 
 **Lesson 3 — Heart and Blood**
 Date: / /
-Week
+Week ........
 
 **Class performance:** **Warm up**
 
 **Do you think heart is import organ ? Why ?**
+[Illustration of a heart.]
+........................................................
 
 **Activity 1**
 
 **Choose the correct answer from a, b, c or d:**
 
-1. Blood carries and nutrients to every body cell.
+1. Blood carries ................ and nutrients to every body cell.
    a) stress  b) nerves  c) oxygen  d) water
 
-2. are tubes that carry blood through the body.
+2. ................ are tubes that carry blood through the body.
    a) Blood vessels  b) Lungs  c) Bones  d) Teeth
 
-3. Blood carries products like carbon dioxide.
+3. Blood carries ................ products like carbon dioxide.
    a) plastic  b) wooden  c) glasses  d) waste
 
-4. The heart is a strong that keeps us alive.
+4. The heart is a strong ................ that keeps us alive.
    a) tool  b) muscle  c) machine  d) tongue
 
-5. Take care of your heart by eating food.
+5. Take care of your heart by eating ................ food.
    a) salty  b) fatty  c) good  d) hot
 
 16 | First Term
@@ -580,11 +668,11 @@ The heart is a strong ........................ in the human body. It is about th
 
 **Read and write the correct form of word(s) between brackets:**
 
-1. Blood carries waste products like (**oxygen**)
-2. Nutrients are substances that give us (**electricity**)
-3. The word "jump" has (**two syllabus**)
-4. Too much stress (**can't hurt**) your heart .
-5. The word "fish" has ( **three syllabus**)
+1. Blood carries waste products like (**oxygen**) ................
+2. Nutrients are substances that give us (**electricity**) ................
+3. The word "jump" has (**two syllabus**) ................
+4. Too much stress (**can't hurt**) ................ your heart .
+5. The word "fish" has ( **three syllabus**) ................
 
 Primary 5                               17
 
@@ -613,10 +701,13 @@ Sports play an important role in maintaining good health. Regular physical activ
 **Answer the following questions:**
 
 3. How do sports help people?
+........................................................
 
 4. What is the benefit of regular physical activity?
+........................................................
 
 5. Do you think playing any sports is important? Why?
+........................................................
 
 **Group (B):**
 
@@ -685,7 +776,8 @@ Lesson 4 LIFE SAVERS IN ACTIONS Date: / / Week ........
 Class performance: Warm up
 
 **Do you know heroes who spend their lives helping others?**
-Mention only three 1. 2. 3.
+Mention only three 1. ................ 2. ................ 3. ................
+[Picture of three medical professionals in white coats.]
 
 Activity 1
 
@@ -708,10 +800,13 @@ Activity 2
 **Punctuate the following :**
 
 1-what is adel's favorite snack
+........................................................
 
 2- bassem ate an apple yesterday
+........................................................
 
 3- i don't have any food in the fridge
+........................................................
 
 20 First Term
 
@@ -724,12 +819,17 @@ English Language	Unit 2: My Healthy Body
 **Write a paragraph of (30 -40) words using the following guiding elements:**
 
 ( doctors- paramedics- diagnose) **“ Healthcare Heroes”**
+........................................................
+........................................................
+........................................................
 
 **Lesson 5** **Think and Create A poster** Date: / / Week .........
 
 **Class performance:** **Warm up**
 
 **Warm up: Think. What are the best ways to stay healthy?**
+[Four pictures: a child brushing his teeth, holding a bowl of fruit, washing his hands, and lifting a dumbbell.]
+........................................................
 
 **Activity 1**
 
@@ -775,6 +875,8 @@ English Language
 **Homework:**
 
 Create Three Posters about **"What are you doing to stay healthy?"**
+........................................................
+........................................................
 
 **Weekly Assessment**
 
@@ -782,16 +884,25 @@ Create Three Posters about **"What are you doing to stay healthy?"**
 
 **Write a paragraph about (30 -40) words using the following guiding elements**
 (lose weight- bones stronger) **" Sports help us stay fit and happy"**
+........................................................
+........................................................
+........................................................
 
 **Group (B):**
 
 **Write a paragraph about (30 -40) words using the following guiding elements**
 (mental health- sleep better ) **" The role of sports help stay healthy"**
+........................................................
+........................................................
+........................................................
 
 **Group (C):**
 
 **Write a paragraph about (30 -40) words using the following guiding elements**
 (muscles- increase energy ) **" How sports help the heart"**
+........................................................
+........................................................
+........................................................
 
 22
 First Term
@@ -807,6 +918,7 @@ First Term
 **Class performance:** &nbsp; **Warm up**
 
 **What is the weather today?**
+........................................................
 
 **Activity 1**
 
@@ -842,6 +954,7 @@ a) the wind &nbsp;&nbsp;&nbsp; b) the lightning &nbsp;&nbsp;&nbsp; c) the heat &
 **Put the words in the correct order to make sentences:**
 
 1. A / thunderstorm / loud / very / be / can.
+........................................................
 
 Primary 5 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**23**
 
@@ -851,13 +964,21 @@ Primary 5 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbs
 
 2. flooded / The / streets / rain / heavy / after / the.
 
+........................................................
+
 3. quickly / forests / Wildfires / dry / spread / in.
+
+........................................................
 
 4. a / no / means / rain / Drought / long / is / time / there / for.
 
+........................................................
+
 5. safe / Is / to / outside / go / a / sandstorm / during / it?
 
-**Lesson 2** **Extreme weather in Ancient Egypt**  Date: / /  Week
+........................................................
+
+**Lesson 2** **Extreme weather in Ancient Egypt**  Date: / /  Week .........
 
 **Complete the missing letters:**
 
@@ -869,17 +990,17 @@ Wil····fire , Flo····d , D····ought , San····storm , Heatwa··�
 
 **floodwater - sandstorm - canals - bricks - irrigation**
 
-Ancient Egyptians were clever at dealing with nature's changes. They built to manage the Nile's When a drought made the river's water low, they used They also knew how to protect themselves from the strong winds and sand of a by building homes with thick mud
+Ancient Egyptians were clever at dealing with nature's changes. They built ............... to manage the Nile's ............... When a drought made the river's water low, they used ............... They also knew how to protect themselves from the strong winds and sand of a ............... by building homes with thick mud ...............
 
 **Activity 2**
 
 **Read and write the correct form of the word(s) between brackets:**
 
-1. Yesterday, I (**go**) to the park with my friends.
-2. She (**didn't ate**) her dinner last night.
-3. (**Was**) you see the sandstorm yesterday?
-4. They (**was**) at home when the flood happened.
-5. What (**do**) you do during the heatwave?
+1. Yesterday, I (**go**) ............... to the park with my friends.
+2. She (**didn't ate**) ............... her dinner last night.
+3. (**Was**) ............... you see the sandstorm yesterday?
+4. They (**was**) ............... at home when the flood happened.
+5. What (**do**) ............... you do during the heatwave?
 
 24 | First Term
 
@@ -909,15 +1030,23 @@ a) Flood        b) Sandstorm        c) Heatwave        d) Drought
 
 3-What makes it hard to see and breathe during a sandstorm?
 
+........................................................
+
 4-How can a drought affect plants and animals?
 
+........................................................
+
 5-Why is it important to learn about extreme weather events?
+
+........................................................
 
 **Lesson 3 | The two frogs | Date: / / | Week .........**
 
 **Class performance:** | **Warm up**
 
 What did you learn from (The Two Frogs) story?
+
+........................................................
 
 Primary 5 | 25
 
@@ -955,13 +1084,23 @@ b) It's important to be brave.  d) Summer is a dangerous season.
 
 1. frogs / Two / a / small / pond / lived / in.
 
+........................................................
+
 2. best / friends / were / They.
+
+........................................................
 
 3. pond / The / dry / up / started / to.
 
+........................................................
+
 4. new / a / home / look / for / decided / They / to.
 
+........................................................
+
 5. well / a / saw / deep / They.
+
+........................................................
 
 26 | First Term
 
@@ -972,6 +1111,10 @@ b) It's important to be brave.  d) Summer is a dangerous season.
 **Homework:**
 
 **Write a short summary about the story of (The Two Frogs):**
+
+........................................................
+
+........................................................
 
 **Weekly Assessment**
 
@@ -987,7 +1130,11 @@ b) It's important to be brave.  d) Summer is a dangerous season.
 
 1- a thunderstorm can be very loud and scary
 
+........................................................
+
 2- the streets flooded after the heavy rain
+
+........................................................
 
 **Group (B):**
 
@@ -1001,7 +1148,11 @@ b) It's important to be brave.  d) Summer is a dangerous season.
 
 1- wildfires spread quickly in dry forests
 
+........................................................
+
 2- a drought means there is no rain for a long time
+
+........................................................
 
 Primary 5    27
 
@@ -1023,7 +1174,11 @@ Performance Tasks and Assessments    English Language
 
 1-is it safe to go outside during a sandstorm
 
+........................................................
+
 2-ancient egyptians faced floods droughts and sandstorms
+
+........................................................
 
 28    First Term
 
@@ -1031,11 +1186,17 @@ Performance Tasks and Assessments    English Language
 
 # English Language | Unit 3: When Nature Changes
 
-**Lesson 4** Once upon my imagination | Date: / / Week
+**Lesson 4** Once upon my imagination | Date: / / Week .........
 
 **Class performance:** | **Warm up**
 
 **Do you like reading stories? Why/Why not?**
+
+........................................................
+
+........................................................
+
+[Illustration: children reading an open book.]
 
 **Activity 1**
 
@@ -1043,27 +1204,37 @@ Performance Tasks and Assessments    English Language
 
 1- changes / nature / in / is / Unit 3 / about.
 
+........................................................
+
 2- is / a / What / moral / story / in / a?
+
+........................................................
 
 3- characters / story / The / has / and / a setting.
 
+........................................................
+
 4- fiction / story / A / made-up / is / a.
 
+........................................................
+
 5- weather / extreme / about / learn / We / must.
+
+........................................................
 
 **Activity 2**
 
 **Read and write the correct form of the word(s) between brackets:**
 
-1-The Ancient Egyptians (**build**)canals to control the water.
+1-The Ancient Egyptians (**build**) ............... canals to control the water.
 
-2-Farmers (**can't**)grow crops because there was no rain.
+2-Farmers (**can't**) ............... grow crops because there was no rain.
 
-3-The Nile River (**flood**)every year in the past.
+3-The Nile River (**flood**) ............... every year in the past.
 
-4-The small (**ocean**)in the garden was home to many frogs.
+4-The small (**ocean**) ............... in the garden was home to many frogs.
 
-5-The frogs decided to (**walk**)across the field to find a new home.
+5-The frogs decided to (**walk**) ............... across the field to find a new home.
 
 Primary 5 | 29
 
@@ -1078,13 +1249,23 @@ Primary 5 | 29
 
 (Beginning......, Problem........., Middle.......,Climax......., Ending.)
 
+........................................................
+
+........................................................
+
+........................................................
+
 **Lesson 5 — A COLLAGE**
 Date: / /
-Week
+Week .........
 
 **Class performance:** **Warm up**
 
 **How many pieces can you see in this picture:**
+
+[Picture: a collage of irregular paper pieces; refer to the original PDF image on physical page 31.]
+
+........................................................
 
 **Activity 1**
 
@@ -1121,13 +1302,15 @@ First Term
 
 flood - thunderstorm - wildfire - scary - safely
 
-Last week, a terrible hit our town, with loud lightning and heavy rain. The streets quickly filled with water, causing a We also heard about a spreading in a forest far away, which was very It's important to know about these extreme weather events to stay indoors.
+Last week, a terrible ............... hit our town, with loud lightning and heavy rain. The streets quickly filled with water, causing a ............... We also heard about a spreading ............... in a forest far away, which was very ............... It's important to know about these extreme weather events to stay ............... indoors.
 
 ## Homework:
 
 **Make your own collage about(Nature different moods ):**
 
-Glue them here
+Glue them here ↓
+
+[Blank space for collage.]
 
 Primary 5 31
 
@@ -1141,9 +1324,9 @@ Performance Tasks and Assessments | English Language
 
 **Read and write the correct form of the word(s) between brackets:**
 
-1-They found a deep (**sea**) where they hoped to find water.
-2-The village was very (**noisy**) at night, with no sounds.
-3- They (**didn't wanted**) to live in the well.
+1-They found a deep (**sea**).................... where they hoped to find water.
+2-The village was very (**noisy**).................... at night, with no sounds.
+3- They (**didn't wanted**).................... to live in the well.
 
 **Punctuate the following:**
 
@@ -1154,9 +1337,9 @@ Performance Tasks and Assessments | English Language
 
 **Read and write the correct form of the word(s) between brackets:**
 
-1- (**Birds**) are small insects with thin wings that buzz around.
-2- The Ancient Egyptians built canals to control the Nile's (**drought** ) water.
-3- Yesterday, I (**go**) to the park with my friends.
+1- (**Birds**).................... are small insects with thin wings that buzz around.
+2- The Ancient Egyptians built canals to control the Nile's (**drought** ).................... water.
+3- Yesterday, I (**go**).................... to the park with my friends.
 
 **Punctuate the following:**
 
@@ -1167,9 +1350,9 @@ Performance Tasks and Assessments | English Language
 
 **Read and write the correct form of the word(s) between brackets:**
 
-1-During a (**heatwave**) the land becomes very dry.
-2-The (**thunderstorm**) brought strong, hot winds and sand.
-3- What (**do**) the Ancient Egyptians do when the river flooded?
+1-During a (**heatwave**).................... the land becomes very dry.
+2-The (**thunderstorm**).................... brought strong, hot winds and sand.
+3- What (**do**).................... the Ancient Egyptians do when the river flooded?
 
 **Punctuate the following:**
 
@@ -1234,21 +1417,37 @@ c) being healthy and strong | d) forgetting things
 
 3-How does playing football help your body?
 
+........................................................
+
 4-What are two benefits of exercising regularly for your mind?
 
+........................................................
+
 5-Why is it important to keep your heart strong?
+
+........................................................
 
 **Put the words in the correct order to make sentences:**
 
 1. through / pumps / blood / vessels / Heart / blood.
 
+........................................................
+
 2. fit / means / healthy / Being / and / strong.
+
+........................................................
 
 3. hide / rocks / under / animals / Some.
 
+........................................................
+
 4. was / selfish / Tom / very.
 
+........................................................
+
 5. quickly / forests / Wildfires / dry / spread / in.
+
+........................................................
 
 **Read and write the correct form of the word(s) between brackets:**
 
@@ -1274,19 +1473,35 @@ c) being healthy and strong | d) forgetting things
 
 1- too much stress can hurt your heart
 
+........................................................
+
 2- what is the size of your heart
+
+........................................................
 
 3- each animal has an important role in nature
 
+........................................................
+
 4- one frog said this well looks like a great place
 
+........................................................
+
 5- what did the other frog think about the well
+
+........................................................
 
 **Write a text of about (40) words using the following guiding elements:**
 
 (Trees are important )
 
 (Give us oxygen - Make shade - Give food - Make places beautiful)
+
+........................................................
+........................................................
+........................................................
+........................................................
+........................................................
 
 Primary 5
 
@@ -1298,29 +1513,33 @@ Primary 5
 
 ## Unit 4: My Community
 
-**Lesson 1** | **Places in Our Community** | Date: / / Week
+**Lesson 1** | **Places in Our Community** | Date: / / Week ........
 
 **Class performance:** **Warm up**
 
 **Where do you go to have your lunch?**
 
+[Picture: restaurant dining area with tables and chairs.]
+
+........................................................
+
 **Activity 1**
 
 **Choose the correct answer from a, b, c or d:**
 
-1. You can buy fresh bread and cakes from the
+1. You can buy fresh bread and cakes from the....................
    a) restaurant   b) coffee shop   c) theme park   d) bakery
 
-2. He trains three times a week at the fitness
+2. He trains three times a week at the fitness....................
    a) Theme park   b) coffee shop   c) club   d) bakery
 
-3. Our family had dinner together at a nice Italian
+3. Our family had dinner together at a nice Italian....................
    a) restaurant   b) supermarket   c) coffee shop   d) bakery
 
-4. The kids had fun on the water rides at the
+4. The kids had fun on the water rides at the ....................
    a) restaurant   b) coffee shop   c) theme park   d) bakery
 
-5. You can go to the to buy groceries.
+5. You can go to the .................... to buy groceries.
    a) supermarket   b) theme park   c) club   d) bakery
 
 **Activity 2**
@@ -1329,15 +1548,17 @@ Primary 5
 
 **restaurant - club - bakery - coffee shop - supermarket**
 
-Yesterday, I went to the to buy some bread, then visited a
-for a cup of tea. In the evening, my friends and I met at a sports and
-later we had dinner at a nice near the
+Yesterday, I went to the .................... to buy some bread, then visited a ....................
+for a cup of tea. In the evening, my friends and I met at a sports .................... and
+later we had dinner at a nice .................... near the ....................
 
 **Homework:**
 
 **Put the words in the correct order:**
 
 1. drink / at / I / hot tea / the coffee shop
+
+........................................................
 
 36 | First Term
 
@@ -1346,13 +1567,13 @@ later we had dinner at a nice near the
 English Language Unit 4: My Community
 
 2. serves / fresh food / delicious / The restaurant
-____
+........................................................
 3. tennis / He / at / the club / plays.
-____
+........................................................
 4. exciting / has / The theme park / rides
-____
+........................................................
 5. buy / bread / I / and cakes / can / at the bakery
-____
+........................................................
 
 **Lesson 2 Egyptian Villages** Date: / / Week ........
 
@@ -1401,11 +1622,11 @@ In the village ____, people gathered for a friendly ____. Children played while 
 
 **Lesson 3: Multiply it with Words!**
 
-Date: / / Week
+Date: / / Week ........
 
 **Class performance:** Warm up
 
-What's your favorite place ?
+What's your favorite place ?........................................................
 
 **Activity 1**
 
@@ -1439,6 +1660,11 @@ First Term | 38
 **Write a paragraph about (30-40) words using the following guiding elements**
 ( beach- games - friends) **"A place you want to visit"**
 
+........................................................
+........................................................
+........................................................
+........................................................
+
 ## Weekly Assessment
 
 ## Group (A):
@@ -1455,7 +1681,11 @@ First Term | 38
 
 1-farmers keep animals in the barns
 
+........................................................
+
 2-can you help me with this project
+
+........................................................
 
 ## Group (B):
 
@@ -1477,23 +1707,31 @@ Primary 5 | 39
 
 1-i will visit my grandmother on Sunday
 
+........................................................
+
 2-what a beautiful day it is
+
+........................................................
 
 **Group (C):**
 
 **Read and write the correct form of the word (s) between brackets:**
 
-1-I love buying cakes from the (theme park)
+1-I love buying cakes from the (theme park)................
 
-2-They went on vacation (at) Monday.
+2-They went on vacation (at) ................Monday.
 
-3-We have lunch at a small (bakery)
+3-We have lunch at a small (bakery)................
 
 **Punctuate the following:**
 
 1-we are going to the park tomorrow
 
+........................................................
+
 2-the cake is so tasty
+
+........................................................
 
 40 | First Term
 
@@ -1504,13 +1742,15 @@ Primary 5 | 39
 **Lesson 4** The New Administrative Capital
 
 Date: / /
-Week
+Week .........
 
 **Class performance:** **Warm up**
 
 Think and give your opinion
 
 **What are the main goals behind building the New Administrative Capital?**
+
+........................................................
 
 ## Activity 1
 
@@ -1558,7 +1798,7 @@ Primary 5 — 41
 
 steel - government - Capital - reducing crowding - Icon Tower
 
-The New Administrative is a very smart city designed for the future. It helps in in Cairo. Many offices will move there. The famous will be built using strong
+The New Administrative ................ is a very smart city designed for the future. It helps in ................ in Cairo. Many ................ offices will move there. The famous ................ will be built using strong ................
 
 **Homework:**
 
@@ -1566,14 +1806,21 @@ The New Administrative is a very smart city designed for the future. It helps in
 
 ( have fun-visit grandparents- live) **"The great city that you like"**
 
+........................................................
+........................................................
+........................................................
+........................................................
+
 ## Lesson 5 Think and Create Research
 
 Date: / /
-Week
+Week .........
 
 **Class performance:** **Warm up**
 
 **What is the best place you want to visit?**
+
+........................................................
 
 ## Activity 1
 
@@ -1581,9 +1828,15 @@ Week
 
 1. and fresh air / have / green / Most villages / fields.
 
+........................................................
+
 2. busy / Cities / and / full of people / are often.
 
+........................................................
+
 3. is / of Egypt / Cairo / The capital.
+
+........................................................
 
 42 | First Term
 
@@ -1593,7 +1846,11 @@ English Language Unit 4: My Community
 
 4. calm / Life / is / and peaceful / in a village.
 
+........................................................
+
 5. in / makes travel / a city / easier / Public transport.
+
+........................................................
 
 **Activity 2**
 
@@ -1606,6 +1863,10 @@ The city is a large .................... with many places to visit. People shop 
 **Homework:**
 
 **Write a paragraph about (30-40) words using the following guiding elements** (very smart- Icon Tower- reduce crowding) **“ New Administrative Capital”**
+
+........................................................
+........................................................
+........................................................
 
 **Weekly Assessment**
 
@@ -1636,9 +1897,15 @@ a) Mondays  b) Fridays  c) Saturdays  d) Sundays
 
 3-What do farmers grow in the village?
 
+........................................................
+
 4-What activities do children do in the village?
 
+........................................................
+
 5-How is the night described in the village?
+
+........................................................
 
 **Group (B):**
 
@@ -1659,9 +1926,15 @@ c) only walking  d) boat
 
 3-Describe the street at night.
 
+........................................................
+
 4-Where do families relax in the city?
 
+........................................................
+
 5-Why is the city described as lively and exciting?
+
+........................................................
 
 44 | First Term
 
@@ -1691,9 +1964,15 @@ c) a park	d) a shopping mall
 
 3-How do the streets look like in the Administrative New Capital?
 
+........................................................
+
 4-What services does the city provide using advanced technology?
 
+........................................................
+
 5-Why do you think green spaces are important in the Administrative New Capital?
+
+........................................................
 
 Primary 5	45
 
@@ -1709,13 +1988,20 @@ Primary 5	45
 
 What things from nature do people use in daily life?
 
+........................................................
+
 **Activity 1**
 
 Write the suitable word from the box under its correct picture:
 
 Fossil fuel – Sunlight – Minerals – Wind – Soil - Water
 
-[Picture 1] ( )  [Picture 2] ( )  [Picture 3] ( )  [Picture 4] ( )  [Picture 5] ( )  [Picture 6] ( )
+[Picture 1: two hands holding dark loose earth] (................)
+[Picture 2: a collection of rounded stones/crystals] (................)
+[Picture 3: bent grasses/foliage] (................)
+[Picture 4: a bright sun with radiating rays] (................)
+[Picture 5: a rippling surface] (................)
+[Picture 6: a fuel nozzle in a vehicle opening] (................)
 
 **Activity 2**
 
@@ -1733,9 +2019,15 @@ Put the words in the correct order to make sentences:
 
 1. Egypt / has / resources / natural / many / important.
 
+........................................................
+
 2. Nile / The / River / water / a / is / vital / source.
 
+........................................................
+
 3. Oil / gas / natural / and / underground / found / are / minerals.
+
+........................................................
 
 **First Term** | **46**
 
@@ -1749,6 +2041,10 @@ Lesson 2 Metals and minerals in our world	Date: / /
 Class performance: Warm up
 
 What is jewelry made of?
+
+[Picture: a ring with gemstones]
+
+........................................................
 
 Activity 1
 
@@ -1798,10 +2094,13 @@ a) food and clothes  b) jewelry and buildings
 c) fuel and electricity  d) water and soil
 
 3-Name two natural resources found in Egypt mentioned in the text.
+........................................................
 
 4-How does the fertile land in Egypt help its people?
+........................................................
 
 5-Why are natural resources important for a country's growth?
+........................................................
 
 Performance Tasks and Assessments · English Language · 48 · First Term
 
@@ -1814,6 +2113,7 @@ Performance Tasks and Assessments · English Language · 48 · First Term
 **Class performance:** **Warm up**
 
 **What makes someone really strong?**
+........................................................
 
 **Activity 1**
 
@@ -1828,18 +2128,24 @@ The little ____ watched the big ship get stuck in the thick mud while trying to 
 **Put the words in the correct order to make sentences:**
 
 1-little / digger / The / watched / ship / big / the.
+........................................................
 
 2-stuck / ship / the / mud / thick / got / in / The.
+........................................................
 
 3-Other / machines / help / tried / to.
+........................................................
 
 4-up / they / gave / But.
+........................................................
 
 5-digger / little / a / path / clear / Did / the?
+........................................................
 
 **Homework:**
 
 **Write briefly about:** (How to be strong)
+........................................................
 
 Primary 5    49
 
@@ -1853,33 +2159,37 @@ Performance Tasks and Assessments | English Language
 
 **Read and write the correct form of the word (s) between brackets:**
 
-1-Cotton is a natural resource used to make (jewelry).
+1-Cotton is a natural resource used to make (jewelry)................
 
-2-(Sandy)land helps us grow food along the Nile.
+2-(Sandy)................land helps us grow food along the Nile.
 
-3-The big ship got stuck in the thick, heavy (rock).
+3-The big ship got stuck in the thick, heavy (rock)................
 
 **Punctuate the following:**
 
 1- egypt has many important natural resources
+........................................................
 
 2- the nile river is a vital water source isnt it
+........................................................
 
 **Group (B):**
 
 **Read and write the correct form of the word (s) between brackets:**
 
-1-The(moon)provides sunlight, which is important for life.
+1-The(moon)................provides sunlight, which is important for life.
 
-2-The big ship trying to load (air)when it got stuck.
+2-The big ship trying to load (air)................when it got stuck.
 
-3-(Wind)is essential for drinking and farming.
+3-(Wind)................is essential for drinking and farming.
 
 **Punctuate the following:**
 
 1- oil natural gas and minerals are found underground
+........................................................
 
 2- do we use electricity every day
+........................................................
 
 50 | First Term
 
@@ -1900,8 +2210,10 @@ English Language	Unit 5: Our World, Our Resources
 **Punctuate the following:**
 
 1-fertile land helps farmers grow cotton
+........................................................
 
 2-gold is shiny valuable and soft
+........................................................
 
 Primary 5	51
 
@@ -1914,6 +2226,8 @@ Performance Tasks and Assessments	English Language
 **Class performance:** | **Warm up**
 
 **Can we live without water? Why?**
+[Picture of splashing water.]
+........................................................
 
 **Activity 1**
 
@@ -1930,14 +2244,19 @@ Performance Tasks and Assessments	English Language
 **Put the words in the correct order to make sentences:**
 
 1-Water / essential / for / is / life.
+........................................................
 
 2-shape / has / no / It.
+........................................................
 
 3-can / Water / cool / clean / and / grow / things.
+........................................................
 
 4-animals / and / plants / water / need / People.
+........................................................
 
 5-is / part / always / something / greater / of / It.
+........................................................
 
 **Homework:**
 
@@ -1953,12 +2272,17 @@ Egypt has many treasures – Name the famous treasures – Why they are importan
 
 English Language	Unit 5: Our World, Our Resources
 
+........................................................
+........................................................
+........................................................
+
 Lesson 5	A poster	Date: / /
-Week
+Week ........
 
 Class performance:	Warm up
 
 What is the most valuable thing to you?
+........................................................
 
 **Activity 1**
 
@@ -1973,14 +2297,19 @@ Deep under the earth, we discover valuable ______. Gold is used for beautiful je
 **Put the words in the correct order to make sentences:**
 
 1-resources / natural / protect / our / We / must.
+........................................................
 
 2-How / minerals / we / get / do?
+........................................................
 
 3-story / the / little / digger / about / is / What?
+........................................................
 
 4-water / can / shape / the / world / How?
+........................................................
 
 5-What / you / did / from / the / story / learn?
+........................................................
 
 Primary 5	53
 
@@ -1993,14 +2322,19 @@ Performance Tasks and Assessments English Language
 **Punctuate the following:**
 
 1-size doesnt matter what matters is helping others
+........................................................
 
 2-water is essential for life it has no shape
+........................................................
 
 3-plants animals and people need water
+........................................................
 
 4-can water clean cool and grow things
+........................................................
 
 5-we must use our resources wisely
+........................................................
 
 54 First Term
 
@@ -2016,10 +2350,10 @@ English Language    Unit 5: Our World, Our Resources
 
 water – fertile - natural gas – minerals - natural resources
 
-Egypt has many important   The Nile River is a vital   source,
-and our   land helps grow cotton. We also find oil and  
+Egypt has many important ................ The Nile River is a vital ................ source,
+and our ................ land helps grow cotton. We also find oil and ................
 underground, which provide electricity. These gifts from nature, including various
-  like gold, they are essential for our country's development and future.
+................ like gold, they are essential for our country's development and future.
 
 **Group (B):**
 
@@ -2027,10 +2361,10 @@ underground, which provide electricity. These gifts from nature, including vario
 
 Gold - non-renewable – iron - under the earth - wisely
 
-Deep  , we discover valuable mineral resources.   is used
+Deep ................, we discover valuable mineral resources. ................ is used
 for beautiful jewelry, while diamond is even more valuable. Copper helps carry
-electricity, and   is super strong for buildings. Since these minerals are
-  and take millions of years to form, we must use them  
+electricity, and ................ is super strong for buildings. Since these minerals are
+................ and take millions of years to form, we must use them ................
 and avoid waste.
 
 **Group (C):**
@@ -2039,9 +2373,9 @@ and avoid waste.
 
 give up – path – ship – digger - cargo
 
-The little   watched the big   get stuck in the thick mud while
-trying to load its   Other machines tried to help but had to  
-The small digger didn't give up and worked hard, clearing a   around
+The little ................ watched the big ................ get stuck in the thick mud while
+trying to load its ................ Other machines tried to help but had to ................
+The small digger didn't give up and worked hard, clearing a ................ around
 the ship. Its determination showed that even small helpers can solve big problems.
 
 Primary 5    55
@@ -2062,6 +2396,8 @@ English Language — Unit 6: The Talking Earth
 
 Do you want to live in an island?
 Describe how the life could be like there.
+
+........................................................
 
 ## Activity 1
 
@@ -2107,13 +2443,23 @@ Performance Tasks and Assessments | English Language
 
 1. in / The turtles / their / shells / hid.
 
+........................................................
+
 2. how / Billie / to / fish / learned / catch .
+
+........................................................
 
 3. alligators / the water / She / splashing / in / heard.
 
+........................................................
+
 4. dreamed of / a scientist / Billie / becoming.
 
+........................................................
+
 5. did not / Billie / to go / want / Everglades.
+
+........................................................
 
 58 | First Term
 
@@ -2128,8 +2474,16 @@ English Language Unit 6: The Talking Earth
 **Write a paragraph about (40) words using the following guiding elements:**
 (nice experience- new place- happy) **"A journey to a place you like"**
 
+........................................................
+
+........................................................
+
+........................................................
+
 **Punctuate the following:**
 my brother plays football every Friday
+
+........................................................
 
 **Group (B):**
 
@@ -2137,16 +2491,32 @@ my brother plays football every Friday
 (new experience- interesting place- good weather)
 **"A journey to an amazing place"**
 
+........................................................
+
+........................................................
+
+........................................................
+
 **Punctuate the following:**
 do you like pizza or pasta
+
+........................................................
 
 **Group (C):**
 
 **Write a paragraph about (40) words using the following guiding elements**
 (new experience- friends- interesting) **"A journey to a favorite place"**
 
+........................................................
+
+........................................................
+
+........................................................
+
 **Punctuate the following:**
 ahmed went to Cairo last week
+
+........................................................
 
 Primary 5 59
 
@@ -2162,6 +2532,8 @@ Week .........
 Class performance: Warm up
 
 What do you learn from the story "The Talking Earth"?
+
+........................................................
 
 Activity 1
 
@@ -2187,6 +2559,10 @@ Write a paragraph about (40 )words using the following guiding elements:
 
 (animals – plants – safe place) "How to keep the Earth safe ?"
 
+........................................................
+
+........................................................
+
 60 First Term
 
 ## PDF page 62
@@ -2207,7 +2583,7 @@ A young ..................... studied the changes happening on our planet. She l
 
 where are you going after school
 
-................................................................................................................................................
+........................................................
 
 **Group (B):**
 
@@ -2221,7 +2597,7 @@ The ..................... worked hard to find ways to help the planet. He warned
 
 she bought apples oranges and bananas
 
-................................................................................................................................................
+........................................................
 
 **Group (C):**
 
@@ -2235,7 +2611,7 @@ In the dark ..................... the air was thick and humid. .................
 
 can you help me with this task
 
-................................................................................................................................................
+........................................................
 
 Primary 5 — 61
 
@@ -2247,19 +2623,19 @@ Primary 5 — 61
 
 **Choose the correct answer from a, b, c, or d:**
 
-1. We enjoyed dinner at the Italian_______ .
+1\. We enjoyed dinner at the Italian_______ .
    a) bakery  b) theme park  c) restaurant  d) coffee shop
 
-3. _______ are natural substances found in the earth.
+3\. _______ are natural substances found in the earth.
    a) Wind  b) Minerals  c) Sunlight  d) Water
 
-4. _______ provides energy for plants to grow.
+4\. _______ provides energy for plants to grow.
    a) Wind  b) Minerals  c) Sunlight  d) Water
 
-5. _______ are used to produce electricity.
+5\. _______ are used to produce electricity.
    a) Fossil Fuel  b) Minerals  c) Sunlight  d) Water
 
-6. _______ orbits the Sun once every year.
+6\. _______ orbits the Sun once every year.
    a) Stars  b) Winds  c) Earth  d) Water
 
 **Read and complete the text with the words in the box:**
@@ -2291,21 +2667,37 @@ Natural resources are materials we get from nature, such as water, sunlight, soi
 
 3-Name three examples of natural resources.
 
+........................................................
+
 4-How can humans protect natural resources?
 
+........................................................
+
 5-What might happen if we waste natural resources?
+
+........................................................
 
 **Put the words in the correct order to make sentences:**
 
 1. important / Minerals / for / building / are / strong bones
 
+........................................................
+
 2. provide / for transportation / Fossil fuels / and factories / energy
+
+........................................................
 
 3. sells / bread / The bakery / every morning / fresh
 
+........................................................
+
 4. live / swamps / and hunt / Alligators / fish / in
 
+........................................................
+
 5. many / has / rides / The theme park / fun
+
+........................................................
 
 **Read and write the correct form of word(s) between brackets:**
 
@@ -2319,7 +2711,11 @@ Natural resources are materials we get from nature, such as water, sunlight, soi
 
 1. the swamp was dark and cold
 
+........................................................
+
 2. alligators were swimming near the boat
+
+........................................................
 
 Primary 5 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 63
 
@@ -2329,8 +2725,20 @@ Performance Tasks and Assessments | English Language
 
 3. are fresh fruits good for health
 
+........................................................
+
 **Write a paragraph about (40) words using the following guiding elements:**
 (fresh air – fields – calm place) **“ Egyptian Villages “**
+
+........................................................
+
+........................................................
+
+........................................................
+
+........................................................
+
+........................................................
 
 **General Revision 1**
 
@@ -2383,9 +2791,15 @@ B. Answer the following questions:
 
 1- How does the fertile land in Egypt help its people?
 
+........................................................
+
 2-What are oil and natural gas used for?
 
+........................................................
+
 3-Why is the Nile River important for Egypt?
+
+........................................................
 
 Primary 5
 65
@@ -2403,19 +2817,38 @@ Primary 5
 
 1- Koshari / meal / a / tasty / is / Egyptian.
 
+........................................................
+
 2- frogs / Two / a / small / pond / lived / in.
 
+........................................................
+
 3- Water / essential / for / is / life.
+
+........................................................
 
 **6- Punctuate the following sentences:**
 
 1- the nile river is very long and important to egypt
 
+........................................................
+
 2- what is adel's favorite snack
+
+........................................................
 
 **7- Writing**
 
 Write a text of about (40) words using the following guiding elements: (Give us oxygen - Make shade - Give food - Make places beautiful) "**Trees are important**".
+
+........................................................
+........................................................
+........................................................
+........................................................
+........................................................
+........................................................
+........................................................
+........................................................
 
 66 First Term
 
@@ -2481,9 +2914,15 @@ B. Answer the following questions:
 
 1-What is the benefit of regular physical activity?
 
+........................................................
+
 2-Name three sports mentioned in the text.
 
+........................................................
+
 3-How do sports help people reduce stress?
+
+........................................................
 
 4-Read and write the correct form of the word(s) between brackets:
 
@@ -2495,9 +2934,15 @@ B. Answer the following questions:
 
 1-quickly / forests / Wildfires / dry / spread / in.
 
+........................................................
+
 2-healthy / stay / us / Sports / help
 
+........................................................
+
 3-buy / bread / I / and cakes / can / at the bakery
+
+........................................................
 
 68 First Term
 
@@ -2509,11 +2954,23 @@ B. Answer the following questions:
 
 1-koshari is a tasty egyptian meal
 
+........................................................
+
 2-ancient egyptians faced floods droughts and sandstorms
+
+........................................................
 
 **7-Writing:**
 
 Write a paragraph about (40) words using the following guiding elements (very smart – Iconic Tower - reduce crowding) "**New Administrative Capital**".
+
+........................................................
+........................................................
+........................................................
+........................................................
+........................................................
+........................................................
+........................................................
 
 **General Revision 3**
 
@@ -2569,9 +3026,15 @@ Extreme weather can be very dangerous, so we must know how to stay safe. During 
 
 3. What should you do during a thunderstorm, according to the text?
 
+........................................................
+
 4. Why is it important to drink plenty of water during a heatwave?
 
+........................................................
+
 5. Name two things you can do to stay safe when a sandstorm happens.
+
+........................................................
 
 70 First Term
 
@@ -2587,8 +3050,14 @@ English Language	Unit 6: The Talking Earth
 **5. Put the words in the correct order to make sentences:**
 
 1. has / Egypt / resources / natural / valuable / many
+
+........................................................
 2. animal / dangerous / a / is / crocodile / The
+
+........................................................
 3. nature / care / for / We / always / should
+
+........................................................
 
 **6. Punctuate the following sentences:**
 
@@ -2603,6 +3072,14 @@ Guided Elements:
 1. Name the meal and when you usually eat it.
 2. List at least two healthy ingredients in the meal.
 3. Explain why this meal is good for your body.
+
+........................................................
+........................................................
+........................................................
+........................................................
+........................................................
+........................................................
+........................................................
 
 Primary 5	71
 

@@ -910,6 +910,8 @@ f. ........................, fry some chopped garlic in oil and add tomato sauce
 5. **Add a title**: "How to Make (Your food name)"
 6. **Glue** or **draw** a picture of your favorite food.
 
+[Photo: a sandwich, green salad, fruit bowl, bowl of mixed food, and a slice of bread with spread.]
+
 ## PDF page 19
 
 Lesson                            4
@@ -1519,6 +1521,10 @@ e. a hand when it is tightly closed
 
 How do good habits protect our hearts?
 Share your ideas with the class.
+
+........................................................
+........................................................
+........................................................
 
 32
 
@@ -2248,15 +2254,17 @@ Lesson                        2
 
 > How do changes in weather affect our daily lives?
 
+[Four tree photographs: top left snowy scene; top right green foliage; bottom left pink blossoms; bottom right orange foliage.]
+
 **2** 📙 Read, look, and number.
 
 1. A pond is an area of water, usually smaller than a lake.
 2. A well is a deep hole dug in the ground to find water.
 3. Flies are small insects with two thin, small wings.
 
-a. [picture of a well]  [answer box: empty]
-b. [picture of a lake]  [answer box: empty]
-c. [picture of flies]  [answer box: empty]
+a. [Picture: stone circular opening with a suspended bucket] ☐
+b. [Picture: body of water surrounded by greenery and mountains] ☐
+c. [Picture: two winged insects] ☐
 
 **3** Match the words to their meanings.
 
@@ -3509,9 +3517,15 @@ That's easy! We research to learn something new–something we didn't know befor
 ## My Research
 
 - **Topic:** The Platypus
-- **Ask a question:**
-- **Look for information:**
-- **Organize what you find:** *(What new thing did you learn?)*
+- **Ask a question:** ........................................................
+- **Look for information:** ........................................................
+........................................................
+........................................................
+- **Organize what you find:** *(What new thing did you learn?)* ........................................................
+........................................................
+........................................................
+........................................................
+........................................................
 
 74
 
@@ -4038,10 +4052,10 @@ A **prefix** is a group of letters that is added **before a word** to change its
 
 **3 Complete the sentences using the words in Exercise 2.**
 
-1. My old was red.
-2. I my book. Now, I can't find it.
-3. She traveling by plane. she is scared of heights.
-4. Check your homework so you don't any words.
+1. My old ................ was red.
+2. I ................ my book. Now, I can't find it.
+3. She ................ traveling by plane. she is scared of heights.
+4. Check your homework so you don't ................ any words.
 
 86
 
@@ -4644,15 +4658,29 @@ Story
 
 4 Billie learned how to catch fish and make a fire.
 
+[Pictures, top to bottom, with empty numbering circles:]
+
+○ [Girl standing with her hands held in front of her in a waterside landscape, a canoe behind her.]
+
+○ [Girl kneeling by the water, holding a long stick.]
+
+○ [Girl kneeling by the water beside an orange fire, holding a long stick.]
+
+○ [Three people inside a tent-like shelter.]
+
 **10 Answer questions about the story.**
 
 1. Where did Billie Wind live?
+........................................................
 
 2. How did Billie feel when she was alone in the Everglades?
+........................................................
 
 3. What lesson did Billie learn from nature?
+........................................................
 
 4. Why did the elders send Billie into the Everglades?
+........................................................
 
 103
 

@@ -339,6 +339,8 @@ ICT Prim. 5 – First Term 11
 
 MB - TB - Bit - KB - Byte - GB
 
+[Six empty stair-step answer blanks descend from the robot to the treasure, largest to smallest.]
+
 [illegible: faint background text showing through the page]
 
 ## PDF page 14
@@ -381,6 +383,8 @@ What do we need to connect a computer to the Internet?
 It connects your computer to an ISP (Internet Service Provider).
 
 يقوم بربط جهاز الكمبيوتر الخاص بك بمزود خدمة الإنترنت.
+
+[LAN diagram: one desktop computer connected by a branching line to three smaller computers; Internet diagram: network of interconnected devices; router image.]
 
 14 ICT Prim. 5 – First Term
 
@@ -607,11 +611,15 @@ Help the robot know about network:
 
 It is a global network that connects millions of computers from all around the world
 
+______
+
 They are groups of people or devices, that are connected to each other for a common purpose.
+
+______
 
 It connects computers inside a house or a small office, and connects printers and routers
 
-[illegible]
+______
 
 ## PDF page 22
 
@@ -895,12 +903,9 @@ technology:
 2
 >> **Email** and **video conferencing:** to share their researches and discoveries with others.
 
->> برنامج Word لكتابة التقارير، و Excel
-لإنشاء الجداول والرسومات البيانية،
-و PowerPoint لعمل عروض تقديمية.
+>> برنامج Word لكتابة التقارير، و Excel لإنشاء الجداول والرسومات البيانية، و PowerPoint لعمل عروض تقديمية.
 
->> البريد الإلكتروني ومؤتمرات الفيديو؛
-لمشاركة أبحاثهم واكتشافاتهم مع الآخرين.
+>> البريد الإلكتروني ومؤتمرات الفيديو؛ لمشاركة أبحاثهم واكتشافاتهم مع الآخرين.
 
 >> But what happens when the computer refuses to cooperate? Even experts face this problem.
 
@@ -975,6 +980,8 @@ ICT Prim. 5 – First Term 29
 | **2** The browser is running slow.<br>المتصفح يعمل ببطء. | • Check the Wi-Fi signal.<br>• Update the app |
 | **3** Slow to download<br>التحميل بطيء. | • Restart your computer and router.<br>• Check the Internet speed. |
 | **4** No Internet connection<br>لا يوجد اتصال بالإنترنت. | • Use the software to troubleshoot your Wi-Fi connection.<br>• Check that the router is connected.<br>• Restart your router.<br>• Try a new Ethernet cable.<br>• Contact the customer service of your ISP for help. |
+
+[Illustration caption: No Internet Connection; smaller text indistinct.]
 
 ## أهم الكلمات والمصطلحات
 
@@ -1114,7 +1121,7 @@ The Role of Technology in Our Lives
 10. One of the possible reasons for slow downloads is the Internet speed.
 (الجيزة - جنوب 2024) ( )
 11. Studying the proposed solutions is the second step in problem solving.
-(الفردقة 2025) (شرق مدينة نصر 2026) ( )
+(الغردقة 2025) (شرق مدينة نصر 2026) ( )
 12. Restarting the router is one of the ways to solve the slow downloads problem. ( )
 13. When there isn't an Internet connection, it's good to restart your router.
 (دمياط 2024) ( )
@@ -1181,6 +1188,8 @@ Go through potential solutions.
 
 **Finish**
 
+[Maze: top Start/Ask your teacher or family for help; middle left Plan a different solution, middle Identify the problem, right Plan different ways to solve the problem; below middle-right second Identify the problem; bottom Finish / second Ask your teacher or family for help / Go through potential solutions. Blue paths connect Start–top Ask, Start–middle Identify–right Plan, Start–left Plan–right Plan, top Ask–right Plan–bottom Go, junction along left–right Plan horizontal down to bottom Ask, right Plan–second Identify–bottom Ask and bottom Go, bottom Finish–bottom Ask–bottom Go.]
+
 ## PDF page 37
 
 # Test Yourself on Lessons 3&4
@@ -1196,7 +1205,8 @@ Go through potential solutions.
 4. One solution for the problem of slow downloads is to ______________.
    - a. download the program  b. restart the computer
    - c. delete the program  d. prize
-5. To use the Internet in your home, you need ______________. (الإسكندرية - المنتزه ثان 2025)
+   (الإسكندرية - المنتزه ثان 2025)
+5. To use the Internet in your home, you need ______________.
    - a. a computer or mobile phone  b. a router
    - c. a service provider  d. all of them (القاهرة - الشروق 2024)
 6. A weak Wi-Fi signal affects the ______________.
@@ -1231,6 +1241,8 @@ ICT Prim. 5 – First Term 37
 |---|---|---|
 | ![QR code image](image) | ![Libraries image](image) | ![Egyptian Knowledge Bank logo](image) |
 | رمز الاستجابة السريعة | المكتبات | مواقع الإنترنت الموثوقة |
+
+[Egyptian Knowledge Bank logo: Egyptian Knowledge Bank / بنك المعرفة المصري.]
 
 »» **Note:** QR Code: It helps us access the information easily and quickly by scanning the code with a camera phone.
 
@@ -1276,14 +1288,14 @@ ICT Prim. 5 – First Term 37
 
 **2 A Flash Memory:**
 
+[Illustration labeled USB.]
+
 - It is a small portable device that can be connected to the computer.
 - It is used to save and transfer the files to another device.
 - Unsing a flash memory from someone you don't know can be dangerous. It may contain viruses or steal your personal information.So, never connect an unknown flash drive to your computer or mobile phone.
 - Always use a flash memory from a trusted person. Before using flash memory, scan it with an updated antivirus program to make sure it is safe.
 
-أجهزة التخزين: بعد إدخال البيانات ومعالجتها على جهاز الكمبيوتر، نحتاج إلى حفظ ملفاتنا حتى لا نفقدها ويتم
-
-حفظ البيانات على:
+أجهزة التخزين: بعد إدخال البيانات ومعالجتها على جهاز الكمبيوتر، نحتاج إلى حفظ ملفاتنا حتى لا نفقدها ويتم حفظ البيانات على:
 
 القرص الصلب: هو المكان الرئيسي لحفظ الملفات داخل الكمبيوتر، ويتميز بمساحة تخزينية كبيرة جدًا تحفظ كل الملفات.
 
@@ -1349,9 +1361,11 @@ ICT Prim. 5 – First Term 39
 2. **Right click** on any empty space.
 3. A menu will appear. Click on **New**.
 4. Another menu will appear. Choose **Folder**.
-5. A new folder will appear with the name "New Folder".
+5. A new folder will appear with the name "New Folder". [English ending obscured by screenshot; wording from printed Arabic equivalent.]
 6. Type the name you want for the folder, for example: "Math Homework" or "Family Photos".
 7. Press **Enter** on the keyboard to confirm the name.
+
+[Context menu: View; Sort by; Refresh; Paste; Paste shortcut; Undo Delete; Ctrl+Z; New; Display settings; Personalize. New submenu: Folder; Shortcut; Bitmap image; Rich Text Document; Text Document; Compressed (zipped) Folder. Orange folder: School Work.]
 
 **Note:** A main folder can contain one or more **subfolders**.
 
@@ -1533,14 +1547,16 @@ e. ( ) Create the main folder.
 **Help the robot match each tool with its function:**
 
 **QR Code**
+
+[Phone illustration labeled SCAN.]
 **Flash memory**
 **HDD**
 **Web camera**
 
-1- It is the main place for saving files on the computer.
-2- It is used to store and share information and data.
-3- It helps us access the information easily and quickly by scanning the code with a phone camera.
-4- It is an input computer accessory.
+1- It is the main place for saving files on the computer. ______
+2- It is used to store and share information and data. ______
+3- It helps us access the information easily and quickly by scanning the code with a phone camera. ______
+4- It is an input computer accessory. ______
 
 ## PDF page 46
 
@@ -1645,7 +1661,7 @@ ICT Prim. 5 – First Term 47
 
 ## 2 Sorting information in an alphabetical order
 
-[Screenshot of the Excel ribbon with callouts 1, 2, and 3 pointing to "Data" tab, "Sort" button, and the Get External Data area. Ribbon labels are too small to transcribe reliably.]
+[Excel screenshot: callout 1 points to the toolbar/tab row; 2 to Data; 3 to Sort. Visible ribbon labels include Get External Data, Refresh All, Queries & Connections, Properties, Edit Links, Sort, Filter, Text to Columns, Flash Fill, Remove Duplicates, Data Validation, Consolidate, What-If Analysis, Group, Ungroup, Subtotal, Show Detail, Hide Detail, Analysis Tools; name box A1. Smaller text indistinct.]
 
 » Go to the toolbar and click on "Data". Then click on "Sort".
 
@@ -2059,6 +2075,8 @@ Lesson 5
 1. Hard Disk Drive (HDD): The main place for saving files on computer, it has a very large storage capacity.
 2. Flash Memory: A small portable device, used to save and transfer files to another device.
 
+[Flash memory illustration labeled USB.]
+
 - Unknown Flash Memory devices may contain viruses or steal information.
 - Use only trusted Flash Memory devices.
 - Scan them with an updated antivirus program before opening files.
@@ -2272,7 +2290,14 @@ ICT Prim. 5 - First Term 63
 4. A ............................. connects devices within a home or small office.
 5. Your full name, home address, or phone number are called ..........................
 
+ICT Prim. 5 – First Term 64
+
+
 ## PDF page 65
+
+# REVISION on Unit 1
+
+## Model Exam 4
 
 ## Choose the correct answer:
 
@@ -2298,8 +2323,6 @@ ICT Prim. 5 - First Term 63
 (الإسكندرية - وسط 2024)
 
 ICT Prim. 5 – First Term  65
-
-[illegible]
 
 ## PDF page 66
 
@@ -2339,6 +2362,9 @@ ICT Prim. 5 – First Term  65
 5. .................................... measures the number of cycles your CPU carries out per second.
    a. GHz   b. Mbps   c. A byte   d. A bit
    (البحيرة - دمنهور 2024)
+
+ICT Prim. 5 – First Term 66
+
 
 ## PDF page 67
 
@@ -2420,6 +2446,8 @@ ICT Prim. 5 – First Term ○ 69 ○
 
 ### 3 Install antivirus software:
 
+[Antivirus shield labeled AV.]
+
 - It detects and removes **viruses** from you devices **automatically** through an application, or **manually** using a flash memory or an external hard drive.
 
 3 ثبّت برنامج مكافحة فيروسات:
@@ -2437,6 +2465,8 @@ ICT Prim. 5 – First Term ○ 69 ○
 - تعمل التحديثات الأمنية على إصلاح الثغرات الأمنية التي قد يستغلها القراصنة لمهاجمة جهازك.
 
 ### 5 Back up your data:
+
+[Laptop screen labeled BACKUP, connected to external drive/USB.]
 
 - A backup can be done:
 - 1 **Automatically:** using an app.
@@ -2530,7 +2560,7 @@ ICT Prim. 5 – First Term  71
     c. a router    d. a flash memory
 
 13. ______ means making another copy of your work to keep it safe. (الإسكندرية - العجمي 2025) (القاهرة - مصر القديمة 2024)
-    a. Copyright    b. Backup    c. Save    d. Pll
+    a. Copyright    b. Backup    c. Save    d. PII
 
 14. Sharing less personal information onilne is ______.
     a. safer    b. risky    c. useless    d. none of them
@@ -2772,7 +2802,9 @@ ICT Prim. 5 – First Term 77
    - c. Facebook
    - d. none of them
 
-4. .................................. tells you if one of your passwords has been stolen online. (الفردقة 2023) (شرق الزقازيق 2024) (الجيزة - الهرم 2024) (القليوبية 2025)
+(الغردقة 2023) (شرق الزقازيق 2024) (الجيزة - الهرم 2024) (القليوبية 2025)
+
+4. .................................. tells you if one of your passwords has been stolen online.
    - a. A password manager
    - b. MFA
    - c. PIN
@@ -2922,16 +2954,16 @@ Digital Safety and Security Precautions
 
 (Phishing – Smishing – Multi-factor authentication – password manager)
 
-1. The   tells you if one of your passwords has been stolen online.
+1. The ______ tells you if one of your passwords has been stolen online.
 (بورسعيد 2025)
 
-2.   provides at least two ways of identifying yourself.
+2. ______ provides at least two ways of identifying yourself.
 (الغربية - طنطا 2024) (الجيزة - الدقي 2024)
 
-3.   is sending a message via email or social media applications that looks real but isn't.
+3. ______ is sending a message via email or social media applications that looks real but isn't.
 (الغربية - طنطا 2025)
 
-4.   is sending a message via text messages to steal your data.
+4. ______ is sending a message via text messages to steal your data.
 (الجيزة - الشيخ زايد 2024)
 
 82 ICT Prim. 5 – First Term
@@ -2948,9 +2980,13 @@ Play with PONY
 
 > It can tell you if one of your passwords has been stolen online.
 
+______
+
 **Guess the word !!!!**
 
-[Image: "PASS" logo]  [Image: Microsoft Word icon]  [Image: cartoon man at a laptop]
+[Image: "PASS" logo]  [Image: Microsoft Word icon] ______
+
+[Image: cartoon man at a laptop] ______
 
 ## PDF page 84
 
@@ -3155,7 +3191,7 @@ ICT Prim. 5 - First Term 87
 
 `https://www.ekb.com/index.html`
 
-PROTOCOL | RESOURCE NAME | FILE PATH
+[PROTOCOL: https; RESOURCE NAME: www.ekb.com; FILE PATH: index.html]
 
 ### أهم الكلمات والمصطلحات
 
@@ -3238,7 +3274,7 @@ ICT Prim. 5 - First Term 89
  a. page background  b. contacts
  c. URL  d. password (الشرقية - فاقوس 2026)
 
-13. Mohamed fell victim to one of the scam websites. He could report it by calling the [illegible] with his father's help.
+13. Mohamed fell victim to one of the scam websites. He could report it by calling the ______ with his father's help.
  a. Child Helpline  b. doctor
  c. General Department for Combating Internet Crimes
  d. both a and c (المنوفية - شبين الكوم 2024)
@@ -3316,24 +3352,29 @@ ICT Prim. 5 – First Term
 
 ## PDF page 93
 
+# Play with PONY
+
+## Word Puzzle
+
 A ______ scam website say your computer has a problem and you need to download something.
-
-A ______________ scam website never sends you the correct items you bought.
-
-______________________ scam websites offer you a prize that never comes.
 
 E A R C
 R
 W E A S
+
+A ______________ scam website never sends you the correct items you bought.
 
 G P E O I
 N I H
 O L N S
 N
 
+______________________ scam websites offer you a prize that never comes.
+
 E A E
 W K P
 S T E S
+
 
 ## PDF page 94
 
@@ -3620,7 +3661,7 @@ ICT Prim. 5 – First Term 99
 3. A 200-year-old book about desert life
 4. An online article about cactus plants
 5. An article about the development of Algebra
-6. The mathematical equation: 5/2 x + 5 = 10
+6. The mathematical equation: (5/2)x + 5 = 10
 
 ### 4 Complete the missing parts using the words between the brackets:
 
@@ -3661,7 +3702,6 @@ Color all non-copyrighted content in red.
 - 🔍 | Public domains
 - 🔍 | Websites
 - 🔍 | Games
-- 🔍 | Search Google or type a URL
 - 🔍 | Its owner has been dead for 50 years
 - 🔍 | Books
 - 🔍 | TV episodes
@@ -3669,6 +3709,8 @@ Color all non-copyrighted content in red.
 - 🔍 | Creative Commons
 - 🔍 | Facts
 - 🔍 | Computer software
+
+[Central Google search bar decoration: Search Google or type a URL.]
 
 [Faint show-through text from the reverse side of the page, including quiz questions and answer options, is not transcribed.]
 
@@ -3678,7 +3720,7 @@ Color all non-copyrighted content in red.
 
 ### 1 Choose the correct answer:
 
-1. Hackers can get your password by .................. . (القاهرة 2024 المستقبل)
+1. Hackers can get your password by .................. . (القاهرة - المستقبل 2024)
    - a. phishing  b. updating  c. chatting  d. none of them
 2. Common fraudulent websites include ........................... .
    - a. online shopping scams  b. scarweare sites
@@ -3767,9 +3809,9 @@ Egyptian Knowledge Bank
 2. They **cannot** be debated.
 3. They are true for everyone.
 
-يمكن إثباتها. 1
-لا تحتمل الجدل. 2
-تنطبق على الجميع. 3
+1. يمكن إثباتها.
+2. لا تحتمل الجدل.
+3. تنطبق على الجميع.
 
 ### Opinions
 
@@ -3777,9 +3819,9 @@ Egyptian Knowledge Bank
 2. They can be debated.
 3. They are **not true** for everyone.
 
-تستند إلى وجهات نظر الشخص وخبراته. 1
-تحتمل الجدل. 2
-لا تنطبق على الجميع. 3
+1. تستند إلى وجهات نظر الشخص وخبراته.
+2. تحتمل الجدل.
+3. لا تنطبق على الجميع.
 
 >> Therefore, your research should focus on **facts**.
 
@@ -3808,6 +3850,8 @@ Unit 2 (side tab)
 # Preventive Security And Selecting Digital Sources
 
 ## Types of reliable digital sources: أنواع المصادر الرقمية الموثوقة:
+
+[Illustration label: RELIABLE DIGITAL SOURCES.]
 
 » The reliable sources are not just text websites.
 » They can also be:
@@ -3910,7 +3954,7 @@ ICT Prim. 5 – First Term ○105
 
 (الإسكندرية - العجمي 2023)
 
-8. Facts ______.
+8. [open-book icon] Facts ______.
  a. can be proven
  b. can't be proven
  c. are based on someone's views and experiences
@@ -3936,7 +3980,7 @@ Unit 2
    a. Opinions   b. Facts   c. Digital sources   d. Blogs
    (الإسكندرية - المنتزه ثانٍ 2023)
 
-11. Opinions ________.
+11. [open-book icon] Opinions ________.
    a. can't be debated
    b. can be proven
    c. are based on someone's views and experiences
@@ -4010,7 +4054,7 @@ Unit 2
 
 1 ........................ are based on research and observation and can be proven.
 
-2 ........................ are based on a person's views and experiences. (2025 سوهاج)
+2 ........................ are based on a person's views and experiences. (سوهاج 2025)
 
 3 You can type the ........................ in the search engine.
 
@@ -4154,7 +4198,7 @@ ICT Prim. 5 - First Term 111
 6. The references in a 'Work Cited' list are usually sorted by the author's ........................ .
    a. first name   b. last name   c. birth date   d. age
 
-7. At the end of a research report, you list your sources on a/an ........................ page.
+7. [open-book icon] At the end of a research report, you list your sources on a/an ........................ page.
    a. Acknowledgment   b. Works Cited
    c. Introduction   d. none of them
 
@@ -4208,15 +4252,15 @@ ICT Prim. 5 - First Term 113
 
 10. When you paraphrase, use your own words to explain the ideas of the writer. ( )
 
-11. When you quote a statement, you must state its source and why you are using it. (2025 بورسعيد) ( )
+11. When you quote a statement, you must state its source and why you are using it. (بورسعيد 2025) ( )
 
 12. Vocabulary or sentence structure shouldn't be changed when paraphrasing a text. ( )
 
 13. Listing your sources at the end of the research paper is not important. ( )
 
-14. Paraphrasing means you can change some of the vocabulary and/or, the order of ideas. (2025 القليوبية) ( )
+14. Paraphrasing means you can change some of the vocabulary and/or, the order of ideas. (القليوبية 2025) ( )
 
-15. When the source is from YouTube, the author is the name of the person who uploaded the video. (2025 القليوبية) ( )
+15. When the source is from YouTube, the author is the name of the person who uploaded the video. (القليوبية 2025) ( )
 
 16. At the beginning of a research report, sources are included on the Works Cited page. ( )
 
@@ -4232,7 +4276,7 @@ ICT Prim. 5 - First Term 113
 
 2. Add the ............................. and the author's name at the top of your notes.
 
-3. When documenting the source of research quoted from YouTube, we use ............................. as the author. (2025 بورسعيد)
+3. When documenting the source of research quoted from YouTube, we use ............................. as the author. (بورسعيد 2025)
 
 4. ............................. shows respect for the author's work.
 
@@ -4282,10 +4326,10 @@ ICT Prim. 5 – First Term 115
 6. ........................... is/are based on the person's views and experiences.
    a. Facts  b. Opinions  c. Reliable  d. Data
 
+(الإسماعيلية - إدارة شمال 2024) (البحيرة - دمنهور 2024) (الإسماعيلية 2026)
+
 7. It's a good decision to use ........................... source(s) in your searches.
    a. multiple  b. a few  c. one  d. the same
-
-(الإسماعيلية - إدارة شمال 2024) (البحيرة - دمنهور 2024) (الإسماعيلية 2026)
 
 (الإسماعيلية 2026)
 
@@ -4625,9 +4669,9 @@ c. keyboard  d. screen
 
 2 One of the ways of online phishing scam is to offer fake rewards and prizes. ( )
 
-3 A reliable source contains misspelling or bad grammar ( )
+3 A reliable source contains misspelling or bad grammar (الإسكندرية - المنتزه أول 2024) ( )
 
-4 Multi-Factor Authentication is providing one way to identify yourself. (الإسكندرية - المنتزه أول 2024) ( )
+4 Multi-Factor Authentication is providing one way to identify yourself. ( )
 
 5 The screen is a computer accessory used for saving files in a secure way. ( )
 
@@ -4653,27 +4697,27 @@ REVISION on Unit 2
 
 ## 1 Choose the correct answer:
 
-1. It's a good decision to use source(s) in your searches.
+1. It's a good decision to use ______ source(s) in your searches.
    a. multiple  b. few  c. two  d. one
    (الجيزة - جنوب 2024)
 
-2. Creative works that are not covered by copyright are .
+2. Creative works that are not covered by copyright are ______.
    a. websites  b. public domains
    c. copyrights  d. discoveries
    (الجيزة - الدقي 2024)
 
-3. Hackers can get your password through .
+3. Hackers can get your password through ______.
    a. updating  b. bullying
    c. planning  d. phishing
    (الجيزة - الدقي 2024)
 
-4. Public domain and creative commons .
+4. Public domain and creative commons ______.
    a. are resources not subject to copyright
    b. cannot be used without the owner's permission
    c. are subject to copyright
    d. have the international copyright symbol
 
-5. When writing your research, you have to .
+5. When writing your research, you have to ______.
    a. include your sources on a 'Works Cited' page.
    b. not include the sources
    c. both a and b  d. none of them
@@ -4772,7 +4816,7 @@ ICT Prim. 5 - First Term  127
 
 # Final Exams
 
-**محافظة القاهرة – إدارة المعادي التعليمية 2026**
+**1 محافظة القاهرة – إدارة المعادي التعليمية 2026**
 
 ## 1 Put (✔) or (✗):
 
@@ -4817,7 +4861,7 @@ ICT Prim. 5 - First Term  127
 8. .................................... is from the computer accessory that used for saving files in a secure way.
    a. External H.D.D   b. keyboard   c. screen   d. mouse
 
-2026 محافظة القاهرة – إدارة شرق مدينة نصر
+**2** 2026 محافظة القاهرة – إدارة شرق مدينة نصر
 
 **1 Choose the correct answer:**
 
@@ -4852,17 +4896,17 @@ ICT Prim. 5 – First Term 131
 
 # Final Exams
 
-8\. helps in performing calculations.
+8\. ______ helps in performing calculations.
 
 a. Paint program  b. Excel program
 c. Antiviruses program  d. Operating system software
 
-9\. Unit of measurement is used to measure network speed or internet connection.
+9\. Unit of measurement ______ is used to measure network speed or internet connection.
 
 a. Megabits per second (Mbps)  b. Gigabyte (GB)
 c. Gigahertz (GHz)  d. Bit
 
-10\. Multi-Factor Identification (MFA) is to .
+10\. Multi-Factor Identification (MFA) is to ______.
 
 a. provide one way to introduce yourself
 b. offer at least two ways to identify yourself
@@ -5009,7 +5053,7 @@ ICT Prim. 5 – First Term  135
 
 # Final Exams
 
-8. To collect the cell A8 and cell B8 the formula is written as .
+8. To collect the cell A8 and cell B8 the formula is written as ______.
    - a. = A8 + B8
    - b. = A8 - B8
    - c. = A8 + B9
@@ -5021,7 +5065,7 @@ ICT Prim. 5 – First Term  135
    - c. USB
    - d. Flash memory
 
-10. Multi-Factor Identification (MFA) is to .
+10. Multi-Factor Identification (MFA) is to ______.
     - a. provide one way to introduce yourself
     - b. offer at least two ways to identify yourself
     - c. not identifying yourself
@@ -5096,7 +5140,7 @@ ICT Prim. 5 – First Term 137
 3\. ......... is a part of the internet.
 4\. The smallest unit of data is considered to be .........
 
-2026 محافظة الجيزة - إدارة العمرانية التعليمية
+**6** 2026 محافظة الجيزة - إدارة العمرانية التعليمية
 
 **1** **Choose the correct answer:**
 
@@ -5123,13 +5167,13 @@ ICT Prim. 5 – First Term 137
 
 ## PDF page 139
 
-Flash memory is one method of saving information. ( )
-All websites are fraudulent sites. ( )
-The router is used to connect the computer to the Internet. ( )
-Checking the Wi-Fi connection is one of the potential solutions for a slow computer. ( )
-It is preferable to subscribe to websites that ask you for a lot of personal information. ( )
+6. Flash memory is one method of saving information. ( )
+7. All websites are fraudulent sites. ( )
+8. The router is used to connect the computer to the Internet. ( )
+9. Checking the Wi-Fi connection is one of the potential solutions for a slow computer. ( )
+10. It is preferable to subscribe to websites that ask you for a lot of personal information. ( )
 
-محافظة الجيزة - إدارة 6 أكتوبر التعليمية 2026
+**7** محافظة الجيزة - إدارة 6 أكتوبر التعليمية 2026
 
 ## 1 Put (✔) or (✘):
 
@@ -5151,6 +5195,9 @@ It is preferable to subscribe to websites that ask you for a lot of personal inf
    - b. closed network
    - c. WWW
    - d. Internet
+
+ICT Prim. 5 – First Term 139
+
 
 ## PDF page 140
 
@@ -5229,31 +5276,34 @@ ICT Prim. 5 – First Term  141
 
 ## PDF page 142
 
-4. is one of the ways used to save and store information.
+4. ______ is one of the ways used to save and store information.
 a. Keyboard  b. Printer  c. Flash memory  d. Screen
 
-5. is the smallest unit of data.
+5. ______ is the smallest unit of data.
 a. Byte  b. Bit  c. Mega byte  d. Gega byte
 
-6. is a type of networks used by banks to share their information.
+6. ______ is a type of networks used by banks to share their information.
 a. Open network  b. Social media
 c. Closed network  d. Graphics programs
 
-7. connect(s) computers each other to exchange important information and data.
+7. ______ connect(s) computers each other to exchange important information and data.
 a. Digital fingerprint  b. Computer networks
 c. Word processor  d. Calculation tables
 
-8. are programs that help visually impaired people write research papers on a computer.
+8. ______ are programs that help visually impaired people write research papers on a computer.
 a. Digital camera  b. Ethernet port
 c. Bluetooth  d. Screen readers
 
-9. Sharing information via the internet is considered .
+9. Sharing information via the internet is considered ______.
 a. less Safety  b. more Safety
 c. more accurate  d. more reliable
 
-10. EKB website is available free of charge to all Egyptians on .
+10. EKB website is available free of charge to all Egyptians on ______.
 a. various applications  b. LAN
 c. The World Wide Web Global  d. presentations
+
+ICT Prim. 5 – First Term 142
+
 
 ## PDF page 143
 
@@ -5343,7 +5393,7 @@ ICT Prim. 5 - First Term ○ 143
     a. Antivirus   b. operating System
     c. Paint   d. Excel
 
-محافظة الإسكندرية - إدارة العجمي 2026
+**10** محافظة الإسكندرية - إدارة العجمي 2026
 
 **1 Choose the correct answer:**
 
@@ -5623,7 +5673,9 @@ Final Exams
 
 ## PDF page 151
 
-## Put (✔) or (✗):
+# Final Exams
+
+## 2 Put (✔) or (✗):
 
 1. Checking the connection with- Wi-Fi is one of the proposed solutions in case of the browser is slow. ( )
 2. The scanner is used to input images into the compute. ( )
@@ -5634,7 +5686,7 @@ Final Exams
 7. You should use multiple sources during your research to ensure you know the important facts. ( )
 8. Copyright law protects both print and digital content. ( )
 
-محافظة الشرقية - فاموس 2026
+محافظة الشرقية - فاقوس 2026
 
 14
 
@@ -5764,7 +5816,11 @@ ICT Prim. 5 – First Term 153
 
 ## PDF page 155
 
-# Choose the correct answer:
+# Final Exams
+
+**16** محافظة الإسماعيلية A 2026
+
+## 1 Choose the correct answer:
 
 1. When you choose the ........................... command and then Folder, a folder is created.
    a. Exit   b. Save   c. New   d. File
@@ -5791,7 +5847,7 @@ ICT Prim. 5 – First Term 153
 8. It's a good decision to use ............................. source(s) in your research.
    a. multiple   b. one   c. fake   d. unreliable
 
-# Put (✔) or (✘):
+## 2 Put (✔) or (✘):
 
 1. Intranet is used to share in a closed network and is more secure. ( )
 2. Password manager creates a strong and unique password. ( )
@@ -6245,6 +6301,8 @@ ICT Prim. 5 – First Term 163
 
 ## Model Answers
 
+**2**
+
 **1** ✗ **2** ✗ **3** ✓ **4** ✓
 **5** ✓ **6** ✗ **7** ✗ **8** ✓
 **9** ✓ **10** ✗ **11** ✓ **12** ✓
@@ -6370,9 +6428,7 @@ ICT Prim. 5 – First Term 165
 
 **1** 1 b  2 c  3 b  4 b  5 c  6 a  7 a  8 a  9 a  10 b
 
-**2** 1 ✓  2 ✓  3 ✓  4 ✗  5 ✓  6 ✗  7 ✓  8 ✗  9 ✓  10 ✓
-
-*(Note: the section 4 block in the layout is partly obscured at the page edge; the values above are as visible.)*
+**2** 1 ✓  2 ✗  3 ✓  4 ✓  5 ✓  6 ✓  7 ✓  8 ✗  9 ✗  10 ✓
 
 ### 5 محافظة الجيزة – إدارة الدقي التعليمية 2026
 

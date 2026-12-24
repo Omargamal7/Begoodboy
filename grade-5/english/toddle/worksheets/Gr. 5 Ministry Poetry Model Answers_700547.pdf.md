@@ -7,7 +7,27 @@ Here is where your presentation begins
 
 ## PDF page 2
 
+# Poetry Corner 2
 
+**1 Listen and read**
+
+**Clouds**
+
+White sheep, white sheep,\
+On a blue hill,\
+When the wind stops,\
+You all stand still.\
+When the wind blows,\
+You walk away slow.\
+White sheep, white sheep,\
+Where do you go?
+
+*by Christina Rossetti*
+
+[Illustration: clouds over a field.]
+
+**Glossary:**
+*blow* – air moving with speed or force
 
 ## PDF page 3
 
@@ -23,13 +43,13 @@ the sky
 
 blows go hill slow still
 
-A rhyming word is... (side box): The last word of a line in a poem rhymes with the last word in another line.
+Rhyme (side box): The last word of a line in a poem rhymes with the last word in another line.
 
 **5.** Find these words in the poem. What is the rhyming scheme of the poem?
 
 a. The rhyming scheme is regular.
 
-b. The rhyming scheme isn't regular.
+b. The rhyming scheme isn't regular. [Source answer underlined in red.]
 
 ## Clouds
 

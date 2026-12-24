@@ -125,11 +125,11 @@ Directions:
 
 4. Repeat with a new grid.
 
-[Grid: 1 Tenth]
+[Grid: 1 Tenth — one orange vertical strip.]
 
-[Grid: 1 Hundredth]
+[Grid: 1 Hundredth — one green square.]
 
-[Grid: 1 Thousandth]
+[Grid: 1 Thousandth — tiny green cell at the lower left.]
 
 **1.** [blank grid]
 
@@ -218,14 +218,9 @@ UNIT 1 | CONCEPT 1
 
 **Example:** 57 × 10 =
 
-| Thousands | Ones | | Decimals | |
-|---|---|---|---|---|
-| O | H | T | O | . | Tenths | Hundredths |
-
-Rows of the example chart:
-
-| O | H | T | O | . | Tenths | Hundredths |
+| Thousands | Ones | | | . | Decimals | |
 |---|---|---|---|---|---|---|
+| O | H | T | O | . | Tenths | Hundredths |
 | | | 5 | 7 | . | 0 | 0 |
 | | 5 | 7 | 0 | . | 0 | 0 |
 
@@ -239,12 +234,9 @@ The value of the 7 increased by a factor of 10 from 7 to 70.
 
 **1.** 57 ÷ 10 =
 
-| Thousands | Ones | | Decimals | |
-|---|---|---|---|---|
-| O | H | T | O | . | Tenths | Hundredths |
-
-| O | H | T | O | . | Tenths | Hundredths |
+| Thousands | Ones | | | . | Decimals | |
 |---|---|---|---|---|---|---|
+| O | H | T | O | . | Tenths | Hundredths |
 | | | | | | | |
 | | | | | | | |
 
@@ -260,12 +252,9 @@ The value of the ____________ (second digit) ____________ (increased/decreased) 
 
 3. 6.5 × 10 =
 
-| Thousands | Ones | · | Decimals |
-|---|---|---|---|
-| O | H \| T \| O | · | Tenths \| Hundredths |
-
-| O | H | T | O | · | Tenths | Hundredths |
+| Thousands | Ones | | | · | Decimals | |
 |---|---|---|---|---|---|---|
+| O | H | T | O | · | Tenths | Hundredths |
 | | | | | | | |
 | | | | | | | |
 
@@ -277,12 +266,9 @@ The value of the ____ (second digit) ____ (increased/decreased) by a factor of 1
 
 5. 345 ÷ 10 =
 
-| Thousands | Ones | · | Decimals |
-|---|---|---|---|
-| O | H \| T \| O | · | Tenths \| Hundredths |
-
-| O | H | T | O | · | Tenths | Hundredths |
+| Thousands | Ones | | | · | Decimals | |
 |---|---|---|---|---|---|---|
+| O | H | T | O | · | Tenths | Hundredths |
 | | | | | | | |
 | | | | | | | |
 
@@ -366,10 +352,9 @@ UNIT 1 | CONCEPT 1
 
 **Decomposing Decimal Numbers** Work with your teacher to find multiple ways to compose and decompose 12.42.
 
-| Thousands | Ones | | Decimals | |
-|---|---|---|---|---|
-| O | H | T | O | · | Tenths | Hundredths |
+| Thousands | Ones | | | · | Decimals | |
 |---|---|---|---|---|---|---|
+| O | H | T | O | · | Tenths | Hundredths |
 | | | 1 | 2 | · | 4 | 2 |
 
 (Header row: Thousands | Ones | · | Decimals)
@@ -382,17 +367,17 @@ How else could 12.42 be decomposed? Record your ideas.
 
 1. 34.527
 
-(Header row: Thousands | Ones | · | Decimals)
-
+| Thousands | Ones | | | · | Decimals | | |
+|---|---|---|---|---|---|---|---|
 | O | H | T | O | · | Tenths | Hundredths | Thousandths |
 |---|---|---|---|---|---|---|---|
 | | | | | | | | |
 
-2. 1^st way (expanded form):
+2. 1^st way (expanded form): ______
 
-   2^nd way:
+   2^nd way: ______
 
-   3^rd way:
+   3^rd way: ______
 
 12
 
@@ -400,41 +385,35 @@ How else could 12.42 be decomposed? Record your ideas.
 
 **3.** 21.045
 
-| Thousands | Ones | | Decimals |
-|---|---|---|---|
-
-| O | H | T | O | · | Tenths | Hundredths | Thousandths |
+| Thousands | Ones | | | · | Decimals | | |
 |---|---|---|---|---|---|---|---|
+| O | H | T | O | · | Tenths | Hundredths | Thousandths |
 | | | | | | | | |
 
-**4.** 1^st way (expanded form):
+**4.** 1^st way (expanded form): ______
 
-2^nd way:
+2^nd way: ______
 
-3^rd way:
+3^rd way: ______
 
 **5.** 14.932
 
-| Thousands | Ones | | Decimals |
-|---|---|---|---|
-
-| O | H | T | O | · | Tenths | Hundredths | Thousandths |
+| Thousands | Ones | | | · | Decimals | | |
 |---|---|---|---|---|---|---|---|
+| O | H | T | O | · | Tenths | Hundredths | Thousandths |
 | | | | | | | | |
 
-**6.** 1^st way (expanded form):
+**6.** 1^st way (expanded form): ______
 
-2^nd way:
+2^nd way: ______
 
-3^rd way:
+3^rd way: ______
 
 **7.** 231.128
 
-| Thousands | Ones | | Decimals |
-|---|---|---|---|
-
-| O | H | T | O | · | Tenths | Hundredths | Thousandths |
+| Thousands | Ones | | | · | Decimals | | |
 |---|---|---|---|---|---|---|---|
+| O | H | T | O | · | Tenths | Hundredths | Thousandths |
 | | | | | | | | |
 
 Lesson 3: Composing and Decomposing Decimals | 13
@@ -444,27 +423,24 @@ Lesson 3: Composing and Decomposing Decimals | 13
 UNIT 1 | CONCEPT 1
 # Decimals to the Thousandths Place
 
-**8.** 1^st way (expanded form):
+**8.** 1^st way (expanded form): ______
 
-2^nd way:
+2^nd way: ______
 
-3^rd way:
+3^rd way: ______
 
 **9.** 508.17
 
-| Thousands | Ones | | Decimals |
-|---|---|---|---|
-| O | H · T · O | · | Tenths · Hundredths · Thousandths |
-
-| O | H | T | O | · | Tenths | Hundredths | Thousandths |
+| Thousands | Ones | | | · | Decimals | | |
 |---|---|---|---|---|---|---|---|
+| O | H | T | O | · | Tenths | Hundredths | Thousandths |
 | | | | | | | | |
 
-**10.** 1^st way (expanded form):
+**10.** 1^st way (expanded form): ______
 
-2^nd way:
+2^nd way: ______
 
-3^rd way:
+3^rd way: ______
 
 ## CONNECT
 
@@ -655,7 +631,7 @@ UNIT 1 | CONCEPT 2 Adding and Subtracting Decimals
 
 2.361 + 3.783
 
-Estimate:
+Estimate: ______
 
 **Partner Practice** You and your partner will work on estimating one problem at a time. Do not tell your partner your estimation strategy. When you are each done, compare and discuss your strategies and estimates.
 
@@ -669,23 +645,23 @@ Estimate:
 
 1. 3.451 + 8.091
 
-   Estimate:
+   Estimate: ______
 
 2. 9.98 + 4.56
 
-   Estimate:
+   Estimate: ______
 
 3. 4.981 + 5.019
 
-   Estimate:
+   Estimate: ______
 
 4. Samar wanted to ride her bike 40 kilometers this week. By Thursday she had ridden 34.99 kilometers. On Friday she rode 4.01 kilometers. Estimate to see if she has met her goal.
 
-   Estimate:
+   Estimate: ______
 
 5. Taha has 54.20 LE. His brother has 45.75 LE. They want to combine their money to purchase a box of apples for 100 LE. Estimate to see if they have enough money.
 
-   Estimate:
+   Estimate: ______
 
 ## CONNECT
 
@@ -736,6 +712,8 @@ You are traveling from where the Nile River meets the Mediterranean Sea to the c
 
 **A Model Decimal** There are two decimal numbers in the decimal model. One number is represented in yellow and the other is represented in green. Record the decimal numbers in the place value chart.
 
+[10×10 grid: yellow columns 1–6 in rows 1–5 and columns 1–5 in rows 6–10; green columns 7–8 in rows 1–5 and columns 6–8 in rows 6–10; columns 9–10 unshaded throughout.]
+
 | Thousands | Ones | | | • | Decimals | |
 |---|---|---|---|---|---|---|
 | O | H | T | O | • | Tenths | Hundredths |
@@ -744,9 +722,13 @@ You are traveling from where the Nile River meets the Mediterranean Sea to the c
 
 **Express the Model** Write an expression to match the model.
 
+[10×10 grid: yellow columns 1–6 in rows 1–5 and columns 1–5 in rows 6–10; green columns 7–8 in rows 1–5 and columns 6–8 in rows 6–10; columns 9–10 unshaded throughout.]
+
 \_\_\_\_\_\_\_\_\_\_ + \_\_\_\_\_\_\_\_\_\_
 
 **Whiteboard: Make a Model** Pick a two-digit decimal number. Create a model of it. Record your partner's decimal number on your model (be sure to use a different color).
+
+[Empty 10×10 grid.]
 
 Lesson 7: Modeling Decimal Addition | 23
 
@@ -757,8 +739,8 @@ UNIT 1 | CONCEPT 2
 
 **Record Decimals** Record the two decimal numbers in the place value chart.
 
-| Thousands | Ones | · | Decimals | |
-|---|---|---|---|---|
+| Thousands | Ones | | | · | Decimals | |
+|---|---|---|---|---|---|---|
 | O | H | T | O | · | Tenths | Hundredths |
 | | | | | | | |
 | | | | | | | |
@@ -779,8 +761,8 @@ UNIT 1 | CONCEPT 2
 
 2. Record 0.13 and 0.23 in the place value chart.
 
-| Thousands | Ones | · | Decimals | |
-|---|---|---|---|---|
+| Thousands | Ones | | | · | Decimals | |
+|---|---|---|---|---|---|---|
 | O | H | T | O | · | Tenths | Hundredths |
 | | | | | | | |
 | | | | | | | |
@@ -799,23 +781,27 @@ UNIT 1 | CONCEPT 2
 
 **Whiteboard: Model Addition** Use two different colors to create a model of the expression 0.97 + 0.42.
 
+[Two empty 10×10 grids.]
+
 2. Record 0.97 and 0.42 in the place value chart.
 
-| Thousands | Ones | | Decimals | |
-|---|---|---|---|---|
-| O | H T O | · | Tenths | Hundredths |
-| | | | | |
-| | | | | |
+| Thousands | Ones | | | · | Decimals | |
+|---|---|---|---|---|---|---|
+| O | H | T | O | · | Tenths | Hundredths |
+| | | | | | | |
+| | | | | | | |
 
 The header row groups the columns as follows. "Thousands" covers the column O. "Ones" covers the three columns H, T, O. The "·" column is the decimal point. "Decimals" covers Tenths and Hundredths. Both answer rows are empty.
 
-3. Evaluate: 0.97 + 0.42 =
+3. Evaluate: 0.97 + 0.42 = ______
 
 **Problem 2:**
 
 1. Estimate: 0.05 + 0.05
 
 **Whiteboard: Model the Expression** Use two different colors to create a model of the expression 0.05 + 0.05.
+
+[Empty 10×10 grid.]
 
 Lesson 7: Modeling Decimal Addition | 25
 
@@ -826,15 +812,13 @@ UNIT 1 | CONCEPT 2
 
 2. Record 0.05 and 0.05 in the place value chart.
 
-| Thousands | Ones | | Decimals |
-|---|---|---|---|
-
-| O | H | T | O | · | Tenths | Hundredths |
+| Thousands | Ones | | | · | Decimals | |
 |---|---|---|---|---|---|---|
+| O | H | T | O | · | Tenths | Hundredths |
 | | | | | | | |
 | | | | | | | |
 
-3. Evaluate: 0.05 + 0.05 =
+3. Evaluate: 0.05 + 0.05 = ______
 
 **Problem 3 :**
 
@@ -846,15 +830,13 @@ UNIT 1 | CONCEPT 2
 
 2. Record 0.45 and 0.84 in the place value chart.
 
-| Thousands | Ones | | Decimals |
-|---|---|---|---|
-
-| O | H | T | O | · | Tenths | Hundredths |
+| Thousands | Ones | | | · | Decimals | |
 |---|---|---|---|---|---|---|
+| O | H | T | O | · | Tenths | Hundredths |
 | | | | | | | |
 | | | | | | | |
 
-3. Evaluate: 0.45 + 0.84 =
+3. Evaluate: 0.45 + 0.84 = ______
 
 26
 
@@ -876,7 +858,7 @@ UNIT 1 | CONCEPT 2
 | | | | | | | |
 | | | | | | | |
 
-3. Evaluate: 0.92 + 0.89 =
+3. Evaluate: 0.92 + 0.89 = ______
 
 Lesson 7: Modeling Decimal Addition | 27
 
@@ -963,7 +945,7 @@ UNIT 1 | CONCEPT 2
 
 1. The shaded minuend is a decimal number. The x's represent the subtrahend, the number that is subtracted from the minuend. Use the model to solve the subtraction problem.
 
-[Hundred grid model: green-shaded minuend with x's in the left columns. Columns 1–5 are shaded in rows 1–4, and the shading reaches column 6 in those rows. In rows 5–10 columns 1–5 are shaded. The x's fill column 1 in rows 1–4 and columns 1–2 in rows 5–10.]
+[Hundred grid model: green columns 1–6 in rows 1–4 and columns 1–5 in rows 5–10. X marks in column 1 in rows 1–4 and columns 1–2 in rows 5–10.]
 
 \_\_\_\_\_\_ – \_\_\_\_\_\_ = \_\_\_\_\_\_
 
@@ -975,7 +957,7 @@ UNIT 1 | CONCEPT 2
 
 3. Write an expression to match the model. Then, use the model to evaluate the expression.
 
-[Hundred grid model: green-shaded minuend with x's. Columns 1–3 are shaded in all rows, and column 4 is shaded in rows 1–7. The x's are in columns 4–6 in rows 1–7, columns 4–5 in rows 8–9, and columns 3–5 in row 10.]
+[Hundred grid model: green columns 1–6 in rows 1–7 and columns 1–5 in rows 8–10. X marks in columns 4–6 in rows 1–7, columns 4–5 in rows 8–9, and columns 3–5 in row 10.]
 
 \_\_\_\_\_\_ – \_\_\_\_\_\_ = \_\_\_\_\_\_
 
@@ -985,7 +967,7 @@ UNIT 1 | CONCEPT 2
 
 **4.** Write an expression to match the model. Then, use the model to evaluate the expression.
 
-[Model: two 10×10 grids. The left grid is fully shaded green, with X marks in its last column (10 squares). The right grid has 13 shaded squares (a column of 10 plus 3 more squares in the top two rows), and X marks on 10 squares in the first column and 7 squares in the second column.]
+[Model: two 10×10 grids. The left grid is fully shaded green, with X marks in its last column (10 squares). The right grid has columns 1–2 shaded in all 10 rows and column 3 shaded in the top two rows; X marks in column 1 in all 10 rows and column 2 in the bottom seven rows.]
 
 \_\_\_\_\_\_ – \_\_\_\_\_\_ = \_\_\_\_\_\_
 
@@ -1099,11 +1081,11 @@ About how many people live in the Nile Delta, but do not live in Al Sharqia?
 | | Study Plot A | Study Plot B | Study Plot C | Study Plot D |
 | Height in Meters | 4.45 meters | 4.15 meters | 4.32 meters | 5.05 meters |
 
-Estimate the difference between the heights of papyrus in Study Plot D and Study Plot B.
+Estimate the difference between the heights of papyrus in Study Plot D and Study Plot B. ______
 
 8. Evaluate: 5.05 – 4.15 = ______.
 
-9. Estimate the difference between the height of the papyrus in Study Plot A and Study Plot C.
+9. Estimate the difference between the height of the papyrus in Study Plot A and Study Plot C. ______
 
 10. Evaluate: 4.45 – 4.32 = ______.
 
@@ -1198,7 +1180,7 @@ Directions:
 
 Recording Sheet
 
-Round:
+Round: ______
 
 | Thousands | Ones | • | Decimals |
 |---|---|---|---|
@@ -1208,13 +1190,13 @@ Round:
 | | | | | | | | |
 | | | | | | | | |
 
-My Estimated Difference:
+My Estimated Difference: ______
 
-My Actual Difference:
+My Actual Difference: ______
 
-My Partner's Difference:
+My Partner's Difference: ______
 
-Compare the Difference:
+Compare the Difference: ______
 
 38
 
@@ -1504,35 +1486,35 @@ LESSON 2
 
 1. 8.23 + p = 10.24
 
- p =
+ p = ______
 
 2. T − 2.45 = 0.26
 
- T =
+ T = ______
 
 3. 2.45 + n = 5.24
 
- n =
+ n = ______
 
 4. V + 42.89 = 100.01
 
- V =
+ V = ______
 
 5. h − 6.82 = 1.23
 
- h =
+ h = ______
 
 6. j − 12.40 = 3.01
 
- j =
+ j = ______
 
 7. 5.52 + 2.01 + m = 9.21
 
- m =
+ m = ______
 
 8. 2.30 + 3.10 = 1.50 + v
 
- v =
+ v = ______
 
 9. Ezz ran three days last week. He ran 5.24 kilometers on Monday and 6.50 km on Wednesday. If he ran a total of 15 km for the week, how much did he run in the third day?
 
@@ -1565,7 +1547,7 @@ UNIT 2 | CONCEPT 1
 
 **Math around Egypt: Ras Muhammad National Park** Work with your teacher to read the passage. Then, respond to the question.
 
-The Ras Muhammad National Park is located in the south of Sinai Peninsula. The total area of the park, including its marine and land surface area is 480 square kilometers. If the marine area is 345 km2, how large is the surface area of the land in the park?
+The Ras Muhammad National Park is located in the south of Sinai Peninsula. The total area of the park, including its marine and land surface area is 480 square kilometers. If the marine area is 345 km², how large is the surface area of the land in the park?
 
 [Image caption: Ras Muhammed National Park]
 
@@ -1707,15 +1689,15 @@ Complete the factor trees by filling in the missing factors in your journal or u
 
 **Products of Prime Factors** Find the product of the prime factorization listed. Then, list all other factors of the product.
 
-1. 2 × 2 × 5 =
+1. 2 × 2 × 5 = ______
 
  Other factors:
 
-2. 2 × 3 × 7 =
+2. 2 × 3 × 7 = ______
 
  Other factors:
 
-3. 2 × 2 × 2 × 7 =
+3. 2 × 2 × 2 × 7 = ______
 
  Other factors:
 
@@ -1796,8 +1778,8 @@ Scuba diving is a popular tourist attraction in the Red Sea. One of the more pop
 
 1. List the factors of 20.
 2. List the factors of 28.
-3. What is the product of the following prime numbers? 2 × 3 × 3 =
-4. What is the product of the following prime numbers? 3 × 3 × 5 =
+3. What is the product of the following prime numbers? 2 × 3 × 3 = ______
+4. What is the product of the following prime numbers? 3 × 3 × 5 = ______
 
 **Greatest Common Factors (G.C.F)** Work independently to complete the problems.
 
@@ -1981,36 +1963,36 @@ UNIT 2 | CONCEPT 2
 # Factors and Multiples
 
 1. 6 and 9
-Multiples of 6:
-Multiples of 9:
-LCM:
+Multiples of 6: ______
+Multiples of 9: ______
+LCM: ______
 
 2. 2 and 3
-Multiples of 2:
-Multiples of 3:
-LCM:
+Multiples of 2: ______
+Multiples of 3: ______
+LCM: ______
 
 3. 10 and 5
-Multiples of 10:
-Multiples of 5:
-LCM:
+Multiples of 10: ______
+Multiples of 5: ______
+LCM: ______
 
 5. 5 and 11
-Multiples of 5:
-Multiples of 11:
-LCM:
+Multiples of 5: ______
+Multiples of 11: ______
+LCM: ______
 
 4. 3 and 8
-Multiples of 3:
-Multiples of 8:
-LCM:
+Multiples of 3: ______
+Multiples of 8: ______
+LCM: ______
 
 6. 5 and 6
-Multiples of 5:
-Multiples of 6:
-LCM:
+Multiples of 5: ______
+Multiples of 6: ______
+LCM: ______
 
-**Challenge** Find the LCM of 7, 6, and 12.
+**Challenge** Find the LCM of 7, 6, and 12. ______
 
 **LCMs in the Real World** List multiples to solve the problems. Fill in the charts and use the information to help you solve the problems.
 
@@ -2207,7 +2189,7 @@ UNIT 3 | CONCEPT 1
 
 **Expanding an Equation** Look at the area model example.
 
-Area Model Example: 234 × 27 =
+Area Model Example: 234 × 27 = ______
 
 |  | 200 | 30 | 4 |
 |---|---|---|---|
@@ -2227,32 +2209,32 @@ Area Model Example: 234 × 27 =
 
 **Whiteboard: Expanding Equations** Work with your teacher and classmates to create area models and find each product.
 
-**1.** 374 × 62 =
+**1.** 374 × 62 = ______
 
 374 × 62
 
-|  | 70 |  |
-|---|---|---|
-| (blank) | (blank) | (blank) |
-| 2: (blank) | 140 | 8 |
+| | | 70 | |
+|---|---|---|---|
+| | | | |
+| 2 | | 140 | 8 |
 
-**2.** 506 × 42 =
+**2.** 506 × 42 = ______
 
 506 × 42
 
 (empty box)
 
-**3.** Create your own area model for 732 × 16 = .
+**3.** Create your own area model for 732 × 16 = ______.
 
 **Using an Area Model** Solve the problems using an area model.
 
-**1.** 572 × 98 =
+**1.** 572 × 98 = ______
 
-**2.** 201 × 32 =
+**2.** 201 × 32 = ______
 
-**3.** 659 × 42 =
+**3.** 659 × 42 = ______
 
-**4.** 3,352 × 17 =
+**4.** 3,352 × 17 = ______
 
 66
 
@@ -2264,7 +2246,7 @@ Area Model Example: 234 × 27 =
 
 **Decompose with Area Model** Eman is planting a garden. She wants to find the area of the garden to know how much topsoil she will need. The garden is 46 meters long and 24 m wide. How many different ways can you decompose the numbers to help her find the area?
 
-46 × 24 =
+46 × 24 = ______
 
 Example:
 
@@ -2326,6 +2308,8 @@ Badir thinks 206 × 45 = 11,700. Identify what Badir did correctly and incorrect
 
 **Model of the Distributive Property of Multiplication** The product, 8 × 9, can be represented by a rectangle consisting of 8 rows of 9 square units.
 
+[Diagram: an unshaded rectangle grid with 8 rows and 9 columns.]
+
 68
 
 ## PDF page 77
@@ -2342,14 +2326,14 @@ This problem can also be broken into two smaller rectangles.
 
 The Distributive Property of Multiplication allows all numbers inside parentheses to be multiplied by the number outside the parentheses.
 
-**1.** 58 × 42 = 
+**1.** 58 × 42 = ______
 
 |  | 50 | 8 |
 |---|---|---|
 | 40 | 2,000 | 320 |
 | 2 | 100 | 16 |
 
-(40 × ) + (40 × 8) + ( × 50) + (2 × ) = 
+(40 × ______) + (40 × 8) + (______ × 50) + (2 × ______) = ______
 
 **2.**
 
@@ -2358,7 +2342,7 @@ The Distributive Property of Multiplication allows all numbers inside parenthese
 | 20 | 600 | 140 |
 | 4 | 120 | 28 |
 
-(20 × 30) + ( × ) + ( × ) + (4 × 7) = 
+(20 × 30) + (______ × ______) + (______ × ______) + (4 × 7) = ______
 
 Lesson 2: The Distributive Property of Multiplication | 69
 
@@ -2517,7 +2501,7 @@ LESSON 3
 | **30** | | |
 | **3** | | |
 
-E. Final product:
+E. Final product: ______
 
 Lesson 3: Multiplying by a 2-digit numberusing the algorithm | 73
 
@@ -2543,6 +2527,7 @@ Standard algorithm:
 -----
 1,824
 ```
+[Carry marks above 7: 1 stacked directly above crossed-out 2.]
 
 **3.** Find the final product.
 
@@ -2559,10 +2544,11 @@ Standard algorithm:
 ```
 
 (The "+" row has an empty box on each side of 69. The answer is an empty box.)
+[Carry marks above 6: 4 stacked directly above crossed-out 4.]
 
-**4.** 76 × 82 = 
+**4.** 76 × 82 = ______
 
-**5.** 234 × 53 = 
+**5.** 234 × 53 = ______
 
 **6.** Akram says that 34 × 69 will give you the same product as (34 × 70) – 34. Do you agree or disagree? Why?
 
@@ -2597,7 +2583,7 @@ Ashraf evaluated 357 × 36 using the standard algorithm. Analyze Ashraf's work. 
 
 ```
     1
-   3 4̶
+   3̶ 4̶
    357
  ×  36
  ------
@@ -2606,6 +2592,7 @@ Ashraf evaluated 357 × 36 using the standard algorithm. Analyze Ashraf's work. 
  -------
   12,663
 ```
+[Carry mark 1 above crossed-out 3.]
 
 1. What did Ashraf do correctly?
 
@@ -2628,35 +2615,35 @@ UNIT 3 | CONCEPT 1
 
 **1.** 3,567 × 24
 
-My Estimate:
+My Estimate: ______
 
-Evaluate: 3,567 × 24 =
+Evaluate: 3,567 × 24 = ______
 
-Matching Model Letter:
+Matching Model Letter: ______
 
 **2.** 2,521 × 74
 
-My Estimate:
+My Estimate: ______
 
-Solve: 2,521 × 74 =
+Solve: 2,521 × 74 = ______
 
-Matching Model Letter:
+Matching Model Letter: ______
 
 **3.** 8,222 × 53
 
-My Estimate:
+My Estimate: ______
 
-Evaluate: 8,222 × 53 =
+Evaluate: 8,222 × 53 = ______
 
-Matching Model Letter:
+Matching Model Letter: ______
 
 **4.** 6,209 × 33
 
-My Estimate:
+My Estimate: ______
 
-Evaluate: 6,209 × 33 =
+Evaluate: 6,209 × 33 = ______
 
-Matching Model Letter:
+Matching Model Letter: ______
 
 76
 
@@ -2802,41 +2789,37 @@ LESSON 1
 
 **Patterns in Multiplication** Complete each set of multiplication equations, and explain any patterns you noticed.
 
-1. 3 × 5 =
+1. 3 × 5 = ______
 
-   3 × 50 =
+   3 × 50 = ______
 
-   3 × 500 =
+   3 × 500 = ______
 
-2. 4 × 2 =
+2. 4 × 2 = ______
 
-   40 × 20 =
+   40 × 20 = ______
 
-   400 × 200 =
+   400 × 200 = ______
 
 ## BUILD
 
 **Whiteboard: Using the Area Model** Work with your teacher to use the area model strategy to solve the division equations.
 
-1. 2,207 ÷ 7 =
+1. 2,207 ÷ 7 = ______
 
-| | | |
-|---|---|---|
-| | | |
+[One horizontal rectangle divided into three empty boxes.]
 
-2. 1,625 ÷ 13 =
+2. 1,625 ÷ 13 = ______
 
-| | | |
-|---|---|---|
-| | | |
+[One horizontal rectangle divided into three empty boxes.]
 
 **Model Match** Choose the correct area model that represents each problem and fill in any missing numbers. Then, use the area model to answer each problem.
 
-1. 9,234 ÷ 81 =
+1. 9,234 ÷ 81 = ______
 
-2. 3,622 ÷ 31 =
+2. 3,622 ÷ 31 = ______
 
-3. 1,050 ÷ 7 =
+3. 1,050 ÷ 7 = ______
 
 Lesson 1: Dividing Using Area Model | 81
 
@@ -2905,25 +2888,25 @@ LESSON 2
 
 **Mental Math** Use mental math to divide.
 
-1. 5,600 ÷ 70 =
+1. 5,600 ÷ 70 = ______
 
-2. 140 ÷ 20 =
+2. 140 ÷ 20 = ______
 
-3. 8,100 ÷ 90 =
+3. 8,100 ÷ 90 = ______
 
-4. 2,400 ÷ 80 =
+4. 2,400 ÷ 80 = ______
 
-5. 3,600 ÷ 9 =
+5. 3,600 ÷ 9 = ______
 
 ## BUILD
 
 **Compatible Numbers** Estimate using compatible numbers. Then, solve using an area model.
 
-5,814 ÷ 47 =
+5,814 ÷ 47 = ______
 
-My Estimate:
+My Estimate: ______
 
-My Solution:
+My Solution: ______
 
 Lesson 2: Estimating Quotients | 83
 
@@ -3200,6 +3183,7 @@ LESSON 1
 ## ACCESS
 
 **Missing Numbers** Fill in the missing numbers in each equation.
+[A–L are underlined answer blanks in the source.]
 
 | 1 | 10 | 100 | 1,000 | 10,000 | 100,000 |
 |---|---|---|---|---|---|
@@ -3238,13 +3222,13 @@ Now fill in the blanks for Set 2.
 
 **Set 2**
 
-1. 25 × 1,000 =
+1. 25 × 1,000 = ______
 
-2. 25 × 100 =
+2. 25 × 100 = ______
 
-3. 25 × 10 =
+3. 25 × 10 = ______
 
-4. 25 × 1 =
+4. 25 × 1 = ______
 
 (Hint: What could you call the second factor in these problems?)
 
@@ -3292,12 +3276,12 @@ Multiply to complete the table.
 
 | × | 1. 3 | 2. 30 | 3. 300 |
 |---|---|---|---|
-| 0.001 | A. | G. | M. |
-| 0.01 | B. | H. | N. |
-| 0.1 | C. | I. | O. |
-| 1 | D. | J. | P. |
-| 10 | E. | K. | Q. |
-| 100 | F. | L. | R. |
+| 0.001 | A. ______ | G. ______ | M. ______ |
+| 0.01 | B. ______ | H. ______ | N. ______ |
+| 0.1 | C. ______ | I. ______ | O. ______ |
+| 1 | D. ______ | J. ______ | P. ______ |
+| 10 | E. ______ | K. ______ | Q. ______ |
+| 100 | F. ______ | L. ______ | R. ______ |
 
 ## CONNECT
 
@@ -3322,15 +3306,15 @@ LESSON 2
 
 **Multiplying Whole Numbers** Complete the equations.
 
-1. 773 × 2 =
+1. 773 × 2 = ______
 
-2. 521 × 9 =
+2. 521 × 9 = ______
 
-3. 385 × 43 =
+3. 385 × 43 = ______
 
-4. 108 × 26 =
+4. 108 × 26 = ______
 
-5. 497 × 85 =
+5. 497 × 85 = ______
 
 ## BUILD
 
@@ -3338,23 +3322,23 @@ LESSON 2
 
 1. 0.3 × 3
 
- [number line from 0 to 3, labeled 0, 1, 2, 3]
+ [number line from 0 to 3, labeled 0, 1, 2, 3, with tenths tick marks]
 
 2. 0.3 × 4
 
- [number line from 0 to 3, labeled 0, 1, 2, 3]
+ [number line from 0 to 3, labeled 0, 1, 2, 3, with tenths tick marks]
 
 3. 0.3 × 5
 
- [number line from 0 to 3, labeled 0, 1, 2, 3]
+ [number line from 0 to 3, labeled 0, 1, 2, 3, with tenths tick marks]
 
 4. 2.5 × 3
 
- [number line from 0 to 3, labeled 0, 1, 2, 3]
+ [number line from 0 to 3, labeled 0, 1, 2, 3, with tenths tick marks]
 
 5. 0.35 × 5
 
- [number line from 0 to 3, labeled 0, 1, 2, 3]
+ [number line from 0 to 3, labeled 0, 1, 2, 3, with tenths tick marks]
 
 **HANDS-ON ACTIVITY: Make the Greatest Product**
 
@@ -3447,19 +3431,25 @@ Lesson 3: Multiplying Tenths by Tenths | 97
 UNIT 5 | CONCEPT 1
 # Multiplying Decimals
 
-3. 0.5 × 0.2 =
+3. 0.5 × 0.2 = ______
+[Empty 10×10 grid]
 
-5. 0.9 × 0.5 =
+5. 0.9 × 0.5 = ______
+[Empty 10×10 grid]
 
-4. 0.7 × 0.8 =
+4. 0.7 × 0.8 = ______
+[Empty 10×10 grid]
 
-6. 0.5 × 0.6 =
+6. 0.5 × 0.6 = ______
+[Empty 10×10 grid]
 
 ## CONNECT
 
 **Writing About Math** Your friend was absent and missed today's math lesson. Explain why the product is in the Hundredths when multiplying Tenths by Tenths. Use Whiteboard: Base 10 Grids or create two grids in your journal to provide an example to help your friend understand the concept.
 
 **Whiteboard: Writing About Math** Use the given Base 10 grids or create two grids in your journal for use in the next task.
+
+[Two empty 10×10 grids]
 
 ## Check Your Understanding
 
@@ -3484,23 +3474,23 @@ LESSON 4
 **1.**
 80 × 3 = 240
 8 × 30 = 240
-8 × 3 =
-0.8 × 3 =
+8 × 3 = ______
+0.8 × 3 = ______
 8 × 0.3 = 2.4
-0.8 × 0.3 =
-0.08 × 0.3 =
-0.8 × 0.03 =
-0.08 × 0.03 =
+0.8 × 0.3 = ______
+0.08 × 0.3 = ______
+0.8 × 0.03 = ______
+0.08 × 0.03 = ______
 
 **2.**
 7 × 600 = 4,200
-7 × 60 =
+7 × 60 = ______
 7 × 6 = 42
-7 × 0.6 =
+7 × 0.6 = ______
 7 × 0.06 = 0.42
-0.7 × 0.6 =
-0.7 × 0.06 =
-0.07 × 0.06 =
+0.7 × 0.6 = ______
+0.7 × 0.06 = ______
+0.07 × 0.06 = ______
 
 ## BUILD
 
@@ -3514,7 +3504,7 @@ Write the problem, and then find the product. Be prepared to share your reasonin
 | 50 | 1,000 | ? |
 | ? | 80 | 32 |
 
-Product:
+Product: ______
 
 **2.**
 
@@ -3523,7 +3513,7 @@ Product:
 | 60 | 1,200 | 360 |
 | ? | 80 | 24 |
 
-Product:
+Product: ______
 
 Lesson 4: Multiply decimals using the area model | 99
 
@@ -3534,25 +3524,25 @@ UNIT 5 | CONCEPT 1
 
 **Decimal Area Models** Use an area model to complete each problem.
 
-1. 1.3 × 6.8 =
+1. 1.3 × 6.8 = ______
 
 [Empty area model grid: 2 rows × 2 columns]
 
-5. 5.7 × 9.1 =
+5. 5.7 × 9.1 = ______
 
-2. 29.3 × 0.34 =
+2. 29.3 × 0.34 = ______
 
 [Empty area model grid: 2 rows × 3 columns]
 
-6. 18.2 × 2.8 =
+6. 18.2 × 2.8 = ______
 
-3. 4.2 × 5.6 =
+3. 4.2 × 5.6 = ______
 
-6. 3.55 × 0.75 =
+6. 3.55 × 0.75 = ______
 
-4. 7.3 × 0.49 =
+4. 7.3 × 0.49 = ______
 
-7. 70.9 × 4.6 =
+7. 70.9 × 4.6 = ______
 
 ## CONNECT
 
@@ -3589,19 +3579,19 @@ LESSON 5
 
 The digits of the product for each problem have been provided, but the decimal point is missing. Without multiplying, use your reasoning to place the decimal point correctly in the product.
 
-1. 5.8 × 7.4 =
+1. 5.8 × 7.4 = ______
 
    4,292
 
-3. 11.68 × 2.4 =
+3. 11.68 × 2.4 = ______
 
    28,032
 
-2. 32.4 × 5.3 =
+2. 32.4 × 5.3 = ______
 
    17,172
 
-4. 15.4 × 0.49 =
+4. 15.4 × 0.49 = ______
 
    7,546
 
@@ -3618,6 +3608,7 @@ The digits of the product for each problem have been provided, but the decimal p
  ----        ------
   774          0.774
 ```
+[Crossed-out carry 2 above each printed algorithm.]
 
 Lesson 5: Multiplying Decimals through the Hundredths Place | 101
 
@@ -3760,15 +3751,15 @@ LESSON 7
 | millimeters | centimeters | meters | kilometers |
 |---|---|---|---|
 
-1. Pencil: Unit of measure
+1. Pencil: Unit of measure ______
 
-2. Height of building: Unit of measure
+2. Height of building: Unit of measure ______
 
-3. Length of dinner table: Unit of measure
+3. Length of dinner table: Unit of measure ______
 
-4. Length of the Nile River: Unit of measure
+4. Length of the Nile River: Unit of measure ______
 
-5. Length of insect: Unit of measure
+5. Length of insect: Unit of measure ______
 
 6. Describe the relationship between millimeters, centimeters, meters, and kilometers.
 
@@ -3930,21 +3921,23 @@ LESSON 9
 
 1. Marwan is a computer engineer. The computer he is repairing is currently in three pieces that have a mass of 2 kilograms, 600 grams, and 0.03 kg. His manager is waiting for the last piece, which has a mass of 1,750 g, to arrive. What will the mass of the computer be when it is completely assembled?
 
+______
+
 *Repairing a Computer*
 
 110
 
 ## PDF page 119
 
-**2.** Dalia made a liter of sugar cane juice. She drank 320 milliliters. Her father drank 0.25 liters. How much sugar cane juice is remaining?
+**2.** Dalia made a liter of sugar cane juice. She drank 320 milliliters. Her father drank 0.25 liters. How much sugar cane juice is remaining? ______
 
-**3.** Ehab wants to know how much he has grown this year. In January, he was 138.2 centimeters. By the end of the year, he was 1.5 meters tall. How much did Ehab grow this year?
+**3.** Ehab wants to know how much he has grown this year. In January, he was 138.2 centimeters. By the end of the year, he was 1.5 meters tall. How much did Ehab grow this year? ______
 
-**4.** Ehab's twin sister Eman also wants to know how much she grew. In January, she was 1.34 meters. At the end of the year, she was 145 centimeters. Who grew more—Ehab or Eman? How much more?
+**4.** Ehab's twin sister Eman also wants to know how much she grew. In January, she was 1.34 meters. At the end of the year, she was 145 centimeters. Who grew more—Ehab or Eman? ______ How much more? ______
 
-**5.** Rania is a nurse in a hospital. She is getting wrap bandages from the storage closet for her patients. She needs 1.35 meters of bandages for each of her 4 patients. There are 250 centimeters in each package. How many packages does she need?
+**5.** Rania is a nurse in a hospital. She is getting wrap bandages from the storage closet for her patients. She needs 1.35 meters of bandages for each of her 4 patients. There are 250 centimeters in each package. How many packages does she need? ______
 
-How many, if any, will be left over?
+How many, if any, will be left over? ______
 
 ## CONNECT
 
@@ -3974,33 +3967,33 @@ LESSON 10
 
 **Division Practice** Use any division strategy to find the quotients.
 
-1. 515 ÷ 5 =
+1. 515 ÷ 5 = ______
 
-2. 690 ÷ 7 =
+2. 690 ÷ 7 = ______
 
-3. 2,402 ÷ 21 =
+3. 2,402 ÷ 21 = ______
 
-4. 812 ÷ 13 =
+4. 812 ÷ 13 = ______
 
-5. 7,633 ÷ 32 =
+5. 7,633 ÷ 32 = ______
 
 ## BUILD
 
 **Dividing by Powers of Ten** Complete each division problem mentally. Look for patterns to predict the placement of the decimal point.
 
-1. 2,500 ÷ 100 =
+1. 2,500 ÷ 100 = ______
 
-2. 2,500 ÷ 10 =
+2. 2,500 ÷ 10 = ______
 
-3. 2,500 ÷ 1 =
+3. 2,500 ÷ 1 = ______
 
-4. 2,500 ÷ 0.1 =
+4. 2,500 ÷ 0.1 = ______
 
-5. 2,500 ÷ 0.01 =
+5. 2,500 ÷ 0.01 = ______
 
-6. 2,500 ÷ 0.001 =
+6. 2,500 ÷ 0.001 = ______
 
-**Challenge** 2,500 ÷ 1,000 =
+**Challenge** 2,500 ÷ 1,000 = ______
 
 112
 
@@ -4074,12 +4067,12 @@ LESSON 11
 
 | Group 1 | Group 2 |
 |---|---|
-| 510.05 × 0.001 = | 510.05 ÷ 0.001 = |
-| 510.05 × 0.01 = | 510.05 ÷ 0.01 = |
-| 510.05 × 0.1 = | 510.05 ÷ 0.1 = |
-| 510.05 × 10 = | 510.05 ÷ 10 = |
-| 510.05 × 100 = | 510.05 ÷ 100 = |
-| 510.05 × 1,000 = | 510.05 ÷ 1,000 = |
+| 510.05 × 0.001 = ______ | 510.05 ÷ 0.001 = ______ |
+| 510.05 × 0.01 = ______ | 510.05 ÷ 0.01 = ______ |
+| 510.05 × 0.1 = ______ | 510.05 ÷ 0.1 = ______ |
+| 510.05 × 10 = ______ | 510.05 ÷ 10 = ______ |
+| 510.05 × 100 = ______ | 510.05 ÷ 100 = ______ |
+| 510.05 × 1,000 = ______ | 510.05 ÷ 1,000 = ______ |
 
 **Same Answer, Inverse Operation** Complete each equation with the correct power of 10. Be sure to look carefully at the given operation.
 
@@ -4371,13 +4364,13 @@ UNIT 6 | CONCEPT 1
 
 Record the letters of the correct stops along his route to show the steps for evaluating the expression.
 
-1. Stop 1:
+1. Stop 1: ______
 
-2. Stop 2:
+2. Stop 2: ______
 
-3. Stop 3:
+3. Stop 3: ______
 
-4. Stop 4:
+4. Stop 4: ______
 
 [Photo caption: Tour Bus]
 
@@ -4595,7 +4588,7 @@ Draw Stage 4 and Stage 5. How many tiles do you think will be in Stage 10? Expla
 | 4 | 32 |
 | 5 | 40 |
 
-Rule:
+Rule: ______
 
 **2.**
 
@@ -4606,7 +4599,7 @@ Rule:
 | 3 | 10 |
 | 4 | 11 |
 
-Rule:
+Rule: ______
 
 Lesson 4: Identifying Numerical Patterns | 129
 
@@ -4624,7 +4617,7 @@ UNIT 6 | CONCEPT 1
 | 9 | 36 |
 | 12 | 48 |
 
-Rule:
+Rule: ______
 
 **4.**
 
@@ -4636,7 +4629,7 @@ Rule:
 | 20 | 4 |
 | 25 | 5 |
 
-Rule:
+Rule: ______
 
 **5.**
 
@@ -4648,7 +4641,7 @@ Rule:
 | 4 | 8 |
 | 5 | 10 |
 
-Rule:
+Rule: ______
 
 **Challenge:**
 
@@ -4660,7 +4653,7 @@ Rule:
 | 8 | 15 |
 | 10 | 19 |
 
-Rule:
+Rule: ______
 
 [Image caption: Bicycle Wheels]
 
