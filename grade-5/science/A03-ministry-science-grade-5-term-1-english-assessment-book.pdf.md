@@ -1130,115 +1130,1072 @@ Practical experiment: Arrange and write the steps for examining Luffa flower pol
 
 ## PDF page 35
 
+# Test (3)
 
+1. **Complete:** Located in the center of the male flower is ________ which is the part producing small pollen grains.
+2. **Write what the following sentence indicates:** A tool used in the laboratory to make small things look larger so we can see them clearly. (______)
+3. **Give a reason:** The presence of a swelling below the female flower in the Luffa plant.
+4. **What happens if:** You moved the slide to the right while looking into the microscope lens?
+5. **Correct the sentence:** The female flower is the one that does not contain any swelling at its base.
+
+---
+
+## 5-3 Pollination and How Fruits Grow
+
+Week ________ Date ________
+
+### Classroom Performance
+
+• **Observe and Answer:**
+
+- **Observe the floral structure in front of you, then answer the following questions:**
+
+  1. What is the name of the organ responsible for producing pollen grains in the male flower? ( ________ )
+  2. What is the name of the organ that receives pollen grains in the female flower? ( ________ )
+  3. What is the green part located below the petals? ( ________ )
+
+• **«Journey of a Pollen Grain»**
+
+- **Illustrated Mystery Game:**
+
+  - Figure shows a wilted flower (after pollination)
+  «Why did this part (the swelling part) start to grow and turn into a fruit?»
+  ________
+
+35
 
 ## PDF page 36
 
+5
 
+Science G5
+
+• Secret of Fruit Growth
+
+A → → 
+
+B →
+
+**• Analyze the experimental steps shown in the previous drawing then answer:**
+
+- **Analyze:** What is the main purpose of covering the Luffa female flower buds before they open?
+
+- **Give a reason:** Why did flower (A) grow and turn into a fruit, while flower (B) wilt and does not turn into a fruit?
+
+- **Predict:** What happens if we remove the cover of the female flowers and leave them in the school garden without transferring the pollen grains with a brush?
+
+**Homework Performance**
+
+• **Answer the following:**
+
+1. «If all insects (such as bees) disappeared from nature, what do you expect to happen to fruit production in plants that depend on pollination?»
+
+2. Explain: why we cover the flower with a paper bag in the experiment before starting pollination?
+
+3. What is the importance of the pollen grains in the male flower?
+
+4. Choose the correct answer from the following:
+
+(1) The process in which pollen grains from male flower stick to the stigma of female flower is called:
+a) Germination  b) Pollination  c) Fertilization
+
+(2) The living organism responsible for transfer pollen grains in the Luffa plant is:
+a) Insects  b) Winds  c) Human
+
+(3) After a successful pollination process, the pistil turn directly into:
+a)  A new flower  b) A fruit  c) A leaf
+
+36
 
 ## PDF page 37
 
+# Chapter Six: Human Growth and Reproduction
 
+Science G5
+
+## 6-1 Stages of the Human Growth
+
+Week ______ Date ______
+
+**Classroom Performance**
+
+• «Train of Life Timeline»
+
+[Figure: silhouettes of a person at successive life stages, from infant to elderly]
+
+**1. Looking at the figure of people, answer the following:**
+
+a. State in detail the characteristics of the infancy stage in humans.
+
+b. Trace the developmental stages of human growth after infancy stage.
+
+c. From your study, explain the sentence: «Growth is not just an increase in size, but represents a change.»
+
+**2. Know Yourself:**
+
+a. At what stage of life are you?
+
+b. Summarize what you can do now compared to what you were able to do when you were an infant.
+
+**Homework Performance**
+
+**(1) Answer the following:**
+
+a. **Explain:** The infant depends on on his mother completely at the infancy stage.
+
+37
 
 ## PDF page 38
 
+b. Mention the characteristics of the infancy and childhood stages in human growth?
 
+**Weekly Assessment**
+
+**Test (1)**
+
+1. **Complete:** The process that includes the transfer of pollen grains from the male flower to the female flower is called
+
+2. **Write what the following sentence indicates:** living organisms that transfer pollen grains between flowers during their movement. ( )
+
+3. **Explain:** Why do scientists cover the flower with a paper bag before it opens in scientific experiments?
+
+4. **What happens if:** The infant passes from the childhood stage without its muscles and bones growing and becoming stronger?
+
+5. **Correct the following sentence:** The infancy stage begins after spending about 5 months inside the mother's body.
+
+**Test (2)**
+
+1. **Complete:** The growth stages of human is continually passing through youth stage, then stage, then stage.
+
+2. **Write what the following sentence indicates:** The part that produces seed as a result of the pollination process is. ( )
+
+3. **Explain:** Insects (such as bees) are necessary for fruit production in some plants.
+
+4. **What happens** if the female flower has not been pollinated?
+
+5. **Correct the following sentence:** After pollination, the pistil turns into seeds.
+
+Science G5 · 6 · 38
 
 ## PDF page 39
 
+# Test (3)
 
+**First term**
+
+1. **Complete:** The fruit produced from the pollination process contains .................. inside it.
+
+2. **Write what the following sentence indicates:** The stage when human starts to walk, talk, and going to school. (........................)
+
+3. **Explain:** Why doesn't a human remain with the same shape and size throughout his life?
+
+4. **What happens if:** Two female flowers were placed next to each other without the presence of male flowers or pollination factors such as insects?
+
+5. **Correct the following sentence:** A human passes through the old age stage before youth and adulthood.
+
+---
+
+## 6-2: Similarities between Parents and Children
+
+Week ........................  Date ........................
+
+### Classroom Performance
+
+**• Investigate Traits**
+
+• Observe the figure and record observations about similar characteristics (eye color, hair color) and different characteristcs, and relate them to the concept of «inherited traits» from parents to the Children.
+
+### Homework Performance
+
+1. **Give reason:**
+   a. Children resemble their parents in many traits.
+   b. What is the role of parents in their children's development?
+
+39
 
 ## PDF page 40
 
+# 6
 
+**Science G5**
+
+## 6-3 Conditions of Healthy Growth
+
+Week ______________ Date ______________
+
+**Classroom Performance**
+
+• «Future Doctor»
+
+• Imagine yourself a doctor, write a «healthy growth plan» (including: food, sleep, exercise) then present it to your classmates
+
+• **My Healthy Habit**
+
+• Choose one healthy habit you practice daily, and write a short report explaining how this habit helped improve your study or sport activity during this week.
+
+**Homework Performance**
+
+1. Explain how enough sleep affects brain health and body growth.
+
+2. Imagine if a human did not need a «healthy diet» and grew normally just through sleep only, how would that affect the strength of his muscles and physical structure? Discuss the effect on his health.
+
+3. What is meant by reproduction? And what is its benefit?
+
+4. What happens if a one type of living organism stops reproduction?
+
+**Weekly Assessment**
+
+**Test (1)**
+
+**1. Complete:** the main stages of human growth starts from ________ and ________
+
+**2. Write what the following sentence indicates:** Materials that help the to body grow healthy and strong, strength, and energy, which can be obtained from milk, vegetables, and fruits. (__________________)
+
+40
 
 ## PDF page 41
 
+First term
 
+3. **Explain:** The importance of practicing athletic exercises regularly.
+
+4. **What happens if:** Your body did not get enough sleep?
+
+5. **Correct the sentence:** Children similar to their parents because they learn the traits from their father and mother.
+
+## Test (2)
+
+1. **Complete:** Among the basic factors for strong and healthy human growth: healthy diet, sufficient sleep, and
+
+2. **Write what the following sentence indicates:** A vital process performed by humans to ensure the continuation of life and survival of the species.
+
+( )
+
+3. **Give a reason:** Why do Children usually similar their parents?
+
+4. **What happens if:** a human's diet consisted of only one type of food (as sugars) and neglecting vegetables
+
+5. **Correct the sentence:** During sleep, the brain gets tired.
+
+## Test (3)
+
+1. **Complete:** You get that your body needs by drinking milk and eating vegetables and fruits.
+
+2. **Write what the following sentence indicates:** The process of increasing the size and strength of a living organism's body (human) over time.
+
+( )
+
+3. **Give reason for:** The importance of practicing suitable sports regularly?
+
+4. **What happens if:** Reproduction stopped for all living organisms?
+
+5. **Correct the sentence:** Moving your body makes your heart and muscles weaker.
+
+41
 
 ## PDF page 42
 
+6
 
+Science G5
+
+**Monthly Training (2)**
+
+**First question: Complete the following sentences with what suits them:**
+
+1. The process of the small plant sprouts from the seed and the start of its growth is called
+2. For seeds to begin germination, they need three main factors: water, air, and
+3. The male flower of the Luffa plant produces a yellow powder called
+4. The base of the female Luffa flower is characterized by the presence of a small like a fruit.
+5. The flower is the main part that responsible for producing to grow and become new plants.
+6. In the center of male flower that produces pollen grains.
+7. The plant needs and sunlight to grow and become larger in size.
+8. Dark green plant leaves get their color due to the presence of
+9. The male flower contains in its center, while the female flower contains in its center.
+10. The process of turning the flower into a fruit starts after process occurs.
+11. The flower that receives pollen grains is called flower.
+12. Pollen grains transfer from the male flower to the female flower through many factors as and
+13. When planting seeds that formed inside the fruit, they can grow to form
+14. After pollination, at the base of the flower begins to grow.
+15. Children are born, grow, and pass through different stages, and a human does not remain the same shape and size throughout his life, but his body changes with the passage of
+16. Human starts his life by stage, which needs the care of father and mother in food, cleanliness, and protection.
+17. The child learns to walk, speak, and go to school in stage.
+18. A person reaches stage that depends on itself, and participate in caring for his family and society.
+19. A human needs more rest and health care at stage.
+20. Attention must be paid to the conditions of healthy growth, the most important of which is healthy food, and practicing appropriate sports.
+
+42
 
 ## PDF page 43
 
+First term
 
+21. During ______, the human brain rest and the body builds itself.
+22. Animals do not remain small forever, but their size increases and their features change over time as a result of a process called ______
+23. The reproductive process aims to produce new individuals of the same species, which helps in ______ on Earth.
+
+**Second question:** Write the Scientific Term:
+
+1. A small part in the seed representing the small plant that grows to form a new plant. ( )
+2. The main stored food for the embryo inside the bean seed before leaves appears. ( )
+3. A scientific rule that means keeping all experimental conditions and changing only one condition. ( )
+4. A vital process in which the embryo begins to grow inside the seed to produce a new plant. ( )
+5. The part responsible for the reproduction process and seed production in the plant. ( )
+6. The swollen part at the bottom of the female flower that grows and becomes larger to become a fruit. ( )
+7. The source used by the plant to make food by itself in order to grow and become strong. ( )
+8. substances added to the soil that lead to noticeable increase in stem length. ( )
+9. The part in the male flower that produces yellow pollen grains. ( )
+10. A scientific tool we use to see things clearly that can not seen by naked eyes. ( )
+11. The part responsible for directing light in the microscope. ( )
+12. The organ that forms inside it seeds after the pollination process. ( )
+13. Living organisms that play an important role in transferring pollen between flowers. ( )
+14. A vital process in which animals increase in size and their features change over time. ( )
+15. The ability of a living organism to produce new individuals of its same species to ensure its survival. ( )
+
+43
 
 ## PDF page 44
 
+**Science G5**
 
+6
+
+**Third question:** Give reasons for each of the following:
+
+1. The Luffa plant carries two different types of flowers.
+
+2. It is easy to distinguish between the male and female pumpkin flowers easily.
+
+3. Why do fruits not form in flowers that do not receive pollen grains?
+
+4. Scientists cover flowers with paper bags in scientific experiments.
+
+5. Always start examination with the microscope using the low-magnification power objective lens.
+
+6. Insects (such as bees) are considered friends of the farmer.
+
+7. Why is practicing sports necessary for growth?
+
+8. Living organisms' need reproduction process.
+
+**Fourth question:** What happens if...?
+
+1. Seeds were completely immersed in water inside a completely closed cup preventing air entry.
+
+2. A small plant was placed inside a completely dark box for a period of time.
+
+3. Watering the plant with water only without any agricultural fertilizer.
+
+4. The plant was exposed to sunlight regularly after the germination stage.
+
+5. Pollen grains transferred from the male flower to the female flower in the Luffa plant?
+
+44
 
 ## PDF page 45
 
+# Chapter Seven: Animal Growth and Reproduction
 
+**7-1 Animals That Give Birth to Babies**
+
+Week .................. Date .................................
+
+**Classroom Performance**
+
+- **«Who Am I?» Mystery:**
+  «I carry my young inside me and care for them after birth until they become strong, so who am I?» (.......................................)
+
+- **Observe and Compare:**
+  - Do newborn kittens resemble their parents at birth?
+  - Are newborn kittens born the same size as the mother cat?
+  - Extract from the image a behavior indicating «mother care» for her young.
+  - Does the shape of the kittens change as they grow and get bigger over time?
+
+  [Photo: a mother cat lying on her side with kittens nursing and resting against her.]
+
+**Homework Performance**
+
+**1. Answer the following:**
+- Explain how the mother cat takes care of her young immediately after birth to protect them and help them grow.
+- Explain the importance of reproduction for animals.
+- Explain with an example of another animal whose reproduction you observe in your surrounding environment and talk about its method of reproduction.
+
+**7-2 Animals that Lay Eggs**
+
+Week .................. Date .................................
+
+**Classroom Performance**
+
+- **«Who Am I?» Mystery:**
+  «I am an animal that lays many eggs in the water to ensure the survival of a larger number of my young, so who am I?» (.......................................)
+
+45
 
 ## PDF page 46
 
+# Science G5
 
+7
+
+• **Observe and Think:**
+
+a. What does the picture represent? And what are the very small fish do immediately after hatching from eggs?
+
+b. How do small fish look like in the water?
+
+c. Do young fish that hatched from eggs resemble their parents? Imagine that and express it.
+
+• **Observe and Compare:**
+
+a. Explain how fish differ from cats in the growth of their babies?
+
+b. Compare the size and number of kittens around their mother, and the number of small fish in their aquatic environment.
+
+**Homework Performance**
+
+• **Answer the following:**
+
+1. Why do fish lay a very large number of eggs compared to cats that give birth to a small number?
+
+2. **Compare each of:** Living organisms of babies that give birth and living organisms that lay eggs in terms of babies relationship.
+
+| Point of comparison | Living organisms that give birth (Cat) | Living organisms that lay eggs (Birds) |
+|---|---|---|
+| Method of Birth/ coming to Life | | |
+| Number of babies produced | | |
+| Relationship with the mother | | |
+| Initial Method of Feeding the babies | | |
+
+46
 
 ## PDF page 47
 
+First term
 
+3. All animal mothers care for their babies - explain what you understand, giving an example from around you in the environment.
+
+---
+
+# 7-3 Comparing Animals and Preserving the Species
+
+Week: Date:
+
+**Classroom Performance**
+
+- **Nature Protector:**
+
+  **Imagine yourself** a supervisor in Egyptian natural reserves, and discuss how you provide a safe environment for endangered animals to reproduce safely based on what you learned in the «Learn» paragraph.
+
+- **Observe and Compare:**
+
+  [Photo: desert landscape with animals]  [Photo: underwater coral reef with fish]
+
+  The success of animals in increasing their numbers is linked to their sense of safety in their environment. How do you deduce this idea from the pictures of natural reserves to help animals reproduce?
+
+**Homework Performance**
+
+- **Answer the following:**
+
+  a. «Explain the importance of natural reserves in preserving animal species on Earth.»
+
+  b. What is meant by «Natural Reserves»? And what is the main aim that drives countries to establish them?
+
+  c. Mention an example of a natural protectorate that you have studied.
+
+47
 
 ## PDF page 48
 
+7
 
+**Science G5**
+
+Weekly Assessment    Week
+
+**Test (1)**
+
+1. **Complete:** Animals depend on the process of ........... to produce new individuals of the same species which ensures the continuation of their existence on Earth.
+
+2. **Write what the following sentence indicates:** Natural areas established by countries to protect animals and provide a safe environment for reproduction and growth. ( )
+
+3. **Give a reason:** Why do fish lay a very large number of eggs in water?
+
+4. **What happens if:** Animals stopped reproducing completely?
+
+5. **Correct the sentence:** The cat is among the animals that lay eggs to take care of its young.
+
+**Test (2)**
+
+1. **Complete:** The cat is among the animals that give birth, where the mother carries her young inside her body for a period, then ........... and takes care of them.
+
+2. **Write what the following sentence indicates:** The process in which very small fish emerge from eggs and begin swimming. ( )
+
+3. **Give a reason:** Newborn kittens need special care from the mother?
+
+4. **What happens if:** The mother cat did not clean and feed her young after birth?
+
+5. **Correct the sentence:** Young animals are always the same size as their parents from the moment of birth.
+
+**Test (3)**
+
+1. **Complete:** Animals differ in reproduction methods; some give birth like the cat, and some ........... like the chicken and the fish.
+
+2. **Write the scientific term:** The process in which animals increase in size and some features change over time. ( )
+
+3. **Give a reason:** There is a difference in babies care between fish and cats?
+
+4. **What happens if: Animals were hunted randomly outside natural reserves?**
+
+5. **Correct the sentence:** All living organisms produce new individuals that do not resemble their parents at all.
+
+48
 
 ## PDF page 49
 
+# 8-1 Clouds and Weather
 
+Science G5
+
+Chapter Eight: Changes in Weather
+
+Week
+Date
+
+**Classroom Performance**
+
+• **Observing the Sky and Predicting Weather «The 8-Part Challenge»**
+
+**1. Imagine you are looking at the sky and divided it into 8 equal parts.**
+
+a. Look at the sky now, and how many parts covered by clouds.
+
+b. Result: Number of covered parts = ......... / 8
+
+c. Weather condition based on your observation:
+
+**2. «Challenge to the 8 Parts»:**
+
+Stand with your classmate; imagine the sky is divided into 8 equal parts; then estimate the number of parts covered by clouds, and compare your result with your classmate's result.
+
+| My Result | Classmate's Result |
+|---|---|
+| | |
+
+• **«Observation Table»: «Home Observation Card»**
+
+Observe the sky condition for 4 consecutive days, record in a table (Date, Time, number of parts covered by clouds out of 8, weather condition sunny/cloudy, cloud color, cloud shape, and other notes).
+
+| Observation Unit | Number of Parts Covered by Clouds out of 8 | Weather Condition (Sunny / Cloudy) | Cloud Color | Cloud Shape | Weather |
+|---|---|---|---|---|---|
+| Date | | | | | |
+| Time | | | | | |
+| Day | | | | | |
+
+49
 
 ## PDF page 50
 
+8
 
+# Identifying Clouds:
+
+Fill out the following table based on what you learned about cloud colors and shapes:
+
+| Clouds | Description | Weather |
+|---|---|---|
+| | | |
+| | | |
+
+## Homework Performance
+
+- Give reason for the following:
+  Weather is considered «sunny» if clouds cover 3 parts or more of the sky.
+
+- What happens if:
+  Clouds gathered in the sky and covered 7 parts or more of the sky (divided into 8 parts)?
+
+8 -2 Cloud Movement
+
+Week .................. Date ...............
+
+## Classroom Performance
+
+- Small Cloud Observer
+
+**Tools:** Compass - Clock - Pen and observation card.
+
+**Steps:**
+
+1. Stand in an open area and choose a fixed «reference point» in the sky (such as a school building peak - Top of the tree).
+2. Use the compass to accurately determine East and West directions.
+3. Observe the clouds next to your «Fixed Reference Point» for 15 minutes.
+4. Record in the observation card.
+
+*Compass diagram labels:* NORTH, SOUTH, EAST, WEST, N, E, W
+
+50
 
 ## PDF page 51
 
+First term
 
+| Time | Cloud Direction from the Reference Point | Observation |
+|---|---|---|
+|  |  |  |
+|  |  |  |
+|  |  |  |
+
+Look at cloud movement today. Do you expect tomorrow to be sunny or rainy? And why?
+
+Can the movement direction and speed of clouds differ during different periods of the day? And why?
+
+**Homework Performance**
+
+**1. Answer the following:**
+
+a. Does the movement direction and speed of clouds change with the change of the seasons of the year? And why?
+
+b. If you were a meteorology expert, how can knowing cloud movement direction help in predicting tomorrow's weather condition?
+
+**2. Give reason for the following:**
+Using the compass is necessary when observing cloud movement.
+
+[Image: compass with N, E, S, W labels]
+
+**Weekly Assessment** Week ......................
+
+**Test (1)**
+
+**1. Complete:** If clouds cover from zero to 4 parts of the sky (divided into 8 parts), then the weather is ............................
+
+**2. Write what the following sentence indicates:** The force that clouds move with it. (....................)
+
+**3. Give a reason:** Why do we use a «fixed reference point» when monitoring cloud movement?
+
+51
 
 ## PDF page 52
 
+8
 
+**Science G5**
+
+4. **What happens if** clouds cover 7 parts or more of the sky?
+
+5. **Correct the sentence:** In Egypt and Japan, clouds usually move from north to south.
+
+**Test (2)**
+
+1. **Complete:** The first step to discover the atmosphere condition is sky observing the sky with ______________________.
+
+2. **Write what the following sentence indicates:** A fixed object used to compare the position of a moving object while following the clouds. ( )
+
+3. **Give a reason:** Meteorologists experts use «estimating cloud amount» in their weather forecast.
+
+4. **What happens if:** you depend on a moving car as a reference point when observing cloud movement?
+
+5. **Correct the sentence:** When clouds cover from 0 to 6, the weather is cloudy.
+
+**Test (3)**
+
+1. **Complete:** ______________________ helps us know cloud movement direction.
+
+2. **Write what the following sentence indicates:** The part of the sky covered by clouds when observed from a specific location. ( )
+
+3. **Give a reason:** Clouds move from one place to another in the sky.
+
+4. **What happens if:** the amount of water droplets inside the clouds is very small?
+
+5. **Correct the sentence:** When observing cloud movement, a moving point is required.
+
+52
 
 ## PDF page 53
 
+# 8-3 Weather Forecast
 
+First term
+
+Week ..................... Date .................................
+
+**Classroom Performance**
+
+• «Young Meteorological Expert»
+
+[Image: classroom scene with a teacher pointing at a satellite map of Egypt]
+[Image: student in a classroom holding a "Daily Weather Report" board. Text on the board: "Today: Weather: Mostly Sunny, Wind: Calm, Humidity: Low, Events: [illegible]". A second board reads "Tomorrow: Weather: Sunny to Partly Cloudy, Wind: Moderate, Humidity: High, Events: [illegible]".]
+[Image: hands using a stylus on a tablet showing a satellite map of Egypt]
+
+**1. The following steps:**
+
+a. Analyzing satellite images: Distribute satellite images and identify cloud gathering locations.
+
+b. Predicting the path: Determine cloud movement direction from West to East and how that affects your city's weather the next day.
+
+c. Issuing the forecast Issue a «weather forecast» predicting the weather condition (sunny or cloudy and rainy) with scientific justification for this prediction.
+
+d. Scientific documentation: «Observation and conclusion Card»
+
+| Point of Comparison | Observation (Data) | Conclusion (Prediction) | Scientific Evidence |
+|---|---|---|---|
+| Cloud Location | | | |
+| Weather Condition | | | |
+| Weather Phenomena | | | |
+
+**Homework Performance**
+
+**Answer the following:**
+
+1. How can we see the condition of clouds over a wide area?
+
+2. How can we predict the weather?
+
+53
 
 ## PDF page 54
 
+# Chapter Nine: Water Cycle
 
+Science G5
+
+## 9-1 Water Evaporation
+
+Week ............................ Date ............................
+
+### Classroom Performance
+
+• **Question and Challenge «Right or Wrong with Explanation»:**
+
+1. «Does water in an open cup disappear because it leaks through the glass?»
+
+2. If you brought a container filled with water and closed it tightly with a metal lid, do you think the water level will decrease over time? And why?
+
+• **Experiment «Where Does Water Go?»:**
+
+1. Observe the two beakers (one uncovered and the other covered with plastic wrap).
+   a. Observation:
+   b. Conclusion:
+
+[Image: Two glass beakers on a table. The left beaker is uncovered with water inside. The right beaker is covered with plastic wrap, with water droplets on the inside of the wrap.]
+
+• **Evaporation Mystery:**
+
+1. Why do clothes dry in the sun?
+
+2. Can vapor penetrate glass?
+
+### Homework Performance
+
+• **Answer the following:**
+
+**1. What happens if:**
+
+a. Atmospheric temperature increased very significantly in an area with water ponds?
+
+b. We dried clothes on a day with very high humidity?
+
+54
 
 ## PDF page 55
 
+First term
 
+2. Choose:
+
+1) When covering a beaker containing water with tight plastic wrap, what happens to the evaporation process?
+a. Evaporation speed increases.
+b. Evaporation stops completely.
+c. Evaporation continues, but vapor is trapped inside the beaker.
+d. Water turns into ice.
+
+2) Which of the following factors increases the rate of water evaporation in spread hung clothes?
+a. Cold weather.
+b. Presence of plastic cover.
+c. Direct sunlight and wind.
+d. Placing clothes in a completely dark place.
+
+Weekly Assessment    Week ........................
+
+Test (1)
+
+1. Complete: We can see the state of clouds from space by using artificial weather ............................
+
+2. Write what the following sentence indicates: The process of gathering information about cloud movement and winds to predict future weather conditions. (......................)
+
+3. Give a reason for: Meteorology relies on advanced technology instead of merely observing the sky with the naked eye.
+...........................................................................................
+
+4. What happens when: there are no clouds at all over Egypt in a satellite image?
+...........................................................................................
+
+5. Correct the following statement: The white areas in images captured by weather satellites represent wind.
+...........................................................................................................................
+
+Test (2)
+
+1. Complete: The ............................. device uses radio waves to monitor rainfall.
+
+2. Write the scientific term: Write what the following sentences indicates:
+The process of water turning into invisible water vapor. (......................)
+
+3. Give a reason: When the weather is sunny, evaporation occurs faster.
+...........................................................................................................................
+
+55
 
 ## PDF page 56
 
+9
 
+**Science G5**
+
+4. **What happens if:** There are no clouds in the west?
+
+5. **Correct the following statement:** If clouds in the west are approaching, the weather will become good and sunny.
+
+**Test (3)**
+
+1. **Complete:** Weather forecasting tells us about the state of the weather
+
+2. **Write the term indicated by the following statement:** A device that captures images of clouds from space. ()
+
+3. **Give a reason:** Wet clothes dry faster on sunny and windy days.
+
+4. **What happens if:** Satellites stop working?
+
+5. **Correct the following statement:** Evaporation is the process of converting water vapor into ice.
+
+**9-2: Water in the Air**
+
+Week Date
+
+**Classroom Performance**
+
+- **Experiment «Where Did Water Droplets Come From?»:**
+
+1. Put ice cubes in a cup, cover the cup with a plastic wrap, and tie it with a rubber band.
+2. Leave it for a period of time.
+   a. Observation:
+   b. Conclusion:
+
+- **Research - Life Applications:** Search for other examples of the two phenomena «Evaporation» and «Condensation» in your daily life, other than the examples mentioned in the school textbook, Explain how that happened, and present the results in the form of a «wall poster» or a short presentation.
+
+[Photo: glass jar covered with plastic wrap and rubber band, containing ice cubes, with water droplets on the outside]
+
+56
 
 ## PDF page 57
 
+First term
 
+• **Scientific Mystery («Who Am I?»)**
+
+- «I am present in the air around you, but you cannot see me. When I am heated by the sun›s heat, I rise upwards, and when I touch a cold surface, I turn into water droplets. Who am I?» ( )
+
+- «I am a process that makes puddles disappear from the street after sunrise, and makes wet clothes dry on the clothesline. Who am I?» ( )
+
+- «I am a process that causes water droplets to appear on plant leaves in the early morning, and I am responsible for forming clouds in the sky. Who am I?» ( )
+
+**Homework Performance**
+
+**1. Compare between the two processes of water evaporation and water condensation.**
+
+| Point of Comparison | Evaporation | Condensation |
+|---|---|---|
+| State of Water (Beginning) | | |
+| State of Water (End) | | |
+| Role of Heat | | |
+| Example from Daily Life | | |
+
+**2. Choose:**
+
+1) What causes water droplets to form on the outer surface of a glass containing ice?
+
+a. Water leaking from inside the glass through the glass.
+b. Condensation of water vapor in the air when it touches the cold glass surface.
+c. Melting of ice and its escape through glass pores.
+d. Chemical reaction between air and ice.
+
+2) Where does water vapor condense to form clouds in the sky?
+
+a. Near Earth's surface directly.
+b. In the upper layers of the atmosphere when the vapor cools.
+c. Inside dark caves.
+d. Water never condenses in the sky at all.
+
+57
 
 ## PDF page 58
 
+# 9
 
+## 9-3: Where Does Water Go?
+
+Week: 
+Date: 
+
+## Classroom Performance
+
+### • Drawing Pathways and States of Matter
+
+- Observe the explanatory drawing, and examine the sequence of the water journey.
+
+[Diagram: water cycle with empty speech bubbles]
+
+- Sequence of the water journey as follows:
+  1. 
+  2. 
+  3. 
+  4. Summarize what you learned from the water journey:
+
+### • Scientific Mystery («Who Am I?»)
+
+1. First Mystery: «I disappear from before your eyes on hot days, rising high to turn into something invisible, then returning in the coldest times to form a cloud. Who am I?»
+
+2. Second Mystery: «I do not move unless the sun pushes me, and when I reach the top, I find the weather cold, so I join my droplet friends to become a large cloud. Who am I?»
+
+3. Third Mystery: «I am solid like snow on the mountain top, and if the sun's heat increases, I become liquid flowing in streams. What is my state in both times?»
+
+58
 
 ## PDF page 59
 
+# Homework Performance
 
+**First term**
+
+**1. Answer the following:**
+
+«What would happen to the water cycle in nature if a sharp and continuous drop in global temperatures occurred such that water does not transform from the liquid state to the gaseous state?»
+
+**2. Compare between the following:**
+
+The evaporation process and the condensation process in terms of their effect in the water cycle.
+
+| Point of Comparison | Evaporation | Condensation |
+|---|---|---|
+| Effect in the Water Cycle | | |
+
+**Weekly Assessment** Week ......................
+
+## Test (1)
+
+1. **Complete:** The cooling process of invisible water vapor in the air and its turning into liquid water is called ............................
+
+2. **Write what the following sentence indicates:** A state of water in which particles are cohesive and appear on mountain tops at very low temperatures.
+(......................)
+
+3. **Give a reason:** Water droplets form on plant leaves early in the morning even if it does not rain.
+
+4. **What happens when** part of Nile’s water disappears in the desert
+
+5. **Correct the sentence:** Water changes in its cycle in nature from the gaseous state to the liquid state only.
+
+## Test (2)
+
+1. **Complete:** The rate of water evaporation in clothes increases with an increase in .................. and wind.
+
+2. **Write what the following sentence indicates:** The journey of water circulating in the path of sea, sky, land, and sea. (......................)
+
+3. **Give a reason:** Water does not run out from Earth despite its use by living organisms.
+
+4. **What happens if:** There were no clouds in the sky?
+
+59
 
 ## PDF page 60
 
+**Science G5**
 
+**9**
+
+5. **Correct the sentence:** Condensation is the process of water changing into an invisible form and rising into the air.
+
+**Test (3)**
+
+1. **Complete:** Complete: Water droplets collect in the sky and form ______
+
+2. **Write what the following sentence indicates:** The change of matter from a gaseous state to a liquid state due to loss of heat (cooling). ( )
+
+3. **Give a reason:** Increase of evaporation on sunny and hot days.
+
+4. **What happens if:** we place a container with water in a sunny place and another in a dark, cold place.
+
+5. **Correct the sentence:** The sun is the only factor affecting the water cycle.
+
+**Monthly Exercise (3)**
+
+**First question:** Complete the following statements:
+
+1. Fish lay a very large number of eggs in water to ensure ______ largest possible number of young.
+2. Nations establish ______ to protect animals and prevent the decline of their numbers.
+3. Kittens are initially very small and rely completely on ______
+4. Young living organisms looks like their parents in ______
+5. Cats belong to the group of animals that give birth to their babies and feed them with ______
+6. Animal babies are usually born to a father which is the male a mother which is a ______
+7. The process that preserves each species of living organism and ensures the continuation of life is called ______
+8. The process where young fish emerge from eggs placed in water is called ______
+9. The process in which animals move from one place to another in search of warmth and food is known as ______
+10. Examples of famous water reserves in Egypt include ______ National Park.
+11. Clouds in Egypt's sky always move from the direction of ______ to the direction of ______
+12. The annual plant cycle usually begins when suitable conditions are available, such as ______, ______, and ______
+
+**60**
 
 ## PDF page 61
 
+First term
 
+13. In the cup and cubes experiment, water droplets that appear on the outer surface of the cup come from the ............. present in the air.
+14. Water falls to the Earth in the form of rain, or in the form of snow if the temperature is ..................
+15. The process in which water changes from a liquid state to water vapor due to heat is called ................
+
+**Second question:** What happens if:
+
+1. Animals completely stop reproducing?
+2. The mother cat did not give her milk to her young after their birth?
+3. The mother fish released very few eggs in open waters?
+4. The numbers of a certain species of animal continuously decrease without natural reserves to protect them?
+5. Animals were unable to reproduce safely inside the natural reserve?
+6. You were monitoring clouds from a location containing no «fixed reference point»?
+7. A lizard was exposed to direct sunlight on a warm summer day?
+8. There were no flowers in the life cycle of the Luffa plant?
+9. A human picked all Luffa fruits before leaving new seeds in the ground?
+10. The Luffa plant was exposed to extreme cold at the beginning of its growth stage (germination stage)?
+11. We covered a cup of hot water with a glass plate? (What will be observed on the bottom surface of the glass?)
+12. Water vapor in the air touched a very cold surface?
+13. The sun's heat was absent in nature?
+14. Air in the upper atmosphere was humid?
+
+61
 
 ## PDF page 62
 
+9
 
+**Third question:** Write what the following sentences indicate:
+
+1. Giant cameras floating in space taking pictures showing cloud movement and storm formation over entire countries and continents. ( )
+2. The process where Luffa plant life begins when appropriate conditions like warmth, water, and air become available. ( )
+3. The process of liquid water turning into water vapor by solar heat. ( )
+4. The continuous circular journey of water between sea, sky, and Earth. ( )
+5. The process where vapor turns into small water droplets due to air cooling. ( )
+6. The state in which water is present in the air but cannot be seen with the naked eye. ( )
+7. A continuous natural phenomenon in which water moves between Earth›s surface and the atmosphere in a repeated cycle. ( )
+
+**Fourth question:** Give reasons for the following:
+
+1. Fish lay a very large number of eggs.
+2. The mother cat gently cleans her babies bodies and feeds them milk after birth.
+3. The reproduction process is considered a very important process for every species of animal.
+4. Animals grow and their features change over time.
+5. Countries establish natural reserves like the White Desert reserve and Ras Mohamed reserve.
+6. Lizard activity decreases in cold weather?
+7. Migration of some birds like flamingos in the winter season?
+8. Why do water puddles in the street dry up after a few hours of sunshine?
+9. Why does the water level in a cup not decrease if it is tightly covered with a plastic wrap?
+
+62
 
 ## PDF page 63
 
