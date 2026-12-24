@@ -13657,11 +13657,18 @@
       },
       {
         "page": 18,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "verified"
       },
       {
         "page": 19,
@@ -13747,11 +13754,24 @@
       },
       {
         "page": 32,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "[line 23 / \"3. Water\"] | 3. Water (space after period) | 3.Water (no space after period) | mark (spacing only)",
+            "[line 36 / blank, after \"Share your ideas with the class.\"] | no dotted writing lines represented | 3 dotted writing lines in section 6 | count"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 33,
@@ -13847,11 +13867,18 @@
       },
       {
         "page": 48,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "verified"
       },
       {
         "page": 49,
@@ -14007,11 +14034,23 @@
       },
       {
         "page": 74,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "[line 31-33 / My Research dotted answer lines] | no answer lines represented | printed: Ask a question has 1 dotted line; Look for information has 2 (one after the colon plus one below); Organize what you find has 1 inline plus 4 full-width below | count"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 75,
@@ -14197,11 +14236,25 @@
       },
       {
         "page": 103,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "haiku",
+          "result": "differences",
+          "differences": [
+            "Line 15 \"Billie Wind\" matches the printed text, so no letter or word differences were found. The transcription omits the page's blank elements:",
+            "- [lines 15, 17, 19, 21 / answer lines] | no answer lines transcribed | 4 dotted answer lines printed (one under each question) | count",
+            "- [lines 5, 7, 9, 11 / picture number circles] | no blank circles transcribed | 4 empty circles printed above the pictures | missing text"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "haiku",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 104,
@@ -14259,7 +14312,13 @@
       }
     ],
     "pageMap": null,
-    "ocrPages": [],
+    "ocrPages": [
+      18,
+      32,
+      48,
+      74,
+      103
+    ],
     "sourceBlob": "54510aee9a68f37f9a1933fb3b54a2760fe9431a"
   },
   "grade-5/english/toddle/general/Look Say Cover Write Check organizer- Spelling Bee Round 1 Grade 5 List_432345.pdf": {
