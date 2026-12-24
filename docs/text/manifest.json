@@ -21346,7 +21346,7 @@
     "sha256": "d711c4120183d2bf534359ef95c1b6937a87ac8f66dd7976caabfa7cf04e002b",
     "version": 2,
     "textPath": "grade-5/mathematics/R01-2026-10-primary-5-math-el-moasser-october-monthly-tests.pdf.md",
-    "quality": "failed",
+    "quality": "check",
     "pages": [
       {
         "page": 1,
@@ -21358,39 +21358,97 @@
       },
       {
         "page": 2,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "differences",
+          "differences": [
+            "Every word, number and mark in the transcription matches the printed page. The only differences are the ruled answer lines, which the transcription leaves out:",
+            "Q1 blank | no line shown | short blank line after \"7.3 × 10 =\" | missing text (blank line)",
+            "Q2 blank | \"2 + + 0.03\" | \"2 + ______ + 0.03\", with a blank line between the two plus signs | missing text (blank line)",
+            "Q4 answer lines | none | 2 ruled lines under the question | count",
+            "Q5 blank | none | short blank line after \"0.836 – 0.604 =\" | missing text (blank line)",
+            "Q5 answer lines | none | 2 ruled lines | count",
+            "Q6 answer lines | none | 2 ruled lines | count",
+            "Q7 answer lines | none | 2 ruled lines | count"
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 3,
-        "quality": "failed",
-        "method": "native",
+        "quality": "check",
+        "method": "vision-llm",
         "reasons": [
-          "sparse"
-        ]
+          "image-diff",
+          "verify-ocr"
+        ],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "differences",
+          "differences": [
+            "Every printed word, letter and mark matches the transcription. The only differences are the answer blanks and answer lines, which the transcription leaves out:",
+            "- line 9 (1) | no blank | short blank line after \"is\" | count",
+            "- line 13 (2) | no blank after \"=\" | short blank line after \"=\" | count",
+            "- line 17 (3) | no blank after \"<\" | short blank line after \"<\" | count",
+            "- line 25 (4) | no answer lines | 2 ruled answer lines | count",
+            "- line 28 (5) | no blank after \"=\" or answer lines | short blank after \"=\" and 2 ruled answer lines | count",
+            "- line 31 (6) | no answer lines | 2 ruled answer lines | count",
+            "- line 33 (7) | no answer lines | 2 ruled answer lines | count",
+            "I ignored the watermarks."
+          ]
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "needs-review"
       },
       {
         "page": 4,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       },
       {
         "page": 5,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "imageCheck": {
+          "engine": "claude-cli",
+          "model": "sonnet",
+          "result": "none",
+          "differences": []
+        },
+        "engine": "claude-cli",
+        "model": "sonnet",
+        "ocrStatus": "verified"
       }
     ],
     "pageMap": null,
-    "ocrPages": [],
+    "ocrPages": [
+      2,
+      3,
+      4,
+      5
+    ],
     "sourceBlob": "a9fa957eca44d8335906e1d3e7bef33bfa8553ad"
   },
   "grade-5/mathematics/R02-2026-10-primary-5-math-october-revision-sheet.pdf": {
