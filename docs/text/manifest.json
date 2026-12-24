@@ -22119,16 +22119,13 @@
     "sha256": "0e5433427bf7aea8434c4d7bdf88f4eecd56c9c18e0b286206b5a0f316a1ed0c",
     "version": 2,
     "textPath": "grade-5/social-studies/A01-ministry-social-studies-grade-5-term-1-assessment-book.pdf.md",
-    "quality": "check",
+    "quality": "ok",
     "pages": [
       {
         "page": 1,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -22143,16 +22140,19 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "no-change"
+        }
       },
       {
         "page": 2,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -22168,7 +22168,13 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "no-change"
+        }
       },
       {
         "page": 3,
@@ -22314,12 +22320,9 @@
       },
       {
         "page": 19,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -22338,7 +22341,13 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "no-change"
+        }
       },
       {
         "page": 20,
@@ -22438,12 +22447,9 @@
       },
       {
         "page": 31,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -22464,7 +22470,13 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "no-change"
+        }
       },
       {
         "page": 32,
@@ -22495,12 +22507,9 @@
       },
       {
         "page": 35,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -22523,16 +22532,19 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "no-change"
+        }
       },
       {
         "page": 36,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -22549,7 +22561,13 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "corrected"
+        }
       },
       {
         "page": 37,
@@ -22571,12 +22589,9 @@
       },
       {
         "page": 39,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -22596,7 +22611,13 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "corrected"
+        }
       },
       {
         "page": 40,
@@ -22609,12 +22630,9 @@
       },
       {
         "page": 41,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -22633,7 +22651,13 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "no-change"
+        }
       },
       {
         "page": 42,
@@ -22646,12 +22670,9 @@
       },
       {
         "page": 43,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -22668,7 +22689,13 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "no-change"
+        }
       },
       {
         "page": 44,
@@ -22708,12 +22735,9 @@
       },
       {
         "page": 48,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -22727,16 +22751,19 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "no-change"
+        }
       },
       {
         "page": 49,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -22759,16 +22786,19 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "no-change"
+        }
       },
       {
         "page": 50,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -22787,7 +22817,13 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "no-change"
+        }
       },
       {
         "page": 51,
@@ -22827,12 +22863,9 @@
       },
       {
         "page": 55,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -22852,16 +22885,19 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "no-change"
+        }
       },
       {
         "page": 56,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -22878,7 +22914,13 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "no-change"
+        }
       },
       {
         "page": 57,
@@ -22900,12 +22942,9 @@
       },
       {
         "page": 59,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -22922,7 +22961,13 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "no-change"
+        }
       },
       {
         "page": 60,
@@ -22935,12 +22980,9 @@
       },
       {
         "page": 61,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -22959,16 +23001,19 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "no-change"
+        }
       },
       {
         "page": 62,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -22983,7 +23028,13 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "no-change"
+        }
       },
       {
         "page": 63,
@@ -23005,12 +23056,9 @@
       },
       {
         "page": 65,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -23023,16 +23071,19 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "no-change"
+        }
       },
       {
         "page": 66,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -23047,7 +23098,13 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "no-change"
+        }
       }
     ],
     "pageMap": null,
@@ -23119,16 +23176,13 @@
     "sha256": "6fc1db7102ae5dde9f17aa63590752063ff4d70c28f78ec9159d602cb625f8a4",
     "version": 2,
     "textPath": "grade-5/social-studies/B01-ministry-social-studies-grade-5-term-1.pdf.md",
-    "quality": "check",
+    "quality": "ok",
     "pages": [
       {
         "page": 1,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -23148,16 +23202,19 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "no-change"
+        }
       },
       {
         "page": 2,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -23174,16 +23231,19 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "no-change"
+        }
       },
       {
         "page": 3,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -23202,16 +23262,19 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "no-change"
+        }
       },
       {
         "page": 4,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -23226,7 +23289,13 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "corrected"
+        }
       },
       {
         "page": 5,
@@ -23245,12 +23314,9 @@
       },
       {
         "page": 6,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -23263,7 +23329,13 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "corrected"
+        }
       },
       {
         "page": 7,
@@ -23306,12 +23378,9 @@
       },
       {
         "page": 10,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -23327,16 +23396,19 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "no-change"
+        }
       },
       {
         "page": 11,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -23352,16 +23424,19 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "no-change"
+        }
       },
       {
         "page": 12,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -23373,16 +23448,19 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "corrected"
+        }
       },
       {
         "page": 13,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -23401,16 +23479,19 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "corrected"
+        }
       },
       {
         "page": 14,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -23435,16 +23516,19 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "corrected"
+        }
       },
       {
         "page": 15,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -23458,16 +23542,19 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "corrected"
+        }
       },
       {
         "page": 16,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -23483,16 +23570,19 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "corrected"
+        }
       },
       {
         "page": 17,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -23505,16 +23595,19 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "no-change"
+        }
       },
       {
         "page": 18,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -23531,16 +23624,19 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "no-change"
+        }
       },
       {
         "page": 19,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -23552,16 +23648,19 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "no-change"
+        }
       },
       {
         "page": 20,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -23574,16 +23673,19 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "no-change"
+        }
       },
       {
         "page": 21,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -23599,16 +23701,19 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "no-change"
+        }
       },
       {
         "page": 22,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -23630,16 +23735,19 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "corrected"
+        }
       },
       {
         "page": 23,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -23653,16 +23761,19 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "corrected"
+        }
       },
       {
         "page": 24,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -23675,16 +23786,19 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "no-change"
+        }
       },
       {
         "page": 25,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -23704,7 +23818,13 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "corrected"
+        }
       },
       {
         "page": 26,
@@ -23723,12 +23843,9 @@
       },
       {
         "page": 27,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -23742,16 +23859,19 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "corrected"
+        }
       },
       {
         "page": 28,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -23764,16 +23884,19 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "no-change"
+        }
       },
       {
         "page": 29,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -23791,16 +23914,19 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "no-change"
+        }
       },
       {
         "page": 30,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -23818,16 +23944,19 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "corrected"
+        }
       },
       {
         "page": 31,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -23838,16 +23967,19 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "no-change"
+        }
       },
       {
         "page": 32,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -23858,16 +23990,19 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "no-change"
+        }
       },
       {
         "page": 33,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -23884,16 +24019,19 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "corrected"
+        }
       },
       {
         "page": 34,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -23906,7 +24044,13 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "no-change"
+        }
       },
       {
         "page": 35,
@@ -23925,12 +24069,9 @@
       },
       {
         "page": 36,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -23955,16 +24096,19 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "no-change"
+        }
       },
       {
         "page": 37,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -24000,16 +24144,19 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "corrected"
+        }
       },
       {
         "page": 38,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -24028,16 +24175,19 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "no-change"
+        }
       },
       {
         "page": 39,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -24048,7 +24198,13 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "no-change"
+        }
       },
       {
         "page": 40,
@@ -24061,12 +24217,9 @@
       },
       {
         "page": 41,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -24078,16 +24231,19 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "corrected"
+        }
       },
       {
         "page": 42,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -24101,16 +24257,19 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "corrected"
+        }
       },
       {
         "page": 43,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -24124,7 +24283,13 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "no-change"
+        }
       },
       {
         "page": 44,
@@ -24158,12 +24323,9 @@
       },
       {
         "page": 46,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -24191,16 +24353,19 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "corrected"
+        }
       },
       {
         "page": 47,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -24213,7 +24378,13 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "no-change"
+        }
       },
       {
         "page": 48,
@@ -24226,12 +24397,9 @@
       },
       {
         "page": 49,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -24248,16 +24416,19 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "no-change"
+        }
       },
       {
         "page": 50,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -24271,16 +24442,19 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "corrected"
+        }
       },
       {
         "page": 51,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -24303,16 +24477,19 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "no-change"
+        }
       },
       {
         "page": 52,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -24336,7 +24513,13 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "corrected"
+        }
       },
       {
         "page": 53,
@@ -24355,12 +24538,9 @@
       },
       {
         "page": 54,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -24374,16 +24554,19 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "no-change"
+        }
       },
       {
         "page": 55,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -24395,16 +24578,19 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "corrected"
+        }
       },
       {
         "page": 56,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -24418,16 +24604,19 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "no-change"
+        }
       },
       {
         "page": 57,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -24440,16 +24629,19 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "no-change"
+        }
       },
       {
         "page": 58,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -24473,16 +24665,19 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "corrected"
+        }
       },
       {
         "page": 59,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -24495,16 +24690,19 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "no-change"
+        }
       },
       {
         "page": 60,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -24522,7 +24720,13 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "corrected"
+        }
       },
       {
         "page": 61,
@@ -24541,12 +24745,9 @@
       },
       {
         "page": 62,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -24559,7 +24760,13 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "no-change"
+        }
       },
       {
         "page": 63,
@@ -24578,12 +24785,9 @@
       },
       {
         "page": 64,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -24606,16 +24810,19 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "corrected"
+        }
       },
       {
         "page": 65,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -24641,16 +24848,19 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "corrected"
+        }
       },
       {
         "page": 66,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -24671,7 +24881,13 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "corrected"
+        }
       },
       {
         "page": 67,
@@ -24714,12 +24930,9 @@
       },
       {
         "page": 70,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -24735,16 +24948,19 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "no-change"
+        }
       },
       {
         "page": 71,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -24759,7 +24975,13 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "no-change"
+        }
       },
       {
         "page": 72,
@@ -24793,12 +25015,9 @@
       },
       {
         "page": 74,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -24812,16 +25031,19 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "no-change"
+        }
       },
       {
         "page": 75,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -24841,16 +25063,19 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "no-change"
+        }
       },
       {
         "page": 76,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -24869,16 +25094,19 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "no-change"
+        }
       },
       {
         "page": 77,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -24892,16 +25120,19 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "corrected"
+        }
       },
       {
         "page": 78,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -24916,7 +25147,13 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "corrected"
+        }
       },
       {
         "page": 79,
@@ -24980,12 +25217,9 @@
       },
       {
         "page": 83,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -25023,16 +25257,19 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "corrected"
+        }
       },
       {
         "page": 84,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -25045,16 +25282,19 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "no-change"
+        }
       },
       {
         "page": 85,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -25070,19 +25310,28 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "no-change"
+        }
       },
       {
         "page": 86,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-check-error",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "no-change"
+        }
       },
       {
         "page": 87,
@@ -25122,12 +25371,9 @@
       },
       {
         "page": 91,
-        "quality": "check",
+        "quality": "ok",
         "method": "vision-llm",
-        "reasons": [
-          "image-diff",
-          "verify-ocr"
-        ],
+        "reasons": [],
         "imageCheck": {
           "engine": "claude-cli",
           "model": "opus",
@@ -25150,7 +25396,13 @@
         },
         "engine": "claude-cli",
         "model": "opus",
-        "ocrStatus": "needs-review"
+        "ocrStatus": "source-reviewed",
+        "verifiedBy": "image",
+        "sourceReview": {
+          "date": "2026-12-24",
+          "dpi": 200,
+          "result": "corrected"
+        }
       },
       {
         "page": 92,
