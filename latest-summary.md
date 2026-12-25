@@ -4,6 +4,7 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 
 ## GRADE-6
 ### Recent Class Announcements
+- **2026-12-25 · english** — Re: Upcoming A Level Exams
 - **2026-12-24 · social-studies** — الاسبوع الخامس عشر / الصف السادس / دراسات اجتماعية
 - **2026-12-24 · science** — Weekly material covered
 - **2026-12-24 · mathematics** — Classwork & Homework Binder Submissions
@@ -15,7 +16,6 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 - **2026-12-14 · mathematics** — Homework Binder Check – Class 6G
 - **2026-12-12 · mathematics** — Weekly quiz 14 December
 - **2026-12-10 · science** — Weekly material covered
-- **2026-12-10 · arabic** — امتحان تجربة لمادة اللغة العربية يوم الثلاثاء 15/12
 
 ### Attachments Not Saved (file type not archived)
 - **english** — Crossing the Creek (video/mp4)
@@ -29,7 +29,7 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 ### Course Plan Item Counts
 - **prim6 G Arabic**: 38 items
 - **prim6 G Computer**: 22 items
-- **Prim6 G English AL**: 78 items
+- **Prim6 G English AL**: 76 items
 - **prim6 G English OL**: 3 items
 - **prim6 G Mathematics**: 52 items
 - **prim6 G Religion**: 4 items
@@ -65,8 +65,8 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 - **prim5 A Computer**: 21 items
 - **Prim5 A English AL**: 74 items
 - **prim5 A English OL**: 4 items
-- **prim5 A German**: 15 items
+- **prim5 A German**: 19 items
 - **prim5 A Mathematics**: 0 items
 - **prim5 A Religion**: 0 items
-- **Prim5 A Science**: 11 items
+- **Prim5 A Science**: 14 items
 - **Prim5 A Social Studies**: 14 items
