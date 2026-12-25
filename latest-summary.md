@@ -38,6 +38,7 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 
 ## GRADE-5
 ### Recent Class Announcements
+- **2026-12-25 · english** — Re: Upcoming A Level Mid Year Exams ([PDF](grade-5/english/toddle/announcements/2026-12/Grade 5 Mid Year Revision Sheet_773339.pdf))
 - **2026-12-24 · science** — Weekly Material Covered
 - **2026-12-24 · social-studies** — دراسات اجتماعية
 - **2026-12-20 · social-studies** — دراسات اجتماعية
@@ -49,7 +50,6 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 - **2026-12-15 · social-studies** — دراسات اجتماعية
 - **2026-12-15 · social-studies** — دراسات اجتماعية
 - **2026-12-13 · mathematics** — Weekly quiz 14 December
-- **2026-12-11 · english** — Grammar Quiz Next Tuesday
 
 ### Attachments Not Saved (file type not archived)
 - **english** — Unit 1 Week 1 Finding a Way (audio/mpeg)
