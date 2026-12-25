@@ -2,6 +2,18 @@
 
 Each HTML file contains its own code. The English fieldbooks and older assessment packs also embed their original page images; the new October subject summaries link to original school source files instead of embedding the PDFs. Download the individual file and open it in a browser.
 
+## Mid-year and end-of-term explanations (25 December 2026)
+
+Explanation-first pages: every topic in the exam scope taught from the school files, with choose-the-answer and true/false practice in each tab. Built with `python3 -I tools/build/explained-page.py tools/source/explained/*.json`; the parent notes inside each page list sources, printed-answer slips and anything left out.
+
+- Grade 5 · [English A Level mid-year exam explained](../grade-5/english/packs/mid-year-explained.html) (Paper 2 on Wednesday 30 December; Paper 1 date to be announced)
+- Grade 5 · [German first-term exam explained](../grade-5/german/packs/term-1-explained.html) (Tuesday 29 December)
+- Grade 5 · [ICT Term 1 explained](../grade-5/computer/packs/term-1-explained.html)
+- Grade 5 · [Professional Skills: the agricultural field explained](../grade-5/professional-skills/packs/agricultural-field-explained.html)
+- Grade 6 · [English mid-year exam explained](../grade-6/english/packs/mid-year-explained.html) (Paper 1 on Wednesday 30 December; Paper 2 date to be announced)
+- Grade 6 · [ICT Term 1 explained](../grade-6/computer/packs/term-1-explained.html)
+- Grade 6 · [Professional Skills: the agricultural field explained](../grade-6/professional-skills/packs/agricultural-field-explained.html)
+
 ## December test revision
 
 - Grade 5 · [Science revision: Chapters 3 to 6, test on Wednesday 2 December 2026](../grade-5/science/assessments/2026-12-02-monthly-review.html) ([sources and checks](provenance/grade-5/science/2026-12-02-monthly-review.md))

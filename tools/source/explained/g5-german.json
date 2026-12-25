@@ -1,0 +1,2710 @@
+{
+ "slug": "term-1-explained",
+ "outPath": "grade-5/german/packs/term-1-explained.html",
+ "grade": 5,
+ "profile": "jimmy",
+ "lang": "en",
+ "title": "German first-term exam explained (Primary 5)",
+ "exam": "German exam: Tuesday 29 December 2026, 8:00 to 9:30 (one and a half hours). The school list: Booklet pages 1 to 36 and 46 to 59, plus the Toddle revision sheet.",
+ "intro": "<p>This page explains everything in the German exam scope, one topic per tab: greetings, names, numbers and age, family, country and city, verbs and questions, farm animals with der/die/das, and colours. The last tab goes through the school revision sheet section by section with the school’s answers.</p><p>Read the cards first (press the speaker to hear them), then do the quiz. Every German word is followed by its English meaning in brackets. Page numbers are the numbers printed at the bottom of the booklet pages.</p>",
+ "sources": [
+  {
+   "id": "RS",
+   "path": "grade-5/german/toddle/general/Primary 5 German revision 1st Semester 2026-2027_392222.pdf",
+   "label": "Primary 5 German revision sheet, 1st semester"
+  },
+  {
+   "id": "RMA",
+   "path": "grade-5/german/toddle/model-answers/Model answer Primary 5 German revision 1st Semester 2026-2027_392221.pdf",
+   "label": "Revision sheet – school model answer"
+  },
+  {
+   "id": "BMA",
+   "path": "grade-5/german/toddle/model-answers/Model answer 5 German primary 5 Booklet -2026 - 2027 - 1st Semester_536469.pdf",
+   "label": "Mini Deutsch 5 booklet – school model answer (printed = booklet page)"
+  },
+  {
+   "id": "BK",
+   "path": "grade-5/german/B01-booklet-term1.pdf",
+   "label": "Mini Deutsch 5 booklet (photographed copy)"
+  },
+  {
+   "id": "OCTM",
+   "path": "grade-5/german/toddle/october-model-answers.pdf",
+   "label": "October revision – school model answer"
+  },
+  {
+   "id": "NOVM",
+   "path": "grade-5/german/toddle/Primary 5 November - Model answer_951352.pdf",
+   "label": "November revision – school model answer"
+  }
+ ],
+ "tabs": [
+  {
+   "id": "greetings",
+   "title": "Greetings",
+   "learn": [
+    {
+     "h": "Saying hello",
+     "html": "<p>A <b>greeting</b> is what you say when you meet someone. German has a greeting for each time of day. The booklet shows a boy waving in the morning sun, the midday sun and the evening sky.</p><ul><li><span lang=\"de\">Hi</span> (hi) / <span lang=\"de\">Hallo</span> (hello)</li><li><span lang=\"de\">Grüß dich!</span> (hi! – a friendly hello)</li><li><span lang=\"de\">Guten Morgen</span> (good morning) – the picture shows the morning sun</li><li><span lang=\"de\">Guten Tag</span> (good day, hello) – the picture shows the sun high in the sky</li><li><span lang=\"de\">Guten Abend</span> (good evening) – the picture shows the evening sky</li></ul>",
+     "example": "<p>From the booklet, <span lang=\"de\">Übung</span> 8: <span lang=\"de\">Ali: Guten Abend! – Omar: Guten Abend!</span> (Ali: Good evening! – Omar: Good evening!)</p><p>When someone greets you, you can answer with the same greeting.</p>",
+     "src": [
+      {
+       "s": "BMA",
+       "pdf": 7,
+       "printed": 6
+      },
+      {
+       "s": "BMA",
+       "pdf": 10,
+       "printed": 9
+      }
+     ]
+    },
+    {
+     "h": "Saying goodbye",
+     "html": "<p>The booklet page <i><span lang=\"de\">Abschied</span></i> (saying goodbye) has two pictures. One shows a boy at night with the moon, the other a boy walking away.</p><ul><li><span lang=\"de\">Gute Nacht</span> (good night) – you say it at night, before sleeping</li><li><span lang=\"de\">Tschüss</span> (bye) – the sheet also writes it <span lang=\"de\">Tschüs</span></li><li><span lang=\"de\">Auf Wiedersehen</span> (goodbye)</li></ul>",
+     "example": "<p>From the booklet, <span lang=\"de\">Übung</span> 8: <span lang=\"de\">Omar: Tschüss, Ali! – Ali: Tschüss, Omar!</span> (Omar: Bye, Ali! – Ali: Bye, Omar!)</p><p>Say goodbye back and add the other person's name.</p>",
+     "src": [
+      {
+       "s": "BMA",
+       "pdf": 8,
+       "printed": 7
+      },
+      {
+       "s": "BMA",
+       "pdf": 10,
+       "printed": 9
+      }
+     ]
+    },
+    {
+     "h": "Asking how someone is",
+     "html": "<p>To ask how someone is, say <span lang=\"de\">Wie geht es dir?</span> (How are you?) or the short form <span lang=\"de\">Wie geht’s dir?</span> (How are you?). The revision sheet also uses <span lang=\"de\">Wie geht es?</span> and <span lang=\"de\">Wie geht’s?</span> with the same meaning.</p><p>The booklet sorts the answers under three faces: happy, OK and sad.</p><ul><li>Happy: <span lang=\"de\">Danke, prima</span> (thanks, great), <span lang=\"de\">Danke, toll</span> (thanks, great), <span lang=\"de\">Danke, super</span> (thanks, super)</li><li>OK: <span lang=\"de\">Danke, gut</span> (thanks, good), <span lang=\"de\">Danke, es geht</span> (thanks, it’s OK), <span lang=\"de\">OK</span> (OK)</li><li>Sad: <span lang=\"de\">Schlecht</span> (bad), <span lang=\"de\">Nicht gut</span> (not good)</li></ul>",
+     "example": "<p>From the booklet, <span lang=\"de\">Übung</span> 34: <span lang=\"de\">Omar: Wie geht es, Hassan? – Hassan: Danke, prima / gut.</span> (Omar: How are you, Hassan? – Hassan: Thanks, great / good.)</p>",
+     "src": [
+      {
+       "s": "BMA",
+       "pdf": 11,
+       "printed": 10
+      }
+     ]
+    },
+    {
+     "h": "Yes or no about how you feel",
+     "html": "<p>The October sheet asks how you feel with a yes/no question. <span lang=\"de\">Geht es dir gut?</span> (Are you well?) <span lang=\"de\">Geht es dir schlecht?</span> (Are you feeling bad?)</p><p>Answer <span lang=\"de\">Ja</span> (yes) if the question matches your feeling. Answer <span lang=\"de\">Nein</span> (no) if it does not.</p>",
+     "example": "<p>School key: <span lang=\"de\">Geht es dir gut? – Nein, schlecht.</span> (Are you well? – No, bad.) and <span lang=\"de\">Geht es dir schlecht? – Ja, schlecht.</span> (Are you feeling bad? – Yes, bad.)</p>",
+     "src": [
+      {
+       "s": "OCTM",
+       "pdf": 1,
+       "printed": 1
+      }
+     ]
+    },
+    {
+     "h": "A whole greeting dialogue",
+     "html": "<p>Exam dialogues start with a greeting, then ask names and how you are, and end with goodbye. Read the line after each gap: it tells you what the gap must be.</p>",
+     "example": "<p>From the booklet, <span lang=\"de\">Übung</span> 21:</p><ul><li><span lang=\"de\">Mark: Guten Morgen!</span> (Good morning!)</li><li><span lang=\"de\">Peter: Guten Morgen!</span></li><li><span lang=\"de\">Mark: Wie heißt du?</span> (What is your name?)</li><li><span lang=\"de\">Peter: Ich heiße Peter, und du?</span> (My name is Peter, and you?)</li><li><span lang=\"de\">Mark: Ich heiße Mark. Wie geht es, Peter?</span> (My name is Mark. How are you, Peter?)</li><li><span lang=\"de\">Peter: Danke, gut.</span> (Thanks, good.)</li><li><span lang=\"de\">Mark: Wie alt bist du?</span> (How old are you?)</li><li><span lang=\"de\">Peter: Ich bin 10 Jahre alt.</span> (I am 10 years old.)</li><li><span lang=\"de\">Mark: Tschüss, Peter! – Peter: Tschüss, Mark!</span> (Bye, Peter! – Bye, Mark!)</li></ul>",
+     "src": [
+      {
+       "s": "BMA",
+       "pdf": 26,
+       "printed": 25
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "gr-1",
+     "type": "mcq",
+     "q": "Which greeting goes with the evening picture?",
+     "options": [
+      "<span lang=\"de\">Guten Morgen</span>",
+      "<span lang=\"de\">Guten Abend</span>",
+      "<span lang=\"de\">Guten Tag</span>"
+     ],
+     "answer": 1,
+     "why": "The booklet puts <span lang=\"de\">Guten Abend</span> (good evening) under the evening sky.",
+     "card": 0,
+     "src": [
+      {
+       "s": "BMA",
+       "pdf": 7,
+       "printed": 6
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "gr-2",
+     "type": "mcq",
+     "q": "Which word does not fit? <span lang=\"de\">Tschüss</span> – <span lang=\"de\">Grüß dich</span> – <span lang=\"de\">Hallo</span> – <span lang=\"de\">Hi</span>",
+     "options": [
+      "<span lang=\"de\">Tschüss</span>",
+      "<span lang=\"de\">Grüß dich</span>",
+      "<span lang=\"de\">Hallo</span>",
+      "<span lang=\"de\">Hi</span>"
+     ],
+     "answer": 0,
+     "why": "<span lang=\"de\">Tschüss</span> means bye; the other three say hello. (School key, Section VII no. 5)",
+     "card": 1,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 11,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "gr-3",
+     "type": "mcq",
+     "q": "Which word does not fit? <span lang=\"de\">Morgen</span> – <span lang=\"de\">super</span> – <span lang=\"de\">Tag</span> – <span lang=\"de\">Abend</span>",
+     "options": [
+      "<span lang=\"de\">Morgen</span>",
+      "<span lang=\"de\">super</span>",
+      "<span lang=\"de\">Tag</span>",
+      "<span lang=\"de\">Abend</span>"
+     ],
+     "answer": 1,
+     "why": "<span lang=\"de\">Morgen, Tag, Abend</span> are times of day from the greetings; <span lang=\"de\">super</span> means great. (School key, VII no. 4)",
+     "card": 0,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 11,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "gr-4",
+     "type": "mcq",
+     "q": "Which word does not fit? <span lang=\"de\">super</span> – <span lang=\"de\">toll</span> – <span lang=\"de\">schlecht</span> – <span lang=\"de\">prima</span>",
+     "options": [
+      "<span lang=\"de\">super</span>",
+      "<span lang=\"de\">toll</span>",
+      "<span lang=\"de\">schlecht</span>",
+      "<span lang=\"de\">prima</span>"
+     ],
+     "answer": 2,
+     "why": "<span lang=\"de\">schlecht</span> means bad; the others mean great. (School key, VII no. 17)",
+     "card": 2,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 11,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "gr-5",
+     "type": "mcq",
+     "q": "<span lang=\"de\">Wie geht’s? – Danke, ( … ).</span> Which word fits?",
+     "options": [
+      "<span lang=\"de\">gut</span>",
+      "<span lang=\"de\">rot</span>",
+      "<span lang=\"de\">grau</span>"
+     ],
+     "answer": 0,
+     "why": "<span lang=\"de\">Danke, gut</span> means thanks, good; <span lang=\"de\">rot</span> and <span lang=\"de\">grau</span> are colours. (School key, V no. 25)",
+     "card": 2,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 9,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "gr-6",
+     "type": "mcq",
+     "q": "( … ) <span lang=\"de\">geht es?</span> – <span lang=\"de\">Danke, gut.</span>",
+     "options": [
+      "<span lang=\"de\">Wer</span>",
+      "<span lang=\"de\">Wie</span>",
+      "<span lang=\"de\">Wo</span>"
+     ],
+     "answer": 1,
+     "why": "<span lang=\"de\">Wie geht es?</span> means how are you? (School key, V no. 4)",
+     "card": 2,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 9,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "gr-7",
+     "type": "mcq",
+     "q": "Someone says <span lang=\"de\">Tschüs!</span> What is the best answer?",
+     "options": [
+      "<span lang=\"de\">Auf Wiedersehen!</span>",
+      "<span lang=\"de\">Ja, aus Italien.</span>",
+      "<span lang=\"de\">Aus Italien.</span>"
+     ],
+     "answer": 0,
+     "why": "You answer a goodbye with a goodbye. (School key, Section VIII)",
+     "card": 1,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 12,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "gr-8",
+     "type": "mcq",
+     "q": "Someone says <span lang=\"de\">Guten Abend!</span> What is the best answer?",
+     "options": [
+      "<span lang=\"de\">Nein, das ist eine Ziege.</span>",
+      "<span lang=\"de\">In Gisa.</span>",
+      "<span lang=\"de\">Grüß dich!</span>"
+     ],
+     "answer": 2,
+     "why": "You answer a greeting with a greeting. (School key, Section VIII)",
+     "card": 0,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 12,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "gr-9",
+     "type": "mcq",
+     "q": "<span lang=\"de\">Geht es dir gut?</span> – ( … ), <span lang=\"de\">schlecht.</span>",
+     "options": [
+      "<span lang=\"de\">Ja</span>",
+      "<span lang=\"de\">Nein</span>",
+      "<span lang=\"de\">Nicht</span>"
+     ],
+     "answer": 1,
+     "why": "The person feels bad, so the answer to are you well? is <span lang=\"de\">Nein</span> (no). (School key, October sheet no. 21)",
+     "card": 3,
+     "src": [
+      {
+       "s": "OCTM",
+       "pdf": 1,
+       "printed": 1
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "gr-10",
+     "type": "tf",
+     "q": "<span lang=\"de\">Gute Nacht</span> is what you say at night, before sleeping.",
+     "answer": true,
+     "why": "The booklet shows <span lang=\"de\">Gute Nacht</span> with a night picture and the moon.",
+     "card": 1,
+     "src": [
+      {
+       "s": "BMA",
+       "pdf": 8,
+       "printed": 7
+      }
+     ],
+     "key": "book"
+    }
+   ]
+  },
+  {
+   "id": "names",
+   "title": "Names",
+   "learn": [
+    {
+     "h": "Three ways to ask a name",
+     "html": "<p>The booklet teaches three questions that all ask for a name.</p><ul><li><span lang=\"de\">Wer bist du?</span> (Who are you?) → <span lang=\"de\">Ich bin Petra.</span> (I am Petra.)</li><li><span lang=\"de\">Wie heißt du?</span> (What is your name? – word for word: how are you called?) → <span lang=\"de\">Ich heiße Anna.</span> (My name is Anna. – word for word: I am called Anna.)</li><li><span lang=\"de\">Wie ist dein Name?</span> (What is your name?) → <span lang=\"de\">Mein Name ist Susi.</span> (My name is Susi.)</li></ul><p>Rule: answer with the partner of the verb in the question. <span lang=\"de\">bist</span> → <span lang=\"de\">bin</span>, <span lang=\"de\">heißt</span> → <span lang=\"de\">heiße</span>, <span lang=\"de\">ist dein Name</span> → <span lang=\"de\">Mein Name ist</span>.</p>",
+     "example": "<p>From the booklet, <span lang=\"de\">Übung</span> 1: <span lang=\"de\">Wer bist du? – Ich bin Frank.</span> <span lang=\"de\">Wie heißt du? – Ich heiße Anna.</span> <span lang=\"de\">Wie ist dein Name? – Mein Name ist Mark.</span></p>",
+     "src": [
+      {
+       "s": "BMA",
+       "pdf": 3,
+       "printed": 2
+      },
+      {
+       "s": "BMA",
+       "pdf": 4,
+       "printed": 3
+      }
+     ]
+    },
+    {
+     "h": "Frau and Herr",
+     "html": "<p>The booklet page shows an arrow <i><span lang=\"de\">Frau</span></i> pointing to a woman and an arrow <i><span lang=\"de\">Herr</span></i> pointing to a man.</p><ul><li><span lang=\"de\">Frau</span> (Mrs or Ms – used before a woman’s name)</li><li><span lang=\"de\">Herr</span> (Mr – used before a man’s name)</li></ul>",
+     "example": "<p>School key, October sheet: <span lang=\"de\">Ich heiße Frau Maria.</span> <span lang=\"de\">Ich heiße Herr Hans.</span> <span lang=\"de\">Mein Name ist Herr Adel.</span> <span lang=\"de\">Meine Tante heißt Frau Maya.</span> (My aunt is called Mrs Maya.)</p>",
+     "src": [
+      {
+       "s": "BMA",
+       "pdf": 3,
+       "printed": 2
+      },
+      {
+       "s": "OCTM",
+       "pdf": 1,
+       "printed": 1
+      }
+     ]
+    },
+    {
+     "h": "Yes/no questions about the name",
+     "html": "<p>A <b>yes/no question</b> is a question you answer with <span lang=\"de\">Ja</span> (yes) or <span lang=\"de\">Nein</span> (no). In German it starts with the verb.</p><ul><li><span lang=\"de\">Bist du Tom?</span> (Are you Tom?)</li><li><span lang=\"de\">Heißt du Tom?</span> (Is your name Tom?)</li><li><span lang=\"de\">Ist dein Name Mariam?</span> (Is your name Mariam?)</li></ul><p>Answers: <span lang=\"de\">Ja, ich bin Tom.</span> (Yes, I am Tom.) <span lang=\"de\">Nein, ich heiße Peter.</span> (No, my name is Peter.) <span lang=\"de\">Nein, ich heiße nicht Tom.</span> (No, my name is not Tom.) The word <span lang=\"de\">nicht</span> (not) comes after the verb.</p>",
+     "example": "<p>From the booklet, <span lang=\"de\">Übung</span> 13: <span lang=\"de\">Bist du Frank? – Nein, ich bin Tom.</span> <span lang=\"de\">Ist dein Name Mariam? – Nein, mein Name ist Aya.</span> <span lang=\"de\">Bist du Monika? – Ja, ich bin Monika.</span></p>",
+     "src": [
+      {
+       "s": "BMA",
+       "pdf": 15,
+       "printed": 14
+      },
+      {
+       "s": "BMA",
+       "pdf": 16,
+       "printed": 15
+      }
+     ]
+    },
+    {
+     "h": "Who is that?",
+     "html": "<p>To ask about another person, point and say <span lang=\"de\">Wer ist das?</span> (Who is that?) The answer is <span lang=\"de\">Das ist …</span> (That is …).</p><p>As a yes/no question: <span lang=\"de\">Ist das Hana?</span> (Is that Hana?)</p>",
+     "example": "<p>School key, Section III: <span lang=\"de\">Das ist Nada.</span> → <span lang=\"de\">Wer ist das?</span> and <span lang=\"de\">Ja, das ist Hana.</span> → <span lang=\"de\">Ist das Hana?</span></p>",
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 4,
+       "printed": null
+      }
+     ]
+    },
+    {
+     "h": "Making a question from an answer",
+     "html": "<p>Section III of the revision sheet gives you an answer and you write the question. First look at the start of the answer.</p><ul><li>Answer starts with <span lang=\"de\">Ja</span>: copy the answer as a question with the verb first. <span lang=\"de\">Ja, ich heiße Adam.</span> → <span lang=\"de\">Heißt du Adam?</span></li><li>Answer starts with <span lang=\"de\">Nein</span> and gives a new name: ask about a <i>different</i> name. <span lang=\"de\">Nein, ich heiße Amira.</span> → <span lang=\"de\">Heißt du Hana?</span> (the school writes “any name”)</li><li>No <span lang=\"de\">Ja</span>/<span lang=\"de\">Nein</span>: use a question word. <span lang=\"de\">Ich heiße Walaa.</span> → <span lang=\"de\">Wie heißt du?</span></li></ul>",
+     "example": "<p>School key, November sheet: <span lang=\"de\">Ja, ich heiße Adam.</span> → <span lang=\"de\">Heißt du Adam?</span>; <span lang=\"de\">Nein, ich heiße Amira.</span> → <span lang=\"de\">Heißt du Hana?</span> (any name).</p>",
+     "src": [
+      {
+       "s": "NOVM",
+       "pdf": 2,
+       "printed": 2
+      },
+      {
+       "s": "RMA",
+       "pdf": 4,
+       "printed": null
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "nm-1",
+     "type": "mcq",
+     "q": "( … ) <span lang=\"de\">bist du?</span> – <span lang=\"de\">Ich bin Ahmed.</span>",
+     "options": [
+      "<span lang=\"de\">Wer</span>",
+      "<span lang=\"de\">Wie</span>",
+      "<span lang=\"de\">Wo</span>"
+     ],
+     "answer": 0,
+     "why": "<span lang=\"de\">Wer bist du?</span> means who are you? (School key, V no. 1)",
+     "card": 0,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 9,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "nm-2",
+     "type": "mcq",
+     "q": "( … ) <span lang=\"de\">ist dein Name?</span> – <span lang=\"de\">Mein Name ist Monika.</span>",
+     "options": [
+      "<span lang=\"de\">Wer</span>",
+      "<span lang=\"de\">Wie</span>",
+      "<span lang=\"de\">Wo</span>"
+     ],
+     "answer": 1,
+     "why": "<span lang=\"de\">Wie ist dein Name?</span> means what is your name? (School key, V no. 2)",
+     "card": 0,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 9,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "nm-3",
+     "type": "mcq",
+     "q": "( … ) <span lang=\"de\">heißt du?</span> – <span lang=\"de\">Ich heiße Salma.</span>",
+     "options": [
+      "<span lang=\"de\">Wer</span>",
+      "<span lang=\"de\">Wie</span>",
+      "<span lang=\"de\">Wo</span>"
+     ],
+     "answer": 1,
+     "why": "<span lang=\"de\">Wie heißt du?</span> means what is your name? (School key, V no. 3)",
+     "card": 0,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 9,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "nm-4",
+     "type": "mcq",
+     "q": "Answer: <span lang=\"de\">Ich bin Amr.</span> Which question fits?",
+     "options": [
+      "<span lang=\"de\">Wer bist du?</span>",
+      "<span lang=\"de\">Wie alt bist du?</span>",
+      "<span lang=\"de\">Wo wohnst du?</span>"
+     ],
+     "answer": 0,
+     "why": "<span lang=\"de\">Ich bin Amr</span> answers <span lang=\"de\">Wer bist du?</span> (who are you?). (School key, III no. 1)",
+     "card": 0,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 4,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "nm-5",
+     "type": "mcq",
+     "q": "Answer: <span lang=\"de\">Nein, ich heiße nicht Omar.</span> Which question fits?",
+     "options": [
+      "<span lang=\"de\">Wie heißt du?</span>",
+      "<span lang=\"de\">Wer ist das?</span>",
+      "<span lang=\"de\">Heißt du Omar?</span>"
+     ],
+     "answer": 2,
+     "why": "An answer with <span lang=\"de\">Nein</span> needs a yes/no question that starts with the verb. (School key, III no. 13)",
+     "card": 2,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 4,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "nm-6",
+     "type": "mcq",
+     "q": "Answer: <span lang=\"de\">Ja, ich heiße Omar.</span> Which question fits?",
+     "options": [
+      "<span lang=\"de\">Wo wohnst du?</span>",
+      "<span lang=\"de\">Wie heißt du?</span>",
+      "<span lang=\"de\">Heißt du Omar?</span>"
+     ],
+     "answer": 2,
+     "why": "An answer with <span lang=\"de\">Ja</span> needs a yes/no question. The printed key says <span lang=\"de\">Wie heißt du?</span>, which is a slip; the November key uses this pattern (<span lang=\"de\">Heißt du Adam?</span>).",
+     "card": 4,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 4,
+       "printed": null
+      },
+      {
+       "s": "NOVM",
+       "pdf": 2,
+       "printed": 2
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "nm-7",
+     "type": "mcq",
+     "q": "<span lang=\"de\">Bist du Frank?</span> Which answer fits?",
+     "options": [
+      "<span lang=\"de\">Danke, prima.</span>",
+      "<span lang=\"de\">Nein, ich bin Tom.</span>",
+      "<span lang=\"de\">Ich bin Nina.</span>"
+     ],
+     "answer": 1,
+     "why": "A yes/no question is answered with <span lang=\"de\">Ja</span> or <span lang=\"de\">Nein</span>. (School key, booklet <span lang=\"de\">Übung</span> 13)",
+     "card": 2,
+     "src": [
+      {
+       "s": "BMA",
+       "pdf": 16,
+       "printed": 15
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "nm-8",
+     "type": "tf",
+     "q": "In the October sheet, the right word in <span lang=\"de\">Ich heiße ( … ) Maria</span> is <span lang=\"de\">Frau</span>.",
+     "answer": true,
+     "why": "Maria is a woman’s name, so it takes <span lang=\"de\">Frau</span>. (School key, October no. 11)",
+     "card": 1,
+     "src": [
+      {
+       "s": "OCTM",
+       "pdf": 1,
+       "printed": 1
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "nm-9",
+     "type": "tf",
+     "q": "<span lang=\"de\">Herr</span> is the word used before a man’s name.",
+     "answer": true,
+     "why": "The booklet arrow <span lang=\"de\">Herr</span> points to the man.",
+     "card": 1,
+     "src": [
+      {
+       "s": "BMA",
+       "pdf": 3,
+       "printed": 2
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "nm-10",
+     "type": "mcq",
+     "q": "Answer: <span lang=\"de\">Das ist Nada.</span> Which question fits?",
+     "options": [
+      "<span lang=\"de\">Wie heißt du?</span>",
+      "<span lang=\"de\">Wer ist das?</span>",
+      "<span lang=\"de\">Wer bist du?</span>"
+     ],
+     "answer": 1,
+     "why": "<span lang=\"de\">Das ist Nada</span> (that is Nada) answers <span lang=\"de\">Wer ist das?</span> (who is that?). (School key, III no. 5)",
+     "card": 3,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 4,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    }
+   ]
+  },
+  {
+   "id": "numbers",
+   "title": "Numbers & age",
+   "learn": [
+    {
+     "h": "Numbers 0 to 12",
+     "html": "<p>The booklet page <span lang=\"de\">die Zahlen</span> (the numbers) shows each digit with its German word.</p><table><tr><th>number</th><th>German</th></tr><tr><td>0</td><td><span lang=\"de\">null</span></td></tr><tr><td>1</td><td><span lang=\"de\">eins</span></td></tr><tr><td>2</td><td><span lang=\"de\">zwei</span></td></tr><tr><td>3</td><td><span lang=\"de\">drei</span></td></tr><tr><td>4</td><td><span lang=\"de\">vier</span></td></tr><tr><td>5</td><td><span lang=\"de\">fünf</span></td></tr><tr><td>6</td><td><span lang=\"de\">sechs</span></td></tr><tr><td>7</td><td><span lang=\"de\">sieben</span></td></tr><tr><td>8</td><td><span lang=\"de\">acht</span></td></tr><tr><td>9</td><td><span lang=\"de\">neun</span></td></tr><tr><td>10</td><td><span lang=\"de\">zehn</span></td></tr><tr><td>11</td><td><span lang=\"de\">elf</span></td></tr><tr><td>12</td><td><span lang=\"de\">zwölf</span></td></tr></table>",
+     "example": "<p>From the booklet, <span lang=\"de\">Übung</span> 17: the picture 5 is <span lang=\"de\">fünf</span>, 1 is <span lang=\"de\">eins</span>, 12 is <span lang=\"de\">zwölf</span>.</p>",
+     "src": [
+      {
+       "s": "BMA",
+       "pdf": 19,
+       "printed": 18
+      },
+      {
+       "s": "BMA",
+       "pdf": 21,
+       "printed": 20
+      }
+     ]
+    },
+    {
+     "h": "Numbers 13 to 20",
+     "html": "<p>Numbers 13 to 19 are a small number + <span lang=\"de\">zehn</span> (ten). <span lang=\"de\">drei</span> + <span lang=\"de\">zehn</span> = <span lang=\"de\">dreizehn</span> (13).</p><p>Learn two spellings carefully: <span lang=\"de\">sechzehn</span> (16) and <span lang=\"de\">siebzehn</span> (17) are shorter than <span lang=\"de\">sechs</span> and <span lang=\"de\">sieben</span>. The booklet marks the n in <span lang=\"de\">neunzehn</span> in red: do not forget it.</p><table><tr><th>number</th><th>German</th></tr><tr><td>13</td><td><span lang=\"de\">dreizehn</span></td></tr><tr><td>14</td><td><span lang=\"de\">vierzehn</span></td></tr><tr><td>15</td><td><span lang=\"de\">fünfzehn</span></td></tr><tr><td>16</td><td><span lang=\"de\">sechzehn</span></td></tr><tr><td>17</td><td><span lang=\"de\">siebzehn</span></td></tr><tr><td>18</td><td><span lang=\"de\">achtzehn</span></td></tr><tr><td>19</td><td><span lang=\"de\">neunzehn</span></td></tr><tr><td>20</td><td><span lang=\"de\">zwanzig</span></td></tr></table>",
+     "example": "<p>From the booklet, <span lang=\"de\">Übung</span> 24: 16 is <span lang=\"de\">sechzehn</span>, 19 is <span lang=\"de\">neunzehn</span>, 20 is <span lang=\"de\">zwanzig</span>.</p>",
+     "src": [
+      {
+       "s": "BMA",
+       "pdf": 28,
+       "printed": 27
+      },
+      {
+       "s": "BMA",
+       "pdf": 30,
+       "printed": 29
+      }
+     ]
+    },
+    {
+     "h": "Counting in order",
+     "html": "<p><span lang=\"de\">Übung</span> 25 asks you to fill the missing numbers in a row. Say the row out loud and listen for the gap.</p>",
+     "example": "<p>School key: <span lang=\"de\">eins – zwei – drei – vier – fünf – sechs – sieben – acht – neun – zehn</span> and <span lang=\"de\">elf – zwölf – dreizehn – vierzehn – fünfzehn – sechzehn – siebzehn – achtzehn – neunzehn – zwanzig</span>.</p>",
+     "src": [
+      {
+       "s": "BMA",
+       "pdf": 31,
+       "printed": 30
+      }
+     ]
+    },
+    {
+     "h": "Plus and minus",
+     "html": "<p><span lang=\"de\">Übung</span> 26 uses sums. <span lang=\"de\">plus</span> (plus), <span lang=\"de\">minus</span> (minus), <span lang=\"de\">ist</span> (is, equals).</p>",
+     "example": "<p>School key: <span lang=\"de\">Drei plus neun ist zwölf.</span> (3 + 9 = 12) <span lang=\"de\">Zehn minus drei ist sieben.</span> (10 − 3 = 7) <span lang=\"de\">Zwanzig minus sechs ist vierzehn.</span> (20 − 6 = 14)</p>",
+     "src": [
+      {
+       "s": "BMA",
+       "pdf": 31,
+       "printed": 30
+      }
+     ]
+    },
+    {
+     "h": "Asking someone’s age",
+     "html": "<p>Ask <span lang=\"de\">Wie alt bist du?</span> (How old are you?) Answer <span lang=\"de\">Ich bin 9 Jahre alt.</span> (I am 9 years old.) The pattern is <span lang=\"de\">Ich bin</span> + number + <span lang=\"de\">Jahre alt</span>.</p><p>Yes/no version: <span lang=\"de\">Bist du 10 Jahre alt?</span> (Are you 10 years old?) → <span lang=\"de\">Ja, ich bin 10 Jahre alt.</span> (Yes, I am 10 years old.) or <span lang=\"de\">Nein, ich bin 11 Jahre alt.</span> (No, I am 11 years old.)</p><p>A short answer is also possible: <span lang=\"de\">Ich bin dreizehn.</span> (I am thirteen.)</p>",
+     "example": "<p>From the booklet, <span lang=\"de\">Übung</span> 19: <span lang=\"de\">Bist du elf Jahre alt? – Ja, ich bin 11 Jahre alt.</span> <span lang=\"de\">Bist du neun Jahre alt? – Nein, ich bin 11 Jahre alt.</span></p>",
+     "src": [
+      {
+       "s": "BMA",
+       "pdf": 22,
+       "printed": 21
+      },
+      {
+       "s": "BMA",
+       "pdf": 24,
+       "printed": 23
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "zn-1",
+     "type": "mcq",
+     "q": "<span lang=\"de\">Drei plus neun ist …</span>",
+     "options": [
+      "<span lang=\"de\">zwölf</span>",
+      "<span lang=\"de\">dreizehn</span>",
+      "<span lang=\"de\">elf</span>"
+     ],
+     "answer": 0,
+     "why": "3 + 9 = 12 = <span lang=\"de\">zwölf</span>. (School key, <span lang=\"de\">Übung</span> 26 no. 1)",
+     "card": 3,
+     "src": [
+      {
+       "s": "BMA",
+       "pdf": 31,
+       "printed": 30
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "zn-2",
+     "type": "mcq",
+     "q": "<span lang=\"de\">Zehn minus drei ist …</span>",
+     "options": [
+      "<span lang=\"de\">sieben</span>",
+      "<span lang=\"de\">sechs</span>",
+      "<span lang=\"de\">acht</span>"
+     ],
+     "answer": 0,
+     "why": "10 − 3 = 7 = <span lang=\"de\">sieben</span>. (School key, <span lang=\"de\">Übung</span> 26 no. 3)",
+     "card": 3,
+     "src": [
+      {
+       "s": "BMA",
+       "pdf": 31,
+       "printed": 30
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "zn-3",
+     "type": "mcq",
+     "q": "<span lang=\"de\">Neun plus acht ist …</span>",
+     "options": [
+      "<span lang=\"de\">sechzehn</span>",
+      "<span lang=\"de\">siebzehn</span>",
+      "<span lang=\"de\">achtzehn</span>"
+     ],
+     "answer": 1,
+     "why": "9 + 8 = 17 = <span lang=\"de\">siebzehn</span>. (School key, <span lang=\"de\">Übung</span> 26 no. 6)",
+     "card": 3,
+     "src": [
+      {
+       "s": "BMA",
+       "pdf": 31,
+       "printed": 30
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "zn-4",
+     "type": "mcq",
+     "q": "Which number is <span lang=\"de\">fünfzehn</span>?",
+     "options": [
+      "14",
+      "15",
+      "5"
+     ],
+     "answer": 1,
+     "why": "<span lang=\"de\">fünf</span> + <span lang=\"de\">zehn</span> = 15, as on the booklet number page.",
+     "card": 1,
+     "src": [
+      {
+       "s": "BMA",
+       "pdf": 28,
+       "printed": 27
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "zn-5",
+     "type": "mcq",
+     "q": "Which word does not fit? <span lang=\"de\">Ja</span> – <span lang=\"de\">zwölf</span> – <span lang=\"de\">fünfzehn</span> – <span lang=\"de\">zwanzig</span>",
+     "options": [
+      "<span lang=\"de\">Ja</span>",
+      "<span lang=\"de\">zwölf</span>",
+      "<span lang=\"de\">fünfzehn</span>",
+      "<span lang=\"de\">zwanzig</span>"
+     ],
+     "answer": 0,
+     "why": "<span lang=\"de\">Ja</span> means yes; the others are numbers. (School key, VII no. 11)",
+     "card": 1,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 11,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "zn-6",
+     "type": "mcq",
+     "q": "Which word does not fit? <span lang=\"de\">Hund</span> – <span lang=\"de\">drei</span> – <span lang=\"de\">sechs</span> – <span lang=\"de\">elf</span>",
+     "options": [
+      "<span lang=\"de\">Hund</span>",
+      "<span lang=\"de\">drei</span>",
+      "<span lang=\"de\">sechs</span>",
+      "<span lang=\"de\">elf</span>"
+     ],
+     "answer": 0,
+     "why": "<span lang=\"de\">Hund</span> means dog; the others are numbers. (School key, VII no. 20)",
+     "card": 0,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 11,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "zn-7",
+     "type": "mcq",
+     "q": "Which word does not fit? <span lang=\"de\">du</span> – <span lang=\"de\">ich</span> – <span lang=\"de\">sie</span> – <span lang=\"de\">neun</span>",
+     "options": [
+      "<span lang=\"de\">du</span>",
+      "<span lang=\"de\">ich</span>",
+      "<span lang=\"de\">sie</span>",
+      "<span lang=\"de\">neun</span>"
+     ],
+     "answer": 3,
+     "why": "<span lang=\"de\">neun</span> (nine) is a number; the others are person words. (School key, VII no. 18)",
+     "card": 0,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 11,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "zn-8",
+     "type": "mcq",
+     "q": "( … ) <span lang=\"de\">alt bist du?</span> – <span lang=\"de\">Ich bin 11 Jahre alt.</span>",
+     "options": [
+      "<span lang=\"de\">Wer</span>",
+      "<span lang=\"de\">Wie</span>",
+      "<span lang=\"de\">Wo</span>"
+     ],
+     "answer": 1,
+     "why": "<span lang=\"de\">Wie alt bist du?</span> means how old are you? (School key, V no. 5)",
+     "card": 4,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 9,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "zn-9",
+     "type": "mcq",
+     "q": "Put in order: <span lang=\"de\">Ich – alt – bin – elf – Jahre</span>",
+     "options": [
+      "<span lang=\"de\">Ich bin alt elf Jahre.</span>",
+      "<span lang=\"de\">Ich elf bin Jahre alt.</span>",
+      "<span lang=\"de\">Ich bin elf Jahre alt.</span>"
+     ],
+     "answer": 2,
+     "why": "Pattern: <span lang=\"de\">Ich bin</span> + number + <span lang=\"de\">Jahre alt</span>. (School key, VI no. 3)",
+     "card": 4,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 10,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "zn-10",
+     "type": "mcq",
+     "q": "Answer: <span lang=\"de\">Nein, ich bin 11 Jahre alt.</span> Which question fits?",
+     "options": [
+      "<span lang=\"de\">Wer bist du?</span>",
+      "<span lang=\"de\">Bist du 12 Jahre alt?</span>",
+      "<span lang=\"de\">Wie alt bist du?</span>"
+     ],
+     "answer": 1,
+     "why": "An answer with <span lang=\"de\">Nein</span> needs a yes/no question with a different age. (School key, III no. 18)",
+     "card": 4,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 5,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    }
+   ]
+  },
+  {
+   "id": "family",
+   "title": "Family",
+   "learn": [
+    {
+     "h": "Family words with der",
+     "html": "<p>The booklet family tree shows grandparents, parents, aunt, uncle, cousins and <span lang=\"de\">ich</span> (me). These words take <span lang=\"de\">der</span>:</p><ul><li><span lang=\"de\">der Vater</span> (father)</li><li><span lang=\"de\">der Opa (Großvater)</span> (grandfather)</li><li><span lang=\"de\">der Bruder</span> (brother)</li><li><span lang=\"de\">der Onkel</span> (uncle)</li><li><span lang=\"de\">der Cousin</span> (cousin – boy)</li></ul>",
+     "src": [
+      {
+       "s": "BMA",
+       "pdf": 32,
+       "printed": 31
+      }
+     ]
+    },
+    {
+     "h": "Family words with die",
+     "html": "<p>These family words take <span lang=\"de\">die</span>:</p><ul><li><span lang=\"de\">die Mutter</span> (mother)</li><li><span lang=\"de\">die Oma (Großmutter)</span> (grandmother)</li><li><span lang=\"de\">die Schwester</span> (sister)</li><li><span lang=\"de\">die Tante</span> (aunt)</li><li><span lang=\"de\">die Cousine</span> (cousin – girl)</li></ul><p>Tip: the boys and men take <span lang=\"de\">der</span>, the girls and women take <span lang=\"de\">die</span>.</p>",
+     "src": [
+      {
+       "s": "BMA",
+       "pdf": 32,
+       "printed": 31
+      }
+     ]
+    },
+    {
+     "h": "mein, meine, dein, deine",
+     "html": "<p><span lang=\"de\">mein</span> (my) and <span lang=\"de\">dein</span> (your) change with the word after them.</p><ul><li>with a <span lang=\"de\">der</span> word: <span lang=\"de\">mein Vater</span> (my father), <span lang=\"de\">dein Bruder</span> (your brother)</li><li>with a <span lang=\"de\">die</span> word, add -e: <span lang=\"de\">meine Mutter</span> (my mother), <span lang=\"de\">deine Schwester</span> (your sister)</li></ul>",
+     "example": "<p>School key, <span lang=\"de\">Übung</span> 28: <span lang=\"de\">Wie heißt dein Vater? – Mein Vater heißt Uwe.</span> (What is your father’s name? – My father is called Uwe.) <span lang=\"de\">Wie heißt deine Mutter? – Meine Mutter heißt Ute.</span> (What is your mother’s name? – My mother is called Ute.)</p>",
+     "src": [
+      {
+       "s": "BMA",
+       "pdf": 34,
+       "printed": 33
+      },
+      {
+       "s": "BMA",
+       "pdf": 35,
+       "printed": 34
+      }
+     ]
+    },
+    {
+     "h": "er and sie",
+     "html": "<p>To avoid saying the family word again, use <span lang=\"de\">er</span> (he) or <span lang=\"de\">sie</span> (she).</p><ul><li><span lang=\"de\">er</span> for <span lang=\"de\">der</span> family words: <span lang=\"de\">Vater</span>, <span lang=\"de\">Bruder</span>, <span lang=\"de\">Opa</span>, <span lang=\"de\">Onkel</span>, <span lang=\"de\">Cousin</span></li><li><span lang=\"de\">sie</span> for <span lang=\"de\">die</span> family words: <span lang=\"de\">Mutter</span>, <span lang=\"de\">Schwester</span>, <span lang=\"de\">Oma</span>, <span lang=\"de\">Tante</span>, <span lang=\"de\">Cousine</span></li></ul>",
+     "example": "<p>School key, <span lang=\"de\">Übung</span> 28: <span lang=\"de\">Das ist meine Mutter. Sie heißt Hala.</span> (This is my mother. She is called Hala.) <span lang=\"de\">Das ist mein Vater. Er heißt Omar.</span> (This is my father. He is called Omar.)</p><p>Booklet page: <span lang=\"de\">Wie heißt dein Vater? – Mein Vater heißt Ahmed. / Er heißt Ahmed.</span></p>",
+     "src": [
+      {
+       "s": "BMA",
+       "pdf": 34,
+       "printed": 33
+      },
+      {
+       "s": "BMA",
+       "pdf": 35,
+       "printed": 34
+      }
+     ]
+    },
+    {
+     "h": "Questions about the family",
+     "html": "<p>Use <span lang=\"de\">Wie heißt</span> + <span lang=\"de\">dein</span>/<span lang=\"de\">deine</span> + family word. For yes/no, start with the verb.</p>",
+     "example": "<p>School key, <span lang=\"de\">Übung</span> 28: <span lang=\"de\">Heißt dein Bruder Ali? – Nein, mein Bruder heißt Khaled.</span> (Is your brother called Ali? – No, my brother is called Khaled.) <span lang=\"de\">Ist das dein Bruder? – Ja, mein Bruder.</span> (Is that your brother? – Yes, my brother.)</p><p><span lang=\"de\">Übung</span> 29: <span lang=\"de\">Das ist meine Oma. Sie heißt Hoda.</span> (This is my grandma. She is called Hoda.)</p>",
+     "src": [
+      {
+       "s": "BMA",
+       "pdf": 35,
+       "printed": 34
+      },
+      {
+       "s": "BMA",
+       "pdf": 36,
+       "printed": 35
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "fm-1",
+     "type": "mcq",
+     "q": "<span lang=\"de\">Wie heißt ( … ) Onkel?</span> – <span lang=\"de\">Hassan.</span>",
+     "options": [
+      "<span lang=\"de\">dein</span>",
+      "<span lang=\"de\">deine</span>",
+      "<span lang=\"de\">meine</span>"
+     ],
+     "answer": 0,
+     "why": "<span lang=\"de\">Onkel</span> is a <span lang=\"de\">der</span> word, so <span lang=\"de\">dein</span>. (School key, V no. 17)",
+     "card": 2,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 9,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "fm-2",
+     "type": "mcq",
+     "q": "<span lang=\"de\">Wie heißt ( … ) Mutter?</span> – <span lang=\"de\">Nahed.</span>",
+     "options": [
+      "<span lang=\"de\">dein</span>",
+      "<span lang=\"de\">deine</span>",
+      "<span lang=\"de\">mein</span>"
+     ],
+     "answer": 1,
+     "why": "<span lang=\"de\">Mutter</span> is a <span lang=\"de\">die</span> word, so <span lang=\"de\">deine</span>. (School key, V no. 18)",
+     "card": 2,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 9,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "fm-3",
+     "type": "mcq",
+     "q": "<span lang=\"de\">Heißt dein Vater Ali?</span> – <span lang=\"de\">Ja, ( … ) Vater heißt Ali.</span>",
+     "options": [
+      "<span lang=\"de\">mein</span>",
+      "<span lang=\"de\">meine</span>",
+      "<span lang=\"de\">dein</span>"
+     ],
+     "answer": 0,
+     "why": "You answer about your own father: <span lang=\"de\">mein Vater</span>. (School key, V no. 19)",
+     "card": 2,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 9,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "fm-4",
+     "type": "mcq",
+     "q": "<span lang=\"de\">Heißt deine Oma Mona?</span> – <span lang=\"de\">Ja, ( … ) Oma heißt Mona.</span>",
+     "options": [
+      "<span lang=\"de\">mein</span>",
+      "<span lang=\"de\">meine</span>",
+      "<span lang=\"de\">dein</span>"
+     ],
+     "answer": 1,
+     "why": "<span lang=\"de\">Oma</span> is a <span lang=\"de\">die</span> word: <span lang=\"de\">meine Oma</span>. (School key, V no. 20)",
+     "card": 2,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 9,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "fm-5",
+     "type": "mcq",
+     "q": "<span lang=\"de\">Das ist meine Tante. ( … ) heißt Fatma.</span>",
+     "options": [
+      "<span lang=\"de\">Er</span>",
+      "<span lang=\"de\">Sie</span>",
+      "<span lang=\"de\">du</span>"
+     ],
+     "answer": 1,
+     "why": "A <span lang=\"de\">Tante</span> (aunt) is a woman: <span lang=\"de\">sie</span>. (School key, V no. 21)",
+     "card": 3,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 9,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "fm-6",
+     "type": "mcq",
+     "q": "<span lang=\"de\">Das ist mein Cousin. ( … ) heißt Malek.</span>",
+     "options": [
+      "<span lang=\"de\">Er</span>",
+      "<span lang=\"de\">Sie</span>",
+      "<span lang=\"de\">Ich</span>"
+     ],
+     "answer": 0,
+     "why": "A <span lang=\"de\">Cousin</span> is a boy: <span lang=\"de\">er</span>. (School key, V no. 22)",
+     "card": 3,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 9,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "fm-7",
+     "type": "mcq",
+     "q": "Which word does not fit? <span lang=\"de\">Mutter</span> – <span lang=\"de\">Schwester</span> – <span lang=\"de\">Bruder</span> – <span lang=\"de\">Tante</span>",
+     "options": [
+      "<span lang=\"de\">Mutter</span>",
+      "<span lang=\"de\">Schwester</span>",
+      "<span lang=\"de\">Bruder</span>",
+      "<span lang=\"de\">Tante</span>"
+     ],
+     "answer": 2,
+     "why": "<span lang=\"de\">Bruder</span> is male; the others are female. (School key, VII no. 13)",
+     "card": 1,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 11,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "fm-8",
+     "type": "mcq",
+     "q": "Which word does not fit? <span lang=\"de\">Onkel</span> – <span lang=\"de\">Oma</span> – <span lang=\"de\">Opa</span> – <span lang=\"de\">Vater</span>",
+     "options": [
+      "<span lang=\"de\">Onkel</span>",
+      "<span lang=\"de\">Oma</span>",
+      "<span lang=\"de\">Opa</span>",
+      "<span lang=\"de\">Vater</span>"
+     ],
+     "answer": 1,
+     "why": "<span lang=\"de\">Oma</span> is female; the others are male. (School key, VII no. 14)",
+     "card": 0,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 11,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "fm-9",
+     "type": "tf",
+     "q": "<span lang=\"de\">die Cousine</span> means a girl cousin.",
+     "answer": true,
+     "why": "The booklet table says <span lang=\"de\">die Cousine</span> = cousin (girl).",
+     "card": 1,
+     "src": [
+      {
+       "s": "BMA",
+       "pdf": 32,
+       "printed": 31
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "fm-10",
+     "type": "mcq",
+     "q": "Put in order: <span lang=\"de\">Ahmed – Mein – heißt – Bruder</span>",
+     "options": [
+      "<span lang=\"de\">Mein Bruder heißt Ahmed.</span>",
+      "<span lang=\"de\">Mein heißt Bruder Ahmed.</span>",
+      "<span lang=\"de\">Bruder mein heißt Ahmed.</span>"
+     ],
+     "answer": 0,
+     "why": "<span lang=\"de\">Mein Bruder</span> stays together, then the verb <span lang=\"de\">heißt</span>. (School key, VI no. 12)",
+     "card": 2,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 10,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    }
+   ]
+  },
+  {
+   "id": "countries",
+   "title": "Country & city",
+   "learn": [
+    {
+     "h": "Countries and cities",
+     "html": "<p>The booklet table has <span lang=\"de\">Land</span> (country) and <span lang=\"de\">Stadt</span> (city).</p><table><tr><th><span lang=\"de\">Land</span> (country)</th><th><span lang=\"de\">Stadt</span> (city)</th></tr><tr><td><span lang=\"de\">Ägypten</span> (Egypt)</td><td><span lang=\"de\">Kairo</span> (Cairo)</td></tr><tr><td><span lang=\"de\">Deutschland</span> (Germany)</td><td><span lang=\"de\">Berlin</span> (Berlin)</td></tr><tr><td><span lang=\"de\">Italien</span> (Italy)</td><td><span lang=\"de\">Rom</span> (Rome)</td></tr><tr><td><span lang=\"de\">England</span> (England)</td><td><span lang=\"de\">London</span> (London)</td></tr></table><p>The revision sheet also uses places in Egypt: <span lang=\"de\">Gisa</span> (Giza), <span lang=\"de\">Haram</span>, <span lang=\"de\">Zayed</span>, <span lang=\"de\">Oktober</span> (October city), <span lang=\"de\">Alex</span> (Alexandria) and <span lang=\"de\">Aswan</span>.</p>",
+     "src": [
+      {
+       "s": "BMA",
+       "pdf": 46,
+       "printed": 45
+      },
+      {
+       "s": "BMA",
+       "pdf": 47,
+       "printed": 46
+      },
+      {
+       "s": "BMA",
+       "pdf": 48,
+       "printed": 47
+      },
+      {
+       "s": "RMA",
+       "pdf": 9,
+       "printed": null
+      }
+     ]
+    },
+    {
+     "h": "Where are you from?",
+     "html": "<p><span lang=\"de\">Woher kommst du?</span> (Where are you from?) → <span lang=\"de\">Ich komme aus Ägypten.</span> (I come from Egypt.)</p><p><span lang=\"de\">woher</span> (where from) goes with <span lang=\"de\">aus</span> (from). After <span lang=\"de\">aus</span> you say the country.</p>",
+     "example": "<p>From the booklet, <span lang=\"de\">Übung</span> 32: <span lang=\"de\">Woher kommst du? – Ich komme aus Italien.</span> (Where are you from? – I come from Italy.)</p>",
+     "src": [
+      {
+       "s": "BMA",
+       "pdf": 46,
+       "printed": 45
+      },
+      {
+       "s": "BMA",
+       "pdf": 47,
+       "printed": 46
+      }
+     ]
+    },
+    {
+     "h": "Where do you live?",
+     "html": "<p><span lang=\"de\">Wo wohnst du?</span> (Where do you live?) → <span lang=\"de\">Ich wohne in Kairo.</span> (I live in Cairo.)</p><p><span lang=\"de\">wo</span> (where) goes with <span lang=\"de\">in</span> (in). After <span lang=\"de\">in</span> you say the city.</p><p>Do not mix them: <span lang=\"de\">Woher</span> … <span lang=\"de\">aus</span>, <span lang=\"de\">Wo</span> … <span lang=\"de\">in</span>.</p>",
+     "example": "<p>From the booklet, <span lang=\"de\">Übung</span> 32: <span lang=\"de\">Wo wohnst du? – Ich wohne in Rom.</span> (Where do you live? – I live in Rome.)</p>",
+     "src": [
+      {
+       "s": "BMA",
+       "pdf": 46,
+       "printed": 45
+      },
+      {
+       "s": "BMA",
+       "pdf": 47,
+       "printed": 46
+      }
+     ]
+    },
+    {
+     "h": "Talking about he or she",
+     "html": "<p>The booklet page <span lang=\"de\">Mein Haus & Mein Land Er & Sie</span> asks about other people. With <span lang=\"de\">er</span> (he), <span lang=\"de\">sie</span> (she) or a name, the verb ends in -t: <span lang=\"de\">kommt</span>, <span lang=\"de\">wohnt</span>.</p>",
+     "example": "<p>From the booklet: <span lang=\"de\">Woher kommt Peter? – Er kommt aus England.</span> (Where is Peter from? – He comes from England.) <span lang=\"de\">Wo wohnt Sandra? – Sie wohnt in London.</span> (Where does Sandra live? – She lives in London.)</p>",
+     "src": [
+      {
+       "s": "BMA",
+       "pdf": 49,
+       "printed": 48
+      },
+      {
+       "s": "BMA",
+       "pdf": 50,
+       "printed": 49
+      }
+     ]
+    },
+    {
+     "h": "Yes/no questions about places",
+     "html": "<p>Put the verb first: <span lang=\"de\">Kommst du aus Ägypten?</span> (Do you come from Egypt?) <span lang=\"de\">Wohnst du in Kairo?</span> (Do you live in Cairo?)</p><p>Answer: <span lang=\"de\">Ja, ich komme aus Ägypten.</span> (Yes, I come from Egypt.) or <span lang=\"de\">Nein, ich komme nicht aus Ägypten.</span> (No, I do not come from Egypt.)</p>",
+     "example": "<p>School key, <span lang=\"de\">Übung</span> 36: <span lang=\"de\">Kommst du aus Deutschland? – Nein, ich komme aus Italien.</span> <span lang=\"de\">Wohnst du in Rom? – Ja, ich wohne in Rom.</span></p>",
+     "src": [
+      {
+       "s": "BMA",
+       "pdf": 53,
+       "printed": 52
+      },
+      {
+       "s": "RMA",
+       "pdf": 5,
+       "printed": null
+      }
+     ]
+    },
+    {
+     "h": "The whole conversation",
+     "html": "<p><span lang=\"de\">Übung</span> 34 joins every topic: greeting, name, how you are, age, country and city, goodbye.</p>",
+     "example": "<p>School key:</p><ul><li><span lang=\"de\">Omar: Guten Morgen! – Hassan: Guten Morgen!</span></li><li><span lang=\"de\">Omar: Wie heißt du? – Hassan: Ich heiße Hassan, und du?</span></li><li><span lang=\"de\">Omar: Ich heiße Omar. Wie geht es, Hassan? – Hassan: Danke, prima / gut.</span></li><li><span lang=\"de\">Omar: Wie alt bist du? – Hassan: Ich bin 10 Jahre alt.</span></li><li><span lang=\"de\">Omar: Woher kommst du? – Hassan: Ich komme aus Ägypten.</span></li><li><span lang=\"de\">Omar: Und wo wohnst du? – Hassan: Ich wohne in Kairo.</span></li><li><span lang=\"de\">Omar: Tschüss, Hassan! – Hassan: Tschüss, Omar!</span></li></ul>",
+     "src": [
+      {
+       "s": "BMA",
+       "pdf": 51,
+       "printed": 50
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "ct-1",
+     "type": "mcq",
+     "q": "( … ) <span lang=\"de\">wohnst du?</span> – <span lang=\"de\">Ich wohne in Kairo.</span>",
+     "options": [
+      "<span lang=\"de\">Wo</span>",
+      "<span lang=\"de\">Woher</span>",
+      "<span lang=\"de\">Wie</span>"
+     ],
+     "answer": 0,
+     "why": "<span lang=\"de\">Wo</span> (where) goes with <span lang=\"de\">wohnen in</span>. (School key, V no. 6)",
+     "card": 2,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 9,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "ct-2",
+     "type": "mcq",
+     "q": "( … ) <span lang=\"de\">kommst du?</span> – <span lang=\"de\">Ich komme aus England.</span>",
+     "options": [
+      "<span lang=\"de\">Wo</span>",
+      "<span lang=\"de\">Woher</span>",
+      "<span lang=\"de\">Wie</span>"
+     ],
+     "answer": 1,
+     "why": "<span lang=\"de\">Woher</span> (where from) goes with <span lang=\"de\">kommen aus</span>. (School key, V no. 7)",
+     "card": 1,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 9,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "ct-3",
+     "type": "mcq",
+     "q": "<span lang=\"de\">Ich ( … ) in Giza.</span>",
+     "options": [
+      "<span lang=\"de\">heiße</span>",
+      "<span lang=\"de\">komme</span>",
+      "<span lang=\"de\">wohne</span>"
+     ],
+     "answer": 2,
+     "why": "<span lang=\"de\">in</span> + a city goes with <span lang=\"de\">wohne</span> (live). (School key, V no. 8)",
+     "card": 2,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 9,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "ct-4",
+     "type": "mcq",
+     "q": "<span lang=\"de\">Ich ( … ) aus Ägypten.</span>",
+     "options": [
+      "<span lang=\"de\">heiße</span>",
+      "<span lang=\"de\">komme</span>",
+      "<span lang=\"de\">wohne</span>"
+     ],
+     "answer": 1,
+     "why": "<span lang=\"de\">aus</span> + a country goes with <span lang=\"de\">komme</span> (come). (School key, V no. 10)",
+     "card": 1,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 9,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "ct-5",
+     "type": "tf",
+     "q": "In <span lang=\"de\">Kommst du ( … ) Ägypten?</span> the missing word is <span lang=\"de\">aus</span>.",
+     "answer": true,
+     "why": "<span lang=\"de\">kommen</span> goes with <span lang=\"de\">aus</span>. (School key, <span lang=\"de\">Übung</span> 33 no. 12)",
+     "card": 1,
+     "src": [
+      {
+       "s": "BMA",
+       "pdf": 50,
+       "printed": 49
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "ct-6",
+     "type": "mcq",
+     "q": "<span lang=\"de\">Mark ( … ) aus Deutschland.</span>",
+     "options": [
+      "<span lang=\"de\">komme</span>",
+      "<span lang=\"de\">kommst</span>",
+      "<span lang=\"de\">kommt</span>"
+     ],
+     "answer": 2,
+     "why": "With a name (he) the verb ends in -t: <span lang=\"de\">kommt</span>. (School key, <span lang=\"de\">Übung</span> 33 no. 11)",
+     "card": 3,
+     "src": [
+      {
+       "s": "BMA",
+       "pdf": 50,
+       "printed": 49
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "ct-7",
+     "type": "mcq",
+     "q": "<span lang=\"de\">Das ist Frau Mariam. ( … ) wohnt in Haram.</span>",
+     "options": [
+      "<span lang=\"de\">Er</span>",
+      "<span lang=\"de\">Sie</span>",
+      "<span lang=\"de\">Ich</span>"
+     ],
+     "answer": 1,
+     "why": "<span lang=\"de\">Frau Mariam</span> is a woman: <span lang=\"de\">sie</span>. (School key, V no. 23)",
+     "card": 3,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 9,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "ct-8",
+     "type": "mcq",
+     "q": "Answer: <span lang=\"de\">Marina kommt aus England.</span> Which question fits?",
+     "options": [
+      "<span lang=\"de\">Woher kommt Marina?</span>",
+      "<span lang=\"de\">Wo wohnt Marina?</span>",
+      "<span lang=\"de\">Woher kommst du?</span>"
+     ],
+     "answer": 0,
+     "why": "The answer is about Marina and <span lang=\"de\">aus</span>, so <span lang=\"de\">Woher kommt Marina?</span> (School key, III no. 8)",
+     "card": 3,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 4,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "ct-9",
+     "type": "mcq",
+     "q": "Which city goes with <span lang=\"de\">Italien</span> in the booklet table?",
+     "options": [
+      "<span lang=\"de\">Berlin</span>",
+      "<span lang=\"de\">Rom</span>",
+      "<span lang=\"de\">Kairo</span>"
+     ],
+     "answer": 1,
+     "why": "The table pairs <span lang=\"de\">Italien</span> with <span lang=\"de\">Rom</span> (Rome).",
+     "card": 0,
+     "src": [
+      {
+       "s": "BMA",
+       "pdf": 46,
+       "printed": 45
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "ct-10",
+     "type": "mcq",
+     "q": "<span lang=\"de\">Wohnst du in Haram?</span> Which answer fits?",
+     "options": [
+      "<span lang=\"de\">Nein, in Oktober.</span>",
+      "<span lang=\"de\">Ja, aus Italien.</span>",
+      "<span lang=\"de\">Eine Katze.</span>"
+     ],
+     "answer": 0,
+     "why": "A question with <span lang=\"de\">wohnst … in</span> is answered with a place after <span lang=\"de\">in</span>. (School key, Section VIII)",
+     "card": 4,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 12,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    }
+   ]
+  },
+  {
+   "id": "verbs",
+   "title": "Verbs & questions",
+   "learn": [
+    {
+     "h": "Person words",
+     "html": "<p>A <b>pronoun</b> is a short word that stands for a person.</p><ul><li><span lang=\"de\">ich</span> (I)</li><li><span lang=\"de\">du</span> (you – one friend)</li><li><span lang=\"de\">er</span> (he)</li><li><span lang=\"de\">sie</span> (she)</li></ul>",
+     "example": "<p>School key, V no. 21–24: <span lang=\"de\">Das ist meine Tante. Sie heißt Fatma.</span> <span lang=\"de\">Das ist Herr Ahmed. Er kommt aus Alex.</span></p>",
+     "src": [
+      {
+       "s": "BMA",
+       "pdf": 49,
+       "printed": 48
+      },
+      {
+       "s": "RMA",
+       "pdf": 9,
+       "printed": null
+      }
+     ]
+    },
+    {
+     "h": "Verb endings",
+     "html": "<p>A <b>verb</b> is a doing word. The end of a German verb changes with the person.</p><table><tr><th></th><th><span lang=\"de\">heißen</span> (be called)</th><th><span lang=\"de\">kommen</span> (come)</th><th><span lang=\"de\">wohnen</span> (live)</th></tr><tr><td><span lang=\"de\">ich</span> → -e</td><td><span lang=\"de\">heiße</span></td><td><span lang=\"de\">komme</span></td><td><span lang=\"de\">wohne</span></td></tr><tr><td><span lang=\"de\">du</span> → -st</td><td><span lang=\"de\">heißt</span></td><td><span lang=\"de\">kommst</span></td><td><span lang=\"de\">wohnst</span></td></tr><tr><td><span lang=\"de\">er</span> / <span lang=\"de\">sie</span> → -t</td><td><span lang=\"de\">heißt</span></td><td><span lang=\"de\">kommt</span></td><td><span lang=\"de\">wohnt</span></td></tr></table><p>Note: with <span lang=\"de\">du</span> it is <span lang=\"de\">heißt</span> – only t is added, because the word already ends in ß.</p>",
+     "example": "<p>School key, <span lang=\"de\">Übung</span> 33: <span lang=\"de\">Ich komme aus England.</span> <span lang=\"de\">Mark kommt aus Deutschland.</span> <span lang=\"de\">Kommst du aus Italien?</span> <span lang=\"de\">Ja, ich komme aus Italien.</span></p>",
+     "src": [
+      {
+       "s": "BMA",
+       "pdf": 50,
+       "printed": 49
+      },
+      {
+       "s": "RMA",
+       "pdf": 9,
+       "printed": null
+      },
+      {
+       "s": "RMA",
+       "pdf": 11,
+       "printed": null
+      }
+     ]
+    },
+    {
+     "h": "bin, bist, ist",
+     "html": "<p>The verb for <i>am / are / is</i> has its own forms.</p><ul><li><span lang=\"de\">ich bin</span> (I am)</li><li><span lang=\"de\">du bist</span> (you are)</li><li><span lang=\"de\">er / sie ist</span> (he / she is)</li><li><span lang=\"de\">mein Name ist</span> (my name is)</li><li><span lang=\"de\">das ist</span> (that is)</li></ul>",
+     "example": "<p>School key, V no. 11–14: <span lang=\"de\">Ich bin Hana. Du bist Hana. Mein Name ist Malak. Ich bin 12 Jahre alt.</span></p>",
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 9,
+       "printed": null
+      },
+      {
+       "s": "BMA",
+       "pdf": 3,
+       "printed": 2
+      }
+     ]
+    },
+    {
+     "h": "Word order in a sentence",
+     "html": "<p>In a normal sentence the verb is the second part.</p><ul><li><span lang=\"de\">Ich</span> | <span lang=\"de\">komme</span> | <span lang=\"de\">aus Deutschland.</span></li><li><span lang=\"de\">Der Hund</span> | <span lang=\"de\">ist</span> | <span lang=\"de\">braun.</span></li><li><span lang=\"de\">Mein Bruder</span> | <span lang=\"de\">heißt</span> | <span lang=\"de\">Ahmed.</span></li></ul>",
+     "example": "<p>School key, VI: <span lang=\"de\">Ich – Deutschland – komme – aus</span> → <span lang=\"de\">Ich komme aus Deutschland.</span> (I come from Germany.)</p>",
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 10,
+       "printed": null
+      }
+     ]
+    },
+    {
+     "h": "Questions with a question word",
+     "html": "<p>A <b>W-question</b> starts with a question word, then the verb, then the person.</p><ul><li><span lang=\"de\">Wer</span> (who): <span lang=\"de\">Wer bist du?</span></li><li><span lang=\"de\">Wie</span> (how / what): <span lang=\"de\">Wie heißt du?</span>, <span lang=\"de\">Wie geht es?</span>, <span lang=\"de\">Wie alt bist du?</span></li><li><span lang=\"de\">Wo</span> (where): <span lang=\"de\">Wo wohnst du?</span></li><li><span lang=\"de\">Woher</span> (where from): <span lang=\"de\">Woher kommst du?</span></li><li><span lang=\"de\">Was</span> (what): <span lang=\"de\">Was ist das?</span> (What is that?)</li></ul>",
+     "example": "<p>School key, VI: <span lang=\"de\">du – Wie – heißt</span> → <span lang=\"de\">Wie heißt du?</span></p>",
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 9,
+       "printed": null
+      },
+      {
+       "s": "RMA",
+       "pdf": 12,
+       "printed": null
+      }
+     ]
+    },
+    {
+     "h": "Questions with yes or no",
+     "html": "<p>In a yes/no question the verb comes first. The answer starts with <span lang=\"de\">Ja</span> (yes) or <span lang=\"de\">Nein</span> (no). <span lang=\"de\">nicht</span> (not) makes a sentence negative.</p>",
+     "example": "<p>School key: <span lang=\"de\">Kommst du aus Ägypten?</span> (Do you come from Egypt?) <span lang=\"de\">Heißt dein Vater Peter?</span> (Is your father called Peter?) November sheet: <span lang=\"de\">Ich wohne nicht in Berlin.</span> (I do not live in Berlin.)</p>",
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 5,
+       "printed": null
+      },
+      {
+       "s": "NOVM",
+       "pdf": 3,
+       "printed": 3
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "vb-1",
+     "type": "mcq",
+     "q": "<span lang=\"de\">Ich ( … ) Hana.</span>",
+     "options": [
+      "<span lang=\"de\">bin</span>",
+      "<span lang=\"de\">bist</span>",
+      "<span lang=\"de\">ist</span>"
+     ],
+     "answer": 0,
+     "why": "<span lang=\"de\">ich bin</span> = I am. (School key, V no. 11)",
+     "card": 2,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 9,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "vb-2",
+     "type": "mcq",
+     "q": "<span lang=\"de\">Du ( … ) Hana.</span>",
+     "options": [
+      "<span lang=\"de\">bin</span>",
+      "<span lang=\"de\">bist</span>",
+      "<span lang=\"de\">ist</span>"
+     ],
+     "answer": 1,
+     "why": "<span lang=\"de\">du bist</span> = you are. (School key, V no. 12)",
+     "card": 2,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 9,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "vb-3",
+     "type": "mcq",
+     "q": "<span lang=\"de\">Mein Name ( … ) Malak.</span>",
+     "options": [
+      "<span lang=\"de\">bin</span>",
+      "<span lang=\"de\">bist</span>",
+      "<span lang=\"de\">ist</span>"
+     ],
+     "answer": 2,
+     "why": "<span lang=\"de\">Mein Name ist</span> = my name is. (School key, V no. 13)",
+     "card": 2,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 9,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "vb-4",
+     "type": "mcq",
+     "q": "<span lang=\"de\">Woher kommst ( … )?</span> – <span lang=\"de\">Aus London.</span>",
+     "options": [
+      "<span lang=\"de\">ich</span>",
+      "<span lang=\"de\">er</span>",
+      "<span lang=\"de\">du</span>"
+     ],
+     "answer": 2,
+     "why": "<span lang=\"de\">kommst</span> ends in -st, so it goes with <span lang=\"de\">du</span>. (School key, V no. 15)",
+     "card": 1,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 9,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "vb-5",
+     "type": "mcq",
+     "q": "Which word does not fit? <span lang=\"de\">heiße</span> – <span lang=\"de\">heißt</span> – <span lang=\"de\">ist</span> – <span lang=\"de\">heißen</span>",
+     "options": [
+      "<span lang=\"de\">heiße</span>",
+      "<span lang=\"de\">heißt</span>",
+      "<span lang=\"de\">ist</span>",
+      "<span lang=\"de\">heißen</span>"
+     ],
+     "answer": 2,
+     "why": "<span lang=\"de\">ist</span> is from bin/bist/ist; the others are forms of <span lang=\"de\">heißen</span>. (School key, VII no. 9)",
+     "card": 1,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 11,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "vb-6",
+     "type": "mcq",
+     "q": "Which word does not fit? <span lang=\"de\">Komme</span> – <span lang=\"de\">kommt</span> – <span lang=\"de\">heißen</span> – <span lang=\"de\">kommst</span>",
+     "options": [
+      "<span lang=\"de\">Komme</span>",
+      "<span lang=\"de\">kommt</span>",
+      "<span lang=\"de\">heißen</span>",
+      "<span lang=\"de\">kommst</span>"
+     ],
+     "answer": 2,
+     "why": "<span lang=\"de\">heißen</span> is a different verb; the others are forms of <span lang=\"de\">kommen</span>. (School key, VII no. 10)",
+     "card": 1,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 11,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "vb-7",
+     "type": "mcq",
+     "q": "Which word does not fit? <span lang=\"de\">ich</span> – <span lang=\"de\">er</span> – <span lang=\"de\">sie</span> – <span lang=\"de\">wo</span>",
+     "options": [
+      "<span lang=\"de\">ich</span>",
+      "<span lang=\"de\">er</span>",
+      "<span lang=\"de\">sie</span>",
+      "<span lang=\"de\">wo</span>"
+     ],
+     "answer": 3,
+     "why": "<span lang=\"de\">wo</span> is a question word; the others are person words. (School key, VII no. 1)",
+     "card": 0,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 11,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "vb-8",
+     "type": "mcq",
+     "q": "Which word does not fit? <span lang=\"de\">Ich</span> – <span lang=\"de\">gut</span> – <span lang=\"de\">Du</span> – <span lang=\"de\">Er</span>",
+     "options": [
+      "<span lang=\"de\">Ich</span>",
+      "<span lang=\"de\">gut</span>",
+      "<span lang=\"de\">Du</span>",
+      "<span lang=\"de\">Er</span>"
+     ],
+     "answer": 1,
+     "why": "<span lang=\"de\">gut</span> means good; the others are person words. (School key, VII no. 15)",
+     "card": 0,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 11,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "vb-9",
+     "type": "mcq",
+     "q": "Which word does not fit? <span lang=\"de\">Wer</span> – <span lang=\"de\">Wie</span> – <span lang=\"de\">Wo</span> – <span lang=\"de\">Du</span>",
+     "options": [
+      "<span lang=\"de\">Wer</span>",
+      "<span lang=\"de\">Wie</span>",
+      "<span lang=\"de\">Wo</span>",
+      "<span lang=\"de\">Du</span>"
+     ],
+     "answer": 3,
+     "why": "<span lang=\"de\">Du</span> is a person word; the others are question words. (School key, VII no. 3)",
+     "card": 4,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 11,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "vb-10",
+     "type": "mcq",
+     "q": "Put in order: <span lang=\"de\">Ich – Deutschland – komme – aus</span>",
+     "options": [
+      "<span lang=\"de\">Ich aus Deutschland komme.</span>",
+      "<span lang=\"de\">Ich komme aus Deutschland.</span>",
+      "<span lang=\"de\">Ich Deutschland komme aus.</span>"
+     ],
+     "answer": 1,
+     "why": "The verb <span lang=\"de\">komme</span> is second; <span lang=\"de\">aus</span> comes before the country. (School key, VI no. 6)",
+     "card": 3,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 10,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    }
+   ]
+  },
+  {
+   "id": "animals",
+   "title": "Farm animals & articles",
+   "learn": [
+    {
+     "h": "der, die, das",
+     "html": "<p>An <b>article</b> is the small word before a noun. A <b>noun</b> is a word for a thing, animal or person. German has three articles meaning “the”: <span lang=\"de\">der</span>, <span lang=\"de\">die</span> and <span lang=\"de\">das</span>.</p><p>Every German noun has its own article, and you cannot guess it from English. So always learn the noun with its article, like <span lang=\"de\">der Hund</span> (the dog). The booklet table puts the farm animals in a <span lang=\"de\">der</span> column, a <span lang=\"de\">das</span> column and a <span lang=\"de\">die</span> column.</p>",
+     "src": [
+      {
+       "s": "BMA",
+       "pdf": 56,
+       "printed": 55
+      },
+      {
+       "s": "BK",
+       "pdf": 58,
+       "printed": 55
+      }
+     ]
+    },
+    {
+     "h": "Farm words with der",
+     "html": "<p>Meanings as in the school’s revision key:</p><ul><li><span lang=\"de\">der Hund</span> (dog)</li><li><span lang=\"de\">der Hahn</span> (rooster)</li><li><span lang=\"de\">der Esel</span> (donkey)</li><li><span lang=\"de\">der Papagei</span> (parrot)</li><li><span lang=\"de\">der Bauernhof</span> (farm)</li></ul><p>Careful: in the booklet table the English words in the <span lang=\"de\">der</span> column are shifted by one line (it prints <span lang=\"de\">Hund</span> = farm). Use the meanings here.</p>",
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 3,
+       "printed": null
+      },
+      {
+       "s": "BMA",
+       "pdf": 56,
+       "printed": 55
+      },
+      {
+       "s": "BK",
+       "pdf": 58,
+       "printed": 55
+      }
+     ]
+    },
+    {
+     "h": "Farm words with das",
+     "html": "<ul><li><span lang=\"de\">das Pferd</span> (horse)</li><li><span lang=\"de\">das Ei</span> (egg)</li><li><span lang=\"de\">das Tier</span> (animal)</li><li><span lang=\"de\">das Schaf</span> (sheep)</li><li><span lang=\"de\">das Schwein</span> (pig – the booklet writes swine)</li><li><span lang=\"de\">das Küken</span> (chick)</li><li><span lang=\"de\">das Kaninchen</span> (rabbit)</li></ul>",
+     "example": "<p>School key, Section I: under the photo of a chick you write <span lang=\"de\">das Küken</span>; under the egg you write <span lang=\"de\">das Ei</span>.</p>",
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 3,
+       "printed": null
+      },
+      {
+       "s": "BMA",
+       "pdf": 56,
+       "printed": 55
+      }
+     ]
+    },
+    {
+     "h": "Farm words with die",
+     "html": "<ul><li><span lang=\"de\">die Kuh</span> (cow)</li><li><span lang=\"de\">die Katze</span> (cat)</li><li><span lang=\"de\">die Henne</span> (hen)</li><li><span lang=\"de\">die Ente</span> (duck)</li><li><span lang=\"de\">die Ziege</span> (goat)</li><li><span lang=\"de\">die Milch</span> (milk)</li></ul>",
+     "example": "<p>School key, Section I: under the photo of a cow you write <span lang=\"de\">die Kuh</span>.</p>",
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 3,
+       "printed": null
+      },
+      {
+       "s": "BMA",
+       "pdf": 56,
+       "printed": 55
+      }
+     ]
+    },
+    {
+     "h": "ein and eine",
+     "html": "<p><span lang=\"de\">ein</span> (a) and <span lang=\"de\">eine</span> (a) mean “a”. In the revision sheet, <span lang=\"de\">der</span> and <span lang=\"de\">das</span> words take <span lang=\"de\">ein</span>, and <span lang=\"de\">die</span> words take <span lang=\"de\">eine</span>.</p><ul><li><span lang=\"de\">der Hund</span> → <span lang=\"de\">ein Hund</span></li><li><span lang=\"de\">das Schaf</span> → <span lang=\"de\">ein Schaf</span></li><li><span lang=\"de\">die Henne</span> → <span lang=\"de\">eine Henne</span></li></ul>",
+     "example": "<p>School key, V no. 26–30: <span lang=\"de\">Was ist das? – Das ist eine Henne.</span> (What is that? – That is a hen.) <span lang=\"de\">Das ist ein Schaf.</span> <span lang=\"de\">Das ist ein Hund.</span> <span lang=\"de\">Ist das ein Papagei? – Nein, das ist eine Kuh.</span> <span lang=\"de\">Ist das eine Ziege? – Nein, ein Schwein.</span></p>",
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 9,
+       "printed": null
+      },
+      {
+       "s": "RMA",
+       "pdf": 10,
+       "printed": null
+      }
+     ]
+    },
+    {
+     "h": "More than one: plural",
+     "html": "<p><b>Plural</b> means more than one. Booklet page 59 asks you to write the plural with its article. The table on page 55 shows the plural ending after the comma.</p><ul><li><span lang=\"de\">Hund,e</span> → <span lang=\"de\">die Hunde</span> (dogs)</li><li><span lang=\"de\">Hahn,ä e</span> → <span lang=\"de\">die Hähne</span> (a becomes ä, add e)</li><li><span lang=\"de\">Esel,_</span> → <span lang=\"de\">die Esel</span> (no change)</li><li><span lang=\"de\">Papagei,en</span> → <span lang=\"de\">die Papageien</span></li><li><span lang=\"de\">Bauernhof,ö e</span> → <span lang=\"de\">die Bauernhöfe</span></li><li><span lang=\"de\">Pferd,e / Tier,e / Schaf,e / Schwein,e</span> → <span lang=\"de\">die Pferde, die Tiere, die Schafe, die Schweine</span></li><li><span lang=\"de\">Ei,-er</span> → <span lang=\"de\">die Eier</span></li><li><span lang=\"de\">Küken / Kaninchen</span> → no change</li><li><span lang=\"de\">Kuh,ü e</span> → <span lang=\"de\">die Kühe</span></li><li><span lang=\"de\">Katze,n / Henne,n / Ente,n / Ziege,n</span> → <span lang=\"de\">die Katzen, die Hennen, die Enten, die Ziegen</span></li></ul><p>In the plural the article is always <span lang=\"de\">die</span>.</p>",
+     "src": [
+      {
+       "s": "BMA",
+       "pdf": 56,
+       "printed": 55
+      },
+      {
+       "s": "BK",
+       "pdf": 58,
+       "printed": 55
+      },
+      {
+       "s": "BK",
+       "pdf": 68,
+       "printed": 59
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "an-1",
+     "type": "mcq",
+     "q": "Which article goes with <span lang=\"de\">Hund</span> (dog)?",
+     "options": [
+      "<span lang=\"de\">der</span>",
+      "<span lang=\"de\">die</span>",
+      "<span lang=\"de\">das</span>"
+     ],
+     "answer": 0,
+     "why": "<span lang=\"de\">der Hund</span>. (School key, Section II)",
+     "card": 1,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 3,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "an-2",
+     "type": "mcq",
+     "q": "Which article goes with <span lang=\"de\">Kuh</span> (cow)?",
+     "options": [
+      "<span lang=\"de\">der</span>",
+      "<span lang=\"de\">die</span>",
+      "<span lang=\"de\">das</span>"
+     ],
+     "answer": 1,
+     "why": "<span lang=\"de\">die Kuh</span>. (School key, Section II)",
+     "card": 3,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 3,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "an-3",
+     "type": "mcq",
+     "q": "Which article goes with <span lang=\"de\">Pferd</span> (horse)?",
+     "options": [
+      "<span lang=\"de\">der</span>",
+      "<span lang=\"de\">die</span>",
+      "<span lang=\"de\">das</span>"
+     ],
+     "answer": 2,
+     "why": "<span lang=\"de\">das Pferd</span>. (School key, Section II)",
+     "card": 2,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 3,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "an-4",
+     "type": "mcq",
+     "q": "Which word does not fit? <span lang=\"de\">Hund</span> – <span lang=\"de\">Papagei</span> – <span lang=\"de\">Esel</span> – <span lang=\"de\">Kuh</span>",
+     "options": [
+      "<span lang=\"de\">Hund</span>",
+      "<span lang=\"de\">Papagei</span>",
+      "<span lang=\"de\">Esel</span>",
+      "<span lang=\"de\">Kuh</span>"
+     ],
+     "answer": 3,
+     "why": "<span lang=\"de\">die Kuh</span>; the other three take <span lang=\"de\">der</span>. (School key, VII no. 2)",
+     "card": 0,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 11,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "an-5",
+     "type": "mcq",
+     "q": "Which word does not fit? <span lang=\"de\">Katze</span> – <span lang=\"de\">Schaf</span> – <span lang=\"de\">Schwein</span> – <span lang=\"de\">Pferd</span>",
+     "options": [
+      "<span lang=\"de\">Katze</span>",
+      "<span lang=\"de\">Schaf</span>",
+      "<span lang=\"de\">Schwein</span>",
+      "<span lang=\"de\">Pferd</span>"
+     ],
+     "answer": 0,
+     "why": "<span lang=\"de\">die Katze</span>; the other three take <span lang=\"de\">das</span>. (School key, VII no. 6)",
+     "card": 0,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 11,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "an-6",
+     "type": "mcq",
+     "q": "Which word does not fit? <span lang=\"de\">Kuh</span> – <span lang=\"de\">Küken</span> – <span lang=\"de\">Ente</span> – <span lang=\"de\">Henne</span>",
+     "options": [
+      "<span lang=\"de\">Kuh</span>",
+      "<span lang=\"de\">Küken</span>",
+      "<span lang=\"de\">Ente</span>",
+      "<span lang=\"de\">Henne</span>"
+     ],
+     "answer": 1,
+     "why": "<span lang=\"de\">das Küken</span>; the other three take <span lang=\"de\">die</span>. (School key, VII no. 7)",
+     "card": 0,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 11,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "an-7",
+     "type": "tf",
+     "q": "<span lang=\"de\">Was ist das? – Das ist ein Schaf.</span> is correct.",
+     "answer": true,
+     "why": "<span lang=\"de\">das Schaf</span> takes <span lang=\"de\">ein</span>. (School key, V no. 27)",
+     "card": 4,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 9,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "an-8",
+     "type": "tf",
+     "q": "<span lang=\"de\">Ist das ein Ziege?</span> is correct.",
+     "answer": false,
+     "why": "<span lang=\"de\">die Ziege</span> takes <span lang=\"de\">eine</span>: <span lang=\"de\">Ist das eine Ziege?</span> (School key, V no. 30)",
+     "card": 4,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 10,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "an-9",
+     "type": "mcq",
+     "q": "What does <span lang=\"de\">der Hahn</span> mean?",
+     "options": [
+      "rooster",
+      "chick",
+      "hen"
+     ],
+     "answer": 0,
+     "why": "<span lang=\"de\">der Hahn</span> = rooster in the school’s revision key (the booklet table line is shifted).",
+     "card": 1,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 3,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "an-10",
+     "type": "mcq",
+     "q": "What is the plural of <span lang=\"de\">die Katze</span>?",
+     "options": [
+      "<span lang=\"de\">die Katzen</span>",
+      "<span lang=\"de\">die Kätze</span>",
+      "<span lang=\"de\">die Katze</span>"
+     ],
+     "answer": 0,
+     "why": "The booklet table writes <span lang=\"de\">Katze, n</span>: add n.",
+     "card": 5,
+     "src": [
+      {
+       "s": "BMA",
+       "pdf": 56,
+       "printed": 55
+      }
+     ],
+     "key": "book"
+    }
+   ]
+  },
+  {
+   "id": "colours",
+   "title": "Colours",
+   "learn": [
+    {
+     "h": "Colour words",
+     "html": "<p>The booklet page <span lang=\"de\">Farben</span> (colours) shows a colour spot above each word.</p><ul><li><span lang=\"de\">rot</span> (red)</li><li><span lang=\"de\">gelb</span> (yellow)</li><li><span lang=\"de\">blau</span> (blue)</li><li><span lang=\"de\">grün</span> (green)</li><li><span lang=\"de\">orange</span> (orange)</li><li><span lang=\"de\">lila</span> (purple)</li><li><span lang=\"de\">rosa</span> (pink)</li><li><span lang=\"de\">braun</span> (brown)</li><li><span lang=\"de\">schwarz</span> (black)</li><li><span lang=\"de\">weiß</span> (white)</li><li><span lang=\"de\">grau</span> (grey)</li></ul>",
+     "src": [
+      {
+       "s": "BMA",
+       "pdf": 37,
+       "printed": 36
+      }
+     ]
+    },
+    {
+     "h": "Saying what colour something is",
+     "html": "<p>Pattern: <span lang=\"de\">der</span>/<span lang=\"de\">die</span>/<span lang=\"de\">das</span> + noun + <span lang=\"de\">ist</span> + colour.</p><ul><li><span lang=\"de\">Der Apfel ist rot.</span> (The apple is red.)</li><li><span lang=\"de\">Die Milch ist weiß.</span> (The milk is white.)</li><li><span lang=\"de\">Die Banane ist gelb.</span> (The banana is yellow.)</li><li><span lang=\"de\">Die Schokolade ist braun.</span> (The chocolate is brown.)</li></ul>",
+     "example": "<p>School key, revision VI: <span lang=\"de\">Der Hund ist braun.</span> (The dog is brown.) <span lang=\"de\">Das Küken ist gelb.</span> (The chick is yellow.) <span lang=\"de\">Die Kuh ist weiß.</span> (The cow is white.)</p>",
+     "src": [
+      {
+       "s": "BMA",
+       "pdf": 37,
+       "printed": 36
+      },
+      {
+       "s": "RMA",
+       "pdf": 10,
+       "printed": null
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "cl-1",
+     "type": "mcq",
+     "q": "Put in order: <span lang=\"de\">Hund – ist – Der – braun</span>",
+     "options": [
+      "<span lang=\"de\">Hund der ist braun.</span>",
+      "<span lang=\"de\">Der Hund ist braun.</span>",
+      "<span lang=\"de\">Der braun ist Hund.</span>"
+     ],
+     "answer": 1,
+     "why": "Article + noun, then <span lang=\"de\">ist</span>, then the colour. (School key, VI no. 9)",
+     "card": 1,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 10,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "cl-2",
+     "type": "mcq",
+     "q": "Put in order: <span lang=\"de\">Küken – Das – ist – gelb</span>",
+     "options": [
+      "<span lang=\"de\">Das Küken ist gelb.</span>",
+      "<span lang=\"de\">Das ist Küken gelb.</span>",
+      "<span lang=\"de\">Küken das gelb ist.</span>"
+     ],
+     "answer": 0,
+     "why": "(School key, VI no. 10) The chick is yellow.",
+     "card": 1,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 10,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "cl-3",
+     "type": "mcq",
+     "q": "Put in order: <span lang=\"de\">Die – weiß – Kuh – ist</span>",
+     "options": [
+      "<span lang=\"de\">Kuh die ist weiß.</span>",
+      "<span lang=\"de\">Die weiß ist Kuh.</span>",
+      "<span lang=\"de\">Die Kuh ist weiß.</span>"
+     ],
+     "answer": 2,
+     "why": "(School key, VI no. 11) The cow is white.",
+     "card": 1,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 10,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "cl-4",
+     "type": "mcq",
+     "q": "Which word does not fit? <span lang=\"de\">sieben</span> – <span lang=\"de\">rot</span> – <span lang=\"de\">gelb</span> – <span lang=\"de\">blau</span>",
+     "options": [
+      "<span lang=\"de\">sieben</span>",
+      "<span lang=\"de\">rot</span>",
+      "<span lang=\"de\">gelb</span>",
+      "<span lang=\"de\">blau</span>"
+     ],
+     "answer": 0,
+     "why": "<span lang=\"de\">sieben</span> (seven) is a number; the others are colours. (School key, VII no. 19)",
+     "card": 0,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 11,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "cl-5",
+     "type": "mcq",
+     "q": "<span lang=\"de\">Die Milch ist …</span>",
+     "options": [
+      "<span lang=\"de\">grün</span>",
+      "<span lang=\"de\">schwarz</span>",
+      "<span lang=\"de\">weiß</span>"
+     ],
+     "answer": 2,
+     "why": "Milk is white: <span lang=\"de\">weiß</span>. (School key, <span lang=\"de\">Übung</span> 30 no. 2)",
+     "card": 1,
+     "src": [
+      {
+       "s": "BMA",
+       "pdf": 37,
+       "printed": 36
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "cl-6",
+     "type": "mcq",
+     "q": "<span lang=\"de\">Die Banane ist …</span>",
+     "options": [
+      "<span lang=\"de\">lila</span>",
+      "<span lang=\"de\">blau</span>",
+      "<span lang=\"de\">gelb</span>"
+     ],
+     "answer": 2,
+     "why": "A banana is yellow: <span lang=\"de\">gelb</span>. (School key, <span lang=\"de\">Übung</span> 30 no. 3)",
+     "card": 1,
+     "src": [
+      {
+       "s": "BMA",
+       "pdf": 37,
+       "printed": 36
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "cl-7",
+     "type": "tf",
+     "q": "<span lang=\"de\">rosa</span> is the colour pink.",
+     "answer": true,
+     "why": "The booklet shows a pink spot above <span lang=\"de\">rosa</span>.",
+     "card": 0,
+     "src": [
+      {
+       "s": "BMA",
+       "pdf": 37,
+       "printed": 36
+      }
+     ],
+     "key": "book"
+    }
+   ]
+  },
+  {
+   "id": "sheet",
+   "title": "Revision sheet walk-through",
+   "learn": [
+    {
+     "h": "Section I – Write the noun with its article",
+     "html": "<p><span lang=\"de\">Schreib die Nomen mit Artikel unter den Fotos!</span> (Write the nouns with their article under the photos!) Write the article <i>and</i> the noun for each photo.</p>",
+     "example": "<p>School key, in photo order: <span lang=\"de\">der Esel</span>, <span lang=\"de\">das Kaninchen</span>, <span lang=\"de\">das Schwein</span>, <span lang=\"de\">die Ente</span>, <span lang=\"de\">das Tier</span>, <span lang=\"de\">die Ziege</span>, <span lang=\"de\">der Bauernhof</span>, <span lang=\"de\">die Katze</span>, <span lang=\"de\">das Küken</span>, <span lang=\"de\">der Hahn</span>, <span lang=\"de\">die Henne</span>, <span lang=\"de\">das Ei</span>, <span lang=\"de\">die Kuh</span>, <span lang=\"de\">der Hund</span>, <span lang=\"de\">das Pferd</span>, <span lang=\"de\">das Schaf</span>, <span lang=\"de\">die Milch</span>, <span lang=\"de\">der Papagei</span>.</p>",
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 1,
+       "printed": null
+      },
+      {
+       "s": "RMA",
+       "pdf": 1,
+       "printed": null
+      },
+      {
+       "s": "RMA",
+       "pdf": 2,
+       "printed": null
+      },
+      {
+       "s": "RMA",
+       "pdf": 3,
+       "printed": null
+      }
+     ]
+    },
+    {
+     "h": "Section II – Put the article",
+     "html": "<p><span lang=\"de\">Stelle den Artikel!</span> (Put the article!) Write the article and the English meaning next to each word. It is the same list of 18 farm words.</p>",
+     "example": "<table><tr><th>article</th><th>words</th><th>English</th></tr><tr><td><span lang=\"de\">der</span></td><td><span lang=\"de\">Hund, Hahn, Esel, Papagei, Bauernhof</span></td><td>dog, rooster, donkey, parrot, farm</td></tr><tr><td><span lang=\"de\">das</span></td><td><span lang=\"de\">Pferd, Küken, Schwein, Tier, Schaf, Kaninchen, Ei</span></td><td>horse, chick, pig, animal, sheep, rabbit, egg</td></tr><tr><td><span lang=\"de\">die</span></td><td><span lang=\"de\">Katze, Ente, Henne, Kuh, Ziege, Milch</span></td><td>cat, duck, hen, cow, goat, milk</td></tr></table>",
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 3,
+       "printed": null
+      }
+     ]
+    },
+    {
+     "h": "Section III – Make questions",
+     "html": "<p><span lang=\"de\">Bilde Fragen!</span> (Make questions!) Use the steps from the Names tab: <span lang=\"de\">Ja</span> → verb first with the same name; <span lang=\"de\">Nein</span> + new name → verb first with a different name; no <span lang=\"de\">Ja</span>/<span lang=\"de\">Nein</span> → question word.</p>",
+     "example": "<table><tr><th>no.</th><th>answer on the sheet</th><th>question</th><th>note</th></tr><tr><td>1</td><td><span lang=\"de\">Ich bin Amr.</span></td><td><span lang=\"de\">Wer bist du?</span></td><td></td></tr><tr><td>2</td><td><span lang=\"de\">Ich heiße Walaa.</span></td><td><span lang=\"de\">Wie heißt du?</span></td><td></td></tr><tr><td>3</td><td><span lang=\"de\">Ich komme aus Deutschland.</span></td><td><span lang=\"de\">Woher kommst du?</span></td><td></td></tr><tr><td>4</td><td><span lang=\"de\">Mein Name ist Malak.</span></td><td><span lang=\"de\">Wie ist dein Name?</span></td><td></td></tr><tr><td>5</td><td><span lang=\"de\">Das ist Nada.</span></td><td><span lang=\"de\">Wer ist das?</span></td><td></td></tr><tr><td>6</td><td><span lang=\"de\">Toll, danke.</span></td><td><span lang=\"de\">Wie geht’s?</span></td><td></td></tr><tr><td>7</td><td><span lang=\"de\">Ich wohne in Kairo.</span></td><td><span lang=\"de\">Wo wohnst du?</span></td><td></td></tr><tr><td>8</td><td><span lang=\"de\">Marina kommt aus England.</span></td><td><span lang=\"de\">Woher kommt Marina?</span></td><td></td></tr><tr><td>9</td><td><span lang=\"de\">Ich bin dreizehn.</span></td><td><span lang=\"de\">Wie alt bist du?</span></td><td></td></tr><tr><td>10</td><td><span lang=\"de\">Danke, gut.</span></td><td><span lang=\"de\">Wie geht es?</span></td><td></td></tr><tr><td>11</td><td><span lang=\"de\">Ja, ich heiße Omar.</span></td><td><span lang=\"de\">Heißt du Omar?</span></td><td>printed key: Wie heißt du? – a slip</td></tr><tr><td>12</td><td><span lang=\"de\">Nein, ich heiße Omar.</span></td><td><span lang=\"de\">Heißt du</span> + a different name?</td><td>printed key: Heißt du Omar? – a slip</td></tr><tr><td>13</td><td><span lang=\"de\">Nein, ich heiße nicht Omar.</span></td><td><span lang=\"de\">Heißt du Omar?</span></td><td></td></tr><tr><td>14</td><td><span lang=\"de\">Ja, das ist Hana.</span></td><td><span lang=\"de\">Ist das Hana?</span></td><td></td></tr><tr><td>15</td><td><span lang=\"de\">Nein, das ist Hana.</span></td><td><span lang=\"de\">Ist das Sara?</span></td><td></td></tr><tr><td>16</td><td><span lang=\"de\">Ich bin 11 Jahre alt.</span></td><td><span lang=\"de\">Wie alt bist du?</span></td><td></td></tr><tr><td>17</td><td><span lang=\"de\">Nein, ich bin nicht 13.</span></td><td><span lang=\"de\">Bist du 13 Jahre alt?</span></td><td></td></tr><tr><td>18</td><td><span lang=\"de\">Nein, ich bin 11 Jahre alt.</span></td><td><span lang=\"de\">Bist du 12 Jahre alt?</span></td><td></td></tr><tr><td>19</td><td><span lang=\"de\">Ja, ich bin 11 Jahre alt.</span></td><td><span lang=\"de\">Bist du elf Jahre alt?</span></td><td></td></tr><tr><td>20</td><td><span lang=\"de\">Ich wohne in Gisa.</span></td><td><span lang=\"de\">Wo wohnst du?</span></td><td></td></tr><tr><td>21</td><td><span lang=\"de\">Ja, ich wohne in Gisa.</span></td><td><span lang=\"de\">Wohnst du in Gisa?</span></td><td></td></tr><tr><td>22</td><td><span lang=\"de\">Nein, ich wohne in Gisa.</span></td><td><span lang=\"de\">Wohnst du in Kairo?</span></td><td></td></tr><tr><td>23</td><td><span lang=\"de\">Ich komme aus Ägypten.</span></td><td><span lang=\"de\">Woher kommst du?</span></td><td></td></tr><tr><td>24</td><td><span lang=\"de\">Ja, ich komme aus Ägypten.</span></td><td><span lang=\"de\">Kommst du aus Ägypten?</span></td><td></td></tr><tr><td>25</td><td><span lang=\"de\">Nein, ich komme aus Italien.</span></td><td><span lang=\"de\">Kommst du aus Deutschland?</span></td><td></td></tr><tr><td>26</td><td><span lang=\"de\">Nein, ich komme nicht aus Ägypten.</span></td><td><span lang=\"de\">Kommst du aus Ägypten?</span></td><td></td></tr><tr><td>27</td><td><span lang=\"de\">Ja, mein Name ist Mona.</span></td><td><span lang=\"de\">Ist dein Name Mona?</span></td><td></td></tr><tr><td>28</td><td><span lang=\"de\">Ja, mein Vater heißt Peter.</span></td><td><span lang=\"de\">Heißt dein Vater Peter?</span></td><td></td></tr><tr><td>29</td><td><span lang=\"de\">Nein, meine Mutter heißt Salma.</span></td><td><span lang=\"de\">Heißt deine Mutter Nada?</span></td><td>printed: Nda (typing slip)</td></tr><tr><td>30</td><td><span lang=\"de\">Nein, das ist mein Opa.</span></td><td><span lang=\"de\">Ist das dein Onkel?</span></td><td></td></tr><tr><td>31</td><td><span lang=\"de\">Danke, gut.</span></td><td><span lang=\"de\">Wie geht es?</span></td><td></td></tr></table>",
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 4,
+       "printed": null
+      },
+      {
+       "s": "RMA",
+       "pdf": 5,
+       "printed": null
+      }
+     ]
+    },
+    {
+     "h": "Section IV – Complete the dialogues",
+     "html": "<p><span lang=\"de\">Ergänze den Dialog!</span> (Complete the dialogue!) Read the line after each gap first. If it says <span lang=\"de\">Danke, gut</span>, the gap is <span lang=\"de\">Wie geht es?</span>; if it says <span lang=\"de\">Ich wohne in …</span>, the gap is <span lang=\"de\">Wo wohnst du?</span>; a goodbye is answered with a goodbye and the other person’s name.</p><p>Where the school key gives choices with a slash, any of them is right, for example <span lang=\"de\">Guten Morgen / Hi / Grüß dich</span>.</p>",
+     "example": "<p>School key, Dialog 1:</p><ul><li><span lang=\"de\">Kinda: Hi, wie geht es? – Mariam: Hallo, danke, gut.</span></li><li><span lang=\"de\">Kinda: Wer bist du? – Mariam: Ich bin Mariam, und du? – Kinda: Ich bin Kinda.</span></li><li><span lang=\"de\">Kinda: Woher kommst du? – Mariam: Ich komme aus Ägypten.</span></li><li><span lang=\"de\">Kinda: Wo wohnst du? – Mariam: Ich wohne in Kairo.</span></li><li><span lang=\"de\">Kinda: Tschüss Mariam. – Mariam: Tschüs, Kinda!</span></li></ul>",
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 6,
+       "printed": null
+      },
+      {
+       "s": "RMA",
+       "pdf": 7,
+       "printed": null
+      },
+      {
+       "s": "RMA",
+       "pdf": 8,
+       "printed": null
+      }
+     ]
+    },
+    {
+     "h": "Section V – Choose the right word",
+     "html": "<p><span lang=\"de\">Grammatik: Wähle das richtige Wort aus!</span> (Grammar: choose the right word!) Check three things: the question word, the verb ending, and <span lang=\"de\">der</span>/<span lang=\"de\">die</span>/<span lang=\"de\">das</span> for <span lang=\"de\">mein</span>/<span lang=\"de\">meine</span>, <span lang=\"de\">er</span>/<span lang=\"de\">sie</span>, <span lang=\"de\">ein</span>/<span lang=\"de\">eine</span>.</p>",
+     "example": "<table><tr><th>no.</th><th>school answer</th></tr><tr><td>1</td><td><span lang=\"de\">Wer</span></td></tr><tr><td>2</td><td><span lang=\"de\">Wie</span></td></tr><tr><td>3</td><td><span lang=\"de\">Wie</span></td></tr><tr><td>4</td><td><span lang=\"de\">Wie</span></td></tr><tr><td>5</td><td><span lang=\"de\">Wie</span></td></tr><tr><td>6</td><td><span lang=\"de\">Wo</span></td></tr><tr><td>7</td><td><span lang=\"de\">Woher</span></td></tr><tr><td>8</td><td><span lang=\"de\">wohne</span></td></tr><tr><td>9</td><td><span lang=\"de\">heiße</span></td></tr><tr><td>10</td><td><span lang=\"de\">komme</span></td></tr><tr><td>11</td><td><span lang=\"de\">bin</span></td></tr><tr><td>12</td><td><span lang=\"de\">bist</span></td></tr><tr><td>13</td><td><span lang=\"de\">ist</span></td></tr><tr><td>14</td><td><span lang=\"de\">bin</span></td></tr><tr><td>15</td><td><span lang=\"de\">du</span></td></tr><tr><td>16</td><td><span lang=\"de\">du</span></td></tr><tr><td>17</td><td><span lang=\"de\">dein</span></td></tr><tr><td>18</td><td><span lang=\"de\">deine</span></td></tr><tr><td>19</td><td><span lang=\"de\">mein</span></td></tr><tr><td>20</td><td><span lang=\"de\">meine</span></td></tr><tr><td>21</td><td><span lang=\"de\">Sie</span></td></tr><tr><td>22</td><td><span lang=\"de\">Er</span></td></tr><tr><td>23</td><td><span lang=\"de\">Sie</span></td></tr><tr><td>24</td><td><span lang=\"de\">Er</span></td></tr><tr><td>25</td><td><span lang=\"de\">gut</span></td></tr><tr><td>26</td><td><span lang=\"de\">eine</span></td></tr><tr><td>27</td><td><span lang=\"de\">ein</span></td></tr><tr><td>28</td><td><span lang=\"de\">ein</span></td></tr><tr><td>29</td><td><span lang=\"de\">ein … eine</span></td></tr><tr><td>30</td><td><span lang=\"de\">eine … ein</span></td></tr></table>",
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 9,
+       "printed": null
+      },
+      {
+       "s": "RMA",
+       "pdf": 10,
+       "printed": null
+      }
+     ]
+    },
+    {
+     "h": "Section VI – Make correct sentences",
+     "html": "<p><span lang=\"de\">Bilde richtige Sätze!</span> (Make correct sentences!) Questions start with the question word; statements have the verb second; a word with a capital letter often starts the sentence.</p>",
+     "example": "<table><tr><th>no.</th><th>school answer</th></tr><tr><td>1</td><td><span lang=\"de\">Wie ist dein Name?</span></td></tr><tr><td>2</td><td><span lang=\"de\">Das ist ein Pferd.</span></td></tr><tr><td>3</td><td><span lang=\"de\">Ich bin elf Jahre alt.</span></td></tr><tr><td>4</td><td><span lang=\"de\">Wie heißt du?</span></td></tr><tr><td>5</td><td><span lang=\"de\">Wie heißt dein Opa?</span></td></tr><tr><td>6</td><td><span lang=\"de\">Ich komme aus Deutschland.</span></td></tr><tr><td>7</td><td><span lang=\"de\">Das ist eine Katze.</span></td></tr><tr><td>8</td><td><span lang=\"de\">Das ist ein Papagei.</span></td></tr><tr><td>9</td><td><span lang=\"de\">Der Hund ist braun.</span></td></tr><tr><td>10</td><td><span lang=\"de\">Das Küken ist gelb.</span></td></tr><tr><td>11</td><td><span lang=\"de\">Die Kuh ist weiß.</span></td></tr><tr><td>12</td><td><span lang=\"de\">Mein Bruder heißt Ahmed.</span></td></tr><tr><td>13</td><td><span lang=\"de\">Meine Oma heißt Salma.</span></td></tr></table>",
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 10,
+       "printed": null
+      }
+     ]
+    },
+    {
+     "h": "Section VII – What does not fit?",
+     "html": "<p><span lang=\"de\">Was passt hier nicht?</span> (What does not fit here?) Find the group the words share, then the one outside it.</p>",
+     "example": "<table><tr><th>no.</th><th>odd one</th><th>reason</th></tr><tr><td>1</td><td><span lang=\"de\">wo</span></td><td>question word, not a person</td></tr><tr><td>2</td><td><span lang=\"de\">Kuh</span></td><td><span lang=\"de\">die</span>; the others are <span lang=\"de\">der</span></td></tr><tr><td>3</td><td><span lang=\"de\">Du</span></td><td>person, not a question word</td></tr><tr><td>4</td><td><span lang=\"de\">super</span></td><td>not a time of day</td></tr><tr><td>5</td><td><span lang=\"de\">Tschüss</span></td><td>bye, not hello</td></tr><tr><td>6</td><td><span lang=\"de\">Katze</span></td><td><span lang=\"de\">die</span>; the others are <span lang=\"de\">das</span></td></tr><tr><td>7</td><td><span lang=\"de\">Küken</span></td><td><span lang=\"de\">das</span>; the others are <span lang=\"de\">die</span></td></tr><tr><td>8</td><td><span lang=\"de\">Bruder</span></td><td>not an animal</td></tr><tr><td>9</td><td><span lang=\"de\">ist</span></td><td>not a form of heißen</td></tr><tr><td>10</td><td><span lang=\"de\">heißen</span></td><td>not a form of kommen</td></tr><tr><td>11</td><td><span lang=\"de\">Ja</span></td><td>not a number</td></tr><tr><td>12</td><td><span lang=\"de\">Nein</span></td><td>not a number</td></tr><tr><td>13</td><td><span lang=\"de\">Bruder</span></td><td>male; the others are female</td></tr><tr><td>14</td><td><span lang=\"de\">Oma</span></td><td>female; the others are male</td></tr><tr><td>15</td><td><span lang=\"de\">gut</span></td><td>not a person word</td></tr><tr><td>16</td><td><span lang=\"de\">Wie</span></td><td>question word, not a person</td></tr><tr><td>17</td><td><span lang=\"de\">schlecht</span></td><td>bad; the others mean great</td></tr><tr><td>18</td><td><span lang=\"de\">neun</span></td><td>number, not a person</td></tr><tr><td>19</td><td><span lang=\"de\">sieben</span></td><td>number, not a colour</td></tr><tr><td>20</td><td><span lang=\"de\">Hund</span></td><td>animal, not a number</td></tr></table>",
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 11,
+       "printed": null
+      }
+     ]
+    },
+    {
+     "h": "Section VIII – What goes together?",
+     "html": "<p><span lang=\"de\">Was passt zusammen? Verbinde!</span> (What goes together? Connect!) Match each question or greeting with its answer.</p>",
+     "example": "<p>School key: block 1: 1c, 2a, 3d, 4b. Block 2: 1b, 2a, 3d, 4c. Block 3: 1c, 2b, 3d, 4a. Block 4: 1c, 2d, 3b, 4a.</p><p>Example: <span lang=\"de\">Ist das eine Kuh? – Nein, das ist eine Ziege.</span> (Is that a cow? – No, that is a goat.)</p>",
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 12,
+       "printed": null
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "sh-1",
+     "type": "mcq",
+     "q": "Dialog 1: <span lang=\"de\">Kinda: Hi, … ? – Mariam: Hallo, danke, gut.</span> What is the gap?",
+     "options": [
+      "<span lang=\"de\">woher kommst du</span>",
+      "<span lang=\"de\">wer bist du</span>",
+      "<span lang=\"de\">wie geht es</span>"
+     ],
+     "answer": 2,
+     "why": "<span lang=\"de\">Danke, gut</span> answers <span lang=\"de\">wie geht es</span>. (School key, Dialog 1)",
+     "card": 3,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 6,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "sh-2",
+     "type": "mcq",
+     "q": "Dialog 1: <span lang=\"de\">Kinda: … ? – Mariam: Ich wohne in Kairo.</span> What is the gap?",
+     "options": [
+      "<span lang=\"de\">Wo wohnst du</span>",
+      "<span lang=\"de\">Woher kommst du</span>",
+      "<span lang=\"de\">Wie alt bist du</span>"
+     ],
+     "answer": 0,
+     "why": "<span lang=\"de\">Ich wohne in</span> answers <span lang=\"de\">Wo wohnst du?</span> (School key, Dialog 1)",
+     "card": 3,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 6,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "sh-3",
+     "type": "mcq",
+     "q": "Dialog 2: <span lang=\"de\">Yousef: … ? – Ali: Ja, ich komme aus Ägypten.</span> What is the gap?",
+     "options": [
+      "<span lang=\"de\">Kommst du aus Ägypten</span>",
+      "<span lang=\"de\">Wo wohnst du</span>",
+      "<span lang=\"de\">Woher kommst du</span>"
+     ],
+     "answer": 0,
+     "why": "An answer with <span lang=\"de\">Ja</span> needs a yes/no question. (School key, Dialog 2)",
+     "card": 3,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 6,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "sh-4",
+     "type": "mcq",
+     "q": "Dialog 3: <span lang=\"de\">Karma: … ? – Nour: Nein, ich bin 11 Jahre alt.</span> What is the gap?",
+     "options": [
+      "<span lang=\"de\">Wie alt bist du</span>",
+      "<span lang=\"de\">Bist du 10 Jahre alt</span>",
+      "<span lang=\"de\">Bist du 11 Jahre alt</span>"
+     ],
+     "answer": 1,
+     "why": "<span lang=\"de\">Nein</span> plus a new age: ask about a different age. (School key, Dialog 3)",
+     "card": 3,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 7,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "sh-5",
+     "type": "mcq",
+     "q": "Dialog 4: <span lang=\"de\">Hans: Bist du Peter?</span> Mark answers:",
+     "options": [
+      "<span lang=\"de\">Ja, ich heiße Mark.</span>",
+      "<span lang=\"de\">Nein, ich bin Mark.</span>",
+      "<span lang=\"de\">Ja, ich bin Mark.</span>"
+     ],
+     "answer": 1,
+     "why": "He is not Peter, so <span lang=\"de\">Nein</span>. (School key, Dialog 4)",
+     "card": 3,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 7,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "sh-6",
+     "type": "mcq",
+     "q": "Dialog 5: <span lang=\"de\">Petra: Wo wohnst du?</span> Nina answers:",
+     "options": [
+      "<span lang=\"de\">Ich wohne in Berlin.</span>",
+      "<span lang=\"de\">Ich komme aus Berlin.</span>",
+      "<span lang=\"de\">Ich heiße Berlin.</span>"
+     ],
+     "answer": 0,
+     "why": "<span lang=\"de\">Wo wohnst du?</span> is answered with <span lang=\"de\">Ich wohne in …</span>. (School key, Dialog 5)",
+     "card": 3,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 8,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "sh-7",
+     "type": "mcq",
+     "q": "Dialog 6: <span lang=\"de\">Elina: Und … ? – Sara: Meine Schwester heißt Karen.</span> What is the gap?",
+     "options": [
+      "<span lang=\"de\">Wie heißt dein Schwester</span>",
+      "<span lang=\"de\">Wie heißt deine Bruder</span>",
+      "<span lang=\"de\">Wie heißt deine Schwester</span>"
+     ],
+     "answer": 2,
+     "why": "<span lang=\"de\">Schwester</span> is a <span lang=\"de\">die</span> word: <span lang=\"de\">deine</span>. (School key, Dialog 6)",
+     "card": 3,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 8,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "sh-8",
+     "type": "mcq",
+     "q": "Dialog 6: <span lang=\"de\">Elina: Wohnst du in Rom?</span> Sara answers:",
+     "options": [
+      "<span lang=\"de\">Ja, ich wohne in Rom.</span>",
+      "<span lang=\"de\">Ja, ich wohnst in Rom.</span>",
+      "<span lang=\"de\">Ja, ich komme in Rom.</span>"
+     ],
+     "answer": 0,
+     "why": "<span lang=\"de\">ich</span> + <span lang=\"de\">wohne</span> + <span lang=\"de\">in</span>. (School key, Dialog 6)",
+     "card": 3,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 8,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "sh-9",
+     "type": "mcq",
+     "q": "<span lang=\"de\">Wie heißt dein Vater?</span> Which answer matches?",
+     "options": [
+      "<span lang=\"de\">Sie heißt Martina.</span>",
+      "<span lang=\"de\">Er heißt Marko.</span>",
+      "<span lang=\"de\">Das ist ein Küken.</span>"
+     ],
+     "answer": 1,
+     "why": "A father is <span lang=\"de\">er</span>. (School key, Section VIII block 2)",
+     "card": 7,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 12,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "sh-10",
+     "type": "mcq",
+     "q": "Answer: <span lang=\"de\">Nein, meine Mutter heißt Salma.</span> Which question fits?",
+     "options": [
+      "<span lang=\"de\">Heißt dein Mutter Nada?</span>",
+      "<span lang=\"de\">Heißt deine Mutter Nada?</span>",
+      "<span lang=\"de\">Wie heißt deine Mutter?</span>"
+     ],
+     "answer": 1,
+     "why": "Verb first, <span lang=\"de\">deine Mutter</span>, a different name. (School key, III no. 29; the key prints “Nda”, a typing slip for Nada)",
+     "card": 2,
+     "src": [
+      {
+       "s": "RMA",
+       "pdf": 5,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    }
+   ]
+  }
+ ],
+ "parentNotes": "<p><b>Scope.</b> The Primary 5 mid-year schedule (Tuesday 29/12/2026, French / German, 8:00–09:30, one and a half hours) lists for German: <q>Booklet from 1 to 36 &amp; From 46 to 59</q>. It also says to check Toddle for items to be revised; the Toddle revision sheet and its model answer are the core of this page.</p><p><b>Page numbers.</b> Booklet content is cited from the school’s booklet model answer PDF, which has no page numbers of its own. Its PDF page N is booklet printed page N−1; this was checked on the photographed booklet (printed pages 4, 18, 28, 31, 49, 53, 55 and 59). So the scope is model-answer PDF pages 2–37 and 47–60.</p><p><b>Edges of the scope.</b> Printed page 36 holds the colour words and <span lang=\"de\">Übung</span> 30 nos. 1–4, so colours are included; the revision sheet also tests colours (VI 9–11, VII 19). Printed pages 37–45 (rest of <span lang=\"de\">Übung</span> 30, school things, alphabet, sounds) are outside the list and left out. Printed page 54 is only a title page. Printed page 59 (<span lang=\"de\">Übung</span> 2, plural forms) has no school answer published; the plural forms on this page are worked out from the plural endings in the booklet table on page 55, and the rule <q>the plural article is <span lang=\"de\">die</span></q> is added by the page. The <q><span lang=\"de\">ein</span> for <span lang=\"de\">der</span>/<span lang=\"de\">das</span>, <span lang=\"de\">eine</span> for <span lang=\"de\">die</span></q> rule is summed up from the revision sheet’s examples (V 26–30).</p><p><b>Printed-answer slips (kept with the correct answer):</b></p><ul><li>Revision III no. 11 <q><span lang=\"de\">Ja, ich heiße Omar.</span></q>: key prints <q><span lang=\"de\">Wie heißt du?</span></q>; a <span lang=\"de\">Ja</span>-answer needs <q><span lang=\"de\">Heißt du Omar?</span></q> (the November key uses this pattern).</li><li>Revision III no. 12 <q><span lang=\"de\">Nein, ich heiße Omar.</span></q>: key prints <q><span lang=\"de\">Heißt du Omar?</span></q>; the question must use a different name (compare no. 15 <q><span lang=\"de\">Ist das Sara?</span></q> and the November key <q>any name</q>). Not used as a quiz item.</li><li>Revision III no. 29: key prints <q><span lang=\"de\">Nda</span></q> for Nada. Dialog 2: key prints <q><span lang=\"de\">asu</span></q> for aus.</li><li>Booklet table page 55: the English words in the <span lang=\"de\">der</span> column are shifted by one line (<span lang=\"de\">Hund</span> = farm, <span lang=\"de\">Hahn</span> = dog, <span lang=\"de\">Esel</span> = rooster, <span lang=\"de\">Papagei</span> = donkey, <span lang=\"de\">Bauernhof</span> = parrot). The page uses the revision key’s meanings. The booklet gives <span lang=\"de\">Schwein</span> = swine; the revision key says pig.</li><li>Slips in the sheet itself (not the answers): Dialog 5 says <q><span lang=\"de\">Auf Wiedersehen, Anna!</span></q> to Nina; Dialog 6 writes <q><span lang=\"de\">Burder</span></q> for <span lang=\"de\">Bruder</span>. The school files type ß as β; this page writes ß.</li></ul><p><b>Left out of the quiz:</b> booklet <span lang=\"de\">Übung</span> 33 no. 6 <q><span lang=\"de\">(Ich – Sie – Er) wohnt in Gisa</span></q> (key: Sie) because Er also fits without the line before it. Writing whole dialogues and questions cannot be scored as MCQ; Section III, IV and VI answers are given in full in the walk-through tab so he can practise writing them on paper.</p><p><b>Items changed from written questions:</b> fill-the-gap, write-the-question, word-order and matching items were turned into 3-option MCQ (the right answer is the school’s; wrong options are made by the page). Choose-the-word items keep the school’s own options. Two-option <span lang=\"de\">ein</span>/<span lang=\"de\">eine</span> and in/aus items became True/False.</p><p><b>Other sources:</b> the October sheet is headed <q><span lang=\"de\">6.KLASSE</span></q> but was posted in the Primary 5 German course on 19 October; two of its items are used (Frau/Herr, Geht es dir gut?).</p><p><b>Meanings added by the page, not printed in the book</b> (standard meanings of basic words):</p><ul><li><span lang=\"de\">Hi, Hallo</span> (hi, hello); <span lang=\"de\">Grüß dich</span> (hi)</li><li><span lang=\"de\">Guten Morgen, Guten Tag, Guten Abend, Gute Nacht</span> (good morning, good day, good evening, good night) – the booklet shows only time-of-day pictures</li><li><span lang=\"de\">Tschüss, Auf Wiedersehen</span> (bye, goodbye)</li><li><span lang=\"de\">Wie geht es dir?</span> (how are you?); <span lang=\"de\">Danke</span> (thanks), <span lang=\"de\">gut</span> (good), <span lang=\"de\">prima / toll / super</span> (great), <span lang=\"de\">es geht / OK</span> (it’s OK), <span lang=\"de\">schlecht</span> (bad), <span lang=\"de\">nicht gut</span> (not good); <span lang=\"de\">Geht es dir gut? / schlecht?</span> (are you well? / feeling bad?)</li><li><span lang=\"de\">Wer</span> (who), <span lang=\"de\">Wie</span> (how / what), <span lang=\"de\">Wo</span> (where), <span lang=\"de\">Woher</span> (where from), <span lang=\"de\">Was ist das?</span> (what is that?)</li><li><span lang=\"de\">ich, du, er, sie</span> (I, you, he, she); <span lang=\"de\">bin / bist / ist</span> (am / are / is); <span lang=\"de\">heißen</span> (be called), <span lang=\"de\">kommen aus</span> (come from), <span lang=\"de\">wohnen in</span> (live in)</li><li><span lang=\"de\">Ja</span> (yes), <span lang=\"de\">Nein</span> (no), <span lang=\"de\">nicht</span> (not), <span lang=\"de\">und</span> (and), <span lang=\"de\">Das ist</span> (that is), <span lang=\"de\">Wer ist das?</span> (who is that?)</li><li><span lang=\"de\">Frau</span> (Mrs / Ms), <span lang=\"de\">Herr</span> (Mr) – the booklet shows only arrows to a woman and a man</li><li><span lang=\"de\">Jahre alt</span> (years old), <span lang=\"de\">plus, minus, ist</span> (plus, minus, equals)</li><li><span lang=\"de\">mein, dein</span> (my, your), <span lang=\"de\">ein / eine</span> (a)</li><li><span lang=\"de\">Ägypten, Deutschland, Italien, Kairo, Rom</span> (Egypt, Germany, Italy, Cairo, Rome) – the booklet shows flags and maps; <span lang=\"de\">Land</span> and <span lang=\"de\">Stadt</span> are glossed in the booklet</li><li>colour words – the booklet shows colour spots, not English words; <span lang=\"de\">Apfel, Banane, Schokolade</span> (apple, banana, chocolate) – shown by pictures</li><li>translations of headings and instructions (for example <span lang=\"de\">Abschied</span>, <span lang=\"de\">Farben</span>, <span lang=\"de\">Bilde Fragen!</span>)</li></ul>",
+ "related": [
+  {
+   "href": "october-revision.html",
+   "label": "October revision pack"
+  },
+  {
+   "href": "../assessments/2026-12-01-german-revision.html",
+   "label": "German revision assessment (1 December)"
+  }
+ ]
+}

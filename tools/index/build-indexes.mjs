@@ -226,9 +226,10 @@ const SUBJECT_META={
   computer:{en:'ICT & Computer',ar:'تكنولوجيا المعلومات',kw:'ict computer'},
   german:{en:'German',ar:'Deutsch',kw:'german deutsch'},
   religion:{en:'Religion',ar:'التربية الدينية',kw:'religion التربية الدينية islamic'},
+  'professional-skills':{en:'Professional Skills',ar:'المهارات المهنية',kw:'professional skills agricultural field المجال الزراعي'},
   revision:{en:'Cross-Subject Drills',ar:'مراجعات مجمعة',kw:'revision quick drill'},
 };
-const SUBJECT_ORDER=['mathematics','arabic','english','science','social-studies','computer','german','religion','revision'];
+const SUBJECT_ORDER=['mathematics','arabic','english','science','social-studies','computer','german','religion','professional-skills','revision'];
 const ARCHIVE_IN_DRAWER=new Set([
   'grade-5/english/packs/class/october-arabic-help.html',
   'grade-6/english/packs/class/october-arabic-help.html',

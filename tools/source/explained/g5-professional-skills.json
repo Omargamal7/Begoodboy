@@ -1,0 +1,882 @@
+{
+ "slug": "agricultural-field-explained",
+ "outPath": "grade-5/professional-skills/packs/agricultural-field-explained.html",
+ "grade": 5,
+ "profile": "jimmy",
+ "lang": "en",
+ "title": "Professional Skills: the agricultural field explained (Primary 5)",
+ "exam": "Professional Skills, agricultural field (المجال الزراعي). Exam date not found in the school posts.",
+ "intro": "<p>This page explains the ten questions and answers on the school's sheet <b><span lang=\"ar\" dir=\"rtl\">في المجال الزراعي</span></b> (in the agricultural field).</p><p>Each card shows the question and answer in Arabic, with the English meaning of every line. In the exam, write the answers in Arabic, the way the sheet writes them.</p>",
+ "sources": [
+  {
+   "id": "HW",
+   "path": "grade-5/professional-skills/R01-agricultural-field-questions-handwritten.jpg",
+   "label": "Agricultural field questions (handwritten sheet, marked 5)"
+  },
+  {
+   "id": "TY",
+   "path": "grade-5/professional-skills/R02-agricultural-field-questions-typed.jpg",
+   "label": "Agricultural field questions (typed copy)"
+  }
+ ],
+ "tabs": [
+  {
+   "id": "garden",
+   "title": "The school garden",
+   "learn": [
+    {
+     "h": "How a plant grows in the school garden",
+     "html": "<p>The <b>growth stages</b> are the steps a plant goes through from seed to harvest. Learn them in order.</p><p><b>Question:</b> <span lang=\"ar\" dir=\"rtl\">س١: اذكر مراحل نمو النبات في حديقة المدرسة؟</span></p><p><i>In English:</i> Q1: Name the stages of plant growth in the school garden.</p><table><tr><th>Answer on the sheet (Arabic)</th><th>In English</th></tr><tr><td><span lang=\"ar\" dir=\"rtl\">البذرة</span></td><td>the seed</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\">البادرة أو الورقة البذرية (الفلقتين)</span></td><td>the seedling, or the seed leaf (the two cotyledons)</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\">الأوراق</span></td><td>the leaves</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\">الأزهار</span></td><td>the flowers</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\">الإثمار</span></td><td>fruiting (making fruit)</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\">النضج والحصاد</span></td><td>ripening and harvest</td></tr></table>",
+     "example": "<p>Order: <b>seed → seedling (seed leaves) → leaves → flowers → fruit → ripening and harvest</b>.</p><p>A <b>cotyledon</b> (<span lang=\"ar\" dir=\"rtl\">فلقة</span>) is a seed leaf. The sheet says the seedling has two (الفلقتين).</p>",
+     "src": [
+      {
+       "s": "HW",
+       "pdf": null,
+       "printed": null
+      },
+      {
+       "s": "TY",
+       "pdf": null,
+       "printed": null
+      }
+     ]
+    },
+    {
+     "h": "Plant waste",
+     "html": "<p><b>Plant waste</b> (<span lang=\"ar\" dir=\"rtl\">مخلفات النباتات</span>) is what is left over from plants.</p><p><b>Question:</b> <span lang=\"ar\" dir=\"rtl\">س٣: ما هي مخلفات النباتات؟</span></p><p><i>In English:</i> Q3: What is plant waste?</p><table><tr><th>Answer on the sheet (Arabic)</th><th>In English</th></tr><tr><td><span lang=\"ar\" dir=\"rtl\">أوراق الأشجار الصفراء</span></td><td>yellow tree leaves</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\">قشور الخضراوات والفواكه</span></td><td>vegetable and fruit peels</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\">الحشائش المقطوعة</span></td><td>cut grass</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\">جريد النخل</span></td><td>palm fronds (palm branches)</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\">قشور البذور</span></td><td>seed shells</td></tr></table>",
+     "example": "",
+     "src": [
+      {
+       "s": "HW",
+       "pdf": null,
+       "printed": null
+      },
+      {
+       "s": "TY",
+       "pdf": null,
+       "printed": null
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "g5-1",
+     "type": "mcq",
+     "q": "What is the first stage of plant growth on the sheet?",
+     "answer": 0,
+     "why": "Q1 starts with البذرة, the seed.",
+     "card": 0,
+     "src": [
+      {
+       "s": "HW",
+       "pdf": null,
+       "printed": null
+      },
+      {
+       "s": "TY",
+       "pdf": null,
+       "printed": null
+      }
+     ],
+     "key": "school",
+     "options": [
+      "the seed",
+      "the flowers",
+      "the harvest"
+     ]
+    },
+    {
+     "id": "g5-2",
+     "type": "mcq",
+     "q": "Which stage comes right after the flowers (الأزهار)?",
+     "answer": 2,
+     "why": "Q1: ... the flowers, fruiting, ripening and harvest.",
+     "card": 0,
+     "src": [
+      {
+       "s": "HW",
+       "pdf": null,
+       "printed": null
+      },
+      {
+       "s": "TY",
+       "pdf": null,
+       "printed": null
+      }
+     ],
+     "key": "school",
+     "options": [
+      "the leaves",
+      "the seed",
+      "fruiting (الإثمار)"
+     ]
+    },
+    {
+     "id": "g5-3",
+     "type": "tf",
+     "q": "The last stage on the sheet is ripening and harvest (النضج والحصاد).",
+     "answer": true,
+     "why": "Q1 ends with النضج والحصاد.",
+     "card": 0,
+     "src": [
+      {
+       "s": "HW",
+       "pdf": null,
+       "printed": null
+      },
+      {
+       "s": "TY",
+       "pdf": null,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "g5-4",
+     "type": "tf",
+     "q": "The seedling stage has two seed leaves (الفلقتين).",
+     "answer": true,
+     "why": "Q1: البادرة أو الورقة البذرية (الفلقتين).",
+     "card": 0,
+     "src": [
+      {
+       "s": "HW",
+       "pdf": null,
+       "printed": null
+      },
+      {
+       "s": "TY",
+       "pdf": null,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "g5-5",
+     "type": "mcq",
+     "q": "Which of these is plant waste, on the sheet?",
+     "answer": 1,
+     "why": "Q3: yellow tree leaves, vegetable and fruit peels, cut grass, palm fronds, seed shells.",
+     "card": 1,
+     "src": [
+      {
+       "s": "HW",
+       "pdf": null,
+       "printed": null
+      },
+      {
+       "s": "TY",
+       "pdf": null,
+       "printed": null
+      }
+     ],
+     "key": "school",
+     "options": [
+      "cheese",
+      "cut grass",
+      "gloves"
+     ]
+    },
+    {
+     "id": "g5-6",
+     "type": "tf",
+     "q": "Cheese (الجبن) is plant waste on the sheet.",
+     "answer": false,
+     "why": "Cheese is a dairy product (Q8). Plant waste is leaves, peels, cut grass, palm fronds, seed shells.",
+     "card": 1,
+     "src": [
+      {
+       "s": "HW",
+       "pdf": null,
+       "printed": null
+      },
+      {
+       "s": "TY",
+       "pdf": null,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    }
+   ]
+  },
+  {
+   "id": "tools",
+   "title": "Garden tools",
+   "learn": [
+    {
+     "h": "Tools used in the garden",
+     "html": "<p>Q2 asks for 3 tools. Q9 asks the same thing with a shorter list. Learn the list once and use it for both.</p><p><b>Question:</b> <span lang=\"ar\" dir=\"rtl\">س٢: ما هي أدوات الزراعة المستخدمة في حديقة الزراعة؟ اذكر ٣</span></p><p><i>In English:</i> Q2: What farming tools are used in the garden? Name 3.</p><table><tr><th>Answer on the sheet (Arabic)</th><th>In English</th></tr><tr><td><span lang=\"ar\" dir=\"rtl\">١ الفأس</span></td><td>1. al-fa's (a digging tool: hoe/axe)</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\">٢ المنقرة</span></td><td>2. al-manqara (a garden digging tool)</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\">٣ مقص السور</span></td><td>3. fence (hedge) shears</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\">٤ مقص العقلة</span></td><td>4. cutting shears (for cutting plant parts)</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\">٥ محشة</span></td><td>5. mihashsha (a tool for cutting grass)</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\">٦ عربة يد</span></td><td>6. wheelbarrow (hand cart)</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\">٧ السلم</span></td><td>7. ladder</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\">٨ الأصص بأحجام مختلفة</span></td><td>8. pots of different sizes</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\">٩ الكرك</span></td><td>9. al-kurik (a digging tool)</td></tr></table>",
+     "example": "",
+     "src": [
+      {
+       "s": "HW",
+       "pdf": null,
+       "printed": null
+      },
+      {
+       "s": "TY",
+       "pdf": null,
+       "printed": null
+      }
+     ]
+    },
+    {
+     "h": "The short list of tools (Q9)",
+     "html": "<p><b>Question:</b> <span lang=\"ar\" dir=\"rtl\">س٩: ما هي أدوات الزراعة المستخدمة؟</span></p><p><i>In English:</i> Q9: What farming tools are used?</p><table><tr><th>Answer on the sheet (Arabic)</th><th>In English</th></tr><tr><td><span lang=\"ar\" dir=\"rtl\">الفأس</span></td><td>al-fa's</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\">المنقرة</span></td><td>al-manqara</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\">مقص السور</span></td><td>fence (hedge) shears</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\">مقص العقلة</span></td><td>cutting shears</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\">عربة يد</span></td><td>wheelbarrow</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\">السلم</span></td><td>ladder</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\">المنشار</span></td><td>saw</td></tr></table>",
+     "example": "<p>Q9 adds one tool that Q2 doesn't have: <b>the saw</b> (<span lang=\"ar\" dir=\"rtl\">المنشار</span>).</p><p>An easy three to write: <span lang=\"ar\" dir=\"rtl\">عربة يد - السلم - المنشار</span> (wheelbarrow, ladder, saw).</p>",
+     "src": [
+      {
+       "s": "HW",
+       "pdf": null,
+       "printed": null
+      },
+      {
+       "s": "TY",
+       "pdf": null,
+       "printed": null
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "t5-1",
+     "type": "mcq",
+     "q": "Which is a garden tool on the sheet?",
+     "answer": 0,
+     "why": "Q2 and Q9 list عربة يد, the wheelbarrow.",
+     "card": 0,
+     "src": [
+      {
+       "s": "HW",
+       "pdf": null,
+       "printed": null
+      },
+      {
+       "s": "TY",
+       "pdf": null,
+       "printed": null
+      }
+     ],
+     "key": "school",
+     "options": [
+      "wheelbarrow (عربة يد)",
+      "yogurt (الزبادي)",
+      "ginger (الزنجبيل)"
+     ]
+    },
+    {
+     "id": "t5-2",
+     "type": "tf",
+     "q": "The ladder (السلم) is one of the farming tools on the sheet.",
+     "answer": true,
+     "why": "Q2 tool 7 and Q9 list السلم.",
+     "card": 0,
+     "src": [
+      {
+       "s": "HW",
+       "pdf": null,
+       "printed": null
+      },
+      {
+       "s": "TY",
+       "pdf": null,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "t5-3",
+     "type": "mcq",
+     "q": "How many tools does Q2 ask you to name?",
+     "answer": 1,
+     "why": "Q2 says اذكر ٣, name 3.",
+     "card": 0,
+     "src": [
+      {
+       "s": "HW",
+       "pdf": null,
+       "printed": null
+      },
+      {
+       "s": "TY",
+       "pdf": null,
+       "printed": null
+      }
+     ],
+     "key": "school",
+     "options": [
+      "2",
+      "3",
+      "9"
+     ]
+    },
+    {
+     "id": "t5-4",
+     "type": "mcq",
+     "q": "Which tool is in Q9 and missing from Q2's list?",
+     "answer": 2,
+     "why": "Q9 ends with المنشار, the saw; Q2's nine tools don't include it.",
+     "card": 1,
+     "src": [
+      {
+       "s": "HW",
+       "pdf": null,
+       "printed": null
+      },
+      {
+       "s": "TY",
+       "pdf": null,
+       "printed": null
+      }
+     ],
+     "key": "school",
+     "options": [
+      "the ladder",
+      "the wheelbarrow",
+      "the saw"
+     ]
+    },
+    {
+     "id": "t5-5",
+     "type": "tf",
+     "q": "Ginger (الزنجبيل) is a garden tool on the sheet.",
+     "answer": false,
+     "why": "Ginger is a herb (Q4).",
+     "card": 0,
+     "src": [
+      {
+       "s": "HW",
+       "pdf": null,
+       "printed": null
+      },
+      {
+       "s": "TY",
+       "pdf": null,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    }
+   ]
+  },
+  {
+   "id": "herbs",
+   "title": "Herbs",
+   "learn": [
+    {
+     "h": "Herbs that are used",
+     "html": "<p>A <b>herb</b> (<span lang=\"ar\" dir=\"rtl\">عشب</span>) is a plant we use for food, drinks or flavour. Q4 asks for 3 only.</p><p><b>Question:</b> <span lang=\"ar\" dir=\"rtl\">س٤: اذكر بعض أمثلة للأعشاب المستخدمة؟ ٣ فقط</span></p><p><i>In English:</i> Q4: Give some examples of herbs that are used. 3 only.</p><table><tr><th>Answer on the sheet (Arabic)</th><th>In English</th></tr><tr><td><span lang=\"ar\" dir=\"rtl\">١ الينسون</span></td><td>1. anise (the handwritten sheet)</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\">٢ الكركديه</span></td><td>2. hibiscus</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\">٣ القرفة</span></td><td>3. cinnamon</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\">٤ الحلبة</span></td><td>4. fenugreek</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\">٥ الزنجبيل</span></td><td>5. ginger</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\">٦ الكرفس</span></td><td>6. celery</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\">٧ البقدونس</span></td><td>7. parsley</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\">٨ الشاي الأخضر</span></td><td>8. green tea</td></tr></table>",
+     "example": "<p>Write only 3, for example <span lang=\"ar\" dir=\"rtl\">الكركديه - القرفة - الزنجبيل</span> (hibiscus, cinnamon, ginger).</p><p>Item 1: the handwritten sheet says <span lang=\"ar\" dir=\"rtl\">الينسون</span> (anise); the typed copy says <span lang=\"ar\" dir=\"rtl\">الليمون</span> (lemon). Use one of the other seven to be safe.</p>",
+     "src": [
+      {
+       "s": "HW",
+       "pdf": null,
+       "printed": null
+      },
+      {
+       "s": "TY",
+       "pdf": null,
+       "printed": null
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "h5-1",
+     "type": "mcq",
+     "q": "Which is a herb on the sheet?",
+     "answer": 1,
+     "why": "Q4 lists hibiscus, cinnamon, fenugreek, ginger, celery, parsley, green tea.",
+     "card": 0,
+     "src": [
+      {
+       "s": "HW",
+       "pdf": null,
+       "printed": null
+      },
+      {
+       "s": "TY",
+       "pdf": null,
+       "printed": null
+      }
+     ],
+     "key": "school",
+     "options": [
+      "the ladder",
+      "ginger (الزنجبيل)",
+      "butter (الزبدة)"
+     ]
+    },
+    {
+     "id": "h5-2",
+     "type": "tf",
+     "q": "Parsley (البقدونس) is on the sheet's list of herbs.",
+     "answer": true,
+     "why": "Q4 herb 7.",
+     "card": 0,
+     "src": [
+      {
+       "s": "HW",
+       "pdf": null,
+       "printed": null
+      },
+      {
+       "s": "TY",
+       "pdf": null,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "h5-3",
+     "type": "mcq",
+     "q": "How many herbs does Q4 ask for?",
+     "answer": 0,
+     "why": "Q4 says ٣ فقط, 3 only.",
+     "card": 0,
+     "src": [
+      {
+       "s": "HW",
+       "pdf": null,
+       "printed": null
+      },
+      {
+       "s": "TY",
+       "pdf": null,
+       "printed": null
+      }
+     ],
+     "key": "school",
+     "options": [
+      "3 only",
+      "5",
+      "8"
+     ]
+    },
+    {
+     "id": "h5-4",
+     "type": "mcq",
+     "q": "What does الكركديه mean?",
+     "answer": 2,
+     "why": "الكركديه is hibiscus, herb 2 in Q4.",
+     "card": 0,
+     "src": [
+      {
+       "s": "HW",
+       "pdf": null,
+       "printed": null
+      },
+      {
+       "s": "TY",
+       "pdf": null,
+       "printed": null
+      }
+     ],
+     "key": "school",
+     "options": [
+      "cinnamon",
+      "celery",
+      "hibiscus"
+     ]
+    },
+    {
+     "id": "h5-5",
+     "type": "tf",
+     "q": "The saw (المنشار) is on the herb list.",
+     "answer": false,
+     "why": "The saw is a farming tool (Q9).",
+     "card": 0,
+     "src": [
+      {
+       "s": "HW",
+       "pdf": null,
+       "printed": null
+      },
+      {
+       "s": "TY",
+       "pdf": null,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    }
+   ]
+  },
+  {
+   "id": "factory",
+   "title": "The fruit factory",
+   "learn": [
+    {
+     "h": "Safety rules in the fruit factory",
+     "html": "<p><b>Safety rules</b> (<span lang=\"ar\" dir=\"rtl\">اشتراطات السلامة</span>) keep you and the food safe. In the factory you must wear six things.</p><p><b>Question:</b> <span lang=\"ar\" dir=\"rtl\">س٥: عند تواجدك داخل مصنع الفاكهة، ما هي اشتراطات السلامة؟</span></p><p><i>In English:</i> Q5: When you are inside the fruit factory, what are the safety rules?</p><table><tr><th>Answer on the sheet (Arabic)</th><th>In English</th></tr><tr><td><span lang=\"ar\" dir=\"rtl\">ارتداء الآتي:</span></td><td>Wear the following:</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\">١ زي المصنع</span></td><td>1. the factory uniform</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\">٢ غطاء الرأس</span></td><td>2. a head cover</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\">٣ القفازات</span></td><td>3. gloves</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\">٤ الكمامة</span></td><td>4. a face mask</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\">٥ النظارة الواقية</span></td><td>5. safety glasses</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\">٦ حذاء واقي</span></td><td>6. safety shoes</td></tr></table>",
+     "example": "<p>Go from head to feet: head cover, glasses, mask, uniform, gloves, shoes.</p>",
+     "src": [
+      {
+       "s": "HW",
+       "pdf": null,
+       "printed": null
+      },
+      {
+       "s": "TY",
+       "pdf": null,
+       "printed": null
+      }
+     ]
+    },
+    {
+     "h": "Jobs in the fruit factory",
+     "html": "<p><b>Question:</b> <span lang=\"ar\" dir=\"rtl\">س٦: ما أهم وظائف المصنع داخل مصنع الفاكهة؟</span></p><p><i>In English:</i> Q6: What are the most important jobs inside the fruit factory?</p><table><tr><th>Answer on the sheet (Arabic)</th><th>In English</th></tr><tr><td><span lang=\"ar\" dir=\"rtl\">١ المهندس الزراعي</span></td><td>1. the agricultural engineer</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\">٢ مراقبة الجودة</span></td><td>2. quality control</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\">٣ عمال خط الإنتاج</span></td><td>3. production line workers</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\">٤ مسئول التعبئة والتغليف</span></td><td>4. the person in charge of filling and packaging</td></tr></table>",
+     "example": "<p>Four jobs. <b>Quality control</b> means checking that the product is good.</p>",
+     "src": [
+      {
+       "s": "HW",
+       "pdf": null,
+       "printed": null
+      },
+      {
+       "s": "TY",
+       "pdf": null,
+       "printed": null
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "f5-1",
+     "type": "mcq",
+     "q": "Which of these must you wear in the fruit factory?",
+     "answer": 0,
+     "why": "Q5: factory uniform, head cover, gloves, face mask, safety glasses, safety shoes.",
+     "card": 0,
+     "src": [
+      {
+       "s": "HW",
+       "pdf": null,
+       "printed": null
+      },
+      {
+       "s": "TY",
+       "pdf": null,
+       "printed": null
+      }
+     ],
+     "key": "school",
+     "options": [
+      "gloves (القفازات)",
+      "a watch",
+      "a cap with a badge"
+     ]
+    },
+    {
+     "id": "f5-2",
+     "type": "tf",
+     "q": "A head cover (غطاء الرأس) is one of the safety rules in the fruit factory.",
+     "answer": true,
+     "why": "Q5 item 2.",
+     "card": 0,
+     "src": [
+      {
+       "s": "HW",
+       "pdf": null,
+       "printed": null
+      },
+      {
+       "s": "TY",
+       "pdf": null,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "f5-3",
+     "type": "mcq",
+     "q": "How many things to wear does Q5 list?",
+     "answer": 2,
+     "why": "Q5 lists six.",
+     "card": 0,
+     "src": [
+      {
+       "s": "HW",
+       "pdf": null,
+       "printed": null
+      },
+      {
+       "s": "TY",
+       "pdf": null,
+       "printed": null
+      }
+     ],
+     "key": "school",
+     "options": [
+      "three",
+      "four",
+      "six"
+     ]
+    },
+    {
+     "id": "f5-4",
+     "type": "mcq",
+     "q": "Which is a job in the fruit factory, on the sheet?",
+     "answer": 1,
+     "why": "Q6: agricultural engineer, quality control, production line workers, filling and packaging officer.",
+     "card": 1,
+     "src": [
+      {
+       "s": "HW",
+       "pdf": null,
+       "printed": null
+      },
+      {
+       "s": "TY",
+       "pdf": null,
+       "printed": null
+      }
+     ],
+     "key": "school",
+     "options": [
+      "milk seller",
+      "quality control (مراقبة الجودة)",
+      "garden ladder"
+     ]
+    },
+    {
+     "id": "f5-5",
+     "type": "tf",
+     "q": "The agricultural engineer (المهندس الزراعي) is one of the factory jobs.",
+     "answer": true,
+     "why": "Q6 job 1.",
+     "card": 1,
+     "src": [
+      {
+       "s": "HW",
+       "pdf": null,
+       "printed": null
+      },
+      {
+       "s": "TY",
+       "pdf": null,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    }
+   ]
+  },
+  {
+   "id": "milk",
+   "title": "Milk",
+   "learn": [
+    {
+     "h": "Animals that give milk",
+     "html": "<p><b>Question:</b> <span lang=\"ar\" dir=\"rtl\">س٧: ما هي الحيوانات التي يؤخذ منها اللبن؟</span></p><p><i>In English:</i> Q7: Which animals do we get milk from?</p><table><tr><th>Answer on the sheet (Arabic)</th><th>In English</th></tr><tr><td><span lang=\"ar\" dir=\"rtl\">الجاموس</span></td><td>buffalo</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\">الأبقار</span></td><td>cows</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\">الماعز</span></td><td>goats</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\">الأغنام</span></td><td>sheep</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\">الإبل (الجمال)</span></td><td>camels</td></tr></table>",
+     "example": "<p>Five animals: buffalo, cows, goats, sheep, camels.</p>",
+     "src": [
+      {
+       "s": "HW",
+       "pdf": null,
+       "printed": null
+      },
+      {
+       "s": "TY",
+       "pdf": null,
+       "printed": null
+      }
+     ]
+    },
+    {
+     "h": "Dairy products",
+     "html": "<p><b>Dairy products</b> (<span lang=\"ar\" dir=\"rtl\">منتجات الألبان</span>) are foods made from milk.</p><p><b>Question:</b> <span lang=\"ar\" dir=\"rtl\">س٨: ما هي منتجات الألبان؟</span></p><p><i>In English:</i> Q8: What are dairy products?</p><table><tr><th>Answer on the sheet (Arabic)</th><th>In English</th></tr><tr><td><span lang=\"ar\" dir=\"rtl\">الجبن بأنواعه</span></td><td>cheese, all kinds</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\">الزبادي</span></td><td>yogurt</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\">الزبدة</span></td><td>butter</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\">السمن</span></td><td>ghee</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\">الآيس كريم</span></td><td>ice cream</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\">الشيكولاتة</span></td><td>chocolate</td></tr></table>",
+     "example": "",
+     "src": [
+      {
+       "s": "HW",
+       "pdf": null,
+       "printed": null
+      },
+      {
+       "s": "TY",
+       "pdf": null,
+       "printed": null
+      }
+     ]
+    },
+    {
+     "h": "Why milk is important",
+     "html": "<p><b>Question:</b> <span lang=\"ar\" dir=\"rtl\">س١٠: ما هي أهمية اللبن؟</span></p><p><i>In English:</i> Q10: Why is milk important?</p><table><tr><th>Answer on the sheet (Arabic)</th><th>In English</th></tr><tr><td><span lang=\"ar\" dir=\"rtl\">١ الكالسيوم</span></td><td>1. calcium</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\">٢ البروتين</span></td><td>2. protein</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\">٣ الدهون</span></td><td>3. fats</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\">٤ فيتامين B C D</span></td><td>4. vitamins B, C and D</td></tr></table>",
+     "example": "<p>The handwritten sheet writes the vitamins with English letters: B C D. The typed copy writes them in Arabic letters (<span lang=\"ar\" dir=\"rtl\">ب و ج و د</span>).</p>",
+     "src": [
+      {
+       "s": "HW",
+       "pdf": null,
+       "printed": null
+      },
+      {
+       "s": "TY",
+       "pdf": null,
+       "printed": null
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "k5-1",
+     "type": "mcq",
+     "q": "Which animal gives milk, on the sheet?",
+     "answer": 0,
+     "why": "Q7: buffalo, cows, goats, sheep, camels.",
+     "card": 0,
+     "src": [
+      {
+       "s": "HW",
+       "pdf": null,
+       "printed": null
+      },
+      {
+       "s": "TY",
+       "pdf": null,
+       "printed": null
+      }
+     ],
+     "key": "school",
+     "options": [
+      "camels (الإبل)",
+      "bees (النحل)",
+      "chickens"
+     ]
+    },
+    {
+     "id": "k5-2",
+     "type": "tf",
+     "q": "Bees (النحل) are on the list of animals we get milk from.",
+     "answer": false,
+     "why": "Q7: buffalo, cows, goats, sheep, camels.",
+     "card": 0,
+     "src": [
+      {
+       "s": "HW",
+       "pdf": null,
+       "printed": null
+      },
+      {
+       "s": "TY",
+       "pdf": null,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "k5-3",
+     "type": "mcq",
+     "q": "Which is a dairy product on the sheet?",
+     "answer": 2,
+     "why": "Q8: cheese, yogurt, butter, ghee, ice cream, chocolate.",
+     "card": 1,
+     "src": [
+      {
+       "s": "HW",
+       "pdf": null,
+       "printed": null
+      },
+      {
+       "s": "TY",
+       "pdf": null,
+       "printed": null
+      }
+     ],
+     "key": "school",
+     "options": [
+      "cinnamon",
+      "palm fronds",
+      "yogurt (الزبادي)"
+     ]
+    },
+    {
+     "id": "k5-4",
+     "type": "tf",
+     "q": "Ice cream (الآيس كريم) is on the sheet's list of dairy products.",
+     "answer": true,
+     "why": "Q8 lists الآيس كريم.",
+     "card": 1,
+     "src": [
+      {
+       "s": "HW",
+       "pdf": null,
+       "printed": null
+      },
+      {
+       "s": "TY",
+       "pdf": null,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "k5-5",
+     "type": "mcq",
+     "q": "Which of these does milk give us, in Q10?",
+     "answer": 1,
+     "why": "Q10: calcium, protein, fats, vitamins B, C, D.",
+     "card": 2,
+     "src": [
+      {
+       "s": "HW",
+       "pdf": null,
+       "printed": null
+      },
+      {
+       "s": "TY",
+       "pdf": null,
+       "printed": null
+      }
+     ],
+     "key": "school",
+     "options": [
+      "iron and salt",
+      "calcium (الكالسيوم)",
+      "sugar and water"
+     ]
+    },
+    {
+     "id": "k5-6",
+     "type": "mcq",
+     "q": "Which vitamins does Q10 name?",
+     "answer": 0,
+     "why": "Q10: vitamins B, C and D.",
+     "card": 2,
+     "src": [
+      {
+       "s": "HW",
+       "pdf": null,
+       "printed": null
+      },
+      {
+       "s": "TY",
+       "pdf": null,
+       "printed": null
+      }
+     ],
+     "key": "school",
+     "options": [
+      "B, C and D",
+      "A and K",
+      "E only"
+     ]
+    }
+   ]
+  }
+ ],
+ "parentNotes": "<p>Source: the two photos Omar shared of the Grade 5 sheet <span lang=\"ar\" dir=\"rtl\">في المجال الزراعي</span> (handwritten, marked ٥, and a typed copy of the same ten questions). No book or exam date for Professional Skills was found in the Toddle sync.</p><ul><li>All answers are the sheet's answers (school key). English lines are translations only.</li><li><b>Difference between the two copies:</b> Q4 herb 1 is <span lang=\"ar\" dir=\"rtl\">الينسون</span> (anise) on the handwritten sheet and <span lang=\"ar\" dir=\"rtl\">الليمون</span> (lemon) on the typed copy. The page follows the handwritten sheet and tells the child to pick from the other seven. On Q2 tool 5 the handwritten word is hard to read; the page follows the typed <span lang=\"ar\" dir=\"rtl\">محشة</span>.</li><li>Tool names without a picture on the sheet, given by transliteration with a general description: <span lang=\"ar\" dir=\"rtl\">الفأس</span>, <span lang=\"ar\" dir=\"rtl\">المنقرة</span>, <span lang=\"ar\" dir=\"rtl\">محشة</span>, <span lang=\"ar\" dir=\"rtl\">الكرك</span>. Please check these with the teacher's words.</li><li>Wrong choices in the practice come from other lists on the sheet or are plainly unrelated (a watch, iron and salt, vitamins A and K); none of them is taught as a fact.</li></ul>"
+}

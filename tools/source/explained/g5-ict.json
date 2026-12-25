@@ -1,0 +1,2576 @@
+{
+ "slug": "term-1-explained",
+ "outPath": "grade-5/computer/packs/term-1-explained.html",
+ "grade": 5,
+ "profile": "jimmy",
+ "lang": "en",
+ "title": "ICT Term 1 explained (Primary 5)",
+ "exam": "ICT first-term exam: date not announced yet. What it covers comes from the school's final revision sheet, posted on Toddle on 21 December 2026.",
+ "intro": "<p>This page teaches everything the school's <b>final revision sheet</b> asks about, using your ICT book and binder. There is one tab for each group of lessons.</p><p>In each tab, read the <b>Learn</b> cards first, then try the <b>practice</b> questions. Many questions come straight from the revision sheet, and the answers follow the school's answer sheet.</p>",
+ "sources": [
+  {
+   "id": "ANS",
+   "path": "grade-5/computer/toddle/general/FINAL Revision prim5 term 1 answers_398093.pdf",
+   "label": "FINAL Revision prim5 term 1 answers (Toddle, 21 Dec 2026)"
+  },
+  {
+   "id": "BK",
+   "path": "grade-5/computer/B01-pony-ict-grade-5-term-1.pdf",
+   "label": "Pony ICT 5th Primary, First Term (book)"
+  },
+  {
+   "id": "BND",
+   "path": "grade-5/computer/B02-term1-binder.docx",
+   "label": "Primary 5 ICT Binder, First Term 2026-2027"
+  },
+  {
+   "id": "NOV",
+   "path": "grade-5/computer/toddle/revision november prim 5_911228.pdf",
+   "label": "REVISION prim 5 (November revision sheet)"
+  }
+ ],
+ "tabs": [
+  {
+   "id": "accessories",
+   "title": "Accessories and storage",
+   "learn": [
+    {
+     "h": "What are computer accessories?",
+     "html": "<p>A computer can be connected to devices that help us perform tasks. These devices are called <b>accessories</b>.</p><p>Some accessories are <b>input devices</b> (devices that put information into the computer):</p><ol><li>Keyboard</li><li>Microphone</li><li>Scanner</li><li>Web camera</li></ol><p>A <b>scanner</b> is used to save images and documents on a computer.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 38,
+       "printed": 38
+      }
+     ],
+     "example": "<p>The revision sheet says: <q>Scanner is used to scan pictures into the computer.</q> This is true (✓), because a scanner puts pictures and papers into the computer.</p>"
+    },
+    {
+     "h": "Flash memory and external hard drive",
+     "html": "<p>These two accessories <b>store</b> (save) files.</p><ul><li><b>Flash memory</b>: like a USB or SSD. It is very fast because it doesn't have any moving parts. It is a small portable device that can be connected to the computer, used to save and transfer files to another device.</li><li><b>External hard drive</b>: like an HDD, but much faster. It connects directly to the computer parts.</li></ul><p>Safety rule from the book: never connect an unknown flash drive. It may contain viruses or steal your personal information. Scan a flash memory with an updated antivirus program before using it.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 5,
+       "printed": 5
+      },
+      {
+       "s": "BK",
+       "pdf": 39,
+       "printed": 39
+      }
+     ],
+     "example": "<p>Revision sheet: <q>Flash memory is considered a way to store information.</q> ✓ and <q>The external hard disk is used to store files with large spaces.</q> ✓. Both are storage accessories.</p>"
+    },
+    {
+     "h": "Ethernet cable, router and HDMI",
+     "html": "<ul><li><b>Ethernet cable</b>: a cable that connects a computer to a router. It is connected to the Ethernet port. Ethernet is more stable and faster than Wi-Fi.</li><li><b>Router</b>: a device that connects multiple devices to the Internet via Ethernet or Wi-Fi.</li><li><b>HDMI</b> (High-Definition Multimedia Interface): a cable that transmits audio and video from and to devices.</li></ul><p>The school's revision sheet adds: a <b>cable</b> is a long connector that transmits data or power between devices.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 5,
+       "printed": 5
+      },
+      {
+       "s": "ANS",
+       "pdf": 4,
+       "printed": null
+      }
+     ],
+     "example": "<p>Why two sheet sentences are false (✗):</p><ul><li><q>Ethernet cable is a device that connects a computer to the Internet via Wi-Fi.</q> An Ethernet cable is a wire to the router. Wi-Fi is the wireless way.</li><li><q>A Flash memory is a wire that connects the computer to the router.</q> A flash memory stores files. The wire to the router is the Ethernet cable.</li></ul>"
+    },
+    {
+     "h": "Units of measurement: from bit to terabyte",
+     "html": "<p>Storage size is measured in units. They go up like stairs: Bit → Byte → Kilobyte → Megabyte → Gigabyte → Terabyte.</p><table><tr><th>Unit</th><th>Equals</th></tr><tr><td>Bit</td><td>the smallest unit of data: 0 or 1</td></tr><tr><td>Byte (B)</td><td>1 byte = 8 bits = 1 character</td></tr><tr><td>Kilobyte (KB)</td><td>1 KB = 1024 B</td></tr><tr><td>Megabyte (MB)</td><td>1 MB = 1024 KB</td></tr><tr><td>Gigabyte (GB)</td><td>1 GB = 1024 MB</td></tr><tr><td>Terabyte (TB)</td><td>1 TB = 1024 GB</td></tr></table><p>Each step up is 1024 times the step below.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 6,
+       "printed": 6
+      }
+     ],
+     "example": "<p>From the book: <q>\"Cat\" = 3 characters = 3 bytes</q>.</p><p>Sheet: <q>1 Terabyte = 1029 Megabytes.</q> ✗. The number is 1024, not 1029, and 1 TB equals 1024 <b>gigabytes</b>, not megabytes.</p>"
+    },
+    {
+     "h": "Mbps and GHz",
+     "html": "<ul><li><b>Megabits per second (Mbps)</b>: measures the speed of a network or Internet connection.</li><li><b>GigaHertz (GHz)</b>: the measurement unit of processor speed (how fast your CPU works per second).</li></ul><p>So bytes measure size, Mbps measures Internet speed, and GHz measures processor speed.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 6,
+       "printed": 6
+      }
+     ]
+    },
+    {
+     "h": "Computer problems: reason and solution",
+     "html": "<p>Your binder gives four problems. Learn each one with its reason and solution.</p><table><tr><th>Problem</th><th>Reason</th><th>Solution</th></tr><tr><td>Trouble processing large files, like a large PowerPoint presentation</td><td>Not enough graphics storage</td><td>Shut down some programs</td></tr><tr><td>A poor video-conference connection</td><td>Slow wireless internet connection</td><td>Try an Ethernet connection</td></tr><tr><td>Not able to store files</td><td>Not enough space</td><td>Move old files to an external drive</td></tr><tr><td>Home internet connection not working</td><td>Connection interrupted</td><td>Use Ethernet or contact ISP</td></tr></table><p>The book also lists: computer connected to the screen but nothing is displayed. Reason: the HDMI cable is not connected properly or is damaged. Solution: make sure the HDMI cable is firmly connected at both ends, or try a different cable.</p>",
+     "src": [
+      {
+       "s": "BND",
+       "pdf": 5,
+       "printed": 4
+      },
+      {
+       "s": "BK",
+       "pdf": 7,
+       "printed": 7
+      }
+     ],
+     "example": "<p>Sheet: <q>When there is a problem in processing large files, some programs should be closed.</q> ✓. This matches problem 1: shut down some programs.</p>"
+    }
+   ],
+   "quiz": [
+    {
+     "id": "acc-1",
+     "type": "tf",
+     "q": "1 Terabyte = 1029 Megabytes.",
+     "answer": false,
+     "why": "False: the book says 1 TB = 1024 GB, and 1 GB = 1024 MB.",
+     "card": 3,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 1,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 6,
+       "printed": 6
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "acc-2",
+     "type": "tf",
+     "q": "Ethernet cable is a device that connects a computer to the Internet via Wi-Fi.",
+     "answer": false,
+     "why": "False: an Ethernet cable is a wire that connects a computer to a router.",
+     "card": 2,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 1,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 5,
+       "printed": 5
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "acc-3",
+     "type": "tf",
+     "q": "A Flash memory is a wire that connects the computer to the router.",
+     "answer": false,
+     "why": "False: a flash memory stores and transfers files; the Ethernet cable is the wire.",
+     "card": 1,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 1,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 5,
+       "printed": 5
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "acc-4",
+     "type": "tf",
+     "q": "The external hard disk is used to store files with large spaces.",
+     "answer": true,
+     "why": "True: an external hard drive is a storage accessory.",
+     "card": 1,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 1,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 5,
+       "printed": 5
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "acc-5",
+     "type": "tf",
+     "q": "When there is a problem in processing large files, some programs should be closed.",
+     "answer": true,
+     "why": "True: the solution for trouble processing large files is to shut down some programs.",
+     "card": 5,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 1,
+       "printed": null
+      },
+      {
+       "s": "BND",
+       "pdf": 5,
+       "printed": 4
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "acc-6",
+     "type": "mcq",
+     "q": "____ is one of the electronic accessories that are used for storage.",
+     "options": [
+      "Printer",
+      "Wi-Fi",
+      "Flash Memory"
+     ],
+     "answer": 2,
+     "why": "A flash memory saves files, so it is a storage accessory.",
+     "card": 1,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 3,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "acc-7",
+     "type": "mcq",
+     "q": "A ____ is a long connector that transmits data or power between devices.",
+     "options": [
+      "flash memory",
+      "Bluetooth",
+      "cable"
+     ],
+     "answer": 2,
+     "why": "The school's answer sheet keys 'cable': a long connector between devices.",
+     "card": 2,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 4,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "acc-8",
+     "type": "mcq",
+     "q": "1 byte equals ____.",
+     "options": [
+      "8 bits",
+      "1024 bits",
+      "2 bits"
+     ],
+     "answer": 0,
+     "why": "Book rule: 1 byte = 8 bits = 1 character.",
+     "card": 3,
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 6,
+       "printed": 6
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "acc-9",
+     "type": "mcq",
+     "q": "What is the smallest unit of data?",
+     "options": [
+      "bit",
+      "byte",
+      "kilobyte"
+     ],
+     "answer": 0,
+     "why": "Book rule: the bit is the smallest unit of data (0 or 1).",
+     "card": 3,
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 6,
+       "printed": 6
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "acc-10",
+     "type": "tf",
+     "q": "Ethernet is more stable and faster than Wi-Fi.",
+     "answer": true,
+     "why": "True: the book's note under Ethernet cable says this.",
+     "card": 2,
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 5,
+       "printed": 5
+      }
+     ],
+     "key": "book"
+    }
+   ]
+  },
+  {
+   "id": "networks",
+   "title": "Networks",
+   "learn": [
+    {
+     "h": "What is a network?",
+     "html": "<p><b>Networks</b> are groups of people, or devices, that are connected to each other for a common purpose.</p><p>A <b>computer network</b> connects computers together to exchange information.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 14,
+       "printed": 14
+      }
+     ]
+    },
+    {
+     "h": "Local Area Network (LAN)",
+     "html": "<p>A <b>LAN</b> (Local Area Network) connects the computers inside a house or a small office. It can also connect printers and routers.</p><p>Your binder says: if you have a computer connected to another computer or a device such as a printer or a router, then you have a LAN.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 14,
+       "printed": 14
+      },
+      {
+       "s": "BND",
+       "pdf": 8,
+       "printed": 7
+      }
+     ]
+    },
+    {
+     "h": "The Internet",
+     "html": "<p>The <b>Internet</b> is a global network that connects millions of computers from all around the world.</p><p>The Internet contains a vast amount of information, like a huge library with books, images, videos and websites.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 14,
+       "printed": 14
+      },
+      {
+       "s": "BK",
+       "pdf": 15,
+       "printed": 15
+      }
+     ]
+    },
+    {
+     "h": "Gateway, router and ISP",
+     "html": "<p>To connect a computer to the Internet, we need a <b>gateway</b>, such as a <b>router</b>.</p><p>The router connects your computer to an <b>ISP</b> (Internet Service Provider). The ISP is a company that provides the Internet service to customers.</p><p>The chain is: Computer → Router → Internet Service Provider.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 14,
+       "printed": 14
+      },
+      {
+       "s": "BK",
+       "pdf": 15,
+       "printed": 15
+      },
+      {
+       "s": "BND",
+       "pdf": 8,
+       "printed": 7
+      }
+     ],
+     "example": "<p>Sheet Q2: <q>To connect your computer to the Internet, you need a gateway such as a ...</q> Answer: <b>router</b>.</p><p>So <q>The World Wide Web is the gateway that connects a computer to the Internet</q> is false: the gateway is the router. (The answer sheet prints ✓ here, which is a slip.)</p>"
+    },
+    {
+     "h": "The World Wide Web (WWW)",
+     "html": "<p><b>WWW</b> stands for <b>World Wide Web</b>.</p><p>It is a part of the Internet network and is made up of webpages that people can navigate (move around in).</p>",
+     "src": [
+      {
+       "s": "BND",
+       "pdf": 8,
+       "printed": 7
+      },
+      {
+       "s": "ANS",
+       "pdf": 4,
+       "printed": null
+      }
+     ]
+    },
+    {
+     "h": "The Egyptian Knowledge Bank (EKB)",
+     "html": "<p>The <b>Egyptian Knowledge Bank (EKB)</b> is an example of a useful website. It is available for free to all Egyptians.</p><p>Your binder adds: the EKB website is a part of the WWW, and it is free to all Egyptians who register on the site.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 15,
+       "printed": 15
+      },
+      {
+       "s": "BND",
+       "pdf": 8,
+       "printed": 7
+      }
+     ],
+     "example": "<p>Sheet: <q>The Egyptian Knowledge Bank does not exist on the World Wide Web.</q> ✗, because the EKB is part of the WWW. <q>The Egyptian Knowledge Bank is available for free to Egyptians.</q> ✓.</p>"
+    },
+    {
+     "h": "Open and closed networks",
+     "html": "<table><tr><th>Open network</th><th>Closed network</th></tr><tr><td>Opened and accessible to all</td><td>A private network</td></tr><tr><td>Examples: the Internet, the World Wide Web (WWW)</td><td>Examples: the intranet, the school computer lab</td></tr></table><p>An <b>intranet</b> is a private network. It is restricted to only those people who work in the same organization.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 15,
+       "printed": 15
+      },
+      {
+       "s": "BND",
+       "pdf": 8,
+       "printed": 7
+      }
+     ],
+     "example": "<p>Sheet: <q>The Internet is a limited network.</q> ✗, because the Internet is open to all. <q>The closed network is the one that may belong to the computer lab in a school.</q> ✓.</p>"
+    }
+   ],
+   "quiz": [
+    {
+     "id": "net-1",
+     "type": "tf",
+     "q": "The closed network is the one that may belong to the computer lab in a school.",
+     "answer": true,
+     "why": "True: the book gives the school computer lab as an example of a closed network.",
+     "card": 6,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 1,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 15,
+       "printed": 15
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "net-2",
+     "type": "tf",
+     "q": "The Egyptian Knowledge Bank is available for free to Egyptians.",
+     "answer": true,
+     "why": "True: the EKB is free to all Egyptians.",
+     "card": 5,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 1,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 15,
+       "printed": 15
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "net-3",
+     "type": "tf",
+     "q": "The router connects the computer to the Internet service provider (ISP).",
+     "answer": true,
+     "why": "True: the book says the router connects your computer to an ISP.",
+     "card": 3,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 2,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 14,
+       "printed": 14
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "net-4",
+     "type": "tf",
+     "q": "The Internet is a limited network.",
+     "answer": false,
+     "why": "False: the Internet is an open network, accessible to all.",
+     "card": 6,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 2,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 15,
+       "printed": 15
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "net-5",
+     "type": "tf",
+     "q": "The World Wide Web is the gateway that connects a computer to the Internet.",
+     "answer": false,
+     "why": "False by the book: the gateway is a router. The answer sheet prints ✓, but its own Q2 item 8 names the router, so the ✓ is a slip.",
+     "card": 3,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 1,
+       "printed": null
+      },
+      {
+       "s": "ANS",
+       "pdf": 4,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 14,
+       "printed": 14
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "net-6",
+     "type": "mcq",
+     "q": "The Internet is ____ computer network.",
+     "options": [
+      "a closed",
+      "an opened",
+      "a limited"
+     ],
+     "answer": 1,
+     "why": "The Internet is an open network (the sheet spells it 'an opened').",
+     "card": 6,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 4,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 15,
+       "printed": 15
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "net-7",
+     "type": "mcq",
+     "q": "WWW stands for ____.",
+     "options": [
+      "World Wide Wi-Fi",
+      "World Wide Web",
+      "World White Web"
+     ],
+     "answer": 1,
+     "why": "WWW = World Wide Web.",
+     "card": 4,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 4,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "net-8",
+     "type": "mcq",
+     "q": "To connect your computer to the Internet, you need a gateway such as a ____.",
+     "options": [
+      "scanner",
+      "router",
+      "printer"
+     ],
+     "answer": 1,
+     "why": "A router is the gateway to the Internet.",
+     "card": 3,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 4,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 14,
+       "printed": 14
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "net-9",
+     "type": "mcq",
+     "q": "The ____ is a company that provides the Internet service to customers.",
+     "options": [
+      "ISP",
+      "router",
+      "LAN"
+     ],
+     "answer": 0,
+     "why": "Book definition: the ISP (Internet Service Provider) is a company.",
+     "card": 3,
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 15,
+       "printed": 15
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "net-10",
+     "type": "tf",
+     "q": "The Egyptian Knowledge Bank contains a lot of interesting information.",
+     "answer": true,
+     "why": "True: the answer sheet marks this ✓; the EKB is a useful website.",
+     "card": 5,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 2,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 15,
+       "printed": 15
+      }
+     ],
+     "key": "school"
+    }
+   ]
+  },
+  {
+   "id": "smart",
+   "title": "Smart communication",
+   "learn": [
+    {
+     "h": "How people use computer networks",
+     "html": "<p>We communicate using computer networks every day to:</p><ol><li>Send a text message.</li><li>Buy something online.</li><li>Share lessons.</li><li>Download or upload videos.</li></ol><p>The revision sheet adds that you can share photos with your friends by <b>mobile phones</b>.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 23,
+       "printed": 23
+      },
+      {
+       "s": "ANS",
+       "pdf": 4,
+       "printed": null
+      }
+     ]
+    },
+    {
+     "h": "How businesses use networks",
+     "html": "<p>Companies use two types of networks to exchange information:</p><ol><li><b>Closed (private) networks</b>: to share private information.</li><li><b>Open networks</b>: to share public information.</li></ol>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 23,
+       "printed": 23
+      }
+     ]
+    },
+    {
+     "h": "The Internet of Things (IoT)",
+     "html": "<p>Through the <b>Internet of Things (IoT)</b>, you can connect your digital devices to the Internet using <b>Wi-Fi</b>.</p><p>You can control the devices from anywhere, for example Bluetooth speakers. Your binder adds that a refrigerator or washing machine can be turned on and off using an application.</p><p>When household items are part of a network, this is called the Internet of Things.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 24,
+       "printed": 24
+      },
+      {
+       "s": "BND",
+       "pdf": 11,
+       "printed": 10
+      },
+      {
+       "s": "ANS",
+       "pdf": 4,
+       "printed": null
+      }
+     ]
+    },
+    {
+     "h": "Bluetooth",
+     "html": "<p><b>Bluetooth</b> enables wireless data transfer between devices over short distances.</p><p>The binder says it is a network technology that connects wireless mobile devices over a short range.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 24,
+       "printed": 24
+      },
+      {
+       "s": "BND",
+       "pdf": 11,
+       "printed": 10
+      }
+     ],
+     "example": "<p>Sheet: <q>...is a network technology that connects wireless mobile devices over a short range to form a network.</q> Answer: <b>Bluetooth</b>. The words <q>short range</q> point to Bluetooth.</p>"
+    },
+    {
+     "h": "Networks and people of determination",
+     "html": "<p><b>People of determination</b> are people with disabilities.</p><p>Computer networks help them become more independent and confident. They make it easier to find information and to shop online.</p><p>Your binder adds that networks help them save money and time.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 24,
+       "printed": 24
+      },
+      {
+       "s": "BND",
+       "pdf": 11,
+       "printed": 10
+      }
+     ]
+    },
+    {
+     "h": "Screen readers and Braille",
+     "html": "<p>Networks help people with visual impairments (people who cannot see well) do their homework using <b>screen readers</b> and <b>Braille</b>.</p><p>Screen readers are used for audio feedback (the computer reads aloud) and help with reading Braille. They help visually impaired people write papers and open documents on their laptops.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 24,
+       "printed": 24
+      },
+      {
+       "s": "BND",
+       "pdf": 12,
+       "printed": 11
+      }
+     ]
+    },
+    {
+     "h": "E-commerce and digital privacy",
+     "html": "<p><b>E-commerce</b> means online buying and selling.</p><p>Permission must be obtained from our parents before purchasing anything online. Being careful when giving your information to anyone is called <b>digital privacy</b>.</p>",
+     "src": [
+      {
+       "s": "BND",
+       "pdf": 11,
+       "printed": 10
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "sm-1",
+     "type": "mcq",
+     "q": "Household items can be a part of a network and this is called the ____.",
+     "options": [
+      "Internet of Things",
+      "Gadgets",
+      "Tools"
+     ],
+     "answer": 0,
+     "why": "Household items on a network = the Internet of Things (IoT).",
+     "card": 2,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 4,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "sm-2",
+     "type": "mcq",
+     "q": "The IoT consists of devices linked to the Internet via ____.",
+     "options": [
+      "e-mail",
+      "Wi-Fi",
+      "Intranet"
+     ],
+     "answer": 1,
+     "why": "IoT devices connect to the Internet using Wi-Fi.",
+     "card": 2,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 4,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 24,
+       "printed": 24
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "sm-3",
+     "type": "mcq",
+     "q": "____ is a network technology that connects wireless mobile devices over a short range to form a network.",
+     "options": [
+      "Internet",
+      "Wi-Fi",
+      "Bluetooth"
+     ],
+     "answer": 2,
+     "why": "Bluetooth works over short distances.",
+     "card": 3,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 4,
+       "printed": null
+      },
+      {
+       "s": "ANS",
+       "pdf": 5,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "sm-4",
+     "type": "mcq",
+     "q": "You can share photos with your friends by ____.",
+     "options": [
+      "mobile phones",
+      "earphones",
+      "microphones"
+     ],
+     "answer": 0,
+     "why": "The answer sheet keys mobile phones.",
+     "card": 0,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 4,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "sm-5",
+     "type": "tf",
+     "q": "Screen readers are used to obtain audio feedback.",
+     "answer": true,
+     "why": "True: screen readers give audio feedback.",
+     "card": 5,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 2,
+       "printed": null
+      },
+      {
+       "s": "BND",
+       "pdf": 12,
+       "printed": 11
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "sm-6",
+     "type": "tf",
+     "q": "Companies use closed networks to share private information.",
+     "answer": true,
+     "why": "True: the book says closed (private) networks share private information.",
+     "card": 1,
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 23,
+       "printed": 23
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "sm-7",
+     "type": "tf",
+     "q": "Bluetooth enables wireless data transfer between devices over short distances.",
+     "answer": true,
+     "why": "True: this is the book's sentence about Bluetooth.",
+     "card": 3,
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 24,
+       "printed": 24
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "sm-8",
+     "type": "tf",
+     "q": "Computer networks help people with disabilities become more independent and confident.",
+     "answer": true,
+     "why": "True: this is in the book's lesson on people of determination.",
+     "card": 4,
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 24,
+       "printed": 24
+      }
+     ],
+     "key": "book"
+    }
+   ]
+  },
+  {
+   "id": "problems",
+   "title": "Solving problems",
+   "learn": [
+    {
+     "h": "Programs scientists use",
+     "html": "<ul><li><b>Word</b>: to write reports.</li><li><b>Excel</b>: to create tables and graphs.</li><li><b>PowerPoint</b>: to make presentations.</li><li><b>Email</b> and <b>video conferencing</b>: to share their researches and discoveries with others.</li></ul><p>But even experts face problems when the computer refuses to cooperate.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 29,
+       "printed": 29
+      }
+     ],
+     "example": "<p>Sheet: <q>We use ... to create presentations.</q> Answer: <b>PowerPoint</b>.</p>"
+    },
+    {
+     "h": "Five steps to solve computer problems",
+     "html": "<ol><li><b>Identify the problem</b>: Is it a hardware or software problem? Is it a user mistake?</li><li><b>Plan solutions</b>: think about what could solve it, such as restarting the computer or checking for updates.</li><li><b>Try the solutions</b>: try each one until you find a solution.</li><li><b>Review</b>: which solution worked and why? If none worked, what did you learn?</li><li><b>Ask for help</b>: if you cannot find a solution, ask your teacher or a family member.</li></ol>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 29,
+       "printed": 29
+      },
+      {
+       "s": "BK",
+       "pdf": 30,
+       "printed": 30
+      }
+     ],
+     "example": "<p>Sheet: <q>The first stage of problem solving is ...</q> Answer: <b>defining the problem</b> (step 1, identify the problem).</p>"
+    },
+    {
+     "h": "Why follow the steps?",
+     "html": "<p>Following a process when troubleshooting (fixing a problem) will help you:</p><ol><li>Find solutions faster.</li><li>A solution that did not work for one problem may help you solve another problem later.</li></ol><p>So it is false that there are no solutions to computer problems. There are steps to find them.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 31,
+       "printed": 31
+      }
+     ]
+    },
+    {
+     "h": "Common problems and their solutions",
+     "html": "<table><tr><th>Problem</th><th>Solutions</th></tr><tr><td>The computer slows down when opening an app</td><td>Shut down and restart it. Check for software updates. Delete unwanted apps.</td></tr><tr><td>The browser is running slow</td><td>Check the Wi-Fi signal. Update the app.</td></tr><tr><td>Slow to download</td><td>Restart your computer and router. Check the Internet speed.</td></tr><tr><td>No Internet connection</td><td>Use the software to troubleshoot your Wi-Fi connection. Check that the router is connected. Restart your router. Try a new Ethernet cable. Contact the customer service of your ISP for help.</td></tr></table>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 31,
+       "printed": 31
+      }
+     ],
+     "example": "<p>Sheet: <q>When deleting some unwanted applications, it leads to ...</q> Answer: <b>speed of device performance</b>, because deleting unwanted apps is a fix for a slow computer.</p>"
+    }
+   ],
+   "quiz": [
+    {
+     "id": "pr-1",
+     "type": "mcq",
+     "q": "To solve the problem of slowing down your computer, ____ then restart it.",
+     "options": [
+      "update apps",
+      "turn off the device",
+      "check the WiFi"
+     ],
+     "answer": 1,
+     "why": "The book's fix: shut down and restart.",
+     "card": 3,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 3,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 31,
+       "printed": 31
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "pr-2",
+     "type": "mcq",
+     "q": "When deleting some unwanted applications, it leads to ____.",
+     "options": [
+      "device slowness",
+      "speed of device performance",
+      "software update"
+     ],
+     "answer": 1,
+     "why": "Deleting unwanted apps helps a slow computer go faster.",
+     "card": 3,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 3,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 31,
+       "printed": 31
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "pr-3",
+     "type": "mcq",
+     "q": "If the Internet is running slowly, check ____.",
+     "options": [
+      "connecting to Wi-Fi",
+      "connecting the printer",
+      "connecting the monitor"
+     ],
+     "answer": 0,
+     "why": "For a slow browser, the book says check the Wi-Fi signal.",
+     "card": 3,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 3,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 31,
+       "printed": 31
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "pr-4",
+     "type": "mcq",
+     "q": "One of the steps to solve the problem is to ____ the problem.",
+     "options": [
+      "ignore",
+      "cancel",
+      "define"
+     ],
+     "answer": 2,
+     "why": "Step 1 is to identify (define) the problem.",
+     "card": 1,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 4,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 29,
+       "printed": 29
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "pr-5",
+     "type": "mcq",
+     "q": "The first stage of problem solving is ____.",
+     "options": [
+      "planning different ways",
+      "asking for help",
+      "defining the problem"
+     ],
+     "answer": 2,
+     "why": "Identify the problem comes first; planning is step 2 and asking for help is step 5.",
+     "card": 1,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 5,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 29,
+       "printed": 29
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "pr-6",
+     "type": "mcq",
+     "q": "We use ____ to create presentations.",
+     "options": [
+      "Excel",
+      "PowerPoint",
+      "Word"
+     ],
+     "answer": 1,
+     "why": "PowerPoint is used to make presentations.",
+     "card": 0,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 5,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 29,
+       "printed": 29
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "pr-7",
+     "type": "mcq",
+     "q": "You tried to solve a computer problem and it is still there. Who should you ask for help?",
+     "why": "Step 5 is to ask for help. The sheet's answer is 'your teacher or member of your family'.",
+     "card": 1,
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 30,
+       "printed": 30
+      },
+      {
+       "s": "ANS",
+       "pdf": 5,
+       "printed": null
+      }
+     ],
+     "key": "book",
+     "options": [
+      "your teacher or a member of your family",
+      "a stranger in an online chat",
+      "a pop-up message on a website"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "pr-8",
+     "type": "tf",
+     "q": "Restarting your computer and router is a solution when it is slow to download.",
+     "answer": true,
+     "why": "True: the book's table gives this solution for slow downloads.",
+     "card": 3,
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 31,
+       "printed": 31
+      }
+     ],
+     "key": "book"
+    }
+   ]
+  },
+  {
+   "id": "files",
+   "title": "Files and sharing",
+   "learn": [
+    {
+     "h": "Where we find information",
+     "html": "<p>We can find information from:</p><ol><li><b>QR codes</b>: they help us access information easily and quickly by scanning the code with a camera phone.</li><li><b>Libraries</b></li><li><b>Trusted websites</b>, such as the Egyptian Knowledge Bank</li></ol>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 38,
+       "printed": 38
+      }
+     ]
+    },
+    {
+     "h": "Saving files: hard disk and flash memory",
+     "html": "<p>When we finish preparing our files, we need to save them so we don't lose them. Files can be saved on:</p><ol><li>A <b>Hard Disk Drive (HDD)</b>: the main place for saving files on the computer. It has a very large storage capacity.</li><li>A <b>Flash Memory</b>: a small portable device used to save and transfer files to another device.</li></ol><p>Your binder says: use image scanners and save the images for later use; store and share information with flash memory.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 39,
+       "printed": 39
+      },
+      {
+       "s": "BND",
+       "pdf": 18,
+       "printed": 17
+      }
+     ]
+    },
+    {
+     "h": "File management",
+     "html": "<p><b>File management</b> means creating folders and putting each type of file in the right place. This makes it easy to find files quickly.</p><p>The operating system (such as Windows) helps by:</p><ol><li><b>Creating a folder</b>: a folder is like a box where you store similar files, for example \"Family Photos\".</li><li><b>Naming files</b>: give a clear name so the content is easy to recognize.</li><li><b>Moving files</b> from one place to another.</li><li><b>Saving photos and videos</b> in a special folder, organized by date or event.</li></ol>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 40,
+       "printed": 40
+      }
+     ],
+     "example": "<p>Sheet: <q>to organize your different files you have to use folders.</q> ✓ and <q>Using folders help you to organize your information.</q> ✓.</p>"
+    },
+    {
+     "h": "Steps to create a new folder",
+     "html": "<ol><li>Go to the place where you want the folder (Desktop, Documents or Pictures).</li><li><b>Right click</b> on any empty space.</li><li>A menu appears. Click on <b>New</b>.</li><li>Another menu appears. Choose <b>Folder</b>.</li><li>A new folder appears with the name \"New Folder\".</li><li>Type the name you want, for example \"Math Homework\".</li><li>Press <b>Enter</b> to confirm the name.</li></ol><p>A main folder can contain one or more <b>subfolders</b> (folders inside a folder).</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 41,
+       "printed": 41
+      }
+     ]
+    },
+    {
+     "h": "Getting organized: folder commands",
+     "html": "<p>Your binder's steps to get organized:</p><ol><li>Create the main folder.</li><li>Add sub-folders.</li><li>Give each file a name.</li><li>Place documents, images and videos in the correct folder.</li></ol><p>Commands the revision sheet asks about:</p><ul><li><b>New</b>: to create a new folder (from the shortcut menu).</li><li><b>Rename</b>: to change the title of a folder.</li><li><b>Open</b>: to open a folder.</li></ul>",
+     "src": [
+      {
+       "s": "BND",
+       "pdf": 18,
+       "printed": 17
+      },
+      {
+       "s": "ANS",
+       "pdf": 5,
+       "printed": null
+      }
+     ]
+    },
+    {
+     "h": "Sharing on the intranet and the Internet",
+     "html": "<p>Sharing information is like giving a gift: we must know to whom we give it, when, and how.</p><ul><li>An <b>intranet</b> is a school or home network. It is like a safe place for sharing information with people we know and trust. Example: sending homework to your teacher.</li><li>The <b>Internet</b> is a huge world with strangers. It is <b>less secure</b>, so you must be careful when sharing on it.</li></ul><p>Your binder says: the Internet is used to share over the web and is less secure; an intranet is used to share in a closed network and is <b>more secure</b>. Don't share personal information such as your full name, home address or phone number on the Internet.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 46,
+       "printed": 46
+      },
+      {
+       "s": "BK",
+       "pdf": 47,
+       "printed": 47
+      },
+      {
+       "s": "BND",
+       "pdf": 21,
+       "printed": 20
+      }
+     ]
+    },
+    {
+     "h": "Excel formulas",
+     "html": "<p>Spreadsheet programs such as MS Excel help us organize numbers and calculations. You can set a formula to add (+), subtract (-), multiply (*) or divide (/).</p><ol><li>Click on the cell you want to set a formula in.</li><li>Type \"=\" in this cell. This tells Excel you are creating a formula.</li></ol><p>A cell is named with a letter and a number. The letters are at the top of the columns and the numbers are on the left side of the rows.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 47,
+       "printed": 47
+      },
+      {
+       "s": "BK",
+       "pdf": 48,
+       "printed": 48
+      }
+     ],
+     "example": "<p>From the book:</p><ul><li>Addition: = A1 + B1</li><li>Subtraction: = A1 - B1</li><li>Multiplication: = A1 * B1</li><li>Division: = A1/B1</li></ul><p>From the binder: to add columns A, B and C in row 8, type = A8+B8+C8.</p>"
+    },
+    {
+     "h": "Sorting and graphs in Excel",
+     "html": "<p>To sort information in alphabetical order: go to the toolbar and click on <b>Data</b>, then click on <b>Sort</b>.</p><p>Excel is also used to create tables and graphs, and your binder says to create graphs or charts to share information.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 48,
+       "printed": 48
+      },
+      {
+       "s": "BK",
+       "pdf": 29,
+       "printed": 29
+      },
+      {
+       "s": "BND",
+       "pdf": 21,
+       "printed": 20
+      }
+     ],
+     "example": "<p>Sheet: <q>.....program is used to prepare graphs.</q> Answer: <b>Excel</b>.</p>"
+    }
+   ],
+   "quiz": [
+    {
+     "id": "fi-1",
+     "type": "mcq",
+     "q": "The ____ is used to enter pictures and files on the device.",
+     "options": [
+      "keyboard",
+      "printer",
+      "scanner"
+     ],
+     "answer": 2,
+     "why": "A scanner saves images and documents on a computer.",
+     "card": 1,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 5,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 38,
+       "printed": 38
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "fi-2",
+     "type": "mcq",
+     "q": "Select ____ from the shortcut menu to create a new folder.",
+     "options": [
+      "Paste",
+      "New",
+      "Copy"
+     ],
+     "answer": 1,
+     "why": "Right click, then New, then Folder.",
+     "card": 3,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 5,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 41,
+       "printed": 41
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "fi-3",
+     "type": "mcq",
+     "q": "To change the title of a folder, choose ____ command.",
+     "options": [
+      "Rename",
+      "New",
+      "Save"
+     ],
+     "answer": 0,
+     "why": "Rename changes a folder's title.",
+     "card": 4,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 5,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "fi-4",
+     "type": "mcq",
+     "q": "To open a folder, select ____.",
+     "options": [
+      "Open",
+      "Delete",
+      "New"
+     ],
+     "answer": 0,
+     "why": "The Open command opens a folder.",
+     "card": 4,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 5,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "fi-5",
+     "type": "tf",
+     "q": "Using folders help you to organize your information.",
+     "answer": true,
+     "why": "True: file management means putting files in the right folders.",
+     "card": 2,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 2,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 40,
+       "printed": 40
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "fi-6",
+     "type": "tf",
+     "q": "Flash memory is considered a way to store information.",
+     "answer": true,
+     "why": "True: a flash memory saves and transfers files.",
+     "card": 1,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 2,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 39,
+       "printed": 39
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "fi-7",
+     "type": "mcq",
+     "q": "____ program is used to prepare graphs.",
+     "options": [
+      "Excel",
+      "Word Processor",
+      "Zoom"
+     ],
+     "answer": 0,
+     "why": "Excel creates tables and graphs.",
+     "card": 7,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 6,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 29,
+       "printed": 29
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "fi-8",
+     "type": "mcq",
+     "q": "Sharing information over the intranet is considered ____.",
+     "options": [
+      "less secure",
+      "more secure",
+      "less reliable",
+      "less accurate"
+     ],
+     "answer": 1,
+     "why": "By the book and binder: the intranet is a safe, closed network and is more secure; the Internet is less secure. The answer sheet marks 'less secure', which looks like a slip.",
+     "card": 5,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 5,
+       "printed": null
+      },
+      {
+       "s": "NOV",
+       "pdf": 2,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 46,
+       "printed": 46
+      },
+      {
+       "s": "BK",
+       "pdf": 47,
+       "printed": 47
+      },
+      {
+       "s": "BND",
+       "pdf": 21,
+       "printed": 20
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "fi-9",
+     "type": "tf",
+     "q": "Spreadsheet program (Excel) maybe used in calculations.",
+     "answer": true,
+     "why": "True: Excel helps us organize numbers and calculations.",
+     "card": 6,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 2,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 47,
+       "printed": 47
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "fi-10",
+     "type": "mcq",
+     "q": "To start a formula in Excel, you type ____ in the cell.",
+     "options": [
+      "=",
+      "+",
+      "*"
+     ],
+     "answer": 0,
+     "why": "Book rule: type \"=\" to tell Excel you are creating a formula.",
+     "card": 6,
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 47,
+       "printed": 47
+      }
+     ],
+     "key": "book"
+    }
+   ]
+  },
+  {
+   "id": "protect",
+   "title": "Data and passwords",
+   "learn": [
+    {
+     "h": "Hackers and personal information",
+     "html": "<p>A <b>hacker</b> is a person who uses the Internet to break into a computer system and steal personal information.</p><p>Your binder lists this personal information: your name, address, date of birth and your passwords. It is called <b>Personally Identifiable Information (PII)</b>.</p><p>The book adds bank account details. Hackers may use this information to steal your money or spread viruses.</p>",
+     "src": [
+      {
+       "s": "BND",
+       "pdf": 26,
+       "printed": 25
+      },
+      {
+       "s": "BK",
+       "pdf": 69,
+       "printed": 69
+      }
+     ],
+     "example": "<p>Binder: a hacker can use someone's email address and password to send a virus to all the addresses in the email account, and can use an adult's bank account number to take money from that account. So the sheet's <q>A hacker can use an adult's bank account number to steal their money.</q> is ✓.</p>"
+    },
+    {
+     "h": "Ways 1 and 2: share less, use strong passwords",
+     "html": "<p><b>1. Share less personal information online.</b> The less information you share, the safer you are.</p><p><b>2. Use strong and unique passwords.</b> Strong passwords contain:</p><ol><li>Letters.</li><li>Numbers.</li><li>Symbols.</li><li>Not less than 8 characters.</li></ol>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 69,
+       "printed": 69
+      }
+     ],
+     "example": "<p>Sheet: <q>Use weak passwords to keep your personal identification information safe.</q> ✗. Passwords must be strong.</p>"
+    },
+    {
+     "h": "Ways 3 and 4: antivirus and updates",
+     "html": "<p><b>3. Install antivirus software.</b> It detects and removes viruses from your devices, automatically through an application, or manually using a flash memory or an external hard drive.</p><p><b>4. Keep your information and files safe.</b> Update your devices regularly. Security updates fix security weaknesses that hackers can use to attack your device.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 70,
+       "printed": 70
+      }
+     ]
+    },
+    {
+     "h": "Way 5: back up your data",
+     "html": "<p>A <b>backup</b> is a copy of your files. A backup can be done:</p><ol><li><b>Automatically</b>: using an app.</li><li><b>Manually</b>: using a flash memory or an external hard drive.</li></ol><p>An external hard drive has more space than a flash memory and keeps your important files safe from viruses.</p><p>Your binder calls using a data-storage device that you attach to your computer (a flash drive or an external hard drive) a <b>hybrid backup</b>.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 70,
+       "printed": 70
+      },
+      {
+       "s": "BND",
+       "pdf": 26,
+       "printed": 25
+      },
+      {
+       "s": "BND",
+       "pdf": 27,
+       "printed": 26
+      }
+     ],
+     "example": "<p>Sheet: <q>You can't create backup copies of files.</q> ✗, because you can back up with an app, a flash memory or an external hard drive.</p>"
+    },
+    {
+     "h": "Keeping your PII safe: the binder's list",
+     "html": "<ul><li>Limit the personal information you share online.</li><li>Don't sign up for a website if it asks for too much personal information.</li><li>Use different strong passwords that contain letters, numbers and special signs.</li><li>Use antivirus software on all of your devices.</li><li>Update your devices regularly.</li></ul>",
+     "src": [
+      {
+       "s": "BND",
+       "pdf": 26,
+       "printed": 25
+      }
+     ],
+     "example": "<p>Sheet: <q>It is preferable to subscribe to websites that ask you for a lot of personal information.</q> ✗. The rule is the opposite: don't sign up.</p>"
+    },
+    {
+     "h": "Phishing",
+     "html": "<p><b>Phishing</b> is sending a message via email or social media applications that looks real but isn't. Hackers try to trick you to click a link, so they can steal your personal or financial information.</p><p>Your binder gives an example: a message that says you have won a prize, but you have to give your bank account details to get the prize.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 76,
+       "printed": 76
+      },
+      {
+       "s": "BND",
+       "pdf": 29,
+       "printed": 28
+      }
+     ]
+    },
+    {
+     "h": "Smishing and spotting fake messages",
+     "html": "<p><b>Smishing</b> is the same as phishing, but it is a text message instead of an email.</p><p>How to identify phishing messages:</p><ol><li>They include misspelled words or grammar errors.</li><li>They ask for too much personal data.</li></ol>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 77,
+       "printed": 77
+      }
+     ]
+    },
+    {
+     "h": "Password manager",
+     "html": "<p>A <b>password manager</b>:</p><ol><li>Creates a strong, unique password for each of your accounts.</li><li>Checks if your passwords are too weak or used by someone else.</li><li>Tells you if one of your passwords has been stolen online.</li></ol>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 77,
+       "printed": 77
+      }
+     ]
+    },
+    {
+     "h": "Multi-Factor Authentication (MFA)",
+     "html": "<p><b>Multi-factor authentication (MFA)</b> is used to strengthen your passwords. You provide <b>at least two</b> ways of identifying yourself:</p><ol><li>Something the user knows (a password).</li><li>Something the user has (a code sent to their phone).</li></ol><p>Even if hackers steal your password, they cannot access your account without the code.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 78,
+       "printed": 78
+      },
+      {
+       "s": "BND",
+       "pdf": 30,
+       "printed": 29
+      }
+     ],
+     "example": "<p>Sheet: <q>Multi-factor authentication is providing one way to identify you.</q> ✗. MFA means at least two ways.</p>"
+    }
+   ],
+   "quiz": [
+    {
+     "id": "pt-1",
+     "type": "tf",
+     "q": "Limit the personal information you share online.",
+     "answer": true,
+     "why": "True: the first way to protect yourself is to share less personal information.",
+     "card": 1,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 2,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 69,
+       "printed": 69
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "pt-2",
+     "type": "tf",
+     "q": "It is preferable to subscribe to websites that ask you for a lot of personal information.",
+     "answer": false,
+     "why": "False: don't sign up for a website that asks for too much personal information.",
+     "card": 4,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 2,
+       "printed": null
+      },
+      {
+       "s": "BND",
+       "pdf": 26,
+       "printed": 25
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "pt-3",
+     "type": "tf",
+     "q": "A hacker can use an adult’s bank account number to steal their money.",
+     "answer": true,
+     "why": "True: the binder says a hacker can use it to take money from that account.",
+     "card": 0,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 3,
+       "printed": null
+      },
+      {
+       "s": "BND",
+       "pdf": 26,
+       "printed": 25
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "pt-4",
+     "type": "tf",
+     "q": "Use weak passwords to keep your personal identification information safe.",
+     "answer": false,
+     "why": "False: use strong and unique passwords.",
+     "card": 1,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 3,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 69,
+       "printed": 69
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "pt-5",
+     "type": "tf",
+     "q": "Multi-factor authentication is providing one way to identify you.",
+     "answer": false,
+     "why": "False: MFA uses at least two ways of identifying yourself.",
+     "card": 8,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 3,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 78,
+       "printed": 78
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "pt-6",
+     "type": "mcq",
+     "q": "Using a data-storage device that you attach to your computer is called ____.",
+     "options": [
+      "hybrid backup",
+      "copying files",
+      "storing data"
+     ],
+     "answer": 0,
+     "why": "The binder names this a hybrid backup.",
+     "card": 3,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 6,
+       "printed": null
+      },
+      {
+       "s": "BND",
+       "pdf": 26,
+       "printed": 25
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "pt-7",
+     "type": "mcq",
+     "q": "A message by email that looks real but isn't, sent to steal your information, is called ____.",
+     "options": [
+      "phishing",
+      "smishing",
+      "a backup"
+     ],
+     "answer": 0,
+     "why": "Book definition of phishing; smishing uses a text message.",
+     "card": 5,
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 76,
+       "printed": 76
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "pt-8",
+     "type": "mcq",
+     "q": "Smishing is the same as phishing, but it uses ____.",
+     "options": [
+      "a text message",
+      "an email",
+      "a video"
+     ],
+     "answer": 0,
+     "why": "Book: smishing is a text message instead of an email.",
+     "card": 6,
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 77,
+       "printed": 77
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "pt-9",
+     "type": "mcq",
+     "q": "A strong password has at least ____ characters.",
+     "options": [
+      "8",
+      "4",
+      "2"
+     ],
+     "answer": 0,
+     "why": "Book: strong passwords have not less than 8 characters.",
+     "card": 1,
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 69,
+       "printed": 69
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "pt-10",
+     "type": "tf",
+     "q": "A password manager tells you if one of your passwords has been stolen online.",
+     "answer": true,
+     "why": "True: this is job 3 of a password manager in the book.",
+     "card": 7,
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 77,
+       "printed": 77
+      }
+     ],
+     "key": "book"
+    }
+   ]
+  },
+  {
+   "id": "websites",
+   "title": "Scams, URLs, copyright",
+   "learn": [
+    {
+     "h": "Common ways hackers trick users",
+     "html": "<ul><li>Sending fake messages that pretend you have won a prize or ask you to update your personal information.</li><li>Creating fake websites or web pages that look like official websites.</li><li>Tricking users into entering their passwords or bank account details.</li><li>Sending harmful messages through email or social media applications.</li></ul>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 86,
+       "printed": 86
+      }
+     ]
+    },
+    {
+     "h": "Three types of scam websites",
+     "html": "<p>A <b>scam website</b> (fraudulent website) tries to trick you and steal your personal data, money, or access to your devices.</p><table><tr><th>Type</th><th>What it does</th></tr><tr><td>Online shopping scam websites</td><td>They never send you the correct items you bought.</td></tr><tr><td>Scareware scam websites</td><td>They say your computer has a problem and you need to download something.</td></tr><tr><td>Sweepstakes scam websites</td><td>They offer you a prize that never comes.</td></tr></table>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 86,
+       "printed": 86
+      },
+      {
+       "s": "BK",
+       "pdf": 87,
+       "printed": 87
+      }
+     ]
+    },
+    {
+     "h": "How scam websites operate",
+     "html": "<ol><li><b>First</b>, they try to bait you with something that attracts your attention or excites you.</li><li><b>Next</b>, they expose you to risk by making you click on a link or a button, so they collect your data or get access to your device.</li><li><b>Finally</b>, they exploit you by using your data to make money or harm you through scareware.</li></ol>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 87,
+       "printed": 87
+      }
+     ]
+    },
+    {
+     "h": "Avoiding scam websites",
+     "html": "<p>How to avoid scam websites:</p><ol><li>Check that the URL of the website is credible (can be trusted).</li><li>Check for misspelling or bad grammar.</li><li>Do a search online to see if it is a known scam.</li></ol><p>If you are a victim of a scam website: report it to your parents or teacher. You can also contact the Child Helpline or the General Department for Combating Internet Crimes.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 88,
+       "printed": 88
+      }
+     ]
+    },
+    {
+     "h": "The URL and its three parts",
+     "html": "<p><b>URL</b> stands for <b>Uniform Resource Locator</b>. It is the address of a website. All URLs are made up of three main parts:</p><ol><li><b>The protocol</b>: determines how the information will be transferred, for example http, https.</li><li><b>The resource name</b>: the web server or site being requested; it shows who owns that space. It often ends with .com, .net, .org, .gov or .edu.</li><li><b>The file path</b>: identifies the specific resource of the link.</li></ol>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 89,
+       "printed": 89
+      },
+      {
+       "s": "BND",
+       "pdf": 33,
+       "printed": 32
+      }
+     ],
+     "example": "<p>The book's example: https://www.ekb.com/index.html</p><ul><li>Protocol: https</li><li>Resource name: www.ekb.com</li><li>File path: index.html</li></ul><p>So the <b>second</b> part is the resource name.</p>"
+    },
+    {
+     "h": "Copyright",
+     "html": "<p><b>Copyright</b> gives creators legal protection for the things they create. The international symbol for copyright is <b>©</b> (letter C with a circle around it).</p><p>Copyright protects creators' work including: books, images, music, movies, games, software and websites. These rights prevent people from copying or using content without permission.</p><p>When you use copyrighted content: ask for permission to use it, and credit the sources.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 94,
+       "printed": 94
+      },
+      {
+       "s": "BND",
+       "pdf": 36,
+       "printed": 35
+      }
+     ]
+    },
+    {
+     "h": "What copyright does not cover",
+     "html": "<ol><li>Works in the public domain</li><li>Facts</li><li>Discoveries</li><li>Official documents</li><li>Creative works whose owner has been dead for 50 years in Egypt</li><li>Creative commons licenses also allow the use of some works for free.</li></ol><p><b>Public domain</b>: all creative works that are not covered by copyright law.</p><p><b>Creative Commons reuse license</b>: the owner of a creative work gives permission to reuse his work anytime and anywhere for free.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 95,
+       "printed": 95
+      }
+     ]
+    },
+    {
+     "h": "Using writing and images fairly",
+     "html": "<p>In a research paper, use only a small part of someone's writing (a few words or a few sentences). You can do this by:</p><ol><li>Direct quotation.</li><li>Paraphrasing the ideas in your own style.</li></ol><p>In both cases, you must mention the names of the writers.</p><p>Images are also protected. When you use an image, mention: the title, the artist's or photographer's name, a link to the image, and the kind of copyright it is protected by.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 95,
+       "printed": 95
+      },
+      {
+       "s": "BK",
+       "pdf": 96,
+       "printed": 96
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "wb-1",
+     "type": "mcq",
+     "q": "URL stands for ____.",
+     "options": [
+      "Uniform Reliable Locator",
+      "Uniform Resource Locator",
+      "United Resource Locator"
+     ],
+     "answer": 1,
+     "why": "URL = Uniform Resource Locator.",
+     "card": 4,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 6,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 89,
+       "printed": 89
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "wb-2",
+     "type": "mcq",
+     "q": "All URLs are made up of ____ main parts.",
+     "options": [
+      "three",
+      "two",
+      "four"
+     ],
+     "answer": 0,
+     "why": "Protocol, resource name and file path: three parts.",
+     "card": 4,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 6,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 89,
+       "printed": 89
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "wb-3",
+     "type": "mcq",
+     "q": "The second part of the URL is the ____.",
+     "options": [
+      "protocol",
+      "resource name",
+      "file path"
+     ],
+     "answer": 1,
+     "why": "The order is protocol, resource name, file path.",
+     "card": 4,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 6,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 89,
+       "printed": 89
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "wb-4",
+     "type": "mcq",
+     "q": "The international copyright symbol is ____.",
+     "options": [
+      "☺",
+      "£",
+      "©"
+     ],
+     "answer": 2,
+     "why": "The copyright symbol is ©, a C with a circle around it.",
+     "card": 5,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 6,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 94,
+       "printed": 94
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "wb-5",
+     "type": "mcq",
+     "q": "In https://www.ekb.com/index.html, the file path is ____.",
+     "options": [
+      "index.html",
+      "https",
+      "www.ekb.com"
+     ],
+     "answer": 0,
+     "why": "Book example: https is the protocol, www.ekb.com the resource name, index.html the file path.",
+     "card": 4,
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 89,
+       "printed": 89
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "wb-6",
+     "type": "mcq",
+     "q": "Websites that say your computer has a problem and you need to download something are ____ scam websites.",
+     "options": [
+      "scareware",
+      "sweepstakes",
+      "online shopping"
+     ],
+     "answer": 0,
+     "why": "Book table: that is what scareware scam websites do.",
+     "card": 1,
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 87,
+       "printed": 87
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "wb-7",
+     "type": "tf",
+     "q": "In Egypt, a creator's work is free to use 50 years after their death.",
+     "answer": true,
+     "why": "True: the book and binder both give 50 years.",
+     "card": 6,
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 95,
+       "printed": 95
+      },
+      {
+       "s": "BND",
+       "pdf": 36,
+       "printed": 35
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "wb-8",
+     "type": "tf",
+     "q": "The first thing scam websites do is try to bait you.",
+     "answer": true,
+     "why": "True: first bait, next expose you to risk, finally exploit you.",
+     "card": 2,
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 87,
+       "printed": 87
+      }
+     ],
+     "key": "book"
+    }
+   ]
+  },
+  {
+   "id": "research",
+   "title": "Sources and citing",
+   "learn": [
+    {
+     "h": "Preventive security",
+     "html": "<p><b>Preventive security</b> is a set of procedures and actions taken before a problem happens, to protect people, organizations or computer systems from risks.</p><p>It prevents problems by good planning, raising security awareness and using suitable protection methods. Digital sources help by giving correct information and guidelines.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 103,
+       "printed": 103
+      }
+     ]
+    },
+    {
+     "h": "Choosing reliable sources",
+     "html": "<p>The first step is to choose <b>reliable sources</b> (sources you can trust). This may include websites recommended by your teacher, such as <b>EKB</b>.</p><p>Or you can enter a URL directly. If it is difficult to find a good source, ask your teacher or a family member to help you.</p><p>Your binder says: ask your teacher or a family member for help while browsing a site for the first time.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 104,
+       "printed": 104
+      },
+      {
+       "s": "BND",
+       "pdf": 40,
+       "printed": 39
+      }
+     ]
+    },
+    {
+     "h": "Facts and opinions",
+     "html": "<table><tr><th>Facts</th><th>Opinions</th></tr><tr><td>They can be proven.</td><td>They are based on someone's views and experiences.</td></tr><tr><td>They cannot be debated.</td><td>They can be debated.</td></tr><tr><td>They are true for everyone.</td><td>They are not true for everyone.</td></tr></table><p>Your research should focus on <b>facts</b>.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 104,
+       "printed": 104
+      }
+     ],
+     "example": "<p>Sheet: <q>.......... can't be proved.</q> Answer: <b>Opinions</b>. Facts can be proven.</p>"
+    },
+    {
+     "h": "Using multiple sources",
+     "html": "<p>If you use several sources, make sure they agree with each other. If one source mentions something, it doesn't mean it is a fact.</p><p>Your binder adds: it's OK if two reliable websites include the same information; it often means that the facts are true. If two sources differ, double-check that both sites are reliable.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 104,
+       "printed": 104
+      },
+      {
+       "s": "BND",
+       "pdf": 40,
+       "printed": 39
+      }
+     ]
+    },
+    {
+     "h": "Types of reliable digital sources",
+     "html": "<p>Reliable sources are not just text websites. They can also be:</p><ol><li>Maps</li><li>Graphs</li><li>Tables</li><li>Charts</li><li>Infographics</li><li>Images</li><li>Videos</li><li>Records</li><li>Databases</li></ol><p>Your binder says the Egyptian Knowledge Bank is an example of an <b>archive</b>.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 105,
+       "printed": 105
+      },
+      {
+       "s": "BND",
+       "pdf": 41,
+       "printed": 40
+      }
+     ]
+    },
+    {
+     "h": "Staying safe on websites",
+     "html": "<ul><li>Check that the website is real before entering any personal or financial information.</li><li>Check the website address and make sure there is a padlock icon next to it.</li><li>Do not click on links from unknown sources or suspicious messages.</li><li>Use security software and keep your web browser up to date.</li><li>Never share your passwords or bank card details except on trusted and well-known websites.</li></ul>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 106,
+       "printed": 106
+      }
+     ]
+    },
+    {
+     "h": "Writing notes",
+     "html": "<p>Write notes in your own words. Always include the author's name and the website link (URL).</p><p>If you copy exact words, put them between <b>quotation marks</b> \" \".</p><p>Your binder adds: to search a source by keyword, type <b>CTRL + F</b> and enter the term in the search box. The keyword will be highlighted everywhere it appears on the page.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 111,
+       "printed": 111
+      },
+      {
+       "s": "BND",
+       "pdf": 43,
+       "printed": 42
+      }
+     ]
+    },
+    {
+     "h": "Paraphrasing",
+     "html": "<p><b>Paraphrasing</b> is using your own words to explain the ideas of the writer (author). Ways to paraphrase:</p><ol><li>Change some of the vocabulary words.</li><li>Change the order of the ideas.</li><li>Change the sentence structure.</li></ol><p>Make sure to respect the original source. For every quote, explain where it came from and why you used it.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 111,
+       "printed": 111
+      }
+     ],
+     "example": "<p>Sheet: <q>When paraphrasing a text, use your own words to explain the writer's idea.</q> ✓.</p>"
+    },
+    {
+     "h": "Citing the sources",
+     "html": "<p>At the end of your research report, list your sources on a <b>Works Cited</b> page.</p><ul><li>Arrange the list alphabetically by the author's last name. If there is no author, arrange it by the title.</li><li>Include the source name, date and URL.</li><li>If a permalink (a permanent link) is available, use it instead of the URL.</li></ul><p>Citing a YouTube video: use the uploader as the author, the date it was uploaded, the video title followed by the word \"video\", the site name (YouTube) and the URL.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 112,
+       "printed": 112
+      }
+     ],
+     "example": "<p>The book's example: RTV, 2019. Very Nile video. YouTube, https://www.youtube.com/watch?v=yH5SVlgN_gY</p>"
+    }
+   ],
+   "quiz": [
+    {
+     "id": "rs-1",
+     "type": "tf",
+     "q": "When paraphrasing a text, use your own words to explain the writer’s idea.",
+     "answer": true,
+     "why": "True: this is the book's definition of paraphrasing.",
+     "card": 7,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 1,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 111,
+       "printed": 111
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "rs-2",
+     "type": "tf",
+     "q": "It is important to ask for help from your teacher or one of your family members when browsing a website for the first time.",
+     "answer": true,
+     "why": "True: the binder gives this rule.",
+     "card": 1,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 2,
+       "printed": null
+      },
+      {
+       "s": "BND",
+       "pdf": 40,
+       "printed": 39
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "rs-3",
+     "type": "mcq",
+     "q": "To search an online source by keyword, type ____ and enter the term in the search box.",
+     "options": [
+      "ALT+ F",
+      "CTRL+F",
+      "Shift +F"
+     ],
+     "answer": 1,
+     "why": "CTRL + F highlights the keyword on the page.",
+     "card": 6,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 6,
+       "printed": null
+      },
+      {
+       "s": "BND",
+       "pdf": 43,
+       "printed": 42
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "rs-4",
+     "type": "mcq",
+     "q": "____ can’t be proved.",
+     "options": [
+      "Facts",
+      "Opinions",
+      "Problems"
+     ],
+     "answer": 1,
+     "why": "Opinions cannot be proven; facts can.",
+     "card": 2,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 6,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 104,
+       "printed": 104
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "rs-5",
+     "type": "mcq",
+     "q": "When the author's quotes are important, use ____ to add them to your notes.",
+     "options": [
+      "quotation marks",
+      "question mark",
+      "comma"
+     ],
+     "answer": 0,
+     "why": "Exact words go between quotation marks.",
+     "card": 6,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 6,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 111,
+       "printed": 111
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "rs-6",
+     "type": "mcq",
+     "q": "At the end of your research report, you list your sources on a ____ page.",
+     "options": [
+      "Works Cited",
+      "Home",
+      "Contents"
+     ],
+     "answer": 0,
+     "why": "Book: the list of sources goes on a Works Cited page.",
+     "card": 8,
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 112,
+       "printed": 112
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "rs-7",
+     "type": "tf",
+     "q": "Facts can be proven.",
+     "answer": true,
+     "why": "True: the book's first point about facts.",
+     "card": 2,
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 104,
+       "printed": 104
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "rs-8",
+     "type": "mcq",
+     "q": "On a Works Cited page, sources are arranged ____ by the author's last name.",
+     "options": [
+      "alphabetically",
+      "by date",
+      "by size"
+     ],
+     "answer": 0,
+     "why": "Book: arrange the list alphabetically by the author's last name.",
+     "card": 8,
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 112,
+       "printed": 112
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "rs-9",
+     "type": "tf",
+     "q": "Changing the order of the ideas is one way to paraphrase.",
+     "answer": true,
+     "why": "True: it is way 2 in the book.",
+     "card": 7,
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 111,
+       "printed": 111
+      }
+     ],
+     "key": "book"
+    }
+   ]
+  }
+ ],
+ "parentNotes": "<p><b>Scope and date.</b> The scope is the school's FINAL Revision prim5 sheet and its answer sheet (Toddle, 21 December 2026). No exam date was found, so the page says the date is not announced. The revision sheet and answer sheet have no printed page numbers, so \"printed\" is null for them.</p><p><b>Page numbers for the binder.</b> The binder is a Word file (.docx) with page numbers in its footer. Its \"pdf\" page is the page when the file is opened (converted with LibreOffice); its printed page is the footer number, one less (the cover is unnumbered). The book's printed page numbers match its PDF pages.</p><p><b>Printed-answer slips found.</b></p><ul><li>Q1 item 9, <q>The World Wide Web is the gateway that connects a computer to the Internet.</q> The answer sheet prints ✓. The book (p. 14) and the sheet's own Q2 item 8 name the router as the gateway, so this page keys it false (item net-5). The existing practice pack makes the same correction.</li><li>Q2 item 17, <q>Sharing information over the intranet is considered...</q> The answer sheet (and the November revision sheet, Q2 item 1) underline <q>a. less secure</q>. The book (pp. 46-47: the intranet is <q>like a safe place for sharing</q>, the Internet <q>is less secure</q>) and the binder (p. 21 of the file: <q>An intranet is used to share in a closed network and is more secure</q>) say the opposite. This page keys <b>more secure</b> (item fi-8). The existing practice pack follows the answer sheet (less secure). It may be worth asking the ICT teacher which answer the exam will accept.</li></ul><p><b>Sheet items left out of the scored quiz</b> (because the quiz avoids statements with not/no/always/cannot, or combination options): Q1 items 4 (backup copies), 8 (no solutions), 11 (EKB does not exist on the WWW), 17 (you cannot solve any problem), 21 (apps should always be updated); Q2 item 15 (answer <q>(a or b)</q>, turned into the true statement pr-7). Their answers are explained in the Learn cards. Q1 item 20 (<q>Video conferencing is used to share videos with others</q>, keyed ✓) is also left out: the book only says email and video conferencing are used <q>to share their researches and discoveries with others</q> (p. 29).</p><p><b>Facts sourced only from the school sheets or binder, not the book:</b> the definition of a cable (<q>a long connector that transmits data or power between devices</q>, answer sheet Q2 item 9); the folder commands Rename and Open (answer sheet Q2 items 20-21); the term <q>hybrid backup</q> and the PII list (binder); CTRL + F (binder). The book's list of personal information on p. 69 is printed only in Arabic (name, address, date of birth, passwords), which matches the binder.</p><p>Quiz options marked as distractors (wrong choices) for book-based items were written for this page; every correct answer comes from the cited page.</p>",
+ "related": [
+  {
+   "href": "term-1-final-revision.html",
+   "label": "Final revision practice pack (all the sheet's questions)"
+  }
+ ]
+}

@@ -1,0 +1,2495 @@
+{
+ "slug": "term-1-explained",
+ "outPath": "grade-6/computer/packs/term-1-explained.html",
+ "grade": 6,
+ "profile": "murad",
+ "lang": "en",
+ "title": "ICT Term 1 explained (Primary 6)",
+ "exam": "ICT first-term exam: date not announced yet. The school's final revision sheet (Toddle, 21 December 2026) shows what it covers.",
+ "intro": "<p>This page explains every topic on the school's final revision sheet.</p><p>Each tab is one topic. Read the <b>Learn</b> cards first. Then do the <b>practice</b> questions.</p><p>Most questions come from the revision sheet. The answers follow the school's answer sheet.</p>",
+ "sources": [
+  {
+   "id": "ANS",
+   "path": "grade-6/computer/toddle/general/final revision prim 6 term 1 answers_932133.pdf",
+   "label": "Final revision prim 6 term 1 answers (Toddle, 21 Dec 2026)"
+  },
+  {
+   "id": "BK",
+   "path": "grade-6/computer/B01-ict-grade-6-booklet-1st-term-2025-2026-1.docx",
+   "label": "Primary 6 ICT Binder (booklet), First Term"
+  },
+  {
+   "id": "L1",
+   "path": "grade-6/computer/R02-grade-6-lesson-1.docx",
+   "label": "Lesson 1: Computer Network Devices (school lesson sheet)"
+  },
+  {
+   "id": "L2",
+   "path": "grade-6/computer/R03-grade-6-lesson-2.docx",
+   "label": "Lesson 2: Future technology (school lesson sheet)"
+  }
+ ],
+ "tabs": [
+  {
+   "id": "networks",
+   "title": "Network devices",
+   "learn": [
+    {
+     "h": "What is a network?",
+     "html": "<p>A <b>network</b> is a group of devices or things.</p><p>They are connected to each other. <b>Connected</b> means joined, so they can share.</p><p>They are connected for a common purpose. A <b>common purpose</b> is one shared job.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 4,
+       "printed": 4
+      }
+     ]
+    },
+    {
+     "h": "Wired networks",
+     "html": "<p>A <b>wired network</b> uses wires.</p><p>It uses physical wiring and cables. <b>Physical</b> means you can touch it.</p><p>The cables are plugged into ports on devices. A <b>port</b> is the hole where a cable goes.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 4,
+       "printed": 4
+      }
+     ]
+    },
+    {
+     "h": "Wireless networks",
+     "html": "<p>A <b>wireless network</b> has no wires.</p><p>Devices connect without wiring.</p><p>This is called wireless or <b>Wi-Fi</b>.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 4,
+       "printed": 4
+      }
+     ],
+     "example": "<p>Revision sheet: <q>Wireless networks use physical wiring and cables.</q> This is false (✗). Wireless means no wires.</p>"
+    },
+    {
+     "h": "The modem",
+     "html": "<p>A <b>modem</b> is a connection device.</p><p>It connects a local area network to the internet. A <b>local area network (LAN)</b> is the network in one place.</p><p>The <b>ISP</b> is the internet service provider. The modem changes the signal from the ISP into a <b>digital signal</b>. Devices can read a digital signal.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 4,
+       "printed": 4
+      },
+      {
+       "s": "L1",
+       "pdf": 1,
+       "printed": null
+      }
+     ],
+     "example": "<p>Revision sheet: <q>A ... converts the signals from the internet service provider (ISP) into digital signals.</q> Answer: <b>modem</b>.</p>"
+    },
+    {
+     "h": "Switches",
+     "html": "<p>A <b>switch</b> is a connection device.</p><p>It sends data to a specific device over a network. <b>Specific</b> means one chosen device.</p><p>This makes connections easier and faster.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 4,
+       "printed": 4
+      },
+      {
+       "s": "L1",
+       "pdf": 1,
+       "printed": null
+      }
+     ],
+     "example": "<p>Revision sheet: <q>Switches help to make connections easier and faster.</q> True (✓).</p><p>Careful: the booklet says the <b>modem</b> connects a LAN to the internet. The switch sends data to one device.</p>"
+    }
+   ],
+   "quiz": [
+    {
+     "id": "nw-1",
+     "type": "tf",
+     "q": "Wireless networks use physical wiring and cables.",
+     "answer": false,
+     "why": "False: wireless networks connect without wiring.",
+     "card": 2,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 1,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 4,
+       "printed": 4
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "nw-2",
+     "type": "tf",
+     "q": "Devices can be connected without wiring (Wireless or Wi-Fi).",
+     "answer": true,
+     "why": "True: this is a wireless network.",
+     "card": 2,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 1,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 4,
+       "printed": 4
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "nw-3",
+     "type": "tf",
+     "q": "Switches help to make connections easier and faster.",
+     "answer": true,
+     "why": "True: switches send data to a specific device.",
+     "card": 4,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 1,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 4,
+       "printed": 4
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "nw-4",
+     "type": "tf",
+     "q": "A modem connects a local area network (LAN) to the internet.",
+     "answer": true,
+     "why": "True: this is the booklet's sentence about the modem.",
+     "card": 3,
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 4,
+       "printed": 4
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "nw-5",
+     "type": "tf",
+     "q": "A switch is a device that connects a local area network to the internet.",
+     "answer": false,
+     "why": "False by the booklet: the modem does this; a switch sends data to a specific device. The answer sheet prints ✓, which looks like a slip.",
+     "card": 4,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 1,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 4,
+       "printed": 4
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "nw-6",
+     "type": "mcq",
+     "q": "____ are groups of devices that are connected to each other.",
+     "options": [
+      "Keyboards",
+      "Networks",
+      "Computers"
+     ],
+     "answer": 1,
+     "why": "A network is a group of connected devices.",
+     "card": 0,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 4,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 4,
+       "printed": 4
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "nw-7",
+     "type": "mcq",
+     "q": "A ____ converts the signals from the internet service provider (ISP) into digital signals.",
+     "options": [
+      "modem",
+      "port",
+      "router"
+     ],
+     "answer": 0,
+     "why": "The modem changes the ISP signal into a digital signal.",
+     "card": 3,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 4,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 4,
+       "printed": 4
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "nw-8",
+     "type": "mcq",
+     "q": "____ networks connect devices with wires and cables.",
+     "options": [
+      "Wired",
+      "Wireless",
+      "Wi-Fi"
+     ],
+     "answer": 0,
+     "why": "Booklet: wired networks use physical wiring and cables.",
+     "card": 1,
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 4,
+       "printed": 4
+      },
+      {
+       "s": "BK",
+       "pdf": 6,
+       "printed": 6
+      }
+     ],
+     "key": "book"
+    }
+   ]
+  },
+  {
+   "id": "future",
+   "title": "AI, VR and AR",
+   "learn": [
+    {
+     "h": "What AI stands for",
+     "html": "<p><b>AI</b> stands for <b>artificial intelligence</b>.</p><p><b>Artificial</b> means made by people. <b>Intelligence</b> means the power to think.</p>",
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 4,
+       "printed": null
+      },
+      {
+       "s": "ANS",
+       "pdf": 5,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 5,
+       "printed": 5
+      }
+     ]
+    },
+    {
+     "h": "What AI does",
+     "html": "<p>AI is a name for computer applications. An <b>application</b> is a program.</p><p>They perform complex tasks. <b>Complex</b> means hard, with many parts.</p><p>They simulate the thinking of a human. <b>Simulate</b> means act like.</p><p>AI can imitate sounds when it is given the tone of voice of a real person. <b>Imitate</b> means copy.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 5,
+       "printed": 5
+      }
+     ]
+    },
+    {
+     "h": "AI can think, learn and deduce",
+     "html": "<p>AI is the ability of the computer to think, learn, and deduce. <b>Deduce</b> means work out an answer.</p><p>The computer learns by looking at examples.</p><p>Example: it predicts the word you will write next. It uses words you wrote before.</p><p>AI is used to unlock your phone with facial recognition. <b>Facial recognition</b> means the phone knows your face.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 8,
+       "printed": 8
+      }
+     ]
+    },
+    {
+     "h": "Already used today",
+     "html": "<p>AR, VR and AI may seem futuristic. <b>Futuristic</b> means from the future.</p><p>But they are already being used in everyday life.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 7,
+       "printed": 7
+      }
+     ],
+     "example": "<p>Revision sheet: <q>AR, VR, and AI are not used in our lives yet.</q> False (✗). We use them now.</p>"
+    },
+    {
+     "h": "Virtual Reality (VR)",
+     "html": "<p><b>VR</b> stands for virtual reality.</p><p>It is a virtual 3-D environment. <b>Virtual</b> means made by a computer. <b>3-D</b> means it has depth, like the real world.</p><p>Users can explore it and interact with it, as if it were real.</p><p>Users often wear a <b>VR headset</b>. It blocks out the real world.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 7,
+       "printed": 7
+      }
+     ]
+    },
+    {
+     "h": "VR in the classroom",
+     "html": "<p>VR can take you to a world where insects are <b>bigger</b> than you. Then you can study them closely.</p><p>VR can take you to a museum thousands of miles away.</p><p>VR can take you to a historical site hundreds of years ago.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 7,
+       "printed": 7
+      }
+     ],
+     "example": "<p>Note: the booklet says insects are <b>bigger</b> than you. The answer sheet marks a sentence with <q>smaller</q> as true. Learn the booklet's word: bigger.</p>"
+    },
+    {
+     "h": "Augmented Reality (AR)",
+     "html": "<p><b>AR</b> stands for augmented reality. <b>Augmented</b> means added to.</p><p>AR combines the real world with a virtual world. It adds images using computers.</p><p>AR can be done through:</p><ol><li>A smartphone camera.</li><li>A tablet.</li></ol>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 7,
+       "printed": 7
+      }
+     ]
+    },
+    {
+     "h": "AR in learning",
+     "html": "<p>AR shows a 3-D model of what the real world looks like.</p><p>Example: in math class, students point a smartphone camera at a flat surface. A 3-D shape appears in front of them.</p><p>AR helps students become active participants in learning. <b>Active participants</b> means they take part.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 8,
+       "printed": 8
+      }
+     ]
+    },
+    {
+     "h": "Help for people of determination",
+     "html": "<p><b>People of determination</b> are people with disabilities.</p><p>They can use <b>virtual assistants</b> powered by AI. A virtual assistant is a computer helper.</p><p>Tasks they can do:</p><ol><li>Make phone calls.</li><li>Use their computer with their voice or sign language.</li></ol>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 8,
+       "printed": 8
+      }
+     ]
+    },
+    {
+     "h": "Cutting-edge technology",
+     "html": "<p><b>Cutting-edge technology</b> is the latest and most advanced version of a service or a product.</p><p><b>Latest</b> means newest.</p><p>Examples:</p><ol><li>Artificial intelligence (AI)</li><li>Augmented reality (AR)</li><li>Virtual reality (VR)</li></ol>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 10,
+       "printed": 10
+      }
+     ]
+    },
+    {
+     "h": "Assistive technology",
+     "html": "<p><b>Assistive technology</b> helps people of determination.</p><p>Examples:</p><ul><li>Screen magnification software (makes the screen bigger).</li><li>Hearing aids.</li><li>Programs that turn speech to text and text to speech.</li></ul><p><b>Smart gloves</b> help deaf people. They turn their signs into spoken or text output.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 10,
+       "printed": 10
+      }
+     ]
+    },
+    {
+     "h": "User experience",
+     "html": "<p><b>User experience</b> means how people use a product and how they judge it.</p><p>Questions to ask:</p><ol><li>Accessible: can people of determination use it?</li><li>Credible: are the company and its products trustworthy?</li><li>Desirable: does it meet your needs?</li><li>Findable: can I find a solution to a problem?</li><li>Usable: is it easy to use?</li><li>Useful: is it practical?</li></ol>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 11,
+       "printed": 11
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "ft-1",
+     "type": "tf",
+     "q": "AR, VR, and AI are already being used in everyday life.",
+     "answer": true,
+     "why": "True: the booklet says they are already used in everyday life.",
+     "card": 3,
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 7,
+       "printed": 7
+      },
+      {
+       "s": "ANS",
+       "pdf": 3,
+       "printed": null
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "ft-2",
+     "type": "tf",
+     "q": "In the classroom, VR can take you to a world where insects are bigger than you.",
+     "answer": true,
+     "why": "True: the booklet says bigger. (The answer sheet's sentence says smaller and marks it ✓; that looks like a slip.)",
+     "card": 5,
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 7,
+       "printed": 7
+      },
+      {
+       "s": "L2",
+       "pdf": 1,
+       "printed": null
+      },
+      {
+       "s": "ANS",
+       "pdf": 3,
+       "printed": null
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "ft-3",
+     "type": "tf",
+     "q": "AI is the ability of the computer to think, learn, and deduce.",
+     "answer": true,
+     "why": "True: this is the booklet's definition.",
+     "card": 2,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 3,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 8,
+       "printed": 8
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "ft-4",
+     "type": "mcq",
+     "q": "Augmented reality can be done through a smartphone ____.",
+     "options": [
+      "camera",
+      "microphone",
+      "speaker"
+     ],
+     "answer": 0,
+     "why": "Booklet: AR can be done through a smartphone camera or a tablet.",
+     "card": 6,
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 7,
+       "printed": 7
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "ft-5",
+     "type": "mcq",
+     "q": "____ technology is the latest and most advanced version of a service or a product.",
+     "options": [
+      "Cutting-edge",
+      "Smart",
+      "Application"
+     ],
+     "answer": 0,
+     "why": "This is the definition of cutting-edge technology.",
+     "card": 9,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 3,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 10,
+       "printed": 10
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "ft-6",
+     "type": "mcq",
+     "q": "____ performs complex tasks that simulate the thinking of the human element.",
+     "options": [
+      "AI",
+      "IoT",
+      "ICT"
+     ],
+     "answer": 0,
+     "why": "AI does tasks that act like human thinking.",
+     "card": 1,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 4,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 5,
+       "printed": 5
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "ft-7",
+     "type": "mcq",
+     "q": "AI stands for ____.",
+     "options": [
+      "artificial information",
+      "electronic intelligence",
+      "artificial intelligence"
+     ],
+     "answer": 2,
+     "why": "AI = artificial intelligence.",
+     "card": 0,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 4,
+       "printed": null
+      },
+      {
+       "s": "ANS",
+       "pdf": 5,
+       "printed": null
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "ft-8",
+     "type": "mcq",
+     "q": "____ is a virtual 3-D environment that allows users to explore and interact with the surroundings, as if it were reality.",
+     "options": [
+      "VR",
+      "AR",
+      "AI"
+     ],
+     "answer": 0,
+     "why": "Booklet definition of virtual reality.",
+     "card": 4,
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 7,
+       "printed": 7
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "ft-9",
+     "type": "mcq",
+     "q": "____ enable deaf people to translate their signs into spoken or text output.",
+     "options": [
+      "Smart gloves",
+      "Hearing aids",
+      "Screen magnification software"
+     ],
+     "answer": 0,
+     "why": "Booklet: smart gloves translate signs.",
+     "card": 10,
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 10,
+       "printed": 10
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "ft-10",
+     "type": "tf",
+     "q": "AI is an example of cutting-edge technology.",
+     "answer": true,
+     "why": "True: the booklet lists AI, AR and VR as examples.",
+     "card": 9,
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 10,
+       "printed": 10
+      },
+      {
+       "s": "ANS",
+       "pdf": 3,
+       "printed": null
+      }
+     ],
+     "key": "book"
+    }
+   ]
+  },
+  {
+   "id": "search",
+   "title": "Search tools",
+   "learn": [
+    {
+     "h": "Copy, Paste and Cut",
+     "html": "<p>Copy, Paste and Cut are word processing commands. A <b>command</b> is an order you give the program.</p><p>They are some of the most commonly used commands.</p><p>They move information or images into a word processing file.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 14,
+       "printed": 14
+      }
+     ]
+    },
+    {
+     "h": "Digital search tools",
+     "html": "<p>Search tools find information. Examples: internet searches, special search engines, and online libraries.</p><p>They all search, but the results will be different.</p><p>Know what results you need. This helps you choose the search tool.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 14,
+       "printed": 14
+      }
+     ]
+    },
+    {
+     "h": "Search engines",
+     "html": "<p>A <b>search engine</b> helps people search the internet for websites.</p><p>It searches by <b>keywords</b> and phrases. A keyword is an important word you type.</p><p>Search engines are user-friendly, very fast, and often give several results. <b>User-friendly</b> means easy to use.</p><p>Use your evaluation skills. Check that the content is credible (can be trusted) and accurate (correct).</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 14,
+       "printed": 14
+      }
+     ]
+    },
+    {
+     "h": "Databases",
+     "html": "<p>A <b>database</b> is a collection of information.</p><p>It is stored in a computer system.</p><p>You can use it for free through your school.</p><p>You can also find information from magazines and newspapers through databases in the school library.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 14,
+       "printed": 14
+      }
+     ]
+    },
+    {
+     "h": "EKB is a database",
+     "html": "<p><b>EKB</b> is the Egyptian Knowledge Bank.</p><p>It is an example of a general database. <b>General</b> means it covers many subjects.</p><p>Its results will be credible and accurate.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 14,
+       "printed": 14
+      }
+     ]
+    },
+    {
+     "h": "Library catalogs",
+     "html": "<p>A <b>library catalog</b> is a database. It lists all the items owned by a library.</p><p>It may include new books and e-books.</p><p>Example: the catalog of the Library of Alexandria. Its website is www.bibalex.org.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 15,
+       "printed": 15
+      }
+     ]
+    },
+    {
+     "h": "How to search a database",
+     "html": "<ol><li>Use a keyword search.</li><li>Look at the results for subject headings. Search again with those words.</li><li>Use other fields, like an author's name or a journal title, to narrow the search.</li><li>Limit the search range by dates. This finds the most up-to-date research.</li></ol><p><b>Up-to-date</b> means newest.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 15,
+       "printed": 15
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "se-1",
+     "type": "tf",
+     "q": "Copy, paste, and cut are some of the most commonly used word processing commands.",
+     "answer": true,
+     "why": "True: this is the booklet's sentence.",
+     "card": 0,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 1,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 14,
+       "printed": 14
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "se-2",
+     "type": "tf",
+     "q": "Limiting a search range by specifying dates helps you find the most up-to-date research.",
+     "answer": true,
+     "why": "True: dates help you find the newest research.",
+     "card": 6,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 1,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 15,
+       "printed": 15
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "se-3",
+     "type": "tf",
+     "q": "Search engines are user-friendly, very fast, and often provide several results.",
+     "answer": true,
+     "why": "True: this is the booklet's sentence.",
+     "card": 2,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 1,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 14,
+       "printed": 14
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "se-4",
+     "type": "mcq",
+     "q": "Search engines help people to search the internet websites based on the ____ and phrases.",
+     "options": [
+      "comments",
+      "hints",
+      "keywords"
+     ],
+     "answer": 2,
+     "why": "Search engines use keywords and phrases.",
+     "card": 2,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 4,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 14,
+       "printed": 14
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "se-5",
+     "type": "mcq",
+     "q": "Databases are a collection of ____.",
+     "options": [
+      "information",
+      "photos",
+      "websites"
+     ],
+     "answer": 0,
+     "why": "A database is a collection of information.",
+     "card": 3,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 4,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 14,
+       "printed": 14
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "se-6",
+     "type": "mcq",
+     "q": "____ is an example of a general database that covers many subjects.",
+     "options": [
+      "WWW",
+      "EKB",
+      "ICT"
+     ],
+     "answer": 1,
+     "why": "The EKB is a general database.",
+     "card": 4,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 4,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 14,
+       "printed": 14
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "se-7",
+     "type": "mcq",
+     "q": "____ is one of the library catalogs.",
+     "options": [
+      "EKB",
+      "Library of Alexandria",
+      "Google"
+     ],
+     "answer": 1,
+     "why": "Booklet example: the catalog of the Library of Alexandria.",
+     "card": 5,
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 15,
+       "printed": 15
+      },
+      {
+       "s": "BK",
+       "pdf": 16,
+       "printed": 16
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "se-8",
+     "type": "mcq",
+     "q": "A ____ is a database that includes all the items owned by a library.",
+     "options": [
+      "library catalog",
+      "search engine",
+      "web browser"
+     ],
+     "answer": 0,
+     "why": "Booklet definition of a library catalog.",
+     "card": 5,
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 15,
+       "printed": 15
+      }
+     ],
+     "key": "book"
+    }
+   ]
+  },
+  {
+   "id": "os",
+   "title": "Operating systems",
+   "learn": [
+    {
+     "h": "What is an operating system?",
+     "html": "<p>An <b>operating system (OS)</b> is software. <b>Software</b> means computer programs.</p><p>The OS:</p><ol><li>Manages the computer's functions, such as memory, drives, printers and other devices.</li><li>Includes accessible tools, such as screen readers and magnifiers.</li><li>Runs computer software and hardware.</li><li>Lets users communicate with the computer easily.</li></ol>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 17,
+       "printed": 17
+      }
+     ]
+    },
+    {
+     "h": "Computer operating systems",
+     "html": "<p>Most computers come with an operating system already loaded.</p><p><b>Microsoft Windows</b> is on most computers worldwide.</p><p><b>Mac OS</b> runs on Apple computers.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 17,
+       "printed": 17
+      }
+     ],
+     "example": "<p>Revision sheet: <q>Apple computer device runs on Microsoft Windows.</q> False (✗). Apple computers run Mac OS.</p>"
+    },
+    {
+     "h": "Mobile operating systems",
+     "html": "<p>A <b>mobile</b> device is a phone or tablet.</p><p>The most popular mobile operating systems are <b>Android</b> and <b>Apple iOS</b>.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 17,
+       "printed": 17
+      }
+     ],
+     "example": "<p>Revision sheet: <q>Most popular mobile operating system is Microsoft Windows</q>. False (✗).</p>"
+    },
+    {
+     "h": "Open source and closed source",
+     "html": "<p><b>Open source</b> means people can read and change the programming code.</p><p>Android uses open-source software.</p><p>Apple iOS is <b>closed</b>. The public can't see or change its code.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 17,
+       "printed": 17
+      }
+     ]
+    },
+    {
+     "h": "Android and iOS do the same jobs",
+     "html": "<p>Both Android and iOS perform the same basic functions:</p><ol><li>Messaging</li><li>Web access</li><li>Video chat</li><li>Touch function</li></ol>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 17,
+       "printed": 17
+      }
+     ]
+    },
+    {
+     "h": "Operating systems for new technology",
+     "html": "<p>The <b>Robot Operating System (ROS)</b> is open-source software. It is used for building robot applications.</p><p>Several operating systems power self-driving cars. Examples: Apple CarPlay and Windows Automotive.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 18,
+       "printed": 18
+      }
+     ],
+     "example": "<p>Revision sheet: <q>A Robot Operating System (ROS) is closed source.</q> False (✗). ROS is open source.</p>"
+    }
+   ],
+   "quiz": [
+    {
+     "id": "os-1",
+     "type": "tf",
+     "q": "An Operating System (OS) is the software that manages a computer’s functions.",
+     "answer": true,
+     "why": "True: this is the booklet's definition.",
+     "card": 0,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 2,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 17,
+       "printed": 17
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "os-2",
+     "type": "tf",
+     "q": "Both Android and iOS perform the same basic functions.",
+     "answer": true,
+     "why": "True: messaging, web access, video chat and touch.",
+     "card": 4,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 2,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 17,
+       "printed": 17
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "os-3",
+     "type": "tf",
+     "q": "Apple computer device runs on Microsoft Windows.",
+     "answer": false,
+     "why": "False: Mac OS runs on Apple computers.",
+     "card": 1,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 1,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 17,
+       "printed": 17
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "os-4",
+     "type": "tf",
+     "q": "iOS is an open source system.",
+     "answer": false,
+     "why": "False: Apple iOS is closed; Android is open source.",
+     "card": 3,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 2,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 17,
+       "printed": 17
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "os-5",
+     "type": "tf",
+     "q": "A Robot Operating System (ROS) is closed source.",
+     "answer": false,
+     "why": "False: ROS is open-source software.",
+     "card": 5,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 2,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 18,
+       "printed": 18
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "os-6",
+     "type": "tf",
+     "q": "Most popular mobile operating system is Microsoft Windows",
+     "answer": false,
+     "why": "False: the most popular are Android and Apple iOS.",
+     "card": 2,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 2,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 17,
+       "printed": 17
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "os-7",
+     "type": "mcq",
+     "q": "____ runs on Apple computers.",
+     "options": [
+      "Windows",
+      "Mac OS",
+      "Android"
+     ],
+     "answer": 1,
+     "why": "Booklet: Mac OS runs on Apple computers.",
+     "card": 1,
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 17,
+       "printed": 17
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "os-8",
+     "type": "mcq",
+     "q": "Android uses ____ software.",
+     "options": [
+      "open-source",
+      "closed-source",
+      "free-source"
+     ],
+     "answer": 0,
+     "why": "Booklet: Android uses open-source software.",
+     "card": 3,
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 17,
+       "printed": 17
+      }
+     ],
+     "key": "book"
+    }
+   ]
+  },
+  {
+   "id": "html",
+   "title": "HTML web design",
+   "learn": [
+    {
+     "h": "What is HTML?",
+     "html": "<p><b>HTML</b> stands for Hypertext Markup Language.</p><p>HTML is the standard programming language used to create web pages. A <b>programming language</b> is a way to give orders to a computer.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 18,
+       "printed": 18
+      },
+      {
+       "s": "BK",
+       "pdf": 20,
+       "printed": 20
+      }
+     ],
+     "example": "<p>Revision sheet: <q>Microsoft Windows is the standard programming language used to create web pages.</q> False (✗). Windows is an operating system. HTML makes web pages.</p>"
+    },
+    {
+     "h": "Why people choose HTML",
+     "html": "<ol><li>It is easy to learn and use.</li><li>Creators can add text, links, images, audio and videos to web pages.</li><li>You can make changes easily. It works with all the major web browsers.</li></ol><p>A <b>web browser</b> is the program that opens web pages.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 18,
+       "printed": 18
+      }
+     ]
+    },
+    {
+     "h": "HTML elements",
+     "html": "<p>HTML describes the structure of a web page. <b>Structure</b> means how the parts are arranged.</p><p>It is made of <b>elements</b>, such as headings, paragraphs, links and images.</p><p>Elements are the building blocks of web pages.</p><p>Web browsers read HTML and show the content using the HTML tags.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 20,
+       "printed": 20
+      }
+     ]
+    },
+    {
+     "h": "The three parts of a tag",
+     "html": "<p>Tags have three main parts:</p><ol><li>An opening tag</li><li>The content</li><li>A closing tag</li></ol>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 20,
+       "printed": 20
+      }
+     ],
+     "example": "<p>From the booklet: &lt;h1&gt;Largest heading&lt;/h1&gt;</p><ul><li>Opening tag: &lt;h1&gt;</li><li>Content: Largest heading</li><li>Closing tag: &lt;/h1&gt;</li></ul>"
+    },
+    {
+     "h": "Heading tags",
+     "html": "<table><tr><th>Tag</th><th>What it makes</th></tr><tr><td>&lt;h1&gt;</td><td>largest heading</td></tr><tr><td>&lt;h2&gt;</td><td>subheading</td></tr><tr><td>&lt;h6&gt;</td><td>smallest subheading</td></tr></table><p>A <b>subheading</b> is a smaller title under the main title.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 20,
+       "printed": 20
+      }
+     ]
+    },
+    {
+     "h": "Paragraph and font tags",
+     "html": "<p>&lt;p&gt; makes a paragraph. A paragraph usually has more than one sentence.</p><p>&lt;font size=\"1\"&gt; changes the font size. &lt;font color=red&gt; changes the colour. <b>Font</b> means the style of the letters.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 20,
+       "printed": 20
+      }
+     ]
+    },
+    {
+     "h": "The link tag",
+     "html": "<p>&lt;a href&gt; adds a link. A <b>link</b> (hyperlink) takes you to another page when you click it.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 20,
+       "printed": 20
+      }
+     ],
+     "example": "<p>From the booklet: &lt;a href=\"https://www.ekb.eg\"&gt;Visit the Egyptian Knowledge Bank&lt;/a&gt;</p>"
+    },
+    {
+     "h": "Italic and bold tags",
+     "html": "<p>&lt;i&gt; makes <i>emphasized (italic) text</i>. Italic letters lean to the side.</p><p>&lt;strong&gt; makes <b>bold text</b>. Bold letters are thick.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 20,
+       "printed": 20
+      }
+     ]
+    },
+    {
+     "h": "Website design",
+     "html": "<p>HTML elements break up web pages. This makes pages easier to scan, read and navigate.</p><p>HTML code can help people with low vision tell the parts of a page apart.</p><ul><li>A large heading at the top catches attention.</li><li>Subheadings make the text easy to scan.</li><li>Paragraphs make it easy to find information.</li><li>Images attract attention.</li></ul>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 21,
+       "printed": 21
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "ht-1",
+     "type": "tf",
+     "q": "To make the font bold on a web page, use the tag <strong>.",
+     "answer": true,
+     "why": "True: <strong> makes bold text.",
+     "card": 7,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 1,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 20,
+       "printed": 20
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "ht-2",
+     "type": "tf",
+     "q": "Microsoft Windows is the standard programming language used to create web pages.",
+     "answer": false,
+     "why": "False: HTML is the language for web pages; Windows is an operating system.",
+     "card": 0,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 1,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 20,
+       "printed": 20
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "ht-3",
+     "type": "mcq",
+     "q": "____ is the standard programming language used to create web pages.",
+     "options": [
+      "HTML",
+      "Java",
+      "Visual basic"
+     ],
+     "answer": 0,
+     "why": "HTML makes web pages.",
+     "card": 0,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 5,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 20,
+       "printed": 20
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "ht-4",
+     "type": "mcq",
+     "q": "Tags have ____ main parts.",
+     "options": [
+      "two",
+      "three",
+      "four"
+     ],
+     "answer": 1,
+     "why": "Opening tag, content, closing tag.",
+     "card": 3,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 5,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 20,
+       "printed": 20
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "ht-5",
+     "type": "mcq",
+     "q": "The tag ____ is used for the subheading.",
+     "options": [
+      "<h1>",
+      "<h2>",
+      "<h6>"
+     ],
+     "answer": 1,
+     "why": "<h2> is the subheading.",
+     "card": 4,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 5,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 20,
+       "printed": 20
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "ht-6",
+     "type": "mcq",
+     "q": "To add a link use the following tag ____.",
+     "options": [
+      "p",
+      "a href",
+      "strong"
+     ],
+     "answer": 1,
+     "why": "<a href> adds a hyperlink.",
+     "card": 6,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 5,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 20,
+       "printed": 20
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "ht-7",
+     "type": "mcq",
+     "q": "Which tag makes the largest heading?",
+     "options": [
+      "<h1>",
+      "<h2>",
+      "<h6>"
+     ],
+     "answer": 0,
+     "why": "Booklet: <h1> is the largest heading.",
+     "card": 4,
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 20,
+       "printed": 20
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "ht-8",
+     "type": "tf",
+     "q": "An HTML code can help people with low vision to distinguish between parts of a web page.",
+     "answer": true,
+     "why": "True: this is in the booklet's Website Design part.",
+     "card": 8,
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 21,
+       "printed": 21
+      }
+     ],
+     "key": "book"
+    }
+   ]
+  },
+  {
+   "id": "safety",
+   "title": "Games and theft",
+   "learn": [
+    {
+     "h": "Good sides of electronic games",
+     "html": "<p><b>Electronic games</b> are games on a computer or device.</p><p>Playing over the internet with friends can be fun.</p><p>Games can help critical and creative thinking. They can encourage teamwork.</p><p>But games also have disadvantages (bad sides).</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 24,
+       "printed": 24
+      }
+     ]
+    },
+    {
+     "h": "Physical dangers of games",
+     "html": "<p><b>Physical</b> means dangers to your body.</p><ol><li>It can affect your sleep cycle.</li><li>It can strain your eyes.</li><li>It may cause back problems.</li><li>It may cause headaches.</li><li>It can make you gain weight, if you don't exercise or eat properly.</li></ol>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 24,
+       "printed": 24
+      }
+     ]
+    },
+    {
+     "h": "Psychological dangers of games",
+     "html": "<p><b>Psychological</b> means dangers to your mind and feelings.</p><ol><li>You may become anxious and depressed. You may feel lonely, or be bullied online.</li><li>Some games promote violence. They can make some people aggressive.</li><li>It can stop some players from thinking rationally (clearly).</li><li>It can hurt your relationship with family and friends.</li></ol>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 24,
+       "printed": 24
+      }
+     ]
+    },
+    {
+     "h": "Security dangers of games",
+     "html": "<p><b>Security</b> means keeping you and your information safe.</p><ol><li>Multiplayer games can put your security at risk. If you share too much, strangers may get your name, email, phone number and address.</li><li>Large gaming communities have cyber bullies.</li><li>Hackers can leak your information. Viruses spread easily.</li></ol>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 25,
+       "printed": 25
+      }
+     ]
+    },
+    {
+     "h": "Responsible gaming",
+     "html": "<p>You can limit the dangers:</p><ol><li>Only play and chat with people you know and trust.</li><li>Don't use personal information in your username and passwords, or a webcam.</li><li>Accept limits your parents set.</li><li>Make sure gaming does not replace real-life activities.</li><li>When you meet dangers, tell your parents.</li></ol>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 25,
+       "printed": 25
+      }
+     ],
+     "example": "<p>Revision sheet: <q>To limit the dangers of electronic games, use personal information in the username.</q> False (✗).</p>"
+    },
+    {
+     "h": "Strong passwords",
+     "html": "<p>A <b>password</b> is a secret word that opens your account.</p><p>The most secure passwords have at least <b>eight</b> random letters, numbers and symbols.</p><p><b>Random</b> means mixed, with no pattern.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 27,
+       "printed": 27
+      }
+     ]
+    },
+    {
+     "h": "Multi-factor authentication (MFA)",
+     "html": "<p><b>MFA</b> stands for Multi-Factor Authentication. <b>Authentication</b> means proving who you are.</p><p>MFA needs at least <b>two</b> ways of identifying yourself.</p><p>Examples: passwords, pins, security codes, or personal questions.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 27,
+       "printed": 27
+      }
+     ],
+     "example": "<p>Revision sheet: <q>Multi-factor authentication requires only one way to identify you.</q> False (✗). It needs at least two.</p>"
+    },
+    {
+     "h": "Fingerprint authentication",
+     "html": "<p>Fingerprint authentication scans your <b>finger</b>.</p><p>It confirms your identity (who you are).</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 27,
+       "printed": 27
+      }
+     ],
+     "example": "<p>Revision sheet: <q>Fingerprint authentication involves scanning your face using your camera.</q> False (✗). It scans your finger.</p>"
+    },
+    {
+     "h": "Facial recognition",
+     "html": "<p>Facial recognition software scans your <b>face</b>.</p><p>It uses your device's <b>camera</b>.</p><p>Only the user's face can open their device or apps.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 27,
+       "printed": 27
+      }
+     ]
+    },
+    {
+     "h": "Encryption and the Data Protection Law",
+     "html": "<p><b>Encryption</b> protects your information so only you can access it on your device. You must set your password.</p><p>Egypt has a <b>Data Protection Law</b>. Companies must use strict security. They must report data theft at once.</p><p>If your data is stolen, tell a parent or trusted adult.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 27,
+       "printed": 27
+      },
+      {
+       "s": "BK",
+       "pdf": 28,
+       "printed": 28
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "sf-1",
+     "type": "tf",
+     "q": "To limit the dangers of electronic games, use personal information in the username.",
+     "answer": false,
+     "why": "False: don't use personal information in your username.",
+     "card": 4,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 1,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 25,
+       "printed": 25
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "sf-2",
+     "type": "tf",
+     "q": "Fingerprint authentication involves scanning your face using your camera.",
+     "answer": false,
+     "why": "False: it scans your finger.",
+     "card": 7,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 2,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 27,
+       "printed": 27
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "sf-3",
+     "type": "tf",
+     "q": "Passwords that consist of at least eight letters, numbers, and random symbols or more are the most secure.",
+     "answer": true,
+     "why": "True: at least eight random characters.",
+     "card": 5,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 2,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 27,
+       "printed": 27
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "sf-4",
+     "type": "tf",
+     "q": "Multi-factor authentication requires only one way to identify you.",
+     "answer": false,
+     "why": "False: MFA needs at least two ways.",
+     "card": 6,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 2,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 27,
+       "printed": 27
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "sf-5",
+     "type": "mcq",
+     "q": "Facial recognition software will scan your face using your device’s ____.",
+     "options": [
+      "camera",
+      "microphone",
+      "screen"
+     ],
+     "answer": 0,
+     "why": "It uses the device's camera.",
+     "card": 8,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 5,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 27,
+       "printed": 27
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "sf-6",
+     "type": "mcq",
+     "q": "Passwords with at least ____ random letters, numbers and symbols are the most secure.",
+     "options": [
+      "5",
+      "8",
+      "3"
+     ],
+     "answer": 1,
+     "why": "At least eight.",
+     "card": 5,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 5,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 27,
+       "printed": 27
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "sf-7",
+     "type": "mcq",
+     "q": "MFA stands for ____.",
+     "options": [
+      "Multi-Files Authentication",
+      "Multi-Factor Authentication",
+      "Many-Factor Authentication"
+     ],
+     "answer": 1,
+     "why": "MFA = Multi-Factor Authentication.",
+     "card": 6,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 5,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 27,
+       "printed": 27
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "sf-8",
+     "type": "mcq",
+     "q": "One of the electronic games' physical dangers is ____.",
+     "options": [
+      "headache",
+      "becoming anxious",
+      "viruses"
+     ],
+     "answer": 0,
+     "why": "Booklet: headaches are a physical danger; anxiety is psychological; viruses are security.",
+     "card": 1,
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 24,
+       "printed": 24
+      },
+      {
+       "s": "BK",
+       "pdf": 26,
+       "printed": 26
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "sf-9",
+     "type": "tf",
+     "q": "Multiplayer games can put your security at risk.",
+     "answer": true,
+     "why": "True: the booklet lists this as a security danger.",
+     "card": 3,
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 25,
+       "printed": 25
+      }
+     ],
+     "key": "book"
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "title": "Cyber security, copyright",
+   "learn": [
+    {
+     "h": "Online safety rules",
+     "html": "<ol><li>Use safe web browsers. Install antivirus protection.</li><li>Only let friends and family see your social media.</li><li>Don't talk to people you don't know.</li><li>Don't share personal information online.</li><li>Use strong passwords. Change them every <b>three months</b>.</li><li>Check websites are real, safe and right for your age.</li><li>Check information to make sure it is <b>accurate</b> (correct).</li></ol>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 29,
+       "printed": 29
+      }
+     ]
+    },
+    {
+     "h": "What is cyber security?",
+     "html": "<p><b>Cyber security</b> means protecting systems, networks, devices and data from electronic attacks.</p><p><b>Cyber</b> means to do with computers and the internet.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 29,
+       "printed": 29
+      }
+     ]
+    },
+    {
+     "h": "Malware",
+     "html": "<p><b>Malware</b> is harmful software. It is the greatest cyber security threat.</p><p>A <b>threat</b> is a danger.</p><p>Unsecured Wi-Fi can open you to malware. <b>Unsecured</b> means not protected.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 29,
+       "printed": 29
+      }
+     ]
+    },
+    {
+     "h": "Scareware",
+     "html": "<p><b>Scareware</b> is a type of malware.</p><p>It pretends to be a virus alert. It tells you to click a link to remove the virus.</p><p>But the link is the virus.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 29,
+       "printed": 29
+      },
+      {
+       "s": "ANS",
+       "pdf": 6,
+       "printed": null
+      }
+     ],
+     "example": "<p>Note: the booklet prints this word as <q>Shareware</q>. The revision sheet and answer sheet use <b>Scareware</b>. Learn Scareware.</p>"
+    },
+    {
+     "h": "Spoofing",
+     "html": "<p><b>Spoofing</b> means cyber criminals pretend to be a business or a person you know.</p><p>They want your information, or they want you to click unsafe links.</p><p>Examples: a fake domain pretending to be a business. An email account with the name of a trusted service or person.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 30,
+       "printed": 30
+      }
+     ]
+    },
+    {
+     "h": "How to deal with threats",
+     "html": "<ol><li>Tell your contacts at once, so they don't open anything suspicious.</li><li>Use antivirus software to do a sweep of your computer and remove viruses. A <b>sweep</b> is a full check.</li><li>Make sure your security settings are up-to-date.</li><li>Change all your passwords.</li><li>Report the threat to a trusted adult.</li></ol>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 30,
+       "printed": 30
+      }
+     ]
+    },
+    {
+     "h": "Copyright",
+     "html": "<p><b>Copyright</b> (intellectual property rights) means someone's invention, creation or idea is protected by law. Others can't copy it.</p><p>Copyright includes written, visual, audio, video and web material.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 32,
+       "printed": 32
+      }
+     ]
+    },
+    {
+     "h": "Creative Commons and public domain",
+     "html": "<p><b>Creative Commons</b> is work the creator has allowed people to share.</p><p>Work in data libraries like the EKB is already approved for use.</p><p><b>Public domain</b>: in Egypt, no permission is needed if the creator died at least <b>50 years</b> ago.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 32,
+       "printed": 32
+      }
+     ]
+    },
+    {
+     "h": "The stock exchange and e-trading",
+     "html": "<p>A <b>stock exchange</b> is a market. Buyers and sellers deal in company stock, called <b>shares</b>.</p><p>The Egyptian stock exchange allows citizens to invest in <b>any</b> market sector.</p><p><b>E-trading</b> (electronic financial trading) lets investors buy and sell shares by themselves, through websites or apps.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 32,
+       "printed": 32
+      },
+      {
+       "s": "BK",
+       "pdf": 33,
+       "printed": 33
+      }
+     ],
+     "example": "<p>Revision sheet: <q>The Egyptian stock exchange allows citizens to invest in a few market sectors.</q> False (✗). The booklet says any sector.</p>"
+    }
+   ],
+   "quiz": [
+    {
+     "id": "cy-1",
+     "type": "tf",
+     "q": "Use antivirus software to do a sweep of your computer and remove any viruses.",
+     "answer": true,
+     "why": "True: this is a step to deal with threats.",
+     "card": 5,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 3,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 30,
+       "printed": 30
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "cy-2",
+     "type": "tf",
+     "q": "The Egyptian stock exchange allows citizens to invest in a few market sectors.",
+     "answer": false,
+     "why": "False: citizens can invest in any market sector.",
+     "card": 8,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 3,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 32,
+       "printed": 32
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "cy-3",
+     "type": "mcq",
+     "q": "Use ____ passwords for your accounts.",
+     "options": [
+      "strong",
+      "weak",
+      "simple"
+     ],
+     "answer": 0,
+     "why": "Use strong passwords.",
+     "card": 0,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 6,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 29,
+       "printed": 29
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "cy-4",
+     "type": "mcq",
+     "q": "Change your passwords every three ____.",
+     "options": [
+      "days",
+      "months",
+      "years"
+     ],
+     "answer": 1,
+     "why": "Every three months.",
+     "card": 0,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 6,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 29,
+       "printed": 29
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "cy-5",
+     "type": "mcq",
+     "q": "Verify information you find to make sure it is ____.",
+     "options": [
+      "wrong",
+      "accurate",
+      "old"
+     ],
+     "answer": 1,
+     "why": "Check that information is accurate.",
+     "card": 0,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 6,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 29,
+       "printed": 29
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "cy-6",
+     "type": "mcq",
+     "q": "____ means the protection of systems, networks, devices and data from electronic attacks.",
+     "options": [
+      "Cyber security",
+      "Buildings security",
+      "anti-virus"
+     ],
+     "answer": 0,
+     "why": "This is the definition of cyber security.",
+     "card": 1,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 6,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 29,
+       "printed": 29
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "cy-7",
+     "type": "mcq",
+     "q": "____ is a type of malware that pretends to be a virus alert.",
+     "options": [
+      "E-mail",
+      "Hacking",
+      "Scareware"
+     ],
+     "answer": 2,
+     "why": "Scareware pretends to be a virus alert.",
+     "card": 3,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 6,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 29,
+       "printed": 29
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "cy-8",
+     "type": "mcq",
+     "q": "Egypt states that no creator permission is needed in the public domain if the creator has been deceased for at least ____ years.",
+     "options": [
+      "10",
+      "50",
+      "100"
+     ],
+     "answer": 1,
+     "why": "At least 50 years.",
+     "card": 7,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 4,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 32,
+       "printed": 32
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "cy-9",
+     "type": "mcq",
+     "q": "Criminals pretending to be a business or a person you know is called ____.",
+     "options": [
+      "spoofing",
+      "encryption",
+      "sweeping"
+     ],
+     "answer": 0,
+     "why": "Booklet definition of spoofing.",
+     "card": 4,
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 30,
+       "printed": 30
+      }
+     ],
+     "key": "book"
+    }
+   ]
+  },
+  {
+   "id": "cloud",
+   "title": "Cloud computing",
+   "learn": [
+    {
+     "h": "What is cloud computing?",
+     "html": "<p><b>Cloud computing</b> means storing and using data and programs on remote servers on the internet.</p><p>A <b>remote server</b> is a computer far away.</p><p>You can get your files from anywhere and at any time.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 35,
+       "printed": 35
+      }
+     ]
+    },
+    {
+     "h": "Remote servers",
+     "html": "<p>Remote servers connect users who are <b>not</b> on the local area network (LAN).</p><p>These users can reach data, files and applications through the internet.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 35,
+       "printed": 35
+      }
+     ],
+     "example": "<p>Revision sheet: <q>Remote servers connect users who are on the local area network (LAN) to access data via the internet.</q> False (✗). The booklet says users who are not on the LAN.</p>"
+    },
+    {
+     "h": "Examples of cloud storage",
+     "html": "<ul><li>Microsoft 365, with its application <b>OneDrive</b>.</li><li>Google, with its application <b>Google Drive</b>.</li></ul>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 35,
+       "printed": 35
+      }
+     ]
+    },
+    {
+     "h": "Advantages of cloud computing",
+     "html": "<p><b>Advantages</b> are good points.</p><ol><li>It frees up space on your devices.</li><li>You can open your files from many devices, if you have internet.</li><li>It gives a backup (copy) of your files.</li><li>It adds security: passwords and data encryption.</li><li>You can share files with people you allow.</li></ol>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 35,
+       "printed": 35
+      }
+     ]
+    },
+    {
+     "h": "Disadvantages of cloud computing",
+     "html": "<p><b>Disadvantages</b> are bad points.</p><ol><li>You need an internet connection. Without it, you can't open files stored only in the cloud.</li><li>Cloud storage is often a <b>fee-based</b> service. A <b>fee</b> is money you pay. More storage means a higher fee.</li><li>If the cloud service has a data breach, you may become a victim too.</li></ol>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 35,
+       "printed": 35
+      },
+      {
+       "s": "BK",
+       "pdf": 36,
+       "printed": 36
+      }
+     ],
+     "example": "<p>Revision sheet: <q>Cloud storage is often a free service.</q> False (✗). It is often fee-based.</p>"
+    },
+    {
+     "h": "Data breach",
+     "html": "<p>A <b>data breach</b> happens when unauthorized people get confidential data.</p><p><b>Unauthorized</b> means not allowed. <b>Confidential</b> means secret.</p><p>Cloud services are still very safe overall. The risk is small.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 36,
+       "printed": 36
+      }
+     ]
+    },
+    {
+     "h": "Storing files in the cloud",
+     "html": "<ol><li>Make separate folders for photos, videos, audio files and documents.</li><li>Keep school and personal information in different folders.</li><li>Label folders and subfolders clearly.</li><li>Use strong passwords for files.</li><li>Use a strong password and MFA for your cloud account.</li></ol>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 36,
+       "printed": 36
+      }
+     ]
+    },
+    {
+     "h": "Microsoft 365 apps",
+     "html": "<p>Microsoft 365 and Google Workspace are the most popular cloud applications.</p><ul><li><b>Word</b>: opens a blank document to write ideas, a story or an assignment.</li><li><b>PowerPoint</b>: helps you create a presentation.</li><li><b>Outlook</b>: Microsoft's e-mail platform.</li><li><b>OneDrive</b>: stores, shares and opens files from any device.</li></ul>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 39,
+       "printed": 39
+      }
+     ]
+    },
+    {
+     "h": "Uploading files to OneDrive",
+     "html": "<p>To <b>upload</b> means to send files to the cloud.</p><ol><li>In Chrome, sign in to Microsoft Office.</li><li>Select OneDrive.</li><li>Select \"Upload Files\" or \"Upload Folder\".</li><li>Select the files or folder.</li><li>Select \"Open\" or \"Folder\".</li></ol><p>To share, click the <b>share</b> option. You choose if each person can only view or can edit.</p>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 39,
+       "printed": 39
+      }
+     ]
+    },
+    {
+     "h": "Saving a file to OneDrive",
+     "html": "<ol><li>Select File &gt; Save a Copy &gt; OneDrive.</li><li>Select \"Enter file name here\" and type a name.</li><li>Select \"Save\".</li></ol>",
+     "src": [
+      {
+       "s": "BK",
+       "pdf": 40,
+       "printed": 40
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "cl-1",
+     "type": "tf",
+     "q": "Cloud computing enables users to access files easily from anywhere and at any time.",
+     "answer": true,
+     "why": "True: this is the booklet's sentence.",
+     "card": 0,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 2,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 35,
+       "printed": 35
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "cl-2",
+     "type": "tf",
+     "q": "One of the advantages of cloud computing is that it frees up space on your devices.",
+     "answer": true,
+     "why": "True: advantage number 1.",
+     "card": 3,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 2,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 35,
+       "printed": 35
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "cl-3",
+     "type": "tf",
+     "q": "Cloud storage is often a free service.",
+     "answer": false,
+     "why": "False: cloud storage is often fee-based.",
+     "card": 4,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 2,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 35,
+       "printed": 35
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "cl-4",
+     "type": "tf",
+     "q": "If the cloud service you are using is a victim of a data breach, you may become a victim too.",
+     "answer": true,
+     "why": "True: disadvantage number 3.",
+     "card": 4,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 3,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 36,
+       "printed": 36
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "cl-5",
+     "type": "tf",
+     "q": "Remote servers connect users who are on the local area network (LAN) to access data via the internet.",
+     "answer": false,
+     "why": "False: they connect users who are not on the LAN.",
+     "card": 1,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 2,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 35,
+       "printed": 35
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "cl-6",
+     "type": "mcq",
+     "q": "A ____ occurs when unauthorized parties gain access to confidential data and information.",
+     "options": [
+      "data breach",
+      "data encryption",
+      "database"
+     ],
+     "answer": 0,
+     "why": "This is the definition of a data breach.",
+     "card": 5,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 6,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 36,
+       "printed": 36
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "cl-7",
+     "type": "mcq",
+     "q": "Label ____ and subfolders clearly, so it’s easy to find what you are looking for.",
+     "options": [
+      "programs",
+      "folders",
+      "applications"
+     ],
+     "answer": 1,
+     "why": "Label folders and subfolders.",
+     "card": 6,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 6,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 36,
+       "printed": 36
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "cl-8",
+     "type": "mcq",
+     "q": "Microsoft e-mail platform is ____.",
+     "options": [
+      "Outlook",
+      "Gmail",
+      "Yahoo mail"
+     ],
+     "answer": 0,
+     "why": "Outlook is Microsoft's e-mail platform.",
+     "card": 7,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 6,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 39,
+       "printed": 39
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "cl-9",
+     "type": "mcq",
+     "q": "PowerPoint helps you create a ____.",
+     "options": [
+      "mail",
+      "presentation",
+      "folder"
+     ],
+     "answer": 1,
+     "why": "PowerPoint makes presentations.",
+     "card": 7,
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 6,
+       "printed": null
+      },
+      {
+       "s": "BK",
+       "pdf": 39,
+       "printed": 39
+      }
+     ],
+     "key": "school"
+    }
+   ]
+  }
+ ],
+ "parentNotes": "<p><b>Scope and date.</b> The scope is the school's final revision sheet for Primary 6 and its answer sheet (Toddle, 21 December 2026). No exam date was found. The revision sheets have no printed page numbers, so \"printed\" is null for them.</p><p><b>Page numbers for the booklet.</b> The booklet is a Word file (.docx). Its \"pdf\" page is the page when the file is opened (converted with LibreOffice); the footer number on each page is the same, so printed = pdf. The one-page lesson sheet R02 has no page number (printed null).</p><p><b>Printed-answer slips found on the answer sheet.</b></p><ul><li>Q1 item 3, <q>A switch is a device that connects a local area network to the internet.</q> The answer sheet prints ✓. The booklet (p. 4) and the lesson sheet R02 say the <b>modem</b> does this; switches <q>send data to a specific device over a network</q>. This page keys it false (item nw-5) and adds the true booklet sentence about the modem (nw-4). The existing practice pack follows the answer sheet (true). Worth checking with the ICT teacher.</li><li>Q1 item 27, <q>In the classroom, VR can take you to a world where insects are smaller than you.</q> The answer sheet prints ✓, but the booklet (p. 7) and lesson sheet R03 say insects are <b>bigger</b> than you. This page uses the booklet's wording (item ft-2) and does not score the sheet's sentence.</li></ul><p><b>Booklet spelling.</b> The booklet (p. 29) says <q>Shareware is a type of malware that pretends to be a virus alert</q>. The revision sheet (Q2 item 24) and its answer sheet use <q>Scareware</q>, so the page teaches Scareware and mentions the booklet's word.</p><p><b>Sheet items changed or left out of the scored quiz.</b> Q1 item 12 <q>IOS considers an open source.</q> was reworded as <q>iOS is an open source system.</q> (os-4, false). Q1 item 26 (<q>AR, VR, and AI are not used in our lives yet</q>, ✗) became the true booklet sentence ft-1. Q2 item 1 (answer <q>(a and b)</q>) became ft-4 about the smartphone camera, and Q2 item 3 (answer <q>all the previous</q>) became the true statement ft-10. Q1 item 23 (<q>Cloud computing doesn't require you to have an internet connection</q>, ✗) is explained in the Learn card but not scored, because the quiz avoids negative statements.</p><p>Wrong choices (distractors) for booklet-based items were written for this page; every correct answer comes from the cited page. Plain-English definitions of words such as <i>port</i>, <i>simulate</i> or <i>fee</i> are general meanings added for Murad, not booklet text.</p>",
+ "related": [
+  {
+   "href": "term-1-final-revision.html",
+   "label": "Final revision practice pack (all the sheet's questions)"
+  }
+ ]
+}

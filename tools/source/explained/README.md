@@ -1,0 +1,12 @@
+# Explained-page inputs
+
+Each JSON here becomes one offline HTML page:
+
+    python3 -I tools/build/explained-page.py tools/source/explained/<name>.json   # build
+    python3 -I tools/build/explained-page.py --check tools/source/explained/*.json  # check only
+
+Format: `slug`, `outPath`, `grade`, `profile` (`murad` = larger text), `lang`, `title`, `exam`, `intro` (HTML),
+`sources` [{id, path, label}], `tabs` [{id, title, learn [{h, html, example, src}], quiz [{id, type mcq|tf,
+q, options, answer, why, card, src, key school|book}]}], `parentNotes` (HTML), `related` [{href, label}].
+Every learn card and quiz item cites `src` [{s: source id, pdf, printed}]. Quiz items are single-answer MCQ or
+True/False only. The checker rejects unknown sources, missing paths, bad answer keys and "all/none of the above".
