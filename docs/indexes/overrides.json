@@ -116,6 +116,42 @@
       "dateNoticeId": "452675862865677040",
       "scheduleNoticeId": "452326758201459527",
       "endDate": "2026-12-10"
+    },
+    {
+      "date": "2026-12-29",
+      "subject": "german",
+      "examLabel": "German",
+      "time": "8:00 to 9:30",
+      "scheduleRef": "grade-5/updates.json",
+      "scopeSummary": "German exam, 8:00 to 9:30. Booklet pages 1 to 36 and 46 to 59.",
+      "needsVerification": false,
+      "coverageStatus": "complete",
+      "reviewedThrough": "2026-12-25",
+      "pages": [
+        "grade-5/german/packs/term-1-explained.html",
+        "grade-5/german/assessments/2026-12-01-german-revision.html"
+      ],
+      "noticeRef": "grade-5/updates.json",
+      "dateSource": "Primary 5 mid-year A Level exam schedule PDF (parent copy; schedules are not kept in this repo). The German course posts in grade-5/updates.json give no date."
+    },
+    {
+      "date": "2026-12-30",
+      "subject": "english",
+      "examLabel": "English A Level Paper 2",
+      "time": "8:00 to 10:30",
+      "noticeRef": "grade-5/updates.json",
+      "noticeId": "463288304767375217",
+      "scopeSummary": "Paper 2: fiction reading, vocabulary, narrative writing. Paper 1 (nonfiction reading, grammar, Ministry poetry) date not announced yet.",
+      "needsVerification": false,
+      "coverageStatus": "complete",
+      "reviewedThrough": "2026-12-25",
+      "pages": [
+        "grade-5/english/packs/mid-year-explained.html",
+        "grade-5/english/packs/mid-year-reading-vocabulary.html",
+        "grade-5/english/packs/mid-year-grammar-revision.html"
+      ],
+      "scheduleRef": "grade-5/updates.json",
+      "dateSource": "School notice in grade-5/updates.json (id 463288304767375217)"
     }
   ],
   "grade-6": [
@@ -224,6 +260,24 @@
       "needsVerification": true,
       "noticeId": "452286554988118230",
       "endDate": "2026-12-10"
+    },
+    {
+      "date": "2026-12-30",
+      "subject": "english",
+      "examLabel": "English A Level Paper 1",
+      "time": "2.5 hours",
+      "noticeRef": "grade-6/updates.json",
+      "noticeId": "463202897635612462",
+      "scopeSummary": "Paper 1: nonfiction reading, grammar, argumentative essay. Paper 2 (fiction reading, vocabulary, Ministry poetry) date not announced yet.",
+      "needsVerification": false,
+      "coverageStatus": "complete",
+      "reviewedThrough": "2026-12-25",
+      "pages": [
+        "grade-6/english/packs/mid-year-explained.html",
+        "grade-6/english/packs/mid-year-grammar-revision.html"
+      ],
+      "scheduleRef": "grade-6/updates.json",
+      "dateSource": "School notice in grade-6/updates.json (id 463202897635612462)"
     }
   ]
 }

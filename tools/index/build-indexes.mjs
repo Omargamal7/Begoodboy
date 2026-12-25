@@ -247,8 +247,11 @@ function readPageInfo(relPath){
     }catch{}
   }
   const titleMatch=htmlText.match(/<title>([^<]+)<\/title>/i);
-  const rawTitle=(meta?.title || (titleMatch?titleMatch[1]:path.basename(relPath,'.html'))).replace(/\s+/g,' ').trim();
-  const dateMatch=relPath.match(/(20\d\d-\d{2}-\d{2})/) || (meta?.assessment||meta?.taughtThrough? [null,meta.assessment||meta.taughtThrough] : null);
+  const decodeEntities=t=>t.replace(/&(amp|lt|gt|quot|#39);/g,(m,e)=>({amp:'&',lt:'<',gt:'>',quot:'"','#39':"'"}[e]));
+  let rawTitle=(meta?.title || (titleMatch?titleMatch[1]:path.basename(relPath,'.html'))).replace(/\s+/g,' ').trim();
+  for(let i=0;i<3 && /&(amp|lt|gt|quot|#39);/.test(rawTitle);i++) rawTitle=decodeEntities(rawTitle);
+  const metaDate=meta?.date||meta?.assessment||meta?.taughtThrough;
+  const dateMatch=relPath.match(/(20\d\d-\d{2}-\d{2})/) || (metaDate? [null,metaDate] : null);
   const date=dateMatch?dateMatch[1]:'';
   const info={
     rel:relPath,
@@ -294,46 +297,75 @@ if(fs.existsSync(indexPath)){
       for(const u of now.grades[grade].upcomingAssessments){
         const sm=SUBJECT_META[u.subject]||{en:u.subject,ar:'',kw:u.subject};
         const dateLabel=u.endDate && u.endDate!==u.date ? `Week of ${formatShortDate(u.date)}` : formatShortDate(u.date);
-        const targetPages=u.existingAssessmentPages.length?u.existingAssessmentPages:[];
-        if(targetPages.length){
-          for(const href of targetPages){
-            const info=readPageInfo(href);
-            const search=[gLabel,u.subject,sm.kw,u.date,info.title,info.scope,...info.keywords].join(' ').toLowerCase();
-            const qBadge=info.itemCount?` · ${info.itemCount} Questions`:'';
-            const sub=info.scope || (u.scopeSummary||'').slice(0,110);
-            activeTiles.push(
-              `      <a class="exam-tile ${cls}" data-grade-item="${grade}" data-search="${escHtml(search)}" href="${escHtml(href)}">\n`+
-              `        <span class="exam-tag">${escHtml(gLabel)} · ${escHtml(dateLabel)} · ${escHtml(sm.en)}</span>\n`+
-              `        <span class="exam-title">${escHtml(info.title)}${escHtml(qBadge)}</span>\n`+
-              `        <span class="exam-sub">${escHtml(sub)}</span>\n`+
-              `      </a>`
-            );
-          }
-        } else {
-          const search=[gLabel,u.subject,sm.kw,u.date,u.scopeSummary||''].join(' ').toLowerCase();
-          activeTiles.push(
-            `      <div class="exam-tile ${cls}" data-grade-item="${grade}" data-search="${escHtml(search)}">\n`+
-            `        <span class="exam-tag">${escHtml(gLabel)} · ${escHtml(dateLabel)} · ${escHtml(sm.en)}</span>\n`+
-            `        <span class="exam-title">${escHtml(sm.en)} Revision Pack Pending</span>\n`+
-            `        <span class="exam-sub">${escHtml((u.scopeSummary||'').slice(0,120))}</span>\n`+
-            `      </div>`
-          );
-        }
+        const dayName=u.endDate && u.endDate!==u.date ? '' : new Intl.DateTimeFormat('en-GB',{weekday:'long',timeZone:'UTC'}).format(new Date(u.date+'T12:00:00Z'));
+        const listed=(Array.isArray(u.pages)?u.pages:[]).filter(p=>pages.includes(p));
+        const targetPages=[...new Set([...listed,...u.existingAssessmentPages])];
+        const label=u.examLabel||sm.en;
+        const search=[gLabel,u.subject,sm.kw,u.date,label,u.scopeSummary||'',...targetPages.map(h=>readPageInfo(h).title)].join(' ').toLowerCase();
+        const links=targetPages.length
+          ? `        <span class="exam-links">\n`+targetPages.map((href,i)=>{
+              const info=readPageInfo(href);
+              const qBadge=info.itemCount?` · ${info.itemCount} questions`:'';
+              return `          <a class="exam-link${i===0?' first':''}" href="${escHtml(href)}"><span dir="auto">${escHtml(info.title)}</span><small>${escHtml(qBadge.replace(/^ · /,''))}</small></a>`;
+            }).join('\n')+`\n        </span>\n`
+          : `        <span class="exam-sub"><b>Revision page not made yet.</b></span>\n`;
+        activeTiles.push(
+          `      <div class="exam-tile ${cls}" data-grade-item="${grade}" data-search="${escHtml(search)}">\n`+
+          `        <span class="exam-tag">${escHtml(gLabel)} · ${escHtml(dayName?dayName+' ':'')}${escHtml(dateLabel)}${u.time?' · '+escHtml(u.time):''}</span>\n`+
+          `        <span class="exam-title">${escHtml(label)}</span>\n`+
+          `        <span class="exam-sub">${escHtml((u.scopeSummary||'').slice(0,200))}</span>\n`+
+          links+
+          `      </div>`
+        );
       }
     }
     const activeBody=activeTiles.length
       ? `    <div class="exam-grid">\n${activeTiles.join('\n')}\n    </div>`
-      : `    <p class="empty-msg">No active upcoming exams in the verified schedule — browse the Grade 5 and Grade 6 subject shelves below.</p>`;
+      : `    <p class="empty-msg">No exam dates announced yet. The subject shelves below have every revision page.</p>`;
     const examBlock=[
       exStart,
       `    <div class="section-head">`,
-      `      <h2>Active Upcoming Exams${activeTiles.length ? ` (${escHtml(asOf)})` : ''}</h2>`,
-      `      <span class="meta">Auto-updated from docs/indexes/now.json · 100% offline</span>`,
+      `      <h2>Coming exams</h2>`,
+      `      <span class="meta">Dates from the school's Toddle notices and exam schedule · updated ${escHtml(formatShortDate(asOf))}</span>`,
       `    </div>`,
       activeBody,
       `    ${exEnd}`
     ].join('\n');
     idxHtml=idxHtml.slice(0,idxHtml.indexOf(exStart))+examBlock+idxHtml.slice(idxHtml.indexOf(exEnd)+exEnd.length);
+  }
+
+  const rvStart='<!-- AUTO:TERM-REVISION -->', rvEnd='<!-- END AUTO:TERM-REVISION -->';
+  if(idxHtml.includes(rvStart) && idxHtml.includes(rvEnd)){
+    const hubCfg=fs.existsSync('docs/indexes/hub-config.json')?JSON.parse(read('docs/indexes/hub-config.json')):{};
+    const since=hubCfg.revisionSince||'9999-12-31';
+    const groups=[];
+    for(const grade of ['grade-5','grade-6']){
+      const cls=grade==='grade-5'?'g5':'g6';
+      const gLabel=grade==='grade-5'?'Grade 5':'Grade 6';
+      const recent=pages.filter(p=>p.startsWith(grade+'/') && !ARCHIVE_IN_DRAWER.has(p)).map(readPageInfo).filter(i=>i.date && i.date>=since);
+      const bySubj=new Map();
+      for(const i of recent){ if(!bySubj.has(i.subject)) bySubj.set(i.subject,[]); bySubj.get(i.subject).push(i); }
+      const subjects=[...bySubj.keys()].sort((a,b)=>{const ia=SUBJECT_ORDER.indexOf(a), ib=SUBJECT_ORDER.indexOf(b);return (ia<0?99:ia)-(ib<0?99:ib)||a.localeCompare(b);});
+      if(!subjects.length) continue;
+      const rows=subjects.map(subj=>{
+        const sm=SUBJECT_META[subj]||{en:subj,ar:'',kw:subj};
+        const list=bySubj.get(subj).sort((a,b)=>b.date.localeCompare(a.date)||a.rel.localeCompare(b.rel));
+        const search=[gLabel,subj,sm.en,sm.ar,sm.kw,...list.map(i=>i.title)].join(' ').toLowerCase();
+        return `        <div class="rev-row" data-grade-item="${grade}" data-search="${escHtml(search)}">\n`+
+          `          <span class="rev-subj">${escHtml(sm.en)}</span>\n`+
+          `          <span class="rev-links">\n`+list.map(i=>`            <a class="rev-link" href="${escHtml(i.rel)}"><span dir="auto">${escHtml(i.title.replace(/\s*\((Primary|Grade) [56]\)\s*$/,''))}</span><small>${escHtml(formatShortDate(i.date))}</small></a>`).join('\n')+`\n          </span>\n`+
+          `        </div>`;
+      });
+      groups.push(`      <div class="rev-grade ${cls}" data-grade-section="${grade}">\n        <h3>${gLabel}</h3>\n${rows.join('\n')}\n      </div>`);
+    }
+    const rvBlock=[rvStart,
+      `    <div class="section-head">`,
+      `      <h2>${escHtml(hubCfg.revisionTitle||'Revision')}</h2>`,
+      `      <span class="meta">Every revision page made since ${escHtml(formatShortDate(since))}, newest first</span>`,
+      `    </div>`,
+      groups.length?`    <div class="rev-grid">\n${groups.join('\n')}\n    </div>`:`    <p class="empty-msg">No revision pages yet.</p>`,
+      `    ${rvEnd}`].join('\n');
+    idxHtml=idxHtml.slice(0,idxHtml.indexOf(rvStart))+rvBlock+idxHtml.slice(idxHtml.indexOf(rvEnd)+rvEnd.length);
   }
 
   if(idxHtml.includes(shStart) && idxHtml.includes(shEnd)){
@@ -370,12 +402,12 @@ if(fs.existsSync(indexPath)){
         const extraList=list.slice(5);
         const searchTerms=[gLabel,subj,sm.en,sm.ar,sm.kw,...list.flatMap(i=>[i.title,i.date,...i.keywords])].join(' ').toLowerCase();
         const linksHtml=primaryList.map((info,idx)=>{
-          const itemCls=idx===0?`link-item primary-${cls}`:(info.isAssessment?'link-item exam-hi':'link-item');
-          return `          <a class="${itemCls}" href="${escHtml(info.rel)}"><span>${escHtml(info.title)}</span><span class="pill">${escHtml(pagePill(info))}</span></a>`;
+          const itemCls=idx===0?`link-item primary-${cls}`:(info.isAssessment && info.date>=asOf?'link-item exam-hi':'link-item');
+          return `          <a class="${itemCls}" href="${escHtml(info.rel)}"><span dir="auto">${escHtml(info.title)}</span><span class="pill">${escHtml(pagePill(info))}</span></a>`;
         }).join('\n');
         const extraHtml=extraList.length
           ? `\n        <details class="drawer">\n          <summary>More ${escHtml(sm.en)} Pages (${extraList.length})</summary>\n          <div class="compact-links">\n`+
-            extraList.map(info=>`            <a class="chip-link" href="${escHtml(info.rel)}">${escHtml(info.title)}</a>`).join('\n')+
+            extraList.map(info=>`            <a class="chip-link" href="${escHtml(info.rel)}" dir="auto">${escHtml(info.title)}</a>`).join('\n')+
             `\n          </div>\n        </details>`
           : '';
         cards.push(

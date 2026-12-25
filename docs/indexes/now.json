@@ -33,68 +33,99 @@
         "docTextPath": "grade-5/updates.json",
         "docTextLine": 10
       },
-      "pendingAssessmentNotices": [
-        {
-          "noticeRef": "grade-5/updates.json",
-          "noticeId": "463288304767375217",
-          "title": "Re: Upcoming A Level Mid Year Exams",
-          "scopeSummary": "Dear Parents of Primary 5 Students, Please note the following: Paper 2 Mid-Year Exam will take place next Wednesday, December 30. Paper 2 exam duration is 2 hours and 30 minutes . Paper 2 includes: - Fiction Reading Comprehension - Vocabulary - Writing (Narrative Writing) Paper 1 Mid-Year Exam date will be announced soon. The exam duration is 2 hours . Paper 1 includes: - Nonfiction Reading Comprehension - Grammar - Ministry Poetry Sheet Revision Materials and Reminders : - All booklet model answers have been uploaded to Toddle. - The Ministry Poetry Sheet and its model answers have been uploaded. - The Grammar Mid-Year Revision Sheet has been uploaded to Toddle. The sheet will be answered in class on Sunday and Monday. Its model answers will be uploaded next week. - There will be an extra vocabulary revision sheet uploaded to Toddle on Sunday for extra practice. Its model answers will also be uploaded next week. - Please print the Grammar Mid-Year Revision Sheet and send it with your child to class on Sunday. Thank you for your cooperation.",
-          "needsVerification": true
-        },
-        {
-          "noticeRef": "grade-5/updates.json",
-          "noticeId": "460362319294138763",
-          "title": "A Level Mid-Year Exams Items to Be Revised",
-          "scopeSummary": "Dear Parents of Primary 5 Students, Please find attached the items to be revised for the Mid-Year Exams, covering both Paper 1 and Paper 2. The exam dates will be announced later. Thank you for your cooperation. Best regards, English Language Arts Department",
-          "needsVerification": true
-        },
-        {
-          "noticeRef": "grade-5/updates.json",
-          "noticeId": "460185468156281834",
-          "title": "Spelling Bee Competition",
-          "scopeSummary": "Dear Parents of Primary 4 to 6 Students, We are pleased to announce the start of our Spelling Bee Competition! The competition will consist of three rounds: - **Round 1:** Students will be tested on the spelling words through dictation in class. - **Rounds 2 and 3:** The qualifying students will compete on stage. The first-round words will be dictated in class next Tuesday, December 22, 2026. The word list, along with a document explaining the competition, has been uploaded to Toddle. Kindly encourage your children to study the words and prepare for the competition. Best of luck to all our students! Best regards,",
-          "needsVerification": true
-        },
-        {
-          "noticeRef": "grade-5/updates.json",
-          "noticeId": "458917721556432401",
-          "title": "Weekly quiz 14 December",
-          "scopeSummary": "Dear students, Items to be revised for the quiz: Unit 5 concept 1",
-          "needsVerification": true
-        },
-        {
-          "noticeRef": "grade-5/updates.json",
-          "noticeId": "458118681025621911",
-          "title": "Grammar Quiz Next Tuesday",
-          "scopeSummary": "Dear Parents of Primary 5 Students, There will be a grammar quiz on Tuesday, December 15, 2026 on: -Question Tags (Grammar Booklet p. 78-82) Best regards, ELA Department",
-          "needsVerification": true
-        },
-        {
-          "noticeRef": "grade-5/updates.json",
-          "noticeId": "456691842864418875",
-          "title": "English Re-Exam Reminder (A Level and O Level)",
-          "scopeSummary": "Dear Parents of Primary 4, 5, and 6 Students, Students who were absent for the November O Level and A Level tests will sit for their make-up tests tomorrow, Tuesday, December 8, 2026. Best regards, ELA Department",
-          "needsVerification": true
-        },
-        {
-          "noticeRef": "grade-5/updates.json",
-          "noticeId": "454815248738726387",
-          "title": "A Level and O Level Make-Up Tests – Tuesday, December 8",
-          "scopeSummary": "Dear Parents of Primary 4, 5, and 6 Students, Kindly note that the make-up tests for students who were absent during the A Level and O Level tests will take place on Tuesday, December 8 . Please ensure that your child attends the make-up test on the scheduled date. Thank you for your cooperation and understanding.",
-          "needsVerification": true
-        },
-        {
-          "noticeRef": "grade-5/updates.json",
-          "noticeId": "454212543666234921",
-          "title": "Units 4 and 5 Model Answers",
-          "scopeSummary": "Dear Parents, Kindly find attached the model answers of Units 4 and 5 of the Assessment book. The units were answered with the teachers in class. If you need to double check any answers, kindly refer to the attached copy.",
-          "needsVerification": true
-        }
-      ],
+      "pendingAssessmentNotices": [],
       "skippedLargeAttachments": [],
       "datingLimitation": "Legacy course items lack publication times. Digest order does not establish publication order.",
-      "upcomingAssessments": [],
+      "upcomingAssessments": [
+        {
+          "date": "2026-12-29",
+          "subject": "german",
+          "examLabel": "German",
+          "time": "8:00 to 9:30",
+          "scheduleRef": "grade-5/updates.json",
+          "scopeSummary": "German exam, 8:00 to 9:30. Booklet pages 1 to 36 and 46 to 59.",
+          "needsVerification": false,
+          "coverageStatus": "complete",
+          "reviewedThrough": "2026-12-25",
+          "pages": [
+            "grade-5/german/packs/term-1-explained.html",
+            "grade-5/german/assessments/2026-12-01-german-revision.html"
+          ],
+          "noticeRef": "grade-5/updates.json",
+          "dateSource": "Primary 5 mid-year A Level exam schedule PDF (parent copy; schedules are not kept in this repo). The German course posts in grade-5/updates.json give no date.",
+          "assessmentId": "2026-12-29-german",
+          "relatedPageCount": 4,
+          "relatedPages": [
+            "grade-5/german/assessments/2026-12-01-german-revision.html",
+            "grade-5/german/packs/class/october-arabic-help.html",
+            "grade-5/german/packs/october-revision.html",
+            "grade-5/german/packs/term-1-explained.html"
+          ],
+          "sourceCatalog": "docs/indexes/sources.json",
+          "existingAssessmentPages": [],
+          "missingDeliverables": [],
+          "recommendedRecipe": "docs/authoring/pipeline.md",
+          "recommendedInitCmd": "node tools/build/study-pack.mjs --init grade-5 german 2026-12-29 monthly-review",
+          "recommendedBuilderCmd": "node tools/build/study-pack.mjs tools/source/revision/grade-5-german-2026-12-29-monthly-review.json",
+          "recommendedCheckCmd": "node tools/check/pack.mjs grade-5/german/assessments/2026-12-29-monthly-review.html",
+          "recommendedTemplate": "scope-revision"
+        },
+        {
+          "date": "2026-12-30",
+          "subject": "english",
+          "examLabel": "English A Level Paper 2",
+          "time": "8:00 to 10:30",
+          "noticeRef": "grade-5/updates.json",
+          "noticeId": "463288304767375217",
+          "scopeSummary": "Paper 2: fiction reading, vocabulary, narrative writing. Paper 1 (nonfiction reading, grammar, Ministry poetry) date not announced yet.",
+          "needsVerification": false,
+          "coverageStatus": "complete",
+          "reviewedThrough": "2026-12-25",
+          "pages": [
+            "grade-5/english/packs/mid-year-explained.html",
+            "grade-5/english/packs/mid-year-reading-vocabulary.html",
+            "grade-5/english/packs/mid-year-grammar-revision.html"
+          ],
+          "scheduleRef": "grade-5/updates.json",
+          "dateSource": "School notice in grade-5/updates.json (id 463288304767375217)",
+          "assessmentId": "2026-12-30-english",
+          "relatedPageCount": 10,
+          "relatedPages": "See docs/indexes/catalog.json",
+          "sourceCatalog": "docs/indexes/sources.json",
+          "existingAssessmentPages": [],
+          "missingDeliverables": [],
+          "recommendedRecipe": "docs/authoring/pipeline.md",
+          "recommendedInitCmd": "node tools/build/study-pack.mjs --init grade-5 english 2026-12-30 monthly-review",
+          "recommendedBuilderCmd": "node tools/build/study-pack.mjs tools/source/revision/grade-5-english-2026-12-30-monthly-review.json",
+          "recommendedCheckCmd": "node tools/check/pack.mjs grade-5/english/assessments/2026-12-30-monthly-review.html",
+          "recommendedTemplate": "scope-revision"
+        }
+      ],
       "newestObservedCourseNotes": [
+        {
+          "title": "FINAL Revision prim5",
+          "subject": "prim5 A Computer",
+          "date": "2026-12-25T18:19:33.000Z",
+          "dateSource": "first observed in Git",
+          "sourcePath": "grade-5/computer/toddle/general/FINAL Revision prim5_855531.pdf",
+          "docTextPath": "grade-5/computer/toddle/general/FINAL Revision prim5_855531.pdf.md",
+          "docTextLine": 1,
+          "needsManualSourceUpload": false,
+          "needsVerification": false,
+          "hasExtraction": true
+        },
+        {
+          "title": "FINAL Revision prim5 term 1 answers",
+          "subject": "prim5 A Computer",
+          "date": "2026-12-25T18:19:33.000Z",
+          "dateSource": "first observed in Git",
+          "sourcePath": "grade-5/computer/toddle/general/FINAL Revision prim5 term 1 answers_398093.pdf",
+          "docTextPath": "grade-5/computer/toddle/general/FINAL Revision prim5 term 1 answers_398093.pdf.md",
+          "docTextLine": 1,
+          "needsManualSourceUpload": false,
+          "needsVerification": false,
+          "hasExtraction": true
+        },
         {
           "title": "Grade 5 Mid Year Revision Sheet",
           "subject": "Prim5 A English AL",
@@ -108,6 +139,18 @@
           "hasExtraction": true
         },
         {
+          "title": "Gr. 5 Grammar and Sentence Structure Booklet 2026-2027 - First Term Model Answers",
+          "subject": "Prim5 A English AL",
+          "date": "2026-12-25T18:19:33.000Z",
+          "dateSource": "first observed in Git",
+          "sourcePath": "grade-5/english/toddle/model-answers/Gr. 5 Grammar and Sentence Structure Booklet 2026-2027 - First Term Model Answer_913772.pdf",
+          "docTextPath": "grade-5/english/toddle/model-answers/Gr. 5 Grammar and Sentence Structure Booklet 2026-2027 - First Term Model Answer_913772.pdf.md",
+          "docTextLine": 1,
+          "needsManualSourceUpload": false,
+          "needsVerification": true,
+          "hasExtraction": true
+        },
+        {
           "title": "Gr. 5 Wonders Fiction Booklet 2026-2027 First Term Model Answer",
           "subject": "Prim5 A English AL",
           "date": "2026-12-25T18:19:33.000Z",
@@ -130,9 +173,229 @@
           "needsManualSourceUpload": false,
           "needsVerification": true,
           "hasExtraction": true
+        },
+        {
+          "title": "Gr. 5 Ministry Poetry Model Answers",
+          "subject": "Prim5 A English AL",
+          "date": "2026-12-25T18:19:33.000Z",
+          "dateSource": "first observed in Git",
+          "sourcePath": "grade-5/english/toddle/worksheets/Gr. 5 Ministry Poetry Model Answers_700547.pdf",
+          "docTextPath": "grade-5/english/toddle/worksheets/Gr. 5 Ministry Poetry Model Answers_700547.pdf.md",
+          "docTextLine": 1,
+          "needsManualSourceUpload": false,
+          "needsVerification": true,
+          "hasExtraction": true
+        },
+        {
+          "title": "Gr. 5 Ministry Poetry",
+          "subject": "Prim5 A English AL",
+          "date": "2026-12-25T18:19:33.000Z",
+          "dateSource": "first observed in Git",
+          "sourcePath": "grade-5/english/toddle/worksheets/Gr. 5 Ministry Poetry_700548.pdf",
+          "docTextPath": "grade-5/english/toddle/worksheets/Gr. 5 Ministry Poetry_700548.pdf.md",
+          "docTextLine": 1,
+          "needsManualSourceUpload": false,
+          "needsVerification": true,
+          "hasExtraction": true
+        },
+        {
+          "title": "Gr. 5 Weekly Outline Term 1 Week 14",
+          "subject": "Prim5 A English AL",
+          "date": "2026-12-25T18:19:33.000Z",
+          "dateSource": "first observed in Git",
+          "sourcePath": "grade-5/english/toddle/week-14/Gr. 5 Weekly Outline Term 1 Week 14_965518.pdf",
+          "docTextPath": "grade-5/english/toddle/week-14/Gr. 5 Weekly Outline Term 1 Week 14_965518.pdf.md",
+          "docTextLine": 1,
+          "needsManualSourceUpload": false,
+          "needsVerification": false,
+          "hasExtraction": true
+        },
+        {
+          "title": "Gr. 5 Weekly Outline Term 1 Week 13",
+          "subject": "Prim5 A English AL",
+          "date": "2026-12-25T18:19:33.000Z",
+          "dateSource": "first observed in Git",
+          "sourcePath": "grade-5/english/toddle/week-13/Gr. 5 Weekly Outline Term 1 Week 13_730918.pdf",
+          "docTextPath": "grade-5/english/toddle/week-13/Gr. 5 Weekly Outline Term 1 Week 13_730918.pdf.md",
+          "docTextLine": 1,
+          "needsManualSourceUpload": false,
+          "needsVerification": false,
+          "hasExtraction": true
+        },
+        {
+          "title": "Look Say Cover Write Check organizer- Spelling Bee Round 1 Grade 5 List",
+          "subject": "Prim5 A English AL",
+          "date": "2026-12-25T18:19:33.000Z",
+          "dateSource": "first observed in Git",
+          "sourcePath": "grade-5/english/toddle/general/Look Say Cover Write Check organizer- Spelling Bee Round 1 Grade 5 List_432345.pdf",
+          "docTextPath": "grade-5/english/toddle/general/Look Say Cover Write Check organizer- Spelling Bee Round 1 Grade 5 List_432345.pdf.md",
+          "docTextLine": 1,
+          "needsManualSourceUpload": false,
+          "needsVerification": false,
+          "hasExtraction": true
+        },
+        {
+          "title": "Primary Stage Spelling Bee Competition",
+          "subject": "Prim5 A English AL",
+          "date": "2026-12-25T18:19:33.000Z",
+          "dateSource": "first observed in Git",
+          "sourcePath": "grade-5/english/toddle/general/Primary Stage Spelling Bee Competition_043736.pdf",
+          "docTextPath": "grade-5/english/toddle/general/Primary Stage Spelling Bee Competition_043736.pdf.md",
+          "docTextLine": 1,
+          "needsManualSourceUpload": false,
+          "needsVerification": false,
+          "hasExtraction": true
+        },
+        {
+          "title": "Model answer Primary 5 German revision 1st Semester 2026-2027",
+          "subject": "prim5 A German",
+          "date": "2026-12-25T18:19:33.000Z",
+          "dateSource": "first observed in Git",
+          "sourcePath": "grade-5/german/toddle/model-answers/Model answer Primary 5 German revision 1st Semester 2026-2027_392221.pdf",
+          "docTextPath": "grade-5/german/toddle/model-answers/Model answer Primary 5 German revision 1st Semester 2026-2027_392221.pdf.md",
+          "docTextLine": 1,
+          "needsManualSourceUpload": false,
+          "needsVerification": false,
+          "hasExtraction": true
+        },
+        {
+          "title": "Primary 5 German revision 1st Semester 2026-2027",
+          "subject": "prim5 A German",
+          "date": "2026-12-25T18:19:33.000Z",
+          "dateSource": "first observed in Git",
+          "sourcePath": "grade-5/german/toddle/general/Primary 5 German revision 1st Semester 2026-2027_392222.pdf",
+          "docTextPath": "grade-5/german/toddle/general/Primary 5 German revision 1st Semester 2026-2027_392222.pdf.md",
+          "docTextLine": 1,
+          "needsManualSourceUpload": false,
+          "needsVerification": false,
+          "hasExtraction": true
+        },
+        {
+          "title": "Model answer 5 German primary 5 Booklet -2026 - 2027 - 1st Semester",
+          "subject": "prim5 A German",
+          "date": "2026-12-25T18:19:33.000Z",
+          "dateSource": "first observed in Git",
+          "sourcePath": "grade-5/german/toddle/model-answers/Model answer 5 German primary 5 Booklet -2026 - 2027 - 1st Semester_536469.pdf",
+          "docTextPath": "grade-5/german/toddle/model-answers/Model answer 5 German primary 5 Booklet -2026 - 2027 - 1st Semester_536469.pdf.md",
+          "docTextLine": 1,
+          "needsManualSourceUpload": false,
+          "needsVerification": true,
+          "hasExtraction": true
+        },
+        {
+          "title": "مراجعة الفصل الدراسى الأول الصف الخامس",
+          "subject": "Prim5 A Social Studies",
+          "date": "2026-12-25T18:19:33.000Z",
+          "dateSource": "first observed in Git",
+          "sourcePath": "grade-5/social-studies/toddle/general/مراجعة الفصل الدراسى الأول الصف الخامس_202071.pdf",
+          "docTextPath": "grade-5/social-studies/toddle/general/مراجعة الفصل الدراسى الأول الصف الخامس_202071.pdf.md",
+          "docTextLine": 1,
+          "needsManualSourceUpload": false,
+          "needsVerification": false,
+          "hasExtraction": true
+        },
+        {
+          "title": "اجابة مراجعة الفصل الدراسى الأول الصف الخامس - Copy",
+          "subject": "Prim5 A Social Studies",
+          "date": "2026-12-25T18:19:33.000Z",
+          "dateSource": "first observed in Git",
+          "sourcePath": "grade-5/social-studies/toddle/model-answers/اجابة مراجعة الفصل الدراسى الأول الصف الخامس - Copy_698145.pdf",
+          "docTextPath": "grade-5/social-studies/toddle/model-answers/اجابة مراجعة الفصل الدراسى الأول الصف الخامس - Copy_698145.pdf.md",
+          "docTextLine": 1,
+          "needsManualSourceUpload": false,
+          "needsVerification": false,
+          "hasExtraction": true
+        },
+        {
+          "title": "Monthly exam november",
+          "subject": "prim5 A Computer",
+          "date": "2026-12-25T18:19:33.000Z",
+          "dateSource": "first observed in Git",
+          "docTextPath": "grade-5/updates.json",
+          "docTextLine": 1232,
+          "needsManualSourceUpload": false,
+          "needsVerification": true,
+          "hasExtraction": false
+        },
+        {
+          "title": "H.W &C.W Copybook",
+          "subject": "prim5 A Computer",
+          "date": "2026-12-25T18:19:33.000Z",
+          "dateSource": "first observed in Git",
+          "docTextPath": "grade-5/updates.json",
+          "docTextLine": 1239,
+          "needsManualSourceUpload": false,
+          "needsVerification": true,
+          "hasExtraction": false
+        },
+        {
+          "title": "Attendance & Behavior",
+          "subject": "prim5 A Computer",
+          "date": "2026-12-25T18:19:33.000Z",
+          "dateSource": "first observed in Git",
+          "docTextPath": "grade-5/updates.json",
+          "docTextLine": 1270,
+          "needsManualSourceUpload": false,
+          "needsVerification": true,
+          "hasExtraction": false
+        },
+        {
+          "title": "Homework",
+          "subject": "Prim5 A Science",
+          "date": "2026-12-25T18:19:33.000Z",
+          "dateSource": "first observed in Git",
+          "docTextPath": "grade-5/updates.json",
+          "docTextLine": 2725,
+          "needsManualSourceUpload": false,
+          "needsVerification": true,
+          "hasExtraction": false
+        },
+        {
+          "title": "Classwork",
+          "subject": "Prim5 A Science",
+          "date": "2026-12-25T18:19:33.000Z",
+          "dateSource": "first observed in Git",
+          "docTextPath": "grade-5/updates.json",
+          "docTextLine": 2732,
+          "needsManualSourceUpload": false,
+          "needsVerification": true,
+          "hasExtraction": false
+        },
+        {
+          "title": "Behavior",
+          "subject": "Prim5 A Science",
+          "date": "2026-12-25T18:19:33.000Z",
+          "dateSource": "first observed in Git",
+          "docTextPath": "grade-5/updates.json",
+          "docTextLine": 2739,
+          "needsManualSourceUpload": false,
+          "needsVerification": true,
+          "hasExtraction": false
         }
       ],
       "recentCourseNotes": [
+        {
+          "title": "FINAL Revision prim5",
+          "course": "prim5 A Computer",
+          "date": "2026-12-25T18:19:33.000Z",
+          "sourcePath": "grade-5/computer/toddle/general/FINAL Revision prim5_855531.pdf",
+          "docTextPath": "grade-5/computer/toddle/general/FINAL Revision prim5_855531.pdf.md",
+          "docTextLine": 1,
+          "hasExtraction": true,
+          "needsManualSourceUpload": false,
+          "needsVerification": false
+        },
+        {
+          "title": "FINAL Revision prim5 term 1 answers",
+          "course": "prim5 A Computer",
+          "date": "2026-12-25T18:19:33.000Z",
+          "sourcePath": "grade-5/computer/toddle/general/FINAL Revision prim5 term 1 answers_398093.pdf",
+          "docTextPath": "grade-5/computer/toddle/general/FINAL Revision prim5 term 1 answers_398093.pdf.md",
+          "docTextLine": 1,
+          "hasExtraction": true,
+          "needsManualSourceUpload": false,
+          "needsVerification": false
+        },
         {
           "title": "Grade 5 Mid Year Revision Sheet",
           "course": "Prim5 A English AL",
@@ -145,6 +408,17 @@
           "needsVerification": false
         },
         {
+          "title": "Gr. 5 Grammar and Sentence Structure Booklet 2026-2027 - First Term Model Answers",
+          "course": "Prim5 A English AL",
+          "date": "2026-12-25T18:19:33.000Z",
+          "sourcePath": "grade-5/english/toddle/model-answers/Gr. 5 Grammar and Sentence Structure Booklet 2026-2027 - First Term Model Answer_913772.pdf",
+          "docTextPath": "grade-5/english/toddle/model-answers/Gr. 5 Grammar and Sentence Structure Booklet 2026-2027 - First Term Model Answer_913772.pdf.md",
+          "docTextLine": 1,
+          "hasExtraction": true,
+          "needsManualSourceUpload": false,
+          "needsVerification": true
+        },
+        {
           "title": "Gr. 5 Wonders Fiction Booklet 2026-2027 First Term Model Answer",
           "course": "Prim5 A English AL",
           "date": "2026-12-25T18:19:33.000Z",
@@ -167,78 +441,48 @@
           "needsVerification": true
         },
         {
-          "title": "Gr. 5 Grammar and Sentence Structure Booklet 2026-2027 - First Term Model Answers",
+          "title": "Gr. 5 Ministry Poetry Model Answers",
           "course": "Prim5 A English AL",
-          "date": "2026-12-25T14:30:15.000Z",
-          "sourcePath": "grade-5/english/toddle/model-answers/Gr. 5 Grammar and Sentence Structure Booklet 2026-2027 - First Term Model Answer_913772.pdf",
-          "docTextPath": "grade-5/english/toddle/model-answers/Gr. 5 Grammar and Sentence Structure Booklet 2026-2027 - First Term Model Answer_913772.pdf.md",
+          "date": "2026-12-25T18:19:33.000Z",
+          "sourcePath": "grade-5/english/toddle/worksheets/Gr. 5 Ministry Poetry Model Answers_700547.pdf",
+          "docTextPath": "grade-5/english/toddle/worksheets/Gr. 5 Ministry Poetry Model Answers_700547.pdf.md",
           "docTextLine": 1,
           "hasExtraction": true,
           "needsManualSourceUpload": false,
           "needsVerification": true
         },
         {
-          "title": "Model answer Primary 5 German revision 1st Semester 2026-2027",
-          "course": "prim5 A German",
-          "date": "2026-12-25T14:30:15.000Z",
-          "sourcePath": "grade-5/german/toddle/model-answers/Model answer Primary 5 German revision 1st Semester 2026-2027_392221.pdf",
-          "docTextPath": "grade-5/german/toddle/model-answers/Model answer Primary 5 German revision 1st Semester 2026-2027_392221.pdf.md",
+          "title": "Gr. 5 Ministry Poetry",
+          "course": "Prim5 A English AL",
+          "date": "2026-12-25T18:19:33.000Z",
+          "sourcePath": "grade-5/english/toddle/worksheets/Gr. 5 Ministry Poetry_700548.pdf",
+          "docTextPath": "grade-5/english/toddle/worksheets/Gr. 5 Ministry Poetry_700548.pdf.md",
+          "docTextLine": 1,
+          "hasExtraction": true,
+          "needsManualSourceUpload": false,
+          "needsVerification": true
+        },
+        {
+          "title": "Gr. 5 Weekly Outline Term 1 Week 14",
+          "course": "Prim5 A English AL",
+          "date": "2026-12-25T18:19:33.000Z",
+          "sourcePath": "grade-5/english/toddle/week-14/Gr. 5 Weekly Outline Term 1 Week 14_965518.pdf",
+          "docTextPath": "grade-5/english/toddle/week-14/Gr. 5 Weekly Outline Term 1 Week 14_965518.pdf.md",
           "docTextLine": 1,
           "hasExtraction": true,
           "needsManualSourceUpload": false,
           "needsVerification": false
         },
         {
-          "title": "Primary 5 German revision 1st Semester 2026-2027",
-          "course": "prim5 A German",
-          "date": "2026-12-25T14:30:15.000Z",
-          "sourcePath": "grade-5/german/toddle/general/Primary 5 German revision 1st Semester 2026-2027_392222.pdf",
-          "docTextPath": "grade-5/german/toddle/general/Primary 5 German revision 1st Semester 2026-2027_392222.pdf.md",
+          "title": "Gr. 5 Weekly Outline Term 1 Week 13",
+          "course": "Prim5 A English AL",
+          "date": "2026-12-25T18:19:33.000Z",
+          "sourcePath": "grade-5/english/toddle/week-13/Gr. 5 Weekly Outline Term 1 Week 13_730918.pdf",
+          "docTextPath": "grade-5/english/toddle/week-13/Gr. 5 Weekly Outline Term 1 Week 13_730918.pdf.md",
           "docTextLine": 1,
           "hasExtraction": true,
           "needsManualSourceUpload": false,
           "needsVerification": false
-        },
-        {
-          "title": "Model answer 5 German primary 5 Booklet -2026 - 2027 - 1st Semester",
-          "course": "prim5 A German",
-          "date": "2026-12-25T14:30:15.000Z",
-          "sourcePath": "grade-5/german/toddle/model-answers/Model answer 5 German primary 5 Booklet -2026 - 2027 - 1st Semester_536469.pdf",
-          "docTextPath": "grade-5/german/toddle/model-answers/Model answer 5 German primary 5 Booklet -2026 - 2027 - 1st Semester_536469.pdf.md",
-          "docTextLine": 1,
-          "hasExtraction": true,
-          "needsManualSourceUpload": false,
-          "needsVerification": true
-        },
-        {
-          "title": "Homework",
-          "course": "Prim5 A Science",
-          "date": "2026-12-25T14:30:15.000Z",
-          "docTextPath": "grade-5/updates.json",
-          "docTextLine": 2725,
-          "hasExtraction": false,
-          "needsManualSourceUpload": false,
-          "needsVerification": true
-        },
-        {
-          "title": "Classwork",
-          "course": "Prim5 A Science",
-          "date": "2026-12-25T14:30:15.000Z",
-          "docTextPath": "grade-5/updates.json",
-          "docTextLine": 2732,
-          "hasExtraction": false,
-          "needsManualSourceUpload": false,
-          "needsVerification": true
-        },
-        {
-          "title": "Behavior",
-          "course": "Prim5 A Science",
-          "date": "2026-12-25T14:30:15.000Z",
-          "docTextPath": "grade-5/updates.json",
-          "docTextLine": 2739,
-          "hasExtraction": false,
-          "needsManualSourceUpload": false,
-          "needsVerification": true
         }
       ]
     },
@@ -273,79 +517,114 @@
         "docTextPath": "grade-6/updates.json",
         "docTextLine": 10
       },
-      "pendingAssessmentNotices": [
-        {
-          "noticeRef": "grade-6/updates.json",
-          "noticeId": "463202897635612462",
-          "title": "Re: Upcoming A Level Exams",
-          "scopeSummary": "Dear Parents of Primary 6 Students, Please note the following: Paper 1 of the Mid-Year Exam will take place next Wednesday, December 30. The exam duration is 2.5 hours. Paper 1 includes : - Nonfiction Reading Comprehension - Grammar - Writing (Argumentative Essay) Paper 2 : The exam date will be announced soon. The exam duration is 2 hours. Paper 2 includes : - Fiction Reading Comprehension - Vocabulary - Ministry Poetry Sheet Revision Materials and Reminders : - All booklet model answers have been uploaded to Toddle. - The Ministry Poetry Sheet and its model answers have been uploaded. - The Grammar Mid-Year Revision Sheet has been uploaded. Its model answers will be uploaded next Monday. - Please print the Mid-Year Grammar Revision Sheet and send it with your child to class on Sunday. Thank you for your cooperation.",
-          "needsVerification": true
-        },
-        {
-          "noticeRef": "grade-6/updates.json",
-          "noticeId": "462850626003441225",
-          "title": "Classwork & Homework Binder Submissions",
-          "scopeSummary": "Dear Parents of Primary 6C, 6F, and 6G, I hope you are doing well. Please note that any student who was absent and has not yet received a grade for their classwork or homework binder must bring their binders next week so their continuous assessment (coursework) grades can be recorded. For students who have missing work or deductions in their classwork or homework binders, they are welcome to complete any unfinished pages over the weekend. I will be able to update grades next week, no later than Tuesday, December 29 . Thank you for your cooperation and support. Best regards, Ms. Mona Gehad",
-          "needsVerification": true
-        },
-        {
-          "noticeRef": "grade-6/updates.json",
-          "noticeId": "460184408561845225",
-          "title": "Spelling Bee Competition",
-          "scopeSummary": "Dear Parents of Primary 4 to 6 Students, We are pleased to announce the start of our Spelling Bee Competition! The competition will consist of three rounds: - **Round 1:** Students will be tested on the spelling words through dictation in class. - **Rounds 2 and 3:** The qualifying students will compete on stage. The first-round words will be dictated in class next Tuesday, December 22, 2026. The word list, along with a document explaining the competition, has been uploaded to Toddle. Kindly encourage your children to study the words and prepare for the competition. Best of luck to all our students! Best regards, English Language Arts Department",
-          "needsVerification": true
-        },
-        {
-          "noticeRef": "grade-6/updates.json",
-          "noticeId": "459599957494644415",
-          "title": "English HW for Tomorrow",
-          "scopeSummary": "Dear 6G Students, For tomorrow, read the model exam passage in the Wonders Nonfiction Booklet, p. 49, 50. Best regards, Mrs. Jo",
-          "needsVerification": true
-        },
-        {
-          "noticeRef": "grade-6/updates.json",
-          "noticeId": "458454463259128242",
-          "title": "Weekly quiz 14 December",
-          "scopeSummary": "Dear students, Items to be revised for the next weekly quiz on next Monday : Unit 4 and unit 5",
-          "needsVerification": true
-        },
-        {
-          "noticeRef": "grade-6/updates.json",
-          "noticeId": "457739249920288085",
-          "title": "امتحان تجربة لمادة اللغة العربية يوم الثلاثاء 15/12",
-          "scopeSummary": "سوف نقوم بعمل امتحان شامل علي الوحدة الثالثة والدرجات غير محسوبة في أعمال السنة ولكنها فقط لقياس مستوي التلاميذ",
-          "needsVerification": true
-        },
-        {
-          "noticeRef": "grade-6/updates.json",
-          "noticeId": "455214439927429768",
-          "title": "الاسبوع الثاني عشر / الصف السادس / دراسات اجتماعية",
-          "scopeSummary": "الاسبوع الثاني عشر من شهر ٢٨ نوفمبر الي ٣ ديسمبر ٢٠٢٦ ما تم تدريسه : تم تكملة شرح الدرس الأول من الوحدة الثالثة (النشاط الزراعي في الوطن العربي) و شرح جزء من الدرس الثاني الثروة الحيوانية في الوطن العربي الواجب / حل ص ٨٢ - ٨٣ على درس النشاط الزراعي التقييم الاسبوعي العاشر تم حل التقييم التاسع مع الطلاب بالفصول كمراجعة على الامتحان لشهر نوفمبر التقييم العاشر علي درس الدولة الأموية و العباسية ص ٤٥ - ٤٦ من كتاب التقييمات دون الحل في الكتاب ​",
-          "needsVerification": true
-        },
-        {
-          "noticeRef": "grade-6/updates.json",
-          "noticeId": "456692476116242498",
-          "title": "English Re-Exam Reminder (A Level and O Level)",
-          "scopeSummary": "Dear Parents of Primary 4, 5, and 6 Students, Students who were absent for the November O Level and A Level tests will sit for their make-up tests tomorrow, Tuesday, December 8, 2026. Best regards, ELA Department",
-          "needsVerification": true
-        },
-        {
-          "noticeRef": "grade-6/updates.json",
-          "noticeId": "454813705591370205",
-          "title": "English A Level and O Level Make-Up Tests – Tuesday, December 8",
-          "scopeSummary": "Dear Parents of Primary 4, 5, and 6 Students, Kindly note that the make-up tests for students who were absent during the A Level and O Level tests will take place on Tuesday, December 8 . Please ensure that your child attends the make-up test on the scheduled date. Thank you for your cooperation and understanding. :::",
-          "needsVerification": true
-        }
-      ],
+      "pendingAssessmentNotices": [],
       "skippedLargeAttachments": [],
       "datingLimitation": "Legacy course items lack publication times. Digest order does not establish publication order.",
-      "upcomingAssessments": [],
+      "upcomingAssessments": [
+        {
+          "date": "2026-12-30",
+          "subject": "english",
+          "examLabel": "English A Level Paper 1",
+          "time": "2.5 hours",
+          "noticeRef": "grade-6/updates.json",
+          "noticeId": "463202897635612462",
+          "scopeSummary": "Paper 1: nonfiction reading, grammar, argumentative essay. Paper 2 (fiction reading, vocabulary, Ministry poetry) date not announced yet.",
+          "needsVerification": false,
+          "coverageStatus": "complete",
+          "reviewedThrough": "2026-12-25",
+          "pages": [
+            "grade-6/english/packs/mid-year-explained.html",
+            "grade-6/english/packs/mid-year-grammar-revision.html"
+          ],
+          "scheduleRef": "grade-6/updates.json",
+          "dateSource": "School notice in grade-6/updates.json (id 463202897635612462)",
+          "assessmentId": "2026-12-30-english",
+          "relatedPageCount": 8,
+          "relatedPages": [
+            "grade-6/english/assessments/2026-11-17-vocabulary-quiz/summit-words.html",
+            "grade-6/english/assessments/2026-11-26-al-monthly-test/paper-1-study-mock.html",
+            "grade-6/english/assessments/2026-11-26-grammar-test/grammar-blocks.html",
+            "grade-6/english/assessments/2026-12-01-english-ol-revision.html",
+            "grade-6/english/packs/class/october-arabic-help.html",
+            "grade-6/english/packs/mid-year-explained.html",
+            "grade-6/english/packs/mid-year-grammar-revision.html",
+            "grade-6/english/packs/october-revision.html"
+          ],
+          "sourceCatalog": "docs/indexes/sources.json",
+          "existingAssessmentPages": [],
+          "missingDeliverables": [],
+          "recommendedRecipe": "docs/authoring/pipeline.md",
+          "recommendedInitCmd": "node tools/build/study-pack.mjs --init grade-6 english 2026-12-30 monthly-review",
+          "recommendedBuilderCmd": "node tools/build/study-pack.mjs tools/source/revision/grade-6-english-2026-12-30-monthly-review.json",
+          "recommendedCheckCmd": "node tools/check/pack.mjs grade-6/english/assessments/2026-12-30-monthly-review.html",
+          "recommendedTemplate": "scope-revision"
+        }
+      ],
       "newestObservedCourseNotes": [
+        {
+          "title": "final revision prim 6 term 1",
+          "subject": "prim6 G Computer",
+          "date": "2026-12-25T18:19:33.000Z",
+          "dateSource": "first observed in Git",
+          "sourcePath": "grade-6/computer/toddle/general/final revision prim 6 term 1_991804.pdf",
+          "docTextPath": "grade-6/computer/toddle/general/final revision prim 6 term 1_991804.pdf.md",
+          "docTextLine": 1,
+          "needsManualSourceUpload": false,
+          "needsVerification": false,
+          "hasExtraction": true
+        },
+        {
+          "title": "final revision prim 6 term 1 answers",
+          "subject": "prim6 G Computer",
+          "date": "2026-12-25T18:19:33.000Z",
+          "dateSource": "first observed in Git",
+          "sourcePath": "grade-6/computer/toddle/general/final revision prim 6 term 1 answers_932133.pdf",
+          "docTextPath": "grade-6/computer/toddle/general/final revision prim 6 term 1 answers_932133.pdf.md",
+          "docTextLine": 1,
+          "needsManualSourceUpload": false,
+          "needsVerification": false,
+          "hasExtraction": true
+        },
+        {
+          "title": "Gr. 6 Grammar Revision- Extra Mid Year Revision",
+          "subject": "Prim6 G English AL",
+          "date": "2026-12-25T18:19:33.000Z",
+          "dateSource": "first observed in Git",
+          "sourcePath": "grade-6/english/toddle/grammar/Gr. 6 Grammar Revision- Extra Mid Year Revision_057932.pdf",
+          "docTextPath": "grade-6/english/toddle/grammar/Gr. 6 Grammar Revision- Extra Mid Year Revision_057932.pdf.md",
+          "docTextLine": 1,
+          "needsManualSourceUpload": false,
+          "needsVerification": false,
+          "hasExtraction": true
+        },
+        {
+          "title": "Gr. 6 Grammar Revision- Present Perfect- Relative Pronouns",
+          "subject": "Prim6 G English AL",
+          "date": "2026-12-25T18:19:33.000Z",
+          "dateSource": "first observed in Git",
+          "sourcePath": "grade-6/english/toddle/grammar/Gr. 6 Grammar Revision- Present Perfect- Relative Pronouns_176510.pdf",
+          "docTextPath": "grade-6/english/toddle/grammar/Gr. 6 Grammar Revision- Present Perfect- Relative Pronouns_176510.pdf.md",
+          "docTextLine": 1,
+          "needsManualSourceUpload": false,
+          "needsVerification": false,
+          "hasExtraction": true
+        },
+        {
+          "title": "Gr. 6 Grammar Revision- Present Perfect- Relative Pronouns- Model Answers",
+          "subject": "Prim6 G English AL",
+          "date": "2026-12-25T18:19:33.000Z",
+          "dateSource": "first observed in Git",
+          "sourcePath": "grade-6/english/toddle/grammar/Gr. 6 Grammar Revision- Present Perfect- Relative Pronouns- Model Answers_061790.pdf",
+          "docTextPath": "grade-6/english/toddle/grammar/Gr. 6 Grammar Revision- Present Perfect- Relative Pronouns- Model Answers_061790.pdf.md",
+          "docTextLine": 1,
+          "needsManualSourceUpload": false,
+          "needsVerification": false,
+          "hasExtraction": true
+        },
         {
           "title": "Gr. 6 Grammar and Sentence Structure 2026-2027-- Model Answers for all first term lessons",
           "subject": "Prim6 G English AL",
-          "date": "2026-12-25T14:30:15.000Z",
+          "date": "2026-12-25T18:19:33.000Z",
           "dateSource": "first observed in Git",
           "sourcePath": "grade-6/english/toddle/model-answers/Gr. 6 Grammar and Sentence Structure 2026-2027-- Model Answers for all first ter_930169.pdf",
           "docTextPath": "grade-6/english/toddle/model-answers/Gr. 6 Grammar and Sentence Structure 2026-2027-- Model Answers for all first ter_930169.pdf.md",
@@ -353,67 +632,96 @@
           "needsManualSourceUpload": false,
           "needsVerification": true,
           "hasExtraction": true
+        },
+        {
+          "title": "Gr. 6 Ministry Poetry Model Answers",
+          "subject": "Prim6 G English AL",
+          "date": "2026-12-25T18:19:33.000Z",
+          "dateSource": "first observed in Git",
+          "sourcePath": "grade-6/english/toddle/worksheets/Gr. 6 Ministry Poetry Model Answers_011893.pdf",
+          "docTextPath": "grade-6/english/toddle/worksheets/Gr. 6 Ministry Poetry Model Answers_011893.pdf.md",
+          "docTextLine": 1,
+          "needsManualSourceUpload": false,
+          "needsVerification": true,
+          "hasExtraction": true
+        },
+        {
+          "title": "Gr. 6 Ministry Poetry",
+          "subject": "Prim6 G English AL",
+          "date": "2026-12-25T18:19:33.000Z",
+          "dateSource": "first observed in Git",
+          "sourcePath": "grade-6/english/toddle/worksheets/Gr. 6 Ministry Poetry_011894.pdf",
+          "docTextPath": "grade-6/english/toddle/worksheets/Gr. 6 Ministry Poetry_011894.pdf.md",
+          "docTextLine": 1,
+          "needsManualSourceUpload": false,
+          "needsVerification": true,
+          "hasExtraction": true
+        },
+        {
+          "title": "Gr. 6 Weekly Outline Term 1 Week 14",
+          "subject": "Prim6 G English AL",
+          "date": "2026-12-25T18:19:33.000Z",
+          "dateSource": "first observed in Git",
+          "sourcePath": "grade-6/english/toddle/week-14/Gr. 6 Weekly Outline Term 1 Week 14_908785.pdf",
+          "docTextPath": "grade-6/english/toddle/week-14/Gr. 6 Weekly Outline Term 1 Week 14_908785.pdf.md",
+          "docTextLine": 1,
+          "needsManualSourceUpload": false,
+          "needsVerification": false,
+          "hasExtraction": true
+        },
+        {
+          "title": "Gr. 6 Weekly Outline Term 1 Week 13",
+          "subject": "Prim6 G English AL",
+          "date": "2026-12-25T18:19:33.000Z",
+          "dateSource": "first observed in Git",
+          "sourcePath": "grade-6/english/toddle/week-13/Gr. 6 Weekly Outline Term 1 Week 13_464429.pdf",
+          "docTextPath": "grade-6/english/toddle/week-13/Gr. 6 Weekly Outline Term 1 Week 13_464429.pdf.md",
+          "docTextLine": 1,
+          "needsManualSourceUpload": false,
+          "needsVerification": false,
+          "hasExtraction": true
+        },
+        {
+          "title": "Look Say Cover Write Check organizer- Spelling Bee Round 1 Grade 6 List- 26-27",
+          "subject": "Prim6 G English AL",
+          "date": "2026-12-25T18:19:33.000Z",
+          "dateSource": "first observed in Git",
+          "sourcePath": "grade-6/english/toddle/general/Look Say Cover Write Check organizer- Spelling Bee Round 1 Grade 6 List- 26-27_536702.pdf",
+          "docTextPath": "grade-6/english/toddle/general/Look Say Cover Write Check organizer- Spelling Bee Round 1 Grade 6 List- 26-27_536702.pdf.md",
+          "docTextLine": 1,
+          "needsManualSourceUpload": false,
+          "needsVerification": false,
+          "hasExtraction": true
+        },
+        {
+          "title": "Primary Stage Spelling Bee Competition",
+          "subject": "Prim6 G English AL",
+          "date": "2026-12-25T18:19:33.000Z",
+          "dateSource": "first observed in Git",
+          "sourcePath": "grade-6/english/toddle/general/Primary Stage Spelling Bee Competition_342397.pdf",
+          "docTextPath": "grade-6/english/toddle/general/Primary Stage Spelling Bee Competition_342397.pdf.md",
+          "docTextLine": 1,
+          "needsManualSourceUpload": false,
+          "needsVerification": false,
+          "hasExtraction": true
+        },
+        {
+          "title": "Attendance & Behavior",
+          "subject": "prim6 G Computer",
+          "date": "2026-12-25T18:19:33.000Z",
+          "dateSource": "first observed in Git",
+          "docTextPath": "grade-6/updates.json",
+          "docTextLine": 1437,
+          "needsManualSourceUpload": false,
+          "needsVerification": true,
+          "hasExtraction": false
         }
       ],
       "recentCourseNotes": [
         {
-          "title": "Gr. 6 Grammar and Sentence Structure 2026-2027-- Model Answers for all first term lessons",
-          "course": "Prim6 G English AL",
-          "date": "2026-12-25T14:30:15.000Z",
-          "sourcePath": "grade-6/english/toddle/model-answers/Gr. 6 Grammar and Sentence Structure 2026-2027-- Model Answers for all first ter_930169.pdf",
-          "docTextPath": "grade-6/english/toddle/model-answers/Gr. 6 Grammar and Sentence Structure 2026-2027-- Model Answers for all first ter_930169.pdf.md",
-          "docTextLine": 1,
-          "hasExtraction": true,
-          "needsManualSourceUpload": false,
-          "needsVerification": true
-        },
-        {
-          "title": "Gr. 6 Weekly Outline Term 1 Week 14",
-          "course": "Prim6 G English AL",
-          "date": "2026-12-24T13:15:36.000Z",
-          "sourcePath": "grade-6/english/toddle/week-14/Gr. 6 Weekly Outline Term 1 Week 14_908785.pdf",
-          "docTextPath": "grade-6/english/toddle/week-14/Gr. 6 Weekly Outline Term 1 Week 14_908785.pdf.md",
-          "docTextLine": 1,
-          "hasExtraction": true,
-          "needsManualSourceUpload": false,
-          "needsVerification": false
-        },
-        {
-          "title": "Gr. 6 Ministry Poetry Model Answers",
-          "course": "Prim6 G English AL",
-          "date": "2026-12-22T18:15:41.000Z",
-          "sourcePath": "grade-6/english/toddle/worksheets/Gr. 6 Ministry Poetry Model Answers_011893.pdf",
-          "docTextPath": "grade-6/english/toddle/worksheets/Gr. 6 Ministry Poetry Model Answers_011893.pdf.md",
-          "docTextLine": 1,
-          "hasExtraction": true,
-          "needsManualSourceUpload": false,
-          "needsVerification": true
-        },
-        {
-          "title": "Gr. 6 Ministry Poetry",
-          "course": "Prim6 G English AL",
-          "date": "2026-12-22T18:15:41.000Z",
-          "sourcePath": "grade-6/english/toddle/worksheets/Gr. 6 Ministry Poetry_011894.pdf",
-          "docTextPath": "grade-6/english/toddle/worksheets/Gr. 6 Ministry Poetry_011894.pdf.md",
-          "docTextLine": 1,
-          "hasExtraction": true,
-          "needsManualSourceUpload": false,
-          "needsVerification": true
-        },
-        {
-          "title": "Attendance & Behavior",
-          "course": "prim6 G Computer",
-          "date": "2026-12-21T18:15:33.000Z",
-          "docTextPath": "grade-6/updates.json",
-          "docTextLine": 1437,
-          "hasExtraction": false,
-          "needsManualSourceUpload": false,
-          "needsVerification": true
-        },
-        {
           "title": "final revision prim 6 term 1",
           "course": "prim6 G Computer",
-          "date": "2026-12-21T08:14:44.000Z",
+          "date": "2026-12-25T18:19:33.000Z",
           "sourcePath": "grade-6/computer/toddle/general/final revision prim 6 term 1_991804.pdf",
           "docTextPath": "grade-6/computer/toddle/general/final revision prim 6 term 1_991804.pdf.md",
           "docTextLine": 1,
@@ -424,7 +732,7 @@
         {
           "title": "final revision prim 6 term 1 answers",
           "course": "prim6 G Computer",
-          "date": "2026-12-21T08:14:44.000Z",
+          "date": "2026-12-25T18:19:33.000Z",
           "sourcePath": "grade-6/computer/toddle/general/final revision prim 6 term 1 answers_932133.pdf",
           "docTextPath": "grade-6/computer/toddle/general/final revision prim 6 term 1 answers_932133.pdf.md",
           "docTextLine": 1,
@@ -435,7 +743,7 @@
         {
           "title": "Gr. 6 Grammar Revision- Extra Mid Year Revision",
           "course": "Prim6 G English AL",
-          "date": "2026-12-19T23:42:53.000Z",
+          "date": "2026-12-25T18:19:33.000Z",
           "sourcePath": "grade-6/english/toddle/grammar/Gr. 6 Grammar Revision- Extra Mid Year Revision_057932.pdf",
           "docTextPath": "grade-6/english/toddle/grammar/Gr. 6 Grammar Revision- Extra Mid Year Revision_057932.pdf.md",
           "docTextLine": 1,
@@ -446,7 +754,7 @@
         {
           "title": "Gr. 6 Grammar Revision- Present Perfect- Relative Pronouns",
           "course": "Prim6 G English AL",
-          "date": "2026-12-19T17:07:21.000Z",
+          "date": "2026-12-25T18:19:33.000Z",
           "sourcePath": "grade-6/english/toddle/grammar/Gr. 6 Grammar Revision- Present Perfect- Relative Pronouns_176510.pdf",
           "docTextPath": "grade-6/english/toddle/grammar/Gr. 6 Grammar Revision- Present Perfect- Relative Pronouns_176510.pdf.md",
           "docTextLine": 1,
@@ -457,9 +765,64 @@
         {
           "title": "Gr. 6 Grammar Revision- Present Perfect- Relative Pronouns- Model Answers",
           "course": "Prim6 G English AL",
-          "date": "2026-12-19T17:07:21.000Z",
+          "date": "2026-12-25T18:19:33.000Z",
           "sourcePath": "grade-6/english/toddle/grammar/Gr. 6 Grammar Revision- Present Perfect- Relative Pronouns- Model Answers_061790.pdf",
           "docTextPath": "grade-6/english/toddle/grammar/Gr. 6 Grammar Revision- Present Perfect- Relative Pronouns- Model Answers_061790.pdf.md",
+          "docTextLine": 1,
+          "hasExtraction": true,
+          "needsManualSourceUpload": false,
+          "needsVerification": false
+        },
+        {
+          "title": "Gr. 6 Grammar and Sentence Structure 2026-2027-- Model Answers for all first term lessons",
+          "course": "Prim6 G English AL",
+          "date": "2026-12-25T18:19:33.000Z",
+          "sourcePath": "grade-6/english/toddle/model-answers/Gr. 6 Grammar and Sentence Structure 2026-2027-- Model Answers for all first ter_930169.pdf",
+          "docTextPath": "grade-6/english/toddle/model-answers/Gr. 6 Grammar and Sentence Structure 2026-2027-- Model Answers for all first ter_930169.pdf.md",
+          "docTextLine": 1,
+          "hasExtraction": true,
+          "needsManualSourceUpload": false,
+          "needsVerification": true
+        },
+        {
+          "title": "Gr. 6 Ministry Poetry Model Answers",
+          "course": "Prim6 G English AL",
+          "date": "2026-12-25T18:19:33.000Z",
+          "sourcePath": "grade-6/english/toddle/worksheets/Gr. 6 Ministry Poetry Model Answers_011893.pdf",
+          "docTextPath": "grade-6/english/toddle/worksheets/Gr. 6 Ministry Poetry Model Answers_011893.pdf.md",
+          "docTextLine": 1,
+          "hasExtraction": true,
+          "needsManualSourceUpload": false,
+          "needsVerification": true
+        },
+        {
+          "title": "Gr. 6 Ministry Poetry",
+          "course": "Prim6 G English AL",
+          "date": "2026-12-25T18:19:33.000Z",
+          "sourcePath": "grade-6/english/toddle/worksheets/Gr. 6 Ministry Poetry_011894.pdf",
+          "docTextPath": "grade-6/english/toddle/worksheets/Gr. 6 Ministry Poetry_011894.pdf.md",
+          "docTextLine": 1,
+          "hasExtraction": true,
+          "needsManualSourceUpload": false,
+          "needsVerification": true
+        },
+        {
+          "title": "Gr. 6 Weekly Outline Term 1 Week 14",
+          "course": "Prim6 G English AL",
+          "date": "2026-12-25T18:19:33.000Z",
+          "sourcePath": "grade-6/english/toddle/week-14/Gr. 6 Weekly Outline Term 1 Week 14_908785.pdf",
+          "docTextPath": "grade-6/english/toddle/week-14/Gr. 6 Weekly Outline Term 1 Week 14_908785.pdf.md",
+          "docTextLine": 1,
+          "hasExtraction": true,
+          "needsManualSourceUpload": false,
+          "needsVerification": false
+        },
+        {
+          "title": "Gr. 6 Weekly Outline Term 1 Week 13",
+          "course": "Prim6 G English AL",
+          "date": "2026-12-25T18:19:33.000Z",
+          "sourcePath": "grade-6/english/toddle/week-13/Gr. 6 Weekly Outline Term 1 Week 13_464429.pdf",
+          "docTextPath": "grade-6/english/toddle/week-13/Gr. 6 Weekly Outline Term 1 Week 13_464429.pdf.md",
           "docTextLine": 1,
           "hasExtraction": true,
           "needsManualSourceUpload": false,

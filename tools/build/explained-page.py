@@ -161,9 +161,15 @@ def build(data):
             f'<li><a href="{html.escape(r["href"])}">{html.escape(r["label"])}</a></li>'
             for r in data['related']) + '</ul>'
     big = data.get('profile') == 'murad'
+    meta = {'title': data['title'], 'date': data.get('date', ''), 'itemCount': total_q,
+            'scope': re.sub(r'<[^>]+>', '', data['exam'])[:110], 'keywords': ['explained', 'revision']}
+    if data.get('examDate'):
+        meta['assessment'] = data['examDate']
+    meta_attr = html.escape(json.dumps(meta, ensure_ascii=False), quote=True)
     tpl = (ROOT / 'tools/build/explained-page.template.html').read_text()
     out = (tpl
            .replace('%%LANG%%', html.escape(data['lang']))
+           .replace('%%META%%', meta_attr)
            .replace('%%TITLE%%', html.escape(data['title']))
            .replace('%%BODYCLASS%%', 'big' if big else '')
            .replace('%%EXAM%%', inline(data['exam']))
