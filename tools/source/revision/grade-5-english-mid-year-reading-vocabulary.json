@@ -6,11 +6,215 @@
   "slug": "mid-year-reading-vocabulary",
   "title": "Mid-year reading and vocabulary (Primary 5)",
   "lang": "en",
-  "scope": "Reading and vocabulary practice for the English A Level mid-year exam (exam date not announced), following the school's items list of 17 December 2026: Wonders Nonfiction Booklet (printed pages 3–7, 14–39, model exam 41–44), Wonders Fiction Booklet (printed pages 2–6, 13–25, 32–44, vocabulary for writing 46–58). Read each passage in the booklet (the link under each question opens its page). The school's model answers cover the fiction booklet up to printed page 25 and the nonfiction booklet up to page 7; other answers come from the passages themselves. Written comprehension answers, the poetry sheet and narrative writing stay in the booklets. Choose-the-answer and true/false items are scored.",
+  "scope": "Reading and vocabulary practice for the English A Level mid-year exam (exam date not announced), following the school's items list of 17 December 2026: Wonders Nonfiction Booklet (printed pages 3–7, 14–39, model exam 41–44), Wonders Fiction Booklet (printed pages 2–6, 13–25, 32–44, vocabulary for writing 46–58). Read each passage here first; the original PDF links remain available. The school's model answers cover the fiction booklet up to printed page 25 and the nonfiction booklet up to page 7; other answers come from the passages themselves. Written comprehension answers, the poetry sheet and narrative writing stay in the booklets. Choose-the-answer and true/false items are scored.",
   "sources": {
     "n": "grade-5/english/B06-nonfiction-booklet.pdf",
     "f": "grade-5/english/B02-fiction-booklet.pdf"
   },
+  "inlineReadings": [
+    {
+      "id": "maddie",
+      "title": "Maddie and the Homeless Pets",
+      "sourceKey": "f",
+      "source": "grade-5/english/B02-fiction-booklet.pdf",
+      "pages": [
+        6,
+        7
+      ],
+      "questionPages": [
+        8,
+        9
+      ]
+    },
+    {
+      "id": "community",
+      "title": "Building Our Community",
+      "sourceKey": "f",
+      "source": "grade-5/english/B02-fiction-booklet.pdf",
+      "pages": [
+        16,
+        17
+      ],
+      "questionPages": [
+        18,
+        19
+      ],
+      "endBefore": "1. What does Tasha ask her mom"
+    },
+    {
+      "id": "race",
+      "title": "A Race Against the Clock",
+      "sourceKey": "f",
+      "source": "grade-5/english/B02-fiction-booklet.pdf",
+      "pages": [
+        21,
+        22
+      ],
+      "questionPages": [
+        23,
+        24
+      ],
+      "endBefore": "1. A. How do you know"
+    },
+    {
+      "id": "trail",
+      "title": "On the Trail",
+      "sourceKey": "f",
+      "source": "grade-5/english/B02-fiction-booklet.pdf",
+      "pages": [
+        25,
+        26
+      ],
+      "questionPages": [
+        27,
+        28
+      ]
+    },
+    {
+      "id": "tiny-house",
+      "title": "The Very Tiny House",
+      "sourceKey": "f",
+      "source": "grade-5/english/B02-fiction-booklet.pdf",
+      "pages": [
+        35,
+        36
+      ],
+      "questionPages": [
+        36,
+        37
+      ],
+      "endBefore": "1. What was the setting"
+    },
+    {
+      "id": "yellowstone",
+      "title": "Yellowstone Adventure",
+      "sourceKey": "f",
+      "source": "grade-5/english/B02-fiction-booklet.pdf",
+      "pages": [
+        40,
+        41
+      ],
+      "questionPages": [
+        42,
+        43
+      ]
+    },
+    {
+      "id": "inventions",
+      "title": "Living Better, Thanks to Inventions!",
+      "sourceKey": "n",
+      "source": "grade-5/english/B06-nonfiction-booklet.pdf",
+      "pages": [
+        6,
+        7
+      ],
+      "questionPages": [
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "id": "green-town",
+      "title": "Building a Green Town",
+      "sourceKey": "n",
+      "source": "grade-5/english/B06-nonfiction-booklet.pdf",
+      "pages": [
+        17,
+        18
+      ],
+      "questionPages": [
+        19,
+        20,
+        21
+      ]
+    },
+    {
+      "id": "water-cycle",
+      "title": "Make a Model of the Water Cycle",
+      "sourceKey": "n",
+      "source": "grade-5/english/B06-nonfiction-booklet.pdf",
+      "pages": [
+        23,
+        24
+      ],
+      "questionPages": [
+        25,
+        26
+      ]
+    },
+    {
+      "id": "jungle",
+      "title": "Welcome to the Jungle",
+      "sourceKey": "n",
+      "source": "grade-5/english/B06-nonfiction-booklet.pdf",
+      "pages": [
+        27
+      ],
+      "questionPages": [
+        28,
+        29,
+        30
+      ]
+    },
+    {
+      "id": "carver",
+      "title": "From Slave to Scientist",
+      "sourceKey": "n",
+      "source": "grade-5/english/B06-nonfiction-booklet.pdf",
+      "pages": [
+        31,
+        32
+      ],
+      "questionPages": [
+        33,
+        34
+      ],
+      "endBefore": "1. A. Who was George Washington Carver"
+    },
+    {
+      "id": "desert-art",
+      "title": "At Home in the Desert",
+      "sourceKey": "n",
+      "source": "grade-5/english/B06-nonfiction-booklet.pdf",
+      "pages": [
+        35,
+        36
+      ],
+      "questionPages": [
+        37
+      ],
+      "endBefore": "1. What is the main idea of the passage"
+    },
+    {
+      "id": "movies",
+      "title": "The Birth of the Movies",
+      "sourceKey": "n",
+      "source": "grade-5/english/B06-nonfiction-booklet.pdf",
+      "pages": [
+        39,
+        40
+      ],
+      "questionPages": [
+        42
+      ],
+      "endBefore": "1. A. What kinds of movies"
+    },
+    {
+      "id": "prepared",
+      "title": "Model exam: Be Prepared!",
+      "sourceKey": "n",
+      "source": "grade-5/english/B06-nonfiction-booklet.pdf",
+      "pages": [
+        44,
+        45
+      ],
+      "questionPages": [
+        46,
+        47
+      ]
+    }
+  ],
   "warmup": [],
   "cards": [
     {

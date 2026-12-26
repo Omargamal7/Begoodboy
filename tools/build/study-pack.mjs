@@ -218,10 +218,55 @@ function renderKeywords(entry) {
 const out = isLessonPractice
   ? path.join(root, folder, 'packs', `${d.slug}.html`)
   : path.join(root, folder, 'assessments', `${d.assessment}-${d.slug}.html`);
+
+const inlineReadings = d.inlineReadings || [];
+const readingIds = new Set();
+const readingTargets = new Map();
+const readings = inlineReadings.map(r => {
+  if (!slugRe.test(r.id) || readingIds.has(r.id) || !text(r.title)) throw Error('Invalid inline reading');
+  readingIds.add(r.id);
+  const source = path.resolve(root,r.source);
+  const meta = manifest[r.source];
+  if (!isCanonical(source) || !meta?.textPath || !fs.statSync(source).isFile()) throw Error('Invalid reading source: '+r.source);
+  const companion = path.resolve(root,meta.textPath);
+  if (!companion.startsWith(root) || !fs.statSync(companion).isFile()) throw Error('Missing reading transcript');
+  const fragments = fs.readFileSync(companion,'utf8').split(/^## PDF page (\d+)\s*$/m);
+  const pages = new Map();
+  for(let i=1;i<fragments.length;i+=2) pages.set(Number(fragments[i]),fragments[i+1].trim());
+  if (!Array.isArray(r.pages) || !r.pages.length || !Array.isArray(r.questionPages) || !resolvedSources[r.sourceKey]) throw Error('Invalid reading range');
+  for (const n of r.questionPages) {
+    const key = r.sourceKey+':'+n;
+    if (!Number.isInteger(n) || n<1 || n>resolvedSources[r.sourceKey].pages || readingTargets.has(key)) throw Error('Invalid/duplicate reading question page');
+    readingTargets.set(key,r.id);
+  }
+  const body = r.pages.map((n,i)=>{
+    const p = meta.pages.find(p=>p.page===n);
+    let value = pages.get(n);
+    if(!p || p.quality!=='ok' || p.method!=='native' || !value || (i && n!==r.pages[i-1]+1)) throw Error('Cannot use unverified reading page '+r.source+':'+n);
+    if (r.endBefore && i===r.pages.length-1) {
+      const marker = value.indexOf(r.endBefore);
+      if(marker<0 || value.indexOf(r.endBefore,marker+r.endBefore.length)>=0) throw Error('Reading end marker missing or duplicated');
+      value=value.slice(0,marker).trimEnd();
+    } else {
+      // The standalone printed-page footer is not passage content.
+      value=value.replace(/\n\s*\d+\s*$/,'').trimEnd();
+    }
+    if (!value.trim()) throw Error('Empty reading page');
+    const href=path.relative(path.dirname(out),source).split(path.sep).map(encodeURIComponent).join('/')+'#page='+n;
+    return `<p><small><a href="${href}">Original school booklet · PDF page ${n}</a></small></p><div class="reading-text" dir="auto">${esc(value)}</div>`;
+  }).join('');
+  return `<details class="reading-panel" id="reading-${esc(r.id)}"><summary>${esc(r.title)}</summary><p class="reading-source-note">Existing school booklet transcription. Line numbers and image captions may appear in the text; use the original PDF for the printed layout or diagrams.</p>${body}<p><a href="#reading-practice">Back to practice</a></p></details>`;
+});
+const readingSection = readings.length ? '<section aria-label="Read the school booklet here"><h2>Read the school booklet here</h2><p>Open the passage before answering its questions. These are the original school reading texts, not model answers.</p>'+readings.join('')+'</section>' : '';
+const readingStyle = readings.length ? '.reading-text{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.65;margin:.7rem 0}.reading-cite{display:inline-block;margin:.45rem .4rem .45rem 0;font-weight:600}.reading-panel>summary{font-weight:700}.reading-panel{scroll-margin-top:1rem}.reading-source-note{font-size:.95rem}' : '';
+const readingLink = c => {
+  const id = readingTargets.get((c.sourceKey || defaultSourceKey)+':'+c.pdf);
+  return id ? `<a class="reading-cite" href="#reading-${id}">Read passage here</a> · ` : '';
+};
 const cite = c => {
   const srcInfo = resolveEntrySource(c);
   const relHref = path.relative(path.dirname(out), srcInfo.abs).split(path.sep).map(encodeURIComponent).join('/');
-  return `<small><a href="${relHref}#page=${c.pdf}">${esc(sanitizeSourceLabel(srcInfo.rel))} · PDF ${c.pdf} · printed ${c.printed}</a></small>`;
+  return `<small>${readingLink(c)}<a href="${relHref}#page=${c.pdf}">${esc(sanitizeSourceLabel(srcInfo.rel))} · PDF ${c.pdf} · printed ${c.printed}</a></small>`;
 };
 const card = c => `<details><summary>${renderBilingualText(c, 'prompt')}</summary><p>${renderBilingualText(c, 'answer')}</p>${renderKeywords(c)}${cite(c)}</details>`;
 
@@ -244,11 +289,11 @@ const clientItems = d.items.map(q => ({
 
 const html = `<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="pack-meta" content="${esc(JSON.stringify(packMeta))}">
-<title>${esc(d.title)}</title><style>body{font:1.12rem/1.6 system-ui;color:#153344;background:#f6f9f9;max-width:44rem;margin:auto;padding:1rem}section,details,fieldset{background:white;border:1px solid #a6b9bd;border-radius:.6rem;margin:1rem 0;padding:1rem}summary,button{cursor:pointer}button{font:inherit;padding:.6rem;margin:.2rem}small{display:block;overflow-wrap:anywhere}textarea{width:96%;height:7rem}.bi-en,.bi-ar{display:inline-block}.bi-ar{margin-inline-start:.35rem}.kw-row{display:flex;flex-wrap:wrap;gap:.35rem;margin:.4rem 0}.kw{font-size:.86rem;background:#e6f4f1;border:1px solid #9fd0c7;border-radius:999px;padding:.1rem .55rem}</style>
+<title>${esc(d.title)}</title><style>body{font:1.12rem/1.6 system-ui;color:#153344;background:#f6f9f9;max-width:44rem;margin:auto;padding:1rem}section,details,fieldset{background:white;border:1px solid #a6b9bd;border-radius:.6rem;margin:1rem 0;padding:1rem}summary,button{cursor:pointer}button{font:inherit;padding:.6rem;margin:.2rem}small{display:block;overflow-wrap:anywhere}textarea{width:96%;height:7rem}.bi-en,.bi-ar{display:inline-block}.bi-ar{margin-inline-start:.35rem}.kw-row{display:flex;flex-wrap:wrap;gap:.35rem;margin:.4rem 0}.kw{font-size:.86rem;background:#e6f4f1;border:1px solid #9fd0c7;border-radius:999px;padding:.1rem .55rem}${readingStyle}</style>
 <a href="../../../index.html">Study hub</a><main><h1 dir="auto">${esc(d.title)}</h1><p dir="auto">${esc(d.scope)}</p>
 ${d.warmup?.length ? '<h2>Remember earlier lessons</h2>' + d.warmup.map(card).join('') : ''}
 <h2>Study with a parent</h2><section dir="auto" lang="${esc(d.lang)}">${d.cards.map(card).join('')}</section>
-<h2>Try it yourself</h2>${d.items.map((q, i) => q.type === 'recall' ? '<p>Spoken practice · unscored</p><div dir="auto">' + card(q) + '</div>' : '<fieldset data-item="' + i + '"><legend dir="auto">' + renderBilingualText(q, 'prompt') + '</legend>' + renderKeywords(q) + q.options.map((o, k) => '<button data-answer="' + k + '">' + esc(o) + '</button>').join('') + '<p aria-live="polite"></p>' + cite(q) + '</fieldset>').join('')}
+${readingSection}${readings.length ? '<h2 id="reading-practice">Try it yourself</h2>' : '<h2>Try it yourself</h2>'}${d.items.map((q, i) => q.type === 'recall' ? '<p>Spoken practice · unscored</p><div dir="auto">' + card(q) + '</div>' : '<fieldset data-item="' + i + '"><legend dir="auto">' + renderBilingualText(q, 'prompt') + '</legend>' + renderKeywords(q) + q.options.map((o, k) => '<button data-answer="' + k + '">' + esc(o) + '</button>').join('') + '<p aria-live="polite"></p>' + cite(q) + '</fieldset>').join('')}
 <p id="score" role="status"></p><p><button id="read">Read the lesson aloud</button><button id="stop">Stop reading</button></p><p role="status" id="speech"></p><details><summary>Missed items</summary><textarea readonly aria-label="Copy missed items"></textarea></details></main>
 <script>
 const items=${JSON.stringify(clientItems).replaceAll('<', '\\u003c')};
@@ -277,7 +322,7 @@ document.querySelector('#read').onclick=()=>{
  message.lang=lang;message.voice=voice;synth.speak(message);
 };
 document.querySelector('#stop').onclick=()=>window.speechSynthesis?.cancel();
-refresh();
+refresh();${readings.length ? `\nfor (const link of document.querySelectorAll('.reading-cite')) link.addEventListener('click',()=>{const panel=document.getElementById(link.hash.slice(1));if(panel)panel.open=true;});` : ''}
 </script></html>\n`;
 
 if (!isAudit) writeOutput(out, html);
