@@ -368,6 +368,38 @@ def access_error_details(error, token):
     )
 
 
+def response_list(data, op_name, *path, allow_null_parent=False):
+    """Return a verified list from a successful GraphQL response.
+
+    An absent field is not an empty feed. Some courses have no flow wrapper
+    (explicit null), which is valid only for that nullable parent.
+    """
+    val = data
+    for pos, key in enumerate(path):
+        if not isinstance(val, dict) or key not in val:
+            raise RuntimeError(f"TODDLE_RESPONSE_ERROR op={op_name} missing {'.'.join(path[:pos+1])}")
+        val = val[key]
+        if (allow_null_parent and pos == 1 and len(path) > 2 and val is None):
+            return []
+    if not isinstance(val, list):
+        raise RuntimeError(f"TODDLE_RESPONSE_ERROR op={op_name} invalid {'.'.join(path)} list")
+    return val
+
+
+def response_ids(records, op_name, *, edge_nodes=False):
+    """Reject malformed/duplicate records, not merely an incomplete-looking count."""
+    out = []
+    for rec in records:
+        if edge_nodes:
+            rec = rec.get("node") if isinstance(rec, dict) else None
+        if not isinstance(rec, dict) or not rec.get("id"):
+            raise RuntimeError(f"TODDLE_RESPONSE_ERROR op={op_name} missing record id")
+        out.append(str(rec["id"]))
+    if len(set(out)) != len(out):
+        raise RuntimeError(f"TODDLE_RESPONSE_ERROR op={op_name} duplicate record ids")
+    return out
+
+
 class ToddleClient:
     def __init__(self, jwt):
         if not jwt:
@@ -396,9 +428,14 @@ class ToddleClient:
             try:
                 with urllib.request.urlopen(req, timeout=25) as resp:
                     body = json.loads(resp.read().decode("utf-8"))
-                    if "errors" in body and not body.get("data"):
-                        raise RuntimeError(f"GraphQL error in {op_name}: {body['errors'][:1]}")
-                    return body.get("data", {})
+                    # GraphQL can return HTTP 200 with partial data and errors.
+                    # Do not publish that partial snapshot as a successful sync,
+                    # or include potentially private provider error messages in logs.
+                    if not isinstance(body, dict) or not isinstance(body.get("data"), dict):
+                        raise RuntimeError(f"TODDLE_RESPONSE_ERROR op={op_name} invalid data")
+                    if body.get("errors"):
+                        raise RuntimeError(f"TODDLE_RESPONSE_ERROR op={op_name} GraphQL errors")
+                    return body["data"]
             except urllib.error.HTTPError as e:
                 if e.code in (401, 403):
                     print(f"TODDLE_AUTH_ERROR={e.code}", file=sys.stderr)
@@ -699,7 +736,8 @@ def fetch_class_announcements(client, student_id, course_id, course_title, limit
         "createdAfter": "2026-08-08T21:00:00.000Z",
         "createdBefore": "2027-08-10T20:59:59.999Z",
     })
-    edges = (data.get("node") or {}).get("circularFeedV3", {}).get("edges") or []
+    edges = response_list(data, "getAnnouncementsFeed", "node", "circularFeedV3", "edges")
+    response_ids(edges, "getAnnouncementsFeed", edge_nodes=True)
     out = []
     for e in edges:
         n = e.get("node") or {}
@@ -742,7 +780,8 @@ def fetch_courses(client, student_id):
         },
         "courseGradeFilters": {"academicYearId": ACADEMIC_YEAR_ID},
     })
-    courses = (data.get("node") or {}).get("courses") or []
+    courses = response_list(data, "getUserCourses", "node", "courses")
+    response_ids(courses, "getUserCourses")
     return [{"id": c.get("id"), "title": scrub_text(c.get("title"))} for c in courses]
 
 
@@ -770,9 +809,10 @@ def fetch_course_plan(client, course_id, student_id):
         "stateFilters": {"classIds": []},
         "assessmentFieldUids": ["subjects", "learningStandardUBD", "pace"],
     })
-    wrapper = (data.get("node") or {}).get("classFlowFeedWrapper") or {}
-    edges = (wrapper.get("learningCourseFlowFeed") or {}).get("edges") or []
-    node_ids = [e["node"]["id"] for e in edges if (e.get("node") or {}).get("id")]
+    edges = response_list(data, "getEntireCourseFlowFeed", "node", "classFlowFeedWrapper",
+                          "learningCourseFlowFeed", "edges", allow_null_parent=True)
+    response_ids(edges, "getEntireCourseFlowFeed", edge_nodes=True)
+    node_ids = [e["node"]["id"] for e in edges]
 
     hydrated = []
     for i in range(0, len(node_ids), 40):
@@ -783,9 +823,11 @@ def fetch_course_plan(client, course_id, student_id):
             "ids": chunk,
             "syncedBluePrintItemFilters": {"learningCourseId": course_id},
         })
-        for n in mdata.get("multiNode") or []:
-            if not n:
-                continue
+        nodes = response_list(mdata, "getCourseFlowMultiNode", "multiNode")
+        ids = response_ids(nodes, "getCourseFlowMultiNode")
+        if set(ids) != set(map(str, chunk)):
+            raise RuntimeError("TODDLE_RESPONSE_ERROR op=getCourseFlowMultiNode incomplete hydration")
+        for n in nodes:
             item = n.get("item") or {}
             title = n.get("label") or ""
             if isinstance(item.get("title"), dict):
@@ -923,6 +965,25 @@ def build_summary_md(grade_data, report=None):
             for subj, label in skipped:
                 lines.append(f"- **{subj}** — {label}")
             lines.append("")
+        invalid = []
+        for a in g["announcements"]:
+            for att in a.get("attachments") or []:
+                status = att.get("pdfStatus") or ""
+                if status == "not_pdf" or status.startswith("invalid_"):
+                    subject = resolve_attachment_subject(a.get("subject", ""), a.get("title") or "", att.get("name") or "")
+                    invalid.append((subject, att.get("name") or a.get("title") or "unnamed attachment", status))
+        for c in g["courses"]:
+            subject = course_to_subject_slug(c.get("title"))
+            for it in c.get("items") or []:
+                status = it.get("pdfStatus") or ""
+                if status == "not_pdf" or status.startswith("invalid_"):
+                    it_subj = resolve_attachment_subject(subject, it.get("title") or "", it.get("fileName") or "")
+                    invalid.append((it_subj, it.get("title") or it.get("fileName") or "unnamed attachment", status))
+        if invalid:
+            lines.append("### Invalid Attachments (not archived; investigate before retrying)")
+            for subject, label, status in sorted(set(invalid)):
+                lines.append(f"- **{subject}** — {label} ({status})")
+            lines.append("")
         for key, heading in (
             ("errors", "### Download Errors (retried next run)"),
             ("unsupported", "### Attachments Not Saved (file type not archived)"),
@@ -946,7 +1007,7 @@ def main():
     tracked_paths = load_tracked_paths()
     grade_data = {}
     new_pdfs = []
-    report = {"unsupported": [], "errors": []}
+    report = {"unsupported": [], "errors": [], "invalid": []}
 
     def note_outcome(grade, subject, label, mime, status):
         entry = {"grade": grade, "subject": subject, "title": label or "", "mimeType": mime or "", "status": status}
@@ -954,13 +1015,22 @@ def main():
             report["unsupported"].append(entry)
         elif status.startswith("error:"):
             report["errors"].append(entry)
+        elif status == "not_pdf" or status.startswith("invalid_"):
+            report["invalid"].append(entry)
 
     for grade, sid in STUDENTS.items():
+        previous = load_previous_updates(grade)
+        prev_courses = {
+            pc.get("id"): pc for pc in previous.get("courses") or []
+            if isinstance(pc, dict) and pc.get("id")
+        }
         # Only subject courses are synced; posts from courses that map to no subject are skipped.
         courses = [
             c for c in fetch_courses(client, sid)
             if not is_excluded_course(grade, c.get("title")) and course_to_subject_slug(c.get("title")) != "schedules"
         ]
+        if not courses and prev_courses:
+            raise RuntimeError(f"TODDLE_RESPONSE_ERROR grade={grade} all known courses disappeared")
         manifest = load_manifest(grade)
         existing_hashes = LazyHashIndex(grade)
         all_class_announcements = []
@@ -979,6 +1049,8 @@ def main():
 
         for c, (c_anns, items) in zip(courses, course_data):
             subj = course_to_subject_slug(c.get("title"))
+            if not items and (prev_courses.get(c.get("id")) or {}).get("items"):
+                raise RuntimeError(f"TODDLE_RESPONSE_ERROR grade={grade} subject={subj} populated plan disappeared")
             # 1. Per-subject Class Announcements (createdIn=CLASS)
             for a in c_anns:
                 ym = (a.get("publishedAt") or "")[:7] or "general"
@@ -1019,6 +1091,8 @@ def main():
                     it.pop("_signedUrl", None)
                     it.pop("_ext", None)
                     it["pdfStatus"] = rec["status"]
+                    it_subj = resolve_attachment_subject(subj, it.get("title") or "", it.get("fileName") or "")
+                    note_outcome(grade, it_subj, it.get("title") or it.get("fileName"), it.get("mimeType"), rec["status"])
                     if sp:
                         it["sourcePath"] = sp
                 else:
@@ -1048,11 +1122,6 @@ def main():
                     note_outcome(grade, subj, it.get("title") or it.get("fileName"), it.get("mimeType"), "unsupported_type")
             c["items"] = items
 
-        previous = load_previous_updates(grade)
-        prev_courses = {
-            pc.get("id"): pc for pc in previous.get("courses") or []
-            if isinstance(pc, dict) and pc.get("id")
-        }
         for c in courses:
             prev_c = prev_courses.get(c.get("id")) or {}
             c["classAnnouncements"] = merge_announcements(
@@ -1078,6 +1147,8 @@ def main():
         "new_pdfs_count": len(new_pdfs),
         "new_pdfs": new_pdfs,
         "unsupported_count": len(report["unsupported"]),
+        "invalid_count": len(report["invalid"]),
+        "invalid": report["invalid"],
         "errors": report["errors"],
     }, ensure_ascii=False))
 
