@@ -447,3 +447,7 @@ body {
 @media (prefers-reduced-motion:reduce) {
   .bag, #hub :is(.subject-jump, .grade-choose, .recent-link, .subject-mark, .bookmark, .exam-link):is(:hover,:active) { transform: none !important; }
 }
+
+/* Revision provenance is a label, not a grade or exam-completion claim. */
+#hub .rev-provenance { display:block; width:fit-content; max-width:100%; margin-top:.3rem; padding:.18rem .46rem; border:1px solid currentColor; border-radius:.55rem; font-size:.75rem; font-weight:700; line-height:1.35; color:var(--sub); overflow-wrap:anywhere; }
+#hub .rev-source-school { color:var(--fg); font-weight:800; border-width:2px; }

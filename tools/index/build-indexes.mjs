@@ -350,10 +350,11 @@ if(fs.existsSync(indexPath)){
       const rows=subjects.map(subj=>{
         const sm=SUBJECT_META[subj]||{en:subj,ar:'',kw:subj};
         const list=bySubj.get(subj).sort((a,b)=>b.date.localeCompare(a.date)||a.rel.localeCompare(b.rel));
+        const sourceFor=i=>hubCfg.revisionSources?.[i.rel]||{kind:'unknown',label:'Source not yet classified'};
         const search=[gLabel,subj,sm.en,sm.ar,sm.kw,...list.map(i=>i.title)].join(' ').toLowerCase();
         return `        <div class="rev-row" data-grade-item="${grade}" data-search="${escHtml(search)}">\n`+
           `          <span class="rev-subj">${escHtml(sm.en)}</span>\n`+
-          `          <span class="rev-links">\n`+list.map(i=>`            <a class="rev-link" href="${escHtml(i.rel)}"><span dir="auto">${escHtml(i.title.replace(/\s*\((Primary|Grade) [56]\)\s*$/,''))}</span><small>${escHtml(formatShortDate(i.date))}</small></a>`).join('\n')+`\n          </span>\n`+
+          `          <span class="rev-links">\n`+[...list].sort((a,b)=>Number((hubCfg.revisionPriority||[]).includes(b.rel))-Number((hubCfg.revisionPriority||[]).includes(a.rel))).map(i=>`            <a class="rev-link" href="${escHtml(i.rel)}"><span dir="auto">${escHtml(i.title.replace(/\s*\((Primary|Grade) [56]\)\s*$/,''))}<span class="rev-provenance rev-source-${escHtml(sourceFor(i).kind)}">${escHtml(sourceFor(i).label)}</span></span><small>${escHtml(formatShortDate(i.date))}</small></a>`).join('\n')+`\n          </span>\n`+
           `        </div>`;
       });
       groups.push(`      <div class="rev-grade ${cls}" data-grade-section="${grade}">\n        <h3>${gLabel}</h3>\n${rows.join('\n')}\n      </div>`);
@@ -361,7 +362,7 @@ if(fs.existsSync(indexPath)){
     const rvBlock=[rvStart,
       `    <div class="section-head">`,
       `      <h2>${escHtml(hubCfg.revisionTitle||'Revision')}</h2>`,
-      `      <span class="meta">Every revision page made since ${escHtml(formatShortDate(since))}, newest first</span>`,
+      `      <span class="meta">School-issued sheets first where available · pages made since ${escHtml(formatShortDate(since))}</span>`,
       `    </div>`,
       groups.length?`    <div class="rev-grid">\n${groups.join('\n')}\n    </div>`:`    <p class="empty-msg">No revision pages yet.</p>`,
       `    ${rvEnd}`].join('\n');
