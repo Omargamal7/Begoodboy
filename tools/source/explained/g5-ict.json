@@ -6,7 +6,7 @@
  "lang": "en",
  "title": "ICT Term 1 explained (Primary 5)",
  "exam": "ICT first-term exam: date not announced yet. What it covers comes from the school's final revision sheet, posted on Toddle on 21 December 2026.",
- "intro": "<p>This page teaches everything the school's <b>final revision sheet</b> asks about, using your ICT book and binder. There is one tab for each group of lessons.</p><p>In each tab, read the <b>Learn</b> cards first, then try the <b>practice</b> questions. Many questions come straight from the revision sheet, and the answers follow the school's answer sheet.</p>",
+ "intro": "<p>This page teaches everything the school's <b>final revision sheet</b> asks about, using your ICT book and binder. There is one tab for each group of lessons.</p><p>In each tab, read the <b>Learn</b> cards first, then try the <b>practice</b> questions. Many questions come straight from the revision sheet, and the answers follow the school's answer sheet.</p><p>All 60 final school revision prompts are now represented in the topics (some deliberately as oral checks, including the question with two acceptable helpers). Try the new everyday examples yourself before opening feedback; do not use read-aloud during the check.</p>",
  "sources": [
   {
    "id": "ANS",
@@ -36,7 +36,7 @@
    "learn": [
     {
      "h": "What are computer accessories?",
-     "html": "<p>A computer can be connected to devices that help us perform tasks. These devices are called <b>accessories</b>.</p><p>Some accessories are <b>input devices</b> (devices that put information into the computer):</p><ol><li>Keyboard</li><li>Microphone</li><li>Scanner</li><li>Web camera</li></ol><p>A <b>scanner</b> is used to save images and documents on a computer.</p>",
+     "html": "<p>A computer can be connected to devices that help us perform tasks. These devices are called <b>accessories</b>.</p><p>Some accessories are <b>input devices</b> (devices that put information into the computer):</p><ol><li>Keyboard</li><li>Microphone</li><li>Scanner</li><li>Web camera</li></ol><p>A <b>scanner</b> is used to save images and documents on a computer.</p><p><b>Put it into practice:</b> A student needs to put a printed photo onto a computer and carry the file to school. Which two devices and why?</p><details><summary>Check your reasoning</summary><p>A scanner digitizes the photo; flash memory can store and carry the file.</p></details>",
      "src": [
       {
        "s": "BK",
@@ -326,6 +326,22 @@
       }
      ],
      "key": "book"
+    },
+    {
+     "id": "p5-ict-final-22",
+     "type": "tf",
+     "q": "Scanner is used to scan pictures into the computer.",
+     "card": 0,
+     "answer": true,
+     "why": "The school's answer sheet marks this True. Review the linked explanation.",
+     "key": "school",
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 2,
+       "printed": 2
+      }
+     ]
     }
    ]
   },
@@ -335,7 +351,7 @@
    "learn": [
     {
      "h": "What is a network?",
-     "html": "<p><b>Networks</b> are groups of people, or devices, that are connected to each other for a common purpose.</p><p>A <b>computer network</b> connects computers together to exchange information.</p>",
+     "html": "<p><b>Networks</b> are groups of people, or devices, that are connected to each other for a common purpose.</p><p>A <b>computer network</b> connects computers together to exchange information.</p><p><b>Put it into practice:</b> Two computers are connected in the same classroom. Is this more like a LAN or the World Wide Web? Explain.</p><details><summary>Check your reasoning</summary><p>LAN is a local computer network; the Web is a service of connected webpages across the Internet.</p></details>",
      "src": [
       {
        "s": "BK",
@@ -416,7 +432,7 @@
     },
     {
      "h": "The Egyptian Knowledge Bank (EKB)",
-     "html": "<p>The <b>Egyptian Knowledge Bank (EKB)</b> is an example of a useful website. It is available for free to all Egyptians.</p><p>Your binder adds: the EKB website is a part of the WWW, and it is free to all Egyptians who register on the site.</p>",
+     "html": "<p>The <b>Egyptian Knowledge Bank (EKB)</b> is an example of a useful website. It is available for free to all Egyptians.</p><p>Your binder adds: the EKB website is a part of the WWW, and it is free to all Egyptians who register on the site.</p><p><b>School final revision: answer aloud first.</b></p><p>Say it aloud: true or false? The Egyptian Knowledge Bank does not exist on the World Wide Web.</p><details><summary>Check your answer (school key)</summary><p>False. The sheet marks this ✗.</p></details>",
      "src": [
       {
        "s": "BK",
@@ -427,6 +443,11 @@
        "s": "BND",
        "pdf": 8,
        "printed": 7
+      },
+      {
+       "s": "ANS",
+       "pdf": 1,
+       "printed": 1
       }
      ],
      "example": "<p>Sheet: <q>The Egyptian Knowledge Bank does not exist on the World Wide Web.</q> ✗, because the EKB is part of the WWW. <q>The Egyptian Knowledge Bank is available for free to Egyptians.</q> ✓.</p>"
@@ -710,7 +731,7 @@
     },
     {
      "h": "The Internet of Things (IoT)",
-     "html": "<p>Through the <b>Internet of Things (IoT)</b>, you can connect your digital devices to the Internet using <b>Wi-Fi</b>.</p><p>You can control the devices from anywhere, for example Bluetooth speakers. Your binder adds that a refrigerator or washing machine can be turned on and off using an application.</p><p>When household items are part of a network, this is called the Internet of Things.</p>",
+     "html": "<p>Through the <b>Internet of Things (IoT)</b>, you can connect your digital devices to the Internet using <b>Wi-Fi</b>.</p><p>You can control the devices from anywhere, for example Bluetooth speakers. Your binder adds that a refrigerator or washing machine can be turned on and off using an application.</p><p>When household items are part of a network, this is called the Internet of Things.</p><p><b>Put it into practice:</b> Your smart lights turn on remotely. What concept connects physical devices to a network?</p><details><summary>Check your reasoning</summary><p>Internet of Things (IoT): connected devices communicate and exchange information.</p></details>",
      "src": [
       {
        "s": "BK",
@@ -974,7 +995,7 @@
     },
     {
      "h": "Five steps to solve computer problems",
-     "html": "<ol><li><b>Identify the problem</b>: Is it a hardware or software problem? Is it a user mistake?</li><li><b>Plan solutions</b>: think about what could solve it, such as restarting the computer or checking for updates.</li><li><b>Try the solutions</b>: try each one until you find a solution.</li><li><b>Review</b>: which solution worked and why? If none worked, what did you learn?</li><li><b>Ask for help</b>: if you cannot find a solution, ask your teacher or a family member.</li></ol>",
+     "html": "<ol><li><b>Identify the problem</b>: Is it a hardware or software problem? Is it a user mistake?</li><li><b>Plan solutions</b>: think about what could solve it, such as restarting the computer or checking for updates.</li><li><b>Try the solutions</b>: try each one until you find a solution.</li><li><b>Review</b>: which solution worked and why? If none worked, what did you learn?</li><li><b>Ask for help</b>: if you cannot find a solution, ask your teacher or a family member.</li></ol><p><b>School final revision: answer aloud first.</b></p><p>Name two people who can help if you cannot solve a computer problem.</p><details><summary>Check your answer (school key)</summary><p>Either your teacher or a family member. The school accepts both.</p></details><p><b>Put it into practice:</b> A browser freezes. Describe two things you could try, then what you would do if they fail.</p><details><summary>Check your reasoning</summary><p>Identify the problem, plan and try safe solutions such as restarting the app/computer or checking updates, review, and ask an adult if unresolved.</p></details>",
      "src": [
       {
        "s": "BK",
@@ -985,18 +1006,33 @@
        "s": "BK",
        "pdf": 30,
        "printed": 30
+      },
+      {
+       "s": "ANS",
+       "pdf": 5,
+       "printed": 5
       }
      ],
      "example": "<p>Sheet: <q>The first stage of problem solving is ...</q> Answer: <b>defining the problem</b> (step 1, identify the problem).</p>"
     },
     {
      "h": "Why follow the steps?",
-     "html": "<p>Following a process when troubleshooting (fixing a problem) will help you:</p><ol><li>Find solutions faster.</li><li>A solution that did not work for one problem may help you solve another problem later.</li></ol><p>So it is false that there are no solutions to computer problems. There are steps to find them.</p>",
+     "html": "<p>Following a process when troubleshooting (fixing a problem) will help you:</p><ol><li>Find solutions faster.</li><li>A solution that did not work for one problem may help you solve another problem later.</li></ol><p>So it is false that there are no solutions to computer problems. There are steps to find them.</p><p><b>School final revision: answer aloud first.</b></p><p>Say it aloud: true or false? There are no solutions to the problems that you may face while using the computer.</p><details><summary>Check your answer (school key)</summary><p>False. The sheet marks this ✗.</p></details><p><b>School final revision: answer aloud first.</b></p><p>Say it aloud: true or false? You cannot solve any problem that may appear while using the computer.</p><details><summary>Check your answer (school key)</summary><p>False. The sheet marks this ✗.</p></details>",
      "src": [
       {
        "s": "BK",
        "pdf": 31,
        "printed": 31
+      },
+      {
+       "s": "ANS",
+       "pdf": 1,
+       "printed": 1
+      },
+      {
+       "s": "ANS",
+       "pdf": 2,
+       "printed": 2
       }
      ]
     },
@@ -1211,6 +1247,22 @@
       }
      ],
      "key": "book"
+    },
+    {
+     "id": "p5-ict-final-20",
+     "type": "tf",
+     "q": "Video conferencing is used to share videos with others.",
+     "card": 0,
+     "answer": true,
+     "why": "The school's answer sheet marks this True. Review the linked explanation.",
+     "key": "school",
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 2,
+       "printed": 2
+      }
+     ]
     }
    ]
   },
@@ -1259,7 +1311,7 @@
     },
     {
      "h": "Steps to create a new folder",
-     "html": "<ol><li>Go to the place where you want the folder (Desktop, Documents or Pictures).</li><li><b>Right click</b> on any empty space.</li><li>A menu appears. Click on <b>New</b>.</li><li>Another menu appears. Choose <b>Folder</b>.</li><li>A new folder appears with the name \"New Folder\".</li><li>Type the name you want, for example \"Math Homework\".</li><li>Press <b>Enter</b> to confirm the name.</li></ol><p>A main folder can contain one or more <b>subfolders</b> (folders inside a folder).</p>",
+     "html": "<ol><li>Go to the place where you want the folder (Desktop, Documents or Pictures).</li><li><b>Right click</b> on any empty space.</li><li>A menu appears. Click on <b>New</b>.</li><li>Another menu appears. Choose <b>Folder</b>.</li><li>A new folder appears with the name \"New Folder\".</li><li>Type the name you want, for example \"Math Homework\".</li><li>Press <b>Enter</b> to confirm the name.</li></ol><p>A main folder can contain one or more <b>subfolders</b> (folders inside a folder).</p><p><b>Put it into practice:</b> A class has a folder for every subject. How does this help find a file?</p><details><summary>Check your reasoning</summary><p>Grouping related files makes information easier to organize and find.</p></details>",
      "src": [
       {
        "s": "BK",
@@ -1591,6 +1643,54 @@
       }
      ],
      "key": "book"
+    },
+    {
+     "id": "p5-ict-final-19",
+     "type": "tf",
+     "q": "Spreadsheet program (Excel) may be used in calculations.",
+     "card": 6,
+     "answer": true,
+     "why": "The school's answer sheet marks this True. Review the linked explanation.",
+     "key": "school",
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 2,
+       "printed": 2
+      }
+     ]
+    },
+    {
+     "id": "p5-ict-final-23",
+     "type": "tf",
+     "q": "To organize your different files you have to use folders.",
+     "card": 2,
+     "answer": true,
+     "why": "The school's answer sheet marks this True. Review the linked explanation.",
+     "key": "school",
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 2,
+       "printed": 2
+      }
+     ]
+    },
+    {
+     "id": "p5-ict-final-25",
+     "type": "tf",
+     "q": "Using folders helps you to organize your information.",
+     "card": 2,
+     "answer": true,
+     "why": "The school's answer sheet marks this True. Review the linked explanation.",
+     "key": "school",
+     "src": [
+      {
+       "s": "ANS",
+       "pdf": 2,
+       "printed": 2
+      }
+     ]
     }
    ]
   },
@@ -1629,18 +1729,23 @@
     },
     {
      "h": "Ways 3 and 4: antivirus and updates",
-     "html": "<p><b>3. Install antivirus software.</b> It detects and removes viruses from your devices, automatically through an application, or manually using a flash memory or an external hard drive.</p><p><b>4. Keep your information and files safe.</b> Update your devices regularly. Security updates fix security weaknesses that hackers can use to attack your device.</p>",
+     "html": "<p><b>3. Install antivirus software.</b> It detects and removes viruses from your devices, automatically through an application, or manually using a flash memory or an external hard drive.</p><p><b>4. Keep your information and files safe.</b> Update your devices regularly. Security updates fix security weaknesses that hackers can use to attack your device.</p><p><b>School final revision: answer aloud first.</b></p><p>Say it aloud: true or false? Apps on your computer should always be updated.</p><details><summary>Check your answer (school key)</summary><p>True. The sheet marks this ✓.</p></details>",
      "src": [
       {
        "s": "BK",
        "pdf": 70,
        "printed": 70
+      },
+      {
+       "s": "ANS",
+       "pdf": 2,
+       "printed": 2
       }
      ]
     },
     {
      "h": "Way 5: back up your data",
-     "html": "<p>A <b>backup</b> is a copy of your files. A backup can be done:</p><ol><li><b>Automatically</b>: using an app.</li><li><b>Manually</b>: using a flash memory or an external hard drive.</li></ol><p>An external hard drive has more space than a flash memory and keeps your important files safe from viruses.</p><p>Your binder calls using a data-storage device that you attach to your computer (a flash drive or an external hard drive) a <b>hybrid backup</b>.</p>",
+     "html": "<p>A <b>backup</b> is a copy of your files. A backup can be done:</p><ol><li><b>Automatically</b>: using an app.</li><li><b>Manually</b>: using a flash memory or an external hard drive.</li></ol><p>An external hard drive has more space than a flash memory and keeps your important files safe from viruses.</p><p>Your binder calls using a data-storage device that you attach to your computer (a flash drive or an external hard drive) a <b>hybrid backup</b>.</p><p><b>School final revision: answer aloud first.</b></p><p>Say it aloud: true or false? You can’t create backup copies of files.</p><details><summary>Check your answer (school key)</summary><p>False. The sheet marks this ✗.</p></details>",
      "src": [
       {
        "s": "BK",
@@ -1656,6 +1761,11 @@
        "s": "BND",
        "pdf": 27,
        "printed": 26
+      },
+      {
+       "s": "ANS",
+       "pdf": 1,
+       "printed": 1
       }
      ],
      "example": "<p>Sheet: <q>You can't create backup copies of files.</q> ✗, because you can back up with an app, a flash memory or an external hard drive.</p>"
@@ -1690,7 +1800,7 @@
     },
     {
      "h": "Smishing and spotting fake messages",
-     "html": "<p><b>Smishing</b> is the same as phishing, but it is a text message instead of an email.</p><p>How to identify phishing messages:</p><ol><li>They include misspelled words or grammar errors.</li><li>They ask for too much personal data.</li></ol>",
+     "html": "<p><b>Smishing</b> is the same as phishing, but it is a text message instead of an email.</p><p>How to identify phishing messages:</p><ol><li>They include misspelled words or grammar errors.</li><li>They ask for too much personal data.</li></ol><p><b>Put it into practice:</b> A text claims your password expires and asks you to click a strange link. How should you respond?</p><details><summary>Check your reasoning</summary><p>Do not click or share the password. Verify using a known official site/adult. This may be smishing.</p></details>",
      "src": [
       {
        "s": "BK",
@@ -1996,7 +2106,7 @@
     },
     {
      "h": "The URL and its three parts",
-     "html": "<p><b>URL</b> stands for <b>Uniform Resource Locator</b>. It is the address of a website. All URLs are made up of three main parts:</p><ol><li><b>The protocol</b>: determines how the information will be transferred, for example http, https.</li><li><b>The resource name</b>: the web server or site being requested; it shows who owns that space. It often ends with .com, .net, .org, .gov or .edu.</li><li><b>The file path</b>: identifies the specific resource of the link.</li></ol>",
+     "html": "<p><b>URL</b> stands for <b>Uniform Resource Locator</b>. It is the address of a website. All URLs are made up of three main parts:</p><ol><li><b>The protocol</b>: determines how the information will be transferred, for example http, https.</li><li><b>The resource name</b>: the web server or site being requested; it shows who owns that space. It often ends with .com, .net, .org, .gov or .edu.</li><li><b>The file path</b>: identifies the specific resource of the link.</li></ol><p><b>Put it into practice:</b> What are the URL&#x27;s three parts taught in the book? Use the example in the lesson.</p><details><summary>Check your reasoning</summary><p>Identify the protocol, domain name and path using the example in the explanation.</p></details>",
      "src": [
       {
        "s": "BK",
@@ -2357,7 +2467,7 @@
     },
     {
      "h": "Citing the sources",
-     "html": "<p>At the end of your research report, list your sources on a <b>Works Cited</b> page.</p><ul><li>Arrange the list alphabetically by the author's last name. If there is no author, arrange it by the title.</li><li>Include the source name, date and URL.</li><li>If a permalink (a permanent link) is available, use it instead of the URL.</li></ul><p>Citing a YouTube video: use the uploader as the author, the date it was uploaded, the video title followed by the word \"video\", the site name (YouTube) and the URL.</p>",
+     "html": "<p>At the end of your research report, list your sources on a <b>Works Cited</b> page.</p><ul><li>Arrange the list alphabetically by the author's last name. If there is no author, arrange it by the title.</li><li>Include the source name, date and URL.</li><li>If a permalink (a permanent link) is available, use it instead of the URL.</li></ul><p>Citing a YouTube video: use the uploader as the author, the date it was uploaded, the video title followed by the word \"video\", the site name (YouTube) and the URL.</p><p><b>Put it into practice:</b> You used two web sources for a school report. What should you do before submitting?</p><details><summary>Check your reasoning</summary><p>Check reliability, paraphrase in your own words, acknowledge/cite sources and respect copyright.</p></details>",
      "src": [
       {
        "s": "BK",
