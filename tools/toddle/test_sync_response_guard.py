@@ -58,7 +58,7 @@ class GraphQLTests(unittest.TestCase):
                                                "student", "course", "Math")
         self.assertEqual(sync.fetch_courses(FakeClient({"getUserCourses": {"node": {"courses": []}}}), "student"), [])
         self.assertEqual(sync.fetch_class_announcements(
-            FakeClient({"getAnnouncementsFeed": {"node": {"circularFeedV3": {"edges": []}}}}),
+            FakeClient({"getAnnouncementsFeed": {"node": {"circularFeedV3": {"pageInfo": {"hasNextPage": False, "endCursor": None}, "edges": []}}}}),
             "student", "course", "Math"), [])
 
     def test_empty_course_flow_requires_an_explicit_empty_list_or_nullable_wrapper(self):

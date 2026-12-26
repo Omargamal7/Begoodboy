@@ -77,7 +77,7 @@ class JpegTests(unittest.TestCase):
 
 class UnsupportedFlagTests(unittest.TestCase):
     def test_fetchers_flag_typed_files_they_cannot_save_but_not_text_notes(self):
-        ann_data = {"getAnnouncementsFeed": {"node": {"circularFeedV3": {"edges": [{"node": {
+        ann_data = {"getAnnouncementsFeed": {"node": {"circularFeedV3": {"pageInfo": {"hasNextPage": False, "endCursor": None}, "edges": [{"node": {
             "id": "a1", "title": "Dictation", "description": "", "publishedAt": "2026-12-01T00:00:00Z",
             "attachments": [
                 {"id": "x1", "name": "dictation.m4a", "mimeType": "audio/x-m4a", "signedUrl": "https://e.invalid/1"},

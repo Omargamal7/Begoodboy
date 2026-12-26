@@ -58,6 +58,8 @@ SKIP_STATUSES = (
     "removed",
 )
 MAX_RECENT_COURSE_PDFS = 15
+# Bound term-history pagination; if the API goes beyond this, fail before publishing.
+MAX_ANNOUNCEMENT_PAGES = 40
 
 
 def is_final_record(rec):
@@ -719,7 +721,7 @@ def archive_pdf(grade, subject_slug, bucket, att_id, url, title, manifest, exist
 
 
 def fetch_class_announcements(client, student_id, course_id, course_title, limit=15):
-    data = client.gql("getAnnouncementsFeed", {
+    variables = {
         "getFilteredAnnouncementsCount": False,
         "isRecipientsVisible": False,
         "organizationId": ORG_ID,
@@ -735,38 +737,63 @@ def fetch_class_announcements(client, student_id, course_id, course_title, limit
         "curriculumProgramIds": [PROGRAM_ID],
         "createdAfter": "2026-08-08T21:00:00.000Z",
         "createdBefore": "2027-08-10T20:59:59.999Z",
-    })
-    edges = response_list(data, "getAnnouncementsFeed", "node", "circularFeedV3", "edges")
-    response_ids(edges, "getAnnouncementsFeed", edge_nodes=True)
+    }
+    # Follow the actual Toddle cursor, not the stale 15-post window.
+    # Keep the first (newest) copy when a new post shifts page boundaries.
     out = []
-    for e in edges:
-        n = e.get("node") or {}
-        atts = []
-        for a in n.get("attachments") or []:
-            att_id = a.get("id")
-            att_name = scrub_text(a.get("name"))
-            mime = a.get("mimeType") or ""
-            surl = a.get("signedUrl") or a.get("url") or ""
-            att_entry = {"id": att_id, "name": att_name, "mimeType": mime}
-            ext = detect_ext(mime, att_name, surl)
-            if att_id and surl and ext:
-                att_entry["_signedUrl"] = surl
-                att_entry["_ext"] = ext
-            elif att_id and surl and mime:
-                att_entry["_unsupported"] = True
-            atts.append(att_entry)
-        out.append({
-            "id": n.get("id"),
-            "course": course_title,
-            "subject": course_to_subject_slug(course_title),
-            "title": scrub_text(n.get("title")),
-            "description": scrub_text(n.get("description"))[:1500],
-            "publishedAt": n.get("publishedAt"),
-            "updatedAt": n.get("updatedAt"),
-            "attachments": atts,
-        })
-    return out
-
+    seen_ids = set()
+    seen_cursors = set()
+    for _page in range(MAX_ANNOUNCEMENT_PAGES):
+        data = client.gql("getAnnouncementsFeed", dict(variables))
+        edges = response_list(data, "getAnnouncementsFeed", "node", "circularFeedV3", "edges")
+        response_ids(edges, "getAnnouncementsFeed", edge_nodes=True)
+        if len(edges) > limit:
+            raise RuntimeError("TODDLE_RESPONSE_ERROR op=getAnnouncementsFeed page exceeded limit")
+        page_info = data["node"]["circularFeedV3"].get("pageInfo")
+        if not isinstance(page_info, dict) or type(page_info.get("hasNextPage")) is not bool:
+            raise RuntimeError("TODDLE_RESPONSE_ERROR op=getAnnouncementsFeed invalid pageInfo")
+        added = 0
+        for e in edges:
+            n = e["node"]
+            key = str(n["id"])
+            if key in seen_ids:
+                continue
+            seen_ids.add(key)
+            added += 1
+            atts = []
+            for a in n.get("attachments") or []:
+                att_id = a.get("id")
+                att_name = scrub_text(a.get("name"))
+                mime = a.get("mimeType") or ""
+                surl = a.get("signedUrl") or a.get("url") or ""
+                att_entry = {"id": att_id, "name": att_name, "mimeType": mime}
+                ext = detect_ext(mime, att_name, surl)
+                if att_id and surl and ext:
+                    att_entry["_signedUrl"] = surl
+                    att_entry["_ext"] = ext
+                elif att_id and surl and mime:
+                    att_entry["_unsupported"] = True
+                atts.append(att_entry)
+            out.append({
+                "id": n.get("id"),
+                "course": course_title,
+                "subject": course_to_subject_slug(course_title),
+                "title": scrub_text(n.get("title")),
+                "description": scrub_text(n.get("description"))[:1500],
+                "publishedAt": n.get("publishedAt"),
+                "updatedAt": n.get("updatedAt"),
+                "attachments": atts,
+            })
+        if not page_info["hasNextPage"]:
+            return out
+        cursor = page_info.get("endCursor")
+        if not isinstance(cursor, str) or not cursor or cursor in seen_cursors:
+            raise RuntimeError("TODDLE_RESPONSE_ERROR op=getAnnouncementsFeed cursor did not advance")
+        if not added:
+            raise RuntimeError("TODDLE_RESPONSE_ERROR op=getAnnouncementsFeed page made no progress")
+        seen_cursors.add(cursor)
+        variables["after"] = cursor
+    raise RuntimeError("TODDLE_RESPONSE_ERROR op=getAnnouncementsFeed page safety bound reached")
 
 def fetch_courses(client, student_id):
     data = client.gql("getUserCourses", {
