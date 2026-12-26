@@ -62,18 +62,79 @@ code{font-size:.85em;word-break:break-all}
 @media (max-width:560px){html{font-size:16px}main{padding:.7rem}}
 .card,.practice{scroll-margin-top:80px}
 @media print{nav,.tools,.cardtools,.practice{display:none}section[role=tabpanel]{display:block}}
+
+/* Shared study-page visual hierarchy. The data, scoring and local keys stay unchanged. */
+:root{--bg:#edf3f6;--card:#fff;--ink:#182b3a;--muted:#52687a;--line:#d3e0e8;--accent:#08746d;--accent-ink:#fff;--ex:#e9f7f4;--focus:#a94f00}
+body.big{--accent:#554a9b;--ex:#f0edfa}
+body.dark{--bg:#111a24;--card:#1b2938;--ink:#eff4fa;--muted:#afc1ce;--line:#394a5a;--accent:#5eead4;--accent-ink:#12312f;--ex:#153c3d;--focus:#fcd29c}
+body.big.dark{--accent:#c4b5fd;--accent-ink:#251c44;--ex:#302b48}
+header{border-bottom:1px solid var(--line);background:linear-gradient(140deg,var(--card),var(--ex));padding:clamp(.8rem,2vw,1.3rem) max(1rem,calc((100% - 960px)/2));position:relative}
+.pack-home{display:inline-flex;align-items:center;gap:.35rem;padding:.3rem .55rem;min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font-size:.84rem;font-weight:750;text-decoration:none;margin-bottom:.6rem}
+.pack-heading{display:flex;gap:.8rem;align-items:center;min-width:0}
+.pack-mark{flex:0 0 52px;display:grid;place-items:center;height:52px;border:1px solid var(--line);border-radius:14px;background:var(--accent);color:var(--accent-ink);box-shadow:inset 0 1px #ffffff3a,0 3px 12px #142d4022}
+.pack-mark svg{width:36px;height:36px}
+header h1{font-size:clamp(1.25rem,2.7vw,1.85rem);line-height:1.22;font-weight:800;letter-spacing:-.018em;margin:0;min-width:0;overflow-wrap:anywhere}
+.exam{margin:.65rem 0 .3rem;line-height:1.45;font-size:.94em;max-width:76ch;color:var(--muted)}
+.tools{gap:.4rem;align-items:center}
+button,.part-jump select{min-height:44px;border-radius:12px;max-width:100%;overflow-wrap:anywhere}
+button{border-width:1.5px;transition:background .12s,border-color .12s,box-shadow .12s}
+button:not([disabled]):hover{box-shadow:0 2px 5px #17384b15}
+button.primary{box-shadow:0 2px 8px #17384b1c;font-weight:750}
+button:focus-visible,a:focus-visible,select:focus-visible,[role=tab]:focus-visible,h2:focus-visible,h3:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.part-nav{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line);box-shadow:0 4px 12px #132c4111}
+.part-jump{display:flex;align-items:center;gap:.55rem;max-width:980px;margin:0 auto;padding:.42rem .8rem .1rem;font-size:.86rem}
+.part-jump label{font-weight:750;color:var(--muted);flex:0 0 auto}
+.part-jump select{font:inherit;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);padding:.45rem .6rem;flex:1 1 auto;min-width:0;text-overflow:ellipsis;font-weight:650}
+.part-meter{color:var(--muted);font-size:.77rem;white-space:nowrap;font-weight:750}
+nav[role=tablist]{position:static;max-width:980px;margin:auto;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin;gap:.4rem;padding:.4rem .8rem .55rem;border-bottom:none;background:var(--card);scroll-padding:.8rem}
+[role=tab]{flex:0 0 auto;min-height:44px;max-width:min(calc(100vw - 2rem),22rem);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;background:var(--bg);border:1.5px solid var(--line);font-size:.84rem;font-weight:700;padding:.42rem .68rem}
+[role=tab][aria-selected=true]{border-color:var(--accent);box-shadow:inset 0 -2px #0002}
+main{max-width:960px;padding:clamp(.75rem,2.5vw,1.35rem)}
+.part{font-size:.84rem;font-weight:800;color:var(--accent);margin:.1rem 0 .3rem}
+h2{font-size:clamp(1.25rem,2.6vw,1.65rem);line-height:1.25;overflow-wrap:anywhere;margin:.2rem 0 .65rem}
+.card{border-radius:17px;padding:clamp(.85rem,2.5vw,1.25rem);border:1px solid var(--line);box-shadow:0 5px 18px #17384b0b;margin:0 0 1rem;min-width:0}
+article.card[data-learn-number]::before{content:"LEARN · " attr(data-learn-number);display:block;text-transform:uppercase;letter-spacing:.07em;color:var(--accent);font-size:.74rem;font-weight:850;margin-bottom:.38rem}
+.card h3{font-size:clamp(1.12rem,2.1vw,1.25rem);line-height:1.35;overflow-wrap:anywhere;margin:.1rem 0 .6rem}
+.card .body,.card .example{overflow-wrap:anywhere;line-height:1.6;min-width:0}
+.example{border-radius:12px;border-left:none;border-inline-start:4px solid var(--accent);padding:.75rem .9rem;background:var(--ex);margin:.75rem 0}
+.example::before{letter-spacing:.035em;text-transform:uppercase;font-size:.76rem;color:var(--accent);font-weight:800;margin-bottom:.35rem}
+.src{font-size:.79em;color:var(--muted);border-top:1px dashed var(--line);padding-top:.45rem;overflow-wrap:anywhere}
+.cardtools button{min-height:44px;border-color:var(--line);background:var(--bg);font-weight:700}
+.card ul,.card ol{padding-inline-start:1.4em}
+.card details{border:1px solid var(--line);border-radius:10px;padding:.45rem .65rem;margin:.6rem 0;background:var(--card)}
+.card details summary{cursor:pointer;font-weight:750;min-height:44px;padding-block:.35rem;color:var(--accent)}
+.card details[open] summary{margin-bottom:.4rem}
+.jump{background:var(--ex);border-color:var(--accent);font-weight:750;color:var(--ink);margin:.2rem 0 1rem}
+.practice{border-width:2px;border-radius:18px;box-shadow:0 8px 24px #163b4b16;padding:clamp(.85rem,2vw,1.25rem);margin:1.5rem 0;border-color:var(--accent)}
+.practice h3{color:var(--accent);font-size:clamp(1.15rem,2.2vw,1.35rem);line-height:1.3;overflow-wrap:anywhere}
+.qcount{font-weight:750;color:var(--muted);margin:.25rem 0 .45rem}
+.question-position{display:block;width:100%;height:12px;accent-color:var(--accent);margin:0 0 .65rem;border-radius:8px}
+.qtext{font-size:1.08em;line-height:1.55;overflow-wrap:anywhere}
+.opts{gap:.55rem;margin-bottom:.75rem}
+.opts button{min-height:48px;padding:.65rem .8rem;border-radius:12px;overflow-wrap:anywhere}
+.opts button[aria-pressed=true]{border-color:var(--accent)}
+.feedback{min-height:0;margin:.65rem 0;border:1px solid transparent;border-radius:13px;padding:.7rem .8rem;overflow-wrap:anywhere}
+.feedback:empty{display:none}.feedback.ok{border-color:var(--ok)}.feedback.no{border-color:var(--no)}
+.feedback .tolesson{min-height:44px;margin-top:.5rem}
+.qnav{gap:.5rem}.qnav button{font-size:.9rem}
+.card,.practice{scroll-margin-top:126px}
+@media(max-width:440px){.pack-mark{height:42px;flex-basis:42px;border-radius:11px}.pack-mark svg{width:30px;height:30px}.pack-heading{gap:.55rem}.part-jump{gap:.35rem;padding-inline:.65rem}.part-jump label{font-size:.75rem}.part-meter{display:none}.part-jump select{font-size:.85rem}.qnav button{flex:1 1 auto;min-height:44px}.tools button{font-size:.84rem}.card table{max-width:100%}}
+@media(prefers-reduced-motion:reduce){button{transition:none}}
+@media print{.part-nav,.pack-home,.tools,.cardtools,.practice{display:none!important}header,.card{box-shadow:none}section[role=tabpanel]{display:block}}
+
 </style>
 </head>
 <body class="">
 <header>
-<h1>English A Level mid-year exam explained (Primary 5)</h1>
+<a class="pack-home" href="../../../index.html" title="Return to Study Hub when using the site or full study folder"><span aria-hidden="true">&#8592;</span> Study Hub</a>
+<div class="pack-heading"><span class="pack-mark" aria-hidden="true"><svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h8c3 0 6 2 6 5v20c-1.5-2-3.5-3.5-6-3.5H4V6Zm28 0h-8c-3 0-6 2-6 5v20c1.5-2 3.5-3.5 6-3.5h8V6Z"/><path d="M8 12h6M8 17h6M8 22h6M22 12h6M22 17h6M22 22h6M18 2v3"/></svg></span><h1>English A Level mid-year exam explained (Primary 5)</h1></div>
 <p class="exam">Paper 2: Wednesday 30 December, 2 hours 30 minutes: fiction reading comprehension, vocabulary and narrative writing. Paper 1: date to be announced, 2 hours: nonfiction reading comprehension, grammar and the Ministry Poetry Sheet.</p>
 <div class="tools">
 <button type="button" id="theme">Switch to dark colours</button>
 <button type="button" id="stopread">Stop reading aloud</button>
 </div>
 </header>
-<nav role="tablist" aria-label="Parts of this page" id="tabs"></nav>
+<div class="part-nav"><div class="part-jump"><label for="part-select">Jump to part</label><select id="part-select" aria-label="Jump to part"></select><span class="part-meter" id="part-meter" aria-hidden="true"></span></div><nav role="tablist" aria-label="Parts of this page" id="tabs"></nav></div>
 <main>
 <section role="tabpanel" id="panel-start" aria-labelledby="tab-start">
 <p class="part" id="part-start"></p>
@@ -128,7 +189,7 @@ store.first=store.first||{};store.pos=store.pos||{};
 var tabsEl=document.getElementById("tabs"),dyn=document.getElementById("dyn");
 var names=["Start"].concat(DATA.tabs.map(function(t){return t.title;})).concat(["Sources and notes"]);
 var ids=["start"].concat(DATA.tabs.map(function(t){return t.id;})).concat(["notes"]);
-var total=ids.length;
+var total=ids.length,partSelect=document.getElementById("part-select"),partMeter=document.getElementById("part-meter");
 function el(tag,attrs,html){var e=document.createElement(tag);if(attrs)for(var k in attrs)e.setAttribute(k,attrs[k]);if(html!=null)e.innerHTML=html;return e;}
 function textOf(node){return node.textContent.replace(/\s+/g," ").trim();}
 // speech (starts only when pressed)
@@ -147,16 +208,27 @@ function applyTheme(){document.body.classList.toggle("dark",store.theme==="dark"
 themeBtn.addEventListener("click",function(){store.theme=store.theme==="dark"?"light":"dark";save();applyTheme();});
 applyTheme();
 // tabs
-ids.forEach(function(id,i){var b=el("button",{type:"button",role:"tab",id:"tab-"+id,"aria-controls":"panel-"+id,"aria-selected":"false",tabindex:"-1"},(i===0||i===total-1)?names[i]:(i+". "+names[i]));b.addEventListener("click",function(){show(i,true);});tabsEl.appendChild(b);});
+ids.forEach(function(id,i){var b=el("button",{type:"button",role:"tab",id:"tab-"+id,"aria-controls":"panel-"+id,"aria-selected":"false",tabindex:"-1"},(i===0||i===total-1)?names[i]:(i+". "+names[i]));b.addEventListener("click",function(){show(i,true);});tabsEl.appendChild(b);var opt=document.createElement("option");opt.value=String(i);opt.textContent=b.textContent;partSelect.appendChild(opt);});
+partSelect.addEventListener("change",function(){show(Number(partSelect.value),true);});
+function syncPartNav(i){
+  partSelect.value=String(i);
+  partMeter.textContent=i===0?"Start here":i===total-1?"Sources and notes":"Part "+i+" of "+DATA.tabs.length;
+  var tab=document.getElementById("tab-"+ids[i]);
+  if(tabsEl.scrollWidth>tabsEl.clientWidth){
+    var area=tabsEl.getBoundingClientRect(),b=tab.getBoundingClientRect();
+    if(b.left<area.left+5)tabsEl.scrollLeft+=b.left-area.left-5;
+    else if(b.right>area.right-5)tabsEl.scrollLeft+=b.right-area.right+5;
+  }
+}
 tabsEl.addEventListener("keydown",function(ev){var cur=ids.indexOf((document.activeElement.id||"").replace("tab-",""));if(cur<0)return;var n=null;if(ev.key==="ArrowRight")n=(cur+1)%total;if(ev.key==="ArrowLeft")n=(cur-1+total)%total;if(ev.key==="Home")n=0;if(ev.key==="End")n=total-1;if(n!==null){ev.preventDefault();show(n,true);document.getElementById("tab-"+ids[n]).focus();}});
 // build panels
 DATA.tabs.forEach(function(t,ti){
   var p=el("section",{role:"tabpanel",id:"panel-"+t.id,"aria-labelledby":"tab-"+t.id});
-  p.appendChild(el("p",{"class":"part"},"Part "+(ti+1)+" of "+DATA.tabs.length));
+  p.appendChild(el("p",{"class":"part"},"Part "+(ti+1)+" of "+DATA.tabs.length+" · "+t.cards.length+" Learn cards"+(t.quiz.length?" · "+t.quiz.length+" practice questions":"")));
   p.appendChild(el("h2",null,t.title));
   if(t.quiz.length){var jb=el("button",{type:"button","class":"jump"},"Go to the practice questions ("+t.quiz.length+")");jb.addEventListener("click",function(){var pr=document.getElementById("practice-"+t.id);pr.scrollIntoView();pr.querySelector("h3").focus();});p.appendChild(jb);}
   t.cards.forEach(function(c,ci){
-    var card=el("article",{"class":"card",id:"card-"+t.id+"-"+ci});
+    var card=el("article",{"class":"card",id:"card-"+t.id+"-"+ci,"data-learn-number":(ci+1)+" of "+t.cards.length});
     card.appendChild(el("h3",{tabindex:"-1"},c.h));
     var body=el("div",{"class":"body"},c.html);card.appendChild(body);
     var ex=null;if(c.example){ex=el("div",{"class":"example"},c.example);card.appendChild(ex);}
@@ -176,6 +248,7 @@ function buildPractice(t,ti){
   var box=el("div",{"class":"practice",id:"practice-"+t.id});
   var h=el("h3",{tabindex:"-1"},"Practice: "+t.title);box.appendChild(h);
   var count=el("p",{"class":"qcount","aria-live":"polite"});box.appendChild(count);
+  var meter=el("progress",{"class":"question-position","aria-label":"Position in this practice set",max:String(t.quiz.length),value:"1"});box.appendChild(meter);
   var qtext=el("p",{"class":"qtext"});box.appendChild(qtext);
   var opts=el("div",{"class":"opts",role:"group","aria-label":"Answer choices"});box.appendChild(opts);
   var check=el("button",{type:"button","class":"primary"},"Check my answer");
@@ -190,7 +263,7 @@ function buildPractice(t,ti){
     stopRead();reviewBox.innerHTML="";fb.className="feedback";fb.innerHTML="";chosen=null;answered=false;
     if(pos>=t.quiz.length){renderReview();return;}
     var q=t.quiz[pos];
-    count.textContent="Question "+(pos+1)+" of "+t.quiz.length+(q.type==="tf"?" · True or false":"");
+    count.textContent="Question "+(pos+1)+" of "+t.quiz.length+(q.type==="tf"?" · True or false":"");meter.value=pos+1;
     qtext.innerHTML=q.q;qtext.style.display="";opts.style.display="";check.style.display="";readq.style.display="";
     opts.innerHTML="";
     q.options.forEach(function(o,oi){var b=el("button",{type:"button","aria-pressed":"false"},o);b.addEventListener("click",function(){if(answered)return;chosen=oi;Array.prototype.forEach.call(opts.children,function(x,xi){x.setAttribute("aria-pressed",xi===oi?"true":"false");});check.disabled=false;});opts.appendChild(b);});
@@ -215,7 +288,7 @@ function buildPractice(t,ti){
   next.addEventListener("click",function(){pos++;render();h.focus();});
   readq.addEventListener("click",function(){stopRead();if(!("speechSynthesis" in window))return;var segs=segments(qtext);Array.prototype.forEach.call(opts.children,function(b,i){segs.push({lang:DATA.lang,text:" "+(i+1)+". "});segs=segs.concat(segments(b));});speakSegs(segs);});
   function renderReview(){
-    count.textContent="Results: "+t.title;qtext.style.display="none";opts.style.display="none";check.style.display="none";readq.style.display="none";retry.style.display="none";qsrc.textContent="";
+    count.textContent="Results: "+t.title;meter.value=t.quiz.length;qtext.style.display="none";opts.style.display="none";check.style.display="none";readq.style.display="none";retry.style.display="none";qsrc.textContent="";
     var ok=0,done=0,list=el("ol");
     t.quiz.forEach(function(q){var f=store.first[q.id];var li=el("li");var text=el("span",null,q.q);
       if(f){done++;if(f.ok)ok++;li.innerHTML="<b>"+(f.ok?"✓ Right first time":"✗ First answer: "+q.options[f.c]+" · answer: "+q.options[q.answer])+"</b> · ";}else{li.innerHTML="<b>Not answered yet</b> · ";}
@@ -231,7 +304,7 @@ function buildPractice(t,ti){
 document.querySelectorAll("[data-goto]").forEach(function(b){b.addEventListener("click",function(){show(+b.getAttribute("data-goto"),true);});});
 document.getElementById("resetall").addEventListener("click",function(){store.first={};store.pos={};save();location.reload();});
 document.getElementById("part-start").textContent="Start";document.getElementById("part-notes").textContent="For parents";
-function show(i,focusTop){stopRead();ids.forEach(function(id,j){var tab=document.getElementById("tab-"+id),pan=document.getElementById("panel-"+id);var on=i===j;tab.setAttribute("aria-selected",on?"true":"false");tab.tabIndex=on?0:-1;pan.classList.toggle("on",on);});store.tab=i;save();if(focusTop){window.scrollTo(0,0);}}
+function show(i,focusTop){stopRead();ids.forEach(function(id,j){var tab=document.getElementById("tab-"+id),pan=document.getElementById("panel-"+id);var on=i===j;tab.setAttribute("aria-selected",on?"true":"false");tab.tabIndex=on?0:-1;pan.classList.toggle("on",on);});store.tab=i;save();if(focusTop){window.scrollTo(0,0);}syncPartNav(i);}
 show(Math.min(store.tab||0,total-1),false);
 })();
 </script>
