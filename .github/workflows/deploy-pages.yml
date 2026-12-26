@@ -15,6 +15,7 @@ on:
       - '!grade-[56]/*/[BMAWR][0-9][0-9]*-*'
       - '!grade-[56]/*/toddle/**'
       - 'tools/build/stage-pages.mjs'
+      - 'tools/check/output-privacy.mjs'
       - '.github/workflows/deploy-pages.yml'
   workflow_dispatch:
 
@@ -44,6 +45,7 @@ jobs:
             !grade-[56]/*/[BMAWR][0-9][0-9]*-*
             !grade-[56]/*/toddle/
             tools/build/stage-pages.mjs
+            tools/check/output-privacy.mjs
           sparse-checkout-cone-mode: false
 
       - uses: actions/setup-node@v4
@@ -52,6 +54,11 @@ jobs:
 
       - name: Stage filtered web-only site (~65 MiB)
         run: node tools/build/stage-pages.mjs --out _site
+
+      - name: Check staged site privacy before publication
+        env:
+          OUTPUT_PRIVACY_TERMS: ${{ secrets.OUTPUT_PRIVACY_TERMS }}
+        run: node tools/check/output-privacy.mjs --site-dir _site
 
       - name: Configure Pages
         uses: actions/configure-pages@v5

@@ -29640,6 +29640,45 @@
     "ocrPages": [],
     "sourceBlob": "b73f71da86e90ef0e6ffff7ad891199611f9fae1"
   },
+  "grade-5/professional-skills/R01-agricultural-field-questions-handwritten.jpg": {
+    "sha256": "d73c4ec46a7951e778fee7b4374cf65d30194f744f8e719d9d2019d197baf3d5",
+    "version": 2,
+    "textPath": "grade-5/professional-skills/R01-agricultural-field-questions-handwritten.jpg.md",
+    "quality": "failed",
+    "pages": [
+      {
+        "page": 1,
+        "quality": "failed",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      }
+    ],
+    "pageMap": null,
+    "ocrPages": [],
+    "sourceBlob": "2ecb9e5220dae1fc0a0148cccb5d149362efcbef"
+  },
+  "grade-5/professional-skills/R02-agricultural-field-questions-typed.jpg": {
+    "sha256": "f3491d35e4288dbf24617c737c26c61d55b55bb16595ccdc1b2402d6fb9c10c2",
+    "version": 2,
+    "textPath": "grade-5/professional-skills/R02-agricultural-field-questions-typed.jpg.md",
+    "quality": "check",
+    "pages": [
+      {
+        "page": 1,
+        "quality": "check",
+        "method": "vision-llm",
+        "reasons": [
+          "existing-image-transcription-preserved",
+          "independent-source-review-pending"
+        ]
+      }
+    ],
+    "pageMap": null,
+    "ocrPages": [],
+    "sourceBlob": "738a4d2292204737d03a850353b696002bb6d16a"
+  },
   "grade-5/religion/B01-ministry-islamic-grade-5-tr1.pdf": {
     "sha256": "ea001e782cec36bf6559b75fb1495c2bd5310507bb3a4a197a20f25496ef5f45",
     "version": 2,
@@ -59213,6 +59252,45 @@
     "pageMap": null,
     "ocrPages": [],
     "sourceBlob": "51bdc0f185fef971c5100d358bef697147565b31"
+  },
+  "grade-6/professional-skills/R01-agricultural-field-questions-handwritten.jpg": {
+    "sha256": "998e81f3fef8005278c6bfd7185c9096f667e3c0e23f3d09671aa7e8e9b2cd1a",
+    "version": 2,
+    "textPath": "grade-6/professional-skills/R01-agricultural-field-questions-handwritten.jpg.md",
+    "quality": "failed",
+    "pages": [
+      {
+        "page": 1,
+        "quality": "failed",
+        "method": "native",
+        "reasons": [
+          "sparse"
+        ]
+      }
+    ],
+    "pageMap": null,
+    "ocrPages": [],
+    "sourceBlob": "81dfe64bb64fe4c1765e3d8c35c9cca1516aa698"
+  },
+  "grade-6/professional-skills/R02-agricultural-field-questions-typed.jpg": {
+    "sha256": "e77a1ebdef489abbea08bba503fa09de3965ac53dcbf17dc560ae37c99f17539",
+    "version": 2,
+    "textPath": "grade-6/professional-skills/R02-agricultural-field-questions-typed.jpg.md",
+    "quality": "check",
+    "pages": [
+      {
+        "page": 1,
+        "quality": "check",
+        "method": "vision-llm",
+        "reasons": [
+          "existing-image-transcription-preserved",
+          "independent-source-review-pending"
+        ]
+      }
+    ],
+    "pageMap": null,
+    "ocrPages": [],
+    "sourceBlob": "9067f351d212e21a18805bd98800dd5630dcca0e"
   },
   "grade-6/religion/B01-islamic-education-grade-6-t1.pdf": {
     "sha256": "093d44068a9c1a5a1d283ec9b80cc7357bf69ec2648dd89330b6bbe5b881d2f9",
