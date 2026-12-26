@@ -207,6 +207,13 @@ try {
               await page.locator('[data-view="revision"]').click();
               if(!await page.locator('.rev-grade.g6 .rev-link:visible').count()||await page.locator('.rev-grade.g5').isVisible())
                 throw Error('Homepage revision grade separation failed');
+              const revisionLinks=page.locator('.rev-link');
+              if(await revisionLinks.count()!==await page.locator('.rev-link .rev-provenance').count()||
+                 await page.locator('.rev-source-unknown').count())
+                throw Error('Homepage revision provenance missing or unclassified');
+              const arabicRow=page.locator('.rev-grade.g6 .rev-row').filter({has:page.locator('.rev-link[href="grade-6/arabic/packs/term-1-school-papers.html"]')});
+              if(await arabicRow.locator('.rev-link').first().getAttribute('href')!=='grade-6/arabic/packs/term-1-school-papers.html')
+                throw Error('Actual school revision not first for Grade 6 Arabic');
               await pick('grade-5').click();await saved.click();
               await page.locator('#saved-list .bookmark').click();
               if(!await page.locator('#saved-empty').isVisible())throw Error('Homepage did not remove bookmark');
@@ -463,6 +470,21 @@ try {
             if(await select.inputValue()!=='0')throw Error(file+' tab rail Home failed');
             await page.keyboard.press('End');
             if(await select.inputValue()!==String(expectedIds.length-1))throw Error(file+' tab rail End failed');
+            if(relative==='grade-5/english/packs/mid-year-explained.html'){
+              await select.selectOption('0');
+              const school=page.getByRole('button',{name:'SCHOOL REVISION SHEET · Paper 1 grammar',exact:true});
+              if(!await school.isVisible())throw Error(file+' school sheet shortcut missing');
+              await school.click();
+              if(await select.inputValue()!=='6'||!data.tabs[5].title.includes('School-issued revision sheet'))
+                throw Error(file+' school sheet shortcut opened wrong source');
+              await select.selectOption('0');
+              for(const [name,part] of [['Paper 2: Fiction reading','7'],['Paper 2: Vocabulary','8'],['Paper 2: Narrative writing','9']]){
+                await page.getByRole('button',{name,exact:true}).click();
+                if(await select.inputValue()!==part)throw Error(file+' Paper 2 preparation shortcut opened wrong part');
+                await select.selectOption('0');
+              }
+              await select.selectOption(String(expectedIds.length-1));
+            }
             if(relative==='grade-5/english/packs/mid-year-explained.html'||relative==='grade-6/english/packs/mid-year-explained.html'){
               await page.locator('.pack-home').click();await page.waitForURL(origin+'/index.html');await page.goBack();
               if(await select.inputValue()!==String(expectedIds.length-1))throw Error(file+' actual Study Hub return/back lost saved part');

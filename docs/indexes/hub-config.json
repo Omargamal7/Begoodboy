@@ -1,5 +1,190 @@
 {
   "revisionTitle": "End-of-term revision",
   "revisionSince": "2026-12-15",
-  "note": "Pages dated on or after revisionSince are listed in the hub's revision section, newest first. Change the date when a new revision season starts."
+  "note": "Pages dated on or after revisionSince appear in Revision; source labels distinguish actual school questions, guided explanations, mixed material and extra application. Update source labels after checking each pack. Unknown new pages are visibly unclassified.",
+  "revisionSources": {
+    "grade-5/mathematics/packs/term-1-explained.html": {
+      "kind": "mixed",
+      "label": "School quizzes + Ministry book"
+    },
+    "grade-5/mathematics/packs/term-1-review.html": {
+      "kind": "school",
+      "label": "School weekly quizzes"
+    },
+    "grade-5/arabic/packs/term-1-grammar-explained.html": {
+      "kind": "guided",
+      "label": "School revision sheet + explanations"
+    },
+    "grade-5/arabic/packs/term-1-review.html": {
+      "kind": "school",
+      "label": "School revision sheet · guided answers"
+    },
+    "grade-5/english/packs/mid-year-explained.html": {
+      "kind": "guided",
+      "label": "School exam scope + grammar sheet"
+    },
+    "grade-5/english/packs/ol-term-1-explained.html": {
+      "kind": "mixed",
+      "label": "School assessments + Ministry book"
+    },
+    "grade-5/english/packs/mid-year-grammar-revision.html": {
+      "kind": "school",
+      "label": "School grammar sheet + booklet"
+    },
+    "grade-5/english/packs/mid-year-reading-vocabulary.html": {
+      "kind": "guided",
+      "label": "School booklet practice"
+    },
+    "grade-5/science/packs/term-1-explained.html": {
+      "kind": "mixed",
+      "label": "Ministry textbook + extra practice"
+    },
+    "grade-5/science/packs/term-1-review.html": {
+      "kind": "mixed",
+      "label": "Ministry book + school assessments"
+    },
+    "grade-5/social-studies/packs/term-1-explained.html": {
+      "kind": "guided",
+      "label": "School revision sheet + explanations"
+    },
+    "grade-5/social-studies/packs/term-1-end-of-term-review.html": {
+      "kind": "school",
+      "label": "School-issued revision sheet"
+    },
+    "grade-5/computer/packs/term-1-explained.html": {
+      "kind": "guided",
+      "label": "School revision sheet + explanations"
+    },
+    "grade-5/computer/packs/term-1-final-revision.html": {
+      "kind": "school",
+      "label": "School-issued revision sheet"
+    },
+    "grade-5/german/packs/november-final-check.html": {
+      "kind": "mixed",
+      "label": "School worksheet + independent check"
+    },
+    "grade-5/german/packs/semester-revision-sheet.html": {
+      "kind": "school",
+      "label": "School-issued revision sheet"
+    },
+    "grade-5/german/packs/term-1-explained.html": {
+      "kind": "guided",
+      "label": "School scope + revision sheet"
+    },
+    "grade-5/religion/packs/term-1-explained.html": {
+      "kind": "guided",
+      "label": "School revision sheet + Ministry book"
+    },
+    "grade-5/religion/packs/term-1-review.html": {
+      "kind": "school",
+      "label": "School Unit 1 revision sheet"
+    },
+    "grade-5/professional-skills/packs/agricultural-field-explained.html": {
+      "kind": "guided",
+      "label": "School question sheet + explanations"
+    },
+    "grade-6/mathematics/packs/binder-finish-and-check.html": {
+      "kind": "mixed",
+      "label": "Required school homework + warm-ups"
+    },
+    "grade-6/mathematics/packs/term-1-explained.html": {
+      "kind": "mixed",
+      "label": "School binder + weekly quizzes"
+    },
+    "grade-6/mathematics/packs/term-1-graph-practice.html": {
+      "kind": "school",
+      "label": "School weekly quizzes · complement"
+    },
+    "grade-6/mathematics/packs/term-1-review.html": {
+      "kind": "school",
+      "label": "School weekly quizzes"
+    },
+    "grade-6/arabic/packs/term-1-apply.html": {
+      "kind": "extra",
+      "label": "Study Hub application · school scope"
+    },
+    "grade-6/arabic/packs/term-1-revision-explained.html": {
+      "kind": "guided",
+      "label": "Two school revision sheets + explanations"
+    },
+    "grade-6/arabic/packs/term-1-school-papers.html": {
+      "kind": "school",
+      "label": "School-issued revision sheets"
+    },
+    "grade-6/english/packs/ol-term-1-apply.html": {
+      "kind": "mixed",
+      "label": "School assessments + fresh practice"
+    },
+    "grade-6/english/packs/paper-1-apply.html": {
+      "kind": "extra",
+      "label": "Study Hub extra practice · Paper 1"
+    },
+    "grade-6/english/packs/mid-year-explained.html": {
+      "kind": "guided",
+      "label": "School exam scope + booklets"
+    },
+    "grade-6/english/packs/mid-year-nonfiction-reading.html": {
+      "kind": "guided",
+      "label": "School annotated booklet practice"
+    },
+    "grade-6/english/packs/mid-year-grammar-revision.html": {
+      "kind": "school",
+      "label": "School-issued revision sheets"
+    },
+    "grade-6/science/packs/term-1-study-route.html": {
+      "kind": "mixed",
+      "label": "School binder + mixed practice"
+    },
+    "grade-6/science/packs/term-1-review.html": {
+      "kind": "school",
+      "label": "School binder exercises"
+    },
+    "grade-6/social-studies/packs/term-1-explained.html": {
+      "kind": "guided",
+      "label": "School revision sheet + explanations"
+    },
+    "grade-6/social-studies/packs/term-1-school-sheet.html": {
+      "kind": "school",
+      "label": "School-issued revision sheet"
+    },
+    "grade-6/computer/packs/term-1-explained.html": {
+      "kind": "guided",
+      "label": "School revision sheet + explanations"
+    },
+    "grade-6/computer/packs/term-1-final-revision.html": {
+      "kind": "school",
+      "label": "School-issued revision sheet"
+    },
+    "grade-6/religion/packs/term-1-explained.html": {
+      "kind": "guided",
+      "label": "School teacher slides + explanations"
+    },
+    "grade-6/religion/packs/term-1-school-sheet.html": {
+      "kind": "school",
+      "label": "School-issued revision sheet"
+    },
+    "grade-6/religion/packs/term-1-review.html": {
+      "kind": "school",
+      "label": "School teacher slides"
+    },
+    "grade-6/professional-skills/packs/term-1-own-answer.html": {
+      "kind": "school",
+      "label": "School-issued question sheets"
+    },
+    "grade-6/professional-skills/packs/agricultural-field-explained.html": {
+      "kind": "guided",
+      "label": "School question sheet + explanations"
+    }
+  },
+  "revisionPriority": [
+    "grade-5/arabic/packs/term-1-review.html",
+    "grade-5/social-studies/packs/term-1-end-of-term-review.html",
+    "grade-5/computer/packs/term-1-final-revision.html",
+    "grade-5/german/packs/semester-revision-sheet.html",
+    "grade-6/arabic/packs/term-1-school-papers.html",
+    "grade-6/social-studies/packs/term-1-school-sheet.html",
+    "grade-6/computer/packs/term-1-final-revision.html",
+    "grade-6/religion/packs/term-1-school-sheet.html",
+    "grade-6/professional-skills/packs/term-1-own-answer.html"
+  ]
 }
