@@ -24,12 +24,34 @@ const termPatterns = secretTerms.map(t => {
 const jwtRe = /eyJ[A-Za-z0-9_-]+\.eyJ[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+/;
 const classCodeRe = /\b(?:primary|prim|grade)\s*[1-9]\s*[a-h]\b/i;
 
-const tracked = execFileSync('git', ['ls-files', '-co', '--exclude-standard', '-z'], {
-  encoding: 'utf8',
-  maxBuffer: 32 * 1024 * 1024,
-})
-  .split('\0')
-  .filter(p => p && fs.existsSync(p));
+// With --site-dir, inspect the exact filtered artifact that will be uploaded,
+// not raw school sources nor a different checkout. A missing artifact or
+// missing configured privacy terms must block publication, not pass silently.
+const siteArg = process.argv.indexOf('--site-dir');
+let scanRoot = root;
+let tracked;
+if (siteArg !== -1) {
+  const site = process.argv[siteArg + 1];
+  if (!site || !secretTerms.length) {
+    console.error('Pages privacy check requires a staged site and configured privacy terms.');
+    process.exit(1);
+  }
+  scanRoot = path.resolve(root, site);
+  if (!fs.existsSync(path.join(scanRoot, 'index.html'))) {
+    console.error('Pages privacy check could not find the staged index.html.');
+    process.exit(1);
+  }
+  const walk = dir => fs.readdirSync(dir, {withFileTypes: true}).flatMap(entry => {
+    const absolute = path.join(dir, entry.name);
+    return entry.isDirectory() ? walk(absolute) : [path.relative(scanRoot, absolute)];
+  });
+  tracked = walk(scanRoot);
+} else {
+  tracked = execFileSync('git', ['ls-files', '-co', '--exclude-standard', '-z'], {
+    encoding: 'utf8',
+    maxBuffer: 32 * 1024 * 1024,
+  }).split('\0').filter(p => p && fs.existsSync(p));
+}
 
 const outputFiles = tracked.filter(p => {
   if (p === 'index.html' || p === 'tools/grammar-blocks/template.html') return true;
@@ -41,7 +63,7 @@ const outputFiles = tracked.filter(p => {
 
 const findings = [];
 for (const file of outputFiles) {
-  const text = fs.readFileSync(file, 'utf8');
+  const text = fs.readFileSync(path.join(scanRoot, file), 'utf8');
   const lines = text.split('\n');
   for (let i = 0; i < lines.length; i++) {
     const line = lines[i];
