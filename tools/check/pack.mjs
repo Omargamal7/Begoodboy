@@ -251,13 +251,14 @@ try {
             console.log(file+': 13 source-matched optional visual recaps, 5 widths x 2 themes, keyboard disclosure, unchanged 22-check checklist and actual engine route roundtrip passed');
           }
           // Grade 6 social studies uses the original own-answer lesson bank, not auto-scoring.
-          if(width===390&&relative==='grade-6/social-studies/packs/term-1-explained.html'){
+          if(width===390&&(relative==='grade-6/social-studies/packs/term-1-explained.html'||relative==='grade-6/english/packs/ol-term-1-apply.html')){
+            const ol=relative.includes('/english/'),expectedItems=ol?60:141,expectedTopics=ol?6:16,expectedFigures=ol?5:9;
             const src=fs.readFileSync(file,'utf8'),m=src.match(/const DATA=(.*?);const VISUALS=/s);
             if(!m)throw Error(file+' original study data missing');
-            const d=JSON.parse(m[1]),key='begoodboy:own-answer:grade6-social-studies-term1';
-            if(d.reduce((n,t)=>n+t.questions.length,0)!==141||d.length!==16)throw Error(file+' original question bank or topics changed');
+            const d=JSON.parse(m[1]),key=ol?'begoodboy:own-answer:grade6-english-ol':'begoodboy:own-answer:grade6-social-studies-term1';
+            if(d.reduce((n,t)=>n+t.questions.length,0)!==expectedItems||d.length!==expectedTopics)throw Error(file+' original question bank or topics changed');
             const select=page.locator('#topic-select'),nav=page.locator('#tabs'),vis=page.locator('#panels figure[data-teaching-visual]');
-            if(await select.locator('option').count()!==d.length||await vis.count()!==9)throw Error(file+' topics/visual count incorrect');
+            if(await select.locator('option').count()!==d.length||await vis.count()!==expectedFigures)throw Error(file+' topics/visual count incorrect');
             for(const [w,h] of [[360,640],[412,915],[601,962],[962,601],[1366,768]]){
               await page.setViewportSize({width:w,height:h});
               for(const theme of ['light','dark']){
@@ -287,7 +288,7 @@ try {
               }
             }
             await page.setViewportSize({width:360,height:640});await page.emulateMedia({colorScheme:'light'});
-            const choice=d.findIndex(t=>t.id==='caliphs'),t=d[choice];
+            const choice=d.findIndex(t=>t.id===(ol?'unit2':'caliphs')),t=d[choice];
             await select.selectOption(String(choice));
             const panel=page.locator('#'+t.id),first=panel.locator('article.card').first(),input=first.locator('textarea'),check=first.locator('details input[type=checkbox]');
             await input.fill('My first incomplete answer');
@@ -297,10 +298,16 @@ try {
             await input.fill(t.questions[0][1]);await check.check();await page.reload();
             if(await select.inputValue()!==String(choice)||await input.inputValue()!==t.questions[0][1]||!(await page.locator('#overall').textContent()).startsWith('1 of '))
               throw Error(file+' written practice or saved topic/check persistence failed');
-            await select.selectOption(String(d.findIndex(t=>t.id==='map-A')));
-            if(!await page.locator('#map-A').isVisible()||!await page.locator('#map-A a').first().isVisible())throw Error(file+' original map route missing');
+            await select.selectOption(String(d.findIndex(t=>t.id===(ol?'unit6':'map-A'))));
+            if(ol){
+              if(!await page.locator('#unit6').isVisible()||await page.locator('#unit6 figure[data-teaching-visual]').count()||
+                 !(await page.locator('#unit6').textContent()).includes('provisional')||
+                 !(await page.locator('header .note').textContent()).includes('confirmed Wednesday A-Level Paper 1')||
+                 !await page.locator('#unit6 a').first().isVisible())
+                throw Error(file+' provisional Unit 6 or A-Level priority altered');
+            }else if(!await page.locator('#map-A').isVisible()||!await page.locator('#map-A a').first().isVisible())throw Error(file+' original map route missing');
             await page.evaluate(k=>localStorage.removeItem(k),key);await page.setViewportSize({width,height});await page.reload();
-            console.log(file+': all 16 topic routes, 9 source-matched optional visual recaps, 5 widths x 2 themes, original map links, 141 original items and written self-check persistence passed');
+            console.log(file+': all '+expectedTopics+' topic routes, '+expectedFigures+' source-matched optional visual recaps, 5 widths x 2 themes, '+(ol?'A-Level priority and provisional Unit 6':'original map links')+', '+expectedItems+' original items and written self-check persistence passed');
           }
           // Shared explained-pack design: every actual part opens from the compact selector.
           // Exercise all canonical template outputs at five sizes and both themes without
@@ -423,9 +430,10 @@ try {
             }
 
             const visualCount=data.tabs.reduce((n,t)=>n+t.cards.reduce((m,c)=>m+Array.from((c.html+c.example).matchAll(/data-teaching-visual="/g)).length,0),0);
-            if(relative==='grade-5/mathematics/packs/term-1-explained.html'||relative==='grade-6/mathematics/packs/term-1-explained.html'||relative==='grade-5/science/packs/term-1-explained.html'||relative==='grade-5/arabic/packs/term-1-grammar-explained.html'||relative==='grade-6/arabic/packs/term-1-revision-explained.html'||relative==='grade-5/social-studies/packs/term-1-explained.html'||relative==='grade-5/computer/packs/term-1-explained.html'||relative==='grade-6/computer/packs/term-1-explained.html'){
-              const science=relative==='grade-5/science/packs/term-1-explained.html',arabic=relative.includes('/arabic/'),social=relative.includes('/social-studies/'),ict=relative.includes('/computer/');
-              const expected=ict?10:science?16:social?12:arabic?(relative.startsWith('grade-5/')?9:12):relative.startsWith('grade-5/')?14:12;
+            if(relative==='grade-5/mathematics/packs/term-1-explained.html'||relative==='grade-6/mathematics/packs/term-1-explained.html'||relative==='grade-5/science/packs/term-1-explained.html'||relative==='grade-5/arabic/packs/term-1-grammar-explained.html'||relative==='grade-6/arabic/packs/term-1-revision-explained.html'||relative==='grade-5/social-studies/packs/term-1-explained.html'||relative==='grade-5/computer/packs/term-1-explained.html'||relative==='grade-6/computer/packs/term-1-explained.html'||relative==='grade-5/german/packs/term-1-explained.html'||relative==='grade-5/english/packs/ol-term-1-explained.html'){
+              const science=relative==='grade-5/science/packs/term-1-explained.html',arabic=relative.includes('/arabic/'),social=relative.includes('/social-studies/'),ict=relative.includes('/computer/'),german=relative.includes('/german/'),ol=relative.includes('/ol-term-1-explained');
+              const expected=german||ict?10:ol?8:science?16:social?12:arabic?(relative.startsWith('grade-5/')?9:12):relative.startsWith('grade-5/')?14:12;
+              if(ol&&data.tabs.find(t=>t.id==='unit-6')?.cards.some(c=>(c.html+c.example).includes('data-teaching-visual=')))throw Error(file+' provisional Unit 6 visual should stay open');
               if(ict&&relative.startsWith('grade-5/')){
                 const card=data.tabs.find(t=>t.id==='accessories')?.cards[3];
                 if(!card?.html.includes('From byte to kilobyte and onward')||card.html.includes('Each step up is 1024 times the step below.')||!card.html.includes('Eight bits make one byte'))throw Error(file+' storage ladder contradiction');
