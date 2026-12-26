@@ -105,6 +105,91 @@ try {
             // Open the actual binder dashboard, then follow a real lesson link
             // in each grade. Check that no lesson script disappeared from the
             // homepage, except English bundles used only in standalone packs.
+            // The learner landing is grade-specific by default, with parent access explicit.
+            // Exercise the actual generated links and local-only recent state at standard sizes.
+            const g5=page.locator('.grade-shelf[data-grade-section="grade-5"]'),g6=page.locator('.grade-shelf[data-grade-section="grade-6"]');
+            const pick=g=>page.locator('.seg-btn[data-grade="'+g+'"]');
+            const chooser=page.locator('#choose-grade'),search=page.locator('#hub-search'),archive=page.locator('.archive-shelf');
+            if(width===390){
+              const resetLocal=()=>page.evaluate(()=>['begoodboy_hub_grade','begoodboy_hub_theme','begoodboy_hub_recent_v1'].forEach(k=>localStorage.removeItem(k)));
+              const checkBounds=async label=>{
+                const problem=await page.evaluate(()=>{
+                  if(document.documentElement.scrollWidth>innerWidth+1)return 'sideways scrolling';
+                  for(const e of document.querySelectorAll('.grade-choose,.seg-btn,.subject-jump,.exam-link,.link-item,.clear-search,.archive-open')){
+                    if(!e.getClientRects().length)continue;
+                    const b=e.getBoundingClientRect();
+                    if(b.width<35||b.height<43||b.left<-1||b.right>innerWidth+1)return 'control outside viewport or undersized: '+e.textContent.trim().slice(0,70);
+                  }
+                  return '';
+                });
+                if(problem)throw Error('Homepage '+label+' '+problem);
+              };
+              for(const [w,h] of [[360,640],[412,915],[601,962],[962,601],[1366,768]]){
+                await page.setViewportSize({width:w,height:h});
+                await resetLocal();await page.goto(origin+'/index.html');
+                if(!await chooser.isVisible()||await g5.isVisible()||await g6.isVisible()||await archive.isVisible()||await search.isVisible())
+                  throw Error('Homepage initial grade chooser mixed study spaces');
+                await checkBounds(w+' choose');
+                await chooser.locator('[data-grade="grade-5"]').click();
+                if(!await g5.isVisible()||await g6.isVisible()||await archive.isVisible()||
+                   await pick('grade-5').getAttribute('aria-pressed')!=='true'||
+                   await page.locator('.subject-jump-group:visible').count()!==1||
+                   !await page.locator('.subject-jump-group[data-grade="grade-5"]').isVisible())
+                  throw Error('Homepage Grade 5 separation failed');
+                const examCount=await page.locator('.exam-tile.g5:visible').count();
+                if(!examCount||await page.locator('.exam-tile.g6:visible').count())throw Error('Homepage Grade 5 exams missing or mixed');
+                await checkBounds(w+' grade 5 light');
+                await page.locator('#theme-toggle').click();await checkBounds(w+' grade 5 dark');
+                await search.fill('grammar');
+                if(!await page.locator('.subj-card:visible').count()||await page.locator('.exam-tile.g5:visible').count()!==examCount)
+                  throw Error('Homepage search hid exam shortcuts or lost matching subjects');
+                await search.fill('qqzzzx-no-result');
+                if(!await page.locator('#empty-msg').isVisible()||await page.locator('.subj-card:visible').count()||
+                   await page.locator('.exam-tile.g5:visible').count()!==examCount)
+                  throw Error('Homepage no-result state or exam shortcut persistence failed');
+                await page.locator('#clear-search').click();
+                const jump5=page.locator('.subject-jump[data-grade="grade-5"][data-subject="mathematics"]');
+                await jump5.click();
+                const math5=g5.locator('.subj-card').filter({has:page.locator('a[href^="grade-5/mathematics/"]')}).first();
+                if(!await math5.isVisible()||!await math5.locator('h3').evaluate(e=>document.activeElement===e))
+                  throw Error('Homepage subject jump did not focus Grade 5 Maths');
+                // Follow an actual pack link and return, rather than simulating saved state.
+                const link5=math5.locator('.link-item').first(),href5=await link5.getAttribute('href');
+                await link5.click();await page.waitForURL(origin+'/'+href5);await page.goBack();
+                if(!await g5.isVisible()||await g6.isVisible()||
+                   await page.locator('#recent-list .recent-link:visible').count()!==1||
+                   await page.locator('#recent-list .recent-link').getAttribute('href')!==href5)
+                  throw Error('Homepage Grade 5 local recent link or persistent grade failed');
+                await pick('grade-6').click();
+                if(await g5.isVisible()||!await g6.isVisible()||await archive.isVisible()||
+                   await page.locator('#recent-card').isVisible()||await page.locator('.exam-tile.g5:visible').count()||
+                   !await page.locator('.subject-jump-group[data-grade="grade-6"]').isVisible())
+                  throw Error('Homepage Grade 6 separation / private recent link failed');
+                await checkBounds(w+' grade 6 dark');await page.locator('#theme-toggle').click();await checkBounds(w+' grade 6 light');
+                const link6=page.locator('.exam-tile.g6 .exam-link.first').first(),href6=await link6.getAttribute('href');
+                await link6.click();await page.waitForURL(origin+'/'+href6);await page.goBack();
+                if(!await g6.isVisible()||await g5.isVisible()||
+                   await page.locator('#recent-list .recent-link').getAttribute('href')!==href6)
+                  throw Error('Homepage actual Grade 6 exam link or saved state failed');
+                await page.locator('#recent-clear').click();
+                if(await page.locator('#recent-card').isVisible())throw Error('Homepage clear recent did not remove Grade 6');
+                await pick('grade-5').click();
+                if(await page.locator('#recent-list .recent-link').getAttribute('href')!==href5)
+                  throw Error('Homepage cleared another grade’s recent link');
+                await page.locator('#archive-open').click();
+                if(!await archive.isVisible()||!await g5.isVisible()||!await g6.isVisible()||
+                   await pick('all').getAttribute('aria-pressed')!=='true')
+                  throw Error('Homepage parent archive route failed');
+                await checkBounds(w+' parent view');
+              }
+              // A previously saved child grade must not break an existing direct engine lesson URL.
+              await pick('grade-5').click();await page.goto(origin+'/index.html#grade6-science-t1-l1');
+              await page.locator('#app #sit-1').waitFor({state:'visible',timeout:5000});
+              if(!await archive.isVisible())throw Error('Homepage stable grade 6 engine deep link hidden');
+              await resetLocal();await page.setViewportSize({width,height});await page.goto(origin+'/index.html');await page.reload();
+              console.log('homepage: fresh grade choice, separate grades, exam shortcuts during search, real pack links, per-grade local recent, clear, archive and stable deep link passed at 5 widths / dark and light');
+            }
+            await pick('all').click();
             const app=page.locator('#app');
             await app.locator('xpath=ancestor::details[1]/summary').click();
             for(const group of ['grade5','grade6']){
