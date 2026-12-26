@@ -123,6 +123,50 @@ try {
             const missing=expected.filter(src=>!scripts.includes(src));
             if(missing.length) throw Error('Homepage is missing lesson scripts: '+missing.join(', '));
           }
+          // Regression: click the actual explanation-card read-aloud control.
+          // These two packs exercise the shared template without slowing every page.
+          if(relative==='grade-5/english/packs/mid-year-explained.html'||relative==='grade-6/english/packs/mid-year-explained.html'){
+            await page.getByRole('tab').nth(1).click();
+            const card=page.locator('article.card:visible').first();
+            await card.waitFor();
+            await page.evaluate(()=>{
+              window.__spokenForTest=[];
+              window.SpeechSynthesisUtterance=function(text){this.text=text;};
+              Object.defineProperty(window,'speechSynthesis',{configurable:true,value:{
+                cancel(){window.__spokenForTest=[];},
+                speak(u){window.__spokenForTest.push({text:u.text,lang:u.lang});}
+              }});
+            });
+            const read=card.getByRole('button',{name:'Read this card aloud',exact:true});
+            await read.click();
+            const baseline=await page.evaluate(()=>window.__spokenForTest);
+            if(!baseline.length) throw Error(file+' no speech for standard card');
+            await card.evaluate(e=>e.insertAdjacentHTML('beforeend',`
+              <p>ORDINARY_EN <span lang="ar">عربي واضح</span> <span lang="de">Guten Morgen</span>.</p>
+              <details data-speech-test="closed"><summary>CLOSED_SUMMARY <span>NESTED_TITLE</span></summary><p>LEAK_CLOSED_BODY</p><summary>LEAK_SECOND_SUMMARY</summary></details>
+              <details open><summary>OPEN_SUMMARY</summary><p>OPEN_BODY</p><details><summary>INNER_SUMMARY</summary><p>LEAK_INNER_CLOSED</p></details><details open><summary>OPEN_INNER_SUMMARY</summary><p>OPEN_INNER_BODY</p></details></details>
+              <details><summary>OUTER_CLOSED_SUMMARY</summary><details open><summary>LEAK_OPEN_INSIDE_CLOSED_TITLE</summary><p>LEAK_OPEN_INSIDE_CLOSED_BODY</p></details></details>
+              <details>LEAK_NO_SUMMARY</details><details><p>LEAK_BEFORE_SUMMARY</p><summary>LATER_SUMMARY</summary><div>LEAK_AFTER_SUMMARY</div></details>
+              <p hidden>LEAK_HIDDEN</p><details open hidden><summary>LEAK_HIDDEN_DETAIL</summary><p>LEAK_HIDDEN_BODY</p></details>
+              <details><summary>VISIBLE_TITLE <span hidden>LEAK_HIDDEN_SUMMARY_TEXT</span></summary><div>LEAK_CLOSED_EXTRA_BODY</div></details>
+              <button>LEAK_BUTTON</button><span class="src">LEAK_CITATION</span><p>FINAL_ORDINARY</p>`));
+            await read.click();
+            let spoken=await page.evaluate(()=>window.__spokenForTest);
+            const joined=items=>items.map(x=>x.text).join('');
+            let speech=joined(spoken);
+            if(!speech.startsWith(joined(baseline))) throw Error(file+' changed ordinary card speech');
+            if(speech.includes('LEAK_')) throw Error(file+' spoke hidden answer: '+speech.match(/LEAK_[A-Z_]+/)?.[0]);
+            for(const token of ['ORDINARY_EN','CLOSED_SUMMARY','NESTED_TITLE','OPEN_SUMMARY','OPEN_BODY','INNER_SUMMARY','OPEN_INNER_SUMMARY','OPEN_INNER_BODY','OUTER_CLOSED_SUMMARY','LATER_SUMMARY','VISIBLE_TITLE','FINAL_ORDINARY']){
+              if(!speech.includes(token)) throw Error(file+' omitted visible speech: '+token);
+            }
+            if(!spoken.some(x=>x.lang==='ar-EG'&&x.text.includes('عربي واضح'))||!spoken.some(x=>x.lang==='de-DE'&&x.text.includes('Guten Morgen'))||!spoken.some(x=>x.lang==='en-GB'&&x.text.includes('ORDINARY_EN'))) throw Error(file+' changed speech language');
+            await card.locator('[data-speech-test="closed"] > summary').click();
+            await read.click();
+            spoken=await page.evaluate(()=>window.__spokenForTest);
+            speech=joined(spoken);
+            if(!speech.includes('LEAK_CLOSED_BODY')||speech.includes('LEAK_INNER_CLOSED')||speech.includes('LEAK_HIDDEN')) throw Error(file+' read-aloud did not respect changed disclosure state');
+            console.log(file+': read-aloud disclosure and language checks passed at '+width);
+          }
           const scored=page.locator('fieldset[data-item]');
           if(await scored.count()){
             const field=scored.first(), index=await field.getAttribute('data-item');
