@@ -208,6 +208,92 @@ try {
             const missing=expected.filter(src=>!scripts.includes(src));
             if(missing.length) throw Error('Homepage is missing lesson scripts: '+missing.join(', '));
           }
+          // Shared explained-pack design: every actual part opens from the compact selector.
+          // Exercise all canonical template outputs at five sizes and both themes without
+          // changing score/answer state. Existing focused answer and speech regressions follow.
+          if(width===390 && await page.locator('#part-select').count()){
+            const match=fs.readFileSync(file,'utf8').match(/var DATA=(.*?);\n/);
+            if(!match)throw Error(file+' missing explained page data');
+            const data=JSON.parse(match[1]),select=page.locator('#part-select'),tabs=page.getByRole('tab');
+            const expectedIds=['start',...data.tabs.map(t=>t.id),'notes'];
+            if(await select.locator('option').count()!==expectedIds.length||await tabs.count()!==expectedIds.length)
+              throw Error(file+' part selector does not match the actual parts');
+            if(await page.locator('.pack-home').getAttribute('href')!=='../../../index.html'||
+               new URL('../../../index.html',url).href!==origin+'/index.html')
+              throw Error(file+' Study Hub return does not resolve offline');
+            for(const [w,h] of [[360,640],[412,915],[601,962],[962,601],[1366,768]]){
+              await page.setViewportSize({width:w,height:h});
+              for(const dark of [false,true]){
+                if(await page.locator('body').evaluate(e=>e.classList.contains('dark'))!==dark)
+                  await page.locator('#theme').click();
+                for(let i=0;i<expectedIds.length;i++){
+                  await select.selectOption(String(i));
+                  const id=expectedIds[i],panel=page.locator('#panel-'+id);
+                  if(!await panel.isVisible()||await page.locator('#tab-'+id).getAttribute('aria-selected')!=='true'||
+                     await select.inputValue()!==String(i)||await page.locator('section[role=tabpanel].on').count()!==1)
+                    throw Error(file+' selector routed to the wrong part '+id);
+                  if(i>0&&i<expectedIds.length-1){
+                    const t=data.tabs[i-1];
+                    if(await panel.locator('article[data-learn-number]').count()!==t.cards.length)
+                      throw Error(file+' Learn cards missing '+id);
+                    if(t.quiz.length){
+                      const meter=panel.locator('.question-position');
+                      const values=await meter.evaluate(e=>[e.value,e.max]);
+                      if(values[0]!==1||values[1]!==t.quiz.length)
+                        throw Error(file+' question position meter incorrect '+id);
+                    }
+                  }
+                  const issue=await page.evaluate(()=>{
+                    if(document.documentElement.scrollWidth>innerWidth+1)return 'sideways scrolling';
+                    const rail=document.getElementById('tabs'),active=rail.querySelector('[aria-selected=true]');
+                    const a=active.getBoundingClientRect(),r=rail.getBoundingClientRect();
+                    if(a.left<r.left-1||a.right>r.right+1)return 'current tab not visible in tab rail';
+                    const ctl=document.getElementById('part-select').getBoundingClientRect();
+                    if(ctl.width<100||ctl.height<43||ctl.left<0||ctl.right>innerWidth+1)return 'part selector out of bounds';
+                    for(const c of document.querySelectorAll('section.on article.card')){
+                      const b=c.getBoundingClientRect();
+                      if(b.left<0||b.right>innerWidth+1)return 'Learn card out of bounds';
+                    }
+                    return '';
+                  });
+                  if(issue)throw Error(file+' '+id+' width '+w+' '+(dark?'dark':'light')+' '+issue);
+                }
+              }
+            }
+            await page.setViewportSize({width:360,height:640});
+            const firstQuiz=data.tabs.findIndex(t=>t.quiz.length>1);
+            if(firstQuiz>=0){
+              const tab=firstQuiz+1,id=expectedIds[tab],practice=page.locator('#practice-'+id);
+              await select.selectOption(String(tab));
+              await page.locator('#panel-'+id+' .jump').click();
+              await practice.getByRole('button',{name:'Next question',exact:true}).click();
+              if(await practice.locator('.question-position').evaluate(e=>e.value)!==2)
+                throw Error(file+' position indicator failed to advance');
+              await page.reload();
+              const saved=await page.evaluate(key=>JSON.parse(localStorage.getItem(key)),data.key);
+              if(saved.tab!==tab||saved.pos[id]!==1||Object.keys(saved.first).length!==0||
+                 await select.inputValue()!==String(tab)||await practice.locator('.question-position').evaluate(e=>e.value)!==2)
+                throw Error(file+' position/part persistence altered score data');
+              await practice.getByRole('button',{name:'Previous question',exact:true}).click();
+              if(await practice.locator('.question-position').evaluate(e=>e.value)!==1)
+                throw Error(file+' question position did not move back');
+            }
+            await select.selectOption('1');
+            await tabs.nth(1).focus();await page.keyboard.press('ArrowRight');
+            if(await select.inputValue()!=='2'||await tabs.nth(2).getAttribute('aria-selected')!=='true'||
+               !await tabs.nth(2).evaluate(e=>document.activeElement===e))throw Error(file+' keyboard tab rail failed');
+            await page.keyboard.press('Home');
+            if(await select.inputValue()!=='0')throw Error(file+' tab rail Home failed');
+            await page.keyboard.press('End');
+            if(await select.inputValue()!==String(expectedIds.length-1))throw Error(file+' tab rail End failed');
+            if(relative==='grade-5/english/packs/mid-year-explained.html'||relative==='grade-6/english/packs/mid-year-explained.html'){
+              await page.locator('.pack-home').click();await page.waitForURL(origin+'/index.html');await page.goBack();
+              if(await select.inputValue()!==String(expectedIds.length-1))throw Error(file+' actual Study Hub return/back lost saved part');
+            }
+            console.log(file+': '+data.tabs.length+' parts; all selector routes, numbered cards, active rail, 5 widths x 2 themes, keyboard, local position/persistence and hub link passed');
+            await page.evaluate(key=>localStorage.removeItem(key),data.key);
+            await page.setViewportSize({width,height});await page.reload();
+          }
           // Regression: click the actual explanation-card read-aloud control.
           // These two packs exercise the shared template without slowing every page.
           if(relative==='grade-5/english/packs/mid-year-explained.html'||relative==='grade-6/english/packs/mid-year-explained.html'){
