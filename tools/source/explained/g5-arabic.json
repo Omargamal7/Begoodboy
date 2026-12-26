@@ -1,0 +1,1023 @@
+{
+ "slug": "term-1-grammar-explained",
+ "outPath": "grade-5/arabic/packs/term-1-grammar-explained.html",
+ "grade": 5,
+ "profile": "jimmy",
+ "lang": "en",
+ "title": "Arabic grammar and spelling explained, Term 1 (Primary 5)",
+ "date": "2026-12-26",
+ "exam": "Arabic first-term exam: date not announced yet. This page explains every grammar and spelling rule in the Term 1 Arabic textbook; the school's revision sheet (16 December) asks about all of them.",
+ "intro": "<p>Three tabs: the object and its endings, the reason and adverbs of time and place, and hamza spelling. Each rule is shown in the book's own Arabic words, then explained in English with the book's examples.</p><p>The practice questions are the book's own choose-the-answer exercises. The school has not posted answers for them; each answer is worked out from the rule and the reason is given.</p>",
+ "sources": [
+  {
+   "id": "AB",
+   "path": "grade-5/arabic/B01-ministry-arabic-language-grade-5-t1.pdf",
+   "label": "Ministry Arabic textbook, Grade 5, Term 1"
+  }
+ ],
+ "tabs": [
+  {
+   "id": "object",
+   "title": "The object (al-maf'ul bihi)",
+   "learn": [
+    {
+     "h": "Subject and object",
+     "html": "<p>A verbal sentence has a verb and a subject (fa'il); the subject is marfu' (ends in damma). The book's rule for the object:</p><p><span lang=\"ar\" dir=\"rtl\">المفعولُ به: هُو الاسْمُ الذي يقعُ عليه فِعلُ الفاعلِ.</span></p><p>In English: the <b>object</b> is the noun that receives the subject's action. Ask: the subject did the action <b>to what?</b></p>",
+     "example": "<p>Book examples: <span lang=\"ar\" dir=\"rtl\">شكَرَ التلميذُ المُعلِّمَ.</span> (the pupil thanked the teacher): the teacher received the thanking, so <span lang=\"ar\" dir=\"rtl\">المُعلِّمَ</span> is the object. <span lang=\"ar\" dir=\"rtl\">سَقى الفَلَّاحُ الأرضَ.</span> → <span lang=\"ar\" dir=\"rtl\">الأرضَ</span>.</p>",
+     "src": [
+      {
+       "s": "AB",
+       "pdf": 16,
+       "printed": 15
+      }
+     ]
+    },
+    {
+     "h": "Singular and broken plural: fatha",
+     "html": "<p><span lang=\"ar\" dir=\"rtl\">المَفعُولُ به: هو الاسمُ الذي يقَعُ عليه فِعْلُ الفاعِلِ، وهو مَنْصُوبٌ دائمًا.</span></p><p><span lang=\"ar\" dir=\"rtl\">المَفْعولُ به: في حالتَيِ المُفرَدِ وجَمْعِ التكسيرِ علامةُ نَصْبِه الفَتْحةُ.</span></p><p>So a singular object or a broken-plural object ends in <b>fatha</b>.</p>",
+     "example": "<p>Book: <span lang=\"ar\" dir=\"rtl\">نشَرَتِ الصحيفةُ الخَبَرَ.</span> (singular) and <span lang=\"ar\" dir=\"rtl\">اشْترتِ الطَّالبةُ الأقلامَ من المَكْتبةِ.</span> (broken plural). Parsing model: <span lang=\"ar\" dir=\"rtl\">مفعول به منصوب، وعلامة نصبه الفتحة.</span></p>",
+     "src": [
+      {
+       "s": "AB",
+       "pdf": 31,
+       "printed": 30
+      },
+      {
+       "s": "AB",
+       "pdf": 32,
+       "printed": 31
+      }
+     ]
+    },
+    {
+     "h": "Sound feminine plural: kasra",
+     "html": "<p><span lang=\"ar\" dir=\"rtl\">جمْعُ المؤنَّثِ السالمُ إذا جاء مَفْعولًا به في الجُملةِ؛ فإنَّ علامةَ نَصْبِه تكُونُ الكَسْرةَ.</span></p><p>A sound feminine plural (ending in <span lang=\"ar\" dir=\"rtl\">ـات</span>) used as an object ends in <b>kasra</b>, not fatha.</p>",
+     "example": "<p>Book: <span lang=\"ar\" dir=\"rtl\">يسقِي الفلَّاحُ النباتاتِ.</span> Careful: the same word as a <b>subject</b> ends in damma: <span lang=\"ar\" dir=\"rtl\">تتنافَسُ</span> … <span lang=\"ar\" dir=\"rtl\">المُتسابِقاتُ</span>. The book's warning: <span lang=\"ar\" dir=\"rtl\">قبل ضبط آخِرِ الكلمة يجب أن تُحدِّد موقعها (فاعلًا – مَفْعولًا به...).</span></p>",
+     "src": [
+      {
+       "s": "AB",
+       "pdf": 62,
+       "printed": 61
+      },
+      {
+       "s": "AB",
+       "pdf": 63,
+       "printed": 62
+      }
+     ]
+    },
+    {
+     "h": "Dual and sound masculine plural: ya'",
+     "html": "<p><span lang=\"ar\" dir=\"rtl\">عَلامةُ نَصْبِ المفعولِ به المثنَّى: الياءُ.</span></p><p><span lang=\"ar\" dir=\"rtl\">علامةُ نَصْبِ المفعولِ به جمعِ المذكرِ السَّالمِ: الياءُ.</span></p><p>The dual object ends in <span lang=\"ar\" dir=\"rtl\">ـيْنِ</span> and the masculine plural object in <span lang=\"ar\" dir=\"rtl\">ـينَ</span>. As subjects they end in <span lang=\"ar\" dir=\"rtl\">ـانِ</span> and <span lang=\"ar\" dir=\"rtl\">ـونَ</span>.</p>",
+     "example": "<p>Book: <span lang=\"ar\" dir=\"rtl\">سلَّمَ ساعي البريدِ الرسالتَيْنِ.</span> (dual) and <span lang=\"ar\" dir=\"rtl\">كافَأَ المديرُ العامِلِينَ.</span> (masculine plural). Parsing model: <span lang=\"ar\" dir=\"rtl\">مفعول به منصوب، وعلامة نصبه الياء؛ لأنه جمع مذكر سالم.</span></p>",
+     "src": [
+      {
+       "s": "AB",
+       "pdf": 77,
+       "printed": 76
+      },
+      {
+       "s": "AB",
+       "pdf": 78,
+       "printed": 77
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "ob-1",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">وضَعَ المُعلِّمُ … على الطاوِلةِ.</span>",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">الكِتابُ</span>",
+      "<span lang=\"ar\" dir=\"rtl\">الكِتابِ</span>",
+      "<span lang=\"ar\" dir=\"rtl\">الكِتابَ</span>"
+     ],
+     "answer": 2,
+     "why": "Singular object → fatha.",
+     "card": 1,
+     "src": [
+      {
+       "s": "AB",
+       "pdf": 31,
+       "printed": 30
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "ob-2",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">أكَلَ الطِّفلُ ….</span>",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">التفَّاحَ</span>",
+      "<span lang=\"ar\" dir=\"rtl\">التفَّاحِ</span>",
+      "<span lang=\"ar\" dir=\"rtl\">التفَّاحُ</span>"
+     ],
+     "answer": 0,
+     "why": "Object → fatha.",
+     "card": 1,
+     "src": [
+      {
+       "s": "AB",
+       "pdf": 31,
+       "printed": 30
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "ob-3",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">زارَ السيَّاحُ … المِصْريَّة.</span>",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">المَتاحِفُ</span>",
+      "<span lang=\"ar\" dir=\"rtl\">المَتاحِفَ</span>",
+      "<span lang=\"ar\" dir=\"rtl\">المَتاحِفِ</span>"
+     ],
+     "answer": 1,
+     "why": "Broken plural object → fatha.",
+     "card": 1,
+     "src": [
+      {
+       "s": "AB",
+       "pdf": 31,
+       "printed": 30
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "ob-4",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">قَابَلَ عادِلٌ … في النادي.</span>",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">الأصدقاءُ</span>",
+      "<span lang=\"ar\" dir=\"rtl\">الأصدقاءَ</span>",
+      "<span lang=\"ar\" dir=\"rtl\">الأصدقاءِ</span>"
+     ],
+     "answer": 1,
+     "why": "Broken plural object → fatha.",
+     "card": 1,
+     "src": [
+      {
+       "s": "AB",
+       "pdf": 31,
+       "printed": 30
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "ob-5",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">تحكِي الجَدَّةُ …</span>",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">الحِكاياتُ</span>",
+      "<span lang=\"ar\" dir=\"rtl\">الحِكاياتِ</span>"
+     ],
+     "answer": 1,
+     "why": "Sound feminine plural object → kasra.",
+     "card": 2,
+     "src": [
+      {
+       "s": "AB",
+       "pdf": 62,
+       "printed": 61
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "ob-6",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">طَهَا الطبَّاخُ …</span>",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">الدجاجاتُ</span>",
+      "<span lang=\"ar\" dir=\"rtl\">الدجاجاتِ</span>"
+     ],
+     "answer": 1,
+     "why": "Sound feminine plural object → kasra.",
+     "card": 2,
+     "src": [
+      {
+       "s": "AB",
+       "pdf": 62,
+       "printed": 61
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "ob-7",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">تُنظِّفُ … الطَّاوِلاتِ.</span>",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">العاملاتُ</span>",
+      "<span lang=\"ar\" dir=\"rtl\">العاملاتِ</span>"
+     ],
+     "answer": 0,
+     "why": "Trap: here the gap is the <b>subject</b> (the women workers clean the tables), so it takes damma.",
+     "card": 2,
+     "src": [
+      {
+       "s": "AB",
+       "pdf": 62,
+       "printed": 61
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "ob-8",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">احتَرَمَ السائِقُ … المرورِ.</span>",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">إشاراتُ</span>",
+      "<span lang=\"ar\" dir=\"rtl\">إشاراتِ</span>"
+     ],
+     "answer": 1,
+     "why": "Object, sound feminine plural → kasra.",
+     "card": 2,
+     "src": [
+      {
+       "s": "AB",
+       "pdf": 62,
+       "printed": 61
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "ob-9",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">أعجَبَ العَرْضُ المَسْرحيُّ …</span>",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">المُتفرِّجونَ</span>",
+      "<span lang=\"ar\" dir=\"rtl\">المُتفرِّجِينَ</span>"
+     ],
+     "answer": 1,
+     "why": "The show pleased the spectators: they are the object → ya' (ـينَ).",
+     "card": 3,
+     "src": [
+      {
+       "s": "AB",
+       "pdf": 78,
+       "printed": 77
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "ob-10",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">اسْتعارَ آدَمُ … من مَكتبةِ المدرسةِ.</span>",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">كِتابانِ</span>",
+      "<span lang=\"ar\" dir=\"rtl\">كتابَيْنِ</span>"
+     ],
+     "answer": 1,
+     "why": "Dual object → ya' (ـيْنِ).",
+     "card": 3,
+     "src": [
+      {
+       "s": "AB",
+       "pdf": 78,
+       "printed": 77
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "ob-11",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">تَحْضُرُ … في المَوْعِدِ المُحدَّدِ دائمًا.</span>",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">المُوظَّفتانِ</span>",
+      "<span lang=\"ar\" dir=\"rtl\">المُوظَّفتَيْنِ</span>"
+     ],
+     "answer": 0,
+     "why": "Trap: the two employees are the subject (they attend), so ـانِ.",
+     "card": 3,
+     "src": [
+      {
+       "s": "AB",
+       "pdf": 78,
+       "printed": 77
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "ob-12",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">هنَّأَ المُدِيرُ … بِالمصنَعِ بمناسبةِ عيدِ العُمَّالِ.</span>",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">العَامِلونَ</span>",
+      "<span lang=\"ar\" dir=\"rtl\">العَامِلِينَ</span>"
+     ],
+     "answer": 1,
+     "why": "Object, masculine plural → ـينَ.",
+     "card": 3,
+     "src": [
+      {
+       "s": "AB",
+       "pdf": 78,
+       "printed": 77
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "ob-13",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">رسَمَ الفنَّانُ … جميلتَيْنِ.</span>",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">لَوْحتانِ</span>",
+      "<span lang=\"ar\" dir=\"rtl\">لَوحتَيْنِ</span>"
+     ],
+     "answer": 1,
+     "why": "Dual object → ـيْنِ.",
+     "card": 3,
+     "src": [
+      {
+       "s": "AB",
+       "pdf": 78,
+       "printed": 77
+      }
+     ],
+     "key": "book"
+    }
+   ]
+  },
+  {
+   "id": "purpose",
+   "title": "Purpose and adverbs of time and place",
+   "learn": [
+    {
+     "h": "Al-maf'ul li-ajlihi: the reason",
+     "html": "<p><span lang=\"ar\" dir=\"rtl\">المفْعولُ لأجلِه: اسْمٌ مَنصوبٌ يُبيِّنُ سببَ حُدوثِ الفِعْلِ.</span></p><p>It answers <b>why?</b> (<span lang=\"ar\" dir=\"rtl\">لماذا</span>). It is a noun ending in fatha (usually tanween fath: <span lang=\"ar\" dir=\"rtl\">حُبًّا</span>, <span lang=\"ar\" dir=\"rtl\">تشجيعًا</span>).</p>",
+     "example": "<p>Book: <span lang=\"ar\" dir=\"rtl\">يجتهِدُ التلميذُ في دراستِه رغبةً في النجاحِ.</span> Why does he work hard? <span lang=\"ar\" dir=\"rtl\">رغبةً</span> (out of a wish to succeed). Parsing model: <span lang=\"ar\" dir=\"rtl\">مفعول لأجله منصوب، وعلامة نصبه الفتحة.</span></p>",
+     "src": [
+      {
+       "s": "AB",
+       "pdf": 108,
+       "printed": 107
+      },
+      {
+       "s": "AB",
+       "pdf": 109,
+       "printed": 108
+      }
+     ]
+    },
+    {
+     "h": "Adverbs of time and place (zarf)",
+     "html": "<p><span lang=\"ar\" dir=\"rtl\">ظرْفُ الزمانِ: اسمٌ منصوبٌ يُبيِّنُ زمانَ حُدوثِ الفِعلِ، مِثلَ: (يومًا – ليلًا – شتاءً... إلخ).</span></p><p><span lang=\"ar\" dir=\"rtl\">ظرْفُ المكانِ: اسمٌ منصوبٌ يُبيِّنُ مكانَ حُدوثِ الفِعلِ، مِثلَ: (فوقَ – شمالَ – داخِلَ... إلخ).</span></p><p>Ask <b>when?</b> (<span lang=\"ar\" dir=\"rtl\">متى</span>) for time and <b>where?</b> (<span lang=\"ar\" dir=\"rtl\">أين</span>) for place. Both end in fatha.</p>",
+     "example": "<p>Book: <span lang=\"ar\" dir=\"rtl\">استَمَعْنا إلى الأُغنِيَةِ مساءً.</span> (time) and <span lang=\"ar\" dir=\"rtl\">وقَفْتُ أمامَ محلِّ الزُّهورِ.</span> (place).</p>",
+     "src": [
+      {
+       "s": "AB",
+       "pdf": 123,
+       "printed": 122
+      },
+      {
+       "s": "AB",
+       "pdf": 124,
+       "printed": 123
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "pu-1",
+     "type": "mcq",
+     "q": "Which word is the maf'ul li-ajlihi? <span lang=\"ar\" dir=\"rtl\">زُرْتُ مهرجانَ الفُنونِ حُبًّا في المُوسيقَى.</span>",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">مهرجانَ</span>",
+      "<span lang=\"ar\" dir=\"rtl\">حُبًّا</span>",
+      "<span lang=\"ar\" dir=\"rtl\">المُوسيقَى</span>"
+     ],
+     "answer": 1,
+     "why": "Why did I visit? Out of love: حُبًّا.",
+     "card": 0,
+     "src": [
+      {
+       "s": "AB",
+       "pdf": 108,
+       "printed": 107
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "pu-2",
+     "type": "mcq",
+     "q": "Which word is the maf'ul li-ajlihi? <span lang=\"ar\" dir=\"rtl\">صفَّقَ الجُمهورُ للعازِفين تشجيعًا لهم.</span>",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">الجُمهورُ</span>",
+      "<span lang=\"ar\" dir=\"rtl\">للعازِفين</span>",
+      "<span lang=\"ar\" dir=\"rtl\">تشجيعًا</span>"
+     ],
+     "answer": 2,
+     "why": "Why did they clap? To encourage: تشجيعًا.",
+     "card": 0,
+     "src": [
+      {
+       "s": "AB",
+       "pdf": 108,
+       "printed": 107
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "pu-3",
+     "type": "mcq",
+     "q": "Which word is the maf'ul li-ajlihi? <span lang=\"ar\" dir=\"rtl\">يستأذِنُ التلاميذُ من مُعلِّمِهم احترامًا له.</span>",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">التلاميذُ</span>",
+      "<span lang=\"ar\" dir=\"rtl\">مُعلِّمِهم</span>",
+      "<span lang=\"ar\" dir=\"rtl\">احترامًا</span>"
+     ],
+     "answer": 2,
+     "why": "Why do they ask permission? Out of respect.",
+     "card": 0,
+     "src": [
+      {
+       "s": "AB",
+       "pdf": 108,
+       "printed": 107
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "pu-4",
+     "type": "mcq",
+     "q": "Which word is the maf'ul li-ajlihi? <span lang=\"ar\" dir=\"rtl\">انتَبِهْ إلى إشاراتِ المرورِ حِرصًا على سلامتِك.</span>",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">إشاراتِ</span>",
+      "<span lang=\"ar\" dir=\"rtl\">حِرصًا</span>",
+      "<span lang=\"ar\" dir=\"rtl\">سلامتِك</span>"
+     ],
+     "answer": 1,
+     "why": "Why pay attention? Out of care for your safety.",
+     "card": 0,
+     "src": [
+      {
+       "s": "AB",
+       "pdf": 108,
+       "printed": 107
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "pu-5",
+     "type": "mcq",
+     "q": "In <span lang=\"ar\" dir=\"rtl\">يُحِبُّ الأطفالُ <u>الاستماع</u> لزقزقةِ العَصافيرِ. ........................................</span> the word <span lang=\"ar\" dir=\"rtl\">الاستماع</span> is …",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">مفعول به</span>",
+      "<span lang=\"ar\" dir=\"rtl\">مفعول لأجله</span>"
+     ],
+     "answer": 0,
+     "why": "Trap: the children love <i>listening</i>; it receives the action (what do they love?), so it is an object, not a reason.",
+     "card": 0,
+     "src": [
+      {
+       "s": "AB",
+       "pdf": 109,
+       "printed": 108
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "pu-6",
+     "type": "mcq",
+     "q": "In <span lang=\"ar\" dir=\"rtl\">جرى اللصُّ <u>خوفًا</u> من الشُّرطيِّ. ........................................</span> the word <span lang=\"ar\" dir=\"rtl\">خوفًا</span> is …",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">مفعول به</span>",
+      "<span lang=\"ar\" dir=\"rtl\">مفعول لأجله</span>"
+     ],
+     "answer": 1,
+     "why": "Why did the thief run? Out of fear.",
+     "card": 0,
+     "src": [
+      {
+       "s": "AB",
+       "pdf": 109,
+       "printed": 108
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "pu-7",
+     "type": "mcq",
+     "q": "In <span lang=\"ar\" dir=\"rtl\">يعودُ الأبُ من عمَلِه مساءً.</span> the word <span lang=\"ar\" dir=\"rtl\">مساءً</span> is …",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">ظرف زمان</span>",
+      "<span lang=\"ar\" dir=\"rtl\">ظرف مكان</span>"
+     ],
+     "answer": 0,
+     "why": "When does he come back? In the evening: time.",
+     "card": 1,
+     "src": [
+      {
+       "s": "AB",
+       "pdf": 123,
+       "printed": 122
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "pu-8",
+     "type": "mcq",
+     "q": "In <span lang=\"ar\" dir=\"rtl\">بَنَى العُصفورُ عُشَّه بينَ الأغصانِ.</span> the word <span lang=\"ar\" dir=\"rtl\">بينَ</span> is …",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">ظرف زمان</span>",
+      "<span lang=\"ar\" dir=\"rtl\">ظرف مكان</span>"
+     ],
+     "answer": 1,
+     "why": "Where did it build its nest? Between the branches: place.",
+     "card": 1,
+     "src": [
+      {
+       "s": "AB",
+       "pdf": 123,
+       "printed": 122
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "pu-9",
+     "type": "mcq",
+     "q": "In <span lang=\"ar\" dir=\"rtl\">يقَعُ البحْرُ الأحمرُ شرقًا.</span> the word <span lang=\"ar\" dir=\"rtl\">شرقًا</span> is …",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">ظرف زمان</span>",
+      "<span lang=\"ar\" dir=\"rtl\">ظرف مكان</span>"
+     ],
+     "answer": 1,
+     "why": "Where is the Red Sea? East: place.",
+     "card": 1,
+     "src": [
+      {
+       "s": "AB",
+       "pdf": 123,
+       "printed": 122
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "pu-10",
+     "type": "mcq",
+     "q": "In <span lang=\"ar\" dir=\"rtl\">يُسافِرُ السُّياحُ إلى أُسوانَ شِتاءً.</span> the word <span lang=\"ar\" dir=\"rtl\">شِتاءً</span> is …",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">ظرف زمان</span>",
+      "<span lang=\"ar\" dir=\"rtl\">ظرف مكان</span>"
+     ],
+     "answer": 0,
+     "why": "When do tourists travel? In winter: time.",
+     "card": 1,
+     "src": [
+      {
+       "s": "AB",
+       "pdf": 123,
+       "printed": 122
+      }
+     ],
+     "key": "book"
+    }
+   ]
+  },
+  {
+   "id": "hamza",
+   "title": "Spelling: hamza and alif",
+   "learn": [
+    {
+     "h": "Hamzat al-qat' and alif al-wasl",
+     "html": "<p><span lang=\"ar\" dir=\"rtl\">همزةُ القَطْعِ: تُكتَبُ ألِفًا فوقَها أو تحتَها همْزةٌ، وتُنطَقُ</span> <span lang=\"ar\" dir=\"rtl\">في بِدايةِ الكلامِ، مِثلَ: (أحمد)، وفي وَسَطِه، مِثلَ: (حضَرَ أحمَدُ).</span></p><p><span lang=\"ar\" dir=\"rtl\">ألِفُ الوَصْلِ: تُكتَبُ ألِفًا بدونِ همْزةٍ، وتُنطَقُ في بِدايةِ الكلامِ، مِثلَ: (استَمِعْ)، ولا تُنطَقُ في وَسَطِه، مِثلَ:</span></p><p>Trick from the book: put <span lang=\"ar\" dir=\"rtl\">و</span> before the word. If you still say the hamza, it is hamzat al-qat' (write <span lang=\"ar\" dir=\"rtl\">أ</span> or <span lang=\"ar\" dir=\"rtl\">إ</span>); if it disappears, it is alif al-wasl (write <span lang=\"ar\" dir=\"rtl\">ا</span>).</p>",
+     "example": "<p>Book words: <span lang=\"ar\" dir=\"rtl\">إِجَابة</span>, <span lang=\"ar\" dir=\"rtl\">أَلَّف</span>, <span lang=\"ar\" dir=\"rtl\">إِيمان</span>, <span lang=\"ar\" dir=\"rtl\">أَب</span> have hamzat al-qat'; <span lang=\"ar\" dir=\"rtl\">اسْتِعْداد</span>, <span lang=\"ar\" dir=\"rtl\">انْطَلَقَ</span>, <span lang=\"ar\" dir=\"rtl\">اسْتمَرَّ</span>, <span lang=\"ar\" dir=\"rtl\">انْدِفاع</span> have alif al-wasl.</p>",
+     "src": [
+      {
+       "s": "AB",
+       "pdf": 18,
+       "printed": 17
+      },
+      {
+       "s": "AB",
+       "pdf": 33,
+       "printed": 32
+      }
+     ]
+    },
+    {
+     "h": "A final hamza on the line",
+     "html": "<p><span lang=\"ar\" dir=\"rtl\">الهمزةُ المُتطرِّفةُ: هي الهمزةُ التي تُكتَبُ في آخِرِ الكلِمةِ.</span></p><p><span lang=\"ar\" dir=\"rtl\">تُكتَبُ الهمزةُ المُتطرِّفةُ على السطرِ إذا سبَقَها حَرْفٌ ساكِنٌ، سواءٌ كانَ (صحيحًا أو مَدًّا).</span></p><p>Remember: the long vowels (alif, waw, ya') count as sukun letters.</p>",
+     "example": "<p>Book: after a sukun: <span lang=\"ar\" dir=\"rtl\">دِفْء</span>, <span lang=\"ar\" dir=\"rtl\">جُزْء</span>; after a long vowel: <span lang=\"ar\" dir=\"rtl\">سَمَاء</span>, <span lang=\"ar\" dir=\"rtl\">وُضُوء</span>, <span lang=\"ar\" dir=\"rtl\">جَرِيء</span>.</p>",
+     "src": [
+      {
+       "s": "AB",
+       "pdf": 64,
+       "printed": 63
+      },
+      {
+       "s": "AB",
+       "pdf": 79,
+       "printed": 78
+      }
+     ]
+    },
+    {
+     "h": "A final hamza on alif",
+     "html": "<p><span lang=\"ar\" dir=\"rtl\">تُكتَبُ الهمزةُ المتطرِّفةُ على الألِفِ إذا سُبِقت بحرفٍ مفتوحٍ.</span></p><p>If the letter before the final hamza has <b>fatha</b>, write <span lang=\"ar\" dir=\"rtl\">أ</span>.</p>",
+     "example": "<p>Book: <span lang=\"ar\" dir=\"rtl\">أخَطَأ</span>, <span lang=\"ar\" dir=\"rtl\">بَدَأ</span>, <span lang=\"ar\" dir=\"rtl\">كَافَأ</span>.</p>",
+     "src": [
+      {
+       "s": "AB",
+       "pdf": 110,
+       "printed": 109
+      },
+      {
+       "s": "AB",
+       "pdf": 125,
+       "printed": 124
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "hz-1",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">اشتَرَيْتُ حاسُوبًا، ثم … في الدِّراسةِ.</span>",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">استخدَمْتُه</span>",
+      "<span lang=\"ar\" dir=\"rtl\">إستخدَمْتُه</span>"
+     ],
+     "answer": 0,
+     "why": "Put و before it: واستخدمته, the hamza is not said, so alif al-wasl: ا.",
+     "card": 0,
+     "src": [
+      {
+       "s": "AB",
+       "pdf": 33,
+       "printed": 32
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "hz-2",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">… في العَمَلِ يُؤدِّي إلى الفَشَلِ.</span>",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">الاهْمال</span>",
+      "<span lang=\"ar\" dir=\"rtl\">الإهْمال</span>"
+     ],
+     "answer": 1,
+     "why": "والإهمال: the hamza is still said, so hamzat al-qat' under the alif.",
+     "card": 0,
+     "src": [
+      {
+       "s": "AB",
+       "pdf": 33,
+       "printed": 32
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "hz-3",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">يجِبُ على … أنْ يهتَمَّ بنَظافةِ المِياهِ.</span>",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">الإنْسان</span>",
+      "<span lang=\"ar\" dir=\"rtl\">الانسان</span>"
+     ],
+     "answer": 0,
+     "why": "والإنسان: the hamza is said, so إ.",
+     "card": 0,
+     "src": [
+      {
+       "s": "AB",
+       "pdf": 33,
+       "printed": 32
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "hz-4",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">تعلَّمْ كيفيةَ … على البِيئةِ.</span>",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">ألحِفاظ</span>",
+      "<span lang=\"ar\" dir=\"rtl\">الحِفاظ</span>"
+     ],
+     "answer": 1,
+     "why": "ال is alif al-wasl; it never takes a hamza.",
+     "card": 0,
+     "src": [
+      {
+       "s": "AB",
+       "pdf": 33,
+       "printed": 32
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "hz-5",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">انتظَرْنا كثيرًا قَبْلَ … المُباراةِ.</span>",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">بَدْؤ</span>",
+      "<span lang=\"ar\" dir=\"rtl\">بَدْء</span>",
+      "<span lang=\"ar\" dir=\"rtl\">بَدْأ</span>"
+     ],
+     "answer": 1,
+     "why": "The letter before the final hamza (د) has sukun, so the hamza sits on the line.",
+     "card": 1,
+     "src": [
+      {
+       "s": "AB",
+       "pdf": 64,
+       "printed": 63
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "hz-6",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">الكُوبُ … بالماءِ.</span>",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">مَملُوئ</span>",
+      "<span lang=\"ar\" dir=\"rtl\">مَملُوء</span>",
+      "<span lang=\"ar\" dir=\"rtl\">مَملُوؤ</span>"
+     ],
+     "answer": 1,
+     "why": "Before the hamza is a long waw (a sukun letter): on the line.",
+     "card": 1,
+     "src": [
+      {
+       "s": "AB",
+       "pdf": 64,
+       "printed": 63
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "hz-7",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">فِكرةُ الجُنْديِّ أحمد إدريس تدُلُّ على …</span>",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">الذَّكَائ</span>",
+      "<span lang=\"ar\" dir=\"rtl\">الذَّكَاأ</span>",
+      "<span lang=\"ar\" dir=\"rtl\">الذَّكَاء</span>"
+     ],
+     "answer": 2,
+     "why": "Before it is a long alif: on the line.",
+     "card": 1,
+     "src": [
+      {
+       "s": "AB",
+       "pdf": 64,
+       "printed": 63
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "hz-8",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">ما هذا … الذي تحمِلُه بينَ يدَيْكَ؟</span>",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">الشَّيْؤ</span>",
+      "<span lang=\"ar\" dir=\"rtl\">الشَّيْء</span>",
+      "<span lang=\"ar\" dir=\"rtl\">الشَّيْئ</span>"
+     ],
+     "answer": 1,
+     "why": "Before it is ي with sukun: on the line.",
+     "card": 1,
+     "src": [
+      {
+       "s": "AB",
+       "pdf": 64,
+       "printed": 63
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "hz-9",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">تنخفضُ درجاتُ الحرارةِ في …</span>",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">الشِّتأ</span>",
+      "<span lang=\"ar\" dir=\"rtl\">الشِّتاء</span>"
+     ],
+     "answer": 1,
+     "why": "Long alif before the hamza: on the line.",
+     "card": 1,
+     "src": [
+      {
+       "s": "AB",
+       "pdf": 79,
+       "printed": 78
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "hz-10",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">… القمرُ السماءَ ليلًا.</span>",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">يُضِيء</span>",
+      "<span lang=\"ar\" dir=\"rtl\">يُضِيؤ</span>"
+     ],
+     "answer": 0,
+     "why": "Long ya' before the hamza: on the line.",
+     "card": 1,
+     "src": [
+      {
+       "s": "AB",
+       "pdf": 79,
+       "printed": 78
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "hz-11",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">… السُّؤالَ جيِّدًا قبلَ أن تُجيبَ.</span>",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">اقْرَأ</span>",
+      "<span lang=\"ar\" dir=\"rtl\">اقْرَء</span>",
+      "<span lang=\"ar\" dir=\"rtl\">اقْرَئ</span>"
+     ],
+     "answer": 0,
+     "why": "ر has fatha, so the final hamza sits on alif.",
+     "card": 2,
+     "src": [
+      {
+       "s": "AB",
+       "pdf": 125,
+       "printed": 124
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "hz-12",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">الكَسولُ … في أداءِ واجباتِه.</span>",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">يتَباطَؤ</span>",
+      "<span lang=\"ar\" dir=\"rtl\">يتَباطء</span>",
+      "<span lang=\"ar\" dir=\"rtl\">يتَباطَأ</span>"
+     ],
+     "answer": 2,
+     "why": "ط has fatha: on alif.",
+     "card": 2,
+     "src": [
+      {
+       "s": "AB",
+       "pdf": 125,
+       "printed": 124
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "hz-13",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">… جنودُنَا العدُوَّ في حربِ ١٩٧٣.</span>",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">فاجَء</span>",
+      "<span lang=\"ar\" dir=\"rtl\">فاجَأ</span>",
+      "<span lang=\"ar\" dir=\"rtl\">فاجَؤ</span>"
+     ],
+     "answer": 1,
+     "why": "ج has fatha: on alif.",
+     "card": 2,
+     "src": [
+      {
+       "s": "AB",
+       "pdf": 125,
+       "printed": 124
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "hz-14",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">صوَّبَ المُعلِّمُ …</span>",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">الخَطَأ</span>",
+      "<span lang=\"ar\" dir=\"rtl\">الخَطَء</span>",
+      "<span lang=\"ar\" dir=\"rtl\">الخَطَئ</span>"
+     ],
+     "answer": 0,
+     "why": "ط has fatha: on alif.",
+     "card": 2,
+     "src": [
+      {
+       "s": "AB",
+       "pdf": 125,
+       "printed": 124
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "hz-15",
+     "type": "tf",
+     "q": "Spelled correctly? <span lang=\"ar\" dir=\"rtl\">تبَدَءُ السَّنةُ الدِّراسيَّةُ في شهْرِ سبتمبر.</span>",
+     "answer": false,
+     "why": "د has fatha, so the hamza must sit on alif: تبدأُ.",
+     "card": 2,
+     "src": [
+      {
+       "s": "AB",
+       "pdf": 125,
+       "printed": 124
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "hz-16",
+     "type": "tf",
+     "q": "Spelled correctly? <span lang=\"ar\" dir=\"rtl\">المسرحُ امْتَلأَ بالجُمهورِ لمُشاهدةِ المسرحيَّةِ.</span>",
+     "answer": true,
+     "why": "ل has fatha and the hamza is on alif: correct.",
+     "card": 2,
+     "src": [
+      {
+       "s": "AB",
+       "pdf": 125,
+       "printed": 124
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "hz-17",
+     "type": "tf",
+     "q": "Spelled correctly? <span lang=\"ar\" dir=\"rtl\">الطُّيورُ تلْجَؤ إلى الهجرةِ؛ لتهرُبَ من البُرودةِ.</span>",
+     "answer": false,
+     "why": "ج has fatha, so it should be تلجأ.",
+     "card": 2,
+     "src": [
+      {
+       "s": "AB",
+       "pdf": 125,
+       "printed": 124
+      }
+     ],
+     "key": "book"
+    },
+    {
+     "id": "hz-18",
+     "type": "tf",
+     "q": "Spelled correctly? <span lang=\"ar\" dir=\"rtl\">أطفَأَ أحمدُ مِصباحَ غُرفَتِه قبل النَّوْمِ.</span>",
+     "answer": true,
+     "why": "ف has fatha and the hamza is on alif: correct.",
+     "card": 2,
+     "src": [
+      {
+       "s": "AB",
+       "pdf": 125,
+       "printed": 124
+      }
+     ],
+     "key": "book"
+    }
+   ]
+  }
+ ],
+ "parentNotes": "<p><b>How this page was made.</b> Every Arabic rule, example and question is copied from the reviewed transcript of the Ministry Arabic textbook (printed page = PDF page − 1). The answers are worked out from the book's own rule on the same page (marked <i>book</i>); the school has not posted textbook answers.</p><p><b>Lesson-by-lesson practice</b> of the whole revision sheet (reading passages, poems, writing) is in the Term 1 review pack and in Nile City.</p>",
+ "related": [
+  {
+   "href": "term-1-review.html",
+   "label": "Term 1 review practice pack (the whole revision sheet)"
+  },
+  {
+   "href": "maful-li-ajlih-practice.html",
+   "label": "Maf'ul li-ajlihi practice"
+  }
+ ]
+}
