@@ -236,6 +236,28 @@ try {
                     const t=data.tabs[i-1];
                     if(await panel.locator('article[data-learn-number]').count()!==t.cards.length)
                       throw Error(file+' Learn cards missing '+id);
+                    const expectedVisuals=t.cards.flatMap(c=>Array.from((c.html+c.example).matchAll(/data-teaching-visual="([^"]+)"/g),m=>m[1]));
+                    const figures=panel.locator('figure[data-teaching-visual]');
+                    if(await figures.count()!==expectedVisuals.length)throw Error(file+' teaching visual count '+id);
+                    const actualIds=await figures.evaluateAll(items=>items.map(f=>f.dataset.teachingVisual));
+                    if(JSON.stringify(actualIds)!==JSON.stringify(expectedVisuals))throw Error(file+' teaching visual IDs not source-matched '+id);
+                    const graphicProblem=await figures.evaluateAll(items=>{
+                      for(const f of items){
+                        const b=f.getBoundingClientRect();
+                        if(b.width<120||b.height<80||f.scrollWidth>f.clientWidth+1||b.left<0||b.right>innerWidth+1)
+                          return 'figure out of bounds '+f.dataset.teachingVisual;
+                        if(!f.querySelector('figcaption')?.textContent.trim()||
+                           f.dataset.verifiedBy!=='image'||!f.dataset.sourcePage)
+                          return 'missing caption or verified source '+f.dataset.teachingVisual;
+                        for(const svg of f.querySelectorAll('svg')){
+                          const r=svg.getBoundingClientRect();
+                          if(r.width<100||r.height<50||r.left<b.left-1||r.right>b.right+1)
+                            return 'SVG out of figure bounds '+f.dataset.teachingVisual;
+                        }
+                      }
+                      return '';
+                    });
+                    if(graphicProblem)throw Error(file+' '+w+' '+graphicProblem);
                     if(t.quiz.length){
                       const meter=panel.locator('.question-position');
                       const values=await meter.evaluate(e=>[e.value,e.max]);
@@ -290,7 +312,39 @@ try {
               await page.locator('.pack-home').click();await page.waitForURL(origin+'/index.html');await page.goBack();
               if(await select.inputValue()!==String(expectedIds.length-1))throw Error(file+' actual Study Hub return/back lost saved part');
             }
-            console.log(file+': '+data.tabs.length+' parts; all selector routes, numbered cards, active rail, 5 widths x 2 themes, keyboard, local position/persistence and hub link passed');
+
+            const visualCount=data.tabs.reduce((n,t)=>n+t.cards.reduce((m,c)=>m+Array.from((c.html+c.example).matchAll(/data-teaching-visual="/g)).length,0),0);
+            if(relative==='grade-5/mathematics/packs/term-1-explained.html'||relative==='grade-6/mathematics/packs/term-1-explained.html'){
+              const expected=relative.startsWith('grade-5/')?14:12;
+              if(visualCount!==expected)throw Error(file+' unexpected Maths visual count');
+              const ti=data.tabs.findIndex(t=>t.quiz.some((q,i)=>i<t.quiz.length-1&&q.card!=null&&t.cards[q.card].example.includes('data-teaching-visual=')));
+              if(ti<0)throw Error(file+' no worked visual linked to practice');
+              const t=data.tabs[ti],qi=t.quiz.findIndex((q,i)=>i<t.quiz.length-1&&q.card!=null&&t.cards[q.card].example.includes('data-teaching-visual='));
+              await select.selectOption(String(ti+1));
+              const box=page.locator('#practice-'+t.id),q=t.quiz[qi],next=t.quiz[qi+1];
+              await page.locator('#panel-'+t.id+' .jump').click();
+              for(let i=0;i<qi;i++)await box.getByRole('button',{name:'Next question',exact:true}).click();
+              const wrong=(q.answer+1)%q.options.length,check=box.getByRole('button',{name:'Check my answer',exact:true});
+              await box.locator('.opts button').nth(wrong).click();await check.click();
+              if(!await box.locator('.feedback.no .why').isVisible())throw Error(file+' wrong answer feedback missing');
+              await box.getByRole('button',{name:'Go back to the lesson card',exact:true}).click();
+              const card=page.locator('#card-'+t.id+'-'+q.card);
+              if(!await card.locator('figure[data-teaching-visual]').isVisible()||
+                 !await card.locator('h3').evaluate(e=>document.activeElement===e))
+                throw Error(file+' wrong answer did not return to the visual explanation');
+              await box.getByRole('button',{name:'Try this question again',exact:true}).click();
+              await box.locator('.opts button').nth(q.answer).click();await check.click();
+              if(!await box.locator('.feedback.ok .why').isVisible())throw Error(file+' retry correct explanation missing');
+              await box.getByRole('button',{name:'Next question',exact:true}).click();
+              await box.locator('.opts button').nth(next.answer).click();await check.click();
+              if(!await box.locator('.feedback.ok .why').isVisible())throw Error(file+' independent correct feedback missing');
+              await page.reload();
+              const saved=await page.evaluate(key=>JSON.parse(localStorage.getItem(key)),data.key);
+              if(saved.first[q.id]?.ok!==false||saved.first[q.id]?.c!==wrong||saved.first[next.id]?.ok!==true||
+                 saved.pos[t.id]!==qi+1)throw Error(file+' visual feedback altered first-attempt scores');
+              console.log(file+': '+visualCount+' source-matched visual maps; wrong → worked visual → retry right → next right → reload preserved first attempts');
+            }
+            console.log(file+': '+data.tabs.length+' parts, '+visualCount+' teaching visuals; all selector routes, numbered cards, active rail, 5 widths x 2 themes, keyboard, local position/persistence and hub link passed');
             await page.evaluate(key=>localStorage.removeItem(key),data.key);
             await page.setViewportSize({width,height});await page.reload();
           }
