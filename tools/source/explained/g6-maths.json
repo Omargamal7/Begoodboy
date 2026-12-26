@@ -1,0 +1,1697 @@
+{
+ "slug": "term-1-explained",
+ "outPath": "grade-6/mathematics/packs/term-1-explained.html",
+ "grade": 6,
+ "profile": "murad",
+ "lang": "en",
+ "title": "Mathematics Term 1 explained (Primary 6)",
+ "date": "2026-12-26",
+ "exam": "Mathematics first-term exam: date not announced yet. The school has posted no maths revision sheet, so this page follows the school classwork binder (Units 1 to 7) and Teacher Hanan's weekly quizzes, weeks 1 to 15.",
+ "intro": "<p>One tab per unit. Read the short cards (each has a worked example), then try the practice. Most practice questions are the school's own weekly quiz questions with the school's answers, each with a reason.</p><p>Binder citations give the binder's PDF page, because its printed page numbers restart in each unit.</p>",
+ "sources": [
+  {
+   "id": "CB",
+   "path": "grade-6/mathematics/B02-grade-6-classwork-binder-1st-term-2026-2027.pdf",
+   "label": "School classwork binder, Grade 6, Term 1"
+  },
+  {
+   "id": "QM",
+   "path": "grade-6/mathematics/M02-grade-6-math-term-1-assessments-model-answers-teacher-hanan.pdf",
+   "label": "Weekly quizzes with model answers (school)"
+  }
+ ],
+ "tabs": [
+  {
+   "id": "factors",
+   "title": "Unit 1: Divisibility, G.C.F. and L.C.M.",
+   "learn": [
+    {
+     "h": "Divisibility rules",
+     "html": "<p>A number is divisible by another when the remainder is 0. The binder's rules:</p><ul><li><b>2:</b> the ones digit is even (0, 2, 4, 6, 8).</li><li><b>3:</b> the sum of the digits is a multiple of 3.</li><li><b>6:</b> divisible by 2 <b>and</b> by 3.</li><li><b>5:</b> the ones digit is 0 or 5.</li><li><b>10:</b> the ones digit is 0.</li></ul>",
+     "example": "<p>423: 4 + 2 + 3 = 9, so it is divisible by 3. 132: even, and 1 + 3 + 2 = 6, so it is divisible by 6. 83: 8 + 3 = 11, not divisible by 3.</p>",
+     "src": [
+      {
+       "s": "CB",
+       "pdf": 3,
+       "printed": null
+      }
+     ]
+    },
+    {
+     "h": "Prime factors, G.C.F. and L.C.M.",
+     "html": "<p>Write each number as a product of primes. Put the shared primes in the middle of a Venn diagram. <b>G.C.F.</b> = the product of the shared (middle) primes. <b>L.C.M.</b> = the product of <b>all</b> the primes in the diagram.</p><ul><li>The G.C.F. of two prime numbers is 1.</li><li>The L.C.M. of two prime numbers is their product.</li></ul>",
+     "example": "<p>Binder example: 6 = 2 × 3 and 8 = 2 × 2 × 2. Shared: 2, so G.C.F. = 2. L.C.M. = 2 × 3 × 2 × 2 = 24.</p>",
+     "src": [
+      {
+       "s": "CB",
+       "pdf": 7,
+       "printed": null
+      }
+     ]
+    },
+    {
+     "h": "Using the G.C.F. with the distributive property",
+     "html": "<p>Take the G.C.F. out of a sum: a × b + a × c = a × (b + c).</p>",
+     "example": "<p>Binder example: 7 + 56. G.C.F.(7, 56) = 7, so 7 + 56 = 7 × (1 + 8).</p>",
+     "src": [
+      {
+       "s": "CB",
+       "pdf": 12,
+       "printed": null
+      }
+     ]
+    },
+    {
+     "h": "Adding and subtracting fractions with the L.C.M.",
+     "html": "<p>Use the L.C.M. of the denominators as the common denominator, change both fractions, then add or subtract the numerators.</p>",
+     "example": "<p>Binder: 1/6 + 1/4 → 2/12 + 3/12 = 5/12. &nbsp; 7/9 − 1/6 → 14/18 − 3/18 = 11/18. School quiz: 2/5 − 4/15 → 6/15 − 4/15 = 2/15.</p>",
+     "src": [
+      {
+       "s": "CB",
+       "pdf": 18,
+       "printed": null
+      },
+      {
+       "s": "QM",
+       "pdf": 7,
+       "printed": 7
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "f-1",
+     "type": "mcq",
+     "q": "Week 1 quiz, model A: The number ____ is divisible by both 3 and 6.",
+     "options": [
+      "33",
+      "21",
+      "12",
+      "9"
+     ],
+     "answer": 2,
+     "why": "School answer. 12 is even (divisible by 2) and 1 + 2 = 3 (divisible by 3), so it is divisible by 6 and by 3.",
+     "card": 0,
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 2,
+       "printed": 2
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "f-2",
+     "type": "mcq",
+     "q": "Week 1 quiz, model B: The number ____ is divisible by both 2 and 5.",
+     "options": [
+      "51",
+      "10",
+      "21",
+      "12"
+     ],
+     "answer": 1,
+     "why": "School answer. 10 ends in 0, so it is divisible by 2 and by 5.",
+     "card": 0,
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 3,
+       "printed": 3
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "f-3",
+     "type": "mcq",
+     "q": "Week 1 quiz, model C: The number ____ is divisible by both 3 and 5.",
+     "options": [
+      "15",
+      "10",
+      "21",
+      "12"
+     ],
+     "answer": 0,
+     "why": "School answer. 15 ends in 5 and 1 + 5 = 6, so it is divisible by 3 and 5.",
+     "card": 0,
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 4,
+       "printed": 4
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "f-4",
+     "type": "mcq",
+     "q": "Week 1 quiz, model A: The GCF of 9 and 12 is ____",
+     "options": [
+      "3",
+      "4",
+      "9",
+      "109"
+     ],
+     "answer": 0,
+     "why": "School answer. 9 = 3 × 3 and 12 = 2 × 2 × 3 share one 3, so the G.C.F. is 3.",
+     "card": 1,
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 2,
+       "printed": 2
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "f-5",
+     "type": "mcq",
+     "q": "Week 1 quiz, model B: The GCF of 7 and 28 is ____",
+     "options": [
+      "4",
+      "8",
+      "7",
+      "9"
+     ],
+     "answer": 2,
+     "why": "School answer. 28 = 4 × 7, so 7 divides both: G.C.F. = 7.",
+     "card": 1,
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 3,
+       "printed": 3
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "f-6",
+     "type": "mcq",
+     "q": "Week 1 quiz, model C: The GCF of 15 and 35 is ____",
+     "options": [
+      "3",
+      "5",
+      "7",
+      "35"
+     ],
+     "answer": 1,
+     "why": "School answer. 15 = 3 × 5 and 35 = 5 × 7 share 5.",
+     "card": 1,
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 4,
+       "printed": 4
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "f-7",
+     "type": "mcq",
+     "q": "Week 2 quiz, model A: 2/5 − 4/15 = ____",
+     "options": [
+      "2/15",
+      "3/5",
+      "6/15",
+      "6/5"
+     ],
+     "answer": 0,
+     "why": "School answer. L.C.M. of 5 and 15 is 15: 6/15 − 4/15 = 2/15.",
+     "card": 3,
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 7,
+       "printed": 7
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "f-8",
+     "type": "mcq",
+     "q": "Week 2 quiz, model C: 3/4 − 7/24 = ____",
+     "options": [
+      "4/4",
+      "4/24",
+      "2/4",
+      "11/24"
+     ],
+     "answer": 3,
+     "why": "School answer. L.C.M. of 4 and 24 is 24: 18/24 − 7/24 = 11/24.",
+     "card": 3,
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 9,
+       "printed": 9
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "f-9",
+     "type": "mcq",
+     "q": "The L.C.M. of 6 and 8 is ____",
+     "answer": 2,
+     "why": "6 = 2 × 3, 8 = 2 × 2 × 2. Product of all primes in the Venn diagram: 2 × 3 × 2 × 2 = 24 (the binder's example).",
+     "card": 1,
+     "src": [
+      {
+       "s": "CB",
+       "pdf": 7,
+       "printed": null
+      }
+     ],
+     "key": "book",
+     "options": [
+      "2",
+      "14",
+      "24",
+      "48"
+     ]
+    },
+    {
+     "id": "f-10",
+     "type": "tf",
+     "q": "The G.C.F. of two different prime numbers is 1.",
+     "answer": true,
+     "why": "Two different primes share no prime factor, so their only common factor is 1 (binder rule).",
+     "card": 1,
+     "src": [
+      {
+       "s": "CB",
+       "pdf": 7,
+       "printed": null
+      }
+     ],
+     "key": "book"
+    }
+   ]
+  },
+  {
+   "id": "rational",
+   "title": "Unit 2: Integers, rational numbers, absolute value",
+   "learn": [
+    {
+     "h": "Sets of numbers",
+     "html": "<ul><li><b>Counting numbers</b> C = {1, 2, 3, …}</li><li><b>Natural numbers</b> N = {0, 1, 2, 3, …} (the counting numbers and zero)</li><li><b>Integers</b> Z = {…, −3, −2, −1, 0, 1, 2, 3, …} (no fractions or decimals)</li><li><b>Rational numbers</b> Q: any number a/b made by dividing two integers (b ≠ 0): whole numbers, fractions, decimals, mixed numbers.</li></ul><p>All counting numbers, natural numbers and integers are rational numbers.</p>",
+     "example": "<p>−4 is an integer (and rational). 3.28 and 1 1/4 are rational but not integers. 0 is natural but not counting.</p>",
+     "src": [
+      {
+       "s": "CB",
+       "pdf": 29,
+       "printed": null
+      },
+      {
+       "s": "CB",
+       "pdf": 33,
+       "printed": null
+      }
+     ]
+    },
+    {
+     "h": "Facts about integers",
+     "html": "<ul><li>The smallest positive integer is 1.</li><li>The greatest negative integer is −1.</li><li>Zero is neither positive nor negative.</li><li>The <b>additive inverse</b> (opposite) of a number is the same distance from 0 on the other side: the opposite of 5 is −5, and 5 + (−5) = 0.</li></ul>",
+     "example": "<p>Binder: 6 + (−6) = 0, so −6 is the additive inverse of 6.</p>",
+     "src": [
+      {
+       "s": "CB",
+       "pdf": 29,
+       "printed": null
+      }
+     ]
+    },
+    {
+     "h": "Comparing and ordering",
+     "html": "<p>On a number line, numbers grow to the right. Any negative number is less than any positive number. For two negatives, the one closer to 0 is greater: −0.45 &gt; −0.5. Fractions with the same denominator: compare the numerators.</p>",
+     "example": "<p>Least to greatest: −0.5, −0.45, 0.1, 0.26, 0.74 (binder exercise, worked here).</p>",
+     "src": [
+      {
+       "s": "CB",
+       "pdf": 37,
+       "printed": null
+      }
+     ]
+    },
+    {
+     "h": "Absolute value",
+     "html": "<p>The absolute value of a number is its <b>distance from zero</b>, so it is always positive or zero. |−5| = 5, |5| = 5, |0| = 0. Watch the sign outside the bars: −|7| = −7.</p>",
+     "example": "<p>Binder: |x| = 8 has two solutions, 8 and −8. School quiz: |8| + |−9| = 8 + 9 = 17.</p>",
+     "src": [
+      {
+       "s": "CB",
+       "pdf": 40,
+       "printed": null
+      },
+      {
+       "s": "QM",
+       "pdf": 20,
+       "printed": 20
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "r-1",
+     "type": "mcq",
+     "q": "Week 3 quiz, model A: The largest negative integer is ____",
+     "options": [
+      "−10",
+      "0",
+      "1",
+      "−1"
+     ],
+     "answer": 3,
+     "why": "School answer. The negative integers are −1, −2, −3 …; the largest (closest to zero) is −1.",
+     "card": 1,
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 11,
+       "printed": 11
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "r-2",
+     "type": "mcq",
+     "q": "Week 3 quiz, model B: The smallest positive integer is ____",
+     "options": [
+      "0",
+      "−1",
+      "1",
+      "2"
+     ],
+     "answer": 2,
+     "why": "School answer. 0 is not positive, so the smallest positive integer is 1.",
+     "card": 1,
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 12,
+       "printed": 12
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "r-3",
+     "type": "mcq",
+     "q": "Week 3 quiz, model C: ____ is neither positive nor negative.",
+     "options": [
+      "zero",
+      "1",
+      "−1",
+      "100"
+     ],
+     "answer": 0,
+     "why": "School answer. Zero is neither positive nor negative.",
+     "card": 1,
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 13,
+       "printed": 13
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "r-4",
+     "type": "mcq",
+     "q": "Week 3 quiz, model B: The additive inverse of 5 is ____",
+     "options": [
+      "−5",
+      "5",
+      "0",
+      "55"
+     ],
+     "answer": 0,
+     "why": "School answer. 5 + (−5) = 0, so the additive inverse of 5 is −5.",
+     "card": 1,
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 12,
+       "printed": 12
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "r-5",
+     "type": "mcq",
+     "q": "Week 3 quiz, model A: The number at the balance point of the number line is ____",
+     "options": [
+      "−1",
+      "1",
+      "0",
+      "10"
+     ],
+     "answer": 2,
+     "why": "School answer. Zero sits in the middle (the balance point) of the number line.",
+     "card": 1,
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 11,
+       "printed": 11
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "r-6",
+     "type": "mcq",
+     "q": "Week 4 quiz, model A: Which number belongs to the set of integers?",
+     "options": [
+      "−1/4",
+      "−4",
+      "0.5",
+      "−1 1/2"
+     ],
+     "answer": 1,
+     "why": "School answer. Integers have no fractions or decimals; −4 is the only whole number in the list.",
+     "card": 0,
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 16,
+       "printed": 16
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "r-7",
+     "type": "mcq",
+     "q": "Week 4 quiz, model A: The number 3.28 belongs to the set of ____",
+     "options": [
+      "integers",
+      "natural numbers",
+      "rational numbers",
+      "counting numbers"
+     ],
+     "answer": 2,
+     "why": "School answer. 3.28 is a decimal, so it is rational but not an integer.",
+     "card": 0,
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 16,
+       "printed": 16
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "r-8",
+     "type": "mcq",
+     "q": "Week 4 quiz, model B: Which number belongs to the set of natural numbers?",
+     "options": [
+      "2.25",
+      "−5",
+      "0",
+      "−1 1/2"
+     ],
+     "answer": 2,
+     "why": "School answer. Natural numbers are {0, 1, 2, …}, so 0 belongs.",
+     "card": 0,
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 17,
+       "printed": 17
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "r-9",
+     "type": "mcq",
+     "q": "Week 4 quiz, model C: Which number belongs to the set of counting numbers?",
+     "options": [
+      "0",
+      "1/2",
+      "4",
+      "−1"
+     ],
+     "answer": 2,
+     "why": "School answer. Counting numbers start at 1: {1, 2, 3, …}; 4 belongs.",
+     "card": 0,
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 18,
+       "printed": 18
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "r-10",
+     "type": "mcq",
+     "q": "Week 5 quiz, model A: |8| + |−9| = ____",
+     "options": [
+      "−17",
+      "17",
+      "−1",
+      "16"
+     ],
+     "answer": 1,
+     "why": "School answer. |8| = 8 and |−9| = 9, so 8 + 9 = 17.",
+     "card": 3,
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 20,
+       "printed": 20
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "r-11",
+     "type": "mcq",
+     "q": "Week 5 quiz, model A: |−4| < ____",
+     "options": [
+      "4",
+      "−4",
+      "5",
+      "−5"
+     ],
+     "answer": 2,
+     "why": "School answer. |−4| = 4, and 4 < 5.",
+     "card": 3,
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 20,
+       "printed": 20
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "r-12",
+     "type": "mcq",
+     "q": "Week 5 quiz, model B: The additive inverse of |−5| is ____",
+     "options": [
+      "10",
+      "−10",
+      "5",
+      "−5"
+     ],
+     "answer": 3,
+     "why": "School answer. |−5| = 5, and the additive inverse of 5 is −5.",
+     "card": 3,
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 21,
+       "printed": 21
+      }
+     ],
+     "key": "school"
+    }
+   ]
+  },
+  {
+   "id": "expr",
+   "title": "Unit 3: Expressions and exponents",
+   "learn": [
+    {
+     "h": "Variables, constants, expressions",
+     "html": "<p>A <b>variable</b> is a letter or symbol for an unknown value (x, y, z). A <b>constant</b> is a number whose value can't change. An <b>expression</b> combines them with operations, with no equals sign.</p>",
+     "example": "<p>Binder: everything is sold for half price. A piece that costs K L.E. now costs (K ÷ 2) L.E.</p>",
+     "src": [
+      {
+       "s": "CB",
+       "pdf": 45,
+       "printed": null
+      }
+     ]
+    },
+    {
+     "h": "Words into expressions",
+     "html": "<p>Key words from the binder's table: <b>sum, increased by, more than, total</b> → +. <b>Difference, decreased by, fewer, less than</b> → −. <b>Product, times, double, twice, triple</b> → ×. <b>Quotient, per, divided equally, half</b> → ÷.</p>",
+     "example": "<p>School quiz: shirts cost p pounds and trousers q pounds. 3 shirts and 2 trousers cost 3p + 2q.</p>",
+     "src": [
+      {
+       "s": "CB",
+       "pdf": 53,
+       "printed": null
+      },
+      {
+       "s": "QM",
+       "pdf": 32,
+       "printed": 32
+      }
+     ]
+    },
+    {
+     "h": "Exponents",
+     "html": "<p>An exponent shows repeated multiplication: in 2⁵ the <b>base</b> 2 is multiplied 5 times: 2 × 2 × 2 × 2 × 2 = 32. Any number to the power 1 is itself (5¹ = 5); 1 to any power is 1. The 2nd power is the <b>square</b> (7² = 49), the 3rd power is the <b>cube</b> (7³ = 343).</p>",
+     "example": "<p>Exponential form 2⁵, expanded form 2 × 2 × 2 × 2 × 2, simplest form 32. Careful: 5³ = 5 × 5 × 5 = 125, not 5 × 3.</p>",
+     "src": [
+      {
+       "s": "CB",
+       "pdf": 66,
+       "printed": null
+      },
+      {
+       "s": "CB",
+       "pdf": 67,
+       "printed": null
+      }
+     ]
+    },
+    {
+     "h": "Order of operations with exponents",
+     "html": "<p>Work inside <b>parentheses</b> first, then inside <b>brackets</b>, then outside. In each part: <b>exponents</b> first, then <b>multiply or divide</b> left to right, then <b>add or subtract</b> left to right.</p>",
+     "example": "<p>Binder: (15 − 9) + 3 × 4² ÷ 2 = 6 + 3 × 16 ÷ 2 = 6 + 48 ÷ 2 = 6 + 24 = 30. &nbsp; School card: 5 + 3 × 3² − 5 = 5 + 27 − 5 = 27.</p>",
+     "src": [
+      {
+       "s": "CB",
+       "pdf": 68,
+       "printed": null
+      },
+      {
+       "s": "CB",
+       "pdf": 69,
+       "printed": null
+      },
+      {
+       "s": "QM",
+       "pdf": 27,
+       "printed": 27
+      }
+     ]
+    },
+    {
+     "h": "Equivalent expressions",
+     "html": "<p>Two expressions are equivalent if they give the same value for every value of the variable. Use the distributive property to expand: 3(x + 5) = 3x + 15.</p>",
+     "example": "<p>Binder: 2x + 10 and 2(x + 1) + 8 are equivalent: for x = 3 both give 16; for x = 5 both give 20.</p>",
+     "src": [
+      {
+       "s": "CB",
+       "pdf": 81,
+       "printed": null
+      },
+      {
+       "s": "QM",
+       "pdf": 32,
+       "printed": 32
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "e-1",
+     "type": "mcq",
+     "q": "Week 7 quiz, model A: The exponential form of a number with base 2 and exponent 3 is ____",
+     "options": [
+      "2³",
+      "3²",
+      "1³",
+      "6³"
+     ],
+     "answer": 0,
+     "why": "School answer. Base 2, exponent 3: written 2³.",
+     "card": 2,
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 27,
+       "printed": 27
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "e-2",
+     "type": "mcq",
+     "q": "Week 7 quiz, model A: The value of 9² is ____",
+     "options": [
+      "81",
+      "99",
+      "64",
+      "16"
+     ],
+     "answer": 0,
+     "why": "School answer. 9² = 9 × 9 = 81.",
+     "card": 2,
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 27,
+       "printed": 27
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "e-3",
+     "type": "mcq",
+     "q": "Week 7 quiz, model B: 5³ is equivalent to ____",
+     "options": [
+      "5 + 3",
+      "5 × 3",
+      "5 + 5 + 5",
+      "5 × 5 × 5"
+     ],
+     "answer": 3,
+     "why": "School answer. 5³ means 5 multiplied by itself 3 times: 5 × 5 × 5.",
+     "card": 2,
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 28,
+       "printed": 28
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "e-4",
+     "type": "mcq",
+     "q": "Week 7 quiz, model B: The additive inverse of 5² is ____",
+     "options": [
+      "−5",
+      "10",
+      "−25",
+      "25"
+     ],
+     "answer": 2,
+     "why": "School answer. 5² = 25, and its additive inverse is −25.",
+     "card": 2,
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 28,
+       "printed": 28
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "e-5",
+     "type": "mcq",
+     "q": "Week 7 quiz, model C: The additive inverse of 6² is ____",
+     "options": [
+      "−6",
+      "12",
+      "36",
+      "−36"
+     ],
+     "answer": 3,
+     "why": "School answer. 6² = 36, and its additive inverse is −36.",
+     "card": 2,
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 29,
+       "printed": 29
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "e-6",
+     "type": "mcq",
+     "q": "Week 8 quiz, model A: Which is equivalent to 3 (x + 5)?",
+     "options": [
+      "2x + 5",
+      "3x + 15",
+      "2x + 15",
+      "3x + 5"
+     ],
+     "answer": 1,
+     "why": "School answer. Multiply 3 by both terms: 3 × x + 3 × 5 = 3x + 15.",
+     "card": 4,
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 32,
+       "printed": 32
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "e-7",
+     "type": "mcq",
+     "q": "Week 8 quiz, model B: Which is equivalent to 2 (y + 4)?",
+     "options": [
+      "2y + 4",
+      "y + 8",
+      "2y + 8",
+      "y + 4 + 2"
+     ],
+     "answer": 2,
+     "why": "School answer. 2 × y + 2 × 4 = 2y + 8.",
+     "card": 4,
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 33,
+       "printed": 33
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "e-8",
+     "type": "mcq",
+     "q": "Week 8 quiz, model C: Which is equivalent to 5 (z − 2)?",
+     "options": [
+      "5z − 2",
+      "z − 10",
+      "5z − 10",
+      "5z + 10"
+     ],
+     "answer": 2,
+     "why": "School answer. 5 × z − 5 × 2 = 5z − 10.",
+     "card": 4,
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 34,
+       "printed": 34
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "e-9",
+     "type": "mcq",
+     "q": "Week 8 quiz, model A: A shirt costs p pounds and trousers cost q pounds. Ahmed buys 3 shirts and 2 trousers. The total cost is ____",
+     "options": [
+      "3p + q",
+      "3p + 2q",
+      "p + 2q",
+      "3(p + q)"
+     ],
+     "answer": 1,
+     "why": "School answer. 3 shirts cost 3p and 2 trousers cost 2q; together 3p + 2q.",
+     "card": 1,
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 32,
+       "printed": 32
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "e-10",
+     "type": "mcq",
+     "q": "(15 − 9) + 3 × 4² ÷ 2 = ____",
+     "answer": 1,
+     "why": "Parentheses: 6. Exponent: 4² = 16. Then 3 × 16 = 48, 48 ÷ 2 = 24, and 6 + 24 = 30 (binder example).",
+     "card": 3,
+     "src": [
+      {
+       "s": "CB",
+       "pdf": 69,
+       "printed": null
+      }
+     ],
+     "key": "book",
+     "options": [
+      "57",
+      "30",
+      "24",
+      "42"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "equations",
+   "title": "Unit 4: Equations and inequalities",
+   "learn": [
+    {
+     "h": "Equations",
+     "html": "<p>An <b>equation</b> is a sentence with an equals sign: x + 5 = 9. Solving it means finding the value that makes it true. This term: one-step equations. Use mental math or the inverse operation.</p>",
+     "example": "<p>Binder: 16 + x = 20. What number plus 16 makes 20? x = 4. School quiz: x + 85 = 120 → x = 120 − 85 = 35.</p>",
+     "src": [
+      {
+       "s": "CB",
+       "pdf": 95,
+       "printed": null
+      },
+      {
+       "s": "QM",
+       "pdf": 40,
+       "printed": 40
+      }
+     ]
+    },
+    {
+     "h": "Inequalities",
+     "html": "<p>An <b>inequality</b> uses &lt;, &gt;, ≤ or ≥. Its solution is every number that makes it true, so there can be many. ≥ and ≤ include the number itself.</p>",
+     "example": "<p>Binder: integers greater than −3 are −2, −1, 0, 1, 2, … &nbsp; Integers ≤ −3 are −3, −4, −5, … &nbsp; School quiz: the smallest integer with x ≥ −6 is −6.</p>",
+     "src": [
+      {
+       "s": "CB",
+       "pdf": 101,
+       "printed": null
+      },
+      {
+       "s": "QM",
+       "pdf": 38,
+       "printed": 38
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q-1",
+     "type": "mcq",
+     "q": "Week 9 quiz, model A: Which of these is an equation?",
+     "options": [
+      "x > 5",
+      "y < 10",
+      "m + 5 = 12",
+      "z ≥ 3"
+     ],
+     "answer": 2,
+     "why": "School answer. Only m + 5 = 12 has an equals sign; the others use inequality signs.",
+     "card": 0,
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 38,
+       "printed": 38
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "q-2",
+     "type": "mcq",
+     "q": "Week 9 quiz, model B: Which of these is an inequality?",
+     "options": [
+      "x + 7 = 15",
+      "z = 213",
+      "y < 12",
+      "y − 3 = 10"
+     ],
+     "answer": 2,
+     "why": "School answer. y < 12 uses the sign <, so it is an inequality.",
+     "card": 1,
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 39,
+       "printed": 39
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "q-3",
+     "type": "mcq",
+     "q": "Week 9 quiz, model B: The value of a that satisfies a + 5 = 15 is ____",
+     "options": [
+      "3",
+      "5",
+      "10",
+      "15"
+     ],
+     "answer": 2,
+     "why": "School answer. a = 15 − 5 = 10.",
+     "card": 0,
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 39,
+       "printed": 39
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "q-4",
+     "type": "mcq",
+     "q": "Week 9 quiz, model C: The solution of x + 85 = 120 in Z is ____",
+     "options": [
+      "30",
+      "35",
+      "40",
+      "45"
+     ],
+     "answer": 1,
+     "why": "School answer. x = 120 − 85 = 35.",
+     "card": 0,
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 40,
+       "printed": 40
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "q-5",
+     "type": "mcq",
+     "q": "Week 9 quiz, model A: The smallest integer that satisfies x ≥ −6 is ____",
+     "options": [
+      "−7",
+      "−6",
+      "−5",
+      "0"
+     ],
+     "answer": 1,
+     "why": "School answer. ≥ includes −6 itself, and nothing smaller works, so −6.",
+     "card": 1,
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 38,
+       "printed": 38
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "q-6",
+     "type": "tf",
+     "q": "−2 is a solution of x > −3.",
+     "answer": true,
+     "why": "−2 is to the right of −3 on the number line, so −2 > −3 (binder list: −2, −1, 0, …).",
+     "card": 1,
+     "src": [
+      {
+       "s": "CB",
+       "pdf": 101,
+       "printed": null
+      }
+     ],
+     "key": "book"
+    }
+   ]
+  },
+  {
+   "id": "variables",
+   "title": "Unit 5: Dependent and independent variables",
+   "learn": [
+    {
+     "h": "Which variable depends on which?",
+     "html": "<p>The <b>independent</b> variable causes the change; the <b>dependent</b> variable depends on (is affected by) it. Test it with <q>___ depends on ___</q>: the first blank is dependent.</p>",
+     "example": "<p>Binder: your test score (dependent) depends on the time you spend studying (independent). Studying time can't be changed by the score.</p>",
+     "src": [
+      {
+       "s": "CB",
+       "pdf": 115,
+       "printed": null
+      }
+     ]
+    },
+    {
+     "h": "Equations for relationships",
+     "html": "<p>Write the dependent variable alone on one side: t = 5 × n means the total cost t depends on the number of apples n. In y = 2x + 1, x is independent and y is dependent.</p>",
+     "example": "<p>School quiz: apples at 5 pounds each → t = n × 5.</p>",
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 44,
+       "printed": 44
+      },
+      {
+       "s": "QM",
+       "pdf": 45,
+       "printed": 45
+      }
+     ]
+    },
+    {
+     "h": "Graphs on the coordinate plane",
+     "html": "<p>The x-axis is horizontal, the y-axis vertical; they meet at the origin O. An ordered pair (x, y): x tells how far left or right, y how far up or down. Usually the independent variable goes on the x-axis and the dependent on the y-axis.</p>",
+     "example": "<p>(3, 5): move 3 right, then 5 up.</p>",
+     "src": [
+      {
+       "s": "CB",
+       "pdf": 125,
+       "printed": null
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "v-1",
+     "type": "mcq",
+     "q": "Week 10 quiz, model A: \"Water temperature depends on the heating time.\" The dependent variable is ____",
+     "options": [
+      "heating time",
+      "water temperature",
+      "amount of water",
+      "vessel type"
+     ],
+     "answer": 1,
+     "why": "School answer. The temperature depends on the heating time, so temperature is dependent.",
+     "card": 0,
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 44,
+       "printed": 44
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "v-2",
+     "type": "mcq",
+     "q": "Week 10 quiz, model B: \"The distance a car travels depends on the fuel in its tank.\" The independent variable is ____",
+     "options": [
+      "distance travelled",
+      "car type",
+      "amount of fuel",
+      "car speed"
+     ],
+     "answer": 2,
+     "why": "School answer. The distance depends on the fuel, so the fuel is independent (it causes the change).",
+     "card": 0,
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 45,
+       "printed": 45
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "v-3",
+     "type": "mcq",
+     "q": "Week 10 quiz, model C: \"A plant's growth depends on the water it gets.\" The dependent variable is ____",
+     "options": [
+      "amount of water",
+      "plant type",
+      "plant growth",
+      "sunlight"
+     ],
+     "answer": 2,
+     "why": "School answer. Growth depends on water, so growth is dependent.",
+     "card": 0,
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 46,
+       "printed": 46
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "v-4",
+     "type": "mcq",
+     "q": "Week 10 quiz, model A: The equation for the total cost t of n apples at 5 pounds each is ____",
+     "options": [
+      "t = 5 + n",
+      "t = n − 5",
+      "t = n × 5",
+      "t = n + 5"
+     ],
+     "answer": 2,
+     "why": "School answer. Each apple costs 5, so n apples cost n × 5.",
+     "card": 1,
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 44,
+       "printed": 44
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "v-5",
+     "type": "mcq",
+     "q": "Week 10 quiz, model B: In y = 2x + 1, the independent variable is ____",
+     "options": [
+      "y",
+      "2",
+      "x",
+      "1"
+     ],
+     "answer": 2,
+     "why": "School answer. y is worked out from x, so x is independent.",
+     "card": 1,
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 45,
+       "printed": 45
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "v-6",
+     "type": "mcq",
+     "q": "Week 10 quiz, model C: In y = 3x + 5, the independent variable is ____",
+     "options": [
+      "y",
+      "35",
+      "x",
+      "3"
+     ],
+     "answer": 2,
+     "why": "School answer. In y = 3x + 5, you choose x and get y, so x is independent.",
+     "card": 1,
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 46,
+       "printed": 46
+      }
+     ],
+     "key": "school"
+    }
+   ]
+  },
+  {
+   "id": "stats",
+   "title": "Units 6 and 7: Statistics",
+   "learn": [
+    {
+     "h": "Statistical questions and data",
+     "html": "<p>A <b>statistical question</b> expects many different answers that can be collected and analysed (<q>What are the students' favourite colours?</q>). A question with only one answer is <b>not</b> statistical (<q>What is your favourite colour?</q>). <b>Numerical</b> data are numbers (number of brothers, height); <b>categorical</b> data are names or groups (favourite sport).</p>",
+     "example": "<p>Binder: <q>What is your name?</q> has one answer → not statistical. <q>How many times did you go to Alex in the last 2 years?</q> asked to many people → statistical.</p>",
+     "src": [
+      {
+       "s": "CB",
+       "pdf": 134,
+       "printed": null
+      }
+     ]
+    },
+    {
+     "h": "Dot plots, histograms and box plots",
+     "html": "<ul><li><b>Dot plot:</b> one dot for each observation; shows single values.</li><li><b>Histogram:</b> bars for <b>intervals</b> (groups like 10–29, 30–49), with no gaps; good for <q>which interval is most/least common?</q></li><li><b>Box plot:</b> shows the 5-number summary: minimum, lower quartile Q1, median, upper quartile Q3, maximum; easiest graph for finding the median.</li></ul>",
+     "example": "<p>Binder dot plot: 19 families surveyed, most have 1 child, none has 5.</p>",
+     "src": [
+      {
+       "s": "CB",
+       "pdf": 139,
+       "printed": null
+      },
+      {
+       "s": "CB",
+       "pdf": 162,
+       "printed": null
+      },
+      {
+       "s": "CB",
+       "pdf": 169,
+       "printed": null
+      }
+     ]
+    },
+    {
+     "h": "Median and quartiles",
+     "html": "<p>Arrange the data in order. <b>Median</b> = the middle value; if there are two middle values, add them and divide by 2. <b>Q1</b> is the middle of the lower half, <b>Q3</b> the middle of the upper half.</p>",
+     "example": "<p>School quiz: 5, 7, 6, 4, 6 → in order 4, 5, 6, 6, 7 → median 6.</p>",
+     "src": [
+      {
+       "s": "CB",
+       "pdf": 162,
+       "printed": null
+      },
+      {
+       "s": "QM",
+       "pdf": 58,
+       "printed": 58
+      }
+     ]
+    },
+    {
+     "h": "Mean, mode, range, outliers",
+     "html": "<ul><li><b>Mean</b> (balance point) = sum of the values ÷ how many values.</li><li><b>Mode</b> = the most frequent value.</li><li><b>Range</b> = largest − smallest (a measure of <b>spread</b>).</li><li><b>Outlier</b> = a value very far from the others. It pulls the mean but hardly changes the median or mode, so with an outlier the median is the better measure of centre.</li></ul>",
+     "example": "<p>Binder: Ashraf's friends own 1, 2, 3, 4, 4, 6, 8 books: sum 28 ÷ 7 = mean 4. School card: mean of 15, 20, 16, 7, 2 = 60 ÷ 5 = 12. Binder: in 3, 4, 7, 3, 5, 2, 6, 20 the outlier is 20.</p>",
+     "src": [
+      {
+       "s": "CB",
+       "pdf": 180,
+       "printed": null
+      },
+      {
+       "s": "CB",
+       "pdf": 191,
+       "printed": null
+      },
+      {
+       "s": "CB",
+       "pdf": 198,
+       "printed": null
+      },
+      {
+       "s": "QM",
+       "pdf": 63,
+       "printed": 63
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "s-1",
+     "type": "mcq",
+     "q": "Week 12 quiz, model A: A question with many different possible answers is called a ____ question.",
+     "options": [
+      "statistical",
+      "numerical non-statistical",
+      "categorical non-statistical",
+      "non-statistical"
+     ],
+     "answer": 0,
+     "why": "School answer. Many different possible answers → a statistical question.",
+     "card": 0,
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 53,
+       "printed": 53
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "s-2",
+     "type": "mcq",
+     "q": "Week 12 quiz, model C: A question that has only one answer is called a ____ question.",
+     "options": [
+      "statistical",
+      "numerical statistical",
+      "non-statistical",
+      "categorical statistical"
+     ],
+     "answer": 2,
+     "why": "School answer. Only one answer → non-statistical.",
+     "card": 0,
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 55,
+       "printed": 55
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "s-3",
+     "type": "mcq",
+     "q": "Week 12 quiz, model B: Which of these is numerical data?",
+     "options": [
+      "favorite color",
+      "number of brothers",
+      "name",
+      "job"
+     ],
+     "answer": 1,
+     "why": "School answer. The number of brothers is a count, so it is numerical.",
+     "card": 0,
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 54,
+       "printed": 54
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "s-4",
+     "type": "mcq",
+     "q": "Week 12 quiz, model C: Which of these is categorical data?",
+     "options": [
+      "height",
+      "number of brothers",
+      "favorite sport",
+      "temperature"
+     ],
+     "answer": 2,
+     "why": "School answer. A sport is a category, not a number.",
+     "card": 0,
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 55,
+       "printed": 55
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "s-5",
+     "type": "mcq",
+     "q": "Week 12 quiz, model B: A histogram shows data in ____",
+     "options": [
+      "intervals",
+      "gaps",
+      "a key",
+      "a graduated scale"
+     ],
+     "answer": 0,
+     "why": "School answer. A histogram groups the data into intervals.",
+     "card": 1,
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 54,
+       "printed": 54
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "s-6",
+     "type": "mcq",
+     "q": "Week 13 quiz, model A: The graph that makes the median easiest to find is ____",
+     "options": [
+      "histogram",
+      "line plot",
+      "columns",
+      "box plot"
+     ],
+     "answer": 3,
+     "why": "School answer. A box plot shows the median directly as the line in the box.",
+     "card": 1,
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 58,
+       "printed": 58
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "s-7",
+     "type": "mcq",
+     "q": "Week 13 quiz, model C: The graph that best answers \"which interval is least common?\" is ____",
+     "options": [
+      "histogram",
+      "line plot",
+      "columns",
+      "box plot"
+     ],
+     "answer": 0,
+     "why": "School answer. Histograms show intervals, so they answer interval questions.",
+     "card": 1,
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 60,
+       "printed": 60
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "s-8",
+     "type": "mcq",
+     "q": "Week 13 quiz, model A: The median of 5, 7, 6, 4, 6 is ____",
+     "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+     ],
+     "answer": 2,
+     "why": "School answer. In order 4, 5, 6, 6, 7; the middle value is 6.",
+     "card": 2,
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 58,
+       "printed": 58
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "s-9",
+     "type": "mcq",
+     "q": "Week 13 quiz, model B: The median of 1, 4, 9, 5, 3 is ____",
+     "options": [
+      "4",
+      "5",
+      "3",
+      "1"
+     ],
+     "answer": 0,
+     "why": "School answer. In order 1, 3, 4, 5, 9; the middle value is 4.",
+     "card": 2,
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 59,
+       "printed": 59
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "s-10",
+     "type": "mcq",
+     "q": "Week 14 quiz, model A: ____ = sum of values ÷ their number",
+     "options": [
+      "range",
+      "mean",
+      "median",
+      "upper quartile"
+     ],
+     "answer": 1,
+     "why": "School answer. Sum of values ÷ number of values is the mean.",
+     "card": 3,
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 63,
+       "printed": 63
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "s-11",
+     "type": "mcq",
+     "q": "Week 15 quiz, model A: ____ = largest value − smallest value",
+     "options": [
+      "range",
+      "mean",
+      "median",
+      "mode"
+     ],
+     "answer": 0,
+     "why": "School answer. Largest − smallest is the range.",
+     "card": 3,
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 68,
+       "printed": 68
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "s-12",
+     "type": "mcq",
+     "q": "Week 15 quiz, model B: ____ is the most frequent value or values in a data set.",
+     "options": [
+      "range",
+      "mean",
+      "mode",
+      "median"
+     ],
+     "answer": 2,
+     "why": "School answer. The most frequent value is the mode.",
+     "card": 3,
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 69,
+       "printed": 69
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "s-13",
+     "type": "mcq",
+     "q": "Week 15 quiz, model B: Which is a measure of spread?",
+     "options": [
+      "range",
+      "mean",
+      "median",
+      "mode"
+     ],
+     "answer": 0,
+     "why": "School answer. Range measures how spread out the data are; the others are measures of centre.",
+     "card": 3,
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 69,
+       "printed": 69
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "s-14",
+     "type": "mcq",
+     "q": "Week 15 quiz, model C: When there is an outlier, the best measure of central tendency is the ____",
+     "options": [
+      "range",
+      "mean",
+      "mode",
+      "median"
+     ],
+     "answer": 3,
+     "why": "School answer. An outlier pulls the mean a lot but hardly moves the median.",
+     "card": 3,
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 70,
+       "printed": 70
+      }
+     ],
+     "key": "school"
+    }
+   ]
+  }
+ ],
+ "parentNotes": "<p><b>How this page was made.</b> Learn cards follow the school classwork binder (rules, definitions and its worked examples). The Ministry textbook PDF in the repo has no readable text, so the binder is used instead; definitions shown only in pictures (sets of numbers, absolute value) were read from the binder page images. Practice questions marked <i>school</i> are Teacher Hanan's weekly quiz choose-the-answer questions with the school's answers; <i>book</i> questions are worked out from the binder's examples.</p><p><b>Natural numbers.</b> The binder (and the school quiz) count 0 as a natural number: N = {0, 1, 2, …}, while counting numbers start at 1. The page follows the school.</p><p><b>Slips in the quiz book</b> (already corrected in the practice pack): week 10 model A question 5 (the dependent variable is the price after the discount), week 15 model B question 3 (the range of 14, 9, 10, 6, 7 is 8, not 7), week 15 model C question 1 (2.5 is the median, not the mean). Those three questions are not used here.</p>",
+ "related": [
+  {
+   "href": "term-1-review.html",
+   "label": "Term 1 review practice pack (all weekly quiz questions)"
+  },
+  {
+   "href": "october-2026.html",
+   "label": "October revision pack"
+  }
+ ]
+}
