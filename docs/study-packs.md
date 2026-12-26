@@ -10,6 +10,7 @@ Explanation-first pages: every topic in the exam scope taught from the school fi
 - Grade 5 · [German first-term exam explained](../grade-5/german/packs/term-1-explained.html) (Tuesday 29 December)
 - Grade 5 · [ICT Term 1 explained](../grade-5/computer/packs/term-1-explained.html)
 - Grade 5 · [Professional Skills: the agricultural field explained](../grade-5/professional-skills/packs/agricultural-field-explained.html)
+- Grade 6 · [Arabic term 1 revision explained](../grade-6/arabic/packs/term-1-revision-explained.html) (from the school's two revision sheets of 10 December; every Arabic line translated)
 - Grade 6 · [English mid-year exam explained](../grade-6/english/packs/mid-year-explained.html) (Paper 1 on Wednesday 30 December; Paper 2 date to be announced)
 - Grade 6 · [ICT Term 1 explained](../grade-6/computer/packs/term-1-explained.html)
 - Grade 6 · [Professional Skills: the agricultural field explained](../grade-6/professional-skills/packs/agricultural-field-explained.html)
