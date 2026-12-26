@@ -291,6 +291,21 @@ try {
                         if(!f.querySelector('figcaption')?.textContent.trim()||
                            f.dataset.verifiedBy!=='image'||!f.dataset.sourcePage)
                           return 'missing caption or verified source '+f.dataset.teachingVisual;
+                        for(const r of f.querySelectorAll('[data-rtl-roles]')){
+                          if(getComputedStyle(r).direction!=='rtl'||r.lang!=='ar')return 'Arabic diagram lost RTL or language';
+                          const bb=r.getBoundingClientRect();
+                          for(const token of r.children){
+                            const t=token.getBoundingClientRect();if(t.left<bb.left-1||t.right>bb.right+1||token.scrollWidth>token.clientWidth+1)return 'Arabic token out of bounds';
+                          }
+                          const children=[...r.children];
+                          for(let i=1;i<children.length;i++){
+                            const p=children[i-1].getBoundingClientRect(),q=children[i].getBoundingClientRect();
+                            if(Math.abs(p.top-q.top)<1&&p.left<q.left-1)return 'Arabic order reversed';
+                          }
+                        }
+                        for(const a of f.querySelectorAll('span[lang="ar"]')){
+                          if(a.dir!=='rtl'||getComputedStyle(a).direction!=='rtl')return 'Arabic phrase bidi incorrect';
+                        }
                         for(const svg of f.querySelectorAll('svg')){
                           const r=svg.getBoundingClientRect();
                           if(r.width<100||r.height<50||r.left<b.left-1||r.right>b.right+1)
@@ -356,9 +371,17 @@ try {
             }
 
             const visualCount=data.tabs.reduce((n,t)=>n+t.cards.reduce((m,c)=>m+Array.from((c.html+c.example).matchAll(/data-teaching-visual="/g)).length,0),0);
-            if(relative==='grade-5/mathematics/packs/term-1-explained.html'||relative==='grade-6/mathematics/packs/term-1-explained.html'||relative==='grade-5/science/packs/term-1-explained.html'){
-              const science=relative==='grade-5/science/packs/term-1-explained.html';
-              const expected=science?16:relative.startsWith('grade-5/')?14:12;
+            if(relative==='grade-5/mathematics/packs/term-1-explained.html'||relative==='grade-6/mathematics/packs/term-1-explained.html'||relative==='grade-5/science/packs/term-1-explained.html'||relative==='grade-5/arabic/packs/term-1-grammar-explained.html'||relative==='grade-6/arabic/packs/term-1-revision-explained.html'){
+              const science=relative==='grade-5/science/packs/term-1-explained.html',arabic=relative.includes('/arabic/');
+              const expected=science?16:arabic?(relative.startsWith('grade-5/')?9:12):relative.startsWith('grade-5/')?14:12;
+              if(arabic){
+                const g=relative.startsWith('grade-5/')?5:6,source=JSON.parse(fs.readFileSync('tools/source/explained/g'+g+'-arabic.json','utf8'));
+                for(const t of source.tabs){
+                  const built=data.tabs.find(x=>x.id===t.id);
+                  if(!built||t.learn.length!==built.cards.length||t.learn.some((card,i)=>card.html!==built.cards[i].html))
+                    throw Error(file+' Arabic canonical Learn mismatch '+t.id);
+                }
+              }
               if(science){
                 if(data.tabs.some(t=>t.cards.some(c=>c.html.includes('>undefined</details>'))))throw Error(file+' malformed self-check');
                 const a=data.tabs[0].cards[1].html,b=data.tabs[6].cards[2].html;
