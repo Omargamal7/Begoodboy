@@ -182,6 +182,45 @@ try {
                   throw Error('Homepage parent archive route failed');
                 await checkBounds(w+' parent view');
               }
+              // A page from the old "More" drawer must be immediately reachable.
+              // Exercise the built-in bookmarks on the same origin as the packs.
+              await pick('grade-5').click();
+              const resultLinks=page.locator('.subj-card .page-row a:visible');
+              await search.fill('climate quest');
+              const climate=resultLinks.filter({hasText:/Climate Quest/i}).first();
+              if(!await climate.isVisible())throw Error('Homepage did not expose a matching secondary page');
+              const climateHref=await climate.getAttribute('href');
+              const save=climate.locator('..').locator('.bookmark');
+              await save.click();
+              if(await save.getAttribute('aria-pressed')!=='true')throw Error('Homepage bookmark state missing');
+              await search.fill('الْعَرَبِيَّة');
+              if(!await resultLinks.count()||!await resultLinks.evaluateAll(links=>links.every(a=>a.getAttribute('href').startsWith('grade-5/arabic/'))))
+                throw Error('Homepage Arabic search failed to isolate the subject');
+              await page.locator('#clear-search').click();
+              const saved=page.locator('[data-view="saved"]');
+              await saved.click();await page.reload();
+              if(await page.locator('.saved-link:visible').getAttribute('href')!==climateHref)
+                throw Error('Homepage saved page did not persist');
+              await pick('grade-6').click();await saved.click();
+              if(!await page.locator('#saved-empty').isVisible()||await page.locator('.saved-link:visible').count())
+                throw Error('Homepage mixed saved pages between grades');
+              await page.locator('[data-view="revision"]').click();
+              if(!await page.locator('.rev-grade.g6 .rev-link:visible').count()||await page.locator('.rev-grade.g5').isVisible())
+                throw Error('Homepage revision grade separation failed');
+              await pick('grade-5').click();await saved.click();
+              await page.locator('#saved-list .bookmark').click();
+              if(!await page.locator('#saved-empty').isVisible())throw Error('Homepage did not remove bookmark');
+              await page.locator('#browse').click();
+              await page.locator('.exam-tile.g5 summary').first().click();
+              if(!await page.locator('.exam-tile.g5 .exam-sub:visible').count())
+                throw Error('Homepage exam topic disclosure failed');
+              const artOK=await page.evaluate(async()=>{
+                const files=['nile.webp','bags.webp','subjects.webp'];
+                await Promise.all(files.map(src=>{const img=new Image();img.src='app/hub/'+src;return img.decode();}));
+                return document.fonts.check('800 16px Nunito');
+              });
+              if(!artOK)throw Error('Homepage offline font did not load');
+              console.log('homepage: offline artwork, secondary page search, Arabic search, bookmarks, revision and exam details passed');
               // A previously saved child grade must not break an existing direct engine lesson URL.
               await pick('grade-5').click();await page.goto(origin+'/index.html#grade6-science-t1-l1');
               await page.locator('#app #sit-1').waitFor({state:'visible',timeout:5000});

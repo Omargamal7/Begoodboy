@@ -5,326 +5,91 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Study Hub · Grade 5 &amp; Grade 6 (2026–2027 Term 1)</title>
 <link rel="stylesheet" href="app/engine/sheet.css">
-<style>
-:root {
-  --bg: #f3f6f4;
-  --surface: #ffffff;
-  --surface-2: #f7faf8;
-  --ink: #132328;
-  --muted: #4f646b;
-  --line: #d4e0dd;
-  --g5: #0d7c74;
-  --g5-soft: #e3f5f2;
-  --g5-border: #a7d9d3;
-  --g6: #1b6b47;
-  --g6-soft: #e4f4ec;
-  --g6-border: #abd7c1;
-  --exam: #b84318;
-  --exam-soft: #fdf0ea;
-  --exam-border: #efc3b0;
-  --radius: 14px;
-  --shadow: 0 2px 10px rgba(19,35,40,.06);
-}
-:root[data-theme="dark"] {
-  --bg: #0e1416;
-  --surface: #161f22;
-  --surface-2: #1d282c;
-  --ink: #e8f1f3;
-  --muted: #98aeb5;
-  --line: #2a3a40;
-  --g5: #2dd4bf;
-  --g5-soft: #103230;
-  --g5-border: #1e5954;
-  --g6: #34d399;
-  --g6-soft: #113023;
-  --g6-border: #205c43;
-  --exam: #fb923c;
-  --exam-soft: #361f12;
-  --exam-border: #6e3b1f;
-  --shadow: 0 2px 12px rgba(0,0,0,.38);
-}
-* { box-sizing: border-box; }
-html, body {
-  margin: 0; padding: 0;
-  background: var(--bg); color: var(--ink);
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  font-size: 16px; line-height: 1.5;
-}
-a { color: inherit; }
-button, input { font: inherit; color: inherit; }
-button { cursor: pointer; }
-:focus-visible { outline: 3px solid var(--g5); outline-offset: 2px; }
-
-/* Header */
-.hero {
-  background: linear-gradient(135deg, #10353b 0%, #145447 60%, #19455c 100%);
-  color: #fff;
-  padding: 18px 16px 16px;
-  border-bottom: 3px solid #2dd4bf;
-}
-.wrap { max-width: 1080px; margin: 0 auto; padding: 0 14px; }
-.hero-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
-.kicker { font-size: .76rem; text-transform: uppercase; letter-spacing: .08em; color: #a7f3d0; font-weight: 700; }
-.hero h1 { margin: 2px 0 0; font-size: clamp(1.35rem, 3.5vw, 1.85rem); font-weight: 800; line-height: 1.15; }
-.hero-sub { margin: 4px 0 0; font-size: .88rem; color: #d5f5ee; }
-.theme-btn {
-  background: rgba(255,255,255,.15); color: #fff;
-  border: 1px solid rgba(255,255,255,.35); border-radius: 999px;
-  padding: 6px 13px; font-size: .85rem; font-weight: 700;
-}
-.theme-btn:hover { background: rgba(255,255,255,.26); }
-
-/* Sticky Filter Bar */
-.controls-wrap {
-  position: sticky; top: 0; z-index: 20;
-  background: var(--surface); border-bottom: 1px solid var(--line);
-  box-shadow: var(--shadow);
-}
-.controls {
-  max-width: 1080px; margin: 0 auto; padding: 10px 14px;
-  display: flex; flex-wrap: wrap; align-items: center; gap: 10px;
-}
-.seg { display: flex; gap: 6px; flex-wrap: wrap; }
-.seg-btn {
-  border: 1.5px solid var(--line); background: var(--surface-2);
-  border-radius: 999px; padding: 6px 14px; font-size: .88rem; font-weight: 700;
-}
-.seg-btn.active { background: var(--ink); color: var(--surface); border-color: var(--ink); }
-.seg-btn[data-grade="grade-5"].active { background: var(--g5); border-color: var(--g5); color: #fff; }
-.seg-btn[data-grade="grade-6"].active { background: var(--g6); border-color: var(--g6); color: #fff; }
-:root[data-theme="dark"] .seg-btn[data-grade="grade-5"].active,
-:root[data-theme="dark"] .seg-btn[data-grade="grade-6"].active { color: #091d1a; }
-
-.search-box {
-  flex: 1 1 220px; min-width: 180px;
-  padding: 7px 12px; border-radius: 999px;
-  border: 1.5px solid var(--line); background: var(--surface-2);
-  font-size: .9rem;
-}
-
-main { padding: 18px 0 44px; }
-
-/* Priority Active Exams Banner */
-.priority-card {
-  background: var(--surface);
-  border: 1.5px solid var(--exam-border);
-  border-left: 5px solid var(--exam);
-  border-radius: var(--radius);
-  padding: 16px 18px;
-  margin-bottom: 22px;
-  box-shadow: var(--shadow);
-}
-.section-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px; margin-bottom: 12px; }
-.section-head h2 { margin: 0; font-size: 1.2rem; font-weight: 800; }
-.section-head .meta { font-size: .84rem; color: var(--muted); }
-
-.exam-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 10px; }
-.exam-tile {
-  display: flex; flex-direction: column; gap: 4px;
-  padding: 12px 14px; border-radius: 12px; text-decoration: none;
-  border: 1.5px solid var(--line); background: var(--surface-2);
-  transition: border-color .15s, transform .1s;
-}
-.exam-tile:hover { border-color: var(--exam); transform: translateY(-1px); }
-.exam-tile.g5 { border-color: var(--g5-border); background: var(--g5-soft); }
-.exam-tile.g6 { border-color: var(--g6-border); background: var(--g6-soft); }
-.exam-tag { font-size: .74rem; font-weight: 800; text-transform: uppercase; letter-spacing: .04em; color: var(--exam); }
-.exam-tile.g5 .exam-tag { color: var(--g5); }
-.exam-tile.g6 .exam-tag { color: var(--g6); }
-.exam-title { font-weight: 800; font-size: .98rem; }
-.exam-sub { font-size: .82rem; color: var(--muted); }
-.exam-links { display: flex; flex-direction: column; gap: 6px; margin-top: 6px; }
-.exam-link { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 8px 10px; border-radius: 9px; text-decoration: none; font-weight: 700; font-size: .9rem; background: var(--surface); border: 1px solid var(--line); }
-.exam-link small { font-weight: 600; color: var(--muted); white-space: nowrap; }
-.exam-link:hover { border-color: var(--exam); }
-.exam-tile.g5 .exam-link.first { background: var(--g5); color: #fff; border-color: var(--g5); }
-.exam-tile.g6 .exam-link.first { background: var(--g6); color: #fff; border-color: var(--g6); }
-.exam-link.first small { color: inherit; opacity: .85; }
-:root[data-theme="dark"] .exam-link.first { color: #091d1a; }
-.revision-card { border-color: var(--line); border-left-color: var(--g5); }
-.rev-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 14px; }
-.rev-grade h3 { margin: 0 0 8px; font-size: 1rem; font-weight: 800; }
-.rev-grade.g5 h3 { color: var(--g5); }
-.rev-grade.g6 h3 { color: var(--g6); }
-.rev-row { display: grid; grid-template-columns: 7.5rem 1fr; gap: 8px; padding: 7px 0; border-top: 1px solid var(--line); align-items: start; }
-.rev-subj { font-weight: 800; font-size: .88rem; padding-top: 5px; }
-.rev-links { display: flex; flex-wrap: wrap; gap: 6px; }
-.rev-link { display: inline-flex; align-items: center; gap: 6px; padding: 5px 9px; border-radius: 8px; background: var(--surface-2); border: 1px solid var(--line); text-decoration: none; font-weight: 600; font-size: .84rem; }
-.rev-link small { color: var(--muted); font-weight: 600; white-space: nowrap; }
-.rev-link:hover { border-color: var(--g5); }
-@media (max-width: 520px) { .rev-row { grid-template-columns: 1fr; gap: 4px; } .rev-subj { padding-top: 0; } }
-
-/* Grade Shelves */
-.grade-shelf { margin-bottom: 26px; }
-.grade-banner {
-  display: flex; align-items: center; justify-content: space-between; gap: 10px;
-  padding: 10px 14px; border-radius: 12px; margin-bottom: 12px;
-  font-weight: 800; font-size: 1.1rem;
-}
-.grade-banner.g5 { background: var(--g5-soft); color: var(--g5); border: 1.5px solid var(--g5-border); }
-.grade-banner.g6 { background: var(--g6-soft); color: var(--g6); border: 1.5px solid var(--g6-border); }
-.grade-banner small { font-weight: 600; font-size: .82rem; opacity: .85; }
-
-.subject-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; }
-.subj-card {
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  padding: 15px 16px;
-  box-shadow: var(--shadow);
-  display: flex; flex-direction: column; gap: 10px;
-}
-.subj-card h3 { margin: 0; font-size: 1.02rem; font-weight: 800; display: flex; align-items: center; justify-content: space-between; gap: 8px; }
-.subj-card .ar-sub { font-size: .85rem; color: var(--muted); font-weight: 600; }
-
-.link-list { display: flex; flex-direction: column; gap: 7px; }
-.link-item {
-  display: flex; align-items: center; justify-content: space-between; gap: 8px;
-  padding: 9px 12px; border-radius: 10px; text-decoration: none;
-  background: var(--surface-2); border: 1px solid var(--line);
-  font-weight: 700; font-size: .9rem;
-  transition: border-color .15s, background .15s;
-}
-.link-item:hover { border-color: var(--g5); }
-.link-item.primary-g5 { background: var(--g5); color: #fff; border-color: var(--g5); }
-.link-item.primary-g6 { background: var(--g6); color: #fff; border-color: var(--g6); }
-.link-item.exam-hi { background: var(--exam-soft); border-color: var(--exam-border); color: var(--ink); }
-:root[data-theme="dark"] .link-item.primary-g5,
-:root[data-theme="dark"] .link-item.primary-g6 { color: #091d1a; }
-
-.pill {
-  flex: 0 0 auto; font-size: .72rem; font-weight: 800; padding: 2px 7px;
-  border-radius: 999px; background: rgba(0,0,0,.08);
-}
-.primary-g5 .pill, .primary-g6 .pill { background: rgba(255,255,255,.22); color: inherit; }
-
-/* Collapsible Details */
-details.drawer {
-  background: var(--surface-2); border: 1px solid var(--line);
-  border-radius: 10px; padding: 8px 12px;
-}
-details.drawer summary { font-weight: 700; font-size: .86rem; cursor: pointer; color: var(--muted); }
-details.drawer[open] summary { margin-bottom: 8px; color: var(--ink); }
-
-.archive-shelf {
-  background: var(--surface); border: 1px solid var(--line);
-  border-radius: var(--radius); padding: 16px 18px;
-  display: flex; flex-direction: column; gap: 10px;
-}
-.archive-shelf h2 { margin: 0 0 4px; font-size: 1.05rem; font-weight: 800; color: var(--muted); }
-.compact-links { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 6px; }
-.chip-link {
-  display: inline-block; padding: 6px 10px; border-radius: 8px;
-  background: var(--surface); border: 1px solid var(--line);
-  text-decoration: none; font-size: .84rem; font-weight: 600;
-}
-.chip-link:hover { border-color: var(--g5); }
-.hidden { display: none !important; }
-.empty-msg { padding: 14px; text-align: center; color: var(--muted); font-weight: 600; }
-
-/* Learner dashboard: visual hierarchy without changing generated study links. */
-:root{--bg:#edf3f6;--surface:#fff;--surface-2:#f5f8fa;--ink:#182a3b;--muted:#536679;--line:#d6e1e9;--g5:#08746d;--g5-soft:#dbf3ee;--g5-border:#a8dbd1;--g6:#554a9b;--g6-soft:#ece9fb;--g6-border:#cbc4ee;--exam:#a5421b;--exam-soft:#fff3ea;--exam-border:#e9c5b3;--radius:18px;--shadow:0 8px 22px #23394b0d}
-:root[data-theme="dark"]{--bg:#111a24;--surface:#192635;--surface-2:#202f40;--ink:#f2f6fc;--muted:#b0c1d0;--line:#354759;--g5:#5eead4;--g5-soft:#113f40;--g5-border:#2c6865;--g6:#c4b5fd;--g6-soft:#302947;--g6-border:#61548c;--exam:#fdba74;--exam-soft:#3b2a22;--exam-border:#75523e;--shadow:0 8px 22px #0003}
-.wrap,.controls{max-width:1190px;padding-inline:clamp(12px,3vw,26px)}
-.hero{position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 88% -15%,#51c1b961,transparent 45%),linear-gradient(130deg,#102b40,#174961 54%,#235c66);border-bottom:4px solid #58c6b2;padding:clamp(18px,3vw,30px) 0}
-.hero::before,.hero::after{content:"";position:absolute;z-index:-1;border:1px solid #bfe8ed29;border-radius:50%;width:28rem;height:28rem;right:-11rem;top:-17rem;pointer-events:none}.hero::after{right:-7rem;top:-14rem;width:23rem;height:23rem}
-.hero-row{align-items:center;justify-content:flex-start;gap:14px;flex-wrap:nowrap}
-.hub-brand-mark{flex:0 0 clamp(44px,7vw,72px);aspect-ratio:1;display:grid;place-items:center;border:1px solid #baf4ec62;border-radius:19px;background:linear-gradient(145deg,#369d9c,#185668);box-shadow:inset 0 1px 0 #ffffff48,0 8px 20px #06192d55}
-.hub-brand-mark svg{width:72%;height:72%}.hero-copy{flex:1;min-width:0}
-.hero h1{font-size:clamp(1.35rem,3vw,2.2rem);font-weight:800;letter-spacing:-.025em}
-.hero-sub{font-size:clamp(.79rem,1.6vw,.95rem);max-width:52ch;line-height:1.35;margin:.4rem 0 0;color:#e2f0f5}
-.theme-btn{display:grid;place-items:center;white-space:nowrap;min-height:44px;min-width:44px;padding:8px 12px;font-size:.83rem}
-.controls-wrap{background:var(--surface);border-bottom:1px solid var(--line);box-shadow:0 3px 10px #1326380d}
-.controls{gap:10px;justify-content:space-between;padding-block:10px}
-.seg{gap:6px;flex:0 0 auto;flex-wrap:nowrap}.seg-btn{min-height:44px;padding:9px 15px;border-radius:12px;white-space:nowrap}
-.seg-btn[data-grade="grade-5"]{border-color:var(--g5-border)}.seg-btn[data-grade="grade-6"]{border-color:var(--g6-border)}
-.seg-btn[data-grade="grade-5"].active,.seg-btn[data-grade="grade-6"].active{box-shadow:inset 0 -2px 0 #0002}
-:root[data-theme="dark"] .seg-btn[data-grade="grade-6"].active,:root[data-theme="dark"] .link-item.primary-g6,:root[data-theme="dark"] .exam-tile.g6 .exam-link.first{color:#1c163c}
-.search-area{display:flex;align-items:center;gap:6px;flex:1 1 300px;min-width:0}
-.search-box{min-height:44px;min-width:0;width:100%;border-radius:12px;padding:10px 14px;flex:1 1 auto}
-.clear-search,.archive-open,.recent-clear{min-height:44px;border:1px solid var(--line);border-radius:11px;background:var(--surface-2);font-weight:750;padding:8px 12px;white-space:nowrap}
-main{padding-block:clamp(18px,3vw,34px) 48px}
-.choose-card{background:var(--surface);border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow);padding:clamp(18px,3vw,30px);margin-bottom:18px}
-.choose-card h2{font-size:clamp(1.3rem,2.6vw,1.85rem);margin:0 0 .35rem;line-height:1.2}
-.choose-card p{color:var(--muted);margin:.2rem 0 1.1rem}
-.choose-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.grade-choose{position:relative;isolation:isolate;min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:6px;text-align:start;padding:clamp(14px,2.5vw,23px);border:0;border-radius:18px;color:white;overflow:hidden;background:linear-gradient(145deg,#196b70,#0b4d51);box-shadow:0 6px 14px #16374b22}
-.grade-choose[data-grade="grade-6"]{background:linear-gradient(145deg,#7161b4,#493777)}
-.grade-choose::after{content:"";z-index:-1;position:absolute;right:-26px;top:-40px;width:180px;height:180px;border:1px solid #ffffff40;border-radius:50%;box-shadow:0 0 0 18px #ffffff10,0 0 0 36px #ffffff08}
-.grade-choose svg{width:54px;height:54px;margin-bottom:4px}
-.grade-choose strong{font-size:clamp(1.3rem,3vw,1.65rem);line-height:1.1}.grade-choose span{font-size:clamp(.82rem,1.6vw,.97rem);line-height:1.32;color:#eef9ff}.grade-choose .choose-open{margin-top:.5rem;font-weight:800;color:#fff}
-.grade-choose:focus-visible{outline-offset:4px}
-.parent-view-btn{min-height:44px;background:var(--surface-2);border:1px solid var(--line);border-radius:12px;padding:8px 14px;color:var(--ink);font-weight:750;margin-top:12px}
-.profile-strip{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px}
-.profile-strip h2{font-size:clamp(1.15rem,2.6vw,1.5rem);line-height:1.2;margin:0}.profile-strip p{font-size:.87rem;margin:0;color:var(--muted)}
-.priority-card{padding:clamp(14px,2.4vw,22px);margin-bottom:18px;border-left-width:5px;box-shadow:var(--shadow)}
-.section-head{gap:3px 12px}.section-head h2{font-size:clamp(1.15rem,2.2vw,1.35rem);line-height:1.25}
-.exam-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,275px),1fr));gap:12px}
-.exam-tile{padding:15px;border-radius:15px;border:1px solid var(--line);box-shadow:inset 0 1px #ffffff55}
-.exam-tile.g5{background:linear-gradient(140deg,var(--g5-soft),var(--surface))}.exam-tile.g6{background:linear-gradient(140deg,var(--g6-soft),var(--surface))}
-.exam-tag{font-size:.76rem;letter-spacing:.03em}.exam-title{font-size:1.14rem;line-height:1.22}.exam-sub{font-size:.86rem;line-height:1.4}
-.exam-link,.link-item{min-height:44px;gap:6px;line-height:1.35;padding:10px 11px;overflow-wrap:anywhere}.exam-link span,.link-item span:first-child{min-width:0}.exam-link small{font-size:.73rem;white-space:normal;text-align:end;flex:0 0 auto;max-width:5.5rem}
-.exam-link.first{box-shadow:0 3px 7px #152e4120}.exam-link:hover,.link-item:hover{box-shadow:0 2px 7px #102c3914}
-.recent-card,.subject-picker{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(14px,2.4vw,22px);margin-bottom:18px;box-shadow:var(--shadow)}
-.recent-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:10px}
-.recent-link{display:block;min-height:44px;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface-2);text-decoration:none;overflow-wrap:anywhere}.recent-link b{display:block;font-size:.77rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;margin-bottom:.3rem}.recent-link span{font-weight:750}
-.recent-link[data-grade="grade-5"]{border-color:var(--g5-border);background:var(--g5-soft)}.recent-link[data-grade="grade-6"]{border-color:var(--g6-border);background:var(--g6-soft)}
-.subject-picker .section-head{align-items:center}.subject-jump-groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:16px}
-.subject-jump-group{min-width:0}.subject-jump-group h3{font-size:.9rem;margin:0 0 8px;color:var(--muted);font-weight:800}
-.subject-jump-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));gap:7px}
-.subject-jump{display:flex;align-items:center;gap:8px;min-width:0;min-height:48px;padding:7px 9px;border:1px solid var(--line);border-radius:12px;background:var(--surface-2);text-align:start;font-weight:750;font-size:.87rem;line-height:1.18;overflow-wrap:anywhere}
-.subject-jump:hover{border-color:var(--g5)}.subject-jump[data-grade="grade-6"]:hover{border-color:var(--g6)}
-.subject-mark{flex:0 0 31px;width:31px;height:31px;display:grid;place-items:center;border-radius:10px;background:var(--g5-soft);color:var(--g5);border:1px solid var(--g5-border)}
-.subject-mark svg{width:19px;height:19px}.subject-mark[data-grade="grade-6"]{background:var(--g6-soft);color:var(--g6);border-color:var(--g6-border)}
-.rev-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,305px),1fr))}
-.rev-row{grid-template-columns:minmax(7rem,8rem) minmax(0,1fr)}.rev-link{min-height:44px;overflow-wrap:anywhere;white-space:normal}.rev-links{min-width:0}
-.subject-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,285px),1fr));gap:13px}
-.grade-banner{padding:13px 16px;border-radius:14px;font-size:1.18rem;margin-bottom:14px}
-.subj-card{scroll-margin-top:135px;padding:15px;border-radius:17px;gap:10px;box-shadow:var(--shadow);min-width:0}
-.subj-card h3{font-size:1.12rem;justify-content:flex-start;line-height:1.25;gap:8px;min-width:0;flex-wrap:wrap}
-.subj-card h3 .ar-sub{margin-inline-start:auto;text-align:end;font-size:.83rem}
-.subj-card h3:focus-visible{outline:3px solid var(--g5);outline-offset:3px}
-.link-item .pill{white-space:nowrap;font-size:.72rem}.drawer summary{min-height:38px;display:list-item;padding-block:6px}.chip-link{min-height:44px;padding:9px 11px}
-.search-state{color:var(--muted);font-size:.87rem;font-weight:650;margin:0 0 12px}.empty-msg{border:1px solid var(--line);border-radius:14px;background:var(--surface);margin:0 0 18px}
-.archive-note{border:1px solid var(--line);border-radius:14px;background:var(--surface);padding:14px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;color:var(--muted);font-size:.89rem}
-.archive-shelf{scroll-margin-top:115px}
-@media(max-width:520px){.hero-row{gap:10px}.hero .theme-btn{padding:8px;font-size:.78rem;min-height:44px;white-space:normal}.hero-sub{font-size:.76rem}.hub-brand-mark{border-radius:13px}.kicker{font-size:.65rem}.controls{gap:7px}.seg{width:100%;gap:5px}.seg-btn{flex:1;padding:7px 8px;font-size:.85rem}.search-area{flex:1 1 100%}.rev-row{grid-template-columns:1fr;gap:4px}.rev-subj{padding-top:0}.profile-strip{align-items:flex-start;flex-direction:column;gap:3px}.subject-jump-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.subject-jump{font-size:.83rem;gap:5px;padding:7px}.subject-mark{width:29px;height:29px;flex-basis:29px}.subj-card h3 .ar-sub{flex-basis:auto}.grade-choose svg{width:45px;height:45px}}
-@media(max-width:350px){.hub-brand-mark{display:none}.choose-grid{grid-template-columns:1fr}.subject-jump-grid{grid-template-columns:1fr}}
-@media(prefers-reduced-motion:reduce){.exam-tile,.link-item{transition:none}.exam-tile:hover{transform:none}html{scroll-behavior:auto!important}}
-
-</style>
+<link rel="stylesheet" href="app/hub/hub.css">
+<script>
+  try {
+    document.documentElement.dataset.theme = localStorage.getItem("begoodboy_hub_theme") === "dark" ? "dark" : "light";
+  } catch { document.documentElement.dataset.theme = "light"; }
+</script>
 </head>
 <body>
-
-<header class="hero">
-  <div class="wrap hero-row">
-    <div class="hub-brand-mark" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none"><path d="M7 14h15c6 0 10 4 10 8v31c-3-5-6-8-12-8H7V14Z" fill="#e7fbf7" stroke="#b9eee6" stroke-width="2" stroke-linejoin="round"/><path d="M57 14H42c-6 0-10 4-10 8v31c3-5 6-8 12-8h13V14Z" fill="#b3e8e1" stroke="#d8f9f3" stroke-width="2" stroke-linejoin="round"/><path d="M15 24h10M15 31h10M15 38h10M39 24h10M39 31h10M39 38h10" stroke="#246b72" stroke-width="2.5" stroke-linecap="round"/><path d="M32 5v9M18 7l4 6M46 7l-4 6" stroke="#ffe0a1" stroke-width="3" stroke-linecap="round"/></svg></div>
-    <div class="hero-copy"><div class="kicker">School year 2026–2027 · Term 1</div><h1>Study Hub</h1><p class="hero-sub">Get ready for your exams, choose a subject, and learn at your own pace.</p></div>
-    <button class="theme-btn" id="theme-toggle" type="button">Dark Mode</button>
+<svg width="0" height="0" class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.7 13A9 9 0 0 1 11 3.3 9 9 0 1 0 20.7 13Z"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19m0-14-1.5 1.5m-11 11L5 19"/></symbol>
+  <symbol id="i-people" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2 20v-1a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v1M16 4.8a3.5 3.5 0 0 1 0 6.5M18 14a5 5 0 0 1 4 5v1"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+  <symbol id="i-find" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18M8 14h.1m4 0h.1m4 0h.1M8 17.5h.1m4 0h.1"/></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6c-2-2-6-2-10-2v15c4 0 8 0 10 2 2-2 6-2 10-2V4c-4 0-8 0-10 2v15"/></symbol>
+  <symbol id="i-save" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16l-7-5-7 5Z"/></symbol>
+  <symbol id="i-history" viewBox="0 0 24 24"><path d="M3 4v6h6M3 10a9 9 0 1 1 1.5 7M12 7v5l3 2"/></symbol>
+</svg>
+<header class="topbar">
+  <div class="hub-width bar-content">
+    <button id="home" type="button" aria-label="Study Hub home">
+      <svg viewBox="0 0 46 42" aria-hidden="true">
+        <path fill="#2357df" d="m1 9 20 4 2 4 2-4 20-4v28q-13-2-22 4-9-6-22-4Z"/>
+        <path fill="#609afa" d="M4 4q13 0 18 7v25Q16 31 4 31Z"/>
+        <path fill="#3374fe" d="M42 4Q29 4 24 11v25q6-5 18-5Z"/>
+        <path fill="#ffcd43" d="m23 0 3 7 7 2-7 3-3 7-3-7-7-3 7-2Z"/>
+        <path stroke="#fff" stroke-width="2" stroke-linecap="round" fill="none" d="M9 18q5 0 8 2m-8 4q5 0 8 2m12-6q3-2 8-2m-8 8q3-2 8-2"/>
+      </svg>
+      <span>Study <em>Hub</em></span>
+    </button>
+    <div class="year" id="year">2026–2027 <span>·</span> Term 1</div>
+    <div id="grade-slot"></div>
+    <button id="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false">
+      <svg class="glyph" aria-hidden="true"><use href="#i-moon"/></svg>
+    </button>
   </div>
 </header>
-<div class="controls-wrap">
-  <div class="controls">
-    <div class="seg" role="group" aria-label="Choose a grade">
-      <button class="seg-btn" data-grade="grade-5" type="button" aria-pressed="false">Grade 5</button>
-      <button class="seg-btn" data-grade="grade-6" type="button" aria-pressed="false">Grade 6</button>
-      <button class="seg-btn" data-grade="all" type="button" aria-pressed="false">Both grades</button>
+<main class="hub-width" id="hub">
+  <section class="hero">
+    <div id="welcome">
+      <h1>Ready to <span>study?</span></h1>
+      <p>Choose your grade to get started.</p>
     </div>
-    <div class="search-area hidden" id="search-area"><input class="search-box" id="hub-search" type="search" placeholder="Find a subject or topic…" aria-label="Search study hub"><button id="clear-search" class="clear-search hidden" type="button">Clear</button></div>
-  </div>
-</div>
-<main class="wrap">
-  <section class="choose-card" id="choose-grade" aria-labelledby="choose-title">
-    <h2 id="choose-title">Choose your study space</h2><p>Keep your lessons and exam revision in your own grade.</p>
-    <div class="choose-grid">
-      <button class="grade-choose" data-grade="grade-5" type="button"><svg aria-hidden="true" viewBox="0 0 60 60" fill="none"><rect x="12" y="6" width="38" height="48" rx="8" fill="#b7f4e9" stroke="#eafffb" stroke-width="2"/><path d="M21 6v48M8 18h9M8 29h9M8 40h9" stroke="#0c625f" stroke-width="3" stroke-linecap="round"/><path d="M40 18H28v11h8a6 6 0 0 1 0 12H28" stroke="#086b63" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg><strong>Grade 5</strong><span>My exams and subjects</span><span class="choose-open">Open Grade 5 &#8594;</span></button>
-      <button class="grade-choose" data-grade="grade-6" type="button"><svg aria-hidden="true" viewBox="0 0 60 60" fill="none"><rect x="12" y="6" width="38" height="48" rx="8" fill="#ddd1ff" stroke="#f7f0ff" stroke-width="2"/><path d="M21 6v48M8 18h9M8 29h9M8 40h9" stroke="#55408f" stroke-width="3" stroke-linecap="round"/><path d="M39 18c-11-2-13 7-13 13v4a7 7 0 0 0 14 0 7 7 0 0 0-14 0" stroke="#5a469b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg><strong>Grade 6</strong><span>My exams and subjects</span><span class="choose-open">Open Grade 6 &#8594;</span></button>
+    <div class="hidden" id="profile-strip">
+      <h1 id="profile-title" tabindex="-1"></h1>
+      <div class="search-area" id="search-area" role="search">
+        <svg class="glyph" aria-hidden="true"><use href="#i-find"/></svg>
+        <input id="hub-search" type="search" placeholder="Find a subject or lesson" aria-label="Search study pages" autocomplete="off" dir="auto">
+        <button id="clear-search" class="clear-search hidden" type="button">Clear</button>
+        <kbd aria-hidden="true">/</kbd>
+      </div>
     </div>
-    <button class="parent-view-btn" data-grade="all" type="button">Parent view · both grades</button>
   </section>
-  <div class="profile-strip hidden" id="profile-strip"><h2 id="profile-title" tabindex="-1"></h2><p>Grade choice saved on this device.</p></div>
 
+  <section id="first-visit" aria-label="Choose your grade">
+    <div class="choose-grid" id="choose-grade">
+      <button class="grade-choose g5" data-grade="grade-5" type="button">
+        <strong>Grade 5</strong>
+        <span class="choose-count"></span>
+        <span class="start">Start studying <svg class="glyph" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+        <span class="bag" aria-hidden="true"></span>
+      </button>
+      <button class="grade-choose g6" data-grade="grade-6" type="button">
+        <strong>Grade 6</strong>
+        <span class="choose-count"></span>
+        <span class="start">Start studying <svg class="glyph" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+        <span class="bag" aria-hidden="true"></span>
+      </button>
+    </div>
+    <div class="seg" role="group" aria-label="Choose a grade">
+      <button class="seg-btn g5" data-grade="grade-5" type="button" aria-pressed="false">Grade 5</button>
+      <button class="seg-btn g6" data-grade="grade-6" type="button" aria-pressed="false">Grade 6</button>
+      <button class="seg-btn parent-view-btn" data-grade="all" type="button" aria-pressed="false">
+        <svg class="glyph" aria-hidden="true"><use href="#i-people"/></svg>
+        <span>Parent view</span><span class="both">Both grades</span>
+        <svg class="glyph" aria-hidden="true"><use href="#i-next"/></svg>
+      </button>
+    </div>
+  </section>
 
+  <div id="dashboard" class="dashboard">
+  <aside class="schedule">
   <!-- ==================== PRIORITY: ACTIVE UPCOMING EXAMS ==================== -->
   <section class="priority-card" aria-label="Active Upcoming Exams">
 <!-- AUTO:ACTIVE-EXAMS -->
@@ -364,16 +129,32 @@ main{padding-block:clamp(18px,3vw,34px) 48px}
     </div>
     <!-- END AUTO:ACTIVE-EXAMS -->
   </section>
-  <section class="recent-card hidden" id="recent-card" aria-labelledby="recent-title">
-    <div class="section-head"><h2 id="recent-title">Continue studying</h2><button class="recent-clear" id="recent-clear" type="button">Clear recent</button></div><p class="meta">Last page opened on this device. No answers are uploaded.</p><div class="recent-list" id="recent-list"></div>
-  </section>
-  <section class="subject-picker hidden" id="subject-picker" aria-labelledby="subject-picker-title">
-    <div class="section-head"><h2 id="subject-picker-title">Choose a subject</h2><span class="meta">Go straight to the study pages.</span></div><div class="subject-jump-groups" id="subject-jump-groups"></div>
-  </section>
-  <p class="search-state hidden" id="search-state" role="status"></p>
-  <p class="empty-msg hidden" id="empty-msg">No study pages match this search. Try a subject or a shorter word. Upcoming exams remain above.</p>
-
-
+  </aside>
+  <div class="library">
+    <section class="hidden" id="recent-card" aria-labelledby="recent-title">
+      <div class="section-head">
+        <h2 id="recent-title"><svg class="glyph" aria-hidden="true"><use href="#i-history"/></svg>Continue studying</h2>
+        <button id="recent-clear" type="button">Clear recent</button>
+      </div>
+      <div id="recent-list"></div>
+    </section>
+    <nav class="views" aria-label="Study pages">
+      <button type="button" data-view="subjects"><svg class="glyph" aria-hidden="true"><use href="#i-grid"/></svg>Subjects</button>
+      <button type="button" data-view="revision"><svg class="glyph" aria-hidden="true"><use href="#i-book"/></svg>Revision</button>
+      <button type="button" data-view="saved"><svg class="glyph" aria-hidden="true"><use href="#i-save"/></svg>Saved</button>
+    </nav>
+    <p id="search-state" class="hidden" role="status"></p>
+    <p class="empty-msg hidden" id="empty-msg">No matching pages. Try a subject or a shorter word.</p>
+    <section id="saved-pages" class="hidden" aria-label="Saved study pages">
+      <div id="saved-list"></div>
+      <div id="saved-empty" class="empty-msg">
+        <svg class="glyph" aria-hidden="true"><use href="#i-save"/></svg>
+        <h2>Keep a page for later</h2>
+        <p>Open a subject and tap the bookmark next to a page to save it here.</p>
+        <button type="button" id="browse">Browse subjects</button>
+      </div>
+      <p class="device-note">Bookmarks stay in this browser, separate for each grade.</p>
+    </section>
   <!-- ==================== END-OF-TERM REVISION (AUTO) ==================== -->
   <section class="priority-card revision-card" aria-label="End-of-term revision">
 <!-- AUTO:TERM-REVISION -->
@@ -520,6 +301,8 @@ main{padding-block:clamp(18px,3vw,34px) 48px}
     <!-- END AUTO:TERM-REVISION -->
   </section>
 
+  <section id="subject-picker" aria-label="Subjects">
+    <button type="button" id="back-subjects" class="hidden"><svg class="glyph" aria-hidden="true"><use href="#i-arrow"/></svg>All subjects</button>
   <!-- ==================== GRADE SHELVES (AUTO-GENERATED FROM CATALOG) ==================== -->
 <!-- AUTO:GRADE-SHELVES -->
   <section class="grade-shelf" data-grade-section="grade-5" aria-label="Grade 5 Shelf">
@@ -758,10 +541,15 @@ main{padding-block:clamp(18px,3vw,34px) 48px}
   </section>
   <!-- END AUTO:GRADE-SHELVES -->
 
+  </section>
+  </div>
+  </div>
+  <div id="feedback" role="status" class="sr"></div>
+  <p id="storage-note" class="hidden">Storage is off. Your choices will last until you leave this page.</p>
   <!-- ==================== ARCHIVE, CLASS EDITIONS & ICT / LEGACY ENGINE ==================== -->
-  <div class="archive-note hidden" id="archive-note"><span>Older class editions, offline ICT and the shared binder engine are available in the all-grade archive.</span><button class="archive-open" id="archive-open" type="button">Open archive</button></div>
+  <div class="archive-note hidden" id="archive-note"><span>Class editions, ICT and binder lessons for both grades</span><button class="archive-open" id="archive-open" type="button">Open archive</button></div>
   <section class="archive-shelf" aria-label="Archive, Class Editions and ICT Engine">
-    <h2>Archive, Class Editions &amp; Offline ICT / Binder Engine</h2>
+    <h2>Archive · Both grades</h2>
 
     <details class="drawer" data-search="october revision launchers class editions arabic help peer sharing">
       <summary>October Revision Hubs &amp; Class Editions (with Arabic Vocabulary Help)</summary>
@@ -772,7 +560,7 @@ main{padding-block:clamp(18px,3vw,34px) 48px}
       </div>
     </details>
 
-    <div class="drawer" style="background:var(--surface-2);border:1px solid var(--line);border-radius:10px;padding:8px 12px;" data-search="ict computer theme 1 theme 2 grade 5 grade 6 lessons">
+    <div class="drawer" data-search="ict computer theme 1 theme 2 grade 5 grade 6 lessons">
 <!-- ICT COPIES -->
 <details><summary>Individual offline ICT lessons</summary><ul>
 <li><a href="grade-5/computer/packs/grade5-t1-l1.html">grade-5 · Theme 1 · Lesson 1 · Computer Accessories</a></li>
@@ -835,179 +623,7 @@ main{padding-block:clamp(18px,3vw,34px) 48px}
   </section>
 
 </main>
-
-<script>
-(() => {
-  const KEY_THEME = "begoodboy_hub_theme";
-  const KEY_GRADE = "begoodboy_hub_grade";
-  const KEY_RECENT = "begoodboy_hub_recent_v1";
-  const grades = ["grade-5","grade-6"];
-  const valid = [...grades,"all"];
-  const byId = id => document.getElementById(id);
-  const label = g => g === "grade-5" ? "Grade 5" : "Grade 6";
-  const hide = (el,yes) => el.classList.toggle("hidden",yes);
-  const main = document.querySelector("main");
-  const examSection = document.querySelector('[aria-label="Active Upcoming Exams"]');
-  const revisionSection = document.querySelector('[aria-label="End-of-term revision"]');
-  const archive = document.querySelector(".archive-shelf");
-  const search = byId("hub-search");
-  let theme = "light";
-  try { theme = localStorage.getItem(KEY_THEME) === "dark" ? "dark" : "light"; } catch {}
-  const applyTheme = () => {
-    document.documentElement.setAttribute("data-theme",theme);
-    byId("theme-toggle").textContent = theme === "dark" ? "Light Mode" : "Dark Mode";
-    byId("theme-toggle").setAttribute("aria-pressed",String(theme === "dark"));
-  };
-  byId("theme-toggle").onclick = () => {
-    theme = theme === "dark" ? "light" : "dark";
-    try { localStorage.setItem(KEY_THEME,theme); } catch {}
-    applyTheme();
-  };
-  applyTheme();
-
-  // Every freshly opened device chooses a grade; previously chosen parent/grade view persists.
-  // A stable engine deep link must still open the existing all-grade binder engine.
-  const legacyHash = () => /^#grade[56](?:-|$)/.test(location.hash);
-  let activeGrade = "choose";
-  try {
-    const saved = localStorage.getItem(KEY_GRADE);
-    if(valid.includes(saved)) activeGrade = saved;
-  } catch {}
-  if(legacyHash()) activeGrade = "all";
-
-  // Derive subject navigation from generated cards, never duplicate curricular routes.
-  const iconPaths = {
-    mathematics:'<path d="M4 4h6M7 1v6M14 4h6M4 16h6M4 20h6M14 14l6 6M20 14l-6 6"/>',
-    english:'<path d="M3 4h6a3 3 0 0 1 3 3v14c-1-2-3-3-5-3H3V4Zm18 0h-6a3 3 0 0 0-3 3v14c1-2 3-3 5-3h4V4ZM6 8h3M15 8h3M6 12h3M15 12h3"/>',
-    arabic:'<path d="M4 19h16M6 15c1-5 4-7 7-7 3 0 5 2 5 4s-2 3-4 3H6Zm8-7V5M17 4h.1"/>',
-    science:'<path d="M9 3h6M10 3v7L4 19a1 1 0 0 0 1 2h14a1 1 0 0 0 1-2l-6-9V3M7 16h10M10 18h.1M14 17h.1"/>',
-    "social-studies":'<circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18M5 7h14M5 17h14"/>',
-    computer:'<rect x="3" y="4" width="18" height="13" rx="2"/><path d="M12 17v4M8 21h8M6 7h12"/>',
-    religion:'<path d="M12 4a8 8 0 1 0 8 10 8 8 0 0 1-8-10Z"/><path d="M18 3v4M16 5h4"/>',
-    "professional-skills":'<path d="M3 19h18M12 19v-7M12 12C5 13 3 8 4 4c6 0 8 3 8 8Zm0 0c7 1 9-4 8-8-6 0-8 3-8 8Z"/>',
-    german:'<path d="M5 3h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-6l-5 4v-4H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z"/><path d="M7 7h10M7 11h6"/>'
-  };
-  function subjectMark(subject,grade){
-    const mark=document.createElement("span");mark.className="subject-mark";mark.dataset.grade=grade;mark.setAttribute("aria-hidden","true");
-    mark.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'+(iconPaths[subject]||iconPaths.english)+'</svg>';
-    return mark;
-  }
-  const subjects=Array.from(document.querySelectorAll(".grade-shelf .subj-card")).map(card=>{
-    const grade=card.closest(".grade-shelf").dataset.gradeSection;
-    const heading=card.querySelector("h3");
-    const title=Array.from(heading.childNodes).filter(n=>n.nodeType===Node.TEXT_NODE).map(n=>n.textContent).join("").trim();
-    const subject=card.querySelector(".link-item").getAttribute("href").split("/")[1];
-    heading.tabIndex=-1;heading.prepend(subjectMark(subject,grade));
-    return {card,heading,title,subject,grade};
-  });
-  // Search folds diacritics only for matching. Displayed source titles remain untouched.
-  function fold(s){return String(s||"").normalize("NFD").replace(/[\u0300-\u036f\u064b-\u065f\u0670]/g,"").toLowerCase();}
-  const matches=(el,words)=>{const hay=fold((el.dataset.search||"")+" "+el.textContent);return words.every(w=>hay.includes(w));};
-  const allowed=g=>valid.includes(activeGrade)&&(activeGrade==="all"||g===activeGrade);
-  function renderJumps(){
-    const groups=byId("subject-jump-groups");groups.replaceChildren();
-    for(const grade of grades){
-      const cards=subjects.filter(s=>s.grade===grade&&!s.card.classList.contains("hidden"));
-      if(!cards.length)continue;
-      const group=document.createElement("div");group.className="subject-jump-group";group.dataset.grade=grade;
-      const h=document.createElement("h3");h.textContent=label(grade);group.append(h);
-      const grid=document.createElement("div");grid.className="subject-jump-grid";
-      for(const item of cards){
-        const b=document.createElement("button");b.type="button";b.className="subject-jump";b.dataset.grade=grade;b.dataset.subject=item.subject;
-        b.setAttribute("aria-label",label(grade)+" "+item.title+" study pages");b.append(subjectMark(item.subject,grade),document.createTextNode(item.title));
-        b.onclick=()=>{
-          item.heading.focus({preventScroll:true});
-          item.card.scrollIntoView({block:"start",behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});
-        };
-        grid.append(b);
-      }
-      group.append(grid);groups.append(group);
-    }
-    hide(byId("subject-picker"),!groups.childElementCount);
-  }
-
-  // Resume uses a device-only grade-keyed link. Accept only a currently rendered school pack/assessment.
-  const knownLinks=new Map();
-  main.querySelectorAll("a[href]").forEach(a=>{
-    const href=a.getAttribute("href");
-    if(/^grade-[56]\/[^/]+\/(?:packs|assessments)\/[^?]+\.html(?:#[^?]+)?$/.test(href)&&!knownLinks.has(href))
-      knownLinks.set(href,a);
-  });
-  let recent={};
-  try{const parsed=JSON.parse(localStorage.getItem(KEY_RECENT)||"{}");if(parsed&&typeof parsed==="object"&&!Array.isArray(parsed))recent=parsed;}catch{}
-  function saveRecent(){try{localStorage.setItem(KEY_RECENT,JSON.stringify(recent));}catch{}}
-  function renderRecent(hasQuery){
-    const list=byId("recent-list");list.replaceChildren();
-    for(const grade of grades){
-      const href=recent[grade],source=knownLinks.get(href);
-      if(!allowed(grade)||!source||!href.startsWith(grade+"/"))continue;
-      const a=document.createElement("a");a.className="recent-link";a.dataset.grade=grade;a.href=href;
-      const title=document.createElement("b");title.textContent=label(grade)+" · Last opened";
-      const text=document.createElement("span");text.setAttribute("dir","auto");text.textContent=(source.querySelector("span[dir]")||source).textContent.trim();
-      a.append(title,text);list.append(a);
-    }
-    hide(byId("recent-card"),hasQuery||!list.childElementCount);
-  }
-  main.addEventListener("click",e=>{
-    const a=e.target.closest("a[href]");if(!a)return;
-    const href=a.getAttribute("href");
-    if(!knownLinks.has(href))return;
-    const grade=href.split("/")[0];
-    if(!allowed(grade))return;
-    recent[grade]=href;saveRecent();
-  });
-  byId("recent-clear").onclick=()=>{
-    for(const grade of grades)if(allowed(grade))delete recent[grade];
-    saveRecent();renderRecent(Boolean(search.value.trim()));
-  };
-
-  function applyFilters(){
-    const chosen=valid.includes(activeGrade),words=fold(search.value).trim().split(/\s+/).filter(Boolean),hasQuery=words.length>0;
-    document.querySelectorAll(".seg-btn").forEach(b=>{
-      const on=b.dataset.grade===activeGrade;b.classList.toggle("active",on);b.setAttribute("aria-pressed",String(on));
-    });
-    hide(byId("choose-grade"),chosen);hide(byId("search-area"),!chosen);hide(byId("profile-strip"),!chosen);
-    byId("profile-title").textContent=activeGrade==="all"?"Both grades · Parent dashboard":grades.includes(activeGrade)?label(activeGrade)+" study dashboard":"";
-    hide(byId("clear-search"),!hasQuery);
-    // Coming exams always stay in view during search. Only grade selection filters them.
-    document.querySelectorAll(".exam-tile[data-grade-item]").forEach(e=>hide(e,!allowed(e.dataset.gradeItem)));
-    hide(examSection,!chosen||!examSection.querySelector(".exam-tile:not(.hidden)"));
-    let revCount=0,subjectCount=0;
-    document.querySelectorAll(".rev-row[data-grade-item]").forEach(row=>{
-      const visible=allowed(row.dataset.gradeItem)&&matches(row,words);hide(row,!visible);if(visible)revCount++;
-    });
-    document.querySelectorAll(".rev-grade[data-grade-section]").forEach(sec=>hide(sec,!allowed(sec.dataset.gradeSection)||!sec.querySelector(".rev-row:not(.hidden)")));
-    hide(revisionSection,!chosen||!revCount);
-    for(const s of subjects){const visible=allowed(s.grade)&&matches(s.card,words);hide(s.card,!visible);if(visible)subjectCount++;}
-    document.querySelectorAll(".grade-shelf").forEach(sec=>hide(sec,!allowed(sec.dataset.gradeSection)||!sec.querySelector(".subj-card:not(.hidden)")));
-    renderJumps();renderRecent(hasQuery);
-    hide(byId("empty-msg"),!chosen||!hasQuery||Boolean(revCount||subjectCount));
-    hide(byId("search-state"),!chosen||!hasQuery);
-    byId("search-state").textContent=hasQuery?subjectCount+" matching subject"+(subjectCount===1?"":"s")+" · "+revCount+" revision group"+(revCount===1?"":"s")+". Upcoming exams stay above.":"";
-    hide(archive,activeGrade!=="all");
-    hide(byId("archive-note"),!grades.includes(activeGrade));
-  }
-  function choose(grade,persist=true,focus=true){
-    if(!valid.includes(grade))return;
-    activeGrade=grade;search.value="";
-    if(persist){try{localStorage.setItem(KEY_GRADE,grade);}catch{}}
-    if(grade!=="all"&&legacyHash())location.hash="";
-    applyFilters();
-    if(focus)byId("profile-title").focus();
-  }
-  document.querySelectorAll(".seg-btn,.grade-choose,.parent-view-btn").forEach(b=>b.onclick=()=>choose(b.dataset.grade));
-  search.oninput=applyFilters;
-  byId("clear-search").onclick=()=>{search.value="";applyFilters();search.focus();};
-  byId("archive-open").onclick=()=>{choose("all",true,false);const h=archive.querySelector("h2");h.tabIndex=-1;h.focus({preventScroll:true});archive.scrollIntoView({block:"start"});};
-  function revealLegacy(){
-    if(!legacyHash())return;
-    if(activeGrade!=="all")choose("all",false,false);
-    byId("app").closest("details").open=true;
-  }
-  window.addEventListener("hashchange",revealLegacy);
-  applyFilters();revealLegacy();
-})();
-</script>
+<script src="app/hub/hub.js"></script>
 <script src="app/engine/sheet.js"></script>
 <script src="app/engine/common.js"></script>
 <script src="app/lessons/grade-6/science/chapter-01.js"></script>
