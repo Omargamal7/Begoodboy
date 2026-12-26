@@ -160,7 +160,7 @@ try {
               if(!speech.includes(token)) throw Error(file+' omitted visible speech: '+token);
             }
             if(!spoken.some(x=>x.lang==='ar-EG'&&x.text.includes('عربي واضح'))||!spoken.some(x=>x.lang==='de-DE'&&x.text.includes('Guten Morgen'))||!spoken.some(x=>x.lang==='en-GB'&&x.text.includes('ORDINARY_EN'))) throw Error(file+' changed speech language');
-            await card.locator('[data-speech-test="closed"] > summary').click();
+            await card.locator('[data-speech-test="closed"] > summary').first().click();
             await read.click();
             spoken=await page.evaluate(()=>window.__spokenForTest);
             speech=joined(spoken);
