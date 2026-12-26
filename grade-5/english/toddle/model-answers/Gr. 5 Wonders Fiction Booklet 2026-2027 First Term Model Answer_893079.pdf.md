@@ -224,81 +224,78 @@ everyone pitches in to help.
 ## PDF page 8
 
 1. Why is Maddie’s school closed?
-  a. summer holiday started
-  b. power cut in the city
-  c. teacher training day
-  d. a hurricane was on the way
 
+a. summer holiday started
+b. power cut in the city
+c. teacher training day
+d. **[answer]** a hurricane was on the way [in red]
 
-2. The author says, “The weather forecast was ominous.’’ What does this suggest about the
-    hurricane?
-   a. it would be harmless
-  b. it would be dangerous and threatening
-  c. it would come and go quickly
-  d. it would not actually happen
+2. The author says, “The weather forecast was ominous.’’ What does this suggest about the hurricane?
 
+a. it would be harmless
+b. **[answer]** it would be dangerous and threatening [in red]
+c. it would come and go quickly
+d. it would not actually happen
 
 3. A. Read lines 5 to 10 and find a figure of speech from the text.
-“Wandering the streets like lost shadows”
 
-  B. Explain.
+**[answer]** “Wandering the streets like lost shadows”
 
-The poet compares the lost pets to shadows to show they were alone and lost.
+B. Explain.
+
+**[answer]** The poet compares the lost pets to shadows to show they were alone and lost.
 
 4. A. Why does Maddie not want to ask her parents for money?
-Maddie does not ask her parents for money because her mother lost her job and her father’s
-hours were cut.
- B. What does this show about her character?
-  This shows that she is thoughtful, caring, and considerate.
 
+**[answer]** Maddie does not ask her parents for money because her mother lost her job and her father’s hours were cut.
+
+B. What does this show about her character?
+
+**[answer]** This shows that she is **thoughtful, caring, and considerate**.
 
 5. A. What is Maddie’s final idea to help the homeless pets?
-Maddie decides to collect pet-food donations from her classmates.
 
-  B. Do you think her final idea was more successful?
-         Yes                      No
+**[answer]** Maddie decides to collect pet-food donations from her classmates.
 
+B. Do you think her final idea was more successful?
 
+[ ] **[answer]** Yes [in red; box left empty]    [ ] No
 
-
-                                                 5
+5
 
 ## PDF page 9
 
 6. How is the problem solved at the end of the story?
 
-  The problem is solved when Maddie’s school community donates food to the emergency
-  animal shelter.
+**[answer]** The problem is solved when Maddie’s school community donates food to the emergency animal shelter.
 
-  7. How does Maddie’s idea grow from a small action into a large community effort?
+7. How does Maddie’s idea grow from a small action into a large community effort?
 
-    Her classmates donate food, and together they collect many supplies for the homeless pets.
+**[answer]** Her classmates donate food, and together they collect many supplies for the homeless pets.
 
-  8. If you were in Maddie’s place, what would you have done to help the lost pets?
-    I would organize a pet food collection and encourage my friends and neighbors to donate.
+8. If you were in Maddie’s place, what would you have done to help the lost pets?
 
-9. What message or lesson do you think the author wants readers to learn from Maddie’s
-    story?
-Even one person's kind idea can make a big difference when others work together.
+**[answer]** I would organize a pet food collection and encourage my friends and neighbors to donate.
+
+9. What message or lesson do you think the author wants readers to learn from Maddie’s story?
+
+**[answer]** Even one person's kind idea can make a big difference when others work together.
 
 10. A. What is the genre of the passage?
 
- Realistic fiction.
- B. Mention two features from the passage that support your answer.
+**[answer]** Realistic fiction.
 
+B. Mention two features from the passage that support your answer.
 
-  It has realistic characters and events that could happen in real life.
+**[answer]** It has realistic characters and events that could happen in real life.
 
 11. What is the author’s point of view in the passage “Maddie and the Homeless Pets”?
-   a. First-person point of view because the author tells the story using “I” and “my”
-   b. Third-person point of view because the author tells the story using “she” and “her” through
-      Maddie’s point of view
-   c. Second-person point of view because the author talks directly to the reader
 
+a. First-person point of view because the author tells the story using “I” and “my”
+b. **[answer]** Third-person point of view because the author tells the story using “she” and “her” through Maddie’s point of view
+c. Second-person point of view because the author talks directly to the reader
 
-
-
-                                                   6
+6
 
 ## PDF page 10
 
@@ -488,151 +485,108 @@ Our Community” as our slogan. Marla, our class artist, agreed to draw the desi
 
 ## PDF page 17
 
-The next day, Brason announced that his
-                                       uncle would donate 20 shirts. Marla shared her
-                                       sketch of interlocked hands. Now, we had to get       30
-                                       the word out.
+[picture: two children at a sale table with T-shirts, a sign "Sale T-Shirt $5", a box labelled "Building Our Community Sale T-Shirt $5", and a ring of coloured hands]
 
-                                           By Friday, we were ready. I posted details
-                                       about the sale on our class web page and taped
-                                       flyers in hallways and the cafeteria. The T-shirts,
-                                       our merchandise, were printed.                        35
+The next day, Brason announced that his uncle would donate 20 shirts. Marla shared her sketch of interlocked hands. Now, we had to get the word out. *(30)*
 
-                                         “Our Saturday sale was a success. The money
-                                       seemed to fly into our hands as if it was cheering
-                                       us on.” We earned $125. Some people bought
-                                       shirts. Others gave a dollar or two to our cause.
+By Friday, we were ready. I posted details about the sale on our class web page and taped flyers in hallways and the cafeteria. The T-shirts, our merchandise, were printed. *(35)*
 
-       Kevin drove me to the local hardware store to buy a gift card that could be used      40
-for hammers, nails, lumber, and other equipment.
+“Our Saturday sale was a success. The money seemed to fly into our hands as if it was cheering us on.” We earned $125. Some people bought shirts. Others gave a dollar or two to our cause.
 
-     On the Friday before building was to start, our class took a field trip to the community
-center. I beamed with pride as I handed over the gift card. Mom and Mr. Pham had both
-been right. Everyone can do something, and together we can accomplish something
-great.                                                                                        45
+Kevin drove me to the local hardware store to buy a gift card that could be used for hammers, nails, lumber, and other equipment. *(40)*
 
-
-
+On the Friday before building was to start, our class took a field trip to the community center. I beamed with pride as I handed over the gift card. Mom and Mr. Pham had both been right. Everyone can do something, and together we can accomplish something great. *(45)*
 
 1. What does Tasha ask her mom at the beginning of the story?
-Tasha asks her mom to take her and Marla to the mall next weekend.
 
+**[answer]** Tasha asks her mom to take her and Marla to the mall next weekend.
 
-2. What can you infer about Tasha’s personality from the way she reacts when her mom refuses
-  to take her to the mall?
+2. What can you infer about Tasha’s personality from the way she reacts when her mom refuses to take her to the mall?
 
- Tasha is determined and persistent because she keeps looking for another way to get
-  to the mall after her mom says no.
+**[answer]** Tasha is determined and persistent because she keeps looking for another way to get to the mall after her mom says no.
 
-
-
-
-                                               14
+14
 
 ## PDF page 18
 
-3. Read the following excerpt from the passage. Mom smiled at my determination, but her
-   answer was firm. “First of all, you and Marla need a parent chaperone with you at the mall.
-   to keep you safe.
-  What does chaperone mean in the sentence above?
-  a. guardian            b. college                 c. student             d. cousin
+3. Read the following excerpt from the passage. Mom smiled at my determination, but her answer was firm. “First of all, you and Marla need a parent **chaperone** [bold, underlined] with you at the mall. to keep you safe.
+
+**What does chaperone mean in the sentence above?**
+
+a. **[answer]** guardian    b. college    c. student    d. cousin
 
 4. Why does Tasha decide to help build the house differently?
 
-Tasha decides to help in a different way because she is too young to help physically build
-the house.
+**[answer]** Tasha decides to help in a different way because she is too young to help physically build the house.
+
 5. A. What does Tasha decide to do following her mom’s advice about making a difference?
-  Tasha decides to raise money to help build the house.
 
- B. Read lines 18 to 27 and find text evidence from the story that shows how Tasha changes
-    her mind and comes up with a new idea.
-  She changes her mind when she realizes that, although she cannot
-    build the house, she can help by raising money with her class.
+**[answer]** Tasha decides to raise money to help build the house.
 
+B. Read lines 18 to 27 and find text evidence from the story that shows how Tasha changes her mind and comes up with a new idea.
+
+**[answer]** She changes her mind when she realizes that, although she cannot build the house, she can help by raising money with her class.
 
 6. Read lines 36 to 40. Find a figure of speech and explain it.
 
-The phrase “the money seemed to fly into our hands” is a personification. The author
-personifies the money as if it were a person flying to show how quickly people gave money.
+**[answer]** The phrase **“the money seemed to fly into our hands”** is a personification. The author personifies the money as if it were a person flying to show how quickly people gave money.
 
 7. Why do you think that the people who didn’t buy a T-shirt still gave money to the cause?
-They probably wanted to support the project and help the family even if they did not want or
-need a T-shirt.
 
+**[answer]** They probably wanted to support the project and help the family even if they did not want or need a T-shirt.
 
 8. What is the main message of the story?
-The main message is that everyone can make a difference, especially when people work
-together.
 
+**[answer]** The main message is that everyone can make a difference, especially when people work together.
 
-
-
-                                               15
+15
 
 ## PDF page 19
 
-9. Why do you think Tasha felt proud when she handed over the gift card at the community
-   center?
-Tasha felt proud because she helped raise money to build a home for a family in need.
+9. Why do you think Tasha felt proud when she handed over the gift card at the community center?
 
+**[answer]** Tasha felt proud because she helped raise money to build a home for a family in need.
 
 10. How does Tasha change from the beginning to the end of the story?
- Use text evidence to explain how her thoughts or actions are different by the end.
+Use text evidence to explain how her thoughts or actions are different by the end.
 
-At the beginning, Tasha thinks she cannot help because she is too young, but by the
-end, she realizes that she can make a difference by working with others to raise money.
+**[answer]** At the beginning, Tasha thinks she cannot help because she is too young, but by the end, she realizes that she can make a difference by working with others to raise money.
 
 11. What point of view is the passage written in?
 
-   a. First person because the narrator uses “I” and “we” through Tasha’s point of view
-   b. Third person because the narrator tells the story using “she” and “he”
-   c. Second person because the narrator talks to the reader using “you”
+a. **[answer]** First person because the narrator uses “I” and “we” through Tasha’s point of view
+b. Third person because the narrator tells the story using “she” and “he”
+c. Second person because the narrator talks to the reader using “you”
 
-
-
-
-                                               16
+16
 
 ## PDF page 20
 
 Vocabulary Strategy: Context Clues
 
-  Read each passage. Underline the context clues that help you figure out the
-  meaning of each word in bold. Then write the word’s meaning on the line.
+**Read each passage. Underline the context clues that help you figure out the meaning of each word in bold. Then write the word’s meaning on the line.**
 
+1. “Marla and I were hoping you could take us to the mall next weekend.” “Sorry, Tasha, I’m working at the hospital this weekend and next weekend,” she said. “Well, then what about Kevin?” I **persisted**, not ready to give up [context clue marked in red]. “Maybe he could take us.”
 
-1. “Marla and I were hoping you could take us to the mall next weekend.” “Sorry,
-   Tasha, I’m working at the hospital this weekend and next weekend,” she said.
-   “Well, then what about Kevin?” I persisted, not ready to give up. “Maybe he could
-   take us.”
-   continued firmly, kept asking or trying
+**[answer]** continued firmly, kept asking or trying
 
-2. Kevin is volunteering next weekend by giving his time to help build a home for a
-   family that needs one.
+2. Kevin is **volunteering** next weekend by giving his time to help build a home [context clue marked in red] for a family that needs one.
 
-   working without pay to help others
+**[answer]** working without pay to help others
 
-3. I slunk off to my room as Mom’s words echoed in my head over and over. Maybe
-   she was right.
+3. I slunk off to my room as Mom’s words **echoed** in my head over and over [context clue marked in red]. Maybe she was right.
 
-   repeated in my head
+**[answer]** repeated in my head
 
-4. “Now, if Brason can get shirts for us, we need something to put on them. Any
-   ideas?” After a lively debate, we settled on “Building Our Community” as our
-   slogan. Marla, our class artist, agreed to draw the design.
+4. “Now, if Brason can get shirts for us, we need something to put on them. Any ideas?” After a lively **debate**, we settled on [context clue marked in red] “Building Our Community” as our slogan. Marla, our class artist, agreed to draw the design.
 
-   a discussion where people share different ideas or opinions
+**[answer]** a discussion where people share different ideas or opinions
 
+5. “Now, if Brason can get shirts for us, we need something to put on them. Any ideas?” After a lively debate, we settled on “Building Our Community” as our **slogan**. Marla, our class artist, agreed to draw the design [context clue marked in red].
 
-5. “Now, if Brason can get shirts for us, we need something to put on them. Any
-   ideas?” After a lively debate, we settled on “Building Our Community” as our
-   slogan. Marla, our class artist, agreed to draw the design.
-   a short, catchy phrase used to express an idea or goal
+**[answer]** a short, catchy phrase used to express an idea or goal
 
-
-
-
-                                           17
+17
 
 ## PDF page 21
 
@@ -719,70 +673,60 @@ seeing them was “the icing on the cake.”
 
 ## PDF page 23
 
-2. Read the following sentence from the passage. Lian’s father interrupted her thoughts ‘’
- Shake a leg, everyone,’’ he said.
- What does the idiom “Shake a leg’’ mean?
+2. Read the following sentence from the passage. **Lian’s father interrupted her thoughts ‘’ Shake a leg, everyone,’’ he said.**
+What does the idiom “Shake a leg’’ mean?
 
-  a. move faster          b. keep standing             c. move slower          d. sit down
+**a. [answer] move faster**    **b. keep standing**    **c. move slower**    **d. sit down**
 
-3. How can you tell that Mrs. Yee was worried about missing the flight? Go to lines 7 to 10
-   and find and write a sentence that shows, not tells, her feelings.
+3. How can you tell that Mrs. Yee was worried about missing the flight? Go to lines 7 to 10 and find and write a sentence that shows, not tells, her feelings.
 
-“Mrs. Yee was already in the front passenger seat, drumming her fingertips against the center
-console.”
+**[answer]** “Mrs. Yee was already in the front passenger seat, drumming her fingertips against the center console.”
 
 4. A. Read lines 20 to 25 and find the first major problem the family had.
-The family’s first major problem was that the car’s axle was damaged.
 
-  B. How did they try to solve it?
+**[answer]** The family’s first major problem was that the car’s axle was damaged.
 
-They called the rental company, which sent a taxi to take them to the airport and a tow truck for
-the car.
+B. How did they try to solve it?
 
+**[answer]** They called the rental company, which sent a taxi to take them to the airport and a tow truck for the car.
 
 5. Why did the taxi stop 3 blocks away from the main terminal?
-  a. The taxi broke down
-  b. Mr. Yee told the driver to stop
-  c. There was a line of slow-moving traffic
-  d. They were already at the airport
 
+a. The taxi broke down
+b. Mr. Yee told the driver to stop
+c. **[answer]** There was a line of slow-moving traffic
+d. They were already at the airport
 
 6. What does the idiom “I’ll have you folks at the airport in two shakes of a lamb’s tail” mean?
-The idiom means the taxi driver would get them to the airport very quickly.
 
+**[answer]** The idiom means **the taxi driver would get them to the airport very quickly**.
 
 7. In line 37, the author writes ‘’ A line of slow-moving cars snaked around the airport.’’
-  What figure of speech is this?
- a. simile         b. metaphor                 c. personification       d. hyperbole
+What figure of speech is this?
 
+a. simile    b. metaphor    c. **[answer]** personification    d. hyperbole
 
-
-
-                                                  20
+20
 
 ## PDF page 24
 
 8. What can you infer about Mrs. Yee from her decision in lines 39 to 40?
-We can infer that Mrs. Yee is quick-thinking and determined because she decides to
-hurry on foot when the traffic stops the taxi.
 
+**[answer]** We can infer that Mrs. Yee is quick-thinking and determined because she decides to hurry on foot when the traffic stops the taxi.
 
 9. What lesson did the Yee family learn from their experience?
-The family learned that they should plan carefully and stay near the airport before an
-important flight.
 
+**[answer]** The family learned that they should plan carefully and stay near the airport before an important flight.
 
 10. A. What is the genre of the passage?
-  The genre is realistic fiction.
 
+**[answer]** The genre is realistic fiction.
 
-  B. Mention two features from the passage that support your answer.
-The passage has realistic characters and events that could happen in real life.
+B. Mention two features from the passage that support your answer.
 
+**[answer]** The passage has **realistic characters and events that could happen in real life**.
 
-
-
-                                                 21
+21
 
 ## PDF page 25
 
@@ -875,82 +819,76 @@ Saturday bike ride, and it was fun using clues to solve the problem!
 ## PDF page 27
 
 1. Who is the narrator of the story, and where were they two weeks ago?
-  a. Justin, at the mall
-  b. Luis, on the Riverside Trail
-  c. Luis, at school
-  d. Justin, on the bus
+
+a. Justin, at the mall
+b. **[answer]** Luis, on the Riverside Trail
+c. Luis, at school
+d. Justin, on the bus
+
 2. A. What is the setting of the story?
-The setting is Riverside Trail and the nearby town and mall.
-  B. Mention two details from the story that show the setting.
 
+**[answer]** The setting is Riverside Trail and the nearby town and mall.
 
-  Luis and Justin are biking along the trail and later go to the mall in town.
+B. Mention two details from the story that show the setting.
 
+**[answer]** Luis and Justin are biking along the trail and later go to the mall in town.
 
 3. What caused Luis and Justin to get off their bikes?
-They got off their bikes because Justin noticed something sparkling under the bushes.
+
+**[answer]** They got off their bikes because Justin noticed something sparkling under the bushes.
 
 4. What did Luis and Justin find inside the wallet?
-They found three photographs, some money, and a library card for Mary Johnson inside the
-wallet.
 
+**[answer]** They found three photographs, some money, and a library card for Mary Johnson inside the wallet.
 
 5. What can you infer about Luis and Justin from lines 14 - 15?
-  a. They were honest and wanted to return the wallet to its owner.
-  b. They were scared of the police.
-  c. They didn’t care who owned it.
-  d. They wanted to keep the wallet.
 
+a. **[answer]** They were honest and wanted to return the wallet to its owner.
+b. They were scared of the police.
+c. They didn’t care who owned it.
+d. They wanted to keep the wallet.
 
 6. What problem do the boys face when they search for Mary Johnson online?
 
-They found eight Mary Johnsons and two M. Johnsons, so they could not identify the correct
-person.
+**[answer]** They found eight Mary Johnsons and two M. Johnsons, so they could not identify the correct person.
 
-
-
-
-                                                 24
+24
 
 ## PDF page 28
 
-7. List three things Luis and Justin do to try to find the wallet’s owner.
-   Put them in the order in which they happened in the story.
+7. List three things Luis and Justin do to try to find the wallet’s owner**.**
+Put them in the order in which they happened in the story.
 
-First, they searched for Mary Johnson’s phone number online; second, they examined the
-photographs for clues; third, they looked through the wallet again and found the appointment
-card.
+**[answer]** First, they searched for Mary Johnson’s phone number online; second, they examined the photographs for clues; third, they looked through the wallet again and found the appointment card.
 
 8. Why is the appointment card an important clue in helping them return the wallet?
 
-The appointment card was important because it gave them the place and time of Mary
-Johnson’s eye examination that same day.
-
-
+**[answer]** The appointment card was important because it gave them the place and time of Mary Johnson’s eye examination that same day.
 
 9. What does the idiom “Should we throw in the towel” mean?
 
-“Throw in the towel” means to give up.
+**[answer]** “Throw in the towel” means to give up.
 
 10. How does Mrs. Johnson feel when she sees her wallet? How do you know?
 
-  a. Angry because she frowned
-  b. Sad because she cried
-  c. Confused because she didn’t recognize it
-  d. Relieved and happy because her eyes lit up and she said ‘’What a relief!’’
+a. Angry because she frowned
+b. Sad because she cried
+c. Confused because she didn’t recognize it
+d. **[answer]** Relieved and happy because her eyes lit up and she said ‘’What a relief!’’
 
 11. What is a lesson or message the reader can learn from this story?
-  The lesson is that being honest and helping others can make a positive difference.
+
+**[answer]** The lesson is that being honest and helping others can make a positive difference.
 
 12. A. What is the genre of the passage?
-The genre is realistic fiction.
-  B. Mention two features from the passage that support your answer.
-The passage has realistic characters and events that could happen in real life.
 
+**[answer]** The genre is realistic fiction.
 
+B. Mention two features from the passage that support your answer.
 
+**[answer]** **The passage has realistic characters and events that could happen in real life.**
 
-                                                  25
+25
 
 ## PDF page 29
 
@@ -1147,148 +1085,105 @@ at growing crops and taking care of animals, but he was not a carpenter. He thou
 
 ## PDF page 36
 
-that gazed down at the farmer. He listened patiently to the farmer, and then he gave
-the farmer a plan.
-                                                                                           35
-    In the morning, the farmer brought the family’s cow into the tiny house. His wife
-became so upset that she was a storm cloud ready to rain. There was no room in the
-house for a cow, she told him.
+that gazed down at the farmer. He listened patiently to the farmer, and then he gave the farmer a plan. *(35)*
 
-      Her husband said that the cow would be happier in the house and would give
-more milk. The next day, he brought in ten fat chickens. He said that they would lay
-more eggs inside the cozy house. On the following day, three fluffy sheep came to live     40
-in the house. Their wool would keep everyone warmer on cool nights, the farmer told
-his wife.
+In the morning, the farmer brought the family’s cow into the tiny house. His wife became so upset that she was a storm cloud ready to rain. There was no room in the house for a cow, she told him.
 
-      This continued until the farmer and his wife were also living with several goats
-and a very old horse. Hens laid eggs on the chairs, and goats gobbled up the blankets.
-The farmer’s wife was happy with the extra eggs and gallons of milk. After several         45
-days, however, she exploded. “Our house is a shoebox!” she told her husband. He
-couldn’t hear her because of all the noise in the animal-filled house.
+Her husband said that the cow would be happier in the house and would give more milk. The next day, he brought in ten fat chickens. He said that they would lay more eggs inside the cozy house. On the following day, three fluffy sheep came to live *(40)* in the house. Their wool would keep everyone warmer on cool nights, the farmer told his wife.
 
-       Then one night, while she slept, the farmer quietly herded all of the animals out
-of the house and back to the barnyard. This was the last part of the plan that Owl had
-given him. When his wife woke up, she could not believe her eyes. The very tiny house      50
-no longer seemed tiny at all. The farmer and his wife smiled. He picked up their guitar
-and they sang a long and happy song.
+This continued until the farmer and his wife were also living with several goats and a very old horse. Hens laid eggs on the chairs, and goats gobbled up the blankets. The farmer’s wife was happy with the extra eggs and gallons of milk. After several *(45)* days, however, she exploded. “Our house is a shoebox!” she told her husband. He couldn’t hear her because of all the noise in the animal-filled house.
 
-
-
+Then one night, while she slept, the farmer quietly herded all of the animals out of the house and back to the barnyard. This was the last part of the plan that Owl had given him. When his wife woke up, she could not believe her eyes. The very tiny house *(50)* no longer seemed tiny at all. The farmer and his wife smiled. He picked up their guitar and they sang a long and happy song.
 
 1. What was the setting of the story?
-   a. A castle in a busy city
-   b. A tiny house on a farm near a forest
-   c. A large house near the sea
-   d. A village marketplace
+
+a. A castle in a busy city
+b. **[answer]** A tiny house on a farm near a forest
+c. A large house near the sea
+d. A village marketplace
 
 2. How were the farmer and his wife alike and different?
-   a. They both disliked farming, but liked music
-   b. They both enjoyed the same activities, but disagreed about the size of the house
-   c. They liked different activities and argued often
-   d. They both wanted to move to the city
 
+a. They both disliked farming, but liked music
+b. **[answer]** They both enjoyed the same activities, but disagreed about the size of the house
+c. They liked different activities and argued often
+d. They both wanted to move to the city
 
-
-                                                33
+33
 
 ## PDF page 37
 
 3. Why did the wife think their tiny house was too small for them?
-The wife thought the house was too small because she wanted space for a piano, a
-larger kitchen, a big stove, and a pantry.
 
-4. Read the sentence from the passage. Because they both liked to cook, she thought they
-   should have a larger kitchen with a big stove and a pantry to store their food.
+**[answer]** The wife thought the house was too small because she wanted space for a piano, a larger kitchen, a big stove, and a pantry.
 
-  What does the word “pantry” mean according to the passage?
-  a. mug        b. cupboard          c. sink           d. dishwasher
+4. Read the sentence from the passage. Because they both liked to cook, she thought they should have a larger kitchen with a big stove and a **pantry** to store their food.
 
+**What does the word “pantry” mean according to the passage?**
+
+a. mug    b. **[answer]** cupboard    c. sink    d. dishwasher
 
 5. Read line 10. Find a figure of speech and explain it.
- “This house is a closet” is a metaphor. The author compares the tiny house to a closet to
-show how small it feels to her.
 
+**[answer]** **“This house is a closet”** is a **metaphor**. The author compares the tiny house to a closet to show how small it feels to her.
 
 6. How do you think the wife felt living in such a space?
-The wife probably felt uncomfortable and frustrated because she believed the house was too
-small for their needs.
 
+**[answer]** The wife probably felt **uncomfortable and frustrated** because she believed the house was too small for their needs.
 
 7. At the beginning of the story, the farmer attempted to resolve his wife’s problem twice.
-   Mention both attempts in your own words.
-First, the farmer asked the banker about getting a larger house, and second, he tried to build
-more rooms onto the house.
+Mention both attempts in your own words.
 
+**[answer]** First, the farmer asked the banker about getting a larger house, and second, he tried to build more rooms onto the house.
 
 8. Why do you think Owl told the farmer to bring animals into the house?
 
-  a. To help the animals stay warm
-  b. To make the house louder and more fun
-  c. To help the wife realize the house was not so small after all
-  d. To give the farmer more work
+a. To help the animals stay warm
+b. To make the house louder and more fun
+c. **[answer]** To help the wife realize the house was not so small after all
+d. To give the farmer more work
 
-
-
-
-                                                34
+34
 
 ## PDF page 38
 
 9. What is one lesson the reader can learn from this story?
 
- One lesson is that sometimes changing our perspective can help us appreciate
-what we already have.
+**[answer]** One lesson is that **sometimes changing our perspective can help us appreciate what we already have**.
 
-10. How did the farmer solve the problem of the tiny house, and what does this show about his
-   creativity and love for his wife?
+10. How did the farmer solve the problem of the tiny house, and what does this show about his creativity and love for his wife?
 
-The farmer followed Owl’s plan by bringing animals into the house and then removing
-them, which showed that he was creative and willing to do whatever he could to make
-his wife happy.
+**[answer]** The farmer followed Owl’s plan by bringing animals into the house and then removing them, which showed that he was creative and willing to do whatever he could to make his wife happy.
 
-
-
-
-                                               35
+35
 
 ## PDF page 39
 
-Vocabulary Strategy: Simile and Metaphor
+**Vocabulary Strategy: Simile and Metaphor**
 
-Directions: Read each sentence below. Write the simile or metaphor it contains and tell
-which it is. Then write what it means.
+**Directions: Read each sentence below. Write the simile or metaphor it contains and tell which it is. Then write what it means.** [underlined]
 
 1. “This house is a closet,” she told her husband.
 
-Metaphor
-The author compares the house to a closet to show how small and
-cramped the house is, like a closet.
-
+**[answer]** **Metaphor**
+**The author compares the house to a closet to show how small and cramped the house is, like a closet.**
 
 2. The bank account, however, was as empty as an old tin can.
 
-Simile
-The author compares the bank account to an old tin can to show how
-the bank account had no money at all.
-
+**[answer]** **Simile**
+**The author compares the bank account to an old tin can to show how the bank account had no money at all.**
 
 3. Owl’s eyes were glowing golden jewels that gazed down at the farmer.
 
-Metaphor
-The author compares owl’s eyes to glowing golden jewels to show how
-bright, shiny, and valuable-looking they were, like jewels.
-
+**[answer]** **Metaphor**
+**The author compares owl’s eyes to glowing golden jewels to show how bright, shiny, and valuable-looking they were, like jewels.**
 
 4. So, one night, the farmer crept out of the house as quietly as a mouse.
 
-Simile
-The author compares the farmer to a mouse to show how he moved
-very silently, making almost no sound.
+**[answer]** **Simile**
+**The author compares the farmer to a mouse to show how he moved very silently, making almost no sound.**
 
-
-
-
-                                               36
+36
 
 ## PDF page 40
 
@@ -1375,74 +1270,67 @@ This is the greatest vacation ever!”
 ## PDF page 42
 
 1. How does Jayden feel about visiting his grandparents in Boise?
-  a. He is excited and can’t wait to go
-  b. He feels nervous because he has never traveled before
-  c. He does not want to go because he will miss his friends
-  d. He is happy to visit national parks
 
-2. Read 10-15. Which sentence shows that Jayden is not excited about the trip before it even
-  begins?
-“I do not want to go because all my friends will be here this summer.”
+a. He is excited and can’t wait to go
+b. He feels nervous because he has never traveled before
+c. **[answer]** He does not want to go because he will miss his friends
+d. He is happy to visit national parks
+
+2. Read 10-15. Which sentence shows that Jayden is not excited about the trip before it even begins?
+
+**[answer]** “I do not want to go because all my friends will be here this summer.”
 
 3. A. What can you infer about Olivia when Jayden says, “You are a walking encyclopedia”?
 
-      a. She dislikes using the internet
-      b. She is curious and enjoys learning new information
-      c. She is worried about the trip
-      d. She prefers staying home
+a. She dislikes using the internet
+b. **[answer]** She is curious and enjoys learning new information
+c. She is worried about the trip
+d. She prefers staying home
 
-  B. Use clues from the passage to support your answer.
+B. Use clues from the passage to support your answer.
 
-  Olivia researches the maps and national parks and learns many details about the
-different places they could visit.
+**[answer]** Olivia researches the maps and national parks and learns many details about the different places they could visit.
 
 4. What does the adventure tell you about nature?
- The adventure shows that nature can be beautiful, exciting, and sometimes
-unpredictable.
 
+**[answer]** The adventure shows that nature can be beautiful, exciting, and sometimes unpredictable.
 
 5. A. Describe Olivia’s feelings when they took a tour of Wind Cave National Park.
-Olivia was fascinated by the beautiful crystal formations inside Wind Cave.
 
-  B. Infer how the family felt during their visit.
- The family seemed interested and excited because they explored the cave together and
-enjoyed discovering its unusual features.
+**[answer]** Olivia was fascinated by the beautiful crystal formations inside Wind Cave.
 
+B. Infer how the family felt during their visit.
 
+**[answer]** The family seemed interested and excited because they explored the cave together and enjoyed discovering its unusual features.
 
-
-                                                     39
+39
 
 ## PDF page 43
 
 6. What challenges did the characters face at Yellowstone Park?
-They faced long drives, hiking, loud waterfalls, and the frightening noise they thought was
-caused by a bear.
 
+**[answer]** They faced long drives, hiking, loud waterfalls, and the frightening noise they thought was caused by a bear.
 
 7. What frightens the family during their stay at Yellowstone?
 
-   a. A thunderstorm near their campsite
-   b. A bear they see near the tent
-   c. Loud noises they think are caused by a bear
-   d. Wolves howling nearby
-8. What lessons can readers learn from this adventure? Support with at least one event
-   or character reaction.
- Readers can learn that trying new experiences can lead to unexpected fun, as Jayden
-begins by thinking the trip will be boring but later calls it the “greatest vacation ever.”
+a. A thunderstorm near their campsite
+b. A bear they see near the tent
+c. **[answer]** Loud noises they think are caused by a bear
+d. Wolves howling nearby
+
+8. What lessons can readers learn from this adventure? Support with at least one event or character reaction.
+
+**[answer]** Readers can learn that trying new experiences can lead to unexpected fun, as Jayden begins by thinking the trip will be boring but later calls it the “greatest vacation ever.”
 
 9. What lesson does the author want you to learn through this story?
-    The author wants readers to learn that we should keep an open mind because an
-       experience we do not expect to enjoy may become a wonderful adventure.
+
+**[answer]** The author wants readers to learn that we should keep an open mind because an experience we do not expect to enjoy may become a wonderful adventure.
 
 10. How does Jayden feel about the trip at the beginning? How does he feel at the end?
-  At the beginning, Jayden feels uninterested and thinks the trip will be boring, but at the
-end, he feels excited and happy because he thinks it was the greatest vacation ever.
 
+**[answer]** At the beginning, Jayden feels uninterested and thinks the trip will be boring, but at the end, he feels excited and happy because he thinks it was the greatest vacation ever.
 
-
-
-                                               40
+40
 
 ## PDF page 44
 
@@ -1493,81 +1381,63 @@ feeling: he was just like a jackrabbit himself. It was an upsetting thought.
 
 ## PDF page 45
 
-Suddenly, a shadow crossed over him, and Will glanced up to see a large hawk
- wheeling overhead. It hung in the sky for an instant like a threatening cloud. Will       30
- realized the bird had gotten a glimpse of the jackrabbit, which froze like a statue to
- avoid arousing the hawk’s attention. Some animals defended themselves this way,
- while others turned to fight.
+Suddenly, a shadow crossed over him, and Will glanced up to see a large hawk *(30)* wheeling overhead. It hung in the sky for an instant like a threatening cloud. Will realized the bird had gotten a glimpse of the jackrabbit, which froze like a statue to avoid arousing the hawk’s attention. Some animals defended themselves this way, while others turned to fight.
 
-     The hawk hovered lower in the sky. Will knew that if that rabbit did not want to be
- the hawk’s meal, it had better move fast, but the little brown fellow seemed stunned by   35
- the nearness of the hawk and remained motionless. So, the two creatures recognized
- one another: hunter and hunted.
+The hawk hovered lower in the sky. Will knew that if that rabbit did not want to be the hawk’s meal, it had better move fast, but the little brown fellow seemed stunned by *(35)* the nearness of the hawk and remained motionless. So, the two creatures recognized one another: hunter and hunted.
 
-    As the bird swooped lower, Will could hesitate no longer. As quick as a flash, he
- grabbed a small stone and flung it right at the jackrabbit. Stunned into movement, the
- desperate rabbit leaped away for denser cover in the underbrush.                          40
+As the bird swooped lower, Will could hesitate no longer. As quick as a flash, he grabbed a small stone and flung it right at the jackrabbit. Stunned into movement, the desperate rabbit leaped away for denser cover in the underbrush. *(40)*
 
-   “Good for you,” Will thought. “You’re not a coward; you just needed to escape.”
- Sometimes, he realized, it was the wiser choice to run from trouble.
-
-
-
+“Good for you,” Will thought. “You’re not a coward; you just needed to escape.” Sometimes, he realized, it was the wiser choice to run from trouble.
 
 1. A. How would you describe Will at the beginning of the story?
-Will is upset, embarrassed, and disappointed with himself at the beginning of the story.
-  B. Read lines 5 to 10 and use text evidence to support your answer.
-He feels bad because he ran away from the bully and thinks he should have stayed to defend
-himself.
 
+**[answer]** Will is upset, embarrassed, and disappointed with himself at the beginning of the story.
+
+B. Read lines 5 to 10 and use text evidence to support your answer.
+
+**[answer]** He feels bad because he ran away from the bully and thinks he should have stayed to defend himself.
 
 2. Read line 5 and identify a figure of speech. Then explain it on the lines provided.
-  “As dry as a bone.” The author compares the arroyo to a bone to show that the arroyo
-was extremely dry and had no water in it.
 
+**[answer]** “As dry as a bone.” The author compares the arroyo to a bone to show that the arroyo was extremely dry and had no water in it.
 
-
-
-                                                42
+42
 
 ## PDF page 46
 
 3. Why do you think Will felt bad after running away from the bully?
 
-Will felt bad because he thought running away from the bully made him a coward.
-
+**[answer]** Will felt bad because he thought running away from the bully made him a coward.
 
 4. What advice did Will’s grandfather give him about choices?
-His grandfather advised him to think about the results of his choices and consider whether
-those results were better or worse.
+
+**[answer]** His grandfather advised him to think about the results of his choices and consider whether those results were better or worse.
+
 5. Where does most of the story take place? Describe the setting.
-  Most of the story takes place in a dry arroyo near Albuquerque, New Mexico, where
-Will observes the animals and thinks about what happened.
+
+**[answer]** Most of the story takes place in a dry arroyo near Albuquerque, New Mexico, where Will observes the animals and thinks about what happened.
 
 6. What is Will’s main problem in the story, and how does he begin to solve it?
-  Will’s main problem is that he feels ashamed for running away from the bully, and he
-begins to solve it by observing the jackrabbit and realizing that escaping danger can
-sometimes be wise.
 
-7. What are two similarities between Will and the Jackrabbit?
-Both Will and the jackrabbit face danger and choose to escape instead of fighting.
+**[answer]** Will’s main problem is that he feels ashamed for running away from the bully, and he begins to solve it by observing the jackrabbit and realizing that escaping danger can sometimes be wise.
+
+7. What are **two** similarities between Will and the Jackrabbit?
+
+**[answer]** Both Will and the jackrabbit face danger and choose to escape instead of fighting.
 
 8. What does Will’s decision to help the rabbit tell you about the kind of person he is?
- Will’s decision to help the rabbit shows that he is kind, brave, and willing to help
-  others in danger.
 
+**[answer]** Will’s decision to help the rabbit shows that he is **kind, brave, and willing to help others in danger**.
 
 9. What lesson does the character learn?
-Will learns that running away from trouble does not always mean being a coward
-because sometimes it is the wiser choice.
+
+**[answer]** Will learns that running away from trouble does not always mean being a coward because sometimes it is the wiser choice.
+
 10. Why do you think the author chose the title “A Good Defense”?
-The title “A Good Defense” suggests that escaping danger can be a good way to defend
-yourself, as Will learns from the jackrabbit.
 
+**[answer]** The title “A Good Defense” suggests that escaping danger can be a good way to defend yourself, as Will learns from the jackrabbit.
 
-
-
-                                                43
+43
 
 ## PDF page 47
 
@@ -1669,37 +1539,39 @@ B. Directions: Complete the sentences using one of these words.
 
 ## PDF page 50
 
-B. Directions: Match each Phrase to its correct meaning.
-  a. overflowing trash bins                  c      A sound so loud
-  b. rumbling engines                        d      Start thinking carefully
-  c. deafening noise                         a      Garbage cans that are too full
-  d. put on a thinking cap                   b      the loud, deep sound made by cars or trucks
-  e. roll up your sleeves                    e      Get ready to work hard
+### B. Directions: Match each Phrase to its correct meaning.
 
+| Phrase | Letter | Meaning |
+|---|---|---|
+| a. overflowing trash bins | **[answer]** c | A sound so loud |
+| b. rumbling engines | **[answer]** d | Start thinking carefully |
+| c. deafening noise | **[answer]** a | Garbage cans that are too full |
+| d. put on a thinking cap | **[answer]** b | the loud, deep sound made by cars or trucks |
+| e. roll up your sleeves | **[answer]** e | Get ready to work hard |
 
-C. Directions: Match each word to its correct meaning.
-  f. dull                                    h      Smiling brightly because of pride
-  g. determined                              g      Not giving up
-  h. beaming                                 j      A state of complete mess
-  i. vibrant                                 f      Boring or without color
-  j. chaos                                   i      Full of life, color, and energy
+### C. Directions: Match each word to its correct meaning.
 
+| Word | Letter | Meaning |
+|---|---|---|
+| f. dull | **[answer]** h | Smiling brightly because of pride |
+| g. determined | **[answer]** g | Not giving up |
+| h. beaming | **[answer]** j | A state of complete mess |
+| i. vibrant | **[answer]** f | Boring or without color |
+| j. chaos | **[answer]** i | Full of life, color, and energy |
 
-D. Directions: Write (True) or (False).
-  1. She was beaming after spilling juice on the floor.                                 F
-  2. Overflowing trash bins can make a neighborhood look messy.                         T
-  3. Rumbling engines are usually quiet and hard to hear.                               F
-  4. A determined person gives up when things get hard.                                 F
-  5. Chaos in the street can make it hard to walk or drive.                             T
-  6. A vibrant garden is full of color and life.                                        T
-  7. Dull colors make a park look exciting.                                             F
-  8. You roll up your sleeves before getting to work.                                   T
-  9. Putting on your thinking cap means you're ignoring the problem.                    F
+### D. Directions: Write (True) or (False).
 
+1. She was **beaming** after spilling juice on the floor. **[answer]** F
+2. **Overflowing trash bins** can make a neighborhood look messy. **[answer]** T
+3. **Rumbling engines** are usually quiet and hard to hear. **[answer]** F
+4. A **determined** person gives up when things get hard. **[answer]** F
+5. **Chaos** in the street can make it hard to walk or drive. **[answer]** T
+6. A **vibrant** garden is full of color and life. **[answer]** T
+7. **Dull** colors make a park look exciting. **[answer]** F
+8. You **roll up your sleeves** before getting to work. **[answer]** T
+9. **Putting on your thinking cap** means you're ignoring the problem. **[answer]** F
 
-
-
-                                                   47
+47
 
 ## PDF page 51
 
@@ -1790,36 +1662,38 @@ B. Directions: Complete the sentences using one of these words.
 
 ## PDF page 53
 
-C. Directions: Match each phrase to its correct meaning.
-   a) The sea was restless                  d    Wait in suspense or nervousness
-   b) Wooden wreck creaked                  c    Hard to find something tiny
-   c) Like finding a needle in a haystack   a    Ocean moving constantly
-   d) Hold your breath                      b    Old ship making noises
-   e) Dark clouds gathered                  e    Stormy clouds began to form in the sky
+### C. Directions: Match each phrase to its correct meaning.
 
+| Phrase | Letter | Meaning |
+|---|---|---|
+| a) The sea was restless | **[answer]** d | Wait in suspense or nervousness |
+| b) Wooden wreck creaked | **[answer]** c | Hard to find something tiny |
+| c) Like finding a needle in a haystack | **[answer]** a | Ocean moving constantly |
+| d) Hold your breath | **[answer]** b | Old ship making noises |
+| e) Dark clouds gathered | **[answer]** e | Stormy clouds began to form in the sky |
 
-D. Directions: Match each word to its correct meaning.
-   f) Ancient                               j    slowly, falling apart from age or damage
-   g) Gloomy                                i    Fascinating
-   h) Disintegrated                         g    Dark, sad, or cloudy
-   i) Mesmerizing                           f    Very old
-   j) Rotting                               h    Broke into pieces
+### D. Directions: Match each word to its correct meaning.
 
+| Word | Letter | Meaning |
+|---|---|---|
+| f) Ancient | **[answer]** j | slowly, falling apart from age or damage |
+| g) Gloomy | **[answer]** i | Fascinating |
+| h) Disintegrated | **[answer]** g | Dark, sad, or cloudy |
+| i) Mesmerizing | **[answer]** f | Very old |
+| j) Rotting | **[answer]** h | Broke into pieces |
 
-E. Directions: Write (True) or (False).
-   1. The sea was restless, so the sailors felt calm and relaxed.                         F
-   2. We heard the wooden wreck creak as we stepped carefully across it.                  T
-   3. She was mesmerized by the glowing treasure chest and couldn’t look away.            T
-   4. The rotting wood felt fresh and firm under my hands.                                F
-   5. We discovered an ancient coin buried under the sand.                                T
-   6. The statue disintegrated after I tapped it gently.                                  T
-   7. The gloomy sky made the place feel bright and cheerful.                             F
-   8. Finding the ship in the storm felt like finding a needle in a haystack.             T
+### E. Directions: Write (True) or (False).
 
+1. **The sea was restless**, so the sailors felt calm and relaxed. **[answer]** F
+2. We heard **the wooden wreck creak** as we stepped carefully across it. **[answer]** T
+3. She was **mesmerized** by the glowing treasure chest and couldn’t look away. **[answer]** T
+4. The **rotting** wood felt fresh and firm under my hands. **[answer]** F
+5. We discovered an **ancient** coin buried under the sand. **[answer]** T
+6. The statue **disintegrated** after I tapped it gently. **[answer]** T
+7. The **gloomy** sky made the place feel bright and cheerful. **[answer]** F
+8. Finding the ship in the storm felt like **finding a needle in a haystack**. **[answer]** T
 
-
-
-                                                50
+50
 
 ## PDF page 54
 
@@ -1916,28 +1790,28 @@ C. Directions: Match each Phrase to its correct meaning.
 
 ## PDF page 56
 
-D. Directions: Match each word to its correct meaning.
-   a) Unforgettable                  e    Shining brightly
-   b) relived                        d    Very pleasant
-   c) Cheerful                       a    So special it will always be remembered
-   d) Delightful                     b    happy, something turned out okay
-   e) Sparkling                      c    Happy and friendly
+### D. Directions: Match each word to its correct meaning.
 
+| Word | Letter | Meaning |
+|---|---|---|
+| a) Unforgettable | **[answer]** e | Shining brightly |
+| b) relived [sic] | **[answer]** d | Very pleasant |
+| c) Cheerful | **[answer]** a | So special it will always be remembered |
+| d) Delightful | **[answer]** b | happy, something turned out okay |
+| e) Sparkling | **[answer]** c | Happy and friendly |
 
-E. Directions: Write (True) or (False).
-   1. She was grinning from ear to ear after hearing bad news.              F
-   2. Laughter echoed in the air during the quiet math test.                F
-   3. Sparkling decorations made the room feel exciting.                    T
-   4. I was so relieved when the teacher said the homework was optional.    T
-   5. Walking down memory lane means thinking about a fun time in the past. T
-   6. He said it was a delightful trip because it rained the whole time.    F
-   7. The green trees swayed slowly as we played under them.                T
-   8. A cheerful person usually frowns and complains.                       F
+### E. Directions: Write (True) or (False).
 
+1. She was **grinning from ear to ear** after hearing bad news. **[answer]** F
+2. **Laughter echoed in the air** during the quiet math test. **[answer]** F
+3. **Sparkling** decorations made the room feel exciting. **[answer]** T
+4. I was so **relieved** when the teacher said the homework was optional. **[answer]** T
+5. **Walking down memory lane** means thinking about a fun time in the past. **[answer]** T
+6. He said it was a **delightfu**l trip because it rained the whole time. **[answer]** F
+7. **The green trees swayed** slowly as we played under them. **[answer]** T
+8. A **cheerful** person usually frowns and complains. **[answer]** F
 
-
-
-                                              53
+53
 
 ## PDF page 57
 
@@ -2125,104 +1999,101 @@ good for her after all!
 
 ## PDF page 63
 
-B. Directions: Answer the following questions.
-1. A. What is the genre of the passage?
-    Realistic Fiction
- B. Mention two features from the passage that support your answer.
-  It has realistic characters andrealistic events that could happen in real life.
+### B. Directions: Answer the following questions.
 
+1. A. What is the genre of the passage?
+
+**[answer]** Realistic Fiction
+
+B. Mention two features from the passage that support your answer.
+
+**[answer]** It has realistic characters andrealistic [sic] events that could happen in real life.
 
 2. What is the setting of the story?
-  Anna's house (the kitchen, garage, and garden) during the daytime.
 
+**[answer]** Anna's house (the kitchen, garage, and garden) during the daytime.
 
 3. What idea does Anna share at the breakfast table?
-  She tells her parents she is going to make a time capsule.
 
+**[answer]** She tells her parents she is going to make a time capsule.
 
-4. Read the following excerpt. “She packed them in the can. She pulled off her charm
-   bracelet and placed it in the can, too. What else should I put in here?
-  What does “pulled off” mean?
-   a. put on               b. liked          c. wore                     d. took off
+4. **Read the following excerpt**. “She packed them in the can. She pulled off her charm bracelet and placed it in the can, too. What else should I put in here?
 
-5. Read the statements below about Anna.
-   Tick (✓) two boxes that we know are true from the passage.
-       Anna wants to travel back in time.
-       Anna learns about time capsules from her school principal.
-       Anna buries her time capsule in the schoolyard.
-       Anna adds her bracelet and a ball to the capsule.
-       Anna keeps her favorite things safe inside the capsule forever.
+**What does “pulled off” mean?**
 
+a. put on    b. liked    c. wore    d. **[answer]** took off
+
+5. **Read the statements below about Anna.**
+Tick (✓) **two** boxes that we know are true from the passage.
+
+- [ ] Anna wants to travel back in time.
+- [ ] **[answer]** Anna learns about time capsules from her school principal. [in red; box left empty]
+- [ ] Anna buries her time capsule in the schoolyard.
+- [ ] **[answer]** Anna adds her bracelet and a ball to the capsule. [in red; box left empty]
+- [ ] Anna keeps her favorite things safe inside the capsule forever.
 
 6. What does Anna use to make her time capsule?
-   She uses an old coffee can, tape, and a thick black marker.
 
-
+**[answer]** She uses an old coffee can, tape, and a thick black marker.
 
 7. What does Anna’s behavior tell you about her personality?
 
-  She is excited and determined, but she rushes into things without thinking first.
+**[answer]** She is excited and determined, but she rushes into things without thinking first.
 
-
-
-                                                60
+60
 
 ## PDF page 64
 
-8. Read the excerpt from the passage. “She looked around and found an old coffee can, filled
-   with nuts and bolts that rattled like a tiny metal storm.”
-  What is the literary device used?.
-  a. simile              b. personification          c. metaphor             d. proverb
+8. Read the excerpt from the passage. “She looked around and found an old coffee can, filled with nuts and bolts that rattled like a tiny metal storm.”
+What is the literary device used?.
 
+a. **[answer]** simile    b. personification    c. metaphor    d. proverb
 
 9. What does Kitty do after the capsule is buried? Use a detail from the text.
-  Kitty says "meow" and paws at the burial site.
-                                       (Analytical Question)
 
-10. What problem does Anna face after burying the time capsule, and how does she solve it?
+**[answer]** Kitty says "meow" and paws at the burial site.
 
- _______________________________________________________________________
+**(Analytical Question)** [printed in light yellow]
 
-  _______________________________________________________________________
+10. What problem does Anna face after burying the time capsule, and how does she solve it? [printed in light yellow]
 
-  _______________________________________________________________________
+........
+........
+........
 
+[no model answer given]
 
-
-
-                                                61
+61
 
 ## PDF page 65
 
-II. Vocabulary (              /10)
-A. Directions: Complete the sentences using one of the phrases from the box.
-                                                                               (      /5)
+### II. Vocabulary (        /10)
 
+**A. Directions: Complete the sentences using one of the phrases from the box.** (      /5)
 
-put on a thinking cap – like finding a needle in a haystack – grinning from ear to ear –
-    dark clouds gathered – laughter echoed in the air
+> **put on a thinking cap – like finding a needle in a haystack – grinning from ear to ear – dark clouds gathered – laughter echoed in the air**
 
-1. The puzzle was really hard, so I had to put on a thinking cap to figure it out.
+**1.** The puzzle was really hard, so I had to **[answer]** put on a thinking cap to figure it out.
 
-2. Finding my tiny earring in the sand was like finding a needle in a haystack!
+**2.** Finding my tiny earring in the sand was **[answer]** like finding a needle in a haystack!
 
-3. As the storm approached, the sky grew darker and dark clouds gathered.
+**3.** As the storm approached, the sky grew darker and **[answer]** dark clouds gathered.
 
-4. After she won the race, she was grinning from ear to ear with pride.
+**4.** After she won the race, she was **[answer]** grinning from ear to ear with pride.
 
-5. The playground was full of joy as children ran and their laughter echoed in the air.
+**5.** The playground was full of joy as children ran and their **[answer]** laughter echoed in the air.
 
-B. Directions: Match each word to its correct meaning.                         (      /5)
-   a) mesmerized                       c    Full of energy and bright colors
-   b) relieved                         a    Unable to look away because something is amazing
-   c) vibrant                          d    Not giving up, even when something is hard
-   d) determined                       b    Feeling better after being worried or scared
-   e) gloomy                           b    happy, something turned out okay
+**B. Directions: Match each word to its correct meaning.** (      /5)
 
+| Word | Letter | Meaning |
+|---|---|---|
+| a) mesmerized | **[answer]** c | Full of energy and bright colors |
+| b) relieved | **[answer]** a | Unable to look away because something is amazing |
+| c) vibrant | **[answer]** d | Not giving up, even when something is hard |
+| d) determined | **[answer]** b | Feeling better after being worried or scared |
+| e) gloomy | **[answer]** b [sic] | happy, something turned out okay |
 
-
-
-                                                 62
+62
 
 ## PDF page 66
 

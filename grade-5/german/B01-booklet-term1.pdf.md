@@ -230,7 +230,31 @@
 
 ## PDF page 58
 
+[photo of a printed booklet page]
 
+Datum : ........
+
+### Die Tierwelt
+
+### 1. [unclear: blue text on magenta, too low-contrast to read; the letter shapes suggest "die Bauernhoftiere"]
+
+Wörter mit Artikel (Vocabulary with articles )
+
+[pictures: two cartoon farm scenes — a barn, windmill, pig, hens, sheep, cow, ducks, rooster, goat and horse; a farmer with cow, horse, rooster, pigs, rabbit, lamb and dog in front of a red barn]
+
+[Table: "der" column shaded blue, "das" column green, "die" column red. The English words in the "der" column are printed one row off from their German words (as printed).]
+
+| der | Englisch | das | Englisch | die | Englisch |
+|---|---|---|---|---|---|
+| Hund,e | farm | Pferd,e | horse | Kuh ,ü e | cow |
+| Hahn ,ä e | dog | Ei, - er | egg | Katze , n | cat |
+| Esel, _ | rooster | Tier,e | animal | Henne , n | hen |
+| Papagei, en | donkey | Schaf,e | sheep | Ente, n | duck |
+| Bauernhof, ö e | parrot | Schwein, e | swine | Ziege, n | goat |
+| | | Küken ,... | chick | Milch | milk |
+| | | Kaninchen ,... | rabbit | | |
+
+55
 
 ## PDF page 59
 
@@ -270,7 +294,23 @@
 
 ## PDF page 68
 
+[photo of a printed booklet page; faint show-through from the other side of the sheet is visible (e.g. a line ending "… Opa hat Bauernhof" [unclear]) and is not part of this page]
 
+Datum : ........
+
+### 2. [unclear: blue text on magenta, too low-contrast to read; the letter shapes suggest "Pluralformen"]
+
+[picture: signpost with arrows "PLURAL" and "SINGULAR"]
+
+Übung 2 Schreib die Pluralformen mit Artikel unter den Fotos
+
+[picture: a donkey with its foal (two donkeys)] — ........
+[picture: three cartoon puppies / dogs] — ........
+[pictures: two farms (a barn with animals; a farm landscape with a barn and windmill)] — ........
+[picture: two roosters] — ........
+[picture: two parrots on a branch] — ........
+
+59
 
 ## PDF page 69
 

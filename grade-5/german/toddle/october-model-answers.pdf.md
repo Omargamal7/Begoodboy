@@ -2,42 +2,41 @@
 
 ## PDF page 1
 
-MLS               DEUTSCHE ABTEILUNG                       6.KLASSE
+[logos: Misr Language Schools / MLS]
+MLS — DEUTSCHE ABTEILUNG — 6.KLASSE
 
+### Oktober-Wiederholung
 
+Name: ........................ Klasse: ........
 
+### I. Wähle das richtige Wort aus ! ( choose the correct word )
 
-Name: ......................................................................... Klasse: ................................
+[Model answers are highlighted in yellow; each highlighted choice is given as **[answer]** after the line.]
 
- I.      Wӓhle das richtige Wort aus ! ( choose the correct word )
+1. ( Wer – Wie – Wo ) bist du ? — - ( Ich – Du – Er ) bin Ahmed . **[answer]** Wer … Ich
+2. ( Wer – Wie – Wo ) ist dein Name? — - ( Ich – Mein – Du ) Name ist Monika. **[answer]** Wie … Mein
+3. ( Wer –Wie – Wo ) heißt du ? — - Ich heiße Omar. **[answer]** Wie
+4. ( Wer –Wie – Wo ) geht es dir ? — Danke , gut. **[answer]** Wie
+5. ( Wer – Wie – Wo ) alt bist du ? — - Ich ( bin – bist – ist ) 7 Jahre alt. **[answer]** Wie … bin
+6. Wie alt bist ( ich - sie – du) ? — - Ich bin 9. **[answer]** du
+7. Wie heißt ( ich – du – wir ) ? — - Ich heiße Hans. **[answer]** du
+8. ( Bist – Bin – Ist ) du Ali? — - ( Ja - Nein – Nicht ) , ich bin Ali . **[answer]** Bist … Ja
+9. ( Heiße– Heißen– Heißt) du Hans? — - (Ja – Nein – Nicht),ich heiße Frank. **[answer]** Heißt … Nein
+10. Ist dein Name Mona? — - Nein , mein Name ist ( ja - nicht – nein) Mona. **[answer]** nicht
+11. Ich heiße ( Frau – Herr ) Maria. **[answer]** Frau
+12. Ich heiße ( Frau- Herr ) Hans. **[answer]** Herr
+13. Mein Name ist ( Faru [sic] – Herr ) Adel. **[answer]** Herr
+14. Ich bin ( Frau – Herr ) Menna. **[answer]** Frau
+15. Mein Name ( bin – bist – ist ) Paula. **[answer]** ist
+16. Ich ( heiße – heißen – heißt ) Mona. **[answer]** heiße
+17. Ich ( bin – bist – ist ) Anna. **[answer]** bin
+18. Mein Vater heißt ( Herr – Frau ) Ahmed. **[answer]** Herr
+19. Meine Tante heißt ( Herr – Frau ) Maya. **[answer]** Frau
+20. Wie geht's? Danke, ( gut - rot - grau ). **[answer]** gut
+21. Geht es dir gut ? -( Ja – Nein – Nicht ), schelcht [sic]. **[answer]** Nein
+22. Geht es dir schlecht? - ( Ja – Nein – Nicht ), schelcht [sic]. **[answer]** Ja
 
-    1. ( Wer – Wie – Wo ) bist du ?                                      - ( Ich – Du – Er ) bin Ahmed .
-    2. ( Wer – Wie – Wo ) ist dein Name?                                 - ( Ich – Mein – Du ) Name ist Monika.
-    3. ( Wer –Wie – Wo ) heiβt du ?                                       - Ich heiβe Omar.
-    4. ( Wer –Wie – Wo ) geht es dir ?                                            Danke , gut.
-    5. ( Wer – Wie – Wo ) alt bist du ?                                  - Ich ( bin – bist – ist ) 7 Jahre alt.
-    6. Wie alt bist ( ich - sie – du) ?                                  - Ich bin 9.
-    7. Wie heiβt ( ich – du – wir ) ?                                    - Ich heiβe Hans.
-    8. ( Bist – Bin – Ist ) du Ali?                            - ( Ja - Nein – Nicht ) , ich bin Ali .
-    9. ( Heiβe– Heiβen– Heiβt) du Hans?                          - (Ja – Nein – Nicht),ich heiβe Frank.
-    10. Ist dein Name Mona?                            - Nein , mein Name ist ( ja - nicht – nein) Mona.
-    11. Ich heiβe ( Frau – Herr ) Maria.
-    12. Ich heiβe ( Frau- Herr ) Hans.
-    13. Mein Name ist ( Faru – Herr ) Adel.
-    14. Ich bin ( Frau – Herr ) Menna.
-    15. Mein Name ( bin – bist – ist ) Paula.
-    16. Ich ( heiβe – heiβen – heiβt ) Mona.
-    17. Ich ( bin – bist – ist ) Anna.
-    18. Mein Vater heiβt ( Herr – Frau ) Ahmed.
-    19. Meine Tante heiβt ( Herr – Frau ) Maya.
-    20.           Wie geht’s?            Danke, ( gut -             rot -      grau ).
-    21. Geht es dir gut ?               -( Ja – Nein – Nicht ), schelcht.
-    22.           Geht es dir schlecht?                - ( Ja – Nein – Nicht ), schelcht.
-
-
-
-
-                                                                                                                                      1
+1
 
 ## PDF page 2
 

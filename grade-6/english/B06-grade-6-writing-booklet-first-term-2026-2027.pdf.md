@@ -1502,6 +1502,40 @@ Comments:                         Ideas & Content     /8
 
 ## PDF page 44
 
+[decorative border]
+
+### Argumentative Writing Checklist
+
+**An introduction paragraph that includes:**
+
+- ☐ a hook
+- ☐ a thesis statement about the topic
+
+**[underlined: 2] body paragraphs**
+
+- First body paragraph includes:
+  - ☐ a topic sentence
+  - ☐ 2 reasons
+  - ☐ 2 illustrations and examples
+  - ☐ a closing sentence
+- Second body paragraph includes:
+  - ☐ a topic sentence
+  - ☐ 2 reasons
+  - ☐ 2 illustrations and examples
+  - ☐ a closing sentence
+
+**The closing paragraph includes:**
+
+- ☐ a restated thesis statement
+- ☐ my opinion using an opinion transition word
+- ☐ a call for action
+
+- ☐ I used present tense verbs
+- ☐ I used strong reasons and examples
+- ☐ I used transition words
+
+[all boxes empty]
+
 42
 
 ## PDF page 45

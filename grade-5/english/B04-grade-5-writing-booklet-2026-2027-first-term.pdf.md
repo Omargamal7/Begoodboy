@@ -69,25 +69,20 @@ Contents
 
 ## PDF page 4
 
-The Writing Process
+### The Writing Process
 
+[picture: cartoon of a man writing with a giant fountain pen]
 
+**Prewriting**: The student brainstorms and thinks about what to write.
+**Drafting:** The student writes down their thoughts on paper. It is the "rough draft" or "sloppy copy".
+**Revising:** The student rereads their work and makes changes to improve the writing piece.
+**Proofreading:** The student edits the paper for conventions.
 
+**Publishing:** The student writes the final copy. It is ready to be shared with others.
 
-Prewriting: The student brainstorms and thinks about what to
-                write.
-Drafting: The student writes down their thoughts on paper. It
-            is the “rough draft” or “sloppy copy”.
-Revising: The student rereads their work and makes changes to improve the
-           writing piece.
-Proofreading: The student edits the paper for conventions.
+[picture: a staircase of six coloured steps with icons, from bottom to top: Thinking (head with gears) – Developing (light bulb) – Narrowing (funnel) – Gathering (laptop and books) – Ordering & Drafting (laptop and pencil) – Revising & Editing (checklist)]
 
-Publishing: The student writes the final copy. It is ready to be shared with others.
-
-
-
-
-                                          1
+1
 
 ## PDF page 5
 
@@ -1430,39 +1425,32 @@ ___________________________________________________________
 
 ## PDF page 44
 
-Date:
-                                           Classwork
+Date: ........
+**Classwork** [underlined]
 
-Prompt 2: A team of divers explored a long-forgotten underwater cave after hearing
-         strange reports from fishermen. What did they discover inside the cave, and
-         what challenges did they face during the dive?
+**Prompt 2**: A team of divers explored a long-forgotten underwater cave after hearing strange reports from fishermen. What did they discover inside the cave, and what challenges did they face during the dive?
 
-   Vocabulary Bank
-         rotting
-         ancient
-         gloomy
-         disintegrated
-         mesmerized
-     Extra Words
-         peculiar
-         weathered
+[box] **Vocabulary Bank**
+- rotting
+- ancient
+- gloomy
+- disintegrated
+- mesmerized
 
-   Figurative Language
-         the sea was restless
-         like finding a needle in a haystack
-         hold your breath
+**Extra Words**
+- peculiar
+- weathered
 
+[box] **Figurative Language**
+- the sea was restless
+- like finding a needle in a haystack
+- hold your breath
 
+[box] **Sensory Description/ Show don't tell**
+- dark clouds gathered
+- wooden wreck creaked
 
-
-   Sensory Description/ Show don’t tell
-         dark clouds gathered
-         wooden wreck creaked
-
-
-
-
-                                           - 41 -
+- 41 -
 
 ## PDF page 45
 

@@ -223,69 +223,56 @@ Form:
 
 ## PDF page 9
 
-A. Directions: Correct the verbs between brackets.
+### A. Directions: Correct the verbs between brackets.
 
+1. She (smile) **[answer]** smiled when she saw the surprise.
+2. Last summer, they (plan) **[answer]** planned the school trip carefully.
+3. I (visit) **[answer]** visited my cousins in Brussels in 2018.
+4. He (look) **[answer]** looked out the window and saw the rain.
+5. We (dance) **[answer]** danced to the tunes at the party last weekend.
+6. My mom (bake) **[answer]** baked a big chocolate cake two days ago.
+7. The baby (cry) **[answer]** cried loudly last night.
+8. I (stop) **[answer]** stopped at the red light and waited.
+9. Yesterday, the dog (wag) **[answer]** wagged its tail happily.
+10. She (clean) **[answer]** cleaned the entire room alone a week ago.
 
-   1. She (smile) smiled when she saw the surprise.
-
-   2. Last summer, they (plan) planned the school trip carefully.
-
-   3. I (visit) visited my cousins in Brussels in 2018.
-
-   4. He (look) looked out the window and saw the rain.
-
-   5. We (dance) danced to the tunes at the party last weekend.
-
-   6. My mom (bake) baked a big chocolate cake two days ago.
-
-   7. The baby (cry) cried loudly last night.
-
-   8. I (stop) stopped at the red light and waited.
-
-   9. Yesterday, the dog (wag) wagged its tail happily.
-
-  10. She (clean) cleaned the entire room alone a week ago.
-
-
-
-
-                                                6
+6
 
 ## PDF page 10
 
-Use:
-      An irregular verb is a verb that does not follow the usual rules of grammar.
-      Form:
+**Use:**
 
+An irregular verb is a verb that does not follow the usual rules of grammar.
 
-                     Irregular Verbs
-              They follow no rules.
-          -   go --- went
-          -   do --- did
-          -   have --- had
-          -   leave --- left
-          -   buy --- bought
-          -   bring --- brought
-          -   sink --- sank
-          -   catch --- caught
-          -   run --- ran
+**Form:**
 
+| Irregular Verbs |
+|---|
+| **They follow no rules.** |
+| - go --- went |
+| - do --- did |
+| - have --- had |
+| - leave --- left |
+| - buy --- bought |
+| - bring --- brought |
+| - sink --- sank |
+| - catch --- caught |
+| - run --- ran |
 
+[picture: a timeline arrow with three marks labelled Past, Present, Future; no point marked]
 
+### B. Directions: Correct the verbs between brackets.
 
-B. Directions: Correct the verbs between brackets.
-1. Yesterday, I (go) went to the zoo.
-2. She (eat) ate the whole cake by herself at her last birthday party.
-3. Last month, we (have) had a great time at the party.
-4. He (run) ran to school because he was late.
-5. Yesterday, I (see) saw a rainbow after the storm.
-6. They (take) took a photo with the giraffe last weekend.
-7. My brother (make) made a mess in the kitchen while he was baking.
-8. Sarah (buy) bought a new backpack last week.
+1. Yesterday, I (go) **[answer]** went to the zoo.
+2. She (eat) **[answer]** ate the whole cake by herself at her last birthday party.
+3. Last month, we (have) **[answer]** had a great time at the party.
+4. He (run) **[answer]** ran to school because he was late.
+5. Yesterday, I (see) **[answer]** saw a rainbow after the storm.
+6. They (take) **[answer]** took a photo with the giraffe last weekend.
+7. My brother (make) **[answer]** made a mess in the kitchen while he was baking.
+8. Sarah (buy) **[answer]** bought a new backpack last week.
 
-
-
-                                            7
+7
 
 ## PDF page 11
 
@@ -322,27 +309,21 @@ C. Directions: Correct the verbs in brackets using the negative form of the past
 
 ## PDF page 12
 
-D. Directions: Correct the underlined mistakes in the following sentences.
+### D. Directions: Correct the underlined mistakes in the following sentences.
 
-1. She didn’t went to the zoo last Sunday.
-   She didn’t go to the zoo last Sunday.
+1. She **didn’t went** [underlined] to the zoo last Sunday.
+   **[answer]** She didn’t go to the zoo last Sunday.
 
-2. I not saw my friend yesterday.
+2. I **not saw** [underlined] my friend yesterday.
+   **[answer]** I didn’t see my friend yesterday.
 
-  I didn’t see my friend yesterday.
+3. He **didn’t bought** [underlined] a new bag last week.
+   **[answer]** He didn’t buy a new bag last week.
 
-3. He didn’t bought a new bag last week.
+4. They **not played** [underlined] football after school.
+   **[answer]** They didn’t play football after school.
 
-  He didn’t buy a new bag last week.
-
-4. They not played football after school.
-
-  They didn’t play football after school.
-
-
-
-
-                                             9
+9
 
 ## PDF page 13
 
@@ -430,49 +411,39 @@ B. Directions: Rewrite each sentence, correcting the underlined mistakes.
 
 ## PDF page 16
 
-Lesson 2: Past Continuous Tense
+### Lesson 2: Past Continuous Tense
 
+**Use:**
 
+a. **a long action (past continuous) interrupted by a short one (past simple)**
+   When I **was working**, Mum **entered**.
+b. **two parallel long actions**
+   While I **was cooking**, my sister **was watching** TV.
+c. **a specific time mentioned in the past**
+   The baby **was crying** all night yesterday.
 
-       Use:
-    a. a long action (past continuous) interrupted by a short one (past simple)
-       When I was working, Mum entered.
-    b. two parallel long actions
-       While I was cooking, my sister was watching TV.
-    c. a specific time mentioned in the past
-       The baby was crying all night yesterday.
-       Form:
-                       was
-                                    +        verb         +            Ing
-                       were
+**Form:**
 
+**was / were** + **verb** + **Ing**
 
-       Time Expressions:
-       when – while – as
+**Time Expressions:**
 
+when – while – as
 
+[picture: a timeline arrow with three marks labelled Past, Present, Future; no point marked]
 
+### A. Directions: Correct the verbs between brackets.
 
-A. Directions: Correct the verbs between brackets.
-  1. I (walk) was walking to school when it (start) started to rain.
+1. I (walk) **[answer]** was walking to school when it (start) **[answer]** started to rain.
+2. While we (eat) **[answer]** were eating dinner, our dog (bark) **[answer]** barked at the window.
+3. She (listen) **[answer]** was listening when the teacher (ask) **[answer]** asked her a question.
+4. At 10 o’clock last night, they (watch) **[answer]** were watching a movie together.
+5. While my sister (cook) **[answer]** was cooking, I (set) **[answer]** was setting the table.
+6. He (read) **[answer]** was reading a book when his phone (ring) **[answer]** rang.
+7. We (play) **[answer]** were playing outside at 5 p.m. as it (rain) **[answer]** rained.
+8. The children (run) **[answer]** were running in the yard when they (see) **[answer]** saw a bird’s nest.
 
-  2. While we (eat) were eating dinner, our dog (bark) barked at the window.
-
-  3. She (listen) was listening when the teacher (ask) asked her a question.
-
-  4. At 10 o’clock last night, they (watch) were watching a movie together.
-
-  5. While my sister (cook) was cooking, I (set) was setting the table.
-
-  6. He (read) was reading a book when his phone (ring) rang.
-
-  7. We (play) were playing outside at 5 p.m. as it (rain) rained.
-
-  8. The children (run) were running in the yard when they (see) saw a bird’s nest.
-
-
-
-                                                13
+13
 
 ## PDF page 17
 
@@ -502,42 +473,35 @@ Use:
 
 ## PDF page 18
 
-B. Directions: Correct the verbs in brackets using the negative form of the past continuous.
-   1. I was not playing (not play) football yesterday at 5 o’clock.
-   2. She was not watching (not watch) TV all day yesterday.
-   3. They were not sleeping (not sleep) at that time.
-   4. He was not studying (not study) yesterday evening.
-   5. We were not listening (not listen) to music when you called.
-   6. My friends were not swimming (not swim) in the afternoon.
-   7. The baby was not crying (not cry) last night.
-   8. You were not doing (not do) your homework at 7 o’clock.
+### B. Directions: Correct the verbs in brackets using the negative form of the past continuous.
 
-C. Directions: Correct the underlined mistakes.
+1. I **[answer]** was not playing (not play) football yesterday at 5 o’clock.
+2. She **[answer]** was not watching (not watch) TV all day yesterday.
+3. They **[answer]** were not sleeping (not sleep) at that time.
+4. He **[answer]** was not studying (not study) yesterday evening.
+5. We **[answer]** were not listening (not listen) to music when you called.
+6. My friends **[answer]** were not swimming (not swim) in the afternoon.
+7. The baby **[answer]** was not crying (not cry) last night.
+8. You **[answer]** were not doing (not do) your homework at 7 o’clock.
 
-   1. I not watching television when the phone rang yesterday.
-     I was not watching television when the phone rang yesterday.
+### C. Directions: Correct the underlined mistakes.
 
+1. I not watching [underlined: "not watching"] television when the phone rang yesterday.
+   **[answer]** I was not watching television when the phone rang yesterday.
 
-   2. While the teacher was explaining, the students are listening to the lesson.
-     While the teacher was explaining, the students were listening to the lesson.
+2. While the teacher was explaining, the students are listening [underlined: "are listening"] to the lesson.
+   **[answer]** While the teacher was explaining, the students were listening to the lesson.
 
+3. Aly not driving [underlined: "not driving"] carefully when the accident happened last week.
+   **[answer]** Aly was not driving carefully when the accident happened last week.
 
-   3. Aly not driving carefully when the accident happened last week.
-     Aly was not driving carefully when the accident happened last week.
+4. As my mother cooking [underlined] dinner, my sisters help [underlined] her in the kitchen.
+   **[answer]** As my mother was cooking dinner, my sisters was [sic] helping her in the kitchen.
 
+5. They play [underlined] football when it started to rain heavily.
+   **[answer]** They were playing football when it started to rain heavily.
 
-   4. As my mother cooking dinner, my sisters help her in the kitchen.
-     As my mother was cooking dinner, my sisters was helping her in the kitchen.
-
-
-
-   5. They play football when it started to rain heavily.
-     They were playing football when it started to rain heavily.
-
-
-
-
-                                                    15
+15
 
 ## PDF page 19
 
@@ -1264,230 +1228,183 @@ C. Directions: Correct the verbs between brackets in their present simple or pre
 
 ## PDF page 41
 
-Lesson 5: Punctuation
+### Lesson 5: Punctuation
 
+**Punctuation** is what we use in writing to help make our meaning clear.
+It tells readers **when to stop, pause, ask questions, or show emotion.**
 
-           Punctuation is what we use in writing to help make our meaning clear.
-           It tells readers when to stop, pause, ask questions, or show emotion.
-       Think of punctuation marks like road signs in writing — they help guide the
-     reader!
-          Common punctuation marks include:
-      •    Period (.): ends
-           a statement: She went to the store.
-           a command: Raise your hand if you know the answer.
-      •    Question mark (?) ends
-           a question: Are you coming?
-      •    Exclamation mark (!) shows
-           strong feeling: Watch out!
+Think of punctuation marks like **road signs in writing** — they help guide the reader!
 
+**Common punctuation marks include:**
 
-A. Directions: Read each sentence below. Write the correct punctuation mark
-   that should go at the end: period (.), question mark (?), or exclamation mark(!).
+- **Period (.)**: ends
+  a statement: **She went to the store.**
+  a command: **Raise your hand if you know the answer.**
+- **Question mark (?)** ends
+  a question: **Are you coming?**
+- **Exclamation mark (!)** shows
+  strong feeling: **Watch out!**
 
+### A. Directions: Read each sentence below. Write the correct punctuation mark that should go at the end: period (.), question mark (?), or exclamation mark(!).
 
-     1. Why didn’t you tell me about the meeting ?
-     2. What an incredible performance !
-     3. Please remember to submit your science project on Sunday .
-     4. How did the explorer survive the harsh wilderness ?
-     5. Watch out for the falling branches !
-     6. I can’t believe we won the championship !
-     7. The museum closes at 5 o’clock .
-     8. Could you explain your answer again ?
-     9. Never touch a hot pan without an oven mitt .
-     10. What a beautiful sunset we watched this evening !
+1. Why didn’t you tell me about the meeting **[answer]** ?
+2. What an incredible performance **[answer]** !
+3. Please remember to submit your science project on Sunday **[answer]** .
+4. How did the explorer survive the harsh wilderness **[answer]** ?
+5. Watch out for the falling branches **[answer]** !
+6. I can’t believe we won the championship **[answer]** !
+7. The museum closes at 5 o’clock **[answer]** .
+8. Could you explain your answer again **[answer]** ?
+9. Never touch a hot pan without an oven mitt **[answer]** .
+10. What a beautiful sunset we watched this evening **[answer]** !
 
-
-
-
-                                           38
+38
 
 ## PDF page 42
 
-A comma is a punctuation mark that shows a pause in a sentence. It helps
-   make writing clearer and easier to read.
-    When do we use commas?
-    1. To separate items in a list:
-      Use commas to list three or more things.
-      Ex: I packed a sandwich, juice, chips, and a cookie.
+**A comma** is a punctuation mark that shows a pause in a sentence. It helps make writing clearer and easier to read.
 
+**When do we use commas?**
 
-     2. After an introductory word or phrase
-      When a sentence starts with a time word or transition, use a comma after it.
-      Ex: After dinner, we watched a movie.
-      Ex: First, mix the flour and sugar.
+**1. To separate items in a list:**
+Use commas to **list three or more things.**
+**Ex:** I packed a sandwich, juice, chips, and a cookie.
 
-     3. Separate clauses in compound sentences:
-      Ex: I was tired, but I finished my homework.
-      Ex: We can go to the park, or we can stay home.
+**2. After an introductory word or phrase**
+When a sentence starts with **a time word or transition, use a comma after it.**
+**Ex:** After dinner, we watched a movie.
+**Ex:** First, mix the flour and sugar.
 
+**3. Separate clauses in compound sentences:**
+**Ex:** I was tired, but I finished my homework.
+**Ex**: We can go to the park, or we can stay home.
 
-      4. Separates a phrase from the sentence:
-      Ex: After the movie, we went out for ice cream.
-      Ex: Before class, he sharpened his pencil.
+**4. Separates a phrase from the sentence:**
+**Ex: After the movie**, we went out for ice cream.
+**Ex: Before class**, he sharpened his pencil.
 
+### B. Directions: Rewrite the following sentences by adding commas in the right places.
 
-B. Directions: Rewrite the following sentences by adding commas in the right
-   places.
-  1. I bought apples oranges bananas and grapes.
-  I bought apples, oranges, bananas, and grapes.
-  2. Before lunch we went to the library.
-   Before lunch, we went to the library.
-  3. I was tired but I finished my homework.
-   I was tired, but I finished my homework.
-  4. The baby cried but he quickly fell asleep.
-   The baby cried, but he quickly fell asleep.
+1. I bought apples oranges bananas and grapes.
+   **[answer]** I bought apples, oranges, bananas, and grapes.
+2. Before lunch we went to the library.
+   **[answer]** Before lunch, we went to the library.
+3. I was tired but I finished my homework.
+   **[answer]** I was tired, but I finished my homework.
+4. The baby cried but he quickly fell asleep.
+   **[answer]** The baby cried, but he quickly fell asleep.
 
-
-
-                                            39
+39
 
 ## PDF page 43
 
-Apostrophe (’)
-        Used for:
-  •   Contractions (joining words): don’t = do not
-  •   Possession: Sara’s book = the book belongs to Sara
-      Ex: It’s time to go. / That’s Max’s bike.
-  •   Quotation Marks (" ")
-  •   Used to show what someone is saying.
-      Ex: She said, "I love reading!"
+**Apostrophe (’)**
 
+**Used for:**
 
-C. Directions: Rewrite each sentence correctly by adding apostrophes (’)
-    where needed.
+- **Contractions** (joining words): **don’t = do not**
+- **Possession:** Sara’s book = the book belongs to Sara
+  **Ex:** It’s time to go. / That’s Max’s bike.
+- **Quotation Marks (" ")**
+- Used to show **what someone is saying**.
+  **Ex:** She said, **"I love reading!"**
+
+### C. Directions: Rewrite each sentence correctly by adding apostrophes (’) where needed.
+
 1. I cant find my backpack.
-
-I can’t find my backpack.
-
+   **[answer]** I can’t find my backpack.
 2. Thats Johns bike.
-
-That’s John’s bike.
-
+   **[answer]** That’s John’s bike.
 3. She doesnt like broccoli.
-
-She doesn’t like broccoli.
-
+   **[answer]** She doesn’t like broccoli.
 4. Marias cat is very fluffy.
-
-Maria’s cat is very fluffy.
-
+   **[answer]** Maria’s cat is very fluffy.
 5. It isnt too late to join the game.
+   **[answer]** It isn’t too late to join the game.
 
-It isn’t too late to join the game.
-
-
-
-
-                                        40
+40
 
 ## PDF page 44
 
-D. Directions: Rewrite each sentence and add quotation marks (" ") around the speaker’s
-  exact words.
+### D. Directions: Rewrite each sentence and add quotation marks (" ") around the speaker’s exact words.
 
-  1. He said I forgot my homework.
-     He said, “I forgot my homework.”
+1. He said I forgot my homework.
+   **[answer]** He said, “I forgot my homework.”
+2. Mom asked Do you want pancakes or eggs?
+   **[answer]** Mom asked, “Do you want pancakes or eggs?”
+3. She shouted Watch out!
+   **[answer]** She shouted, “Watch out!”
+4. The teacher said Please sit down.
+   **[answer]** The teacher said, “Please sit down.”
+5. I whispered I’m really nervous.
+   **[answer]** I whispered, “I’m really nervous.”
 
-
-  2. Mom asked Do you want pancakes or eggs?
-     Mom asked, “Do you want pancakes or eggs?”
-
-
-  3. She shouted Watch out!
-     She shouted, “Watch out!”
-
-
-  4. The teacher said Please sit down.
-     The teacher said, “Please sit down.”
-
-
-  5. I whispered I’m really nervous.
-     I whispered, “I’m really nervous.”
-
-
-
-
-                                            41
+41
 
 ## PDF page 45
 
-Colon (:)
-     Used to introduce a list.
-     Example: I need these things: glue, paper, and scissors.
-     Semicolon (;)
-     A semicolon shows a bigger pause than a comma, but it doesn’t end the
-    sentence like
-      a period does.
-   - A semicolon is used to join two closely related independent sentences without
-     a conjunction.
-     Ex:
-     I love pizza; it’s my favorite food.
-     (Both parts are complete sentences, but they’re closely related.)
+**Colon (:)**
 
+**Used to introduce a list.**
 
+**Example:** I need these things**: glue, paper, and scissors.**
 
-E. Directions: Rewrite each sentence and add a colon (:) in the correct place to
-   introduce the list.
-  1. I need to buy pencils erasers markers and glue.
+**Semicolon (;)**
 
-    I need to buy: pencils, erasers, markers, and glue.
+A semicolon shows a bigger pause than a comma, but it doesn’t end the sentence like
+a period does.
 
-  2. She packed three things for lunch a sandwich, an apple, and water.
+- A semicolon is used to join two closely related independent sentences without a conjunction.
 
-    She packed three things for lunch: a sandwich, an apple, and water.
+**Ex:**
+**I love pizza; it’s my favorite food.**
 
-  3. Bring the following sports gear sneakers, shorts, and a T-shirt.
+**(Both parts are complete sentences, but they’re closely related.)**
 
-    Bring the following sports gear: sneakers, shorts, and a T-shirt.
+### E. Directions: Rewrite each sentence and add a colon (:) in the correct place to introduce the list.
 
-  4. I want these books The Lion King, Matilda, and Charlotte’s Web.
+1. I need to buy pencils erasers markers and glue.
+   **[answer]** I need to buy: pencils, erasers, markers, and glue.
+2. She packed three things for lunch a sandwich, an apple, and water.
+   **[answer]** She packed three things for lunch: a sandwich, an apple, and water.
+3. Bring the following sports gear sneakers, shorts, and a T-shirt.
+   **[answer]** Bring the following sports gear: sneakers, shorts, and a T-shirt.
+4. I want these books The Lion King, Matilda, and Charlotte’s Web.
+   **[answer]** I want these books: The Lion King, Matilda, and Charlotte’s Web.
 
-    I want these books: The Lion King, Matilda, and Charlotte’s Web.
-
-
-
-
-                                             42
+42
 
 ## PDF page 46
 
-F. Directions: Rewrite each sentence by joining the two related ideas with a
-    semicolon (;).
+### F. Directions: Rewrite each sentence by joining the two related ideas with a semicolon (;).
 
-    1. I have a meeting it starts at noon.
-    I have a meeting; it starts at noon.
-    2. The sun was shining it was a perfect day to go outside.
-    The sun was shining; it was a perfect day to go outside.
-    3. Sarah plays the piano she’s been practicing for years.
-    Sarah plays the piano; she’s been practicing for years.
-    4. I love reading it helps me relax.
-    I love reading; it helps me relax.
-    5. She loves to read her favorite author is Jane Austen.
-    She loves to read; her favorite author is Jane Austen.
+1. I have a meeting it starts at noon.
+   **[answer]** I have a meeting; it starts at noon.
+2. The sun was shining it was a perfect day to go outside.
+   **[answer]** The sun was shining; it was a perfect day to go outside.
+3. Sarah plays the piano she’s been practicing for years.
+   **[answer]** Sarah plays the piano; she’s been practicing for years.
+4. I love reading it helps me relax.
+   **[answer]** I love reading; it helps me relax.
+5. She loves to read her favorite author is Jane Austen.
+   **[answer]** She loves to read; her favorite author is Jane Austen.
 
+### G. Directions: Read each sentence. Add the correct punctuation mark(s) where needed.
 
-G. Directions: Read each sentence. Add the correct punctuation mark(s) where
-   needed.
-    1. I cant believe you finished so quickly
-       I can’t believe you finished so quickly!
+1. I cant believe you finished so quickly
+   **[answer]** I can’t believe you finished so quickly!
+2. What do you want for lunch
+   **[answer]** What do you want for lunch?
+3. I need these things a pencil a ruler and a notebook
+   **[answer]** I need these things: a pencil, a ruler, and a notebook.
+4. It was raining we stayed inside
+   **[answer]** It was raining; we stayed inside.
+5. Sarahs bag is on the chair
+   **[answer]** Sarah’s bag is on the chair.
+6. After lunch we went to the park
+   **[answer]** After lunch, we went to the park.
 
-    2. What do you want for lunch
-       What do you want for lunch?
-
-    3. I need these things a pencil a ruler and a notebook
-       I need these things: a pencil, a ruler, and a notebook.
-
-    4. It was raining we stayed inside
-       It was raining; we stayed inside.
-
-    5. Sarahs bag is on the chair
-       Sarah’s bag is on the chair.
-
-    6. After lunch we went to the park
-       After lunch, we went to the park.
-
-
-                                              43
+43
 
 ## PDF page 47
 
@@ -1524,77 +1441,64 @@ A. Directions: Read each sentence. Add the correct punctuation mark(s) where nee
 
 ## PDF page 48
 
-Lesson 6: Direct Speech
+### Lesson 6: Direct Speech
 
+**Direct speech** is when we write or say the exact words someone spoke.
+We show these exact words using quotation marks **(" ").**
 
-        Direct speech is when we write or say the exact words someone spoke.
-        We show these exact words using quotation marks (" ").
-        Ex:
-          Sarah exclaimed, "I love ice cream."
-          These are Sarah’s exact words, so we put them in quotation marks.
-          How to Punctuate Direct Speech:
-       1. Use quotation marks (“ ”) around the spoken words.
-       2. Use a comma before the opening quote if it comes after a reporting verb.
-       3. The first word of the speech starts with a capital letter.
-       4. The end punctuation (, - . - ! - ?) goes inside the quotation marks.
-          Ex:
-          He called, "Let's go to the park."
-          "Where is your bag?" the teacher asked.
-          "Hurry up!" my brother shouted.
-          "I’m ready for the trip," replied Mary.
+**Ex:**
 
+Sarah exclaimed, "I love ice cream."
 
-                                Reported Verbs Examples
-Neutral Verbs          Friendly/Positive         Friendly/Positive     Strong/Angry
-                       Verbs                     Verbs                 Verbs
+These are Sarah’s exact words, so we put them in **quotation marks.**
 
-Said                   exclaimed                 Whispered             Shouted
+**How to Punctuate Direct Speech:**
 
-told                   agreed                     Sighed               yelled
+1. **Use quotation marks** (“ ”) around the spoken words.
+2. **Use a comma** before the opening quote if it comes **after a reporting verb.**
+3. The first word of the speech starts with a **capital letter**.
+4. The **end punctuation** (, - . - ! - ?) goes **inside the quotation marks**.
 
-asked                  promised                                        demanded
+**Ex:**
 
-replied                                           mumbled              warned
+He **called**, "Let's go to the park."
+"Where is your bag?" the teacher **asked**.
+"Hurry up!" my brother **shouted**.
+"I’m ready for the trip," **replied** Mary.
 
-answered               admitted                                        argued
-                                                  Suggested
-                       explained
+### Reported Verbs Examples
 
+| Neutral Verbs | Friendly/Positive Verbs | Friendly/Positive Verbs | Strong/Angry Verbs |
+|---|---|---|---|
+| Said | exclaimed | Whispered | Shouted |
+| told | agreed | Sighed | yelled |
+| asked | promised | | demanded |
+| replied | | mumbled | warned |
+| answered | admitted | Suggested | argued |
+| | explained | | |
 
-                                            45
+45
 
 ## PDF page 49
 
-A. Directions: Rewrite each sentence using the correct capitalization and punctuation.
-      1. mom reminded you need to clean your room
-         Mom reminded, “You need to clean your room.”
+### A. Directions: Rewrite each sentence using the correct capitalization and punctuation.
 
+1. mom reminded you need to clean your room
+   **[answer]** Mom reminded, “You need to clean your room.”
+2. i love this movie cheered emma
+   **[answer]** “I love this movie!” cheered Emma.
+3. jake asked when does the game start
+   **[answer]** Jake asked, “When does the game start?”
+4. open your books to page ten the teacher instructed
+   **[answer]** “Open your books to page ten,” the teacher instructed.
+5. they shouted we won the match
+   **[answer]** They shouted, “We won the match!”
+6. she wondered can we have pizza for dinner
+   **[answer]** She wondered, “Can we have pizza for dinner?”
 
-      2. i love this movie cheered emma
-         “I love this movie!” cheered Emma.
+[picture: a girl holding a book, thinking of a slice of pizza in a thought bubble]
 
-
-      3. jake asked when does the game start
-         Jake asked, “When does the game start?”
-
-
-      4. open your books to page ten the teacher instructed
-         “Open your books to page ten,” the teacher instructed.
-
-
-
-      5. they shouted we won the match
-         They shouted, “We won the match!”
-
-
-
-      6. she wondered can we have pizza for dinner
-         She wondered, “Can we have pizza for dinner?”
-
-
-
-
-                                              46
+46
 
 ## PDF page 50
 
@@ -1627,130 +1531,103 @@ A. Directions: Punctuate the following direct speech sentences.
 
 ## PDF page 51
 
-Lesson 7: Reported Speech
+### Lesson 7: Reported Speech
 
+**Reported speech** is when we **tell someone what another person said**, **without using their exact words**.
 
+- We **don’t use quotation marks** in reported speech.
+- We also usually change the **pronouns** and **verb tenses**.
 
-Reported speech is when we tell someone what another person said,
-without using their exact words.
+**What changes in reported speech?**
 
-▪ We don’t use quotation marks in reported speech.
-▪ We also usually change the pronouns and verb tenses.
-
-   What changes in reported speech?
 1. No quotation marks
-2. Pronouns change: "I" → "he" or "she"
-                    "we" → "they"
+2. Pronouns change: **"I" → "he" or "she"**
+   **"we" → "they"**
 
-    Tenses go one step back in time
+Tenses go one step back in time
 
-•   am / is → was
-•   are → were
-•   do / does → did
-•   will → would
-•   can → could
-•   have / has → had
+- **am / is → was**
+- **are → were**
+- **do / does → did**
+- **will → would**
+- **can → could**
+- **have / has → had**
 
-    Ex:
-•   Direct: Maya whispered, "I feel cold."
-    Reported: Maya whispered that she felt cold.
-•   Direct: Liam shouted, "The dog is chasing me!"
-    Reported: Liam shouted that the dog was chasing him.
+[picture: a timeline (Past, Present, Future) with two yellow crosses either side of Present and a pink arrow curving back from the later cross to the earlier one]
 
+**Ex:**
 
+- **Direct:** Maya whispered, "I feel cold."
+  **Reported:** Maya whispered that she felt cold.
+- **Direct:** Liam shouted, "The dog is chasing me!"
+  **Reported:** Liam shouted that the dog was chasing him.
 
-
-                                      48
+48
 
 ## PDF page 52
 
-Speaker’s Words                                 Reported Statements
+| **Speaker’s Words** | | **Reported Statements** |
+|---|---|---|
+| Tomorrow | → | the next day/ the following day |
+| Here | → | There |
+| This<br>These | →<br>→ | That<br>Those |
+| Now | → | Then |
+| this morning | → | that morning |
+| Today | → | that day |
+| Tonight | → | that night |
+| next/on Tuesday | → | the following Tuesday |
 
-Tomorrow                          →             the next day/ the following day
+### A. Directions: Decide whether each sentence is in direct speech or reported speech.
 
-Here                              →             There
+1. Helda said, “I am going to the library.” **[answer]** Direct
+2. Adam told me that he was tired. **[answer]** Reported
+3. “We love science class!” the students shouted. **[answer]** Direct
+4. The teacher explained that the moon orbits the Earth. **[answer]** Reported
+5. “Please close the door,” Mom ordered. **[answer]** Direct
+6. Sarah said that she didn’t bring her book. **[answer]** Reported
+7. “What time does the movie start?” Tom asked. **[answer]** Direct
 
-This                              →             That
-These                             →             Those
+### B. Directions: Change each sentence from direct speech to reported speech.
+**(Remember to remove quotation marks, change pronouns, and shift the verb tense.)**
 
-Now                               →             Then
+1. “I want to make these articles shorter,” Alan explained.
+   **[answer]** Alan explained that he wanted to make those articles shorter.
+2. Louis shared, “My cousin is training in a bank this summer.”
+   **[answer]** Louis shared that his cousin was training in a bank that summer.
 
-this morning                      →             that morning
-
-Today                             →             that day
-
-Tonight                           →             that night
-
-next/on Tuesday                   →             the following Tuesday
-
-
-
-A. Directions: Decide whether each sentence is in direct speech or reported speech.
-
-  1. Helda said, “I am going to the library.”                             Direct
-  2. Adam told me that he was tired.                                    Reported
-  3. “We love science class!” the students shouted.                       Direct
-  4. The teacher explained that the moon orbits the Earth.              Reported
-  5. “Please close the door,” Mom ordered.                                Direct
-  6. Sarah said that she didn’t bring her book.                         Reported
-  7. “What time does the movie start?” Tom asked.                         Direct
-
-B. Directions: Change each sentence from direct speech to reported speech.
-  (Remember to remove quotation marks, change pronouns, and shift the verb tense.)
-
-  1. “I want to make these articles shorter,” Alan explained.
-  Alan explained that he wanted to make those articles shorter.
-
-  2. Louis shared, “My cousin is training in a bank this summer.”
-   Louis shared that his cousin was training in a bank that summer.
-
-
-                                                  49
+49
 
 ## PDF page 53
 
 3. “Ricky isn’t at home now,” Jaida mentioned.
-  Jaida mentioned that Ricky wasn’t at home then.
+   **[answer]** Jaida mentioned that Ricky wasn’t at home then.
+4. “The streets are very crowded today,” Dad complained.
+   **[answer]** Dad complained that the streets were very crowded that day.
+5. The boy bragged, "I can run fast."
+   **[answer]** The boy bragged that he could run fast.
+6. Mom reminded me, "You must clean your room."
+   **[answer]** Mom reminded me that I must clean your [sic] room.
 
-  4. “The streets are very crowded today,” Dad complained.
-  Dad complained that the streets were very crowded that day.
+### C. Directions: Each sentence below contains a mistake in reported speech. Rewrite each sentence correctly.
 
-  5. The boy bragged, "I can run fast."
-  The boy bragged that he could run fast.
+1. Cindy said that “she is going to the store.”
+   **[answer]** Cindy said that she was going to the store.
+2. David said that I will call you later.
+   **[answer]** David said that he will [sic] call me later.
+3. “We are eating lunch now,” they said that.
+   **[answer]** They said that they were eating lunch then.
+4. Jenna explained that she loses her keys.
+   **[answer]** Jenna explained that she lost her keys.
+5. The coach told the players that “you can win this game!”
+   **[answer]** The coach told the players that they can [sic] win that game.
+6. Sam said that he don’t understand the question.
+   **[answer]** Sam said that he didn’t understand the question.
+7. “I finished my homework,” she said that.
+   **[answer]** She said that she finished her homework.
+8. Michael said he will visit me tomorrow.
+   **[answer]** Michael said that he would visit me the next day.
 
-  6. Mom reminded me, "You must clean your room."
-  Mom reminded me that I must clean your room.
-
-
-
-C. Directions: Each sentence below contains a mistake in reported speech. Rewrite
-   each sentence correctly.
-
-  1. Cindy said that “she is going to the store.”
-     Cindy said that she was going to the store.
-
-  2. David said that I will call you later.
-     David said that he will call me later.
-
-  3. “We are eating lunch now,” they said that.
-     They said that they were eating lunch then.
-
-  4. Jenna explained that she loses her keys.
-     Jenna explained that she lost her keys.
-
-  5. The coach told the players that “you can win this game!”
-     The coach told the players that they can win that game.
-
-  6. Sam said that he don’t understand the question.
-     Sam said that he didn’t understand the question.
-
-  7. “I finished my homework,” she said that.
-     She said that she finished her homework.
-
-  8. Michael said he will visit me tomorrow.
-     Michael said that he would visit me the next day.
-
-                                              50
+50
 
 ## PDF page 54
 
@@ -2130,68 +2007,65 @@ A. Directions: Underline the
 
 ## PDF page 67
 
-Lesson 12: Future Simple
+### Lesson 12: Future Simple
 
+**Use:**
 
-Use:
-An action that will happen in the future
-Ex: The students will start their exams next week.
-Form:
-will       +        infinitive
-Contraction: ‘ll
-Negative: We use the negative form to talk about something that will not happen in the
-future.
-Rule: Subject + will not (won't) + base form of the verb
-Time Expressions:
-next week/... - tomorrow – in the future- later
+**An action that will happen in the future**
 
+**Ex:** The students **will start** their exams next week.
 
-A. Directions: Correct the verbs between brackets.
-  1. Next Saturday, our class (participate) will participate in the regional science fair.
-  2. I (not/forget) will not forget to return your book tomorrow.
-  3. The principal (announce) will announce the competition results next Monday.
-  4. My cousins (not/attend) will not attend the school concert because they will be
-       traveling.
-  5. The astronauts (begin) will begin their training program next month.
-  6. We (not/use) will not use plastic bottles during the environmental campaign.
-  7. The firefighters (respond) will respond immediately if an emergency occurs.
-  8. Our basketball team (win) will win the championship this season.
+**Form:**
+**will** + **infinitive**
+**Contraction: ‘ll**
 
+[picture: a timeline arrow with three marks labelled Past, Present, Future; no point marked]
 
+**Negative:** We use the **negative form** to talk about something that **will not happen** in the future.
 
+**Rule:** Subject + will not (won't) + base form of the verb
 
-                                            64
+**Time Expressions:**
+
+next week/… - tomorrow – in the future- later
+
+### A. Directions: Correct the verbs between brackets.
+
+1. Next Saturday, our class (participate) **[answer]** will participate in the regional science fair.
+2. I (not/forget) **[answer]** will not forget to return your book tomorrow.
+3. The principal (announce) **[answer]** will announce the competition results next Monday.
+4. My cousins (not/attend) **[answer]** will not attend the school concert because they will be traveling.
+5. The astronauts (begin) **[answer]** will begin their training program next month.
+6. We (not/use) **[answer]** will not use plastic bottles during the environmental campaign.
+7. The firefighters (respond) **[answer]** will respond immediately if an emergency occurs.
+8. Our basketball team (win) **[answer]** will win the championship this season.
+
+64
 
 ## PDF page 68
 
-Question Form
-  Form:
+**Question Form**
 
+**Form:**
 
-                  will      +       [Subject]       +   verb   (infinitive form)
+**will** + **[Subject]** + **verb (infinitive form)**
 
+[picture: a timeline arrow with three marks labelled Past, Present, Future; no point marked]
 
-
-
-C. Directions: Rewrite the following sentences into questions using the Future
-
-  Simple Tense.
+### C. Directions: Rewrite the following sentences into questions using the Future Simple Tense.
 
 1. She will participate in the science fair.
-   Will she participate in the science fair?
+   **[answer]** Will she participate in the science fair?
 2. They will travel to Aswan during the winter vacation.
-   Will they travel to Aswan during the winter vacation?
+   **[answer]** Will they travel to Aswan during the winter vacation?
 3. The students will finish the project next week.
-   Will the students finish the project next week?
+   **[answer]** Will the students finish the project next week?
 4. Your brother will join the football team.
-   Will your brother join the football team?
+   **[answer]** Will your brother join the football team?
 5. We will visit the art museum tomorrow.
-   Will we visit the art museum tomorrow?
+   **[answer]** Will we visit the art museum tomorrow?
 
-
-
-
-                                               65
+65
 
 ## PDF page 69
 
@@ -2259,40 +2133,20 @@ Form:
 
 ## PDF page 71
 
-B. Directions: Rewrite each sentence using the correct First Conditional structure.
+### B. Directions: Rewrite each sentence using the correct First Conditional structure.
 
-  1. If I will see her, I tell her the news.
+1. If I will see her, I tell her the news.
+   **[answer]** If I see her, I will tell her the news.
+2. We go to the park if it will be sunny.
+   **[answer]** We will go to the park if it is sunny.
+3. If he works hard, he pass the test.
+   **[answer]** If he works hard, he will pass the test.
+4. They will comes if you invite them.
+   **[answer]** They will come if you invite them.
+5. If you not eat breakfast, you will be hungry.
+   **[answer]** If you do not eat breakfast, you will be hungry.
 
-     If I see her, I will tell her the news.
-
-
-
-  2. We go to the park if it will be sunny.
-
-     We will go to the park if it is sunny.
-
-
-
-  3. If he works hard, he pass the test.
-
-     If he works hard, he will pass the test.
-
-
-
-  4. They will comes if you invite them.
-
-     They will come if you invite them.
-
-
-
-  5. If you not eat breakfast, you will be hungry.
-
-     If you do not eat breakfast, you will be hungry.
-
-
-
-
-                                               68
+68
 
 ## PDF page 72
 
@@ -2508,93 +2362,73 @@ A. Directions: Read each sentence. Write whether the underlined noun is
 
 ## PDF page 78
 
-Lesson 16: Compound Sentences
+### Lesson 16: Compound Sentences
 
+**A simple sentence expresses one complete thought.**
 
-  A simple sentence expresses one complete thought.
-• A compound sentence contains two simple sentences joined by a comma and a
-  conjunction.
-• A conjunction joins words or groups of words. The words and, but, and or are
-  conjunctions.
+- **A compound sentence** contains two simple sentences joined by a **comma a**nd a conjunction.
+- **A conjunction** joins words or groups of words. The words **and, but, and or are conjunctions.**
+- **When you correct a run-on sentence, use a comma before and, but, or or if the subject in each independent clause is different.**
 
-• When you correct a run-on sentence, use a comma before and, but, or or if the
-  subject in each independent clause is different.
+[picture: diagram titled "FANBOYS": a red arrow pointing down at the comma, with arrows labelled "complete thought" to the left and right, over the sentence "I stayed up late, yet I wasn't tired." Caption: "The comma is necessary as there are two independent clauses."]
 
+[picture: a coloured fan with the letters F A N B O Y S and the words for, and, nor, but, of [sic], yet, so]
 
+### A. Directions: Read each sentence. Write simple if the sentence is made up of only one idea. Write compound if the sentence is made up of two connected ideas.
 
+1. The dog barked, and I woke up instantly. **[answer]** Compound
+2. Something was tapping on my window. **[answer]** Simple
+3. Was the noise real, or was I still dreaming? **[answer]** Compound
+4. A bright light flashed, and I ducked under the covers. **[answer]** Compound
+5. The dog ran down into the basement. **[answer]** Simple
+6. The volunteers arrived at the shelter after the storm. **[answer]** Simple
 
-  A. Directions: Read each sentence. Write simple if the sentence is made up of
-    only one idea. Write compound if the sentence is made up of two connected
-     ideas.
-   1. The dog barked, and I woke up instantly.                 Compound
-    2. Something was tapping on my window.                     Simple
-    3. Was the noise real, or was I still dreaming?            Compound
-    4. A bright light flashed, and I ducked under the covers.  Compound
-    5. The dog ran down into the basement.                     Simple
-    6. The volunteers arrived at the shelter after the storm.  Simple
-
-
-
-
-                                          75
+75
 
 ## PDF page 79
 
-B. Directions: Each set of sentences below contains related ideas. Combine the
-  sentences to form compound ones.
+### B. Directions: Each set of sentences below contains related ideas. Combine the sentences to form compound ones.
 
-    1. They moved their toys to the side. Now they have room for the racetrack.
-   They moved their toys to the side, so now they have room for the racetrack.
-    2. I really like chocolate cake. I am too full for dessert.
-    I really like chocolate cake, but I am too full for dessert.
-    3. We could start the movie now. We could wait for Julia to arrive.
-    We could start the movie now, or we could wait for Julia to arrive.
-    4. Mark finished his homework. We can play outside.
-    Mark finished his homework, so we can play outside.
+1. They moved their toys to the side. Now they have room for the racetrack.
+   **[answer]** They moved their toys to the side, so now they have room for the racetrack.
+2. I really like chocolate cake. I am too full for dessert.
+   **[answer]** I really like chocolate cake, but I am too full for dessert.
+3. We could start the movie now. We could wait for Julia to arrive.
+   **[answer]** We could start the movie now, or we could wait for Julia to arrive.
+4. Mark finished his homework. We can play outside.
+   **[answer]** Mark finished his homework, so we can play outside.
 
-
-
-
-                                                76
+76
 
 ## PDF page 80
 
-Homework
- A. Directions: Read each sentence. Write "simple" if the sentence is made up of only
-     one idea. Write ‘’compound’’ if the sentence is made up of two related ideas.
+### Homework
 
-  1. I called the dog, but he wouldn’t come back.                Compound
+### A. Directions: Read each sentence. Write "simple" if the sentence is made up of only one idea. Write ‘’compound’’ if the sentence is made up of two related ideas.
 
-  2. My parents heard me, and Mom came into my room.             Compound
+1. I called the dog, but he wouldn’t come back. **[answer]** Compound
+2. My parents heard me, and Mom came into my room. **[answer]** Compound
+3. They both seemed calm, or I would have kept hiding. **[answer]** Compound
+4. There were strong winds, and the power line had snapped. **[answer]** Compound
+5. That explained both the tapping and the bright light. **[answer]** Simple
+6. They wanted to check on their grandparents first. **[answer]** Simple
+7. Should I join them, or should they go on their own? **[answer]** Compound
+8. I wanted to help, but my parents had other plans. **[answer]** Compound
 
-  3. They both seemed calm, or I would have kept hiding.         Compound
+### B. Directions: Each set of sentences below contains related ideas. Combine the sentences to form compound ones.
 
- 4. There were strong winds, and the power line had snapped.     Compound
+1. Dad started the barbecue. He cooked the steaks.
+   **[answer]** Dad started the barbecue, and he cooked the steaks.
+2. The satellite was down. They could not watch TV.
+   **[answer]** The satellite was down, so they could not watch TV.
+3. Frank wanted another piece of pie. There was none left.
+   **[answer]** Frank wanted another piece of pie, but there was none left.
+4. Sam had to study hard. He wouldn’t have passed the test.
+   **[answer]** Sam had to study hard, or he wouldn’t have passed the test.
 
- 5. That explained both the tapping and the bright light.        Simple
+[picture: a stormy night street with lightning and rain; a man looks out of a lit window of a house (stock image with a "dreamstime" watermark)]
 
- 6. They wanted to check on their grandparents first.            Simple
-
- 7. Should I join them, or should they go on their own?          Compound
-
- 8. I wanted to help, but my parents had other plans.            Compound
-
-B. Directions: Each set of sentences below contains related ideas. Combine the
-  sentences to form compound ones.
-
- 1. Dad started the barbecue. He cooked the steaks.
-  Dad started the barbecue, and he cooked the steaks.
-  2. The satellite was down. They could not watch TV.
-  The satellite was down, so they could not watch TV.
-  3. Frank wanted another piece of pie. There was none left.
-   Frank wanted another piece of pie, but there was none left.
-  4. Sam had to study hard. He wouldn’t have passed the test.
-   Sam had to study hard, or he wouldn’t have passed the test.
-
-
-
-
-                                              77
+77
 
 ## PDF page 81
 
@@ -2633,145 +2467,142 @@ Ex: They are my sunglasses, aren't they?
 
 ## PDF page 82
 
-A. Directions: Fill in with a correct question tag.
-  1. John eats a lot, doesn’t he?
-  2. My mother has lovely hair, doesn’t she?
-  3. Tom is posting a letter to his friend Ben, isn’t he?
-  4. He can’t speak English very well, can he?
-  5. Your brother isn’t getting married, is he?
-  6. She doesn’t cook very well, does she?
-  7. They have a genuinely nice house, don’t they?
-  8. He was paying attention in class, wasn’t he?
-  9. You do like this film you’re watching, don’t you?
+### A. Directions: Fill in with a correct question tag.
 
-  10. They won’t tell the coach, will they?
+1. John eats a lot, **[answer]** doesn’t he?
+2. My mother has lovely hair, **[answer]** doesn’t she?
+3. Tom is posting a letter to his friend Ben, **[answer]** isn’t he?
+4. He can’t speak English very well, **[answer]** can he?
+5. Your brother isn’t getting married, **[answer]** is he?
+6. She doesn’t cook very well, **[answer]** does she?
+7. They have a genuinely nice house, **[answer]** don’t they?
+8. He was paying attention in class, **[answer]** wasn’t he?
+9. You do like this film you’re watching, **[answer]** don’t you?
+10. They won’t tell the coach, **[answer]** will they?
 
-B. Directions: Rewrite the sentence to include the correct question tag.
+### B. Directions: Rewrite the sentence to include the correct question tag.
 
-  1. She can dance.
-    She can dance, can’t she?
-  2. You’re not serious.
-    You’re not serious, are you?
-  3. They play football every day.
-    They play football every day, don’t they?
-  4. It was a fun trip.
-    It was a fun trip, wasn’t it?
-  5. We won’t be late.
-    We won’t be late, will we?
-  6. He doesn’t like carrots.
-    He doesn’t like carrots, does he?
-  7. She will finish the project.
-    She will finish the project, won’t she?
-  8. The students weren’t running in the hallway.
-    The students weren’t running in the hallway, were they?
+1. She can dance.
+   **[answer]** She can dance, can’t she?
+2. You’re not serious.
+   **[answer]** You’re not serious, are you?
+3. They play football every day.
+   **[answer]** They play football every day, don’t they?
+4. It was a fun trip.
+   **[answer]** It was a fun trip, wasn’t it?
+5. We won’t be late.
+   **[answer]** We won’t be late, will we?
+6. He doesn’t like carrots.
+   **[answer]** He doesn’t like carrots, does he?
+7. She will finish the project.
+   **[answer]** She will finish the project, won’t she?
+8. The students weren’t running in the hallway.
+   **[answer]** The students weren’t running in the hallway, were they?
 
-                                              79
+79
 
 ## PDF page 83
 
-4. Irregular forms to memorize.
-        Some sentences use special question tags that don’t follow the normal pattern:
-        i. I am → aren’t I
-         Ex: I am your friend. ➔ I am your friend, aren’t I?
-       ii. Let’s → Shall we?
-         Ex: Let’s play a game. ➔ Let’s play a game, shall we?
+**4. Irregular forms to memorize.**
 
+Some sentences use special question tags that don’t follow the normal pattern:
 
+**i. I am → aren’t I**
+**Ex:** I am your friend. ➔ I am your friend, aren’t I?
 
+**ii. Let’s → Shall we?**
+**Ex:** Let’s play a game. ➔ Let’s play a game, shall we?
 
-C. Directions: Fill in with a correct question tag.
-   1. I’m part of the team, aren’t I?
-   2. Let’s sit in the shade, shall we?
-   3. Let’s pay attention, shall we?
-   4. I’m with you on this, aren’t I?
-   5. Let’s start planning the new project, shall we?
-   6. I am the richest woman in the town, aren’t I?
+### C. Directions: Fill in with a correct question tag.
 
-D. Directions: Rewrite the sentence to include the correct question tag.
-  1. I’m your friend.
-     I’m your friend, aren’t I?
+1. I’m part of the team, **[answer]** aren’t I?
+2. Let’s sit in the shade, **[answer]** shall we?
+3. Let’s pay attention, **[answer]** shall we?
+4. I’m with you on this, **[answer]** aren’t I?
+5. Let’s start planning the new project, **[answer]** shall we?
+6. I am the richest woman in the town, **[answer]** aren’t I?
 
+### D. Directions: Rewrite the sentence to include the correct question tag.
 
-  2. Let’s take some photos.
-     Let’s take some photos, shall we?
+1. I’m your friend.
+   **[answer]** I’m your friend, aren’t I?
+2. Let’s take some photos.
+   **[answer]** Let’s take some photos, shall we?
+3. I’m an honest person.
+   **[answer]** I’m an honest person, aren’t I?
+4. Let’s eat our dinner.
+   **[answer]** Let’s eat our dinner, shall we?
 
-
-  3. I’m an honest person.
-     I’m an honest person, aren’t I?
-
-
-  4. Let’s eat our dinner.
-     Let’s eat our dinner, shall we?
-
-
-                                             80
+80
 
 ## PDF page 84
 
-E. Directions: Choose a suitable question tag for each sentence.
+### E. Directions: Choose a suitable question tag for each sentence.
 
- 1. You like spicy food,_____________?
-    a. do you          b. don’t you            c. didn’t you   d. aren’t you
+1. You like spicy food,________?
+   a. do you   b. don’t you   c. didn’t you   d. aren’t you
+   **[answer]** b. don’t you [underlined in red]
+2. They weren’t at school yesterday, ________?
+   a. were they   b. weren’t they   c. aren’t they   d. are they
+   **[answer]** a. were they [underlined in red]
+3. She has a new backpack, ________?
+   a. hasn’t she   b. does she   c. has she   d. doesn’t she
+   **[answer]** a. hasn’t she [underlined in red]
+4. We will visit the museum, ________?
+   a. do we   b. won’t we   c. didn’t we   d. haven’t we
+   **[answer]** b. won’t we [underlined in red]
+5. I’m in your group, ________?
+   a. am I   b. wasn’t I   c. aren’t I   d. don’t I
+   **[answer]** c. aren’t I [underlined in red]
+6. Let’s run fast, ________?
+   a. do we   b. will we   c. shall we   d. can we
+   **[answer]** c. shall we [underlined in red]
 
- 2. They weren’t at school yesterday, _____________?
-    a. were they      b. weren’t they         c. aren’t they   d. are they
+[picture: families and a guide looking at a dinosaur skeleton in a museum hall]
 
- 3. She has a new backpack, _____________?
-    a. hasn’t she    b. does she          c. has she           d. doesn’t she
-
- 4. We will visit the museum, _____________?
-    a. do we            b. won’t we          c. didn’t we      d. haven’t we
-
- 5. I’m in your group, _____________?
-    a. am I             b. wasn’t I            c. aren’t I     d. don’t I
-
- 6. Let’s run fast, _____________?
-    a. do we            b. will we             c. shall we     d. can we
-
-
-
-
-                                          81
+81
 
 ## PDF page 85
 
-Homework
-A. Directions: Fill in with a correct question tag.
-   1. You’re coming to the party, aren’t you?
-   2. He doesn’t like broccoli, does he?
-   3. She is your cousin, isn’t she?
-   4. We can go now, can’t we?
-   5. It wasn’t raining, was it?
-   6. They finished their work, didn’t they?
-   7. You don’t know the answer, do you?
-   8. She won’t be late, will she?
-   9. I’m super lucky, aren’t I?
- 10. Let’s practice hard, shall we?
+### Homework
 
-B. Directions: Rewrite the sentence to include the correct question tag.
-   1. She likes reading books.
-      She likes reading books, doesn’t she?
-   2. They aren’t coming with us.
-      They aren’t coming with us, are they?
-   3. He was at the library.
-       He was at the library, wasn’t he?
-   4. We can leave now.
-       We can leave now, can’t we?
-   5. The children were playing outside.
-       The children were playing outside, weren’t they?
-   6. You will win the match.
-       You will win the match, won’t you?
-   7. Let’s go for a swim.
-       Let’s go for a swim, shall we?
-   8. It isn’t very hot today.
-       It isn’t very hot today, is it?
-   9. I am part of the team.
-       I am part of the team, aren’t I?
-  10. We don’t need more paper.
-      We don’t need more paper, do we?
+### A. Directions: Fill in with a correct question tag.
 
+1. You’re coming to the party, **[answer]** aren’t you?
+2. He doesn’t like broccoli, **[answer]** does he?
+3. She is your cousin, **[answer]** isn’t she?
+4. We can go now, **[answer]** can’t we?
+5. It wasn’t raining, **[answer]** was it?
+6. They finished their work, **[answer]** didn’t they?
+7. You don’t know the answer, **[answer]** do you?
+8. She won’t be late, **[answer]** will she?
+9. I’m super lucky, **[answer]** aren’t I?
+10. Let’s practice hard, **[answer]** shall we?
 
-                                               82
+### B. Directions: Rewrite the sentence to include the correct question tag.
+
+1. She likes reading books.
+   **[answer]** She likes reading books, doesn’t she?
+2. They aren’t coming with us.
+   **[answer]** They aren’t coming with us, are they?
+3. He was at the library.
+   **[answer]** He was at the library, wasn’t he?
+4. We can leave now.
+   **[answer]** We can leave now, can’t we?
+5. The children were playing outside.
+   **[answer]** The children were playing outside, weren’t they?
+6. You will win the match.
+   **[answer]** You will win the match, won’t you?
+7. Let’s go for a swim.
+   **[answer]** Let’s go for a swim, shall we?
+8. It isn’t very hot today.
+   **[answer]** It isn’t very hot today, is it?
+9. I am part of the team.
+   **[answer]** I am part of the team, aren’t I?
+10. We don’t need more paper.
+    **[answer]** We don’t need more paper, do we?
+
+82
 
 ## PDF page 86
 
@@ -2995,72 +2826,65 @@ Revision
 
 ## PDF page 93
 
-Past Simple & Past Continuous
-A. Directions: Put the verbs in brackets into the past simple or past continuous forms.
+### Past Simple & Past Continuous
 
-   1. We ate (eat) dinner at 8 pm last night.
-   2. Jason was watching (watch) TV when Fran phoned (phone) him.
-   3. He turned off (turn off) the TV when he heard (hear) the phone ringing.
-   4. While they were playing (play), it started (start) to rain, so they
-       had (have) to stop playing.
-   5. Yesterday at six, I (prepare) was preparing dinner.
-   6. The kids (play) were playing in the garden when it suddenly began to rain.
-   7. While Aaron (work) was working in his room, his friends (swim) were swimming in the
-      pool.
-   8. While I was texting (text), the school bus arrived (arrive).
-   9. Cindy broke (break) her leg while she was skiing (ski).
-  10. My father was driving (drive) at 70 km/h when a policeman stopped (stop) him.
+### A. Directions: Put the verbs in brackets into the past simple or past continuous forms.
 
+1. We **[answer]** ate (eat) dinner at 8 pm last night.
+2. Jason **[answer]** was watching (watch) TV when Fran **[answer]** phoned (phone) him.
+3. He **[answer]** turned off (turn off) the TV when he **[answer]** heard (hear) the phone ringing.
+4. While they **[answer]** were playing (play), it **[answer]** started (start) to rain, so they **[answer]** had (have) to stop playing.
+5. Yesterday at six, I (prepare) **[answer]** was preparing dinner.
+6. The kids (play) **[answer]** were playing in the garden when it suddenly began to rain.
+7. While Aaron (work) **[answer]** was working in his room, his friends (swim) **[answer]** were swimming in the pool.
+8. While I **[answer]** was texting (text), the school bus **[answer]** arrived (arrive).
+9. Cindy **[answer]** broke (break) her leg while she **[answer]** was skiing (ski).
+10. My father **[answer]** was driving (drive) at 70 km/h when a policeman **[answer]** stopped (stop) him.
 
-                         Present Simple & Present Continuous
-A. Correct the verbs between brackets using the present simple or the present
-   continuous forms.
+### Present Simple & Present Continuous
 
-   1. Listen! Someone is knocking (knock) at the door.
-  2. On my way home, I usually stop (stop) to drink a cup of coffee.
-  3. Look at Betty: she is playing (play) the piano.
-  4. We often have (have) tea for breakfast.
-  5. At this moment, the teacher is correcting (correct) her students' work.
-  6. She earns (earn) a lot of money.
-  7. William comes (come) to our workshop on Mondays.
-  8. I must run home, mother is waiting (wait) for me.
-  9. The telephone often rings (ring) during supper.
-  10. It is snowing (snow) hard at the moment.
+### A. Correct the verbs between brackets using the present simple or the present continuous forms.
 
+1. Listen! Someone **[answer]** is knocking (knock) at the door.
+2. On my way home, I usually **[answer]** stop (stop) to drink a cup of coffee.
+3. Look at Betty: she **[answer]** is playing (play) the piano.
+4. We often **[answer]** have (have) tea for breakfast.
+5. At this moment, the teacher **[answer]** is correcting (correct) her students' work.
+6. She **[answer]** earns (earn) a lot of money.
+7. William **[answer]** comes (come) to our workshop on Mondays.
+8. I must run home, mother **[answer]** is waiting (wait) for me.
+9. The telephone often **[answer]** rings (ring) during supper.
+10. It **[answer]** is snowing (snow) hard at the moment.
 
-
-
-                                                90
+90
 
 ## PDF page 94
 
-Direct & Reported Speech
-  A. Directions: Change each sentence from direct speech to reported speech.
+### Direct & Reported Speech
 
+### A. Directions: Change each sentence from direct speech to reported speech.
 
-  1. Sarah replied, “I love reading these books.”
-     Sarah replied that she loves reading those books.
-  2. Tom announced, “We are going to the beach tomorrow.”
-     Tom announced that they were going to the beach the next day.
-  3. Emma explained, “It is raining outside now.”
-     Emma explained that it was raining outside then.
-  4. Mom said, “Lunch will be prepared this afternoon.”
-     Mom said that lunch is being prepared that afternoon.
-  5. Maya told me, “I’m ready for this trip.”
-     Maya told me that she was ready for that trip.
-  6. Dad warned, “This pan is too hot.”
-     Dad warned that that pan was too hot.
-  7. The coach cheered, “You are doing a great job this season!”
-     The coach cheered that we were doing a great job that season.
+1. Sarah replied, “I love reading these books.”
+   **[answer]** Sarah replied that she loves [sic] reading those books.
+2. Tom announced, “We are going to the beach tomorrow.”
+   **[answer]** Tom announced that they were going to the beach the next day.
+3. Emma explained, “It is raining outside now.”
+   **[answer]** Emma explained that it was raining outside then.
+4. Mom said, “Lunch will be prepared this afternoon.”
+   **[answer]** Mom said that lunch is being [sic] prepared that afternoon.
+5. Maya told me, “I’m ready for this trip.”
+   **[answer]** Maya told me that she was ready for that trip.
+6. Dad warned, “This pan is too hot.”
+   **[answer]** Dad warned that that pan was too hot.
+7. The coach cheered, “You are doing a great job this season!”
+   **[answer]** The coach cheered that we were doing a great job that season.
 
+### Adjectives & Adverbs
 
-                                   Adjectives & Adverbs
-A. Directions: Read each sentence. Underline the adjective and circle the adverb.
+### A. Directions: Read each sentence. Underline the adjective and circle the adverb.
+[the word "adverb." in the directions is circled, as an example of circling]
 
-
-
-
-                                                91
+91
 
 ## PDF page 95
 
@@ -3143,50 +2967,37 @@ B. Directions: Use the table below to fill in each blank with an appropriate adv
 
 ## PDF page 97
 
-Future Tense
+### Future Tense
 
-A. Directions: Correct the verbs between brackets.
-  1. She will bring (bring) her lunch to school tomorrow.
+### A. Directions: Correct the verbs between brackets.
 
-  2. We will not play (not/play) football if it rains.
+1. She **[answer]** will bring (bring) her lunch to school tomorrow.
+2. We **[answer]** will not play (not/play) football if it rains.
+3. I **[answer]** will help (help) you with your homework.
+4. He **[answer]** will not watch (not/watch) TV before he studies.
+5. They **[answer]** will visit (visit) the museum on Friday.
+6. You **[answer]** will not forget (not/forget) your project, right?
+7. My brother **[answer]** will call (call) you this evening.
+8. We **[answer]** will not be (not/be) late for the trip.
+9. The baby **[answer]** will sleep (sleep) early tonight.
+10. I **[answer]** will not eat (not/eat) candy before dinner.
 
-  3. I will help (help) you with your homework.
+### First Conditional
 
-  4. He will not watch (not/watch) TV before he studies.
+### A. Directions: Correct the verbs between brackets.
 
-  5. They will visit (visit) the museum on Friday.
+1. If it (rain) **[answer]** rains tomorrow, we (stay) **[answer]** will stay at home.
+2. If she (not study) **[answer]** does not study, she (not pass) **[answer]** will not pass the test.
+3. If they (come) **[answer]** come late, we (not/ start) **[answer]** will not start the game on time.
+4. I **[answer]** will tell (tell) him the news if I **[answer]** see (see) him.
+5. I **[answer]** will finish (finish) fast if you **[answer]** help (help) me.
+6. We **[answer]** will not see (not see) the lions if we **[answer]** don’t go (not go) to the zoo.
+7. He **[answer]** will feel (feel) sick if he **[answer]** eats (eat) too much.
+8. You **[answer]** will miss (miss) the instructions if you **[answer]** don’t listen (not listen).
+9. We **[answer]** will catch (catch) the bus if we **[answer]** leave (leave) now.
+10. If she (practice) **[answer]** practices more, she (become) **[answer]** will become better at piano.
 
-  6. You will not forget (not/forget) your project, right?
-
-  7. My brother will call (call) you this evening.
-
-  8. We will not be (not/be) late for the trip.
-
-  9. The baby will sleep (sleep) early tonight.
-
-  10. I will not eat (not/eat) candy before dinner.
-
-
-
-                                           First Conditional
-
-A. Directions: Correct the verbs between brackets.
-
-  1. If it (rain) rains tomorrow, we (stay) will stay at home.
-  2. If she (not study) does not study, she (not pass) will not pass the test.
-  3. If they (come) come late, we (not/ start) will not start the game on time.
-  4. I will tell (tell) him the news if I see (see) him.
-  5. I will finish (finish) fast if you help (help) me.
-  6. We will not see (not see) the lions if we don’t go (not go) to the zoo.
-  7. He will feel (feel) sick if he eats (eat) too much.
-   8. You will miss (miss) the instructions if you don’t listen (not listen).
-  9. We will catch (catch) the bus if we leave (leave) now.
-  10. If she (practice) practices more, she (become) will become better at piano.
-
-
-
-
-                                                  94
+94
 
 ## PDF page 98
 
@@ -3225,52 +3036,32 @@ A. Directions: Read each sentence. Write whether the underlined noun is concrete
 
 ## PDF page 99
 
-Question Tags
-   A. Directions: Fill in with a correct question tag.
+### Question Tags
 
+### A. Directions: Fill in with a correct question tag.
 
-   1. You're coming to the party, aren’t you?
+1. You're coming to the party, **[answer]** aren’t you?
+2. She can sing very well, **[answer]** can’t she?
+3. They aren't in class, **[answer]** are they?
+4. Let’s play tennis, **[answer]** shall we?
+5. He is your brother, **[answer]** isn’t he?
+6. We won the game, **[answer]** didn’t we?
+7. It's cold today, **[answer]** isn’t it?
+8. I’m good at aiming, **[answer]** aren’t I?
+9. You don’t like spinach, **[answer]** do you?
+10. She was absent yesterday, **[answer]** wasn’t she?
+11. Let’s eat pizza, **[answer]** shall we?
+12. We will leave soon, **[answer]** won’t we?
+13. I’m good at playing chess, **[answer]** aren’t I?
+14. He has a pet cat, **[answer]** doesn’t he?
 
-   2. She can sing very well, can’t she?
+### Reflexive Pronouns
 
-   3. They aren't in class, are they?
+### A. Directions: Fill in with suitable reflexive pronouns.
 
-   4. Let’s play tennis, shall we?
+[the rest of the page is blank in the image; the PDF's hidden text layer holds four items here that do not show on the page: "1. I made this card all by myself." / "2. Did you paint that picture by yourself?" / "3. He hurt himself while playing football." / "4. She taught herself how to play the piano."]
 
-   5. He is your brother, isn’t he?
-
-   6. We won the game, didn’t we?
-
-   7. It's cold today, isn’t it?
-
-   8. I’m good at aiming, aren’t I?
-
-   9. You don’t like spinach, do you?
-
-   10. She was absent yesterday, wasn’t she?
-
-   11. Let’s eat pizza, shall we?
-
-   12. We will leave soon, won’t we?
-
-   13. I’m good at playing chess, aren’t I?
-
-   14. He has a pet cat, doesn’t he?
-
-
-
-                                        Reflexive Pronouns
-
-A. Directions: Fill in with suitable reflexive pronouns.
-   1. I made this card all by myself.
-
-   2. Did you paint that picture by yourself?
-
-   3. He hurt himself while playing football.
-
-   4. She taught herself how to play the piano.
-
-                                                96
+96
 
 ## PDF page 100
 

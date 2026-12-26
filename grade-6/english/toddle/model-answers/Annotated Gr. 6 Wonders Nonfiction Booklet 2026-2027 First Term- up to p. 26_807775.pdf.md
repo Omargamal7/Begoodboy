@@ -334,47 +334,40 @@ difficult for plants to survive.
 
 ## PDF page 11
 
-4. Read lines 35-40. Why do native desert animals suffer when desert plants die?
-Native animals lose their sources of food and important shelter provided by plants.
+**4. Read lines 35-40. Why do native desert animals suffer when desert plants die?**
 
+**[answer]** Native animals lose their sources of food and important shelter provided by plants.
 
-5. How does Pima County manage development in desert areas differently
-  from other communities? (Refer to the last two paragraphs)
-Development is carefully controlled, not forbidden, and they protect endangered plants and
-animals with laws and planned land use.
+**5. How does Pima County manage development in desert areas differently from other communities? (Refer to the last two paragraphs)**
 
+**[answer]** Development is carefully controlled, not forbidden, and they protect endangered plants and animals with laws and planned land use.
 
-6. How Read the following excerpt.
- “Their motto is ‘a vision for the future by conserving the past,’”
- What does the word ‘conserving’ mean?
- a. ignoring        b. saving and protecting        c. changing       d. destroying
+**6. How Read the following excerpt.** [sic]
+“Their motto is ‘a vision for the future by **conserving** the past,’”
+**What does the word ‘conserving’ mean?**
 
+a. ignoring    b. **[answer]** saving and protecting    c. changing    d. destroying
 
-7. What do you think would be the result of communities following Pima’s lead?
-Deserts would remain healthy and balanced ecosystems. Native plants and animals would
-be protected. Communities could grow without destroying natural habitats.
+**7. What do you think would be the result of communities following Pima’s lead?**
 
+**[answer]** Deserts would remain healthy and balanced ecosystems. Native plants and animals would be protected. Communities could grow without destroying natural habitats.
 
-8. What is the author's point of view about desert development?
-The author believes that unplanned desert development is harmful. However, he/she also
-believes that with careful planning and conservation, people and deserts can coexist.
+**8. What is the author's point of view about desert development?**
 
+**[answer]** The author believes that unplanned desert development is harmful. However, he/she also believes that with careful planning and conservation, people and deserts can coexist.
 
-9. What’s the author’s main purpose of writing this text?
-The author’s main purpose is to explain how human activities can harm desert ecosystems
-and how people can help protect and conserve deserts.
+**9. What’s the author’s main purpose of writing this text?**
 
+**[answer]** The author’s main purpose is to explain how human activities can harm desert ecosystems and how people can help protect and conserve deserts.
 
-10. Circle two text features that show that " Deserts and People" is an expository text.
-   a. It has photos and captions.
-   b. It has a diagram.
-   c. It has headings.
-      d. It has a map.
+**10. Circle two [underlined] text features that show that " Deserts and People" is an expository text.**
 
+a. **[answer]** It has photos and captions.
+b. It has a diagram.
+c. **[answer]** It has headings.
+**d.** It has a map.
 
-
-
-                                                8
+8
 
 ## PDF page 12
 
@@ -679,58 +672,50 @@ because he set world records, won four Olympic gold medals, and became a symbol 
 
 ## PDF page 21
 
-9. What is the author’s purpose for writing this passage, and what lessons does this
-    passage teach you?
-   The author’s purpose is to inform readers about Jesse Owens’s life, his struggles, and his
-   contributions as an athlete and role model. I learn that hard work and courage can help
-   overcome obstacles, and that even in the face of injustice, one can remain positive and
-   make a difference.
+**9. What is the author’s purpose for writing this passage, and what lessons does this passage teach you?**
 
-10. Circle two features that show that " Jesse Owens: A Message to the World" is a
-    biography.
-     a. It is the true story of a person’s life written by someone other than the subject.
-    b. It is based on the traditions and beliefs of a people.
-    c. It focuses on a certain time period and aspects of the subject’s life, such as important
-       contributions or specific challenges.
-    d. It depicts events that are made up and could take place in real life.
+**[answer]** The author’s purpose is to inform readers about Jesse Owens’s life, his struggles, and his contributions as an athlete and role model. I learn that hard work and courage can help overcome obstacles, and that even in the face of injustice, one can remain positive and make a difference.
 
+**10. Circle two [underlined] features that show that " Jesse Owens: A Message to the World" is a biography.**
 
+a. **[answer]** It is the true story of a person’s life written by someone other than the subject.
+b. It is based on the traditions and beliefs of a people.
+c. **[answer]** It focuses on a certain time period and aspects of the subject’s life, such as important contributions or specific challenges.
+d. It depicts events that are made up and could take place in real life.
 
-
-                                                  18
+18
 
 ## PDF page 22
 
-Vocabulary Strategy: Paragraph Clues
-Read each passage. Underline the context clues that help you figure out the meaning
-of each word in bold. Then write the word’s meaning on the line.
+**Vocabulary Strategy: Paragraph Clues**
 
+**Read each passage. Underline the context clues that help you figure out the meaning of each word in bold. Then write the word’s meaning on the line.**
 
-1. Clemente was a Pirate for 18 seasons until his untimely death at age 38 in a tragic
-   plane crash.
-   happening too soon
-2. Clemente broke through the racial barriers of his day. To achieve his goals, he
-   overcame many obstacles.
-   obstacles and challenges
-3. A worse challenge that he had to face was discrimination. Clemente had not thought
-   much about his race as a black Puerto Rican. However, the United States had laws
-   that separated blacks and whites in the 1950s. Most hotels and restaurants would not
-   allow blacks back then.
-   unfair treatment based on race or differences
-4. He said words to the effect of “I’m Puerto Rican and you can call me Roberto.” He was
-   proud of his heritage.
-   cultural background and national history
-5. Clemente was a powerhouse. He was a hard hitter with a lifetime batting average of
-   317. Clemente routinely kept hopeful batters from getting to base.
-   very strong and powerful player
-6. He was a man of integrity who stood by what he believed.
+1. Clemente was a Pirate for 18 seasons until his **untimely** death **[answer]** at age 38 [context clue: red, bold, underlined] in a tragic plane crash.
 
-   strong moral principles
+**[answer]** happening too soon
 
+2. Clemente broke through the racial **barriers** of his day. To achieve his goals, he **[answer]** overcame many obstacles. [context clue: red, bold, underlined]
 
+**[answer]** obstacles and challenges
 
+3. A worse challenge that he had to face was **discrimination**. Clemente had not thought much about his race as a black Puerto Rican. However, the United States **[answer]** had laws that separated blacks and whites [context clue: red, bold, underlined] in the 1950s. Most hotels and restaurants would not allow blacks back then.
 
-                                             19
+**[answer]** unfair treatment based on race or differences
+
+4. He said words to the effect of “**[answer]** I’m Puerto Rican [context clue: red, bold, underlined] and you can call me Roberto.” He was **[answer]** proud [context clue: red, bold, underlined] of his **heritage**.
+
+**[answer]** cultural background and national history
+
+5. Clemente was a **powerhouse**. He was a **[answer]** hard hitter with a lifetime batting average of 317 [context clue: red, bold, not underlined]. Clemente routinely kept hopeful batters from getting to base.
+
+**[answer]** very strong and powerful player
+
+6. He was a man of **integrity** who **[answer]** stood by what he believed. [context clue: red, bold, underlined]
+
+**[answer]** strong moral principles
+
+19
 
 ## PDF page 23
 
@@ -834,49 +819,46 @@ B. Directions: Answer the questions below.
 
 ## PDF page 25
 
-college, and in 1929, she merged it with a men’s college to form Bethune-Cookman
-   College.
+**[answer]** college, and in 1929, she merged it with a men’s college to form Bethune-Cookman College. [continued from the previous page]
 
-5. How did Bethune’s approach to education differ from traditional schools of her
-   time?
-   She focused on training teachers, encouraged higher education, and empowered African-
-   American girls and women at a time when opportunities were limited.
+**5. How did Bethune’s approach to education differ from traditional schools of her time?**
 
-6. Compare Bethune’s early life to her life later in Washington, D.C.
-   In her early life, she grew up poor in South Carolina, a child of former slaves, with few
-   resources but strong values. However, in Washington DC, she became a national leader,
-   working with the President’s administration, organizing women’s groups, and fighting for
-   civil rights.
+**[answer]** She focused on training teachers, encouraged higher education, and empowered African-American girls and women at a time when opportunities were limited.
 
-7. Read this sentence from the text.
-   “Her determination and business skills made the school a success.”
-   What is a synonym of the word in bold?
-   a. laziness         b. persistence           c. forgetfulness            d. curiosity
+**6. Compare Bethune’s early life to her life later in Washington, D.C.**
 
-8. Why does the author include information about Bethune’s friendship with Eleanor
-   Roosevelt?
-   a. to entertain the readers with a story.
-   b. to compare two famous women.
-   c. to explain Roosevelt’s life.
-   d. to show how Bethune gained support for civil rights.
+**[answer]** In her early life, she grew up poor in South Carolina, a child of former slaves, with few resources but strong values. However, in Washington DC, she became a national leader, working with the President’s administration, organizing women’s groups, and fighting for civil rights.
 
-9. Why do you think Bethune was so successful in fundraising? (Refer to lines 25 to
-   30)
-   She was persuasive as she used her strong speaking and leadership skills to convince
-   donors to support her schools and organizations.
+**7. Read this sentence from the text.**
+“Her **determination** and business skills made the school a success.”
+**What is a synonym of the word in bold?**
 
+a. laziness    b. **[answer]** persistence    c. forgetfulness    d. curiosity
 
-10. How is the passage organized?
-   a. problem and solution                        c. chronological order
-   b. cause and effect                            d. compare and contrast
+**8. Why does the author include information about Bethune’s friendship with Eleanor Roosevelt?**
 
-11. How does the author feel about Mary McLeod Bethune?
-   a. The author believes that Bethune’s work was not important.
-   b. The author admires Bethune and presents her as an inspiring leader.
-   c. The author criticizes Bethune’s decision and makes fun of her.
-   d. The author is unsure whether Bethune made a difference or not.
+a. to entertain the readers with a story.
+b. to compare two famous women.
+c. to explain Roosevelt’s life.
+d. **[answer]** to show how Bethune gained support for civil rights.
 
-                                             22
+**9. Why do you think Bethune was so successful in fundraising? (Refer to lines 25 to 30)**
+
+**[answer]** She was persuasive as she used her strong speaking and leadership skills to convince donors to support her schools and organizations.
+
+**10. How is the passage organized?**
+
+a. problem and solution    c. **[answer]** chronological order
+b. cause and effect    d. compare and contrast
+
+**11. How does the author feel about Mary McLeod Bethune?**
+
+a. The author believes that Bethune’s work was not important.
+b. **[answer]** The author admires Bethune and presents her as an inspiring leader.
+c. The author criticizes Bethune’s decision and makes fun of her.
+d. The author is unsure whether Bethune made a difference or not.
+
+22
 
 ## PDF page 26
 
@@ -980,73 +962,60 @@ B. Directions: Reread the passage and answer the questions.
 
 ## PDF page 28
 
-b. difficulties caused by differences in race
-     c. guidelines for how to behave
-     d. borders between cities
+b. **[answer]** difficulties caused by differences in race [continued from question 3 on the previous page]
+c. guidelines for how to behave
+d. borders between cities
 
-4. Compare Clemente’s treatment by the media with his treatment by fans. What
-   differences can you identify? (Refer to lines 22 to 30)
-   The media often treated him unfairly, mocking his accent and making him feel like an
-   outsider. However, the fans admired and cheered for him because of his great talent and skill
-   in baseball.
+**4. Compare Clemente’s treatment by the media with his treatment by fans. What differences can you identify? (Refer to lines 22 to 30)**
 
-5. What were some effects of Clemente’s great skill at playing professional baseball?
-   (Refer to the paragraph under the heading Play Ball)
-   He won four National League batting titles, reached 3,000 base hits, and earned 12 Gold
-   Gloves for outstanding fielding.
+**[answer]** The media often treated him unfairly, mocking his accent and making him feel like an outsider. However, the fans admired and cheered for him because of his great talent and skill in baseball.
 
-6. What caused Clemente to travel to Nicaragua in 1972? (Refer to lines 41 to 46)
-   He wanted to deliver supplies and aid the victims of a massive earthquake there.
+**5. What were some effects of Clemente’s great skill at playing professional baseball? (Refer to the paragraph under the heading Play Ball)**
 
-7. Read this sentence from the passage.
-   "Clemente was a powerhouse. He was a hard hitter..."
-   What does powerhouse mean in this context?
-     a. a place where electricity is made
-     b. a very strong and effective person
-     c. a famous building
-     d. a leader of a team
+**[answer]** He won four National League batting titles, reached 3,000 base hits, and earned 12 Gold Gloves for outstanding fielding.
 
-8. What message do you think the author wants to convey about Roberto Clemente’s
-   legacy?
-  He wants to convey that Clemente’s legacy is one of courage, leadership, and service and
-  that he was not only an outstanding athlete, but also a man who fought for justice, helped
-  others, and inspired future generations.
+**6. What caused Clemente to travel to Nicaragua in 1972? (Refer to lines 41 to 46)**
 
-9. Do you think Clemente’s actions off the field were as important as his achievements
-   on the field? Why or why not?
-  Yes, his actions off the field—fighting discrimination, standing up for fairness, and helping
-  others—showed his integrity and kindness. These actions made him a role model whose
-  impact went beyond baseball.
+**[answer]** He wanted to deliver supplies and aid the victims of a massive earthquake there.
 
+**7. Read this sentence from the passage.**
+"Clemente was a **powerhouse**. He was a hard hitter..."
+**What does powerhouse mean in this context?**
 
+a. a place where electricity is made
+b. **[answer]** a very strong and effective person
+c. a famous building
+d. a leader of a team
 
+**8. What message do you think the author wants to convey about Roberto Clemente’s legacy?**
 
-                                                     25
+**[answer]** He wants to convey that Clemente’s legacy is one of courage, leadership, and service and that he was not only an outstanding athlete, but also a man who fought for justice, helped others, and inspired future generations.
+
+**9. Do you think Clemente’s actions off the field were as important as his achievements on the field? Why or why not?**
+
+**[answer]** Yes, his actions off the field—fighting discrimination, standing up for fairness, and helping others—showed his integrity and kindness. These actions made him a role model whose impact went beyond baseball.
+
+25
 
 ## PDF page 29
 
-10. A. How is the passage organized?
-   a. compare and contrast
-   b. chronological order
-   c. problem and solution
-   d. description
+**10. A. How is the passage organized?**
 
-   B. Explain your choice.
-   The passage describes Clemente’s life in the order that events happened, from his childhood
-   in Puerto Rico and his baseball career to his achievements, humanitarian work, and death in
-   1972.
+a. compare and contrast
+b. **[answer]** chronological order
+c. problem and solution
+d. description
 
-11. Which character trait best describes Clemente? Support your answer with two details
-   from the passage.
-   Clemente was determined. He overcame discrimination and language barriers when he
-   moved to the United States. He also stood up for his rights and the rights of others and
-   worked hard to help people in need.
+**B. Explain your choice.**
 
-12. What’s the genre of the passage? Support your answer.
-  The genre is biography because the passage tells about the real life, achievements,
-  challenges,
+**[answer]** The passage describes Clemente’s life in the order that events happened, from his childhood in Puerto Rico and his baseball career to his achievements, humanitarian work, and death in 1972.
 
+**11. Which character trait best describes Clemente? Support your answer with two details from the passage.**
 
+**[answer]** Clemente was determined. He overcame discrimination and language barriers when he moved to the United States. He also stood up for his rights and the rights of others and worked hard to help people in need.
 
+**12. What’s the genre of the passage? Support your answer.**
 
-                                               26
+**[answer]** The genre is biography because the passage tells about the real life, achievements, challenges, [the model answer stops here, unfinished, as printed]
+
+26

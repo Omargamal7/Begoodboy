@@ -355,88 +355,63 @@ Directions: Answer the following questions after reading the folktale.
 
 ## PDF page 11
 
-7. What do Jaguar’s actions after the battle tell you about how his view of himself
-      has changed? (Refer to lines 30 to 37)
-     Jaguar realizes that he is not as powerful as he thought. After being defeated and stung,
-     he leaves alone and waits for his swelling to go down.
+7. **What do Jaguar's actions after the battle tell you about how his view of himself has changed? (Refer to lines 30 to 37)**
+   **[answer]** Jaguar realizes that he is not as powerful as he thought. After being defeated and stung, he leaves alone and waits for his swelling to go down.
 
-   8. Read the following excerpt.
-    “Painfully stung, all of Jaguar’s allies ran away. Jaguar stood alone on the battlefield,
-    crying from the sharp stings.”
-    What is an antonym for “allies”?
-      a. supporters            b. friends          c. helpers        d. enemies
+8. **Read the following excerpt.**
+   "Painfully stung, all of Jaguar's **allies** ran away. Jaguar stood alone on the battlefield, crying from the sharp stings."
+   **What is an [underlined: antonym] for "allies"?**
+   a. supporters  b. friends  c. helpers  d. enemies **[answer]** [d "enemies" printed in red]
 
-   9. Read the following excerpt.
-      “Jaguar slunk off to wait for his swelling to go down.”
-    A. What do the phrase “slunk off” and the word “swelling” tell us about how Jaguar
-    was feeling and acting?
-    “Slunk off” shows that Jaguar left quietly and sadly, while “swelling” shows that he was
-    hurt from the insects’ stings.
+9. **Read the following excerpt.**
+   "Jaguar [underlined: slunk off] to wait for his swelling to go down."
+   **A. What do the phrase "[underlined: slunk off]" and the word "swelling" tell us about how Jaguar was feeling and acting?**
+   **[answer]** "Slunk off" shows that Jaguar left quietly and sadly, while "swelling" shows that he was hurt from the insects' stings.
 
-   B. How does this phrase show that Jaguar isn’t as powerful as he pretends to be?
+   **B. How does this phrase show that Jaguar isn't as powerful as he pretends to be?**
+   **[answer]** It shows that Jaguar is not as powerful as he pretends because the tiny insects defeated him and forced him to leave the battlefield.
 
-   It shows that Jaguar is not as powerful as he pretends because the tiny insects defeated
-   him and forced him to leave the battlefield.
+10. **How might the story have been different if Jaguar had responded kindly to Cricket from the beginning?**
+    **[answer]** There would have been no battle. Cricket could have kept chirping happily, and Jaguar could have rested peacefully. Both animals might even have become friends instead of enemies.
 
-   10. How might the story have been different if Jaguar had responded kindly to
-   Cricket from the beginning?
-   There would have been no battle. Cricket could have kept chirping happily, and Jaguar
-   could have rested peacefully. Both animals might even have become friends instead of
-   enemies.
-11. Infer the main theme and cite text evidence in support.
-    Size does not determine strength, and no enemy is too small to matter. Text evidence:
-    “There is no such thing as a small enemy.”
+11. **Infer the main theme and cite text evidence in support.**
+    **[answer]** Size does not determine strength, and no enemy is too small to matter. Text evidence: "There is no such thing as a small enemy."
 
-  12. Which character does the narrator favour? Cite text evidence.
-   He favours Cricket. Text evidence: Cricket is described as “happy,” “content,” “joyful,” and
-   “triumphant,” while Jaguar is described as “bossy,” “cranky,” and “smug.”
+12. **Which character does the narrator favour? Cite text evidence.**
+    **[answer]** He favours Cricket. Text evidence: Cricket is described as "happy," "content," "joyful," and "triumphant," while Jaguar is described as "bossy," "cranky," and "smug."
 
+13. **A. Circle [underlined: two] features that show that "The Cricket and the Jaguar" is a folktale.**
+    a. It teaches a lesson. **[answer]** [printed in red]
+    b. It is passed down from generation to generation. **[answer]** [printed in red]
+    c. It is the true story of a person's life written by someone other than the subject.
+    d. It is set in an actual place and time in the past.
 
-  13. A. Circle two features that show that “The Cricket and the Jaguar" is a folktale.
-      a. It teaches a lesson.
-      b. It is passed down from generation to generation.
-      c. It is the true story of a person’s life written by someone other than the subject.
-      d. It is set in an actual place and time in the past.
+    **B. Why do most folktales end with the smaller/weaker character winning?**
+    a. Because the smaller character is usually the strongest.
 
-       B. Why do most folktales end with the smaller/weaker character winning?
-       a. Because the smaller character is usually the strongest.
+[answers printed in red]
 
-                                                  8
+8
 
 ## PDF page 12
 
-b. Because folktales often teach that intelligence, kindness, or courage can overcome
-        strength.
-     c. Because the larger character always makes friends with everyone.
-     d. Because the weaker character has magical powers in every story.
+b. Because folktales often teach that intelligence, kindness, or courage can overcome strength. **[answer]** [printed in red]
+    c. Because the larger character always makes friends with everyone.
+    d. Because the weaker character has magical powers in every story.
 
+14. **Fill in the chart using your own words.**
 
-14. Fill in the chart using your own words.
-     Plot Element                         What Happens in the Story
+| Plot Element | What Happens in the Story |
+|---|---|
+| **Exposition** | Setting + Characters Introduced — **[answer]** Cricket chirps in the hot sun. Jaguar wants to sleep. |
+| **Rising Action** | The conflict builds up. — **[answer]** Jaguar threatens Cricket, but Cricket keeps chirping. |
+| **Climax** | The Peak of the Problem — **[answer]** Jaguar declares war on all crickets. |
+| **Falling Action** | The Plan to Fight — **[answer]** Cricket and the insects fight Jaguar and his allies. |
+| **Resolution** | The Lesson Learnt — **[answer]** The insects win, and Jaguar leaves defeated. |
 
-   Exposition                            Setting + Characters Introduced
-                      Cricket chirps in the hot sun. Jaguar wants to sleep.
+[answers printed in red]
 
-
-   Rising Action                              The conflict builds up.
-                      Jaguar threatens Cricket, but Cricket keeps chirping.
-
-
-   Climax                                   The Peak of the Problem
-                      Jaguar declares war on all crickets.
-
-
-   Falling Action                                 The Plan to Fight
-                      Cricket and the insects fight Jaguar and his allies.
-
-
-   Resolution                                     The Lesson Learnt
-                      The insects win, and Jaguar leaves defeated.
-
-
-
-
-                                              9
+9
 
 ## PDF page 13
 
@@ -756,49 +731,41 @@ and tracking measures is all about math. Hey, what’s that you’re hiding?” 
 
 ## PDF page 22
 
-2. Read this sentence from the passage.
-  “The Dunce Convention, Alex thought, as his backpack landed with a loud thud on the
-  table.”
-  What does “thud” mean in the sentence above?
-     a. bang               b. bug              c. scream                d. cry
-3. “Alex had been sentenced to Smart Start for math.” How does the word choice of
-   “sentenced” help you understand how Alex feels?
-   It sounds like a punishment, which suggests that Alex feels trapped and unhappy
-   about attending tutoring.
-4. Why does Alex refer to Smart Start as an "opposite-name trick"?
-      He thinks the program is misleading. He feels embarrassed and uncomfortable
-      because now everyone knows that he isn’t good at math.
+2. **Read this sentence from the passage.**
+   "The Dunce Convention, Alex thought, as his backpack landed with a loud **thud** on the table."
+   **What does "thud" mean in the sentence above?**
+   a. bang **[answer]** [a "bang" printed in red]  b. bug  c. scream  d. cry
 
-5. What does Alex do just before he meets Sophia for the first time?
-      He folds his registration paper into an origami crane.
-6. What character trait does Sophia show in:
-   lines 25-27 She is friendly and caring because she introduces herself and tries to make
-   Alex feel comfortable.
-   line 29 She is understanding and empathetic because she tells Alex that she used to
-   hate math too.
-   lines 41 & 42 She is helpful and encouraging because she shows Alex how origami can
-   help him understand math.
+3. **"Alex had been [underlined: sentenced] to Smart Start for math." How does the word choice of "sentenced" help you understand how Alex feels?**
+   **[answer]** It sounds like a punishment, which suggests that Alex feels trapped and unhappy about attending tutoring.
 
-7. What caused Alex to change his attitude about Smart Start by the end of the story?
+4. **Why does Alex refer to Smart Start as an "opposite-name trick"?**
+   **[answer]** He thinks the program is misleading. He feels embarrassed and uncomfortable because now everyone knows that he isn't good at math.
 
-      Sophia shows him that math could be connected to his favorite hobby. He realized that
-      math might not be so bad after all.
+5. **What does Alex do just before he meets Sophia for the first time?**
+   **[answer]** He folds his registration paper into an origami crane.
 
-8. Infer the main theme and cite text evidence in support.
-    Learning can become enjoyable when it connects to your interests. Text evidence: “If
-    math tutoring were going to be origami, Alex thought, maybe it would be a Smart Start
-    after all.
+6. **What character trait does Sophia show in:**
+   **lines 25-27** **[answer]** She is friendly and caring because she introduces herself and tries to make Alex feel comfortable.
+   **line 29** **[answer]** She is understanding and empathetic because she tells Alex that she used to hate math too.
+   **lines 41 & 42** **[answer]** She is helpful and encouraging because she shows Alex how origami can help him understand math.
 
-9.      What similarities and differences do you see between Alex’s attitude at the
-        beginning of the story and the end?
-         At the beginning, Alex felt embarrassed and angry about going to Smart Start. He
-         felt it was a punishment. At the end, he felt more positive because Sophia showed
-         him math in a fun way through origami. The similarity is that Alex still doesn’t love
-         math, but the difference is that now he sees it can be interesting.
-10.     Circle two features that show that "Smart Start" is realistic fiction.
-         a. It focuses on a real person’s important achievements in life.
-         b. It has dialogue that shows what the characters say.
-                                               19
+7. **What caused Alex to change his attitude about Smart Start by the end of the story?**
+   **[answer]** Sophia shows him that math could be connected to his favorite hobby. He realized that math might not be so bad after all.
+
+8. **Infer the main theme and cite text evidence in support.**
+   **[answer]** Learning can become enjoyable when it connects to your interests.  Text evidence: "If math tutoring were going to be origami, Alex thought, maybe it would be a Smart Start after all.
+
+9. **What similarities and differences do you see between Alex's attitude at the beginning of the story and the end?**
+   **[answer]** At the beginning, Alex felt embarrassed and angry about going to Smart Start. He felt it was a punishment. At the end, he felt more positive because Sophia showed him math in a fun way through origami. The similarity is that Alex still doesn't love math, but the difference is that now he sees it can be interesting.
+
+10. **Circle [underlined: two] features that show that "Smart Start" is realistic fiction.**
+    a. It focuses on a real person's important achievements in life.
+    b. It has dialogue that shows what the characters say. **[answer]** [printed in red]
+
+[answers printed in red]
+
+19
 
 ## PDF page 23
 
@@ -812,31 +779,24 @@ d. It is centered around events and problems that real people experience.
 
 ## PDF page 24
 
-Vocabulary Strategy: Context Clues
+Vocabulary Strategy: **Context Clues**
 
-  A. Directions: Read each passage. Underline the context clues that help you figure out the
-     meaning of the word in bold. Then write the word’s meaning on the line.
+### A. Directions: Read each passage. Underline the context clues that help you figure out the meaning of the word in bold. Then write the word's meaning on the line.
 
- 1. Math had always been torture for Alex. For extra humiliation, his little sister had accelerated
-  and was taking the same math subject as he, despite being almost two years younger.
-  advanced
-2. Soon the bird base was complete, and he was partway into making the crane. So absorbed
-  was he, that he didn’t hear the footsteps of the person approaching his table.
-  involved
-3. Alex recognized that Sophia was making an effort to put him at ease, so he granted her a
-  quick smile. “What made you start to like it?” he asked politely.
-  gave
+1. Math had always been torture for Alex. For extra humiliation, his little sister had **accelerated** and was taking [underlined in red: the same math subject as he, despite being almost two years younger].
+   **[answer] advanced**
+2. Soon the bird base was complete, and he was partway into making the crane. So **absorbed** was he, [underlined in red: that he didn't hear the footsteps of the person approaching his table.]
+   **[answer] involved**
+3. Alex recognized that Sophia was [underlined in red: making an effort to put him at ease], so he **granted** her a quick smile. "What made you start to like it?" he asked politely.
+   **[answer] gave**
 
-  B. Directions: Use what you know about context clues to explain the following word in a
-     sentence: pastime. Be sure to include context clues that explain the word’s
-     meaning.
+### B. Directions: Use what you know about context clues to explain the following word in a sentence: pastime. Be sure to include context clues that explain the word's meaning.
 
-   When I’m not doing any schoolwork, my favorite pastime is drawing.
+**[answer]** When I'm not doing any schoolwork, my favorite pastime is drawing.
 
+[answers printed in red bold; context clues underlined in red]
 
-
-
-                                                    21
+21
 
 ## PDF page 25
 
@@ -986,43 +946,35 @@ B. Directions: Answer the following questions.
 
 ## PDF page 28
 
-• 39-49 He is interested in the new technology and believes that engines can be repaired.
+- 39-49 **[answer]** He is interested in the new technology and believes that engines can be repaired.
 
-
-8. What does Abraham mean when he says, “We’ve got to move with the times!”?
+**8.** What does Abraham mean when he says, "We've got to move with the times!"?
    a. People should always keep using old ways.
    b. People should stop using automobiles
    c. People should use only horses for transportation.
-   d. People should accept and adapt to new ideas and inventions.
+   d. People should accept and adapt to new ideas and inventions. **[answer]** [d printed in red]
 
-
-9. A. How does the narrator use both Abraham’s and Bob’s points of view to show the story’s main
-   message?
-   The narrator shows that Abraham does not trust the new automobile, while Bob welcomes
-   it. Later, Abraham learns about the automobile and changes his opinion. This shows that
-   people can change their opinions when they learn about new ideas.
+**9.** A. How does the narrator use both Abraham's and Bob's points of view to show the story's main message?
+   **[answer]** The narrator shows that Abraham does not trust the new automobile, while Bob welcomes it. Later, Abraham learns about the automobile and changes his opinion. This shows that people can change their opinions when they learn about new ideas.
 
    B. Which statement best expresses the main message of the story?
    a. Horses are always better than automobiles.
    b. Doctors should own automobiles to do their jobs.
-   c. People can change their opinions when they are willing to learn about new ideas.
+   c. People can change their opinions when they are willing to learn about new ideas. **[answer]** [c printed in red]
    d. New inventions are bad.
 
-10. Based on the ending of the story, what do you think Abraham might say or do the next time a
-   new invention comes to Westbrook?
-   He might be curious instead of refusing it right away. He may want to study how it
-   works and even try it out, just like he did with the automobile.
+**10.** Based on the ending of the story, what do you think Abraham might say or do the next time a new invention comes to Westbrook?
+   **[answer]** He might be curious instead of refusing it right away. He may want to study how it works and even try it out, just like he did with the automobile.
 
-11. Choose two features that show that "The Fearsome Machine" is historical fiction.
-   a. It has made-up characters.
+**11.** Choose [underlined: two] features that show that "The Fearsome Machine" is historical fiction.
+   a. It has made-up characters. **[answer]** [a printed in red]
    b. It has talking animals.
-   c. It is fictional, but the historical details are accurate and believable.
+   c. It is fictional, but the historical details are accurate and believable. **[answer]** [c printed in red]
    d. It talks about the achievements of a real person.
 
+[answers printed in red]
 
-
-
-                                                    25
+25
 
 ## PDF page 29
 
@@ -1229,45 +1181,42 @@ hard (idiom)           handle, often leading to stress, exhaustion, or injury
 
 ## PDF page 35
 
-A. Directions: Fill in the blanks using the correct word or adjectival phrase from the
-       box.
-       boost – reduce – time-consuming – expense – opponents – physical exhaustion
+### A. Directions: Fill in the blanks using the correct word or adjectival phrase from the box.
 
+| **boost – reduce – time-consuming – expense – opponents – physical exhaustion** |
+|---|
 
-1. Preparing for the school play was time-consuming, so she had little time for homework.
-2. After running for three hours without a break, he collapsed from physical exhaustion.
-3. Planting more trees can reduce air pollution in the city.
-4. Paying for the party decorations was a big expense for him this month.
-5. A healthy diet can boost your immune system.
-6. Some opponents argued that the new law would hurt small businesses.
+1. Preparing for the school play was **[answer] time-consuming**, so she had little time for homework.
+2. After running for three hours without a break, he collapsed from **[answer] physical exhaustion**.
+3. Planting more trees can **[answer] reduce** air pollution in the city.
+4. Paying for the party decorations was a big **[answer] expense** for him this month.
+5. A healthy diet can **[answer] boost** your immune system.
+6. Some **[answer] opponents** argued that the new law would hurt small businesses.
 
+### B. Directions: Fill in the blanks using the correct expression or idiom from the box.
 
-B. Directions: Fill in the blanks using the correct expression or idiom from the box.
-          plays a vital role – push oneself too hard – give it her all- proponents
+| **plays a vital role – push oneself too hard – give it her all- proponents** |
+|---|
 
+1. She decided to **[answer] give it her all** during the final match.
+2. Tammy **[answer] push herself too hard** during training and ended up injuring her ankle.
+3. Many **[answer] proponents** of recycling argue that it protects the environment.
+4. Teamwork **[answer] plays a vital role** in completing large projects successfully.
 
- 1. She decided to give it her all during the final match.
- 2. Tammy push herself too hard during training and ended up injuring her ankle.
-3. Many proponents of recycling argue that it protects the environment.
-4. Teamwork plays a vital role in completing large projects successfully.
+### C. Directions: Choose the correct answer.
 
+1. Good communication skills ____________________ in building strong relationships.
+   a. reduce  b. proponents  c. opponents  d. play a vital role **[answer]** [d printed in red]
+2. Drinking enough water can ____________________ your energy and focus.
+   a. boost **[answer]** [a printed in red]  b. give it your all  c. expense  d. opponents
+3. The critics were ____________________ of the new strategy.
+   a. opponents **[answer]** [a printed in red]  b. reduce  c. expense  d. increase productivity
+4. Using public transport can ____________________ traffic congestion in cities.
+   a. expense  b. proponents  c. reduce **[answer]** [c printed in red]  d. boost
 
-C. Directions: Choose the correct answer.
-1. Good communication skills ___________________ in building strong relationships.
+[answers printed in red]
 
-  a. reduce            b. proponents                    c. opponents        d. play a vital role
-2. Drinking enough water can ___________________ your energy and focus.
-
-  a. boost             b. give it your all              c. expense          d. opponents
-3. The critics were ___________________ of the new strategy.
-
-  a. opponents         b. reduce                        c. expense          d. increase productivity
-4. Using public transport can ___________________ traffic congestion in cities.
-
-   a. expense          b. proponents                    c. reduce           d. boost
-
-
-                                                32
+32
 
 ## PDF page 36
 
@@ -1361,43 +1310,46 @@ a pain in the neck    something or someone that is very annoying or troublesome.
 
 ## PDF page 38
 
-A. Directions: Fill in the blanks using the given words and expressions.
+### A. Directions: Fill in the blanks using the given words and expressions.
 
- exclusion – create memories – strengthen bonds – show appreciation – felt valued
+| **exclusion – create memories – strengthen bonds – show appreciation – felt valued** |
+|---|
 
+1. A heartfelt thank-you note is a good way to **[answer] show appreciation.**
+2. Traveling with friends helps **[answer] create memories** that last a lifetime.
+3. Family dinners can **[answer] strengthen bonds** between relatives.
+4. She **[answer] felt valued** when her boss recognized her hard work.
+5. He felt sad because of his **[answer] exclusion** from the school trip.
 
-1. A heartfelt thank-you note is a good way to show appreciation.
-2. Traveling with friends helps create memories that last a lifetime.
-3. Family dinners can strengthen bonds between relatives.
-4. She felt valued when her boss recognized her hard work.
-5. He felt sad because of his exclusion from the school trip.
+### B. Directions: Fill in the blanks using the given words and expressions.
 
-B. Directions: Fill in the blanks using the given words and expressions.
-            pressure to impress – cost an arm and a leg – count your blessings –
-                      owe someone a debt of gratitude – a pain in the neck
+| **pressure to impress – cost an arm and a leg – count your blessings – owe someone a debt of gratitude – a pain in the neck** |
+|---|
 
-1. I owe my teacher a debt of gratitude for helping me succeed.
-2. She felt pressure to impress her teachers with a perfect science project.
-3. Sometimes, dealing with a slow computer is really a pain in the neck.
-4. Even during difficult times, it’s important to count your blessings.
-5. That luxury car cost an arm and a leg, but he bought it anyway.
+1. I **[answer] owe** my teacher **[answer] a debt of gratitude** for helping me succeed.
+2. She felt **[answer] pressure to impress** her teachers with a perfect science project.
+3. Sometimes, dealing with a slow computer is really **[answer] a pain in the neck.** [the number 3 is also printed in red]
+4. Even during difficult times, it's important to **[answer] count your blessings.**
+5. That luxury car **[answer] cost an arm and a leg,** but he bought it anyway.
 
-C. Directions: Choose the correct answer.
-  1. The student experienced ______________________ when he was not invited to join the
-     group project.
-     a. feel valued                              c. count your blessings
-     b. exclusion                                d. show appreciation
-  2. Birthday parties are a fun way to ______________________ with friends.
-     a. owe them a debt of gratitude             b. create memories
-     b. cost an arm and a leg                    d. a pain in the neck
+### C. Directions: Choose the correct answer.
 
-  3. Complimenting someone can make them ______________________.
-     a. exclusion                                c. a pain in the neck
-     b. cost an arm and a leg                    d. feel valued
-  4. Spending quality time together can ______________________ in a family.
-     a. strengthen bonds                         c. cost an arm and a leg
-     b. count your blessings                     d. feel valued
-                                                35
+1. The student experienced ______________________ when he was not invited to join the group project.
+   a. feel valued  c. count your blessings
+   b. exclusion **[answer]** [b printed in red]  d. show appreciation
+2. Birthday parties are a fun way to ______________________ with friends.
+   a. owe them a debt of gratitude  b. create memories **[answer]** [printed in red]
+   b. [sic] cost an arm and a leg  d. a pain in the neck
+3. Complimenting someone can make them ______________________.
+   a. exclusion  c. a pain in the neck
+   b. cost an arm and a leg  d. feel valued **[answer]** [d printed in red]
+4. Spending quality time together can ______________________ in a family.
+   a. strengthen bonds **[answer]** [a printed in red]  c. cost an arm and a leg
+   b. count your blessings  d. feel valued
+
+[answers printed in red]
+
+35
 
 ## PDF page 39
 

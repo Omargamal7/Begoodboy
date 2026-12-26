@@ -964,26 +964,26 @@ ICT Prim. 5 – First Term 29
 
 ## PDF page 31
 
-# Internet Connection Problems and How to Solve Them
+Internet Connection Problems and How to Solve Them
 
-**Following a process when troubleshooting will help you:**
+[side tab: Lesson 4]
+
+### Following a process when troubleshooting will help you:
 
 1. Find solutions faster.
 2. A solution that did not work for one problem may help you solve another problem later.
 
 إن اتباع خطوات محددة عند العمل على اكتشاف المشكلات وإصلاحها، سيساعدك على التوصل إلى الحلول بشكل أسرع.
-وإذا لم تنجح فكرة ما توصّلت إليها في حل مشكلة معينة، فقد تسهم في حل مشكلة أخرى.
+وإذا لم تنجح فكرة ما توصَّلت إليها في حل مشكلة معينة، فقد تسهم في حل مشكلة أخرى.
 
 | Problem | Solution |
 |---|---|
-| **1** The computer slows down when opening an app.<br>بطء جهاز الكمبيوتر عند فتح أحد التطبيقات. | • Shut down and restart it.<br>• Check for software updates.<br>• Delete unwanted apps. |
-| **2** The browser is running slow.<br>المتصفح يعمل ببطء. | • Check the Wi-Fi signal.<br>• Update the app |
-| **3** Slow to download<br>التحميل بطيء. | • Restart your computer and router.<br>• Check the Internet speed. |
-| **4** No Internet connection<br>لا يوجد اتصال بالإنترنت. | • Use the software to troubleshoot your Wi-Fi connection.<br>• Check that the router is connected.<br>• Restart your router.<br>• Try a new Ethernet cable.<br>• Contact the customer service of your ISP for help. |
+| **1** The computer slows down when opening an app.<br>بطء جهاز الكمبيوتر عند فتح أحد التطبيقات. | • Shut down and restart it.<br>• Check for software updates.<br>• Delete unwanted apps.<br>[picture: a stressed man pulling his hair in front of a laptop] |
+| **2** The browser is running slow.<br>المتصفح يعمل ببطء. | • Check the Wi-Fi signal.<br>• Update the app<br>[picture: a person working at a desk with a large laptop] |
+| **3** Slow to download<br>التحميل بطيء. | • Restart your computer and router.<br>• Check the Internet speed.<br>[picture: a monitor showing a snail on a progress bar] |
+| **4** No Internet connection<br>لا يوجد اتصال بالإنترنت. | • Use the software to troubleshoot your Wi-Fi connection.<br>• Check that the router is connected.<br>• Restart your router.<br>• Try a new Ethernet cable.<br>• Contact the customer service of your ISP for help.<br>[picture: a screen with a red warning triangle and the words "No Internet Connection"] |
 
-[Illustration caption: No Internet Connection; smaller text indistinct.]
-
-## أهم الكلمات والمصطلحات
+### أهم الكلمات والمصطلحات
 
 | English | Arabic | English | Arabic |
 |---|---|---|---|
@@ -1353,21 +1353,23 @@ ICT Prim. 5 – First Term 39
 
 ## PDF page 41
 
-# Digital Files and How to Deal with Them
+Digital Files and How to Deal with Them
 
-## Steps to Create a New Folder
+[side tab: Lesson 5]
+
+### Steps to Create a New Folder
 
 1. Go to the place where you want to create the folder (e.g., Desktop, Documents, or Pictures).
-2. **Right click** on any empty space.
-3. A menu will appear. Click on **New**.
-4. Another menu will appear. Choose **Folder**.
-5. A new folder will appear with the name "New Folder". [English ending obscured by screenshot; wording from printed Arabic equivalent.]
+2. Right click on any empty space.
+3. A menu will appear. Click on New.
+4. Another menu will appear. Choose Folder.
+5. A new folder will appear with the name "Nev [the rest of the line is hidden behind the screenshot]
 6. Type the name you want for the folder, for example: "Math Homework" or "Family Photos".
-7. Press **Enter** on the keyboard to confirm the name.
+7. Press Enter on the keyboard to confirm the name.
 
-[Context menu: View; Sort by; Refresh; Paste; Paste shortcut; Undo Delete; Ctrl+Z; New; Display settings; Personalize. New submenu: Folder; Shortcut; Bitmap image; Rich Text Document; Text Document; Compressed (zipped) Folder. Orange folder: School Work.]
+[screenshot: a mouse (callout 1) and the desktop right-click menu — View; Sort by; Refresh; Paste; Paste shortcut; Undo Delete Ctrl+Z; New (callout 2); Display settings; Personalize — with the New submenu: Folder (callout 3); Shortcut; Bitmap image; Rich Text Document; Text Document; Compressed (zipped) Folder; an orange folder named "School Work"]
 
-**Note:** A main folder can contain one or more **subfolders**.
+Note: A main folder can contain one or more subfolders.
 
 خطوات إنشاء مجلد جديد:
 
@@ -1381,7 +1383,9 @@ ICT Prim. 5 – First Term 39
 
 ملاحظة: يمكن أن يحتوي المجلد الرئيسي على مجلد فرعي واحد أو أكثر.
 
-## أهم الكلمات والمصطلحات
+[The Arabic steps are numbered 1–7 in pink circles in print.]
+
+### أهم الكلمات والمصطلحات
 
 | English | Arabic | English | Arabic |
 |---|---|---|---|
@@ -1390,7 +1394,7 @@ ICT Prim. 5 – First Term 39
 | Access | الوصول | Button | زر |
 | Scanner | الماسح الضوئي | Take a photo | يلتقط صورة |
 
-ICT Prim. 5 - First Term 41
+ICT Prim. 5 – First Term 41
 
 ## PDF page 42
 
@@ -1642,16 +1646,18 @@ ICT Prim. 5 – First Term 47
 
 ## PDF page 48
 
-# The Role of Technology in Our Lives
+The Role of Technology in Our Lives
 
-**Examples of formulas:**
+[side tab: Unit 1]
 
-1. **Addition:** To add the values of cells A1 and B1, we write: = A1 + B1
-2. **Subtraction:** To subtract the value of cell B1 from A1, we write: = A1 - B1
-3. **Multiplication:** To multiply the values of cells A1 by B1, we write: = A1 * B1
-4. **Division:** To divide the values of cells A1 by B1, we write: = A1/B1
+### Examples of formulas:
 
-**NOTES:**
+1. Addition: To add the values of cells A1 and B1, we write: = A1 + B1
+2. Subtraction: To subtract the value of cell B1 from A1, we write: = A1 - B1
+3. Multiplication: To multiply the values of cells A1 by B1, we write: = A1 * B1
+4. Division: To divide the values of cells A1 by B1, we write: = A1/B1
+
+### NOTES:
 
 - In Excel, a cell is named using a combination of a letter and a number.
 - The letters are at the top of the columns and the numbers are on the left side of the rows.
@@ -1659,15 +1665,15 @@ ICT Prim. 5 – First Term 47
 - في Excel، يتم تسمية الخلية باستخدام مزيج مُكوَّن من حرف ورقم.
 - الأحرف في أعلى الأعمدة، والأرقام على الجانب الأيسر من الصفوف.
 
-## 2 Sorting information in an alphabetical order
+### 2 Sorting information in an alphabetical order
 
-[Excel screenshot: callout 1 points to the toolbar/tab row; 2 to Data; 3 to Sort. Visible ribbon labels include Get External Data, Refresh All, Queries & Connections, Properties, Edit Links, Sort, Filter, Text to Columns, Flash Fill, Remove Duplicates, Data Validation, Consolidate, What-If Analysis, Group, Ungroup, Subtotal, Show Detail, Hide Detail, Analysis Tools; name box A1. Smaller text indistinct.]
+[screenshot: Excel for Mac with the Data tab open; callout 1 on the left of the ribbon (Get External Data), callout 2 with an arrow to the "Data" tab, callout 3 with an arrow to the "Sort" button; ribbon labels include Get External Data, Refresh All, Queries & Connections, Properties, Edit Links, Sort, Filter, Text to Columns, Flash Fill, Remove Duplicates, Data Validation, Consolidate, What-If Analysis, Group, Ungroup, Subtotal, Show Detail, Hide Detail, Analysis Tools; name box A1]
 
 » Go to the toolbar and click on "Data". Then click on "Sort".
 
 « اذهب إلى شريط الأدوات (Toolbar)، وانقر على علامة التبويب «بيانات» (Data)، ثم على «فرز» (Sort).
 
-**أهم الكلمات والمصطلحات**
+### أهم الكلمات والمصطلحات
 
 | English | Arabic | English | Arabic |
 |---|---|---|---|
@@ -2292,7 +2298,6 @@ ICT Prim. 5 - First Term 63
 
 ICT Prim. 5 – First Term 64
 
-
 ## PDF page 65
 
 # REVISION on Unit 1
@@ -2364,7 +2369,6 @@ ICT Prim. 5 – First Term  65
    (البحيرة - دمنهور 2024)
 
 ICT Prim. 5 – First Term 66
-
 
 ## PDF page 67
 
@@ -3120,34 +3124,36 @@ Fraudulent websites may try to trick you and steal your personal data, money, or
 
 ## PDF page 87
 
-# Dealing with Fraudulent Websites
+Dealing with Fraudulent Websites
+
+[side tab: Lesson 3]
 
 | Online Shopping Scam Websites | Scareware Scam Websites | Sweepstakes Scam Websites |
 |---|---|---|
 | They never send you the correct items you bought. | They say your computer has a problem and you need to download something. | They offer you a prize that never comes. |
-| [Illustration: online shopping cart and delivery scene] | [Illustration: warning message box reading "WARNING! Your computer has been infected by a virus" with small print: "In order to be protected from hacker attacks and fraud please run antivirus diagnostics immediately"] | [Illustration: "GIVEAWAY" banner with faint text "[illegible]"] |
-| المواقع الاحتيالية للتسوق عبر الإنترنت لا ترسل إليك أبدًا الأغراض التي اشتريتها بشكل صحيح. | المواقع الاحتيالية لبرمجيات التخويف تتضمن تحذيرات مزيفة تشير إلى وجود مشكلة ما في الكمبيوتر الخاص بك، وأنك في حاجة لتحميل تطبيق معين. | المواقع الاحتيالية عبر الجوائز في هذه الحالة تُعرض عليك جائزة لا تحصل عليها مطلقًا. |
+| [picture: an online-shopping screen with a shopping cart and a person pushing a cart] | [picture: a pop-up titled "Warning message" with a warning triangle: "WARNING! Your computer has been infected by a virus — In order to be protected from hacker attacks and fraud please run antivirus diagnostics immediately"] | [picture: a "GIVEAWAY" banner with gift boxes; small line under it [unclear]] |
+| المواقع الاحتيالية للتسوق عبر الإنترنت<br>لا ترسل إليك أبدًا الأغراض التي اشتريتها بشكل صحيح. | المواقع الاحتيالية لبرمجيات التخويف<br>تتضمن تحذيرات مزيفة تشير إلى وجود مشكلة ما في الكمبيوتر الخاص بك، وأنك في حاجة لتحميل تطبيق معين. | المواقع الاحتيالية عبر الجوائز<br>في هذه الحالة تُعرض عليك جائزة لا تحصل عليها مطلقًا. |
 
-## How do scam websites operate
+### How do scam websites operate
+
+[picture: a boy thinking, with question marks]
 
 كيفية عمل المواقع الاحتيالية
 
-Phishing sites operate on the same principles.
+» Phishing sites operate on the same principles.
 
-- **First,** they try to bait you with something that attracts your attention or excites you.
-- **Next,** they expose you to risk by making you click on a link or a button, which allows them to collect your personal data or gain access to your device.
-- **Finally,** they exploit you by using your data to make money or harm you through scareware.
+- First, they try to bait you with something that attracts your attention or excites you.
+- Next, they expose you to risk by making you click on a link or a button, which allows them to collect your personal data or gain access to your device.
+- Finally, they exploit you by using your data to make money or harm you through scareware.
 
-كيفية عمل المواقع الاحتيالية:
+« كيفية عمل المواقع الاحتيالية:
 
 - المواقع الإلكترونية الاحتيالية تعمل وفقًا للمبادئ نفسها:
-  - أولاً، تحاول استدراجك؛ حيث تسعى إلى إثارة حماسك أو جذب انتباهك إليها.
-  - ثانيًا، تعرِّضك للخطر بدَفْعك إلى الضغط على رابط أو زر، مما يسمح لها بجمع بياناتك الشخصية أو الوصول إلى جهازك.
-  - وأخيرًا، تستغلك باستخدام بياناتك لجني المال أو إلحاق الضرر بك من خلال برمجيات التخويف scareware.
+  – أولاً، تحاول استدراجك؛ حيث تسعى إلى إثارة حماسك أو جذب انتباهك إليها.
+  – ثانيًا، تعرِّضك للخطر بدَفْعك إلى الضغط على رابط أو زر، مما يسمح لها بجمع بياناتك الشخصية أو الوصول إلى جهازك.
+  – وأخيرًا، تستغلك باستخدام بياناتك لجني المال أو إلحاق الضرر بك من خلال برمجيات التخويف scareware.
 
-Lesson 3
-
-ICT Prim. 5 - First Term 87
+ICT Prim. 5 – First Term 87
 
 ## PDF page 88
 
@@ -3374,7 +3380,6 @@ ______________________ scam websites offer you a prize that never comes.
 E A E
 W K P
 S T E S
-
 
 ## PDF page 94
 
@@ -5198,7 +5203,6 @@ ICT Prim. 5 – First Term 137
 
 ICT Prim. 5 – First Term 139
 
-
 ## PDF page 140
 
 **Final Exams**
@@ -5303,7 +5307,6 @@ a. various applications  b. LAN
 c. The World Wide Web Global  d. presentations
 
 ICT Prim. 5 – First Term 142
-
 
 ## PDF page 143
 

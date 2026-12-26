@@ -218,42 +218,33 @@ have simplified and improved our lives.
 
 1. What is the main idea of the whole passage?
  a. Alexander Graham Bell was a famous inventor
- b. Inventions have improved people’s lives in many different ways
+ b. **[answer]** Inventions have improved people's lives in many different ways [in red]
  c. Life was better before inventions
  d. Automobiles are better than wheelchairs
 
-
 2. Name two ways automobiles changed lives, according to the text?
 
-Automobiles improved roads and made it easier for people to travel to work and visit
-friends and relatives.
+**[answer]** Automobiles improved roads and made it easier for people to travel to work and visit friends and relatives.
 
 3. How are automobiles and wheelchairs similar in how they help people?
-   a. Alexander Graham Bell invented both
+ a. Alexander Graham Bell invented both
+ b. Both require animals to work
+ c. Both are only used in cities
+ d. **[answer]** Both help people move or get around easily [in red]
 
-  b. Both require animals to work
-
-  c. Both are only used in cities
-
-  d. Both help people move or get around easily
-
-4. Read the sentence from the passage. Much of the work of transmitting phone calls and
-   thousands of other tasks are done by computers.
-    What does transmitting mean in the sentence above?
-    a. transferring                     c. stopping
-    b. knowing d. losing
+4. Read the sentence from the passage. Much of the work of **transmitting** [bold, underlined] phone calls and thousands of other tasks are done by computers.
+ What does transmitting mean in the sentence above?
+ a. **[answer]** transferring [in red]          c. stopping
+ b. knowing d. losing
 
 5. A. Who invented the telephone?
- Alexander Graham Bell invented the telephone.
+**[answer]** Alexander Graham Bell invented the telephone.
 
-  B. When did he first test it?
+ B. When did he first test it?
 
-He first tested it on March 10, 1876.
+**[answer]** He first tested it on **March 10, 1876**.
 
-
-
-
-                                                  5
+5
 
 ## PDF page 9
 
@@ -301,22 +292,18 @@ but they have greatly simplified and improved our lives.
 ## PDF page 10
 
 12. Why did the author use subheadings?
-  a. To make the passage longer
-  b. To organize information into different topics
-  c. To confuse the reader
-  d. To entertain the reader
-
+ a. To make the passage longer
+ b. **[answer]** To organize information into different topics [in red]
+ c. To confuse the reader
+ d. To entertain the reader
 
 10. A. What is the genre of the passage?
-Expository Text
+**[answer]** Expository Text
  B. Mention two features from the passage that support your answer.
 
- It gives us information about the passage; it has subheadings.
+**[answer]** It gives us information about the passage; it has subheadings.
 
-
-
-
-                                                     7
+7
 
 ## PDF page 11
 
@@ -521,146 +508,130 @@ environmentally friendly. Greensburg is, as its citizens claim, “stronger, bet
 ## PDF page 19
 
 1. What is the main idea of the passage?
-
-  a. Tornadoes are the most dangerous natural disasters
-  b. Greensburg rebuilt itself into an environmentally friendly town after a tornado
-  c. Renewable energy is expensive to use
-  d. Experts always know the best way to rebuild towns
+ a. Tornadoes are the most dangerous natural disasters
+ b. **[answer]** Greensburg rebuilt itself into an environmentally friendly town after a tornado [in red]
+ c. Renewable energy is expensive to use
+ d. Experts always know the best way to rebuild towns
 
 2. A. What happened to Greensburg on May 4, 2007?
 
-A tornado demolished Greensburg, Kansas, on May 4, 2007, and 95 percent of the town’s
-buildings were destroyed.
+**[answer]** A tornado demolished Greensburg, Kansas, on May 4, 2007, and 95 percent of the town's buildings were destroyed.
 
-B. Why do you think the people of Greensburg decided to rebuild their town instead of moving
-    away?
-The people decided to rebuild because they wanted to stay in their community and make
-it stronger, better, and greener instead of moving away.
+ B. Why do you think the people of Greensburg decided to rebuild their town instead of moving away?
 
-3. In line 5, the author writes: “...like a phoenix rising from the ashes.”
+**[answer]** The people decided to rebuild because they wanted to stay in their community and make it stronger, better, and greener instead of moving away.
+
+3. In line 5, the author writes: "…like a phoenix rising from the ashes."
  A. Identify the figure of speech and mention what is being compared.
-It is a simile. The author compares Greensburg rebuilding after the tornado to a phoenix
-rising from the ashes.
+
+**[answer]** It is a **simile**. The author compares **Greensburg rebuilding after the tornado to a phoenix rising from the ashes**.
 
  B. Why does the author compare Greensburg to a phoenix?
+ a. **[answer]** To show that the town was destroyed and then rebuilt stronger [in red]
+ b. To show that the town moved to a different place
+ c. To show that the town was very old
+ d. To show that the town was full of animals
 
-   a. To show that the town was destroyed and then rebuilt stronger
-   b. To show that the town moved to a different place
-   c. To show that the town was very old
-   d. To show that the town was full of animals
+4. "People of Greensburg chose not only to rebuild their town but to remake it. They resolved to reinvent their town so that it lived up to its name.'' What does ''**reinvent**'' mean? **Underline** the **context clue** that helped you guess the meaning.
 
+**[answer]** Reinvent means to change or create something in a new or different way. The context clue is: "chose not only to rebuild their town but to remake it."
 
-4. “People of Greensburg chose not only to rebuild their town but to remake it. They resolved to
-     reinvent their town so that it lived up to its name.’’ What does ‘’reinvent’’ mean? Underline
-     the context clue that helped you guess the meaning.
- Reinvent means to change or create something in a new or different way.
-The context clue is: “chose not only to rebuild their town but to remake it.”
-
-
-
-                                                  16
+16
 
 ## PDF page 20
 
 5. What renewable energy sources does Greensburg use to rebuild the town?
-Greensburg uses solar energy, wind energy, and geothermal energy from inside the earth.
 
-6. Read the following excerpt from the passage. Nearly all the townspeople survived, but 95
-   percent of the town’s buildings were destroyed.
-  Which word in the above sentence is an antonym for built?
-  a. townspeople         b. percent                   c. buildings              d. destroyed
+**[answer]** Greensburg uses solar energy, wind energy, and geothermal energy from inside the earth.
 
+6. Read the following excerpt from the passage. Nearly all the townspeople survived, but 95 percent of the town's buildings were destroyed.
+
+ **Which word in the above sentence is an antonym for built?**
+
+ a. townspeople     b. percent     c. buildings     d. **[answer]** destroyed [in red]
 
 7. A. What is the author's point of view about the people of Greensburg?
 
-The author’s point of view is positive and admiring. The author sees the people of Greensburg as
-determined, hardworking, cooperative, and environmentally responsible.
+**[answer]** The author's point of view is positive and admiring. The author sees the people of Greensburg as determined, hardworking, cooperative, and environmentally responsible.
 
-  B. Use text evidence to support your answer.
- “They chose to stay and rebuild,” they “built a team” with experts, reused materials, and
-committed to using “100 percent renewable energy.”
+ B. Use text evidence to support your answer.
+
+**[answer]** "They chose to stay and rebuild," they "built a team" with experts, reused materials, and committed to using "100 percent renewable energy."
 
 8. Why does the author write this passage?
-   a. To entertain readers with a story about a tornado
-   b. To explain how a town rebuilt itself in an environmentally friendly way
-   c. To describe why people should leave damaged towns
-   d. To tell a fictional story about a town
+ a. To entertain readers with a story about a tornado
+ b. **[answer]** To explain how a town rebuilt itself in an environmentally friendly way [in red]
+ c. To describe why people should leave damaged towns
+ d. To tell a fictional story about a town
 
+9. A. What is the main idea of the passage "Building a Green Town"? Explain how the people of Greensburg worked together to support this idea.
 
-9. A. What is the main idea of the passage “Building a Green Town”? Explain how the people of
-     Greensburg worked together to support this idea.
-The main idea is that the people of Greensburg worked together to rebuild their town into a
-greener and more sustainable community after the tornado. They formed a team, worked
-with experts, reused materials, and used renewable energy.
+**[answer]** The main idea is that the people of Greensburg worked together to rebuild their town into a greener and more sustainable community after the tornado. They formed a team, worked with experts, reused materials, and used renewable energy.
 
+ B. Use details from the text to support your answer
 
-  B. Use details from the text to support your answer
-   1. They saved and reused materials such as fallen trees and bricks.
-   2. They installed geothermal heat pumps and solar panels.
-   3. They built a wind farm that produces more energy than the town uses.
-   4. They made new buildings and streetlights more energy-efficien
+**[answer]**
+ 1. They **saved and reused** materials such as fallen trees and bricks.
+ 2. They installed **geothermal heat pumps and solar panels**.
+ 3. They built a **wind farm** that produces more energy than the town uses.
+ 4. They made new buildings and streetlights **more energy-efficien** [sic]
 
-
-                                                 17
+17
 
 ## PDF page 21
 
 10. A. What is the genre of the passage?
 
- Expository Text
-
+**[answer]** Expository Text
 
  B. Mention two features from the passage that support your answer.
 
+**[answer]** It gives us information about the passage; it has subheadings.
 
- It gives us information about the passage; it has subheadings.
+11. What is the author's purpose for writing this passage?
+ a. To entertain the reader with a story
+ b. **[answer]** To inform readers about how Greensburg rebuilt as a community [in red]
+ c. To explain the importance of kindness
+ d. To persuade readers to visit Greensburg
 
-
-11. What is the author’s purpose for writing this passage?
-   a. To entertain the reader with a story
-   b. To inform readers about how Greensburg rebuilt as a community
-   c. To explain the importance of kindness
-   d. To persuade readers to visit Greensburg
-
-
-
-
-                                                18
+18
 
 ## PDF page 22
 
 Vocabulary Strategy: Latin Roots
 
+| | | |
+|---|---|---|
+| **portare: to carry** | **moliri: to build** | **sumere: to take** |
+| **donare: to present or give** | **sol: sun** | **habitare: to live or dwell** |
 
-   portare: to carry                moliri: to build        sumere: to take
-  donare: to present or give         sol: sun               habitare: to live or dwell
+**Use the Latin roots in the box above to identify the root in the underlined word below. Write the root on the line. Use context clues to determine the meaning of the word. Then write your own sentence using the word correctly.**
 
+1. On May 4, 2007, a tornado demolished [underlined] the town of Greensburg, Kansas. ____
 
-Use the Latin roots in the box above to identify the root in the underlined word
-below. Write the root on the line. Use context clues to determine the meaning of
-the word. Then write your own sentence using the word correctly.
-1. On May 4, 2007, a tornado demolished the town of Greensburg, Kansas. ___
-Root: moliri (to build) - Meaning: “demolished” means to tear down or
-destroy something that was built.
-2. The inhabitants of Greensburg might have moved away.
-Root: habitare (to live or dwell) - Meaning: “inhabitants” are people who
-live or dwell in a place.
-3. A person can use energy-saving lightbulbs or public transportation.
-Root: portare (to carry) - Meaning: “transportation” means a way of
-carrying people or goods from one place to another.
-4. Solar panels turn sunlight into electricity or heat.
-Root: sol (sun) - Meaning: “solar” relates to the sun.
-5. The town of Greensburg vowed to consume less energy overall.
-Root: sumere (to take) - Meaning: “consume” means to take in or
-use up.
-6. The residents of the town donated their time to help rebuild.
-Root: donare (to give or present) - Meaning: “donated” means to
-give something to help others.
+**[answer]** Root: moliri (to build) - Meaning: "demolished" means to tear down or destroy something that was built.
 
+2. The inhabitants [underlined] of Greensburg might have moved away.
 
+**[answer]** Root: habitare (to live or dwell) - Meaning: "inhabitants" are people who live or dwell in a place.
 
+3. A person can use energy-saving lightbulbs or public transportation. [underlined: transportation.]
 
-                                                19
+**[answer]** Root: portare (to carry) - Meaning: "transportation" means a way of carrying people or goods from one place to another.
+
+4. Solar [underlined] panels turn sunlight into electricity or heat.
+
+**[answer]** Root: sol (sun) - Meaning: "solar" relates to the sun.
+
+5. The town of Greensburg vowed to consume [underlined] less energy overall.
+
+**[answer]** Root: sumere (to take) - Meaning: "consume" means to take in or use up.
+
+6. The residents of the town donated [underlined] their time to help rebuild.
+
+**[answer]** Root: donare (to give or present) - Meaning: "donated" means to give something to help others.
+
+19
 
 ## PDF page 23
 
@@ -738,81 +709,72 @@ falling on Earth.
 ## PDF page 25
 
 1. Why did the author write this passage?
-  a. To tell a fictional story about water
-  b. To explain the water cycle and show how to model it
-  c. To convince people to stop using water
-  d. To describe different oceans around the world
+ a. To tell a fictional story about water
+ b. **[answer]** To explain the water cycle and show how to model it [in red]
+ c. To convince people to stop using water
+ d. To describe different oceans around the world
 
+2. A. Read the following sentence from the passage: The sun converts the water into small, invisible particles of moisture called water vapor.
 
-2. A. Read the following sentence from the passage: The sun converts the water into small,
-  invisible particles of moisture called water vapor.
- The Latin root of converts is vert, meaning “to turn.” What does “converts” mean?
- a. changes                         b. allows         c. helps            d. repeats
+ **The Latin root of converts is vert, meaning "to turn." What does "converts" mean?**
 
+ a. **[answer]** changes [in red]     b. allows     c. helps     d. repeats
 
-  B. In line 5, what is “runoff”?
-  a. water that flows on land and works its way back to the ocean
-  b. water in the clouds
-  c. water that disappears
-  d. water that turns into ice
+ B. In line 5, what is "runoff"?
+ a. **[answer]** water that flows on land and works its way back to the ocean [in red]
+ b. water in the clouds
+ c. water that disappears
+ d. water that turns into ice
 
-
-3. Read line 15 and find why the author says, " The rock must be porous enough to let the
-  water flow through it. ‘’
-
-  a. To keep the water cold
-  b. To let water flow through to the ocean
-  c. To stop evaporation
-  d. To make the rock stronger
-
+3. Read line 15 and find why the author says, " The rock must be porous enough to let the water flow through it. ''
+ a. To keep the water cold
+ b. **[answer]** To let water flow through to the ocean [in red]
+ c. To stop evaporation
+ d. To make the rock stronger
 
 4. What amazing fact does the author share in lines 20- 22?
-The amount of water on Earth is the same now as it was in the past and will be in the future.
 
+**[answer]** The amount of water on Earth **is the same now as it was in the past and will be in the future**.
 
-
-
-                                                 22
+22
 
 ## PDF page 26
 
-5. The author says, “The drops running down the sides of the bag are like rain falling on Earth.”
-  What does this comparison explain?
-The comparison explains that the water droplets running down the bag are similar to rain falling
-from clouds onto Earth.
+5. The author says, "The drops running down the sides of the bag are like rain falling on Earth."
+ What does this comparison explain?
 
+**[answer]** The comparison explains that the water droplets running down the bag are similar to rain falling from clouds onto Earth.
 
 6. What are the three main steps of the water cycle described in the passage?
 
-   •   Evaporation – the sun heats water and changes it into water vapor.
-   •   Condensation – the water vapor cools and changes into water droplets that form
-       clouds.
-   •   Precipitation – water falls from clouds as rain or snow.
+**[answer]**
+- **Evaporation** – the sun heats water and changes it into water vapor.
+- **Condensation** – the water vapor cools and changes into water droplets that form clouds.
+- **Precipitation** – water falls from clouds as rain or snow.
 
 7. Why do you think the author included the Water Cycle Baggie experiment in the passage?
-The author included the experiment to help readers see and understand how the water cycle
-works by observing evaporation, condensation, and water droplets.
 
+**[answer]** The author included the experiment to help readers see and understand how the water cycle works by observing evaporation, condensation, and water droplets.
 
 8. What can you infer about the amount of water on Earth from the passage?
- We can infer that the amount of water on Earth stays about the same because water
-continuously moves through the water cycle and changes form.
+
+**[answer]** We can infer that the amount of water on Earth stays about the same because water continuously moves through the water cycle and changes form.
 
 10. A. What is the genre of the passage?
 
- Expository Text
+**[answer]** Expository Text
+
  B. Mention two features from the passage that support your answer.
 
+**[answer]** It gives us information about the passage; it has subheadings.
 
-   It gives us information about the passage; it has subheadings.
 11. How is the passage organized?
-   a. By comparing two things
-   b. By using subheadings
-   c. By sequencing, explaining the steps of the water cycle in order
-   d. By giving a problem and its solution
+ a. By comparing two things
+ b. By using subheadings
+ c. **[answer]** By sequencing, explaining the steps of the water cycle in order [in red]
+ d. By giving a problem and its solution
 
-
-                                                 23
+23
 
 ## PDF page 27
 
@@ -859,41 +821,36 @@ Forest facts
 
 ## PDF page 28
 
-• Jungle soil is shallow, only 10 cm deep, yet some of the tallest trees in the world grow
-    in it.
+[boxed, continued from the previous page]
+• Jungle soil is shallow, only 10 cm deep, yet some of the tallest trees in the world grow in it.
 
 1. What is the main idea of the whole text?
-
-  a. How to catch monkeys in the jungle
-  b. Why spiders are dangerous
-  c. Facts about tropical rainforests
-  d. How to travel abroad
+ a. How to catch monkeys in the jungle
+ b. Why spiders are dangerous
+ c. **[answer]** Facts about tropical rainforests [in red]
+ d. How to travel abroad
 
 2. A. What sound do the insects make?
 
-  The insects buzz around your ears.
-  B. Why does the writer use sights and sounds to describe the jungle?
+**[answer]** The insects **buzz** around your ears.
 
-  The writer uses sights and sounds to help readers imagine the jungle and feel as if they are
-experiencing it.
+ B. Why does the writer use sights and sounds to describe the jungle?
+
+**[answer]** The writer uses sights and sounds to help readers imagine the jungle and feel as if they are experiencing it.
 
 3. Why do tropical rainforests exist only in this part of the world
-Tropical rainforests exist in this part of the world because the weather near the equator is hot,
-humid, and rainy, providing perfect conditions for rainforests to grow.
 
-4. Suggest one reason why the jungle animals don’t want to be seen.
-   The jungle animals may not want to be seen because they are shy and need to hide from
-larger animals that may be looking for food.
+**[answer]** Tropical rainforests exist in this part of the world because the weather near the equator is hot, humid, and rainy, providing perfect conditions for rainforests to grow.
 
-5. Explain why the writer describes the paragraph about the jungle animals as “Animal Magic.”
+4. Suggest one reason why the jungle animals don't want to be seen.
 
-The paragraph is called “Animal Magic” because it describes the amazing and unusual ways
-rainforest animals behave, such as hiding among leaves and changing their colors and patterns.
+**[answer]** The jungle animals may not want to be seen because they are shy and need to hide from larger animals that may be looking for food.
 
+5. Explain why the writer describes the paragraph about the jungle animals as "Animal Magic."
 
+**[answer]** The paragraph is called "Animal Magic" because it describes the amazing and unusual ways rainforest animals behave, such as hiding among leaves and changing their colors and patterns.
 
-
-                                                   25
+25
 
 ## PDF page 29
 
@@ -955,47 +912,29 @@ B. Mention two features from the passage that support your answer.
 
 ## PDF page 31
 
-A. Directions: Read the passage and answer the following questions.
-                                   From Slave to Scientist
+**A. Directions: Read the passage and answer the following questions.** [underlined]
 
+### From Slave to Scientist
 
-   George Washington Carver was an African American born into slavery in the South.
-He went on to become an agricultural chemist. He also taught and did research. His
-research made him well known, but teaching the children of former slaves may have
-meant more to him.
+[boxed passage; line numbers in the right margin]
 
-Early Years
-     Carver was the son of a slave woman owned by Moses Carver. As a child, Carver          5
-was greatly interested in plants. When he walked in the woods, he would collect
-different types. He loved to learn like a bee loves flowers. He learned to read and write
-when he was still a young boy. At first, he was taught at home. Then, when he was
-about 11 years old, he went to a school for black children.
+George Washington Carver was an African American born into slavery in the South. He went on to become an agricultural chemist. He also taught and did research. His research made him well known, but teaching the children of former slaves may have meant more to him.
 
-    For the next 20 years, Carver worked his way through school. In 1890, he started        10
-college. He showed skill as an artist, but he wanted a career in agriculture. Carver
-hoped that his work would help African Americans in the South. Many of them worked
-on farms. Carver finished college in 1894. Then he earned a master’s degree in 1896.
+**Early Years**
 
- Tuskegee Instructor and Researcher
-   Carver then moved to Alabama to teach at the Tuskegee Institute. This was a
-school for African Americans. Carver became head of the agriculture department.             15
-Carver and his capable students ran experiments to test the soil in Alabama. Through
-these tests, the students could find out which kinds of plants would grow well there.
+Carver was the son of a slave woman owned by Moses Carver. As a child, Carver (5) was greatly interested in plants. When he walked in the woods, he would collect different types. He loved to learn like a bee loves flowers. He learned to read and write when he was still a young boy. At first, he was taught at home. Then, when he was about 11 years old, he went to a school for black children.
 
-    In later years, Carver led other research projects to help southern farmers. He
-looked for ways that farmers could grow more crops. His teams ran experiments in soil
-management and crop production. He also managed an experimental farm. There, his            20
-students planted different types of crops to see which ones would grow best.
+For the next 20 years, Carver worked his way through school. In 1890, he started (10) college. He showed skill as an artist, but he wanted a career in agriculture. Carver hoped that his work would help African Americans in the South. Many of them worked on farms. Carver finished college in 1894. Then he earned a master's degree in 1896.
 
-   The soil in many places in the South was ruined by the planting of only cotton.
-Cotton had been planted year after year. Carver told local farmers to plant peanuts and
-sweet potatoes. He found that these crops would grow well in the Alabama soil. They
-would also put health back into the soil.                                                   25
+**Tuskegee Instructor and Researcher**
 
+Carver then moved to Alabama to teach at the Tuskegee Institute. This was a school for African Americans. Carver became head of the agriculture department. (15) Carver and his capable students ran experiments to test the soil in Alabama. Through these tests, the students could find out which kinds of plants would grow well there.
 
+In later years, Carver led other research projects to help southern farmers. He looked for ways that farmers could grow more crops. His teams ran experiments in soil management and crop production. He also managed an experimental farm. There, his (20) students planted different types of crops to see which ones would grow best.
 
+The soil in many places in the South was ruined by the planting of only cotton. Cotton had been planted year after year. Carver told local farmers to plant peanuts and sweet potatoes. He found that these crops would grow well in the Alabama soil. They would also put health back into the soil. (25)
 
-                                                28
+28
 
 ## PDF page 32
 
@@ -1042,87 +981,74 @@ Moses Carver owned his mother.
 
 ## PDF page 33
 
-3. In line 7, the author says ‘’Carver loved to learn like a bee loves flowers.’’
+3. In line 7, the author says ''Carver loved to learn like a bee loves flowers.''
 
 A. What does this simile mean?
 
-The simile means that Carver loved learning very much and was strongly attracted to knowledge,
-just as a bee is attracted to flowers.
+**[answer]** The simile means that Carver loved learning very much and was strongly attracted to knowledge, just as a bee is attracted to flowers.
+
+[horizontal rule]
 
 B. What does it tell us about Carver?
 
-It tells us that Carver was curious, eager to learn, and interested in discovering new things.
+**[answer]** It tells us that Carver was curious, eager to learn, and interested in discovering new things.
 
-4. Read lines 3 to 4. The author says ‘’ His research made him well known, but teaching the
-children of former slaves may have meant more to him.’’ What did you infer about Carver?’’
+4. Read lines 3 to 4. The author says '' His research made him well known, but teaching the children of former slaves may have meant more to him.'' What did you infer about Carver?''
 
-We can infer that Carver cared deeply about helping and educating African Americans,
-especially children of former slaves. Teaching and helping others may have been more
-important to him than fame.
+**[answer]** We can infer that Carver cared deeply about helping and educating African Americans, especially children of former slaves. Teaching and helping others may have been more important to him than fame.
 
 5. What did Carver and his students do at Tuskegee?
 
-Carver and his students ran experiments to test the soil and find out which plants would
-grow well in Alabama. They also conducted research on soil management and crop
-production.
+**[answer]** Carver and his students ran experiments to test the soil and find out which plants would grow well in Alabama. They also conducted research on soil management and crop production.
 
-6. Read the following statements about George Washington Carver’s life. Write (True) or
-(False).:
-a. Carver was interested in plants when he was a child. True
+6. Read the following statements about George Washington Carver's life. Write (True) or (False).**:**
 
-b. Carver chose to become an artist instead of studying agriculture. False
+a. Carver was interested in plants when he was a child. **[answer]** True
 
-c. Carver worked as a teacher and researcher at the Tuskegee Institute. True
+b. Carver chose to become an artist instead of studying agriculture. **[answer]** False
 
-d. Carver discovered that peanuts and sweet potatoes could help farmers and the soil. True
+c. Carver worked as a teacher and researcher at the Tuskegee Institute. **[answer]** True
 
+d. Carver discovered that peanuts and sweet potatoes could help farmers and the soil. **[answer]** True
 
-
-
-                                                   30
+30
 
 ## PDF page 34
 
 7. How did George Washington Carver help farmers in the South?
 
-Carver helped farmers by teaching them to grow crops such as peanuts and sweet
-potatoes, which grew well in the soil and helped restore its health.
+**[answer]** Carver helped farmers by teaching them to grow crops such as peanuts and sweet potatoes, which grew well in the soil and helped restore its health.
 
-8. How do the subheadings ‘’Early Years’’ and ‘’ Tuskegee Instructor and Research’’ help the
- reader?
-
+8. How do the subheadings ''Early Years'' and '' Tuskegee Instructor and Research'' help the reader?
  a. They are names of pets
-
  b. They are there to fill space
+ c. **[answer]** They organize the text into different time periods of Carver's life [in red]
+ d. To tell a made-up story
 
-c. They organize the text into different time periods of Carver’s life
+9. Put these events from Carver's life in order:
 
-d. To tell a made-up story
+| Event | Order |
+|---|---|
+| 1. Earned a Master's degree in 1896 | **[answer]** 3 |
+| 2. Moved to Alabama to teach at Tuskegee | **[answer]** 4 |
+| 3. Went to school for black children at age 11 | **[answer]** 1 |
+| 4. published research in 1914 | **[answer]** 5 |
 
-9. Put these events from Carver’s life in order:
- 1. Earned a Master’s degree in 1896                    3
- 2. Moved to Alabama to teach at Tuskegee               4
- 3. Went to school for black children at age 11         1
- 4. published research in 1914                          5
+10. What is the author's main purpose for writing the passage?
 
-
-10. What is the author’s main purpose for writing the passage?
-The author’s main purpose is to inform readers about George Washington Carver’s life,
-education, research, and contributions to agriculture and farmers in the South.
-
+**[answer]** The author's main purpose is to inform readers about George Washington Carver's life, education, research, and contributions to agriculture and farmers in the South.
 
 11. A. What is the genre of the passage?
-Biography
 
+**[answer]** Biography
 
-   B. Mention two features from the passage that support your answer.
-    1.Events in chronological order.
-    2.Talks about real people’s lives.
+ B. Mention two features from the passage that support your answer.
 
+**[answer]**
+ 1.**Events in chronological order.**
+ 2.**Talks about real people's lives.**
 
-
-
-                                                   31
+31
 
 ## PDF page 35
 
@@ -1211,45 +1137,33 @@ and new inspiration.
 
 ## PDF page 37
 
-4. A. What two things about the desert inspired Georgia O’Keeffe’s artwork?
-Two things that inspired O’Keeffe were:
+4. A. What two things about the desert inspired Georgia O'Keeffe's artwork?
 
-   •   The wide-open spaces and unique landscapes of New Mexico
+**[answer]** Two things that inspired O'Keeffe were:
+- The wide-open spaces and unique landscapes of New Mexico
+- The desert's clear light and bright colours
 
-   •   The desert’s clear light and bright colours
+ B. Use details from the passage.
 
+**[answer]** The passage says that the clear light made her feel as if she could see for the first time, and the colors of the desert inspired her to make new choices in her artwork. She also painted desert flowers, rocks, mountains, and animal skulls and bones.
 
+5. Compare and contrast O'Keeffe's life in New York and New Mexico.
 
-  B. Use details from the passage.
+**[answer]** In **New York**, O'Keeffe was becoming a well-known painter, but she felt that her ideas were **drying up** and she was unhappy. In **New Mexico**, she felt renewed and inspired by the wide-open spaces, clear light, colors, and landscapes. She traveled there every spring to paint and eventually considered it her home.
 
-The passage says that the clear light made her feel as if she could see for the first time, and the
-colors of the desert inspired her to make new choices in her artwork. She also painted desert
-flowers, rocks, mountains, and animal skulls and bones.
+6. Read line 12. What does ''astonishing'' mean?
 
+**[answer]** Astonishing means very surprising, amazing, or impressive.
 
+7. What was the effect of New Mexico's "wide-open space" and "clear light" on O'Keeffe on lines 13-15.
 
-5. Compare and contrast O’Keeffe’s life in New York and New Mexico.
-In New York, O’Keeffe was becoming a well-known painter, but she felt that her ideas were
-drying up and she was unhappy. In New Mexico, she felt renewed and inspired by the wide-
-open spaces, clear light, colors, and landscapes. She traveled there every spring to paint and
-eventually considered it her home.
+**[answer]** The wide-open space and clear light renewed and inspired O'Keeffe. They made her feel as if she could see for the first time and gave her new ideas for her paintings.
 
+8. Read the excerpt from the passage. "The wide-open space welcomed O'Keeffe with open arms."
+ What is the literary device used?
+ a. simile     b. **[answer]** personification [in red]     c. metaphor     d. proverb
 
-6. Read line 12. What does ‘’astonishing’’ mean?
-Astonishing means very surprising, amazing, or impressive.
-
-
-7. What was the effect of New Mexico’s “wide-open space” and “clear light” on O’Keeffe on lines
-  13-15.
-The wide-open space and clear light renewed and inspired O’Keeffe. They made her feel as if she
-could see for the first time and gave her new ideas for her paintings.
-8. Read the excerpt from the passage. “The wide-open space welcomed O’Keeffe with open
-   arms.”
-   What is the literary device used?
-   a. simile               b. personification             c. metaphor    d. proverb
-
-
-                                                     34
+34
 
 ## PDF page 38
 
@@ -1366,73 +1280,58 @@ years.
 
 3. Read lines 5 to 10 and find a figure of speech and explain it.
 
-  “inventors created machines that spun around like wheels" – Simile.
-The author compares machines to wheels to show how they turned
-around in a circle.
+**[answer]** ***"inventors created machines that spun around like wheels"*** **– Simile. The author compares machines to wheels to show how they turned around in a circle.**
 
-4. A. Why do you think people were so amazed by the Kinetoscope, even though only one
-      person could watch it at a time?
+4. A. Why do you think people were so amazed by the Kinetoscope, even though only one person could watch it at a time?
 
-  Because seeing real people and things move on film happened for the
-first time and it was exciting, even if only one person could look at a time.
+**[answer]** **Because seeing real people and things move on film happened for the first time and it was exciting, even if only one person could look at a time.**
 
-5. ‘’Audiences were thrilled’’ What does ‘’thrilled ‘’ mean, which word or phrase form the
-    sentences helps you understand its meaning.
+5. ''Audiences were thrilled'' What does ''thrilled '' mean, which word or phrase form [sic] the sentences helps you understand its meaning.
 
-     •Meaning: Very excited or happy.
-     •Clue: "quickly became stars" and "theatrical people they saw up on
-      the screen"
+**[answer]**
+- **Meaning: Very excited or happy.**
+- **Clue: *"quickly became stars"* and *"theatrical people they saw up on the screen"***
 
-6. What does the passage tell us about Thomas Edison’s character?
-  He was inventive and hardworking—he made the Kinetoscope and tried
-to add sound to film, even when the sound did not match the pictures at
-first.
+6. What does the passage tell us about Thomas Edison's character?
 
-7. List the following in the correct order (1–4):
-3    Movies had sound
-2    Movie stars became famous
-1    First cameras captured motion
-4    3-D films were introduced
+**[answer]** **He was inventive and hardworking—he made the Kinetoscope and tried to add sound to film, even when the sound did not match the pictures at first.**
 
-8. Do you think movies today are better than early silent films? Explain your opinion using
-   evidence from the passage?
+7. **List the following in the correct order (1–4):**
 
-    Yes, because modern movies have sound, color, 3-D, special effects,
-and can be watched on TVs, computers, tablets, and phones—unlike
-early short, silent films
+**[answer]** 3 Movies had sound
+**[answer]** 2 Movie stars became famous
+**[answer]** 1 First cameras captured motion
+**[answer]** 4 3-D films were introduced
 
-                                                 38
+8. Do you think movies today are better than early silent films? Explain your opinion using evidence from the passage?
+
+**[answer]** **Yes, because modern movies have sound, color, 3-D, special effects, and can be watched on TVs, computers, tablets, and phones—unlike early short, silent films**
+
+38
 
 ## PDF page 42
 
-9. How have movies changed from the past to today? Use examples from the text to explain
-   how movies became more exciting and fun to watch over time.
-   Movies changed from short, silent, single-viewer clips into exciting stories with
-sound (1927), color (1935), 3-D (1952), movie stars, special effects, car chases, and
-viewing on TVs, computers, tablets, and phones.
+9. How have movies changed from the past to today? Use examples from the text to explain how movies became more exciting and fun to watch over time.
+
+**[answer]** **Movies changed from short, silent, single-viewer clips into exciting stories with sound (1927), color (1935), 3-D (1952), movie stars, special effects, car chases, and viewing on TVs, computers, tablets, and phones.**
 
 10. How does the author organize information in the passage?
-
-   a. Problem & solution
-
-   b. Cause & effect
-
-  c. Chronological order
-
-  d. compare & contrast
+ a. Problem & solution
+ b. Cause & effect
+ c. **[answer]** Chronological order [in red]
+ d. compare & contrast
 
 10. A. What is the genre of the passage?
 
-   Expository Text
-  B. Mention two features from the passage that support your answer.
+**[answer]** **Expository Text**
 
-    •Dates
-    •Facts and Information
+ B. Mention two features from the passage that support your answer.
 
+**[answer]**
+- **Dates**
+- **Facts and Information**
 
-
-
-                                              39
+39
 
 ## PDF page 43
 
@@ -1444,48 +1343,31 @@ Model Exam
 
 ## PDF page 44
 
-I. Reading Comprehension (             /15)
-A. Directions: Read the passage and answer the following questions.
-                                           Be Prepared!
+**I. Reading Comprehension (     /15)**
 
-       Disasters happen all over the world. They include floods, tornadoes, hurricanes,
-earthquakes, landslides, and wildfires. Every family needs a plan in case an unexpected
-disaster strikes its home or community. Disaster plans will vary, and each family should
-consider the type of emergency most likely to occur.
-     Flooding is a common emergency. Some floods, called flash floods, develop quickly 5
-following heavy rainfall, and they usually affect only a limited area. Other floods develop
-slowly and affect large areas. Although some floods occur in places never affected before,
-many places flood consistently. If you live in such an area, your family should be prepared
-at all times. Have an emergency kit, food and water, and a plan for evacuation, or leaving
-the affected area.                                                                          10
+**A. Directions: Read the passage and answer the following questions.** [underlined]
 
-     Hurricanes usually occur in coastal states. They are predicted several days to as
-much as a week ahead of time. When a hurricane strikes, high winds can cause serious
-destruction, and flooding is possible. Flooding results from a surge of water from the ocean
-or gulf. Authorities can mandate that you go to a different location, so it is good to have an
-evacuation route planned. You might want to arrange to stay with friends or relatives. Many 15
-communities open centers that are safer than homes in a hurricane. If your center does
-not accept pets, you will need an alternate plan for the pet. Ahead of time, make sure your
-pet has had immunizations. An ID tag will help if you and your pet get separated, and a
-carrier or cage will protect your pet.
+### Be Prepared!
 
-     Tornadoes are violent storms, twisting through towns like giant spinning tops and 20
-leaving a trail of destruction. They can develop with little advance warning. Just before
-one touches down, you notice one or more of the following:
+[boxed passage; line numbers in the right margin]
 
-     • dark sky
-     • large-size hail
-                                                                                           25
-     • air that is ominously still
-     • a low cloud that might be rotating, or turning in a circle
-     • a loud roar
+Disasters happen all over the world. They include floods, tornadoes, hurricanes, earthquakes, landslides, and wildfires. Every family needs a plan in case an unexpected disaster strikes its home or community. Disaster plans will vary, and each family should consider the type of emergency most likely to occur.
 
-    If you are in a building during a hurricane or tornado, go to a basement or an inside
-room. Experts say that you should stay away from windows and outside walls. If you are
-outside, lie flat in the lowest place. Cover your head with your hands.                   30
+Flooding is a common emergency. Some floods, called flash floods, develop quickly (5) following heavy rainfall, and they usually affect only a limited area. Other floods develop slowly and affect large areas. Although some floods occur in places never affected before, many places flood consistently. If you live in such an area, your family should be prepared at all times. Have an emergency kit, food and water, and a plan for evacuation, or leaving the affected area. (10)
 
+Hurricanes usually occur in coastal states. They are predicted several days to as much as a week ahead of time. When a hurricane strikes, high winds can cause serious destruction, and flooding is possible. Flooding results from a surge of water from the ocean or gulf. Authorities can mandate that you go to a different location, so it is good to have an evacuation route planned. You might want to arrange to stay with friends or relatives. Many (15) communities open centers that are safer than homes in a hurricane. If your center does not accept pets, you will need an alternate plan for the pet. Ahead of time, make sure your pet has had immunizations. An ID tag will help if you and your pet get separated, and a carrier or cage will protect your pet.
 
-                                                  41
+Tornadoes are violent storms, twisting through towns like giant spinning tops and (20) leaving a trail of destruction. They can develop with little advance warning. Just before one touches down, you notice one or more of the following:
+
+- dark sky
+- large-size hail (25)
+- air that is ominously still
+- a low cloud that might be rotating, or turning in a circle
+- a loud roar
+
+If you are in a building during a hurricane or tornado, go to a basement or an inside room. Experts say that you should stay away from windows and outside walls. If you are outside, lie flat in the lowest place. Cover your head with your hands. (30)
+
+41
 
 ## PDF page 45
 
@@ -1530,70 +1412,68 @@ survive.
 ## PDF page 46
 
 1. What is the main idea of the beginning of the passage?
-    a. Families should prepare for disasters that may happen where they live.
-    b. Tornadoes are the most dangerous disasters.
-    c. Hurricanes only happen near the ocean.
-    d. Every disaster is the same.
-
+ a. **[answer]** Families should prepare for disasters that may happen where they live. [in red]
+ b. Tornadoes are the most dangerous disasters.
+ c. Hurricanes only happen near the ocean.
+ d. Every disaster is the same.
 
 2. Why is it important to know what kind of disasters can happen where you live?
-   Because each area may face different types of disasters, and families need to
-prepare for the emergencies that are most likely to happen.
+
+**[answer]** **Because each area may face different types of disasters, and families need to prepare for the emergencies that are most likely to happen.**
 
 3. Why does the author think it's important for families to have a disaster plan?
-  Because a disaster plan helps family members know what to do, where to go, and
-how to stay safe during an emergency.
+
+**[answer]** **Because a disaster plan helps family members know what to do, where to go, and how to stay safe during an emergency.**
 
 4. Read lines 20-25 and find a figure of speech.
-  "Twisting through towns like giant spinning tops.”
-This is a simile. The author compares the tornadoes to giant spinning tops to show
-how they are moving fast.
 
-5. Read lines 30 - 35 and explain: What are the important steps a family should take to get
-   ready for a disaster?
- Families should hold a meeting, make an emergency plan, decide where to meet,
-know where the emergency supplies are kept, and have a charged cell phone ready.
+**[answer]** **"Twisting through towns like giant spinning tops." This is a simile. The author compares the tornadoes to giant spinning tops to show how they are moving fast.**
+
+5. Read lines 30 - 35 and explain: What are the important steps a family should take to get ready for a disaster?
+
+**[answer]** **Families should hold a meeting, make an emergency plan, decide where to meet, know where the emergency supplies are kept, and have a charged cell phone ready.**
 
 6. Read the phrase from the article. Manual can opener
- The word manual comes from the Latin root man, meaning “hand.” What does this
- tell you about a manual can opener?
+
+ **The word manual comes from the Latin root man, meaning "hand." What does this tell you about a manual can opener?**
+
  a. It cannot be bought
  b. It must be plugged in
  c. It cannot open small cans
- d. It operates by turning a lever
-7. Compare and contrast hurricanes and tornadoes.
- Both hurricanes and tornadoes are dangerous storms that can cause serious
-destruction. However, hurricanes usually occur in coastal areas and can be
-predicted several days in advance, while tornadoes can develop with little warning.
+ d. **[answer]** It operates by turning a lever [in red]
 
-                                                   43
+7. Compare and contrast hurricanes and tornadoes.
+
+**[answer]** **Both hurricanes and tornadoes are dangerous storms that can cause serious destruction. However, hurricanes usually occur in coastal areas and can be predicted several days in advance, while tornadoes can develop with little warning.**
+
+43
 
 ## PDF page 47
 
 8. Read lines 24-27. What are two warning signs that a tornado might be coming?
-   •A dark sky.
-   •A loud roar.
 
+**[answer]**
+- **A dark sky.**
+- **A loud roar.**
 
 9. Why do you think the author included the emergency supply checklist in the passage?
- To help families know what supplies they need to gather so they can be prepared
-for a disaster.
 
-10. A. What is the author's purpose in the passage “Be Prepared”?
-To inform readers about different disasters and explain how families can prepare for
-emergencies and stay safe.
+**[answer]** **To help families know what supplies they need to gather so they can be prepared for a disaster.**
+
+10. A. What is the author's purpose in the passage "Be Prepared"?
+
+**[answer]** **To inform readers about different disasters and explain how families can prepare for emergencies and stay safe.**
 
 11. A. What is the genre of the passage?
- Expository Text
 
-  B. Mention two features from the passage that support your answer.
-  It includes facts and information.
-  It has subheadings.
+**[answer]** **Expository Text**
 
+ B. Mention two features from the passage that support your answer.
 
+**[answer]** **It includes facts and information.**
+**It has subheadings.**
 
-
-                                              44
+44
 
 ## PDF page 48
 

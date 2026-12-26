@@ -39,74 +39,76 @@ Name: ......................................................................... 
 
 ## PDF page 2
 
-2.   Bilde Fragen ( Form questions)
-     1. Ich heiβe Ahmed.
-     ....... Wie heiβt du ? ........... .
-     2. Mein Name ist Ali.
-     ............... Wie ist dein Name ? ...................................
-     3. Ich bin Noura.
-     ............. .... Wer bist du? .......................................
-     4. Danke, gut .
-     .............. Wie geht es ? ............................
-     5. Ich komme aus Deutschland.
-     .................... Woher kommst du ? ............
-     6. Ich wohne in Kairo.
-     .................... Wo wohnst du ? ......................................
-     7. Ja, ich heiβe Adam.
-     .................... Heiβt du Adam ? ..............................
-     8. Ja, ich wohne in Gisa.
+### 2. Bilde Fragen ( Form questions)
 
-     ............... wohnst du in Gisa ? .....................................
+[Model answers are typed on the lines and highlighted in yellow.]
 
-     9. Nein,ich heiβe Amira.
-     .................... Heiβt du Hana ? ( any name ) ........
-     10.     Nein ,ich komme aus Ӓgypten.
-     ......... Kommst du aus England ..? ................
-     11.     Nein,ich wohne in Kairo.
+1. Ich heiße Ahmed.
+   ....... **[answer]** Wie heißt du ? ........ .
+2. Mein Name ist Ali.
+   ........ **[answer]** Wie ist dein Name ? ........
+3. Ich bin Noura.
+   ........ .... **[answer]** Wer bist du? ........
+4. Danke, gut .
+   ........ **[answer]** Wie geht es ? ........
+5. Ich komme aus Deutschland.
+   ........ **[answer]** Woher kommst du ? ........
+6. Ich wohne in Kairo.
+   ........ **[answer]** Wo wohnst du ? ........
+7. Ja, ich heiße Adam.
+   ........ **[answer]** Heißt du Adam ? ........
+8. Ja, ich wohne in Gisa.
+   ........ **[answer]** wohnst du in Gisa ? ........
+9. Nein,ich heiße Amira.
+   ........ **[answer]** Heißt du Hana ? ( any name ) ........
+10. Nein ,ich komme aus Ägypten.
+   ........ **[answer]** Kommst du aus England ..? ........
+11. Nein,ich wohne in Kairo.
+   ........ **[answer]** Wohnst du in Gisa ? ..... any city ....... ["Wohnst du in Gisa ?" also underlined]
 
-     ................... Wohnst du in Gisa ? ..... any city .......
-
-
-
-
-                                                                                  2
+2
 
 ## PDF page 3
 
-3. Bilde richtige Sӓtze!
-  1. Wie – dein - Name – ist ?
-     ................... Wie ist dein Name ? ............... .
-  2. Wo – du – wohnst ?
-     ............... Wo wohnst du? .............................
-  3. Ich – alt – bin – acht - Jahre .
-           Ich bin acht Jahre alt.
-  4. du - Wie – heiβt ?
-     ................. Wie heiβt du ? ........................
-  5. du – kommst – Woher ?
-     ......................... woher kommst du? .....................
-  6. du – Wer – bist ?
-     .................... ....... Wer bist du? .............................................
-  7. du – in - Kairo - Wohnst ?
-     ............... Wohnst du in Kairo? ..................
-  8. bist – du – Wie – alt ?
-       ................ Wie alt bist du? ...................................
-     9. Ich – nicht – wohne – Berlin - in .
-       ................ Ich wohne nicht in Berlin ..................................
-     10.       aus - Mami – kommt – Italien .
-       ....................................... Mami kommt aus Italien. ................................
+### 3. Bilde richtige Sätze!
 
+[Model answers are typed on the lines and highlighted in yellow.]
 
-4.     Was passt hier nicht?
-       1. Wer – Wie – Wo – Du .
-       2. Ich – gut - Du – Er .
-       3. eins – drei – ist – sieben .
-       4. Hallo – sechs – neun – zwӧlf.
-       5. Ich – Er - Sie – Wie
-       6. super – toll – schlecht – prima .
-       7. sechs – acht - Nein - sieben.
-       8. du - Ich – sie – neun .
+1. Wie – dein - Name – ist ?
+   ........ **[answer]** Wie ist dein Name ? ........ .
+2. Wo – du – wohnst ?
+   ........ **[answer]** Wo wohnst du? ........
+3. Ich – alt – bin – acht - Jahre .
+   **[answer]** Ich bin acht Jahre alt.
+4. du - Wie – heißt ?
+   ........ **[answer]** Wie heißt du ? ........
+5. du – kommst – Woher ?
+   ........ **[answer]** woher kommst du? ........
+6. du – Wer – bist ?
+   ........ ....... **[answer]** Wer bist du? ........
+7. du – in - Kairo - Wohnst ?
+   ........ **[answer]** Wohnst du in Kairo? ........
+8. bist – du – Wie – alt ?
+   ........ **[answer]** Wie alt bist du? ........
+9. Ich – nicht – wohne – Berlin - in .
+   ........ **[answer]** Ich wohne nicht in Berlin ........
+10. aus - Mami – kommt – Italien .
+   ........ **[answer]** Mami kommt aus Italien. ........
 
-                                                                                                          3
+### 4. Was passt hier nicht?
+
+[The odd word out is highlighted in yellow (model answer).]
+
+1. Wer – Wie – Wo – Du . **[answer]** Du
+2. Ich – gut - Du – Er . **[answer]** gut
+3. eins – drei – ist – sieben . **[answer]** ist
+4. Hallo – sechs – neun – zwölf. **[answer]** Hallo
+5. Ich – Er - Sie – Wie **[answer]** Wie
+6. super – toll – schlecht – prima . **[answer]** schlecht
+7. sechs – acht - Nein - sieben. **[answer]** Nein
+8. du - Ich – sie – neun . **[answer]** neun
+
+3
 
 ## PDF page 4
 

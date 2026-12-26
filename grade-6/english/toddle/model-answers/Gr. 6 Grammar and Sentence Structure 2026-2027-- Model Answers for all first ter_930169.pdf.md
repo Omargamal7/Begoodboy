@@ -227,84 +227,79 @@ Compound Sentences
 
 ## PDF page 8
 
-A clause is a group of words with a subject and a verb.
-  An independent clause forms a complete thought and can be a sentence.
-  A dependent clause is not a complete thought and cannot stand as a sentence.
-  A subordinating conjunction connects a dependent and independent clause. Words
-  such as after, although, as, because, until, when, and while are subordinating
-  conjunctions.
-   Ex:    Dependent          when he woke up
-          Clause
-          Independent        He got dressed and went to the office.
-          Clause
-  A complex sentence is an independent clause and one or more dependent clauses.
-  Ex: When he woke up, he got dressed and went to the office.
+[boxed rule]
+**A clause is a group of words with a subject and a verb.**
 
+**An independent clause forms a complete thought and can be a sentence.**
 
-B. Directions: Each exercise begins with a sentence that, when joined with the correct
-   answer choice, will result in a complex sentence. Circle the letter of your answer.
-  Hint: The correct answer will be a clause.
-  1. My family goes to the community theater
-    a. on the weekend.
-    b. when a new production opens.
-    c. located in the school auditorium.
+**A dependent clause is not a complete thought and cannot stand as a sentence.**
 
+**A subordinating conjunction connects a dependent and independent clause. Words such as after, although, as, because, until, when, and while are subordinating conjunctions.**
 
-  2. This season, the theater is putting on a play
-    a. that everyone will love.
-    b. for free.
-    c. about pirates and tropical islands.
+| Ex: | Dependent Clause | when he woke up |
+|---|---|---|
+| | Independent Clause | He got dressed and went to the office. |
 
+**A complex sentence is an independent clause and one or more dependent clauses.**
 
-  3. The show is about a man
-    a. who talks to an invisible rabbit.
-    b. and his family in Argentina.
-    c. named Jim.
+**Ex:** When he woke up, he got dressed and went to the office.
 
+### B. Directions: Each exercise begins with a sentence that, when joined with the correct answer choice, will result in a complex sentence. Circle the letter of your answer.
 
+**Hint: The correct answer will be a clause.**
 
-                                                     4
+1. My family goes to the community theater
+   a. on the weekend.
+   b. when a new production opens. **[answer]** [b printed in red bold]
+   c. located in the school auditorium.
+
+2. This season, the theater is putting on a play
+   a. that everyone will love. **[answer]** [a printed in red bold]
+   b. for free.
+   c. about pirates and tropical islands.
+
+3. The show is about a man
+   a. who talks to an invisible rabbit. **[answer]** [printed in red bold]
+   b. and his family in Argentina.
+   c. named Jim.
+
+4
 
 ## PDF page 9
 
 4. The actors in the play put on a great show
-  a. at every performance.
-  b. for the audience.
-  c. because they rehearse so often.
-
+   a. at every performance.
+   b. for the audience.
+   c. because they rehearse so often. **[answer]** [c printed in red bold]
 
 5. I would like to act in a local production
-  a. someday in the future.
-  b. when I am older.
-  c. at the theater.
+   a. someday in the future.
+   b. when I am older. **[answer]** [b printed in red bold]
+   c. at the theater.
 
+[boxed rule]
+**A run-on sentence results when two main or independent clauses are joined with no punctuation or coordinating conjunction.**
 
-A run-on sentence results when two main or independent clauses are joined with no
-punctuation or coordinating conjunction.
-The use of a comma in a run-on sentence that has two main clauses is called a comma
-splice.
-To correct a comma splice, add a suitable conjunction after the comma, or replace the
-comma with a period and create two sentences.
- Ex:       Run-on Sentence          The blue jay is one of the many birds native to North
-                                    America it is a member of the crow family.
-           Correction               The blue jay is one of the many birds native to North
-                                    America. It is a member of the crow family.
-           Comma Splice             Blue jays are protective of their nests, they can be
-                                    aggressive toward humans who come too close.
-           Correction               Blue jays are protective of their nests. They can be
-                                    aggressive toward humans who come too close.
+**The use of a comma in a run-on sentence that has two main clauses is called a comma splice.**
 
+**To correct a comma splice, add a suitable conjunction after the comma, or replace the comma with a period and create two sentences.**
 
-C. Directions: Fix the run-on sentences and comma splices below.
-   1. I finished my homework I went to bed.
-       I finished my homework, and I went to bed.
-   2. The rain stopped, the children went outside to play.
-       The rain stopped, so the children went outside to play.
-   3. I can help you with your project you can help me with mine.
-       I can help you with your project, and you can help me with mine.
+| Ex: | Run-on Sentence | The blue jay is one of the many birds native to North America it is a member of the crow family. |
+|---|---|---|
+| | Correction | The blue jay is one of the many birds native to North America**. It** is a member of the crow family. |
+| | Comma Splice | Blue jays are protective of their nests, they can be aggressive toward humans who come too close. |
+| | Correction | Blue jays are protective of their nests**. They** can be aggressive toward humans who come too close. |
 
+### C. Directions: Fix the run-on sentences and comma splices below.
 
-                                                5
+1. I finished my homework I went to bed.
+   **[answer]** I finished my homework, and I went to bed.
+2. The rain stopped, the children went outside to play.
+   **[answer]** The rain stopped, so the children went outside to play.
+3. I can help you with your project you can help me with mine.
+   **[answer]** I can help you with your project, and you can help me with mine.
+
+5
 
 ## PDF page 10
 
@@ -598,46 +593,49 @@ Directions: Correct the verbs between brackets.
 
 ## PDF page 18
 
-Present Continuous Tense
-  Use:
-a. An action happening at the moment of speaking: He’s working at the moment.
-b. Near future: I’m travelling to Paris soon.
-c. Changing and developing action: I’m getting better at English nowadays.
-  Form:
-                    am
-                     is         +       verb        +         ing
-                    are
+### Present Continuous Tense
 
+[boxed rule]
+**Use:**
 
-  Spelling Rules:
-1. If the verb ends with “e”, cross it out.
-   She is smiling at us.
-2. If the verb ends with CVC, double the last letter.
-   They’re planning to travel to Cairo this week.
-  Time Expressions:
-  now – at the moment – at the present time- this week/month...
- Directions: Correct the verbs between brackets.
- 1. I am doing (do) my homework right now.
+a. **An action happening at the moment of speaking:** He's working at the moment.
+b. **Near future:** I'm travelling to Paris soon.
+c. **Changing and developing action:** I'm getting better at English nowadays.
 
- 2. They are playing (play) basketball at the park at the moment.
+**Form:**
 
- 3. She is studying (study) for her math test this week.
+| am / is / are | + | verb | + | ing |
+|---|---|---|---|---|
 
- 4. We are making (make) dinner in the kitchen at the present time.
+**Spelling Rules:**
 
- 5. The baby is sleeping (sleep) in her crib now.
+1. **If the verb ends with "e", cross it out.**
+   She **is smiling** at us.
+2. **If the verb ends with CVC, double the last letter.**
+   They**'re planning** to travel to Cairo this week.
 
- 6. Look! He isn’t paying attention (not/pay attention) to the teacher.
+[picture: a timeline from past to future with "now" marked by an arrow and a red box around now, blue crosses in the past and green arrows towards the future]
 
- 7. Why are you crying (you/ cry) now?
+**Time Expressions:**
 
- 8. My friends are coming (come) over later tonight.
+now – at the moment – at the present time- this week/month…
 
- 9. The students are writing (write) in class at the moment.
+**Directions: Correct the verbs between brackets.**
 
-10. It is raining (rain) outside now, so bring an umbrella.
+1. I **[answer] am doing** (do) my homework right now.
+2. They **[answer] are playing** (play) basketball at the park at the moment.
+3. She **[answer] is studying** (study) for her math test this week.
+4. We **[answer] are making** (make) dinner in the kitchen at the present time.
+5. The baby **[answer] is sleeping** (sleep) in her crib now.
+6. Look! He **[answer] isn't paying attention** (not/pay attention) to the teacher.
+7. Why **[answer] are you crying** (you/ cry) now?
+8. My friends **[answer] are coming** (come) over later tonight.
+9. The students **[answer] are writing** (write) in class at the moment.
+10. It **[answer] is raining** (rain) outside now, so bring an umbrella.
 
-                                             14
+[answers printed in red bold]
+
+14
 
 ## PDF page 19
 
@@ -841,48 +839,45 @@ Directions: Correct the verbs between brackets.
 
 ## PDF page 24
 
-Past Continuous Tense
-           Use:
-        a. a long action (past continuous) interrupted by a short one (past simple)
-           When I was working, Mum entered.
-        b. two parallel long actions
-           While I was cooking, my sister was watching TV.
-        c. a specific time mentioned in the past
-           The baby was crying at 6 o’clock yesterday.
-        Form:
-           was
-                     +       verb        +           ing
-          were
+### Past Continuous Tense
 
+[boxed rule]
+**Use:**
 
-        Time Expressions:
-        when – while – as
+a. **a long action (past continuous) interrupted by a short one (past simple)**
+   When I **was working**, Mum **entered**.
+b. **two parallel long actions**
+   While I **was cooking**, my sister **was watching** TV.
+c. **a specific time mentioned in the past**
+   The baby **was crying** [underlined: at 6 o'clock] [underlined: yesterday].
 
+[picture: a timeline from past to future with "now" marked by an arrow; a red box surrounds the blue crosses in the past]
 
-Directions: Correct the verbs between brackets.
-1. I was reading (read) a book when the lights went out.
+**Form:**
 
-2. She was driving (drive) to work when she saw the accident.
+| was / were | + | verb | + | ing |
+|---|---|---|---|---|
 
-3. While I was studying (study), my brother was playing (play) video games.
+**Time Expressions:**
 
-4. She was listening (listen) to music as Sam was painting (paint) a picture.
+when – while – as
 
-5. Yesterday, I was watching (watch) a documentary at 8:00 pm.
+**Directions: Correct the verbs between brackets.**
 
-6. The children were sleeping (sleep) at 10:00 last night.
+1. I **[answer] was reading** (read) a book when the lights went out.
+2. She **[answer] was driving** (drive) to work when she saw the accident.
+3. While I **[answer] was studying** (study), my brother **[answer] was playing** (play) video games.
+4. She **[answer] was listening** (listen) to music as Sam **[answer] was painting** (paint) a picture.
+5. Yesterday, I **[answer] was watching** (watch) a documentary at 8:00 pm.
+6. The children **[answer] were sleeping** (sleep) at 10:00 last night.
+7. They **[answer] were having** (have) dinner when the phone rang.
+8. We **[answer] were walking** (walk) in the park as the kids **[answer] were riding** (ride) their bikes.
+9. My parents **[answer] were talking** (talk) about their trip all evening yesterday.
+10. Earlier today, it **[answer] was raining** (rain) heavily.
 
-7. They were having (have) dinner when the phone rang.
+[answers printed in red bold]
 
-8. We were walking (walk) in the park as the kids were riding (ride) their bikes.
-
-9. My parents were talking (talk) about their trip all evening yesterday.
-
-10. Earlier today, it was raining (rain) heavily.
-
-
-
-                                                    20
+20
 
 ## PDF page 25
 
@@ -1098,138 +1093,123 @@ Directions: Choose a suitable answer to complete each of the following sentences
 
 ## PDF page 30
 
-If Conditional- Type 0
+### If Conditional- Type 0
 
-Use:
-for general truths and scientific facts
-Form:
- • It consists of the conditional clause and the result clause.
-                               If + present simple, present simple
- • If the sentence starts with the result clause, don’t add a comma between the two
-    clauses.
-    Ex.: If you heat water, it boils.
+[boxed rule]
+**Use:**
+for **general truths** and **scientific facts**
+**Form:**
+- It consists of the **conditional clause** and the **result clause**.
+  **If + present simple, present simple**
+- If the sentence **starts** with the **result clause**, **don't add a comma** between the two clauses.
+  **Ex.:** If you **heat** water**,** it **boils**.
 
+### A. Directions: Correct the verbs between brackets.
 
-A. Directions: Correct the verbs between brackets.
+1. If you **[answer] touch** (touch) fire, it **[answer] burns** (burn) you.
+2. If you **[answer] mix** (mix) red and blue, you **[answer] get** (get) purple.
+3. If it **[answer] rains** (rain), the grass **[answer] gets** (get) wet.
+4. If the sun **[answer] sets** (set), it **[answer] becomes** (become) dark.
 
-1. If you touch (touch) fire, it burns (burn) you.
-
-2. If you mix (mix) red and blue, you get (get) purple.
-
-3. If it rains (rain), the grass gets (get) wet.
-
-4. If the sun sets (set), it becomes (become) dark.
-
-
-B. Directions: Answer the following questions.
+### B. Directions: Answer the following questions.
 
 1. What happens if you drink too much water?
-
-If you drink too much water, you feel sick.
-
-
+   **[answer]** If you drink too much water, you feel sick.
 2. What happens if you drop a glass vase?
-
-If you drop a glass vase, it breaks.
-
-3. What happens if you don’t water plants?
-
-If you don’t water plants, they die.
-
+   **[answer]** If you drop a glass vase, it breaks.
+3. What happens if you don't water plants?
+   **[answer]** If you don't water plants, they die.
 4. What happens if you heat ice?
+   **[answer]** If you heat ice, it melts.
 
-If you heat ice, it melts.
-                                                   26
+[answers printed in red bold]
+
+26
 
 ## PDF page 31
 
-If Conditional: Type 1
+### If Conditional: Type 1
 
-Use:
-The first conditional talks about something that can happen in the future if a certain condition
-is met.
+[boxed rule]
+**Use:**
+The first conditional talks about something that **can happen** in the **future** if a certain condition is met.
 
-Form:
- • It consists of the conditional clause (the condition) and the result clause (what will
-   happen).
-                              If + present simple, will + infinitive
-                        Ex: If you study hard, you will pass the exam.
+**Form:**
+- It consists of the **conditional clause** (the condition) and the **result clause** (what will happen).
+  **If + present simple, will + infinitive**
+  **Ex**: **If** you **study** hard, you **will pass** the exam.
+- If the sentence **starts** with the **result clause**, **don't add a comma** between the two clauses.
+  **Ex.:** You **will pass** the exam if you **study** hard.
 
-• If the sentence starts with the result clause, don’t add a comma between the two
-  clauses.
-  Ex.: You will pass the exam if you study hard.
+### A. Directions: Correct the verbs between brackets.
 
-A. Directions: Correct the verbs between brackets.
+1. If I **[answer] study** (study), I **[answer] will pass** (pass) the test.
+2. You **[answer] will feel** (feel) sick if you **[answer] eat** (eat) too much.
+3. If she **[answer] calls** (call) me, I **[answer] will answer** (answer).
+4. They **[answer] will see** (see) the lions if they **[answer] go** (go) to the zoo.
+5. If you **[answer] read** (read) the text, you **[answer] will understand** (understand).
 
-1. If I study (study), I will pass (pass) the test.
+### B. Directions: Join each pair of clauses to form a first conditional sentence. Use the Keyword mentioned in brackets.
 
-2. You will feel (feel) sick if you eat (eat) too much.
+1. You work nonstop. You eventually burn out. (if)
+   **[answer]** If you work nonstop, you will eventually burn out.// You will eventually burn out if you work nonstop.
+2. He hurries. He catches the train. (if)
+   **[answer]** He will catch the train if he hurries. // If he hurries, he will catch the train.
+3. They forget their lunch. They buy food at school. (if)
+   **[answer]** If they forget their lunch, they will buy food at school. // They will buy food at school if they forget their lunch.
+4. She goes to work late. She doesn't attend the meeting. (if)
+   **[answer]** If she goes to work late, she won't attend the meeting. /// She won't attend the meeting if she goes to work late.
 
-3. If she calls (call) me, I will answer (answer).
+[answers printed in red bold]
 
-4. They will see (see) the lions if they go (go) to the zoo.
-
-5. If you read (read) the text, you will understand (understand).
-
-B. Directions: Join each pair of clauses to form a first conditional sentence. Use the
-   Keyword mentioned in brackets.
-
-   1. You work nonstop. You eventually burn out. (if)
-      If you work nonstop, you will eventually burn out.// You will eventually burn out if
-      you work nonstop.
-
-   2. He hurries. He catches the train. (if)
-      He will catch the train if he hurries. // If he hurries, he will catch the train.
-   3. They forget their lunch. They buy food at school. (if)
-      If they forget their lunch, they will buy food at school. // They will buy food at
-      school if they forget their lunch.
-   4. She goes to work late. She doesn’t attend the meeting. (if)
-     If she goes to work late, she won’t attend the meeting. /// She won’t attend the
-     meeting if she goes to work late.
-                                                27
+27
 
 ## PDF page 32
 
-Lesson 1: Stative Verbs
+### Lesson 1: Stative Verbs
 
- • Dynamic verbs are verbs that show activities.
-   Ex.: drive, watch, listen.
- • Stative verbs are verbs that express a state rather than an action. They usually relate
-   to thoughts, emotions, ownership, beliefs, and senses.
-   Ex.: think, love, dislike, have, own, be, believe, see, hear, smell
- • These verbs are not used in the continuous form.
- • Some stative verbs can become dynamic verbs if they have different meanings.
-   Ex.:
-   I think it’s a good idea. (Expresses an opinion)
-   You are very quiet. What are you thinking about? (Expresses an action)
-   Sam is a very foolish person. (Describes something about his character)
-   Sam is being foolish. (Describes how Sam is acting; it’s not his character)
+[boxed rule]
+- **Dynamic verbs** are verbs that show activities.
+  **Ex.: drive, watch, listen.**
+- **Stative verbs** are verbs that express a state rather than an action. They usually relate to thoughts, emotions, ownership, beliefs, and senses.
+  **Ex.: think, love, dislike, have, own, be, believe, see, hear, smell**
+- These verbs are **not** used in the continuous form.
+- Some stative verbs can become dynamic verbs if they have different meanings.
+  **Ex.:**
+  I **think** it's a good idea. **(**Expresses an **opinion)**
+  You are very quiet. What **are** you **thinking** about? **(**Expresses **an action)**
+  Sam **is** a very foolish person. **(**Describes **something about his character)**
+  Sam **is being** foolish. **(**Describes how **Sam is acting; it's not his character)**
 
- A. Directions: Choose the correct sentence.
-1. a. The flower smells nice.
+### A. Directions: Choose the correct sentence.
+
+1. a. The flower smells nice. **[answer]** [a printed in red bold]
    b. The flower is smelling nice.
-
-2. a. I am having pizza for dinner tonight.
+2. a. I am having pizza for dinner tonight. **[answer]** [a printed in red bold]
    b. I have pizza for dinner tonight.
 3. a. I am seeing a bird on the tree branch.
-   b. I see a bird on the tree branch.
-4. a. I believe that fresh juice is better than fizzy drinks.
+   b. I see a bird on the tree branch. **[answer]** [b printed in red bold]
+4. a. I believe that fresh juice is better than fizzy drinks. **[answer]** [a printed in red bold]
    b. I am believing that fresh juice is better than fizzy drinks.
-
-5. a. They are seeing their best friends at the pizza shop after work.
+5. a. They are seeing their best friends at the pizza shop after work. **[answer]** [a printed in red bold]
    b. They see their best friends at the pizza shop after work.
- B. Directions: Correct the mistakes. If there aren’t any, write “No mistakes”.
- 1. Tammy often helps people. I’m thinking she’s a good person.
- ________________________I think________________________________
- 2. Mum is always making excellent mushroom soup. It’s tasting amazing.
- _______always makes_______________________ It tastes_______________
- 3. I was seriously doubting it.
- I seriously doubt it.
- 4. I didn’t mean to hurt you.
- ___No mistake__________________________________
- 5. I’m loving this new book you gave me.
- ___I love_________________________________________________
-                                                28
+
+### B. Directions: Correct the mistakes. If there aren't any, write "No mistakes".
+
+1. Tammy often helps people. I'm thinking she's a good person.
+   **[answer]** ________________I think________________
+2. Mum is always making excellent mushroom soup. It's tasting amazing.
+   **[answer]** ________always makes________________ It tastes________
+3. I was seriously doubting it.
+   **[answer]** I seriously doubt it.
+4. I didn't mean to hurt you.
+   **[answer]** ___No mistake________________
+5. I'm loving this new book you gave me.
+   **[answer]** ___I love________________
+
+[answers printed in red bold]
+
+28
 
 ## PDF page 33
 
@@ -1309,48 +1289,36 @@ wonderful time.
 
 ## PDF page 35
 
-Lesson 2: Will & Be Going To
-Use:
-                   Will + inf.                                   Be Going To + inf.
+### Lesson 2: Will & Be Going To
 
- 1. Spontaneous Decisions                            1. Planned Future Actions
- It’s raining! I will get an umbrella.               I’m going to study medicine at university.
- 2. Promises, Offers, or Threats
- I will call you when I arrive.                      2. Predictions (based on evidence)
- 3. Predictions                                      Look at those clouds! It’s going to rain.
- I’m sure you will love this movie.
- 4. Formal Statements
- The president will visit the city next week.
+[boxed rule]
+**Use:**
 
+| Will + inf. | Be Going To + inf. |
+|---|---|
+| 1. **Spontaneous Decisions** — It's raining! I **will get** an umbrella. | 1. **Planned Future Actions** — I**'m going to** study medicine at university. |
+| 2. **Promises, Offers, or Threats** — I **will call** you when I arrive. | 2. **Predictions (based on evidence)** — Look at those clouds! It**'s going to** rain. |
+| 3. **Predictions** — I'm sure you **will love** this movie. | |
+| 4. **Formal Statements** — The president **will visit** the city next week. | |
 
-A. Directions: Fill in the blanks using will or be going to.
+### A. Directions: Fill in the blanks using will or be going to.
 
-   1. I think it will rain tomorrow.
+1. I think it **[answer] will** rain tomorrow.
+2. Look at those clouds! It **[answer] is going to** rain soon.
+3. She's tired. She **[answer] is going to** go to bed early tonight.
+4. They **[answer] are going to** visit their cousins next weekend.
+5. I promise I **[answer] will** call you later.
+6. We **[answer] are going to** buy a new car. We've already picked one.
+7. Be careful! You **[answer] are going to** hurt yourself!
+8. I **[answer] will** help you with that box.
+9. He **[answer] is going to** start his new job on Monday.
+10. I'm sure they **[answer] will** love this movie.
+11. Are you **[answer] going to** travel this summer?
+12. It's very late. We **[answer] will** miss the bus!
 
-   2. Look at those clouds! It is going to rain soon.
+[answers printed in red bold]
 
-   3. She’s tired. She is going to go to bed early tonight.
-
-   4. They are going to visit their cousins next weekend.
-
-   5. I promise I will call you later.
-
-   6. We are going to buy a new car. We’ve already picked one.
-
-   7. Be careful! You are going to hurt yourself!
-
-   8. I will help you with that box.
-
-   9. He is going to start his new job on Monday.
-
-  10. I’m sure they will love this movie.
-
-  11. Are you going to travel this summer?
-
-  12. It’s very late. We will miss the bus!
-
-
-                                                31
+31
 
 ## PDF page 36
 
@@ -2028,39 +1996,41 @@ For + Period of Time                                            Since + Starting
 
 ## PDF page 52
 
-A. Directions: Choose the correct word (since or for) to complete each sentence.
-   1. Sarah has lived in Cairo for ten years.
-   2. We have known each other since 2018.
-   3. My father has worked at the hospital for a long time.
-   4. They have waited for two hours.
-   5. I haven't seen my cousin since last summer.
-   6. The children have played outside since noon.
-   7. She has studied French for five years.
-   8. It has rained since this morning.
-   9. Adam has had his bicycle for three months.
-   10. My grandparents have lived in the same house since 1995.
+### A. Directions: Choose the correct word (since or for) to complete each sentence.
 
+1. Sarah has lived in Cairo **[answer] for** ten years.
+2. We have known each other **[answer] since** 2018.
+3. My father has worked at the hospital **[answer] for** a long time.
+4. They have waited **[answer] for** two hours.
+5. I haven't seen my cousin **[answer] since** last summer.
+6. The children have played outside **[answer] since** noon.
+7. She has studied French **[answer] for** five years.
+8. It has rained **[answer] since** this morning.
+9. Adam has had his bicycle **[answer] for** three months.
+10. My grandparents have lived in the same house **[answer] since** 1995.
 
-B. Directions: Correct the verbs between brackets.
- 1. I have already finished ( already/ finish) my homework.
- 2. She has seen (see) that movie before.
- 3. They have lived (live) in this house since 2015.
- 4. We have visited (visit) our grandparents twice this month.
- 5. He have just arrived (just/ arrive) at the airport.
- 6. The students have already completed (already/complete) the project.
- 7. My friend has been (be) in Canada for three weeks.
- 8. You have called (call) her several times today.
- 9. It has rained (rain). The streets are wet.
-10. I have never eaten (never/ eat) sushi before.
-11. I have seen (see) her at school recently.
-12. She has never visited (never/ visit) the Eiffel Tower.
-13. Have you ever eaten (ever/ eat) Indian food?
-14. They have visited (visit) us recently.
+### B. Directions: Correct the verbs between brackets.
 
+1. I **[answer] have already finished** ( already/ finish) my homework.
+2. She **[answer] has seen** (see) that movie before.
+3. They **[answer] have lived** (live) in this house since 2015.
+4. We **[answer] have visited** (visit) our grandparents twice this month.
+5. He **[answer] have just arrived** [sic] (just/ arrive) at the airport.
+6. The students **[answer] have already completed** (already/complete) the project.
+7. My friend **[answer] has been** (be) in Canada for three weeks.
+8. You **[answer] have called** (call) her several times today.
+9. It **[answer] has rained** (rain). The streets are wet.
+10. I **[answer] have never eaten** (never/ eat) sushi before.
+11. I **[answer] have seen** (see) her at school recently.
+12. She **[answer] has never visited** (never/ visit) the Eiffel Tower.
+13. Have you **[answer] ever eaten** (ever/ eat) Indian food?
+14. They **[answer] have visited** (visit) us recently.
 
+[answers printed in red bold; in part B the answers are also underlined in red]
 
+[picture: the Eiffel Tower]
 
-                                                 48
+48
 
 ## PDF page 53
 
@@ -2583,42 +2553,49 @@ B. Directions: Correct the mistakes in the following sentences.
 
 ## PDF page 65
 
-Lesson 10: Relative Pronouns
+### Lesson 10: Relative Pronouns
 
- • A pronoun takes the place of a noun.
- • The pronouns (who, which, that, and whose) are called relative pronouns.
-    • Who: is used for people                   • Whose: is used to replace possessive
-                                                      nouns for people, animals, or things
-    • Which: is used for things, objects, and • When: is used for time
-             animals
-    • That: can be used instead of (who or     •   Where: is used for place
-             which)
+[boxed rule]
+- **A pronoun takes the place of a noun.**
+- The pronouns (who, which, that, and whose) are called **relative pronouns**.
 
- A clause is a group of words that has a subject and a verb.
-  It can be a complete sentence or just part of a sentence.
- A relative clause begins with a relative pronoun.
-Ex:
-      ❖ A doctor is a person who cures patients.
-      ❖ This is the pet which I bought yesterday.
-      ❖ This is the hospital where my aunt works.
+| | |
+|---|---|
+| • **Who:** is used for people | • **Whose:** is used to replace possessive nouns for people, animals, or things |
+| • **Which:** is used for things, objects, and animals | • **When:** is used for time |
+| • **That:** can be used instead of (who or which) | • **Where:** is used for place |
 
-A. Directions: Circle the correct relative pronoun in each sentence.
- 1. I can’t remember the day (when – where) we went to the beach.
- 2. I saw the man (when – who) broke the window.
- 3. She is the woman (whose – which) car was stolen last week.
- 4. There’s the bag (that – who) I’ve been looking for!
- 5. This is the café (where – who) we had lunch last week.
- 6. I know the girl (which – who) won the competition.
- 7. We visited a family (whose – where) house overlooks the sea.
- 8. The book (that – where) I borrowed is very interesting.
- 9. Do you remember the year (when – who) we moved to Cairo?
-10. We visited a museum (where – whose) many ancient objects are displayed.
-11. The writer (whose – who) books are bestsellers gave a speech yesterday.
-12. The teacher (which – who) helped me is very kind.
-13. This is the boy (who – whose) mother is a teacher.
-14. I know a student (whose – when) father works in Japan.
+A **clause** is a group of words that has a **subject** and a **verb**.
 
-                                               61
+It can be a **complete sentence** or just **part of a sentence**.
+
+A **relative clause** begins with a relative pronoun.
+
+**Ex**:
+- ❖ A doctor is a person [underlined: **who** cures patients].
+- ❖ This is the pet [underlined: **which** I bought yesterday].
+- ❖ This is the hospital [underlined: **where** my aunt works].
+
+### A. Directions: Circle the correct relative pronoun in each sentence.
+
+1. I can't remember the day (when – where) we went to the beach. **[answer] when**
+2. I saw the man (when – who) broke the window. **[answer] who**
+3. She is the woman (whose – which) car was stolen last week. **[answer] whose**
+4. There's the bag (that – who) I've been looking for! **[answer] that**
+5. This is the café (where – who) we had lunch last week. **[answer] where**
+6. I know the girl (which – who) won the competition. **[answer] who**
+7. We visited a family (whose – where) house overlooks the sea. **[answer] whose**
+8. The book (that – where) I borrowed is very interesting. **[answer] that**
+9. Do you remember the year (when – who) we moved to Cairo? **[answer] when**
+10. We visited a museum (where – whose) many ancient objects are displayed. **[answer] where**
+11. The writer (whose – who) books are bestsellers gave a speech yesterday. **[answer] whose**
+12. The teacher (which – who) helped me is very kind. **[answer] who**
+13. This is the boy (who – whose) mother is a teacher. **[answer] whose**
+14. I know a student (whose – when) father works in Japan. **[answer] whose**
+
+[the correct choice in each bracket is printed in red]
+
+61
 
 ## PDF page 66
 

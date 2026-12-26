@@ -21,10 +21,14 @@ roll up your sleeves
 
 ## PDF page 3
 
-chaos
-          dull           vibrant
-beaming
-  determined
+**B. Directions: Complete the sentences using one of these words.** [underlined]
+
+[box] **dull - determined - beaming – vibrant - chaos**
+
+1. The school parking lot was full of **[answer]** chaos during the morning drop-off.
+2. The park used to be **[answer]** dull, but now it's colorful and **[answer]** vibrant.
+3. He was **[answer]** beaming with joy after the cleanup.
+4. She was **[answer]** determined to clean the neighborhood no matter what.
 
 ## PDF page 4
 
