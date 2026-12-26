@@ -423,9 +423,13 @@ try {
             }
 
             const visualCount=data.tabs.reduce((n,t)=>n+t.cards.reduce((m,c)=>m+Array.from((c.html+c.example).matchAll(/data-teaching-visual="/g)).length,0),0);
-            if(relative==='grade-5/mathematics/packs/term-1-explained.html'||relative==='grade-6/mathematics/packs/term-1-explained.html'||relative==='grade-5/science/packs/term-1-explained.html'||relative==='grade-5/arabic/packs/term-1-grammar-explained.html'||relative==='grade-6/arabic/packs/term-1-revision-explained.html'||relative==='grade-5/social-studies/packs/term-1-explained.html'){
-              const science=relative==='grade-5/science/packs/term-1-explained.html',arabic=relative.includes('/arabic/'),social=relative.includes('/social-studies/');
-              const expected=science?16:social?12:arabic?(relative.startsWith('grade-5/')?9:12):relative.startsWith('grade-5/')?14:12;
+            if(relative==='grade-5/mathematics/packs/term-1-explained.html'||relative==='grade-6/mathematics/packs/term-1-explained.html'||relative==='grade-5/science/packs/term-1-explained.html'||relative==='grade-5/arabic/packs/term-1-grammar-explained.html'||relative==='grade-6/arabic/packs/term-1-revision-explained.html'||relative==='grade-5/social-studies/packs/term-1-explained.html'||relative==='grade-5/computer/packs/term-1-explained.html'||relative==='grade-6/computer/packs/term-1-explained.html'){
+              const science=relative==='grade-5/science/packs/term-1-explained.html',arabic=relative.includes('/arabic/'),social=relative.includes('/social-studies/'),ict=relative.includes('/computer/');
+              const expected=ict?10:science?16:social?12:arabic?(relative.startsWith('grade-5/')?9:12):relative.startsWith('grade-5/')?14:12;
+              if(ict&&relative.startsWith('grade-5/')){
+                const card=data.tabs.find(t=>t.id==='accessories')?.cards[3];
+                if(!card?.html.includes('From byte to kilobyte and onward')||card.html.includes('Each step up is 1024 times the step below.')||!card.html.includes('Eight bits make one byte'))throw Error(file+' storage ladder contradiction');
+              }
               if(arabic){
                 const g=relative.startsWith('grade-5/')?5:6,source=JSON.parse(fs.readFileSync('tools/source/explained/g'+g+'-arabic.json','utf8'));
                 for(const t of source.tabs){
