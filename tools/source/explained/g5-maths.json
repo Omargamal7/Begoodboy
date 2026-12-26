@@ -7,7 +7,7 @@
  "title": "Mathematics Term 1 explained (Primary 5)",
  "date": "2026-12-26",
  "exam": "Mathematics first-term exam: date not announced yet. The school has posted no maths revision sheet, so this page follows the Ministry textbook (Units 1 to 6) and Teacher Hanan's weekly quizzes, weeks 1 to 15.",
- "intro": "<p>One tab per unit. Each tab explains the idea in a few short cards with worked examples, then gives practice questions. Most practice questions are the school's own weekly quiz questions with the school's answers; each one says why the answer is right.</p><p>Page numbers are the numbers printed on the textbook pages.</p>",
+ "intro": "<p>One tab per unit. Each tab explains the idea in a few short cards with worked examples, then gives practice questions. Most practice questions are the school's own weekly quiz questions with the school's answers; each one says why the answer is right.</p><p>Page numbers are the numbers printed on the textbook pages.</p><p>Every item from the 147-question weekly school model pack now appears in the corresponding topic: 77 scored school prompts plus all 70 worked written questions. Previous scored items and IDs remain unchanged. Open the written checks only after solving on paper.</p>",
  "sources": [
   {
    "id": "BK",
@@ -27,7 +27,7 @@
    "learn": [
     {
      "h": "Tenths, hundredths, thousandths",
-     "html": "<p>Each place to the right of the decimal point is 10 times smaller than the place before it: 1 tenth = 0.1, 1 hundredth = 0.01, 1 thousandth = 0.001. A whole cut into 10 parts gives tenths, into 100 parts hundredths, into 1,000 parts thousandths.</p><table><tr><th>Tens</th><th>Ones</th><th>.</th><th>Tenths</th><th>Hundredths</th><th>Thousandths</th></tr><tr><td>3</td><td>4</td><td>.</td><td>5</td><td>2</td><td>7</td></tr></table><p>34.527: the 5 is 5 tenths (0.5), the 2 is 2 hundredths (0.02), the 7 is 7 thousandths (0.007).</p>",
+     "html": "<p>Each place to the right of the decimal point is 10 times smaller than the place before it: 1 tenth = 0.1, 1 hundredth = 0.01, 1 thousandth = 0.001. A whole cut into 10 parts gives tenths, into 100 parts hundredths, into 1,000 parts thousandths.</p><table><tr><th>Tens</th><th>Ones</th><th>.</th><th>Tenths</th><th>Hundredths</th><th>Thousandths</th></tr><tr><td>3</td><td>4</td><td>.</td><td>5</td><td>2</td><td>7</td></tr></table><p>34.527: the 5 is 5 tenths (0.5), the 2 is 2 hundredths (0.02), the 7 is 7 thousandths (0.007).</p><h4>School model: written practice</h4><p>Try on paper before opening each check. Do not use read-aloud before trying.</p><details><summary>Week 1 quiz, model A: Write 4/10 and 57/100 as decimals.</summary><p><b>Check:</b> 0.4 and 0.57 </p><small>Weekly school model, PDF page 3</small></details><details><summary>Week 1 quiz, model B: Write 5/10 and 92/100 as decimals.</summary><p><b>Check:</b> 0.5 and 0.92 </p><small>Weekly school model, PDF page 4</small></details>",
      "example": "<p>Read 0.875 as <q>eight hundred seventy-five thousandths</q> (the book's purple heron weighs 0.875 kilogram). The digit in the tenths place is 8, hundredths 7, thousandths 5.</p>",
      "src": [
       {
@@ -44,12 +44,22 @@
        "s": "BK",
        "pdf": 20,
        "printed": 12
+      },
+      {
+       "s": "QM",
+       "pdf": 3,
+       "printed": 3
+      },
+      {
+       "s": "QM",
+       "pdf": 4,
+       "printed": 4
       }
      ]
     },
     {
      "h": "Multiply or divide by 10: digits shift",
-     "html": "<p>× 10 makes every digit 10 times bigger, so each digit moves <b>one place to the left</b>. ÷ 10 makes every digit 10 times smaller, so each digit moves <b>one place to the right</b>.</p>",
+     "html": "<p>× 10 makes every digit 10 times bigger, so each digit moves <b>one place to the left</b>. ÷ 10 makes every digit 10 times smaller, so each digit moves <b>one place to the right</b>.</p><h4>School model: written practice</h4><p>Try on paper before opening each check. Do not use read-aloud before trying.</p><details><summary>Week 1 quiz, model A: What happens to the value of the digit 9 if 3.29 is multiplied by 100?</summary><p><b>Check:</b> It increases from 0.09 to 9. </p><small>Weekly school model, PDF page 3</small></details><details><summary>Week 1 quiz, model B: What happens to the value of the digit 2 if 82.43 is divided by 10?</summary><p><b>Check:</b> It decreases from 2 to 0.2. </p><small>Weekly school model, PDF page 4</small></details><details><summary>Week 1 quiz, model C: What happens to the value of the digit 4 if 2.48 is multiplied by 10?</summary><p><b>Check:</b> It increases from 0.4 to 4. </p><small>Weekly school model, PDF page 5</small></details>",
      "example": "<p>Book example: 57 × 10 = 570 (the 5 grows from 50 to 500, the 7 from 7 to 70). 57 ÷ 10 = 5.7. 6.5 × 10 = 65. 345 ÷ 10 = 34.5.</p>",
      "src": [
       {
@@ -61,18 +71,43 @@
        "s": "BK",
        "pdf": 17,
        "printed": 9
+      },
+      {
+       "s": "QM",
+       "pdf": 3,
+       "printed": 3
+      },
+      {
+       "s": "QM",
+       "pdf": 4,
+       "printed": 4
+      },
+      {
+       "s": "QM",
+       "pdf": 5,
+       "printed": 5
       }
      ]
     },
     {
      "h": "Decomposing a decimal",
-     "html": "<p><b>Expanded form</b> writes the value of each digit and adds them. You can also group digits in other ways, as long as the total is the same.</p>",
+     "html": "<p><b>Expanded form</b> writes the value of each digit and adds them. You can also group digits in other ways, as long as the total is the same.</p><h4>School model: written practice</h4><p>Try on paper before opening each check. Do not use read-aloud before trying.</p><details><summary>Week 1 quiz, model A: Decompose 6.923.</summary><p><b>Check:</b> 6 + 0.9 + 0.02 + 0.003 </p><small>Weekly school model, PDF page 3</small></details><details><summary>Week 1 quiz, model C: Decompose 25.461.</summary><p><b>Check:</b> 25 + 0.4 + 0.06 + 0.001 </p><small>Weekly school model, PDF page 5</small></details>",
      "example": "<p>Book example: 12.42 = 10 + 2 + 0.4 + 0.02. Other ways: 12 + 0.42, or 12.4 + 0.02. For 34.527: 30 + 4 + 0.5 + 0.02 + 0.007, or 34 + 0.527.</p>",
      "src": [
       {
        "s": "BK",
        "pdf": 20,
        "printed": 12
+      },
+      {
+       "s": "QM",
+       "pdf": 3,
+       "printed": 3
+      },
+      {
+       "s": "QM",
+       "pdf": 5,
+       "printed": 5
       }
      ]
     },
@@ -95,7 +130,7 @@
     },
     {
      "h": "Rounding decimals",
-     "html": "<p>Find the place you round to, then look at the <b>next digit to the right</b>. If it is 5 or more, round up; if it is 4 or less, keep the digit. Drop the digits after it. On a number line, the midpoint shows which end is closer.</p>",
+     "html": "<p>Find the place you round to, then look at the <b>next digit to the right</b>. If it is 5 or more, round up; if it is 4 or less, keep the digit. Drop the digits after it. On a number line, the midpoint shows which end is closer.</p><h4>School model: written practice</h4><p>Try on paper before opening each check. Do not use read-aloud before trying.</p><details><summary>Week 2 quiz, model A: Round 6.345 to the nearest hundredth.</summary><p><b>Check:</b> 6.35 </p><small>Weekly school model, PDF page 8</small></details><details><summary>Week 2 quiz, model B: Round 3.47 to the nearest unit.</summary><p><b>Check:</b> 3 </p><small>Weekly school model, PDF page 9</small></details><details><summary>Week 2 quiz, model C: Round 7.96 to the nearest unit.</summary><p><b>Check:</b> 8 </p><small>Weekly school model, PDF page 10</small></details>",
      "example": "<p>From the book: 7.7 → 8 (nearest unit). 3.54 → 3.5 (nearest tenth). 1.277 → 1.28 (nearest hundredth). 56.284 → 56 (whole), 56.3 (tenth), 56.28 (hundredth). The book's student rounded 50.90 to 50: wrong, because 9 tenths rounds up to 51.</p>",
      "src": [
       {
@@ -112,6 +147,21 @@
        "s": "BK",
        "pdf": 27,
        "printed": 19
+      },
+      {
+       "s": "QM",
+       "pdf": 8,
+       "printed": 8
+      },
+      {
+       "s": "QM",
+       "pdf": 9,
+       "printed": 9
+      },
+      {
+       "s": "QM",
+       "pdf": 10,
+       "printed": 10
       }
      ]
     }
@@ -336,6 +386,50 @@
       }
      ],
      "key": "school"
+    },
+    {
+     "id": "p5-maths-weekly-11",
+     "type": "mcq",
+     "q": "Week 1 quiz, model C: The number 0.741 = 7 tenths, 4 hundredths, ____ thousandths",
+     "options": [
+      "1",
+      "4",
+      "7",
+      "0.1"
+     ],
+     "answer": 0,
+     "card": 0,
+     "key": "school",
+     "why": "The school's model answer is 1. Work through the relevant explanation before trying again.",
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 5,
+       "printed": 5
+      }
+     ]
+    },
+    {
+     "id": "p5-maths-weekly-22",
+     "type": "mcq",
+     "q": "Week 2 quiz, model C: 4.126 > ____",
+     "options": [
+      "4.612",
+      "4.621",
+      "6.421",
+      "2.124"
+     ],
+     "answer": 3,
+     "card": 3,
+     "key": "school",
+     "why": "The school's model answer is 2.124. Work through the relevant explanation before trying again.",
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 10,
+       "printed": 10
+      }
+     ]
     }
    ]
   },
@@ -345,7 +439,7 @@
    "learn": [
     {
      "h": "Estimating sums and differences",
-     "html": "<p>The book names three estimation strategies:</p><ul><li><b>Front-end estimation:</b> keep only the whole-number (front) parts. 43.85 − 20.34 → 43 − 20 = 23.</li><li><b>Rounding:</b> round each number (to ones, tenths…) and then add or subtract. 43.85 − 20.34 → 44 − 20 = 24.</li><li><b>Benchmark decimals:</b> use easy numbers near the decimal, like 0.5 or 1.</li></ul>",
+     "html": "<p>The book names three estimation strategies:</p><ul><li><b>Front-end estimation:</b> keep only the whole-number (front) parts. 43.85 − 20.34 → 43 − 20 = 23.</li><li><b>Rounding:</b> round each number (to ones, tenths…) and then add or subtract. 43.85 − 20.34 → 44 − 20 = 24.</li><li><b>Benchmark decimals:</b> use easy numbers near the decimal, like 0.5 or 1.</li></ul><h4>School model: written practice</h4><p>Try on paper before opening each check. Do not use read-aloud before trying.</p><details><summary>Week 2 quiz, model A: Estimate 71.14 + 35.24 using the front-end strategy.</summary><p><b>Check:</b> 70 + 30 = 100 </p><small>Weekly school model, PDF page 8</small></details><details><summary>Week 2 quiz, model B: Estimate 73.14 + 12.23 using the front-end strategy.</summary><p><b>Check:</b> 70 + 10 = 80 </p><small>Weekly school model, PDF page 9</small></details><details><summary>Week 2 quiz, model C: Estimate 63.38 + 47.12 using the front-end strategy.</summary><p><b>Check:</b> 60 + 40 = 100 </p><small>Weekly school model, PDF page 10</small></details><details><summary>Week 4 quiz, model A: Estimate 9.34 − 7.81 by rounding to the nearest whole number.</summary><p><b>Check:</b> 9 − 8 = 1 </p><small>Weekly school model, PDF page 19</small></details><details><summary>Week 4 quiz, model B: Estimate 8.45 − 6.81 by rounding to the nearest tenth.</summary><p><b>Check:</b> 8.5 − 6.8 = 1.7 </p><small>Weekly school model, PDF page 20</small></details><details><summary>Week 4 quiz, model C: Estimate 7.62 − 4.46 by rounding to the nearest tenth.</summary><p><b>Check:</b> 7.6 − 4.5 = 3.1 </p><small>Weekly school model, PDF page 21</small></details>",
      "example": "<p>Book problem: Samar rode 34.99 km and then 4.01 km. Rounding: 35 + 4 = 39, so she is just short of her 40 km goal (exact: 39 km).</p>",
      "src": [
       {
@@ -367,12 +461,32 @@
        "s": "QM",
        "pdf": 20,
        "printed": 20
+      },
+      {
+       "s": "QM",
+       "pdf": 8,
+       "printed": 8
+      },
+      {
+       "s": "QM",
+       "pdf": 9,
+       "printed": 9
+      },
+      {
+       "s": "QM",
+       "pdf": 10,
+       "printed": 10
+      },
+      {
+       "s": "QM",
+       "pdf": 21,
+       "printed": 21
       }
      ]
     },
     {
      "h": "Adding and subtracting: line up the points",
-     "html": "<p>Write the numbers in columns with the <b>decimal points in a line</b>. Fill empty places with zeros so both numbers have the same number of decimal places. Then add or subtract from the right, regrouping like whole numbers, and bring the point straight down.</p>",
+     "html": "<p>Write the numbers in columns with the <b>decimal points in a line</b>. Fill empty places with zeros so both numbers have the same number of decimal places. Then add or subtract from the right, regrouping like whole numbers, and bring the point straight down.</p><h4>School model: written practice</h4><p>Try on paper before opening each check. Do not use read-aloud before trying.</p><details><summary>Week 3 quiz, model A: Which is smaller: 2.33 + 1.12 or 4.23?</summary><p><b>Check:</b> 2.33 + 1.12 = 3.45, so 2.33 + 1.12 is smaller. </p><small>Weekly school model, PDF page 13</small></details><details><summary>Week 3 quiz, model A: Find 6.34 − 2.03 and 8.536 − 5.304.</summary><p><b>Check:</b> 4.31 and 3.232 </p><small>Weekly school model, PDF page 13</small></details><details><summary>Week 3 quiz, model B: Which is greater: 5.34 − 4.12 or 0.96?</summary><p><b>Check:</b> 5.34 − 4.12 = 1.22, so 5.34 − 4.12 is greater. </p><small>Weekly school model, PDF page 14</small></details><details><summary>Week 3 quiz, model B: Find 3.51 + 4.42 and 5.273 + 3.031.</summary><p><b>Check:</b> 7.93 and 8.304 </p><small>Weekly school model, PDF page 14</small></details><details><summary>Week 3 quiz, model C: Which is smaller: 3.55 + 4.27 or 6.28?</summary><p><b>Check:</b> 3.55 + 4.27 = 7.82, so 6.28 is smaller. </p><small>Weekly school model, PDF page 15</small></details><details><summary>Week 3 quiz, model C: Find 8.54 − 3.04 and 9.26 − 2.34.</summary><p><b>Check:</b> 5.5 and 6.92 </p><small>Weekly school model, PDF page 15</small></details><details><summary>Week 4 quiz, model A: Find 4.874 − 2.694.</summary><p><b>Check:</b> 2.18 </p><small>Weekly school model, PDF page 19</small></details><details><summary>Week 4 quiz, model B: Find 0.745 − 0.582.</summary><p><b>Check:</b> 0.163 </p><small>Weekly school model, PDF page 20</small></details><details><summary>Week 4 quiz, model C: Find 5.348 − 3.517.</summary><p><b>Check:</b> 1.831 </p><small>Weekly school model, PDF page 21</small></details>",
      "example": "<p>6.3 + 2.05 → 6.30 + 2.05 = 8.35. &nbsp; 5.9 − 4.02 → 5.90 − 4.02 = 1.88.</p>",
      "src": [
       {
@@ -394,6 +508,26 @@
        "s": "QM",
        "pdf": 14,
        "printed": 14
+      },
+      {
+       "s": "QM",
+       "pdf": 15,
+       "printed": 15
+      },
+      {
+       "s": "QM",
+       "pdf": 19,
+       "printed": 19
+      },
+      {
+       "s": "QM",
+       "pdf": 20,
+       "printed": 20
+      },
+      {
+       "s": "QM",
+       "pdf": 21,
+       "printed": 21
       }
      ]
     },
@@ -416,7 +550,7 @@
     },
     {
      "h": "Story problems",
-     "html": "<p>Read the problem, decide whether you put together (add) or find the difference (subtract), estimate first, then calculate and check that the answer is close to your estimate.</p>",
+     "html": "<p>Read the problem, decide whether you put together (add) or find the difference (subtract), estimate first, then calculate and check that the answer is close to your estimate.</p><h4>School model: written practice</h4><p>Try on paper before opening each check. Do not use read-aloud before trying.</p><details><summary>Week 4 quiz, model A: Samy bought two silver rings of 5.845 g and 8.452 g. What is the total mass?</summary><p><b>Check:</b> 5.845 + 8.452 = 14.297 g </p><small>Weekly school model, PDF page 19</small></details>",
      "example": "<p>Book problem: Taha has 54.20 LE and his brother 45.75 LE. Estimate 54 + 46 = 100; exact 54.20 + 45.75 = 99.95 LE, so they are 0.05 LE short of the 100 LE box of apples.</p>",
      "src": [
       {
@@ -428,6 +562,11 @@
        "s": "BK",
        "pdf": 48,
        "printed": 40
+      },
+      {
+       "s": "QM",
+       "pdf": 19,
+       "printed": 19
       }
      ]
     }
@@ -652,6 +791,50 @@
       }
      ],
      "key": "school"
+    },
+    {
+     "id": "p5-maths-weekly-39",
+     "type": "mcq",
+     "q": "Week 4 quiz, model A: 45 thousandths − 23 thousandths = ____ thousandths",
+     "options": [
+      "12",
+      "22",
+      "34",
+      "68"
+     ],
+     "answer": 1,
+     "card": 2,
+     "key": "school",
+     "why": "The school's model answer is 22. Work through the relevant explanation before trying again.",
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 19,
+       "printed": 19
+      }
+     ]
+    },
+    {
+     "id": "p5-maths-weekly-48",
+     "type": "mcq",
+     "q": "Week 4 quiz, model C: 56 thousandths − 27 thousandths = ____ thousandths",
+     "options": [
+      "29",
+      "31",
+      "73",
+      "83"
+     ],
+     "answer": 0,
+     "card": 2,
+     "key": "school",
+     "why": "The school's model answer is 29. Work through the relevant explanation before trying again.",
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 21,
+       "printed": 21
+      }
+     ]
     }
    ]
   },
@@ -661,7 +844,7 @@
    "learn": [
     {
      "h": "Expressions, equations and variables",
-     "html": "<p>A <b>variable</b> is a letter that stands for an unknown number. An <b>equation</b> has an equals sign and two sides with the same value. To find the variable, use the <b>inverse</b> operation: subtraction undoes addition, division undoes multiplication.</p>",
+     "html": "<p>A <b>variable</b> is a letter that stands for an unknown number. An <b>equation</b> has an equals sign and two sides with the same value. To find the variable, use the <b>inverse</b> operation: subtraction undoes addition, division undoes multiplication.</p><h4>School model: written practice</h4><p>Try on paper before opening each check. Do not use read-aloud before trying.</p><details><summary>Week 5 quiz, model A: Write an equation: the sum of two numbers is 10 and one of them is 5.3.</summary><p><b>Check:</b> 5.3 + n = 10 </p><small>Weekly school model, PDF page 24</small></details><details><summary>Week 5 quiz, model A: One house is 35.5 m tall and another is 29.25 m tall. Write the equation for the difference in height.</summary><p><b>Check:</b> 35.5 − 29.25 = h </p><small>Weekly school model, PDF page 24</small></details><details><summary>Week 5 quiz, model B: Write an equation: the sum of two numbers is 11 and one of them is 7.5.</summary><p><b>Check:</b> p + 7.5 = 11 </p><small>Weekly school model, PDF page 25</small></details><details><summary>Week 5 quiz, model C: Write an equation: the sum of two numbers is 35 and one of them is 10.01.</summary><p><b>Check:</b> 10.01 + q = 35 </p><small>Weekly school model, PDF page 26</small></details>",
      "example": "<p>School quiz: if 45.6 + S = 100.01, then S = 100.01 − 45.6 = 54.41. Check: 45.6 + 54.41 = 100.01.</p>",
      "src": [
       {
@@ -678,6 +861,16 @@
        "s": "QM",
        "pdf": 24,
        "printed": 24
+      },
+      {
+       "s": "QM",
+       "pdf": 25,
+       "printed": 25
+      },
+      {
+       "s": "QM",
+       "pdf": 26,
+       "printed": 26
       }
      ]
     },
@@ -734,7 +927,7 @@
     },
     {
      "h": "Multiples and the least common multiple (L.C.M.)",
-     "html": "<p>Multiples of a number are what you get when you multiply it by 1, 2, 3 … A <b>common multiple</b> is in both lists; the <b>L.C.M.</b> is the smallest one.</p>",
+     "html": "<p>Multiples of a number are what you get when you multiply it by 1, 2, 3 … A <b>common multiple</b> is in both lists; the <b>L.C.M.</b> is the smallest one.</p><h4>School model: written practice</h4><p>Try on paper before opening each check. Do not use read-aloud before trying.</p><details><summary>Week 7 quiz, model A: Ahmed trains every 3 days and Osama every 4 days. They train together today. When do they next train together? GCF or LCM?</summary><p><b>Check:</b> LCM of 3 and 4 = 12, so after 12 days. </p><small>Weekly school model, PDF page 31</small></details>",
      "example": "<p>Multiples of 4: 4, 8, 12, 16, 20, <b>24</b>. Multiples of 6: 6, 12, 18, <b>24</b>. Common multiples: 12, 24 …; the L.C.M. is 12.</p>",
      "src": [
       {
@@ -751,6 +944,11 @@
        "s": "QM",
        "pdf": 32,
        "printed": 32
+      },
+      {
+       "s": "QM",
+       "pdf": 31,
+       "printed": 31
       }
      ]
     },
@@ -980,6 +1178,28 @@
       "2 × 2 × 2 × 3",
       "4 × 6"
      ]
+    },
+    {
+     "id": "p5-maths-weekly-58",
+     "type": "mcq",
+     "q": "Week 5 quiz, model C: The variable in the equation 10 − 0.5 = y + 3 is ____",
+     "options": [
+      "3",
+      "0.5",
+      "10",
+      "y"
+     ],
+     "answer": 3,
+     "card": 0,
+     "key": "school",
+     "why": "The school's model answer is y. Work through the relevant explanation before trying again.",
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 26,
+       "printed": 26
+      }
+     ]
     }
    ]
   },
@@ -989,7 +1209,7 @@
    "learn": [
     {
      "h": "The area model",
-     "html": "<p>Split each factor into tens and ones (place value), draw a rectangle with a box for each pair, multiply each box, then add all the boxes.</p><table><tr><th>×</th><th>50</th><th>8</th></tr><tr><th>40</th><td>2,000</td><td>320</td></tr><tr><th>2</th><td>100</td><td>16</td></tr></table>",
+     "html": "<p>Split each factor into tens and ones (place value), draw a rectangle with a box for each pair, multiply each box, then add all the boxes.</p><table><tr><th>×</th><th>50</th><th>8</th></tr><tr><th>40</th><td>2,000</td><td>320</td></tr><tr><th>2</th><td>100</td><td>16</td></tr></table><h4>School model: written practice</h4><p>Try on paper before opening each check. Do not use read-aloud before trying.</p><details><summary>Week 7 quiz, model C: Use an area model to find 26 × 234.</summary><p><b>Check:</b> 4000 + 600 + 80 + 1200 + 180 + 24 = 6084 </p><small>Weekly school model, PDF page 33</small></details>",
      "example": "<p>Book problem 58 × 42: 2,000 + 320 + 100 + 16 = 2,436.</p>",
      "src": [
       {
@@ -1001,24 +1221,44 @@
        "s": "BK",
        "pdf": 77,
        "printed": 69
+      },
+      {
+       "s": "QM",
+       "pdf": 33,
+       "printed": 33
       }
      ]
     },
     {
      "h": "The distributive property",
-     "html": "<p>You can split one factor into a sum and multiply each part: a × (b + c) = a × b + a × c.</p>",
+     "html": "<p>You can split one factor into a sum and multiply each part: a × (b + c) = a × b + a × c.</p><h4>School model: written practice</h4><p>Try on paper before opening each check. Do not use read-aloud before trying.</p><details><summary>Week 7 quiz, model A: Use the distributive property to find 92 × 83.</summary><p><b>Check:</b> (90 + 2) × (80 + 3) = 7200 + 270 + 160 + 6 = 7636 </p><small>Weekly school model, PDF page 31</small></details><details><summary>Week 7 quiz, model B: Use the distributive property to find 29 × 38.</summary><p><b>Check:</b> (20 + 9) × (30 + 8) = 600 + 160 + 270 + 72 = 1102 </p><small>Weekly school model, PDF page 32</small></details><details><summary>Week 7 quiz, model C: Use the distributive property to find 28 × 39.</summary><p><b>Check:</b> (20 + 8) × (30 + 9) = 600 + 180 + 240 + 72 = 1092 </p><small>Weekly school model, PDF page 33</small></details>",
      "example": "<p>Book example: 8 × 9 = 8 × (5 + 4) = 40 + 32 = 72. Also 37 × 24 = (20 × 30) + (20 × 7) + (4 × 30) + (4 × 7) = 600 + 140 + 120 + 28 = 888.</p>",
      "src": [
       {
        "s": "BK",
        "pdf": 77,
        "printed": 69
+      },
+      {
+       "s": "QM",
+       "pdf": 31,
+       "printed": 31
+      },
+      {
+       "s": "QM",
+       "pdf": 32,
+       "printed": 32
+      },
+      {
+       "s": "QM",
+       "pdf": 33,
+       "printed": 33
       }
      ]
     },
     {
      "h": "The standard algorithm",
-     "html": "<p>Multiply by the ones digit, then by the tens digit (write a 0 in the ones place first, because you are multiplying by tens), then add the two rows.</p>",
+     "html": "<p>Multiply by the ones digit, then by the tens digit (write a 0 in the ones place first, because you are multiplying by tens), then add the two rows.</p><h4>School model: written practice</h4><p>Try on paper before opening each check. Do not use read-aloud before trying.</p><details><summary>Week 8 quiz, model A: A worker works 128 hours a month. How many hours do 12 such workers work?</summary><p><b>Check:</b> 128 × 12 = 1536 hours </p><small>Weekly school model, PDF page 37</small></details><details><summary>Week 8 quiz, model A: Ahmed says 22 × 242 gives the same result as 44 × 121. Is he right?</summary><p><b>Check:</b> Yes: 22 × 242 = 5324 and 44 × 121 = 5324. </p><small>Weekly school model, PDF page 37</small></details><details><summary>Week 8 quiz, model B: 56 boxes weigh 135 kg each. What is the total weight?</summary><p><b>Check:</b> 56 × 135 = 7560 kg </p><small>Weekly school model, PDF page 38</small></details><details><summary>Week 8 quiz, model C: A notebook costs 18 pounds. How much do 275 notebooks cost?</summary><p><b>Check:</b> 18 × 275 = 4950 pounds </p><small>Weekly school model, PDF page 39</small></details>",
      "example": "<p>32 × 54: 32 × 4 = 128; 32 × 50 = 1,600; 128 + 1,600 = 1,728.</p>",
      "src": [
       {
@@ -1030,6 +1270,21 @@
        "s": "QM",
        "pdf": 31,
        "printed": 31
+      },
+      {
+       "s": "QM",
+       "pdf": 37,
+       "printed": 37
+      },
+      {
+       "s": "QM",
+       "pdf": 38,
+       "printed": 38
+      },
+      {
+       "s": "QM",
+       "pdf": 39,
+       "printed": 39
       }
      ]
     },
@@ -1256,7 +1511,7 @@
     },
     {
      "h": "Dividing with the area model",
-     "html": "<p>Take away easy chunks of the divisor (× 100, × 10, × 5 …) from the dividend and add the chunks up.</p>",
+     "html": "<p>Take away easy chunks of the divisor (× 100, × 10, × 5 …) from the dividend and add the chunks up.</p><h4>School model: written practice</h4><p>Try on paper before opening each check. Do not use read-aloud before trying.</p><details><summary>Week 9 quiz, model A: Find 9,180 ÷ 18 with the standard division algorithm.</summary><p><b>Check:</b> 510 </p><small>Weekly school model, PDF page 43</small></details><details><summary>Week 9 quiz, model A: 2,679 test papers go into files of 25 sheets. How many complete files, and how many sheets are left?</summary><p><b>Check:</b> 2679 ÷ 25 = 107 R 4: 107 complete files and 4 sheets left. </p><small>Weekly school model, PDF page 43</small></details><details><summary>Week 9 quiz, model B: Find 504 ÷ 14 with the standard division algorithm.</summary><p><b>Check:</b> 36 </p><small>Weekly school model, PDF page 44</small></details><details><summary>Week 9 quiz, model B: 2,520 copies of a book are shared equally among 36 libraries. How many does each get?</summary><p><b>Check:</b> 2520 ÷ 36 = 70 copies </p><small>Weekly school model, PDF page 44</small></details><details><summary>Week 9 quiz, model C: Find 5,490 ÷ 45 with the standard division algorithm.</summary><p><b>Check:</b> 122 </p><small>Weekly school model, PDF page 45</small></details><details><summary>Week 9 quiz, model C: 4,875 chocolates are packed in boxes of 24. How many full boxes, and how many pieces are left?</summary><p><b>Check:</b> 4875 ÷ 24 = 203 R 3: 203 full boxes and 3 pieces left. </p><small>Weekly school model, PDF page 45</small></details>",
      "example": "<p>935 ÷ 17: 17 × 50 = 850, leaving 85; 17 × 5 = 85. So 50 + 5 = 55.</p>",
      "src": [
       {
@@ -1268,6 +1523,16 @@
        "s": "QM",
        "pdf": 43,
        "printed": 43
+      },
+      {
+       "s": "QM",
+       "pdf": 44,
+       "printed": 44
+      },
+      {
+       "s": "QM",
+       "pdf": 45,
+       "printed": 45
       }
      ]
     },
@@ -1290,7 +1555,7 @@
     },
     {
      "h": "Division and multiplication are inverses",
-     "html": "<p>Every division fact has a matching multiplication fact. To divide 308 by 7, ask <q>What number times 7 gives 308?</q> (44). To check a division, multiply the quotient by the divisor.</p>",
+     "html": "<p>Every division fact has a matching multiplication fact. To divide 308 by 7, ask <q>What number times 7 gives 308?</q> (44). To check a division, multiply the quotient by the divisor.</p><h4>School model: written practice</h4><p>Try on paper before opening each check. Do not use read-aloud before trying.</p><details><summary>Week 9 quiz, model C: The book asks: if 954 ÷ 15 is 63, what is 15 × 63? Work out 15 × 63.</summary><p><b>Check:</b> 15 × 63 = 945. The book prints 954, but 954 ÷ 15 is 63.6, so its first line has a slip. </p><small>Weekly school model, PDF page 45</small></details>",
      "example": "<p>School quiz: if 71 × 83 = 5,893, then 5,893 ÷ 71 = 83.</p>",
      "src": [
       {
@@ -1302,6 +1567,11 @@
        "s": "QM",
        "pdf": 44,
        "printed": 44
+      },
+      {
+       "s": "QM",
+       "pdf": 45,
+       "printed": 45
       }
      ]
     }
@@ -1513,7 +1783,7 @@
    "learn": [
     {
      "h": "Multiplying by powers of ten",
-     "html": "<p>× 10, × 100, × 1,000: the digits move 1, 2 or 3 places to the <b>left</b> (the number gets bigger). × 0.1, × 0.01, × 0.001: the digits move 1, 2 or 3 places to the <b>right</b> (the number gets smaller).</p>",
+     "html": "<p>× 10, × 100, × 1,000: the digits move 1, 2 or 3 places to the <b>left</b> (the number gets bigger). × 0.1, × 0.01, × 0.001: the digits move 1, 2 or 3 places to the <b>right</b> (the number gets smaller).</p><h4>School model: written practice</h4><p>Try on paper before opening each check. Do not use read-aloud before trying.</p><details><summary>Week 11 quiz, model A: How does the decimal point move when you multiply 3.5 × 10?</summary><p><b>Check:</b> One place to the right: 35. </p><small>Weekly school model, PDF page 52</small></details><details><summary>Week 11 quiz, model A: Find 1,000 × 4.25.</summary><p><b>Check:</b> 4250 </p><small>Weekly school model, PDF page 52</small></details><details><summary>Week 11 quiz, model B: Find 6.325 × 100.</summary><p><b>Check:</b> 632.5 </p><small>Weekly school model, PDF page 53</small></details><details><summary>Week 11 quiz, model C: How does the decimal point move when you multiply 5.81 × 0.01?</summary><p><b>Check:</b> Two places to the left: 0.0581. </p><small>Weekly school model, PDF page 54</small></details>",
      "example": "<p>Manal's pencil is 15.2 cm: × 10 = 152 cm, × 100 = 1,520 cm. School card: 14.5 × 0.01 = 0.145, × 0.1 = 1.45, × 10 = 145, × 100 = 1,450.</p>",
      "src": [
       {
@@ -1530,6 +1800,21 @@
        "s": "QM",
        "pdf": 46,
        "printed": 46
+      },
+      {
+       "s": "QM",
+       "pdf": 52,
+       "printed": 52
+      },
+      {
+       "s": "QM",
+       "pdf": 53,
+       "printed": 53
+      },
+      {
+       "s": "QM",
+       "pdf": 54,
+       "printed": 54
       }
      ]
     },
@@ -1557,7 +1842,7 @@
     },
     {
      "h": "Decimal × decimal",
-     "html": "<p>Multiply the digits, then count the decimal places in <b>both</b> factors together. Tenths × tenths = hundredths.</p>",
+     "html": "<p>Multiply the digits, then count the decimal places in <b>both</b> factors together. Tenths × tenths = hundredths.</p><h4>School model: written practice</h4><p>Try on paper before opening each check. Do not use read-aloud before trying.</p><details><summary>Week 12 quiz, model A: Find 1.243 × 2.5.</summary><p><b>Check:</b> 3.1075 </p><small>Weekly school model, PDF page 58</small></details><details><summary>Week 12 quiz, model B: Find 3.125 × 2.7.</summary><p><b>Check:</b> 8.4375 </p><small>Weekly school model, PDF page 59</small></details>",
      "example": "<p>0.7 × 0.7: 7 × 7 = 49, two decimal places → 0.49. &nbsp; 0.4 × 0.9 = 0.36.</p>",
      "src": [
       {
@@ -1574,12 +1859,22 @@
        "s": "QM",
        "pdf": 52,
        "printed": 52
+      },
+      {
+       "s": "QM",
+       "pdf": 58,
+       "printed": 58
+      },
+      {
+       "s": "QM",
+       "pdf": 59,
+       "printed": 59
       }
      ]
     },
     {
      "h": "Metric units as decimals",
-     "html": "<p>Length: 1 m = 100 cm = 1,000 mm; 1 km = 1,000 m. Mass: 1 kg = 1,000 g. Capacity: 1 L = 1,000 mL. To go to a <b>bigger</b> unit, divide (point moves left); to a <b>smaller</b> unit, multiply (point moves right).</p>",
+     "html": "<p>Length: 1 m = 100 cm = 1,000 mm; 1 km = 1,000 m. Mass: 1 kg = 1,000 g. Capacity: 1 L = 1,000 mL. To go to a <b>bigger</b> unit, divide (point moves left); to a <b>smaller</b> unit, multiply (point moves right).</p><h4>School model: written practice</h4><p>Try on paper before opening each check. Do not use read-aloud before trying.</p><details><summary>Week 12 quiz, model A: Adel is 182 cm tall and his brother is 0.52 m shorter. How tall is his brother?</summary><p><b>Check:</b> 182 × 0.01 = 1.82 m; 1.82 − 0.52 = 1.3 m </p><small>Weekly school model, PDF page 58</small></details><details><summary>Week 12 quiz, model C: Adam is 179 cm tall and his brother is 0.45 m shorter. How tall is his brother?</summary><p><b>Check:</b> 1.79 − 0.45 = 1.34 m </p><small>Weekly school model, PDF page 60</small></details><details><summary>Week 15 quiz, model A: Munir cycles 38.7 km in one hour. How many meters does he cover in a minute?</summary><p><b>Check:</b> 38.7 × 1000 = 38700 m; 38700 ÷ 60 = 645 m in a minute </p><small>Weekly school model, PDF page 73</small></details><details><summary>Week 15 quiz, model B: Munir cycles 42.6 km in three hours at the same rate. How many meters does he cover in a minute?</summary><p><b>Check:</b> 42.6 ÷ 3 = 14.2 km an hour; 14.2 × 1000 = 14200 m; 14200 ÷ 60 = 236.7 m in a minute. The book writes &#x27;meters / hour&#x27;, which is a slip: it is per minute. (rounded to one decimal place)</p><small>Weekly school model, PDF page 74</small></details><details><summary>Week 15 quiz, model C: Mohamed cycles 42.4 km in 4 hours at the same rate. How many meters does he cover in a minute?</summary><p><b>Check:</b> 42.4 ÷ 4 = 10.6 km an hour; 10.6 × 1000 = 10600 m; 10600 ÷ 60 = 176.7 m in a minute (rounded to one decimal place)</p><small>Weekly school model, PDF page 75</small></details>",
      "example": "<p>Book example: 357 cm = 3.57 m (357 ÷ 100). School quiz: 0.3 kg = 300 g; 5,125 mL = 5.125 L; 278.5 m = 0.2785 km.</p>",
      "src": [
       {
@@ -1601,6 +1896,26 @@
        "s": "QM",
        "pdf": 65,
        "printed": 65
+      },
+      {
+       "s": "QM",
+       "pdf": 60,
+       "printed": 60
+      },
+      {
+       "s": "QM",
+       "pdf": 73,
+       "printed": 73
+      },
+      {
+       "s": "QM",
+       "pdf": 74,
+       "printed": 74
+      },
+      {
+       "s": "QM",
+       "pdf": 75,
+       "printed": 75
       }
      ]
     }
@@ -1825,6 +2140,116 @@
       }
      ],
      "key": "school"
+    },
+    {
+     "id": "p5-maths-weekly-109",
+     "type": "mcq",
+     "q": "Week 12 quiz, model B: 0.7 kg = ____ g",
+     "options": [
+      "700",
+      "7",
+      "7,000",
+      "70"
+     ],
+     "answer": 0,
+     "card": 3,
+     "key": "school",
+     "why": "The school's model answer is 700. Work through the relevant explanation before trying again.",
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 59,
+       "printed": 59
+      }
+     ]
+    },
+    {
+     "id": "p5-maths-weekly-110",
+     "type": "mcq",
+     "q": "Week 12 quiz, model B: 3,745 mL = ____ liters",
+     "options": [
+      "3.745",
+      "37.45",
+      "0.3745",
+      "374.5"
+     ],
+     "answer": 0,
+     "card": 3,
+     "key": "school",
+     "why": "The school's model answer is 3.745. Work through the relevant explanation before trying again.",
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 59,
+       "printed": 59
+      }
+     ]
+    },
+    {
+     "id": "p5-maths-weekly-112",
+     "type": "mcq",
+     "q": "Week 12 quiz, model C: 0.4 kg = ____ g",
+     "options": [
+      "4000",
+      "4",
+      "40",
+      "400"
+     ],
+     "answer": 3,
+     "card": 3,
+     "key": "school",
+     "why": "The school's model answer is 400. Work through the relevant explanation before trying again.",
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 60,
+       "printed": 60
+      }
+     ]
+    },
+    {
+     "id": "p5-maths-weekly-113",
+     "type": "mcq",
+     "q": "Week 12 quiz, model C: 6,725 mL = ____ liters",
+     "options": [
+      "67.25",
+      "6.725",
+      "672.5",
+      "0.6725"
+     ],
+     "answer": 1,
+     "card": 3,
+     "key": "school",
+     "why": "The school's model answer is 6.725. Work through the relevant explanation before trying again.",
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 60,
+       "printed": 60
+      }
+     ]
+    },
+    {
+     "id": "p5-maths-weekly-122",
+     "type": "mcq",
+     "q": "Week 13 quiz, model C: 1472 mL = ____ liters",
+     "options": [
+      "1,472",
+      "1.472",
+      "14.72",
+      "147.2"
+     ],
+     "answer": 1,
+     "card": 3,
+     "key": "school",
+     "why": "The school's model answer is 1.472. Work through the relevant explanation before trying again.",
+     "src": [
+      {
+       "s": "QM",
+       "pdf": 66,
+       "printed": 66
+      }
+     ]
     }
    ]
   },
@@ -1834,7 +2259,7 @@
    "learn": [
     {
      "h": "Dividing by powers of ten",
-     "html": "<p>÷ 10, ÷ 100, ÷ 1,000: digits move 1, 2, 3 places to the <b>right</b> (smaller). ÷ 0.1, ÷ 0.01, ÷ 0.001: digits move to the <b>left</b> (bigger): dividing by 0.1 is the same as multiplying by 10.</p>",
+     "html": "<p>÷ 10, ÷ 100, ÷ 1,000: digits move 1, 2, 3 places to the <b>right</b> (smaller). ÷ 0.1, ÷ 0.01, ÷ 0.001: digits move to the <b>left</b> (bigger): dividing by 0.1 is the same as multiplying by 10.</p><h4>School model: written practice</h4><p>Try on paper before opening each check. Do not use read-aloud before trying.</p><details><summary>Week 13 quiz, model A: Find 36.527 ÷ 0.1.</summary><p><b>Check:</b> 365.27 </p><small>Weekly school model, PDF page 64</small></details>",
      "example": "<p>Book: 2,500 ÷ 100 = 25; 2,500 ÷ 0.1 = 25,000. 5.7 ÷ 0.1 = 57; 5.7 ÷ 100 = 0.057.</p>",
      "src": [
       {
@@ -1846,24 +2271,44 @@
        "s": "BK",
        "pdf": 121,
        "printed": 113
+      },
+      {
+       "s": "QM",
+       "pdf": 64,
+       "printed": 64
       }
      ]
     },
     {
      "h": "Decimal ÷ whole number",
-     "html": "<p>Divide as usual and put the point in the quotient straight above the point in the dividend. If there is a remainder, add a 0 after the point and keep dividing.</p>",
+     "html": "<p>Divide as usual and put the point in the quotient straight above the point in the dividend. If there is a remainder, add a 0 after the point and keep dividing.</p><h4>School model: written practice</h4><p>Try on paper before opening each check. Do not use read-aloud before trying.</p><details><summary>Week 13 quiz, model A: Find 585.9 ÷ 30.</summary><p><b>Check:</b> 19.53 </p><small>Weekly school model, PDF page 64</small></details><details><summary>Week 13 quiz, model B: Find 230 ÷ 20.</summary><p><b>Check:</b> 11.5 </p><small>Weekly school model, PDF page 65</small></details><details><summary>Week 13 quiz, model C: Find 1362.5 ÷ 50.</summary><p><b>Check:</b> 27.25 </p><small>Weekly school model, PDF page 66</small></details>",
      "example": "<p>Book problem: 150 m of wire in 40 equal parts: 150 ÷ 40 = 3.75 m. &nbsp; 4.5 m in 30 pieces: 4.5 ÷ 30 = 0.15 m.</p>",
      "src": [
       {
        "s": "BK",
        "pdf": 124,
        "printed": 116
+      },
+      {
+       "s": "QM",
+       "pdf": 64,
+       "printed": 64
+      },
+      {
+       "s": "QM",
+       "pdf": 65,
+       "printed": 65
+      },
+      {
+       "s": "QM",
+       "pdf": 66,
+       "printed": 66
       }
      ]
     },
     {
      "h": "Decimal ÷ decimal: make the divisor whole",
-     "html": "<p>Multiply the divisor <b>and</b> the dividend by the same power of ten (10, 100 …) until the divisor is a whole number. The quotient does not change. Then divide.</p>",
+     "html": "<p>Multiply the divisor <b>and</b> the dividend by the same power of ten (10, 100 …) until the divisor is a whole number. The quotient does not change. Then divide.</p><h4>School model: written practice</h4><p>Try on paper before opening each check. Do not use read-aloud before trying.</p><details><summary>Week 14 quiz, model A: Hana shares 4.8 liters of water into cups of 0.6 liters. How many cups?</summary><p><b>Check:</b> 4.8 ÷ 0.6 = 48 ÷ 6 = 8 cups </p><small>Weekly school model, PDF page 70</small></details>",
      "example": "<p>Book: 26.4 ÷ 2.2 → 264 ÷ 22 = 12. &nbsp; 99 ÷ 0.4 → 990 ÷ 4 = 247.5. The book's error analysis: 77.43 ÷ 0.3 is <b>not</b> 7.743 ÷ 3; it is 774.3 ÷ 3 = 258.1.</p>",
      "src": [
       {
@@ -1875,6 +2320,11 @@
        "s": "BK",
        "pdf": 127,
        "printed": 119
+      },
+      {
+       "s": "QM",
+       "pdf": 70,
+       "printed": 70
       }
      ]
     }
@@ -2057,7 +2507,7 @@
    "learn": [
     {
      "h": "The order of operations",
-     "html": "<p>The book's order:</p><ol><li>Work inside <b>parentheses ( )</b> first, then inside <b>brackets [ ]</b>.</li><li>Then <b>multiply or divide</b>, from left to right.</li><li>Then <b>add or subtract</b>, from left to right.</li></ol>",
+     "html": "<p>The book's order:</p><ol><li>Work inside <b>parentheses ( )</b> first, then inside <b>brackets [ ]</b>.</li><li>Then <b>multiply or divide</b>, from left to right.</li><li>Then <b>add or subtract</b>, from left to right.</li></ol><h4>School model: written practice</h4><p>Try on paper before opening each check. Do not use read-aloud before trying.</p><details><summary>Week 14 quiz, model A: Find the value of 64 ÷ 0.32 + 0.1 × 3.2.</summary><p><b>Check:</b> 200.32 </p><small>Weekly school model, PDF page 70</small></details><details><summary>Week 14 quiz, model B: Find the value of (30 + 23.29) × 10 − 4.1.</summary><p><b>Check:</b> 528.8 </p><small>Weekly school model, PDF page 71</small></details><details><summary>Week 14 quiz, model C: Find the value of 48 ÷ 0.24 + 0.1 × 2.5.</summary><p><b>Check:</b> 200.25 </p><small>Weekly school model, PDF page 72</small></details>",
      "example": "<p>School card: 15 ÷ 5 × 3 + 4 → 3 × 3 + 4 → 9 + 4 = 13. &nbsp; (6 − 5) × 7 + 2 → 1 × 7 + 2 = 9.</p>",
      "src": [
       {
@@ -2079,12 +2529,27 @@
        "s": "QM",
        "pdf": 68,
        "printed": 68
+      },
+      {
+       "s": "QM",
+       "pdf": 70,
+       "printed": 70
+      },
+      {
+       "s": "QM",
+       "pdf": 71,
+       "printed": 71
+      },
+      {
+       "s": "QM",
+       "pdf": 72,
+       "printed": 72
       }
      ]
     },
     {
      "h": "How parentheses change the answer",
-     "html": "<p>Parentheses tell you to do that part first, even if it is an addition. The same numbers can give different answers.</p>",
+     "html": "<p>Parentheses tell you to do that part first, even if it is an addition. The same numbers can give different answers.</p><h4>School model: written practice</h4><p>Try on paper before opening each check. Do not use read-aloud before trying.</p><details><summary>Week 15 quiz, model A: Write the expression and find its value: subtract 3.1 from 4.62, then multiply the result by 2.</summary><p><b>Check:</b> (4.62 − 3.1) × 2 = 1.52 × 2 = 3.04 </p><small>Weekly school model, PDF page 73</small></details><details><summary>Week 15 quiz, model B: Write the expression and find its value: add 6.25 and 7.75, then divide the result by 7.</summary><p><b>Check:</b> (6.25 + 7.75) ÷ 7 = 14 ÷ 7 = 2 </p><small>Weekly school model, PDF page 74</small></details><details><summary>Week 15 quiz, model C: Write the expression and find its value: subtract 2.3 from 4.7, then divide the result by 2.</summary><p><b>Check:</b> (4.7 − 2.3) ÷ 2 = 2.4 ÷ 2 = 1.2 </p><small>Weekly school model, PDF page 75</small></details>",
      "example": "<p>1.3 + 3.43 × 8 − 2.02: multiply first, 3.43 × 8 = 27.44, then 1.3 + 27.44 − 2.02 = 26.72. &nbsp; (1.3 + 3.43) × 8 − 2.02: brackets first, 4.73 × 8 = 37.84, then 37.84 − 2.02 = 35.82.</p>",
      "src": [
       {
@@ -2101,12 +2566,17 @@
        "s": "QM",
        "pdf": 74,
        "printed": 74
+      },
+      {
+       "s": "QM",
+       "pdf": 75,
+       "printed": 75
       }
      ]
     },
     {
      "h": "Patterns and rules",
-     "html": "<p>A pattern's <b>rule</b> tells you what to do to each input to get its output. Write it with a variable, like n + 3 or n × 7. Check that the rule works for every pair, not just one.</p>",
+     "html": "<p>A pattern's <b>rule</b> tells you what to do to each input to get its output. Write it with a variable, like n + 3 or n × 7. Check that the rule works for every pair, not just one.</p><h4>School model: written practice</h4><p>Try on paper before opening each check. Do not use read-aloud before trying.</p><details><summary>Week 15 quiz, model A: Kamal says the rule of the pattern 4, 8, 16, 32, 64 is n + 4. Is he right?</summary><p><b>Check:</b> No, the rule is n × 2. </p><small>Weekly school model, PDF page 73</small></details><details><summary>Week 15 quiz, model C: Waleed says the rule of the pattern 3, 6, 12, 24, 48 is n + 3. Is he right?</summary><p><b>Check:</b> No, the rule is n × 2. </p><small>Weekly school model, PDF page 75</small></details>",
      "example": "<p>Book: inputs 4, 5 give 28, 35 → rule n × 7. Rule n + 3 with input 12 gives 15.</p>",
      "src": [
       {
@@ -2123,6 +2593,11 @@
        "s": "QM",
        "pdf": 73,
        "printed": 73
+      },
+      {
+       "s": "QM",
+       "pdf": 75,
+       "printed": 75
       }
      ]
     }
@@ -2337,6 +2812,10 @@
   {
    "href": "decimal-lab-october-2026.html",
    "label": "Decimal lab (October)"
+  },
+  {
+   "href": "../M01-primary-5-math-term-1-assessments-model-answers-zakroly.pdf",
+   "label": "Original weekly assessments and model answers (school)"
   }
  ]
 }
