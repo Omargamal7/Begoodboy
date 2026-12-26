@@ -1,0 +1,62 @@
+name: Inline essay model regression
+on:
+  pull_request:
+    paths:
+      - 'tools/source/explained/g6-english.json'
+      - 'grade-6/english/packs/mid-year-explained.html'
+      - '.github/workflows/inline-essay.yml'
+permissions:
+  contents: read
+jobs:
+  essay:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /grade-6/english/packs/mid-year-explained.html
+            /grade-6/english/B06-grade-6-writing-booklet-first-term-2026-2027.pdf.md
+            /.claude/skills/playwright-skill/package*.json
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci --prefix .claude/skills/playwright-skill --no-audit --no-fund
+      - env:
+          NODE_PATH: ${{ github.workspace }}/.claude/skills/playwright-skill/node_modules
+        run: |
+          node <<'NODE'
+          const {chromium}=require('playwright');
+          const fs=require('node:fs');
+          const assert=require('node:assert/strict');
+          (async()=>{
+            const browser=await chromium.launch({headless:true,executablePath:'/usr/bin/google-chrome'});
+            try{
+              const html='grade-6/english/packs/mid-year-explained.html';
+              const input=fs.readFileSync('grade-6/english/B06-grade-6-writing-booklet-first-term-2026-2027.pdf.md','utf8');
+              const expected=input.split('## PDF page 34\n')[1].split('## PDF page 35')[0].trim().replace(/\n\s*32\s*$/,'').trim().split(/\n\s*\n/).map(p=>p.split('\n').map(x=>x.trim()).join(' '));
+              assert.equal(expected.length,5);
+              for(const [width,height] of [[360,640],[412,915],[601,962],[962,601],[1366,768]]){
+                const context=await browser.newContext({viewport:{width,height}});
+                const page=await context.newPage();
+                const errors=[];
+                page.on('pageerror',e=>errors.push(e.message));
+                await page.route('**/*',route=>route.request().url()==='http://study-hub.test/'+html ? route.fulfill({path:html,contentType:'text/html'}) : route.abort());
+                await page.goto('http://study-hub.test/'+html);
+                await page.locator('#tab-essay').click();
+                const summary=page.locator('#panel-essay summary').filter({hasText:'Read the original school booklet model here'});
+                assert.equal(await summary.count(),1);
+                await summary.click();
+                const pane=summary.locator('xpath=..');
+                assert.ok(await pane.evaluate(e=>e.open));
+                assert.equal(await pane.locator('h4').innerText(),expected[0]);
+                assert.deepEqual((await pane.locator(':scope > p').allTextContents()).slice(0,4),expected.slice(1));
+                assert.match(await pane.locator('a').getAttribute('href'),/\.pdf#page=34$/);
+                assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+                assert.equal(errors.length,0);
+                await context.close();
+                console.log(width+'×'+height+' actual essay tab and exact four paragraphs passed');
+              }
+            } finally {await browser.close();}
+          })().catch(e=>{console.error(e); process.exitCode=1;});
+          NODE
