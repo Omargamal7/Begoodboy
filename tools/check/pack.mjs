@@ -126,6 +126,93 @@ try {
           // Regression: click the actual explanation-card read-aloud control.
           // These two packs exercise the shared template without slowing every page.
           if(relative==='grade-5/english/packs/mid-year-explained.html'||relative==='grade-6/english/packs/mid-year-explained.html'){
+            // Confirmed exam Visual Recap maps: actual shortcuts, all maps at phone/tablet/laptop
+            // widths, both colour themes, and unchanged first-attempt practice semantics.
+            // Test only these two packs, once per run, before the existing speech check.
+            if(width===390){
+              const gradeNo=relative.startsWith('grade-5/')?5:6;
+              const input=JSON.parse(fs.readFileSync('tools/source/explained/g'+gradeNo+'-english.json','utf8'));
+              const dataMatch=fs.readFileSync(file,'utf8').match(/var DATA=(.*?);\n/);
+              if(!dataMatch) throw Error(file+' missing generated study data');
+              const data=JSON.parse(dataMatch[1]);
+              const mapCounts=gradeNo===5?{fiction:4,vocabulary:1,writing:4}:{nonfiction:3,'grammar-tenses':2,'grammar-sentences':3,essay:3};
+              for(const t of input.tabs){
+                const built=data.tabs.find(x=>x.id===t.id);
+                if(!built||t.learn.length!==built.cards.length||t.learn.some((c,i)=>c.html!==built.cards[i].html))
+                  throw Error(file+' source/generated Learn card mismatch '+t.id);
+              }
+              for(const [w,h] of [[360,640],[412,915],[601,962],[962,601],[1366,768]]){
+                await page.setViewportSize({width:w,height:h});
+                for(const dark of [false,true]){
+                  if(await page.locator('body').evaluate(e=>e.classList.contains('dark'))!==dark)
+                    await page.locator('#theme').click();
+                  for(const [id,n] of Object.entries(mapCounts)){
+                    await page.locator('#tab-start').click();
+                    const index=input.tabs.findIndex(t=>t.id===id)+1;
+                    const shortcut=page.locator('[aria-label="Confirmed exam revision shortcuts"] button[data-goto="'+index+'"]');
+                    await shortcut.click();
+                    const panel=page.locator('#panel-'+id);
+                    if(!await panel.isVisible()||await page.locator('#tab-'+id).getAttribute('aria-selected')!=='true')
+                      throw Error(file+' incorrect confirmed exam shortcut '+id);
+                    const maps=panel.locator('figure[data-study-map="true"]');
+                    if(await maps.count()!==n) throw Error(file+' visual map count mismatch '+id);
+                    const problem=await maps.evaluateAll(figures=>{
+                      for(const f of figures){
+                        const r=f.getBoundingClientRect();
+                        if(r.width<100||r.height<100||f.scrollWidth>f.clientWidth+1)
+                          return 'figure overflows or collapsed';
+                        const cap=f.querySelector('figcaption');
+                        if(!cap||cap.textContent.trim().length<18) return 'missing visual recap caption';
+                        const nodes=f.querySelectorAll('div[style*="min-width:0"]');
+                        if(nodes.length<2) return 'map has fewer than two concept nodes';
+                        for(const node of nodes){
+                          const b=node.getBoundingClientRect();
+                          if(b.width<80||b.left<r.left-1||b.right>r.right+1||node.scrollWidth>node.clientWidth+1||!node.textContent.trim())
+                            return 'concept node out of bounds or empty';
+                        }
+                        for(const svg of f.querySelectorAll('svg')){
+                          const b=svg.getBoundingClientRect();
+                          if(b.width<100||b.height<35||b.left<r.left-1||b.right>r.right+1)
+                            return 'SVG out of figure bounds';
+                        }
+                      }
+                      return document.documentElement.scrollWidth>innerWidth+1?'page sideways scrolling':'';
+                    });
+                    if(problem) throw Error(file+' '+id+' width '+w+' '+(dark?'dark':'light')+' '+problem);
+                  }
+                }
+              }
+              await page.setViewportSize({width:360,height:640});
+              const id=gradeNo===5?'fiction':'nonfiction',t=input.tabs.find(x=>x.id===id);
+              await page.locator('#tab-start').click();
+              await page.locator('[aria-label="Confirmed exam revision shortcuts"] button[data-goto="'+(input.tabs.indexOf(t)+1)+'"]').click();
+              const practice=page.locator('#practice-'+id),check=practice.getByRole('button',{name:'Check my answer',exact:true});
+              await page.locator('#panel-'+id+' .jump').click();
+              const answer=q=>q.type==='tf'?(q.answer?0:1):q.answer;
+              const first=answer(t.quiz[0]),wrong=(first+1)%data.tabs.find(x=>x.id===id).quiz[0].options.length;
+              await practice.locator('.opts button').nth(wrong).click();
+              await check.click();
+              if(!await practice.locator('.feedback.no .why').isVisible()) throw Error(file+' wrong feedback did not explain');
+              await practice.getByRole('button',{name:'Go back to the lesson card',exact:true}).click();
+              await practice.getByRole('button',{name:'Try this question again',exact:true}).click();
+              await practice.locator('.opts button').nth(first).click();
+              await check.click();
+              if(!await practice.locator('.feedback.ok .why').isVisible()) throw Error(file+' retry feedback did not explain');
+              await practice.getByRole('button',{name:'Next question',exact:true}).click();
+              await practice.locator('.opts button').nth(answer(t.quiz[1])).click();
+              await check.click();
+              if(!await practice.locator('.feedback.ok .why').isVisible()) throw Error(file+' first-time correct feedback did not explain');
+              await page.reload();
+              const saved=await page.evaluate(key=>JSON.parse(localStorage.getItem(key)),data.key);
+              if(!saved||saved.first[t.quiz[0].id]?.c!==wrong||saved.first[t.quiz[0].id]?.ok!==false||saved.first[t.quiz[1].id]?.ok!==true||
+                 saved.pos[id]!==1||await page.locator('#tab-'+id).getAttribute('aria-selected')!=='true'||
+                 !await page.locator('#practice-'+id+' .qcount').textContent().then(s=>s.includes('Question 2 of')))
+                throw Error(file+' first-attempt / position persistence failed');
+              console.log(file+': '+Object.values(mapCounts).reduce((a,b)=>a+b,0)+' source-matched maps, all exam shortcuts, 5 widths x 2 themes, wrong/retry/right/reload passed');
+              await page.evaluate(key=>localStorage.removeItem(key),data.key);
+              await page.setViewportSize({width,height});
+              await page.reload();
+            }
             await page.getByRole('tab').nth(1).click();
             const card=page.locator('article.card:visible').first();
             await card.waitFor();
