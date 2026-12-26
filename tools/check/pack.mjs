@@ -208,6 +208,48 @@ try {
             const missing=expected.filter(src=>!scripts.includes(src));
             if(missing.length) throw Error('Homepage is missing lesson scripts: '+missing.join(', '));
           }
+          // Grade 6 optional visual atlas: original checklist and engine remain authoritative.
+          if(width===390&&relative==='grade-6/science/packs/term-1-study-route.html'){
+            const key='begoodboy:science:grade6:route-2026', route=page.locator('details.visual-recap');
+            if(await route.count()!==13||await page.locator('input[data-id]').count()!==22)throw Error(file+' route counts changed');
+            const first=page.locator('input[data-id="grade6-science-t1-l2"]');
+            await first.check();await page.reload();
+            if(!await first.isChecked()||!(await page.locator('#progress').textContent()).includes('1 of 22'))throw Error(file+' old checklist lost');
+            for(const [w,h] of [[360,640],[412,915],[601,962],[962,601],[1366,768]]){
+              await page.setViewportSize({width:w,height:h});
+              for(const theme of ['light','dark']){
+                await page.emulateMedia({colorScheme:theme});
+                for(let i=0;i<13;i++){
+                  const d=route.nth(i), summary=d.locator('summary');
+                  if(!await d.evaluate(e=>e.open))await summary.click();
+                  const f=d.locator('figure[data-teaching-visual]');
+                  if(!await f.isVisible()||!(await f.getAttribute('data-source-page'))?.startsWith('B:')||
+                     await f.getAttribute('data-verified-by')!=='image')throw Error(file+' route visual missing');
+                  const issue=await f.evaluate(e=>{
+                    const b=e.getBoundingClientRect();
+                    if(b.width<120||b.height<80||b.left<0||b.right>innerWidth+1||e.scrollWidth>e.clientWidth+1||
+                      !e.querySelector('figcaption')?.textContent.trim()||document.documentElement.scrollWidth>innerWidth+1)return 'figure bounds/caption';
+                    for(const s of e.querySelectorAll('svg')){
+                      const r=s.getBoundingClientRect();if(r.width<100||r.height<50||r.left<b.left-1||r.right>b.right+1)return 'SVG bounds';
+                    }
+                    return '';
+                  });
+                  if(issue)throw Error(file+' '+w+' '+theme+' '+issue);
+                }
+                await route.first().locator('summary').focus();await page.keyboard.press('Enter');
+                if(await route.first().evaluate(e=>e.open))throw Error(file+' keyboard recap disclosure failed');
+              }
+            }
+            await page.emulateMedia({colorScheme:'light'});
+            await page.setViewportSize({width:360,height:640});
+            await page.locator('a[href="../../../index.html#grade6-science-t1-l2"]').click();
+            await page.waitForURL(origin+'/index.html#grade6-science-t1-l2');
+            await page.locator('#app #sit-1').waitFor({state:'visible',timeout:8000});
+            await page.goBack();if(!await first.isChecked())throw Error(file+' engine round trip lost checklist');
+            await page.evaluate(k=>localStorage.removeItem(k),key);
+            await page.setViewportSize({width,height});await page.reload();
+            console.log(file+': 13 source-matched optional visual recaps, 5 widths x 2 themes, keyboard disclosure, unchanged 22-check checklist and actual engine route roundtrip passed');
+          }
           // Shared explained-pack design: every actual part opens from the compact selector.
           // Exercise all canonical template outputs at five sizes and both themes without
           // changing score/answer state. Existing focused answer and speech regressions follow.
@@ -314,12 +356,22 @@ try {
             }
 
             const visualCount=data.tabs.reduce((n,t)=>n+t.cards.reduce((m,c)=>m+Array.from((c.html+c.example).matchAll(/data-teaching-visual="/g)).length,0),0);
-            if(relative==='grade-5/mathematics/packs/term-1-explained.html'||relative==='grade-6/mathematics/packs/term-1-explained.html'){
-              const expected=relative.startsWith('grade-5/')?14:12;
-              if(visualCount!==expected)throw Error(file+' unexpected Maths visual count');
-              const ti=data.tabs.findIndex(t=>t.quiz.some((q,i)=>i<t.quiz.length-1&&q.card!=null&&t.cards[q.card].example.includes('data-teaching-visual=')));
+            if(relative==='grade-5/mathematics/packs/term-1-explained.html'||relative==='grade-6/mathematics/packs/term-1-explained.html'||relative==='grade-5/science/packs/term-1-explained.html'){
+              const science=relative==='grade-5/science/packs/term-1-explained.html';
+              const expected=science?16:relative.startsWith('grade-5/')?14:12;
+              if(science){
+                if(data.tabs.some(t=>t.cards.some(c=>c.html.includes('>undefined</details>'))))throw Error(file+' malformed self-check');
+                const a=data.tabs[0].cards[1].html,b=data.tabs[6].cards[2].html;
+                for(const s of ['Bones are hard supports; muscles pull them.'])if(!a.includes(s))throw Error(file+' lost bone answer');
+                for(const s of ['Camel and cat give birth; frog and the snake example lay eggs.','What is reproduction?</','Producing new individuals of the same kind.','Protect wildlife and help species continue.','Ras Mohammed and White Desert National Parks.']){
+                  if(s==='What is reproduction?</'){if(!b.includes('What is reproduction?<details>'))throw Error(file+' reproduction question missing');}
+                  else if(!b.includes(s))throw Error(file+' paired self-check missing '+s);
+                }
+              }
+              if(visualCount!==expected)throw Error(file+' unexpected teaching visual count');
+              const ti=data.tabs.findIndex(t=>t.quiz.some((q,i)=>i<t.quiz.length-1&&q.card!=null&&(t.cards[q.card].html+t.cards[q.card].example).includes('data-teaching-visual=')));
               if(ti<0)throw Error(file+' no worked visual linked to practice');
-              const t=data.tabs[ti],qi=t.quiz.findIndex((q,i)=>i<t.quiz.length-1&&q.card!=null&&t.cards[q.card].example.includes('data-teaching-visual='));
+              const t=data.tabs[ti],qi=t.quiz.findIndex((q,i)=>i<t.quiz.length-1&&q.card!=null&&(t.cards[q.card].html+t.cards[q.card].example).includes('data-teaching-visual='));
               await select.selectOption(String(ti+1));
               const box=page.locator('#practice-'+t.id),q=t.quiz[qi],next=t.quiz[qi+1];
               await page.locator('#panel-'+t.id+' .jump').click();
