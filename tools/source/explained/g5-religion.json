@@ -4,15 +4,25 @@
  "grade": 5,
  "profile": "jimmy",
  "lang": "en",
- "title": "Religion Unit 1 explained (Primary 5)",
+ "title": "Religion midyear explained (Primary 5)",
  "date": "2026-12-26",
- "exam": "Islamic Religious Education first-term exam: date not announced yet. This page covers Unit 1 from the school's Unit 1 practice sheet and its answer page. The mid-year review also covers Surat Al-Qiyama, Surat Al-Muddaththir and later lessons, which have no answer page yet.",
- "intro": "<p>Seven lessons, one per tab. Each card tells the lesson's facts in English with the Arabic words you need. Then the practice: all 77 questions of the school's Unit 1 sheet, each with a short reason.</p>",
+ "exam": "Islamic Religious Education midyear exam: date not announced. Units 1–3, checked against the school’s midyear review and Ministry textbook. Unit 1 uses the separate school answer sheet; later units use book-derived answers, not an official answer key.",
+ "intro": "<p>Read a short explanation, try the questions without looking, then check. Unit 1 retains all 77 previously keyed questions. Units 2–3 cover the school midyear revision topics, book-supported questions and oral scripture recall. Open the original sheet to practise exact scripture spelling and diacritics with an adult.</p>",
  "sources": [
   {
    "id": "RS",
    "path": "grade-5/religion/toddle/religion-unit1-revision-grade-5.pdf",
    "label": "Unit 1 practice sheet with answer page (school)"
+  },
+  {
+   "id": "MID",
+   "path": "grade-5/religion/toddle/grade-5-religion-midyear-review_309469.pdf",
+   "label": "School midyear review (15 PDF pages; no official answer key)"
+  },
+  {
+   "id": "B",
+   "path": "grade-5/religion/B01-ministry-islamic-grade-5-tr1.pdf",
+   "label": "Ministry Islamic Education Grade 5 term 1"
   }
  ],
  "tabs": [
@@ -55,6 +65,22 @@
       {
        "s": "RS",
        "pdf": 5,
+       "printed": 7
+      }
+     ]
+    },
+    {
+     "h": "School midyear PDF p.2: Hadith recall",
+     "html": "<p>Try the answer aloud or in writing before revealing the self-check. Do not use read-aloud before trying. For exact scripture, use the printed source.</p><ol><li><span lang=\"ar\" dir=\"rtl\">اذكر أركان الإيمان، كما في الحديث.</span><details><summary>Self-check (book-derived)</summary><span lang=\"ar\" dir=\"rtl\">الإيمان بالله وملائكته وكتبه ورسله واليوم الآخر والقدر خيره وشره.</span></details></li><li><span lang=\"ar\" dir=\"rtl\">أكمل الحديث: خيركم من ...</span><details><summary>Self-check (book-derived)</summary><span lang=\"ar\" dir=\"rtl\">تعلم القرآن وعلمه.</span></details></li></ol>",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 2,
+       "printed": 2
+      },
+      {
+       "s": "B",
+       "pdf": 7,
        "printed": 7
       }
      ]
@@ -359,6 +385,32 @@
        "s": "RS",
        "pdf": 5,
        "printed": 7
+      }
+     ]
+    },
+    {
+     "h": "School midyear PDF p.2: oral and written recall",
+     "html": "<p>Try the answer aloud or in writing before revealing the self-check. Do not use read-aloud before trying. For exact scripture, use the printed source.</p><ol><li><span lang=\"ar\" dir=\"rtl\">أكمل الآيات 1–8 من سورة الإنسان في ورقة المدرسة.</span><details><summary>Self-check (book-derived)</summary><span lang=\"ar\" dir=\"rtl\">راجع نص السورة في كتاب الوزارة؛ مواضع الفراغ بالترتيب: لم يكن شيئًا مذكورًا؛ من نطفة أمشاج نبتليه فجعلناه سميعًا؛ السبيل، شاكرًا، كفورًا؛ أغلالًا وسعيرًا؛ مزاجها كافورًا؛ يفجرونها تفجيرًا؛ شره مستطيرًا؛ مسكينًا ويتيمًا وأسيرًا.</span></details></li><li><span lang=\"ar\" dir=\"rtl\">ما معنى نبتليه، مستطيرًا، الأبرار، قمطريرًا، سلسبيلًا؟</span><details><summary>Self-check (book-derived)</summary><span lang=\"ar\" dir=\"rtl\">نختبره؛ منتشرًا؛ الصالحون؛ شديدًا؛ اسم عين في الجنة.</span></details></li><li><span lang=\"ar\" dir=\"rtl\">وضح موقف الإنسان من نعم الله عليه.</span><details><summary>Self-check (book-derived)</summary><span lang=\"ar\" dir=\"rtl\">إما شاكرًا وإما كفورًا.</span></details></li><li><span lang=\"ar\" dir=\"rtl\">اذكر عملين من أعمال الأبرار.</span><details><summary>Self-check (book-derived)</summary><span lang=\"ar\" dir=\"rtl\">الوفاء بالنذر، وإطعام المحتاجين.</span></details></li></ol>",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 2,
+       "printed": 2
+      },
+      {
+       "s": "B",
+       "pdf": 11,
+       "printed": 11
+      },
+      {
+       "s": "B",
+       "pdf": 12,
+       "printed": 12
+      },
+      {
+       "s": "B",
+       "pdf": 13,
+       "printed": 13
       }
      ]
     }
@@ -943,6 +995,27 @@
        "s": "RS",
        "pdf": 5,
        "printed": 7
+      }
+     ]
+    },
+    {
+     "h": "School midyear PDF p.2: Hadith recall",
+     "html": "<p>Try the answer aloud or in writing before revealing the self-check. Do not use read-aloud before trying. For exact scripture, use the printed source.</p><ol><li><span lang=\"ar\" dir=\"rtl\">أكمل حديث إذا جاء رمضان، وحديث من قام ليلة القدر إيمانًا واحتسابًا.</span><details><summary>Self-check (book-derived)</summary><span lang=\"ar\" dir=\"rtl\">فتحت أبواب الجنة وغلقت أبواب النار وصفدت الشياطين؛ غفر له ما تقدم من ذنبه. راجع نص الحديث المطبوع.</span></details></li></ol>",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 2,
+       "printed": 2
+      },
+      {
+       "s": "B",
+       "pdf": 20,
+       "printed": 20
+      },
+      {
+       "s": "B",
+       "pdf": 21,
+       "printed": 21
       }
      ]
     }
@@ -1553,6 +1626,22 @@
        "printed": 7
       }
      ]
+    },
+    {
+     "h": "School midyear PDF p.2: Hadith recall",
+     "html": "<p>Try the answer aloud or in writing before revealing the self-check. Do not use read-aloud before trying. For exact scripture, use the printed source.</p><ol><li><span lang=\"ar\" dir=\"rtl\">أكمل دعاء النبي لأبي ذر.</span><details><summary>Self-check (book-derived)</summary><span lang=\"ar\" dir=\"rtl\">رحم الله أبا ذر يمشي وحده ويموت وحده ويبعث وحده. راجع النص المطبوع.</span></details></li></ol>",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 2,
+       "printed": 2
+      },
+      {
+       "s": "B",
+       "pdf": 29,
+       "printed": 29
+      }
+     ]
     }
    ],
    "quiz": [
@@ -1844,6 +1933,22 @@
        "printed": 7
       }
      ]
+    },
+    {
+     "h": "School midyear PDF p.2: Hadith recall",
+     "html": "<p>Try the answer aloud or in writing before revealing the self-check. Do not use read-aloud before trying. For exact scripture, use the printed source.</p><ol><li><span lang=\"ar\" dir=\"rtl\">أكمل حديث والله لا يؤمن ... وما معنى بوائقه؟</span><details><summary>Self-check (book-derived)</summary><span lang=\"ar\" dir=\"rtl\">الذي لا يأمن جاره بوائقه؛ أذاه وشره. راجع النص المطبوع.</span></details></li></ol>",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 2,
+       "printed": 2
+      },
+      {
+       "s": "B",
+       "pdf": 33,
+       "printed": 33
+      }
+     ]
     }
    ],
    "quiz": [
@@ -2083,13 +2188,4447 @@
      "answer": 0
     }
    ]
+  },
+  {
+   "id": "quran",
+   "title": "Unit 2 · The Noble Quran",
+   "learn": [
+    {
+     "h": "Understand the lesson",
+     "html": "<p>Allah sent the prophets for everyone’s guidance. The Quran is the final heavenly book, confirms and watches over earlier scriptures, is protected from alteration and brings tranquillity when understood and followed.</p>",
+     "example": "<p>A book for Arabs only? No: the guidance is for all people.</p>",
+     "src": [
+      {
+       "s": "B",
+       "pdf": 39,
+       "printed": 39
+      },
+      {
+       "s": "B",
+       "pdf": 40,
+       "printed": 40
+      }
+     ]
+    },
+    {
+     "h": "Answer before opening the check",
+     "html": "<p>Say or write the answer yourself. Do not use read-aloud before trying.</p><ol><li><span lang=\"ar\" dir=\"rtl\">نزل القرآن الكريم ...</span><details><summary>Self-check (book-derived)</summary><span lang=\"ar\" dir=\"rtl\">شفاء للنفوس ورحمة للقلوب</span></details></li></ol>",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 9,
+       "printed": 10
+      },
+      {
+       "s": "B",
+       "pdf": 39,
+       "printed": 39
+      },
+      {
+       "s": "B",
+       "pdf": 40,
+       "printed": 40
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "quran-mid-tf-1",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">القرآن محفوظ من التحريف</span>",
+     "card": 0,
+     "answer": true,
+     "key": "book",
+     "why": "True. Allah sent the prophets for everyone’s guidance. The Quran is the final heavenly book, confirms and watches over earlier scriptures, is protected from alteration and brings tranquillity when understood and followed.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 8,
+       "printed": 9
+      },
+      {
+       "s": "B",
+       "pdf": 39,
+       "printed": 39
+      },
+      {
+       "s": "B",
+       "pdf": 40,
+       "printed": 40
+      }
+     ]
+    },
+    {
+     "id": "quran-mid-tf-2",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">أرسل الله الرسل لهداية البشر إلى طريق الحق</span>",
+     "card": 0,
+     "answer": true,
+     "key": "book",
+     "why": "True. Allah sent the prophets for everyone’s guidance. The Quran is the final heavenly book, confirms and watches over earlier scriptures, is protected from alteration and brings tranquillity when understood and followed.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 8,
+       "printed": 9
+      },
+      {
+       "s": "B",
+       "pdf": 39,
+       "printed": 39
+      },
+      {
+       "s": "B",
+       "pdf": 40,
+       "printed": 40
+      }
+     ]
+    },
+    {
+     "id": "quran-mid-tf-3",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">نزل القرآن الكريم خاصًا بأمة العرب</span>",
+     "card": 0,
+     "answer": false,
+     "key": "book",
+     "why": "False. Allah sent the prophets for everyone’s guidance. The Quran is the final heavenly book, confirms and watches over earlier scriptures, is protected from alteration and brings tranquillity when understood and followed.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 8,
+       "printed": 9
+      },
+      {
+       "s": "B",
+       "pdf": 39,
+       "printed": 39
+      },
+      {
+       "s": "B",
+       "pdf": 40,
+       "printed": 40
+      }
+     ]
+    },
+    {
+     "id": "quran-mid-tf-4",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">القرآن يزيل الهموم ويمنح السكينة</span>",
+     "card": 0,
+     "answer": true,
+     "key": "book",
+     "why": "True. Allah sent the prophets for everyone’s guidance. The Quran is the final heavenly book, confirms and watches over earlier scriptures, is protected from alteration and brings tranquillity when understood and followed.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 8,
+       "printed": 9
+      },
+      {
+       "s": "B",
+       "pdf": 39,
+       "printed": 39
+      },
+      {
+       "s": "B",
+       "pdf": 40,
+       "printed": 40
+      }
+     ]
+    },
+    {
+     "id": "quran-mid-tf-5",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">آخر الكتب السماوية هو القرآن الكريم</span>",
+     "card": 0,
+     "answer": true,
+     "key": "book",
+     "why": "True. Allah sent the prophets for everyone’s guidance. The Quran is the final heavenly book, confirms and watches over earlier scriptures, is protected from alteration and brings tranquillity when understood and followed.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 8,
+       "printed": 9
+      },
+      {
+       "s": "B",
+       "pdf": 39,
+       "printed": 39
+      },
+      {
+       "s": "B",
+       "pdf": 40,
+       "printed": 40
+      }
+     ]
+    },
+    {
+     "id": "quran-mid-mc-1",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">أنزل الله القرآن الكريم ليكون ...</span>",
+     "card": 0,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">كتابًا لقوم معينين</span>",
+      "<span lang=\"ar\" dir=\"rtl\">هداية للناس جميعًا</span>",
+      "<span lang=\"ar\" dir=\"rtl\">لبلد محددة</span>"
+     ],
+     "answer": 1,
+     "key": "book",
+     "why": "Allah sent the prophets for everyone’s guidance. The Quran is the final heavenly book, confirms and watches over earlier scriptures, is protected from alteration and brings tranquillity when understood and followed.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 9,
+       "printed": 10
+      },
+      {
+       "s": "B",
+       "pdf": 39,
+       "printed": 39
+      },
+      {
+       "s": "B",
+       "pdf": 40,
+       "printed": 40
+      }
+     ]
+    },
+    {
+     "id": "quran-mid-mc-2",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">معنى مهيمنًا ...</span>",
+     "card": 0,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">مكملًا لما قبله ومصححًا له</span>",
+      "<span lang=\"ar\" dir=\"rtl\">تابعًا لما قبله</span>",
+      "<span lang=\"ar\" dir=\"rtl\">مخالفًا للكتب السابقة</span>"
+     ],
+     "answer": 0,
+     "key": "book",
+     "why": "Allah sent the prophets for everyone’s guidance. The Quran is the final heavenly book, confirms and watches over earlier scriptures, is protected from alteration and brings tranquillity when understood and followed.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 9,
+       "printed": 10
+      },
+      {
+       "s": "B",
+       "pdf": 39,
+       "printed": 39
+      },
+      {
+       "s": "B",
+       "pdf": 40,
+       "printed": 40
+      }
+     ]
+    },
+    {
+     "id": "quran-mid-mc-3",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">حفظ الله القرآن الكريم من التحريف لأنه كتاب الله ...</span>",
+     "card": 0,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">الهادي</span>",
+      "<span lang=\"ar\" dir=\"rtl\">الحكيم</span>",
+      "<span lang=\"ar\" dir=\"rtl\">الآخر</span>"
+     ],
+     "answer": 2,
+     "key": "book",
+     "why": "Allah sent the prophets for everyone’s guidance. The Quran is the final heavenly book, confirms and watches over earlier scriptures, is protected from alteration and brings tranquillity when understood and followed.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 9,
+       "printed": 10
+      },
+      {
+       "s": "B",
+       "pdf": 39,
+       "printed": 39
+      },
+      {
+       "s": "B",
+       "pdf": 40,
+       "printed": 40
+      }
+     ]
+    },
+    {
+     "id": "quran-mid-mc-4",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">من خصائص القرآن الكريم أنه ...</span>",
+     "card": 0,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">خاص بزمن معين</span>",
+      "<span lang=\"ar\" dir=\"rtl\">محفوظ من التحريف</span>",
+      "<span lang=\"ar\" dir=\"rtl\">لبلد واحد</span>"
+     ],
+     "answer": 1,
+     "key": "book",
+     "why": "Allah sent the prophets for everyone’s guidance. The Quran is the final heavenly book, confirms and watches over earlier scriptures, is protected from alteration and brings tranquillity when understood and followed.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 9,
+       "printed": 10
+      },
+      {
+       "s": "B",
+       "pdf": 39,
+       "printed": 39
+      },
+      {
+       "s": "B",
+       "pdf": 40,
+       "printed": 40
+      }
+     ]
+    },
+    {
+     "id": "quran-mid-mc-6",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">القرآن الكريم هو ... الكتب السماوية نزولًا</span>",
+     "card": 0,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">أول</span>",
+      "<span lang=\"ar\" dir=\"rtl\">خاتم</span>",
+      "<span lang=\"ar\" dir=\"rtl\">أسبق</span>"
+     ],
+     "answer": 1,
+     "key": "book",
+     "why": "Allah sent the prophets for everyone’s guidance. The Quran is the final heavenly book, confirms and watches over earlier scriptures, is protected from alteration and brings tranquillity when understood and followed.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 9,
+       "printed": 10
+      },
+      {
+       "s": "B",
+       "pdf": 39,
+       "printed": 39
+      },
+      {
+       "s": "B",
+       "pdf": 40,
+       "printed": 40
+      }
+     ]
+    },
+    {
+     "id": "quran-mid-mc-7",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">أرسل الله الرسل لـ ... البشر</span>",
+     "card": 0,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">محاسبة</span>",
+      "<span lang=\"ar\" dir=\"rtl\">هداية</span>",
+      "<span lang=\"ar\" dir=\"rtl\">كلاهما صواب</span>"
+     ],
+     "answer": 1,
+     "key": "book",
+     "why": "Allah sent the prophets for everyone’s guidance. The Quran is the final heavenly book, confirms and watches over earlier scriptures, is protected from alteration and brings tranquillity when understood and followed.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 9,
+       "printed": 10
+      },
+      {
+       "s": "B",
+       "pdf": 39,
+       "printed": 39
+      },
+      {
+       "s": "B",
+       "pdf": 40,
+       "printed": 40
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "qiyama",
+   "title": "Unit 2 · Surat Al-Qiyama",
+   "learn": [
+    {
+     "h": "Understand the lesson",
+     "html": "<p>Makkan surah of 40 verses: resurrection and Judgment. النفس اللوامة is the self that reproaches its shortcomings; بنانه means fingertips; العاجلة is the temporary world; ناضرة means bright and joyful, باسرة means gloomy. Do not rush to recite revelation.</p>",
+     "example": "<p>If asked why the resurrection is possible, remember that Allah created everything in the first place.</p>",
+     "src": [
+      {
+       "s": "B",
+       "pdf": 43,
+       "printed": 43
+      },
+      {
+       "s": "B",
+       "pdf": 45,
+       "printed": 45
+      }
+     ]
+    },
+    {
+     "h": "School midyear PDF p.7: recite and complete",
+     "html": "<p>Try the answer aloud or in writing before revealing the self-check. Do not use read-aloud before trying. For exact scripture, use the printed source.</p><ol><li><span lang=\"ar\" dir=\"rtl\">أكمل مواضع الآيات 1–8 من سورة القيامة في الورقة.</span><details><summary>Self-check (book-derived)</summary><span lang=\"ar\" dir=\"rtl\">القيامة؛ النفس؛ نجمع عظامه؛ بنانه؛ الإنسان؛ يوم القيامة؛ برق؛ القمر.</span></details></li><li><span lang=\"ar\" dir=\"rtl\">أكمل مواضع الآيات 9–16.</span><details><summary>Self-check (book-derived)</summary><span lang=\"ar\" dir=\"rtl\">أين المفر؛ وزر؛ المستقر؛ قدم وأخر؛ بصيرة؛ معاذيره؛ لسانك.</span></details></li><li><span lang=\"ar\" dir=\"rtl\">أكمل مواضع الآيات 17–25.</span><details><summary>Self-check (book-derived)</summary><span lang=\"ar\" dir=\"rtl\">جمعه؛ فاتبع؛ العاجلة؛ تذرون؛ ناضرة؛ ربها؛ باسرة؛ فاقرة.</span></details></li><li><span lang=\"ar\" dir=\"rtl\">الناس يوم القيامة نوعان. وضح.</span><details><summary>Self-check (book-derived)</summary><span lang=\"ar\" dir=\"rtl\">تصف السورة وجوه المؤمنين المشرقة ووجوه الآخرين العابسة الخائفة؛ راجع الآيات وشرح الكتاب.</span></details></li></ol>",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 7,
+       "printed": 8
+      },
+      {
+       "s": "B",
+       "pdf": 43,
+       "printed": 43
+      },
+      {
+       "s": "B",
+       "pdf": 44,
+       "printed": 44
+      },
+      {
+       "s": "B",
+       "pdf": 45,
+       "printed": 45
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "qiyama-mid-tf-6",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">نزلت سورة القيامة في مكة وعدد آياتها 40 آية</span>",
+     "card": 0,
+     "answer": true,
+     "key": "book",
+     "why": "True. Makkan surah of 40 verses: resurrection and Judgment. النفس اللوامة is the self that reproaches its shortcomings; بنانه means fingertips; العاجلة is the temporary world; ناضرة means bright and joyful, باسرة means gloomy. Do not rush to recite revelation.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 8,
+       "printed": 9
+      },
+      {
+       "s": "B",
+       "pdf": 43,
+       "printed": 43
+      },
+      {
+       "s": "B",
+       "pdf": 45,
+       "printed": 45
+      }
+     ]
+    },
+    {
+     "id": "qiyama-mid-tf-7",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">تركز سورة القيامة على العبادات</span>",
+     "card": 0,
+     "answer": false,
+     "key": "book",
+     "why": "False. Makkan surah of 40 verses: resurrection and Judgment. النفس اللوامة is the self that reproaches its shortcomings; بنانه means fingertips; العاجلة is the temporary world; ناضرة means bright and joyful, باسرة means gloomy. Do not rush to recite revelation.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 8,
+       "printed": 9
+      },
+      {
+       "s": "B",
+       "pdf": 43,
+       "printed": 43
+      },
+      {
+       "s": "B",
+       "pdf": 45,
+       "printed": 45
+      }
+     ]
+    },
+    {
+     "id": "qiyama-mid-tf-8",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">الله قادر على البعث لأنه هو الخالق لكل شيء بداية</span>",
+     "card": 0,
+     "answer": true,
+     "key": "book",
+     "why": "True. Makkan surah of 40 verses: resurrection and Judgment. النفس اللوامة is the self that reproaches its shortcomings; بنانه means fingertips; العاجلة is the temporary world; ناضرة means bright and joyful, باسرة means gloomy. Do not rush to recite revelation.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 8,
+       "printed": 9
+      },
+      {
+       "s": "B",
+       "pdf": 43,
+       "printed": 43
+      },
+      {
+       "s": "B",
+       "pdf": 45,
+       "printed": 45
+      }
+     ]
+    },
+    {
+     "id": "qiyama-mid-tf-9",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">نستعد ليوم القيامة بالأعمال الصالحة</span>",
+     "card": 0,
+     "answer": true,
+     "key": "book",
+     "why": "True. Makkan surah of 40 verses: resurrection and Judgment. النفس اللوامة is the self that reproaches its shortcomings; بنانه means fingertips; العاجلة is the temporary world; ناضرة means bright and joyful, باسرة means gloomy. Do not rush to recite revelation.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 8,
+       "printed": 9
+      },
+      {
+       "s": "B",
+       "pdf": 43,
+       "printed": 43
+      },
+      {
+       "s": "B",
+       "pdf": 45,
+       "printed": 45
+      }
+     ]
+    },
+    {
+     "id": "qiyama-mid-tf-10",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">النفس اللوامة تضر صاحبها وتدفعه للهلاك</span>",
+     "card": 0,
+     "answer": false,
+     "key": "book",
+     "why": "False. Makkan surah of 40 verses: resurrection and Judgment. النفس اللوامة is the self that reproaches its shortcomings; بنانه means fingertips; العاجلة is the temporary world; ناضرة means bright and joyful, باسرة means gloomy. Do not rush to recite revelation.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 8,
+       "printed": 9
+      },
+      {
+       "s": "B",
+       "pdf": 43,
+       "printed": 43
+      },
+      {
+       "s": "B",
+       "pdf": 45,
+       "printed": 45
+      }
+     ]
+    },
+    {
+     "id": "qiyama-mid-tf-11",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">وجوه المؤمنين يوم القيامة حسنة مشرقة</span>",
+     "card": 0,
+     "answer": true,
+     "key": "book",
+     "why": "True. Makkan surah of 40 verses: resurrection and Judgment. النفس اللوامة is the self that reproaches its shortcomings; بنانه means fingertips; العاجلة is the temporary world; ناضرة means bright and joyful, باسرة means gloomy. Do not rush to recite revelation.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 8,
+       "printed": 9
+      },
+      {
+       "s": "B",
+       "pdf": 43,
+       "printed": 43
+      },
+      {
+       "s": "B",
+       "pdf": 45,
+       "printed": 45
+      }
+     ]
+    },
+    {
+     "id": "qiyama-mid-tf-12",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">النفس اللوامة هي التي تلوم صاحبها فيستجيب لها بالتوبة</span>",
+     "card": 0,
+     "answer": true,
+     "key": "book",
+     "why": "True. Makkan surah of 40 verses: resurrection and Judgment. النفس اللوامة is the self that reproaches its shortcomings; بنانه means fingertips; العاجلة is the temporary world; ناضرة means bright and joyful, باسرة means gloomy. Do not rush to recite revelation.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 8,
+       "printed": 9
+      },
+      {
+       "s": "B",
+       "pdf": 43,
+       "printed": 43
+      },
+      {
+       "s": "B",
+       "pdf": 45,
+       "printed": 45
+      }
+     ]
+    },
+    {
+     "id": "qiyama-mid-mc-8",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">نزلت سورة القيامة في ...</span>",
+     "card": 0,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">مكة</span>",
+      "<span lang=\"ar\" dir=\"rtl\">المدينة</span>",
+      "<span lang=\"ar\" dir=\"rtl\">الطائف</span>"
+     ],
+     "answer": 0,
+     "key": "book",
+     "why": "Makkan surah of 40 verses: resurrection and Judgment. النفس اللوامة is the self that reproaches its shortcomings; بنانه means fingertips; العاجلة is the temporary world; ناضرة means bright and joyful, باسرة means gloomy. Do not rush to recite revelation.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 9,
+       "printed": 10
+      },
+      {
+       "s": "B",
+       "pdf": 43,
+       "printed": 43
+      },
+      {
+       "s": "B",
+       "pdf": 45,
+       "printed": 45
+      }
+     ]
+    },
+    {
+     "id": "qiyama-mid-mc-9",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">سورة القيامة تتحدث عن ...</span>",
+     "card": 0,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">فريضة الحج</span>",
+      "<span lang=\"ar\" dir=\"rtl\">أهوال يوم القيامة</span>",
+      "<span lang=\"ar\" dir=\"rtl\">أحكام الطهارة</span>"
+     ],
+     "answer": 1,
+     "key": "book",
+     "why": "Makkan surah of 40 verses: resurrection and Judgment. النفس اللوامة is the self that reproaches its shortcomings; بنانه means fingertips; العاجلة is the temporary world; ناضرة means bright and joyful, باسرة means gloomy. Do not rush to recite revelation.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 9,
+       "printed": 10
+      },
+      {
+       "s": "B",
+       "pdf": 43,
+       "printed": 43
+      },
+      {
+       "s": "B",
+       "pdf": 45,
+       "printed": 45
+      }
+     ]
+    },
+    {
+     "id": "qiyama-mid-mc-10",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">معنى النفس اللوامة هي النفس التي ...</span>",
+     "card": 0,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">تلوم صاحبها على أخطائه</span>",
+      "<span lang=\"ar\" dir=\"rtl\">لا تهتم بأفعالها</span>",
+      "<span lang=\"ar\" dir=\"rtl\">تسعد بالذنوب</span>"
+     ],
+     "answer": 0,
+     "key": "book",
+     "why": "Makkan surah of 40 verses: resurrection and Judgment. النفس اللوامة is the self that reproaches its shortcomings; بنانه means fingertips; العاجلة is the temporary world; ناضرة means bright and joyful, باسرة means gloomy. Do not rush to recite revelation.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 9,
+       "printed": 10
+      },
+      {
+       "s": "B",
+       "pdf": 43,
+       "printed": 43
+      },
+      {
+       "s": "B",
+       "pdf": 45,
+       "printed": 45
+      }
+     ]
+    },
+    {
+     "id": "qiyama-mid-mc-11",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">وجوه يومئذ ناضرة ...</span>",
+     "card": 0,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">مظلمة من العذاب</span>",
+      "<span lang=\"ar\" dir=\"rtl\">مشرقة مستبشرة</span>",
+      "<span lang=\"ar\" dir=\"rtl\">حزينة تبكي</span>"
+     ],
+     "answer": 1,
+     "key": "book",
+     "why": "Makkan surah of 40 verses: resurrection and Judgment. النفس اللوامة is the self that reproaches its shortcomings; بنانه means fingertips; العاجلة is the temporary world; ناضرة means bright and joyful, باسرة means gloomy. Do not rush to recite revelation.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 9,
+       "printed": 10
+      },
+      {
+       "s": "B",
+       "pdf": 43,
+       "printed": 43
+      },
+      {
+       "s": "B",
+       "pdf": 45,
+       "printed": 45
+      }
+     ]
+    },
+    {
+     "id": "qiyama-mid-mc-12",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">المقصود بـ لا تحرك لسانك: لا ... قراءة الوحي</span>",
+     "card": 0,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">تكثر من</span>",
+      "<span lang=\"ar\" dir=\"rtl\">تعجل بـ</span>",
+      "<span lang=\"ar\" dir=\"rtl\">تفكر في</span>"
+     ],
+     "answer": 1,
+     "key": "book",
+     "why": "Makkan surah of 40 verses: resurrection and Judgment. النفس اللوامة is the self that reproaches its shortcomings; بنانه means fingertips; العاجلة is the temporary world; ناضرة means bright and joyful, باسرة means gloomy. Do not rush to recite revelation.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 9,
+       "printed": 10
+      },
+      {
+       "s": "B",
+       "pdf": 43,
+       "printed": 43
+      },
+      {
+       "s": "B",
+       "pdf": 45,
+       "printed": 45
+      }
+     ]
+    },
+    {
+     "id": "qiyama-mid-mc-13",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">بلغت التراقي ... عند</span>",
+     "card": 0,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">المرض</span>",
+      "<span lang=\"ar\" dir=\"rtl\">الولادة</span>",
+      "<span lang=\"ar\" dir=\"rtl\">الموت</span>"
+     ],
+     "answer": 2,
+     "key": "book",
+     "why": "Makkan surah of 40 verses: resurrection and Judgment. النفس اللوامة is the self that reproaches its shortcomings; بنانه means fingertips; العاجلة is the temporary world; ناضرة means bright and joyful, باسرة means gloomy. Do not rush to recite revelation.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 9,
+       "printed": 10
+      },
+      {
+       "s": "B",
+       "pdf": 43,
+       "printed": 43
+      },
+      {
+       "s": "B",
+       "pdf": 45,
+       "printed": 45
+      }
+     ]
+    },
+    {
+     "id": "qiyama-mid-mc-101",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">النفس اللوامة تلوم صاحبها على ...</span>",
+     "card": 0,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">الطاعة</span>",
+      "<span lang=\"ar\" dir=\"rtl\">العبادة</span>",
+      "<span lang=\"ar\" dir=\"rtl\">العصيان</span>",
+      "<span lang=\"ar\" dir=\"rtl\">تقصيره</span>"
+     ],
+     "answer": 3,
+     "key": "book",
+     "why": "Makkan surah of 40 verses: resurrection and Judgment. النفس اللوامة is the self that reproaches its shortcomings; بنانه means fingertips; العاجلة is the temporary world; ناضرة means bright and joyful, باسرة means gloomy. Do not rush to recite revelation.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 7,
+       "printed": 8
+      },
+      {
+       "s": "B",
+       "pdf": 43,
+       "printed": 43
+      },
+      {
+       "s": "B",
+       "pdf": 45,
+       "printed": 45
+      }
+     ]
+    },
+    {
+     "id": "qiyama-mid-mc-102",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">بنانه معناها ...</span>",
+     "card": 0,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">الوجه</span>",
+      "<span lang=\"ar\" dir=\"rtl\">الرجلين</span>",
+      "<span lang=\"ar\" dir=\"rtl\">أطراف أصابعه</span>"
+     ],
+     "answer": 2,
+     "key": "book",
+     "why": "Makkan surah of 40 verses: resurrection and Judgment. النفس اللوامة is the self that reproaches its shortcomings; بنانه means fingertips; العاجلة is the temporary world; ناضرة means bright and joyful, باسرة means gloomy. Do not rush to recite revelation.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 7,
+       "printed": 8
+      },
+      {
+       "s": "B",
+       "pdf": 43,
+       "printed": 43
+      },
+      {
+       "s": "B",
+       "pdf": 45,
+       "printed": 45
+      }
+     ]
+    },
+    {
+     "id": "qiyama-mid-mc-103",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">برق البصر ...</span>",
+     "card": 0,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">فرح</span>",
+      "<span lang=\"ar\" dir=\"rtl\">خاف</span>",
+      "<span lang=\"ar\" dir=\"rtl\">دهش وتحير</span>"
+     ],
+     "answer": 2,
+     "key": "book",
+     "why": "Makkan surah of 40 verses: resurrection and Judgment. النفس اللوامة is the self that reproaches its shortcomings; بنانه means fingertips; العاجلة is the temporary world; ناضرة means bright and joyful, باسرة means gloomy. Do not rush to recite revelation.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 7,
+       "printed": 8
+      },
+      {
+       "s": "B",
+       "pdf": 43,
+       "printed": 43
+      },
+      {
+       "s": "B",
+       "pdf": 45,
+       "printed": 45
+      }
+     ]
+    },
+    {
+     "id": "qiyama-mid-mc-104",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">العاجلة ...</span>",
+     "card": 0,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">الآخرة</span>",
+      "<span lang=\"ar\" dir=\"rtl\">المستقبل</span>",
+      "<span lang=\"ar\" dir=\"rtl\">الدنيا الفانية</span>"
+     ],
+     "answer": 2,
+     "key": "book",
+     "why": "Makkan surah of 40 verses: resurrection and Judgment. النفس اللوامة is the self that reproaches its shortcomings; بنانه means fingertips; العاجلة is the temporary world; ناضرة means bright and joyful, باسرة means gloomy. Do not rush to recite revelation.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 7,
+       "printed": 8
+      },
+      {
+       "s": "B",
+       "pdf": 43,
+       "printed": 43
+      },
+      {
+       "s": "B",
+       "pdf": 45,
+       "printed": 45
+      }
+     ]
+    },
+    {
+     "id": "qiyama-mid-mc-105",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">ناضرة ...</span>",
+     "card": 0,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">عابسة</span>",
+      "<span lang=\"ar\" dir=\"rtl\">حسنة مشرقة</span>",
+      "<span lang=\"ar\" dir=\"rtl\">خائفة</span>"
+     ],
+     "answer": 1,
+     "key": "book",
+     "why": "Makkan surah of 40 verses: resurrection and Judgment. النفس اللوامة is the self that reproaches its shortcomings; بنانه means fingertips; العاجلة is the temporary world; ناضرة means bright and joyful, باسرة means gloomy. Do not rush to recite revelation.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 7,
+       "printed": 8
+      },
+      {
+       "s": "B",
+       "pdf": 43,
+       "printed": 43
+      },
+      {
+       "s": "B",
+       "pdf": 45,
+       "printed": 45
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "makharij",
+   "title": "Unit 2 · Letter articulation",
+   "learn": [
+    {
+     "h": "Understand the lesson",
+     "html": "<p>Five main articulation regions: الجوف (oral/throat cavity: long vowels), الحلق, اللسان, الشفتان (ف ب م و), and الخيشوم (nasal resonance of الغنة).</p>",
+     "example": "<p>Long vowel letters come from الجوف, not أقصى الحلق.</p>",
+     "src": [
+      {
+       "s": "B",
+       "pdf": 48,
+       "printed": 48
+      },
+      {
+       "s": "B",
+       "pdf": 49,
+       "printed": 49
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "makharij-mid-tf-13",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">مخارج الحروف هي أماكن خروج الحرف</span>",
+     "card": 0,
+     "answer": true,
+     "key": "book",
+     "why": "True. Five main articulation regions: الجوف (oral/throat cavity: long vowels), الحلق, اللسان, الشفتان (ف ب م و), and الخيشوم (nasal resonance of الغنة).",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 8,
+       "printed": 9
+      },
+      {
+       "s": "B",
+       "pdf": 48,
+       "printed": 48
+      },
+      {
+       "s": "B",
+       "pdf": 49,
+       "printed": 49
+      }
+     ]
+    },
+    {
+     "id": "makharij-mid-tf-14",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">مخارج الحروف 7 مخارج</span>",
+     "card": 0,
+     "answer": false,
+     "key": "book",
+     "why": "False. Five main articulation regions: الجوف (oral/throat cavity: long vowels), الحلق, اللسان, الشفتان (ف ب م و), and الخيشوم (nasal resonance of الغنة).",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 8,
+       "printed": 9
+      },
+      {
+       "s": "B",
+       "pdf": 48,
+       "printed": 48
+      },
+      {
+       "s": "B",
+       "pdf": 49,
+       "printed": 49
+      }
+     ]
+    },
+    {
+     "id": "makharij-mid-tf-15",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">حروف المد مخرجها أقصى الحلق</span>",
+     "card": 0,
+     "answer": false,
+     "key": "book",
+     "why": "False. Five main articulation regions: الجوف (oral/throat cavity: long vowels), الحلق, اللسان, الشفتان (ف ب م و), and الخيشوم (nasal resonance of الغنة).",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 8,
+       "printed": 9
+      },
+      {
+       "s": "B",
+       "pdf": 48,
+       "printed": 48
+      },
+      {
+       "s": "B",
+       "pdf": 49,
+       "printed": 49
+      }
+     ]
+    },
+    {
+     "id": "makharij-mid-tf-16",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">يخرج من الشفتين خمسة أحرف</span>",
+     "card": 0,
+     "answer": false,
+     "key": "book",
+     "why": "False. Five main articulation regions: الجوف (oral/throat cavity: long vowels), الحلق, اللسان, الشفتان (ف ب م و), and الخيشوم (nasal resonance of الغنة).",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 8,
+       "printed": 9
+      },
+      {
+       "s": "B",
+       "pdf": 48,
+       "printed": 48
+      },
+      {
+       "s": "B",
+       "pdf": 49,
+       "printed": 49
+      }
+     ]
+    },
+    {
+     "id": "makharij-mid-mc-14",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">مخارج الحروف ...</span>",
+     "card": 0,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">خمسة</span>",
+      "<span lang=\"ar\" dir=\"rtl\">ستة</span>",
+      "<span lang=\"ar\" dir=\"rtl\">سبعة</span>"
+     ],
+     "answer": 0,
+     "key": "book",
+     "why": "Five main articulation regions: الجوف (oral/throat cavity: long vowels), الحلق, اللسان, الشفتان (ف ب م و), and الخيشوم (nasal resonance of الغنة).",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 10,
+       "printed": 11
+      },
+      {
+       "s": "B",
+       "pdf": 48,
+       "printed": 48
+      },
+      {
+       "s": "B",
+       "pdf": 49,
+       "printed": 49
+      }
+     ]
+    },
+    {
+     "id": "makharij-mid-mc-15",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">الحروف التي تنطق من الجوف ...</span>",
+     "card": 0,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">ف م و ب</span>",
+      "<span lang=\"ar\" dir=\"rtl\">ا و ي</span>",
+      "<span lang=\"ar\" dir=\"rtl\">ع س ك</span>"
+     ],
+     "answer": 1,
+     "key": "book",
+     "why": "Five main articulation regions: الجوف (oral/throat cavity: long vowels), الحلق, اللسان, الشفتان (ف ب م و), and الخيشوم (nasal resonance of الغنة).",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 10,
+       "printed": 11
+      },
+      {
+       "s": "B",
+       "pdf": 48,
+       "printed": 48
+      },
+      {
+       "s": "B",
+       "pdf": 49,
+       "printed": 49
+      }
+     ]
+    },
+    {
+     "id": "makharij-mid-mc-16",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">الخيشوم هو ...</span>",
+     "card": 0,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">التجويف أو الفراغ الذي يملأ الفم والحلق</span>",
+      "<span lang=\"ar\" dir=\"rtl\">التجويف الأنفي ويخرج منه صوت الغنة</span>",
+      "<span lang=\"ar\" dir=\"rtl\">وسط اللسان</span>"
+     ],
+     "answer": 1,
+     "key": "book",
+     "why": "Five main articulation regions: الجوف (oral/throat cavity: long vowels), الحلق, اللسان, الشفتان (ف ب م و), and الخيشوم (nasal resonance of الغنة).",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 10,
+       "printed": 11
+      },
+      {
+       "s": "B",
+       "pdf": 48,
+       "printed": 48
+      },
+      {
+       "s": "B",
+       "pdf": 49,
+       "printed": 49
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fasting",
+   "title": "Unit 2 · Fasting",
+   "learn": [
+    {
+     "h": "Understand the lesson",
+     "html": "<p>Fasting means abstaining from food, drink and other fast-breakers from dawn (الفجر), not sunrise, until sunset. It trains self-control, God-consciousness and empathy. A fasting person has two joys, at breaking the fast and meeting their Lord.</p>",
+     "example": "<p>A Muslim may experience hunger temporarily; a person in need may not know when the next meal will come.</p>",
+     "src": [
+      {
+       "s": "B",
+       "pdf": 51,
+       "printed": 51
+      },
+      {
+       "s": "B",
+       "pdf": 52,
+       "printed": 52
+      }
+     ]
+    },
+    {
+     "h": "Answer before opening the check",
+     "html": "<p>Say or write the answer yourself. Do not use read-aloud before trying.</p><ol><li><span lang=\"ar\" dir=\"rtl\">ما فائدتان للصوم؟</span><details><summary>Self-check (book-derived)</summary><span lang=\"ar\" dir=\"rtl\">يقوي الإرادة ويطهر القلب</span></details></li><li><span lang=\"ar\" dir=\"rtl\">على من فرض الله الصوم؟</span><details><summary>Self-check (book-derived)</summary><span lang=\"ar\" dir=\"rtl\">الأمم السابقة والمسلمين</span></details></li></ol>",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 10,
+       "printed": 11
+      },
+      {
+       "s": "B",
+       "pdf": 51,
+       "printed": 51
+      },
+      {
+       "s": "B",
+       "pdf": 52,
+       "printed": 52
+      }
+     ]
+    },
+    {
+     "h": "School p.7: recall both hadiths",
+     "html": "<p>Try the answer aloud or in writing before revealing the self-check. Do not use read-aloud before trying. For exact scripture, use the printed source.</p><ol><li><span lang=\"ar\" dir=\"rtl\">اذكر فرحتي الصائم.</span><details><summary>Self-check (book-derived)</summary><span lang=\"ar\" dir=\"rtl\">فرحة عند فطره وفرحة عند لقاء ربه.</span></details></li><li><span lang=\"ar\" dir=\"rtl\">أكمل الحديث: من صام رمضان إيمانًا واحتسابًا ...</span><details><summary>Self-check (book-derived)</summary><span lang=\"ar\" dir=\"rtl\">غفر له ما تقدم من ذنبه.</span></details></li></ol>",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 7,
+       "printed": 8
+      },
+      {
+       "s": "B",
+       "pdf": 52,
+       "printed": 52
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "fasting-mid-tf-17",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">الصوم هو الامتناع عن المفطرات مثل الطعام والشراب من طلوع الشمس إلى غروب الشمس</span>",
+     "card": 0,
+     "answer": false,
+     "key": "book",
+     "why": "False. Fasting means abstaining from food, drink and other fast-breakers from dawn (الفجر), not sunrise, until sunset. It trains self-control, God-consciousness and empathy. A fasting person has two joys, at breaking the fast and meeting their Lord.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 8,
+       "printed": 9
+      },
+      {
+       "s": "B",
+       "pdf": 51,
+       "printed": 51
+      },
+      {
+       "s": "B",
+       "pdf": 52,
+       "printed": 52
+      }
+     ]
+    },
+    {
+     "id": "fasting-mid-tf-18",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">الصيام يعلمنا تقوى الله والخوف منه ويقوي الإرادة</span>",
+     "card": 0,
+     "answer": true,
+     "key": "book",
+     "why": "True. Fasting means abstaining from food, drink and other fast-breakers from dawn (الفجر), not sunrise, until sunset. It trains self-control, God-consciousness and empathy. A fasting person has two joys, at breaking the fast and meeting their Lord.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 8,
+       "printed": 9
+      },
+      {
+       "s": "B",
+       "pdf": 51,
+       "printed": 51
+      },
+      {
+       "s": "B",
+       "pdf": 52,
+       "printed": 52
+      }
+     ]
+    },
+    {
+     "id": "fasting-mid-tf-19",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">يفرح المسلم بفطره في الآخرة فقط</span>",
+     "card": 0,
+     "answer": false,
+     "key": "book",
+     "why": "False. Fasting means abstaining from food, drink and other fast-breakers from dawn (الفجر), not sunrise, until sunset. It trains self-control, God-consciousness and empathy. A fasting person has two joys, at breaking the fast and meeting their Lord.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 8,
+       "printed": 9
+      },
+      {
+       "s": "B",
+       "pdf": 51,
+       "printed": 51
+      },
+      {
+       "s": "B",
+       "pdf": 52,
+       "printed": 52
+      }
+     ]
+    },
+    {
+     "id": "fasting-mid-tf-20",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">الصيام فرض على كل مسلم بالغ عاقل قادر على الصيام</span>",
+     "card": 0,
+     "answer": true,
+     "key": "book",
+     "why": "True. Fasting means abstaining from food, drink and other fast-breakers from dawn (الفجر), not sunrise, until sunset. It trains self-control, God-consciousness and empathy. A fasting person has two joys, at breaking the fast and meeting their Lord.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 8,
+       "printed": 9
+      },
+      {
+       "s": "B",
+       "pdf": 51,
+       "printed": 51
+      },
+      {
+       "s": "B",
+       "pdf": 52,
+       "printed": 52
+      }
+     ]
+    },
+    {
+     "id": "fasting-mid-tf-21",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">يشعر الصائم بمعاناة الفقراء لأنه لا يعرف متى سيأكل</span>",
+     "card": 0,
+     "answer": false,
+     "key": "book",
+     "why": "False. Fasting means abstaining from food, drink and other fast-breakers from dawn (الفجر), not sunrise, until sunset. It trains self-control, God-consciousness and empathy. A fasting person has two joys, at breaking the fast and meeting their Lord.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 8,
+       "printed": 9
+      },
+      {
+       "s": "B",
+       "pdf": 51,
+       "printed": 51
+      },
+      {
+       "s": "B",
+       "pdf": 52,
+       "printed": 52
+      }
+     ]
+    },
+    {
+     "id": "fasting-mid-mc-17",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">معنى الصوم هو الامتناع عن ...</span>",
+     "card": 0,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">الطعام فقط</span>",
+      "<span lang=\"ar\" dir=\"rtl\">الطعام والشراب وبقية المفطرات</span>",
+      "<span lang=\"ar\" dir=\"rtl\">الكلام</span>"
+     ],
+     "answer": 1,
+     "key": "book",
+     "why": "Fasting means abstaining from food, drink and other fast-breakers from dawn (الفجر), not sunrise, until sunset. It trains self-control, God-consciousness and empathy. A fasting person has two joys, at breaking the fast and meeting their Lord.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 10,
+       "printed": 11
+      },
+      {
+       "s": "B",
+       "pdf": 51,
+       "printed": 51
+      },
+      {
+       "s": "B",
+       "pdf": 52,
+       "printed": 52
+      }
+     ]
+    },
+    {
+     "id": "fasting-mid-mc-18",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">من المفطرات ...</span>",
+     "card": 0,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">الكلام</span>",
+      "<span lang=\"ar\" dir=\"rtl\">العمل</span>",
+      "<span lang=\"ar\" dir=\"rtl\">الطعام</span>"
+     ],
+     "answer": 2,
+     "key": "book",
+     "why": "Fasting means abstaining from food, drink and other fast-breakers from dawn (الفجر), not sunrise, until sunset. It trains self-control, God-consciousness and empathy. A fasting person has two joys, at breaking the fast and meeting their Lord.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 10,
+       "printed": 11
+      },
+      {
+       "s": "B",
+       "pdf": 51,
+       "printed": 51
+      },
+      {
+       "s": "B",
+       "pdf": 52,
+       "printed": 52
+      }
+     ]
+    },
+    {
+     "id": "fasting-mid-mc-19",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">فرض الله صوم شهر ...</span>",
+     "card": 0,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">رمضان</span>",
+      "<span lang=\"ar\" dir=\"rtl\">شوال</span>",
+      "<span lang=\"ar\" dir=\"rtl\">شعبان</span>"
+     ],
+     "answer": 0,
+     "key": "book",
+     "why": "Fasting means abstaining from food, drink and other fast-breakers from dawn (الفجر), not sunrise, until sunset. It trains self-control, God-consciousness and empathy. A fasting person has two joys, at breaking the fast and meeting their Lord.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 10,
+       "printed": 11
+      },
+      {
+       "s": "B",
+       "pdf": 51,
+       "printed": 51
+      },
+      {
+       "s": "B",
+       "pdf": 52,
+       "printed": 52
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "letters",
+   "title": "Unit 2 · Letters to rulers",
+   "learn": [
+    {
+     "h": "Understand the lesson",
+     "html": "<p>After Hudaybiyyah the Prophet sent respectful letters inside and outside Arabia; envoys knew the peoples’ languages. The ruler of Egypt sent a gift but did not convert; Khosrau tore up the letter; the ruler of Bahrain accepted Islam.</p>",
+     "example": "<p>Khosrau, not Heraclius, tore the letter.</p>",
+     "src": [
+      {
+       "s": "B",
+       "pdf": 55,
+       "printed": 55
+      },
+      {
+       "s": "B",
+       "pdf": 56,
+       "printed": 56
+      }
+     ]
+    },
+    {
+     "h": "Answer before opening the check",
+     "html": "<p>Say or write the answer yourself. Do not use read-aloud before trying.</p><ol><li><span lang=\"ar\" dir=\"rtl\">ماذا أكدت رسائل النبي؟</span><details><summary>Self-check (book-derived)</summary><span lang=\"ar\" dir=\"rtl\">عالمية الإسلام وصدق النبي</span></details></li></ol>",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 10,
+       "printed": 11
+      },
+      {
+       "s": "B",
+       "pdf": 55,
+       "printed": 55
+      },
+      {
+       "s": "B",
+       "pdf": 56,
+       "printed": 56
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "letters-mid-tf-22",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">أرسل المقوقس إلى النبي ﷺ هدية لكنه لم يسلم</span>",
+     "card": 0,
+     "answer": true,
+     "key": "book",
+     "why": "True. After Hudaybiyyah the Prophet sent respectful letters inside and outside Arabia; envoys knew the peoples’ languages. The ruler of Egypt sent a gift but did not convert; Khosrau tore up the letter; the ruler of Bahrain accepted Islam.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 8,
+       "printed": 9
+      },
+      {
+       "s": "B",
+       "pdf": 55,
+       "printed": 55
+      },
+      {
+       "s": "B",
+       "pdf": 56,
+       "printed": 56
+      }
+     ]
+    },
+    {
+     "id": "letters-mid-tf-23",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">جميع الرسل الذين بعثهم النبي ﷺ لا يجيدون لغة الأقوام الذين أرسلوا إليهم</span>",
+     "card": 0,
+     "answer": false,
+     "key": "book",
+     "why": "False. After Hudaybiyyah the Prophet sent respectful letters inside and outside Arabia; envoys knew the peoples’ languages. The ruler of Egypt sent a gift but did not convert; Khosrau tore up the letter; the ruler of Bahrain accepted Islam.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 8,
+       "printed": 9
+      },
+      {
+       "s": "B",
+       "pdf": 55,
+       "printed": 55
+      },
+      {
+       "s": "B",
+       "pdf": 56,
+       "printed": 56
+      }
+     ]
+    },
+    {
+     "id": "letters-mid-tf-24",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">مزق هرقل ملك الروم رسالة النبي ﷺ</span>",
+     "card": 0,
+     "answer": false,
+     "key": "book",
+     "why": "False. After Hudaybiyyah the Prophet sent respectful letters inside and outside Arabia; envoys knew the peoples’ languages. The ruler of Egypt sent a gift but did not convert; Khosrau tore up the letter; the ruler of Bahrain accepted Islam.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 8,
+       "printed": 9
+      },
+      {
+       "s": "B",
+       "pdf": 55,
+       "printed": 55
+      },
+      {
+       "s": "B",
+       "pdf": 56,
+       "printed": 56
+      }
+     ]
+    },
+    {
+     "id": "letters-mid-tf-25",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">أرسل النبي ﷺ الرسائل بأسلوب لبق ومحترم</span>",
+     "card": 0,
+     "answer": true,
+     "key": "book",
+     "why": "True. After Hudaybiyyah the Prophet sent respectful letters inside and outside Arabia; envoys knew the peoples’ languages. The ruler of Egypt sent a gift but did not convert; Khosrau tore up the letter; the ruler of Bahrain accepted Islam.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 8,
+       "printed": 9
+      },
+      {
+       "s": "B",
+       "pdf": 55,
+       "printed": 55
+      },
+      {
+       "s": "B",
+       "pdf": 56,
+       "printed": 56
+      }
+     ]
+    },
+    {
+     "id": "letters-mid-tf-26",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">الإسلام دين عالمي وليس خاصًا بالعرب فقط</span>",
+     "card": 0,
+     "answer": true,
+     "key": "book",
+     "why": "True. After Hudaybiyyah the Prophet sent respectful letters inside and outside Arabia; envoys knew the peoples’ languages. The ruler of Egypt sent a gift but did not convert; Khosrau tore up the letter; the ruler of Bahrain accepted Islam.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 8,
+       "printed": 9
+      },
+      {
+       "s": "B",
+       "pdf": 55,
+       "printed": 55
+      },
+      {
+       "s": "B",
+       "pdf": 56,
+       "printed": 56
+      }
+     ]
+    },
+    {
+     "id": "letters-mid-tf-27",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">أرسل النبي ﷺ رسائل إلى ملوك الجزيرة العربية</span>",
+     "card": 0,
+     "answer": true,
+     "key": "book",
+     "why": "True. After Hudaybiyyah the Prophet sent respectful letters inside and outside Arabia; envoys knew the peoples’ languages. The ruler of Egypt sent a gift but did not convert; Khosrau tore up the letter; the ruler of Bahrain accepted Islam.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 8,
+       "printed": 9
+      },
+      {
+       "s": "B",
+       "pdf": 55,
+       "printed": 55
+      },
+      {
+       "s": "B",
+       "pdf": 56,
+       "printed": 56
+      }
+     ]
+    },
+    {
+     "id": "letters-mid-tf-28",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">تعامل كسرى ملك الفرس مع رسالة النبي ﷺ بكبرياء واستهزاء ومزقها</span>",
+     "card": 0,
+     "answer": true,
+     "key": "book",
+     "why": "True. After Hudaybiyyah the Prophet sent respectful letters inside and outside Arabia; envoys knew the peoples’ languages. The ruler of Egypt sent a gift but did not convert; Khosrau tore up the letter; the ruler of Bahrain accepted Islam.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 8,
+       "printed": 9
+      },
+      {
+       "s": "B",
+       "pdf": 55,
+       "printed": 55
+      },
+      {
+       "s": "B",
+       "pdf": 56,
+       "printed": 56
+      }
+     ]
+    },
+    {
+     "id": "letters-mid-mc-22",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">كيف استقبل كسرى ملك الفرس رسالة النبي؟</span>",
+     "card": 0,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">مزقها وغضب منها</span>",
+      "<span lang=\"ar\" dir=\"rtl\">أسلم بعد قراءتها</span>",
+      "<span lang=\"ar\" dir=\"rtl\">أرسل الهدايا إلى النبي</span>"
+     ],
+     "answer": 0,
+     "key": "book",
+     "why": "After Hudaybiyyah the Prophet sent respectful letters inside and outside Arabia; envoys knew the peoples’ languages. The ruler of Egypt sent a gift but did not convert; Khosrau tore up the letter; the ruler of Bahrain accepted Islam.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 10,
+       "printed": 11
+      },
+      {
+       "s": "B",
+       "pdf": 55,
+       "printed": 55
+      },
+      {
+       "s": "B",
+       "pdf": 56,
+       "printed": 56
+      }
+     ]
+    },
+    {
+     "id": "letters-mid-mc-23",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">من الملوك الذين أسلموا بعد تلقي رسالة النبي ...</span>",
+     "card": 0,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">ملك الروم</span>",
+      "<span lang=\"ar\" dir=\"rtl\">ملك الفرس</span>",
+      "<span lang=\"ar\" dir=\"rtl\">ملك البحرين</span>"
+     ],
+     "answer": 2,
+     "key": "book",
+     "why": "After Hudaybiyyah the Prophet sent respectful letters inside and outside Arabia; envoys knew the peoples’ languages. The ruler of Egypt sent a gift but did not convert; Khosrau tore up the letter; the ruler of Bahrain accepted Islam.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 10,
+       "printed": 11
+      },
+      {
+       "s": "B",
+       "pdf": 55,
+       "printed": 55
+      },
+      {
+       "s": "B",
+       "pdf": 56,
+       "printed": 56
+      }
+     ]
+    },
+    {
+     "id": "letters-mid-mc-24",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">بعث النبي رسائله إلى الملوك بعد ...</span>",
+     "card": 0,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">غزوة بدر</span>",
+      "<span lang=\"ar\" dir=\"rtl\">فتح مكة</span>",
+      "<span lang=\"ar\" dir=\"rtl\">صلح الحديبية</span>"
+     ],
+     "answer": 2,
+     "key": "book",
+     "why": "After Hudaybiyyah the Prophet sent respectful letters inside and outside Arabia; envoys knew the peoples’ languages. The ruler of Egypt sent a gift but did not convert; Khosrau tore up the letter; the ruler of Bahrain accepted Islam.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 10,
+       "printed": 11
+      },
+      {
+       "s": "B",
+       "pdf": 55,
+       "printed": 55
+      },
+      {
+       "s": "B",
+       "pdf": 56,
+       "printed": 56
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zayd",
+   "title": "Unit 2 · Zayd ibn Thabit",
+   "learn": [
+    {
+     "h": "Understand the lesson",
+     "html": "<p>Born in Medina, lost his father at the age of six on the day of Buath, embraced Islam with his family before eleven. Learned Hebrew and Syriac quickly; as a scribe and memoriser he was entrusted by Abu Bakr to collect the Quran. Died 45 AH.</p>",
+     "example": "<p>Collecting the Quran seemed heavier to him than moving a mountain: responsibility, not physical work.</p>",
+     "src": [
+      {
+       "s": "B",
+       "pdf": 58,
+       "printed": 58
+      },
+      {
+       "s": "B",
+       "pdf": 59,
+       "printed": 59
+      }
+     ]
+    },
+    {
+     "h": "Answer before opening the check",
+     "html": "<p>Say or write the answer yourself. Do not use read-aloud before trying.</p><ol><li><span lang=\"ar\" dir=\"rtl\">لماذا كلف أبو بكر زيد بن ثابت بجمع القرآن؟</span><details><summary>Self-check (book-derived)</summary><span lang=\"ar\" dir=\"rtl\">كاتب الوحي وحافظًا للقرآن</span></details></li></ol>",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 10,
+       "printed": 11
+      },
+      {
+       "s": "B",
+       "pdf": 58,
+       "printed": 58
+      },
+      {
+       "s": "B",
+       "pdf": 59,
+       "printed": 59
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "zayd-mid-tf-29",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">ولد زيد بن ثابت في المدينة المنورة</span>",
+     "card": 0,
+     "answer": true,
+     "key": "book",
+     "why": "True. Born in Medina, lost his father at the age of six on the day of Buath, embraced Islam with his family before eleven. Learned Hebrew and Syriac quickly; as a scribe and memoriser he was entrusted by Abu Bakr to collect the Quran. Died 45 AH.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 8,
+       "printed": 9
+      },
+      {
+       "s": "B",
+       "pdf": 58,
+       "printed": 58
+      },
+      {
+       "s": "B",
+       "pdf": 59,
+       "printed": 59
+      }
+     ]
+    },
+    {
+     "id": "zayd-mid-tf-30",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">فقد زيد والده في غزوة بدر</span>",
+     "card": 0,
+     "answer": false,
+     "key": "book",
+     "why": "False. Born in Medina, lost his father at the age of six on the day of Buath, embraced Islam with his family before eleven. Learned Hebrew and Syriac quickly; as a scribe and memoriser he was entrusted by Abu Bakr to collect the Quran. Died 45 AH.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 8,
+       "printed": 9
+      },
+      {
+       "s": "B",
+       "pdf": 58,
+       "printed": 58
+      },
+      {
+       "s": "B",
+       "pdf": 59,
+       "printed": 59
+      }
+     ]
+    },
+    {
+     "id": "zayd-mid-tf-31",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">أسلم زيد مع أهله وعنده عشرون سنة</span>",
+     "card": 0,
+     "answer": false,
+     "key": "book",
+     "why": "False. Born in Medina, lost his father at the age of six on the day of Buath, embraced Islam with his family before eleven. Learned Hebrew and Syriac quickly; as a scribe and memoriser he was entrusted by Abu Bakr to collect the Quran. Died 45 AH.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 8,
+       "printed": 9
+      },
+      {
+       "s": "B",
+       "pdf": 58,
+       "printed": 58
+      },
+      {
+       "s": "B",
+       "pdf": 59,
+       "printed": 59
+      }
+     ]
+    },
+    {
+     "id": "zayd-mid-tf-32",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">تعلم زيد بن ثابت العبرية والسريانية في وقت طويل</span>",
+     "card": 0,
+     "answer": false,
+     "key": "book",
+     "why": "False. Born in Medina, lost his father at the age of six on the day of Buath, embraced Islam with his family before eleven. Learned Hebrew and Syriac quickly; as a scribe and memoriser he was entrusted by Abu Bakr to collect the Quran. Died 45 AH.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 8,
+       "printed": 9
+      },
+      {
+       "s": "B",
+       "pdf": 58,
+       "printed": 58
+      },
+      {
+       "s": "B",
+       "pdf": 59,
+       "printed": 59
+      }
+     ]
+    },
+    {
+     "id": "zayd-mid-tf-33",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">قائل عبارة نقل جبل من الجبال وجمع القرآن هو زيد بن حارثة</span>",
+     "card": 0,
+     "answer": false,
+     "key": "book",
+     "why": "False. Born in Medina, lost his father at the age of six on the day of Buath, embraced Islam with his family before eleven. Learned Hebrew and Syriac quickly; as a scribe and memoriser he was entrusted by Abu Bakr to collect the Quran. Died 45 AH.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 8,
+       "printed": 9
+      },
+      {
+       "s": "B",
+       "pdf": 58,
+       "printed": 58
+      },
+      {
+       "s": "B",
+       "pdf": 59,
+       "printed": 59
+      }
+     ]
+    },
+    {
+     "id": "zayd-mid-tf-34",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">توفي زيد بن ثابت سنة 45 هـ</span>",
+     "card": 0,
+     "answer": true,
+     "key": "book",
+     "why": "True. Born in Medina, lost his father at the age of six on the day of Buath, embraced Islam with his family before eleven. Learned Hebrew and Syriac quickly; as a scribe and memoriser he was entrusted by Abu Bakr to collect the Quran. Died 45 AH.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 8,
+       "printed": 9
+      },
+      {
+       "s": "B",
+       "pdf": 58,
+       "printed": 58
+      },
+      {
+       "s": "B",
+       "pdf": 59,
+       "printed": 59
+      }
+     ]
+    },
+    {
+     "id": "zayd-mid-mc-26",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">الصحابي الذي كلفه النبي بتعلم اللغة السريانية ...</span>",
+     "card": 0,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">عبد الله بن مسعود</span>",
+      "<span lang=\"ar\" dir=\"rtl\">زيد بن ثابت</span>",
+      "<span lang=\"ar\" dir=\"rtl\">زيد بن حارثة</span>"
+     ],
+     "answer": 1,
+     "key": "book",
+     "why": "Born in Medina, lost his father at the age of six on the day of Buath, embraced Islam with his family before eleven. Learned Hebrew and Syriac quickly; as a scribe and memoriser he was entrusted by Abu Bakr to collect the Quran. Died 45 AH.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 10,
+       "printed": 11
+      },
+      {
+       "s": "B",
+       "pdf": 58,
+       "printed": 58
+      },
+      {
+       "s": "B",
+       "pdf": 59,
+       "printed": 59
+      }
+     ]
+    },
+    {
+     "id": "zayd-mid-mc-28",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">تعلم زيد بن ثابت اللغة العبرية و ...</span>",
+     "card": 0,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">الفارسية</span>",
+      "<span lang=\"ar\" dir=\"rtl\">اليونانية</span>",
+      "<span lang=\"ar\" dir=\"rtl\">السريانية</span>"
+     ],
+     "answer": 2,
+     "key": "book",
+     "why": "Born in Medina, lost his father at the age of six on the day of Buath, embraced Islam with his family before eleven. Learned Hebrew and Syriac quickly; as a scribe and memoriser he was entrusted by Abu Bakr to collect the Quran. Died 45 AH.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 10,
+       "printed": 11
+      },
+      {
+       "s": "B",
+       "pdf": 58,
+       "printed": 58
+      },
+      {
+       "s": "B",
+       "pdf": 59,
+       "printed": 59
+      }
+     ]
+    },
+    {
+     "id": "zayd-mid-mc-29",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">فقد زيد والده وهو في عمر ...</span>",
+     "card": 0,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">الخامسة</span>",
+      "<span lang=\"ar\" dir=\"rtl\">السادسة</span>",
+      "<span lang=\"ar\" dir=\"rtl\">العاشرة</span>"
+     ],
+     "answer": 1,
+     "key": "book",
+     "why": "Born in Medina, lost his father at the age of six on the day of Buath, embraced Islam with his family before eleven. Learned Hebrew and Syriac quickly; as a scribe and memoriser he was entrusted by Abu Bakr to collect the Quran. Died 45 AH.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 11,
+       "printed": 12
+      },
+      {
+       "s": "B",
+       "pdf": 58,
+       "printed": 58
+      },
+      {
+       "s": "B",
+       "pdf": 59,
+       "printed": 59
+      }
+     ]
+    },
+    {
+     "id": "zayd-mid-mc-30",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">كلف ... زيد بن ثابت بجمع القرآن</span>",
+     "card": 0,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">عمر بن الخطاب</span>",
+      "<span lang=\"ar\" dir=\"rtl\">أبو بكر الصديق</span>",
+      "<span lang=\"ar\" dir=\"rtl\">عثمان بن عفان</span>"
+     ],
+     "answer": 1,
+     "key": "book",
+     "why": "Born in Medina, lost his father at the age of six on the day of Buath, embraced Islam with his family before eleven. Learned Hebrew and Syriac quickly; as a scribe and memoriser he was entrusted by Abu Bakr to collect the Quran. Died 45 AH.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 11,
+       "printed": 12
+      },
+      {
+       "s": "B",
+       "pdf": 58,
+       "printed": 58
+      },
+      {
+       "s": "B",
+       "pdf": 59,
+       "printed": 59
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "knowledge",
+   "title": "Unit 2 · Seeking knowledge",
+   "learn": [
+    {
+     "h": "Understand the lesson",
+     "html": "<p>The first revealed command was اقرأ (read). Knowledge helps peoples advance and overcome hardships; knowledge raises a person’s standing and the hadith teaches that seeking knowledge is a path to Paradise.</p>",
+     "example": "<p>يلتمس means seeks; سلك means takes or follows a path.</p>",
+     "src": [
+      {
+       "s": "B",
+       "pdf": 62,
+       "printed": 62
+      },
+      {
+       "s": "B",
+       "pdf": 63,
+       "printed": 63
+      }
+     ]
+    },
+    {
+     "h": "School p.7: hadith about knowledge",
+     "html": "<p>Try the answer aloud or in writing before revealing the self-check. Do not use read-aloud before trying. For exact scripture, use the printed source.</p><ol><li><span lang=\"ar\" dir=\"rtl\">أكمل فراغات حديث من سلك طريقًا ...</span><details><summary>Self-check (book-derived)</summary><span lang=\"ar\" dir=\"rtl\">يلتمس؛ الجنة؛ أجنحتها؛ يستغفر له؛ الحيتان؛ القمر؛ هم ورثة الأنبياء؛ درهمًا. اقرأ الحديث كاملًا من كتاب الوزارة ص63.</span></details></li></ol>",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 7,
+       "printed": 8
+      },
+      {
+       "s": "B",
+       "pdf": 63,
+       "printed": 63
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "knowledge-mid-tf-35",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">أمر الله المسلم بطلب العلم</span>",
+     "card": 0,
+     "answer": true,
+     "key": "book",
+     "why": "True. The first revealed command was اقرأ (read). Knowledge helps peoples advance and overcome hardships; knowledge raises a person’s standing and the hadith teaches that seeking knowledge is a path to Paradise.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 8,
+       "printed": 9
+      },
+      {
+       "s": "B",
+       "pdf": 62,
+       "printed": 62
+      },
+      {
+       "s": "B",
+       "pdf": 63,
+       "printed": 63
+      }
+     ]
+    },
+    {
+     "id": "knowledge-mid-tf-36",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">أول ما نزل في القرآن الكريم هو الأمر بالصلاة</span>",
+     "card": 0,
+     "answer": false,
+     "key": "book",
+     "why": "False. The first revealed command was اقرأ (read). Knowledge helps peoples advance and overcome hardships; knowledge raises a person’s standing and the hadith teaches that seeking knowledge is a path to Paradise.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 8,
+       "printed": 9
+      },
+      {
+       "s": "B",
+       "pdf": 62,
+       "printed": 62
+      },
+      {
+       "s": "B",
+       "pdf": 63,
+       "printed": 63
+      }
+     ]
+    },
+    {
+     "id": "knowledge-mid-tf-37",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">بالعلم تتقدم الأمم وتواجه الصعوبات وتحقق الانتصارات</span>",
+     "card": 0,
+     "answer": true,
+     "key": "book",
+     "why": "True. The first revealed command was اقرأ (read). Knowledge helps peoples advance and overcome hardships; knowledge raises a person’s standing and the hadith teaches that seeking knowledge is a path to Paradise.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 8,
+       "printed": 9
+      },
+      {
+       "s": "B",
+       "pdf": 62,
+       "printed": 62
+      },
+      {
+       "s": "B",
+       "pdf": 63,
+       "printed": 63
+      }
+     ]
+    },
+    {
+     "id": "knowledge-mid-tf-38",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">العلم طريق إلى الجنة</span>",
+     "card": 0,
+     "answer": true,
+     "key": "book",
+     "why": "True. The first revealed command was اقرأ (read). Knowledge helps peoples advance and overcome hardships; knowledge raises a person’s standing and the hadith teaches that seeking knowledge is a path to Paradise.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 9,
+       "printed": 10
+      },
+      {
+       "s": "B",
+       "pdf": 62,
+       "printed": 62
+      },
+      {
+       "s": "B",
+       "pdf": 63,
+       "printed": 63
+      }
+     ]
+    },
+    {
+     "id": "knowledge-mid-tf-39",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">لا فرق بين العالم والجاهل في الإسلام</span>",
+     "card": 0,
+     "answer": false,
+     "key": "book",
+     "why": "False. The first revealed command was اقرأ (read). Knowledge helps peoples advance and overcome hardships; knowledge raises a person’s standing and the hadith teaches that seeking knowledge is a path to Paradise.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 9,
+       "printed": 10
+      },
+      {
+       "s": "B",
+       "pdf": 62,
+       "printed": 62
+      },
+      {
+       "s": "B",
+       "pdf": 63,
+       "printed": 63
+      }
+     ]
+    },
+    {
+     "id": "knowledge-mid-tf-40",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">العلماء ورثة الأنبياء</span>",
+     "card": 0,
+     "answer": true,
+     "key": "book",
+     "why": "True. The first revealed command was اقرأ (read). Knowledge helps peoples advance and overcome hardships; knowledge raises a person’s standing and the hadith teaches that seeking knowledge is a path to Paradise.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 9,
+       "printed": 10
+      },
+      {
+       "s": "B",
+       "pdf": 62,
+       "printed": 62
+      },
+      {
+       "s": "B",
+       "pdf": 63,
+       "printed": 63
+      }
+     ]
+    },
+    {
+     "id": "knowledge-mid-mc-31",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">أول أمر إلهي نزل في القرآن ...</span>",
+     "card": 0,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">توضأ</span>",
+      "<span lang=\"ar\" dir=\"rtl\">اعبد</span>",
+      "<span lang=\"ar\" dir=\"rtl\">اقرأ</span>"
+     ],
+     "answer": 2,
+     "key": "book",
+     "why": "The first revealed command was اقرأ (read). Knowledge helps peoples advance and overcome hardships; knowledge raises a person’s standing and the hadith teaches that seeking knowledge is a path to Paradise.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 11,
+       "printed": 12
+      },
+      {
+       "s": "B",
+       "pdf": 62,
+       "printed": 62
+      },
+      {
+       "s": "B",
+       "pdf": 63,
+       "printed": 63
+      }
+     ]
+    },
+    {
+     "id": "knowledge-mid-mc-32",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">تتقدم الأمم وتتميز بفضل ...</span>",
+     "card": 0,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">مساحة الأرض</span>",
+      "<span lang=\"ar\" dir=\"rtl\">العلم والمعرفة</span>",
+      "<span lang=\"ar\" dir=\"rtl\">كثرة المال</span>"
+     ],
+     "answer": 1,
+     "key": "book",
+     "why": "The first revealed command was اقرأ (read). Knowledge helps peoples advance and overcome hardships; knowledge raises a person’s standing and the hadith teaches that seeking knowledge is a path to Paradise.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 11,
+       "printed": 12
+      },
+      {
+       "s": "B",
+       "pdf": 62,
+       "printed": 62
+      },
+      {
+       "s": "B",
+       "pdf": 63,
+       "printed": 63
+      }
+     ]
+    },
+    {
+     "id": "knowledge-mid-mc-33",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">يرفع الله الذين آمنوا منكم والذين أوتوا العلم درجات يدل على ...</span>",
+     "card": 0,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">فضل الصدقة</span>",
+      "<span lang=\"ar\" dir=\"rtl\">أحكام الصلاة</span>",
+      "<span lang=\"ar\" dir=\"rtl\">مكانة العلم والعلماء</span>"
+     ],
+     "answer": 2,
+     "key": "book",
+     "why": "The first revealed command was اقرأ (read). Knowledge helps peoples advance and overcome hardships; knowledge raises a person’s standing and the hadith teaches that seeking knowledge is a path to Paradise.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 11,
+       "printed": 12
+      },
+      {
+       "s": "B",
+       "pdf": 62,
+       "printed": 62
+      },
+      {
+       "s": "B",
+       "pdf": 63,
+       "printed": 63
+      }
+     ]
+    },
+    {
+     "id": "knowledge-mid-mc-34",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">معنى سلك ...</span>",
+     "card": 0,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">سار</span>",
+      "<span lang=\"ar\" dir=\"rtl\">لبى</span>",
+      "<span lang=\"ar\" dir=\"rtl\">عرف</span>"
+     ],
+     "answer": 0,
+     "key": "book",
+     "why": "The first revealed command was اقرأ (read). Knowledge helps peoples advance and overcome hardships; knowledge raises a person’s standing and the hadith teaches that seeking knowledge is a path to Paradise.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 11,
+       "printed": 12
+      },
+      {
+       "s": "B",
+       "pdf": 62,
+       "printed": 62
+      },
+      {
+       "s": "B",
+       "pdf": 63,
+       "printed": 63
+      }
+     ]
+    },
+    {
+     "id": "knowledge-mid-mc-35",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">معنى يلتمس ...</span>",
+     "card": 0,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">يطلب</span>",
+      "<span lang=\"ar\" dir=\"rtl\">يعلم</span>",
+      "<span lang=\"ar\" dir=\"rtl\">يتمنى</span>"
+     ],
+     "answer": 0,
+     "key": "book",
+     "why": "The first revealed command was اقرأ (read). Knowledge helps peoples advance and overcome hardships; knowledge raises a person’s standing and the hadith teaches that seeking knowledge is a path to Paradise.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 11,
+       "printed": 12
+      },
+      {
+       "s": "B",
+       "pdf": 62,
+       "printed": 62
+      },
+      {
+       "s": "B",
+       "pdf": 63,
+       "printed": 63
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "revelation",
+   "title": "Unit 3 · Revelation of the Quran",
+   "learn": [
+    {
+     "h": "Understand the lesson",
+     "html": "<p>The textbook describes two stages: from the Preserved Tablet to the lowest heaven on Laylat al-Qadr, then in portions through Jibril to the Prophet over 23 years. Gradual revelation helps memorisation and understanding. Read and reflect, not only recite.</p>",
+     "example": "<p>23 years, not 40. The Quran is the last heavenly book.</p>",
+     "src": [
+      {
+       "s": "B",
+       "pdf": 69,
+       "printed": 69
+      },
+      {
+       "s": "B",
+       "pdf": 72,
+       "printed": 72
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "revelation-mid-tf-1",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">أنزل الله القرآن الكريم نورًا وهداية للناس</span>",
+     "card": 0,
+     "answer": true,
+     "key": "book",
+     "why": "True. The textbook describes two stages: from the Preserved Tablet to the lowest heaven on Laylat al-Qadr, then in portions through Jibril to the Prophet over 23 years. Gradual revelation helps memorisation and understanding. Read and reflect, not only recite.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 13,
+       "printed": 15
+      },
+      {
+       "s": "B",
+       "pdf": 69,
+       "printed": 69
+      },
+      {
+       "s": "B",
+       "pdf": 72,
+       "printed": 72
+      }
+     ]
+    },
+    {
+     "id": "revelation-mid-tf-2",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">نزل القرآن الكريم دفعة واحدة على النبي ﷺ</span>",
+     "card": 0,
+     "answer": false,
+     "key": "book",
+     "why": "False. The textbook describes two stages: from the Preserved Tablet to the lowest heaven on Laylat al-Qadr, then in portions through Jibril to the Prophet over 23 years. Gradual revelation helps memorisation and understanding. Read and reflect, not only recite.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 13,
+       "printed": 15
+      },
+      {
+       "s": "B",
+       "pdf": 69,
+       "printed": 69
+      },
+      {
+       "s": "B",
+       "pdf": 72,
+       "printed": 72
+      }
+     ]
+    },
+    {
+     "id": "revelation-mid-tf-3",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">المسلم يكتفي بتلاوة القرآن الكريم دون أن يتدبر معانيه</span>",
+     "card": 0,
+     "answer": false,
+     "key": "book",
+     "why": "False. The textbook describes two stages: from the Preserved Tablet to the lowest heaven on Laylat al-Qadr, then in portions through Jibril to the Prophet over 23 years. Gradual revelation helps memorisation and understanding. Read and reflect, not only recite.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 13,
+       "printed": 15
+      },
+      {
+       "s": "B",
+       "pdf": 69,
+       "printed": 69
+      },
+      {
+       "s": "B",
+       "pdf": 72,
+       "printed": 72
+      }
+     ]
+    },
+    {
+     "id": "revelation-mid-tf-4",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">تنزيل القرآن مفرقًا لتيسير حفظه وفهمه</span>",
+     "card": 0,
+     "answer": true,
+     "key": "book",
+     "why": "True. The textbook describes two stages: from the Preserved Tablet to the lowest heaven on Laylat al-Qadr, then in portions through Jibril to the Prophet over 23 years. Gradual revelation helps memorisation and understanding. Read and reflect, not only recite.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 13,
+       "printed": 15
+      },
+      {
+       "s": "B",
+       "pdf": 69,
+       "printed": 69
+      },
+      {
+       "s": "B",
+       "pdf": 72,
+       "printed": 72
+      }
+     ]
+    },
+    {
+     "id": "revelation-mid-tf-5",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">استمر نزول القرآن الكريم مفرقًا لمدة 40 عامًا</span>",
+     "card": 0,
+     "answer": false,
+     "key": "book",
+     "why": "False. The textbook describes two stages: from the Preserved Tablet to the lowest heaven on Laylat al-Qadr, then in portions through Jibril to the Prophet over 23 years. Gradual revelation helps memorisation and understanding. Read and reflect, not only recite.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 13,
+       "printed": 15
+      },
+      {
+       "s": "B",
+       "pdf": 69,
+       "printed": 69
+      },
+      {
+       "s": "B",
+       "pdf": 72,
+       "printed": 72
+      }
+     ]
+    },
+    {
+     "id": "revelation-mid-tf-6",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">نزل القرآن الكريم في المرحلة الأولى من اللوح المحفوظ إلى السماء الدنيا في ليلة القدر</span>",
+     "card": 0,
+     "answer": true,
+     "key": "book",
+     "why": "True. The textbook describes two stages: from the Preserved Tablet to the lowest heaven on Laylat al-Qadr, then in portions through Jibril to the Prophet over 23 years. Gradual revelation helps memorisation and understanding. Read and reflect, not only recite.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 13,
+       "printed": 15
+      },
+      {
+       "s": "B",
+       "pdf": 69,
+       "printed": 69
+      },
+      {
+       "s": "B",
+       "pdf": 72,
+       "printed": 72
+      }
+     ]
+    },
+    {
+     "id": "revelation-mid-tf-7",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">الكتاب الذي سطر الله فيه ما كان وما سيكون من أمر الخلق هو اللوح المحفوظ</span>",
+     "card": 0,
+     "answer": true,
+     "key": "book",
+     "why": "True. The textbook describes two stages: from the Preserved Tablet to the lowest heaven on Laylat al-Qadr, then in portions through Jibril to the Prophet over 23 years. Gradual revelation helps memorisation and understanding. Read and reflect, not only recite.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 13,
+       "printed": 15
+      },
+      {
+       "s": "B",
+       "pdf": 69,
+       "printed": 69
+      },
+      {
+       "s": "B",
+       "pdf": 72,
+       "printed": 72
+      }
+     ]
+    },
+    {
+     "id": "revelation-mid-tf-8",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">جبريل عليه السلام هو الذي نزل بالقرآن الكريم على النبي ﷺ</span>",
+     "card": 0,
+     "answer": true,
+     "key": "book",
+     "why": "True. The textbook describes two stages: from the Preserved Tablet to the lowest heaven on Laylat al-Qadr, then in portions through Jibril to the Prophet over 23 years. Gradual revelation helps memorisation and understanding. Read and reflect, not only recite.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 13,
+       "printed": 15
+      },
+      {
+       "s": "B",
+       "pdf": 69,
+       "printed": 69
+      },
+      {
+       "s": "B",
+       "pdf": 72,
+       "printed": 72
+      }
+     ]
+    },
+    {
+     "id": "revelation-mid-tf-9",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">القرآن الكريم آخر الكتب السماوية</span>",
+     "card": 0,
+     "answer": true,
+     "key": "book",
+     "why": "True. The textbook describes two stages: from the Preserved Tablet to the lowest heaven on Laylat al-Qadr, then in portions through Jibril to the Prophet over 23 years. Gradual revelation helps memorisation and understanding. Read and reflect, not only recite.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 13,
+       "printed": 15
+      },
+      {
+       "s": "B",
+       "pdf": 69,
+       "printed": 69
+      },
+      {
+       "s": "B",
+       "pdf": 72,
+       "printed": 72
+      }
+     ]
+    },
+    {
+     "id": "revelation-mid-mc-1",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">نزل القرآن الكريم على سيدنا محمد ﷺ عن طريق ...</span>",
+     "card": 0,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">ميكائيل</span>",
+      "<span lang=\"ar\" dir=\"rtl\">جبريل</span>",
+      "<span lang=\"ar\" dir=\"rtl\">إسرافيل</span>"
+     ],
+     "answer": 1,
+     "key": "book",
+     "why": "The textbook describes two stages: from the Preserved Tablet to the lowest heaven on Laylat al-Qadr, then in portions through Jibril to the Prophet over 23 years. Gradual revelation helps memorisation and understanding. Read and reflect, not only recite.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 14,
+       "printed": 16
+      },
+      {
+       "s": "B",
+       "pdf": 69,
+       "printed": 69
+      },
+      {
+       "s": "B",
+       "pdf": 72,
+       "printed": 72
+      }
+     ]
+    },
+    {
+     "id": "revelation-mid-mc-2",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">استمر نزول القرآن الكريم مدة ...</span>",
+     "card": 0,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">13 سنة</span>",
+      "<span lang=\"ar\" dir=\"rtl\">23 سنة</span>",
+      "<span lang=\"ar\" dir=\"rtl\">22 سنة</span>"
+     ],
+     "answer": 1,
+     "key": "book",
+     "why": "The textbook describes two stages: from the Preserved Tablet to the lowest heaven on Laylat al-Qadr, then in portions through Jibril to the Prophet over 23 years. Gradual revelation helps memorisation and understanding. Read and reflect, not only recite.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 14,
+       "printed": 16
+      },
+      {
+       "s": "B",
+       "pdf": 69,
+       "printed": 69
+      },
+      {
+       "s": "B",
+       "pdf": 72,
+       "printed": 72
+      }
+     ]
+    },
+    {
+     "id": "revelation-mid-mc-3",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">نزل القرآن الكريم إلى السماء الدنيا في ليلة ...</span>",
+     "card": 0,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">الإسراء والمعراج</span>",
+      "<span lang=\"ar\" dir=\"rtl\">عرفة</span>",
+      "<span lang=\"ar\" dir=\"rtl\">القدر</span>"
+     ],
+     "answer": 2,
+     "key": "book",
+     "why": "The textbook describes two stages: from the Preserved Tablet to the lowest heaven on Laylat al-Qadr, then in portions through Jibril to the Prophet over 23 years. Gradual revelation helps memorisation and understanding. Read and reflect, not only recite.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 14,
+       "printed": 16
+      },
+      {
+       "s": "B",
+       "pdf": 69,
+       "printed": 69
+      },
+      {
+       "s": "B",
+       "pdf": 72,
+       "printed": 72
+      }
+     ]
+    },
+    {
+     "id": "revelation-mid-mc-4",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">القرآن الكريم هو ... الكتب السماوية نزولًا</span>",
+     "card": 0,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">أول</span>",
+      "<span lang=\"ar\" dir=\"rtl\">آخر</span>",
+      "<span lang=\"ar\" dir=\"rtl\">ثاني</span>"
+     ],
+     "answer": 1,
+     "key": "book",
+     "why": "The textbook describes two stages: from the Preserved Tablet to the lowest heaven on Laylat al-Qadr, then in portions through Jibril to the Prophet over 23 years. Gradual revelation helps memorisation and understanding. Read and reflect, not only recite.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 14,
+       "printed": 16
+      },
+      {
+       "s": "B",
+       "pdf": 69,
+       "printed": 69
+      },
+      {
+       "s": "B",
+       "pdf": 72,
+       "printed": 72
+      }
+     ]
+    },
+    {
+     "id": "revelation-mid-mc-5",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">المرحلة الثانية من نزول القرآن الكريم هي مرحلة تنزيله ...</span>",
+     "card": 0,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">جملة واحدة</span>",
+      "<span lang=\"ar\" dir=\"rtl\">متفرق</span>",
+      "<span lang=\"ar\" dir=\"rtl\">على ثلاث مرات</span>"
+     ],
+     "answer": 1,
+     "key": "book",
+     "why": "The textbook describes two stages: from the Preserved Tablet to the lowest heaven on Laylat al-Qadr, then in portions through Jibril to the Prophet over 23 years. Gradual revelation helps memorisation and understanding. Read and reflect, not only recite.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 14,
+       "printed": 16
+      },
+      {
+       "s": "B",
+       "pdf": 69,
+       "printed": 69
+      },
+      {
+       "s": "B",
+       "pdf": 72,
+       "printed": 72
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "muddaththir",
+   "title": "Unit 3 · Surat Al-Muddaththir",
+   "learn": [
+    {
+     "h": "Understand the lesson",
+     "html": "<p>Makkan surah of 56 verses. المدثر means wrapped in garments, addressed to the Prophet Muhammad ﷺ; he is commanded to rise and warn. The surah describes Judgment, personal responsibility, and the consequences of neglecting prayer and feeding the needy.</p>",
+     "example": "<p>سلككم means أدخلكم; سقر is a name of Hell.</p>",
+     "src": [
+      {
+       "s": "B",
+       "pdf": 73,
+       "printed": 73
+      },
+      {
+       "s": "B",
+       "pdf": 77,
+       "printed": 77
+      }
+     ]
+    },
+    {
+     "h": "School p.12: scripture recall",
+     "html": "<p>Try the answer aloud or in writing before revealing the self-check. Do not use read-aloud before trying. For exact scripture, use the printed source.</p><ol><li><span lang=\"ar\" dir=\"rtl\">أكمل مواضع الآيات 1–8 في ورقة المدرسة.</span><details><summary>Self-check (book-derived)</summary><span lang=\"ar\" dir=\"rtl\">المدثر؛ فكبر؛ فطهر؛ فاهجر؛ فاصبر؛ الناقور.</span></details></li><li><span lang=\"ar\" dir=\"rtl\">ما المقصود بالناقور؟ ومن المخاطب في بداية السورة؟</span><details><summary>Self-check (book-derived)</summary><span lang=\"ar\" dir=\"rtl\">البوق أو الصور يوم القيامة؛ النبي محمد ﷺ.</span></details></li><li><span lang=\"ar\" dir=\"rtl\">أكمل مواضع الآيات 38–44.</span><details><summary>Self-check (book-derived)</summary><span lang=\"ar\" dir=\"rtl\">نفس؛ أصحاب؛ يتساءلون؛ في سقر؛ المصلين؛ نطعم.</span></details></li><li><span lang=\"ar\" dir=\"rtl\">ما سقر؟ وما سببان لدخولها كما في الآيات؟</span><details><summary>Self-check (book-derived)</summary><span lang=\"ar\" dir=\"rtl\">اسم جهنم؛ ترك الصلاة وعدم إطعام المسكين.</span></details></li></ol>",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 12,
+       "printed": 14
+      },
+      {
+       "s": "B",
+       "pdf": 73,
+       "printed": 73
+      },
+      {
+       "s": "B",
+       "pdf": 74,
+       "printed": 74
+      },
+      {
+       "s": "B",
+       "pdf": 75,
+       "printed": 75
+      },
+      {
+       "s": "B",
+       "pdf": 76,
+       "printed": 76
+      },
+      {
+       "s": "B",
+       "pdf": 77,
+       "printed": 77
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "muddaththir-mid-tf-10",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">أمر الله رسوله في سورة المدثر قم فأنذر</span>",
+     "card": 0,
+     "answer": true,
+     "key": "book",
+     "why": "True. Makkan surah of 56 verses. المدثر means wrapped in garments, addressed to the Prophet Muhammad ﷺ; he is commanded to rise and warn. The surah describes Judgment, personal responsibility, and the consequences of neglecting prayer and feeding the needy.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 13,
+       "printed": 15
+      },
+      {
+       "s": "B",
+       "pdf": 73,
+       "printed": 73
+      },
+      {
+       "s": "B",
+       "pdf": 77,
+       "printed": 77
+      }
+     ]
+    },
+    {
+     "id": "muddaththir-mid-tf-11",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">سورة المدثر سورة مدنية وعدد آياتها 56 آية</span>",
+     "card": 0,
+     "answer": false,
+     "key": "book",
+     "why": "False. Makkan surah of 56 verses. المدثر means wrapped in garments, addressed to the Prophet Muhammad ﷺ; he is commanded to rise and warn. The surah describes Judgment, personal responsibility, and the consequences of neglecting prayer and feeding the needy.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 13,
+       "printed": 15
+      },
+      {
+       "s": "B",
+       "pdf": 73,
+       "printed": 73
+      },
+      {
+       "s": "B",
+       "pdf": 77,
+       "printed": 77
+      }
+     ]
+    },
+    {
+     "id": "muddaththir-mid-tf-12",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">المدثر في السورة هو عبد الله بن أم مكتوم</span>",
+     "card": 0,
+     "answer": false,
+     "key": "book",
+     "why": "False. Makkan surah of 56 verses. المدثر means wrapped in garments, addressed to the Prophet Muhammad ﷺ; he is commanded to rise and warn. The surah describes Judgment, personal responsibility, and the consequences of neglecting prayer and feeding the needy.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 13,
+       "printed": 15
+      },
+      {
+       "s": "B",
+       "pdf": 73,
+       "printed": 73
+      },
+      {
+       "s": "B",
+       "pdf": 77,
+       "printed": 77
+      }
+     ]
+    },
+    {
+     "id": "muddaththir-mid-tf-13",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">من أسباب دخول بعض الناس النار الإعراض عن الصلاة وعدم إطعام المسكين</span>",
+     "card": 0,
+     "answer": true,
+     "key": "book",
+     "why": "True. Makkan surah of 56 verses. المدثر means wrapped in garments, addressed to the Prophet Muhammad ﷺ; he is commanded to rise and warn. The surah describes Judgment, personal responsibility, and the consequences of neglecting prayer and feeding the needy.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 13,
+       "printed": 15
+      },
+      {
+       "s": "B",
+       "pdf": 73,
+       "printed": 73
+      },
+      {
+       "s": "B",
+       "pdf": 77,
+       "printed": 77
+      }
+     ]
+    },
+    {
+     "id": "muddaththir-mid-tf-14",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">تحدثت سورة المدثر عن بعض مشاهد يوم القيامة</span>",
+     "card": 0,
+     "answer": true,
+     "key": "book",
+     "why": "True. Makkan surah of 56 verses. المدثر means wrapped in garments, addressed to the Prophet Muhammad ﷺ; he is commanded to rise and warn. The surah describes Judgment, personal responsibility, and the consequences of neglecting prayer and feeding the needy.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 13,
+       "printed": 15
+      },
+      {
+       "s": "B",
+       "pdf": 73,
+       "printed": 73
+      },
+      {
+       "s": "B",
+       "pdf": 77,
+       "printed": 77
+      }
+     ]
+    },
+    {
+     "id": "muddaththir-mid-mc-6",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">معنى كلمة المدثر ...</span>",
+     "card": 0,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">الجالس</span>",
+      "<span lang=\"ar\" dir=\"rtl\">المتغطي بثيابه</span>",
+      "<span lang=\"ar\" dir=\"rtl\">الداعي إلى الله</span>"
+     ],
+     "answer": 1,
+     "key": "book",
+     "why": "Makkan surah of 56 verses. المدثر means wrapped in garments, addressed to the Prophet Muhammad ﷺ; he is commanded to rise and warn. The surah describes Judgment, personal responsibility, and the consequences of neglecting prayer and feeding the needy.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 14,
+       "printed": 16
+      },
+      {
+       "s": "B",
+       "pdf": 73,
+       "printed": 73
+      },
+      {
+       "s": "B",
+       "pdf": 77,
+       "printed": 77
+      }
+     ]
+    },
+    {
+     "id": "muddaththir-mid-mc-7",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">أمر الله نبيه في بداية السورة بـ ...</span>",
+     "card": 0,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">الجلوس في البيت</span>",
+      "<span lang=\"ar\" dir=\"rtl\">الاستراحة والسكون</span>",
+      "<span lang=\"ar\" dir=\"rtl\">القيام بالدعوة</span>"
+     ],
+     "answer": 2,
+     "key": "book",
+     "why": "Makkan surah of 56 verses. المدثر means wrapped in garments, addressed to the Prophet Muhammad ﷺ; he is commanded to rise and warn. The surah describes Judgment, personal responsibility, and the consequences of neglecting prayer and feeding the needy.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 14,
+       "printed": 16
+      },
+      {
+       "s": "B",
+       "pdf": 73,
+       "printed": 73
+      },
+      {
+       "s": "B",
+       "pdf": 77,
+       "printed": 77
+      }
+     ]
+    },
+    {
+     "id": "muddaththir-mid-mc-8",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">سلككم تعني ...</span>",
+     "card": 0,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">أخركم</span>",
+      "<span lang=\"ar\" dir=\"rtl\">أدخلكم</span>",
+      "<span lang=\"ar\" dir=\"rtl\">أخرجكم</span>"
+     ],
+     "answer": 1,
+     "key": "book",
+     "why": "Makkan surah of 56 verses. المدثر means wrapped in garments, addressed to the Prophet Muhammad ﷺ; he is commanded to rise and warn. The surah describes Judgment, personal responsibility, and the consequences of neglecting prayer and feeding the needy.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 14,
+       "printed": 16
+      },
+      {
+       "s": "B",
+       "pdf": 73,
+       "printed": 73
+      },
+      {
+       "s": "B",
+       "pdf": 77,
+       "printed": 77
+      }
+     ]
+    },
+    {
+     "id": "muddaththir-mid-mc-9",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">يوم القيامة يوم ... على الكافرين</span>",
+     "card": 0,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">شديد الأهوال</span>",
+      "<span lang=\"ar\" dir=\"rtl\">يسر</span>",
+      "<span lang=\"ar\" dir=\"rtl\">قصير</span>"
+     ],
+     "answer": 0,
+     "key": "book",
+     "why": "Makkan surah of 56 verses. المدثر means wrapped in garments, addressed to the Prophet Muhammad ﷺ; he is commanded to rise and warn. The surah describes Judgment, personal responsibility, and the consequences of neglecting prayer and feeding the needy.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 14,
+       "printed": 16
+      },
+      {
+       "s": "B",
+       "pdf": 73,
+       "printed": 73
+      },
+      {
+       "s": "B",
+       "pdf": 77,
+       "printed": 77
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fast-rules",
+   "title": "Unit 3 · Conditions and manners of fasting",
+   "learn": [
+    {
+     "h": "Understand the lesson",
+     "html": "<p>Conditions include Islam, maturity, sound reason, capacity and residence. The pillars are intention (in the heart) and abstention from fast-breakers between dawn and sunset. Among manners: hasten iftar, avoid harmful speech; travellers or sick people may be excused as the book explains, with make-up days when applicable.</p>",
+     "example": "<p>Fasting belongs to the five pillars of Islam, not the six pillars of faith.</p>",
+     "src": [
+      {
+       "s": "B",
+       "pdf": 78,
+       "printed": 78
+      },
+      {
+       "s": "B",
+       "pdf": 81,
+       "printed": 81
+      }
+     ]
+    },
+    {
+     "h": "Answer before opening the check",
+     "html": "<p>Say or write the answer yourself. Do not use read-aloud before trying.</p><ol><li><span lang=\"ar\" dir=\"rtl\">اذكر شرطين لوجوب الصوم على المسلم.</span><details><summary>Self-check (book-derived)</summary><span lang=\"ar\" dir=\"rtl\">البلوغ والعقل (مع بقية الشروط في الكتاب)</span></details></li></ol>",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 14,
+       "printed": 16
+      },
+      {
+       "s": "B",
+       "pdf": 78,
+       "printed": 78
+      },
+      {
+       "s": "B",
+       "pdf": 81,
+       "printed": 81
+      }
+     ]
+    },
+    {
+     "h": "School p.12: recall the iftar supplication",
+     "html": "<p>Try the answer aloud or in writing before revealing the self-check. Do not use read-aloud before trying. For exact scripture, use the printed source.</p><ol><li><span lang=\"ar\" dir=\"rtl\">اذكر دعاء الإفطار.</span><details><summary>Self-check (book-derived)</summary><span lang=\"ar\" dir=\"rtl\">اللهم لك صمت وعلى رزقك أفطرت.</span></details></li></ol>",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 12,
+       "printed": 14
+      },
+      {
+       "s": "B",
+       "pdf": 79,
+       "printed": 79
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "fast-rules-mid-tf-15",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">من شروط وجوب الصيام الإسلام فقط</span>",
+     "card": 0,
+     "answer": false,
+     "key": "book",
+     "why": "False. Conditions include Islam, maturity, sound reason, capacity and residence. The pillars are intention (in the heart) and abstention from fast-breakers between dawn and sunset. Among manners: hasten iftar, avoid harmful speech; travellers or sick people may be excused as the book explains, with make-up days when applicable.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 13,
+       "printed": 15
+      },
+      {
+       "s": "B",
+       "pdf": 78,
+       "printed": 78
+      },
+      {
+       "s": "B",
+       "pdf": 81,
+       "printed": 81
+      }
+     ]
+    },
+    {
+     "id": "fast-rules-mid-tf-16",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">النية ركن من أركان الصيام ومحلها القلب</span>",
+     "card": 0,
+     "answer": true,
+     "key": "book",
+     "why": "True. Conditions include Islam, maturity, sound reason, capacity and residence. The pillars are intention (in the heart) and abstention from fast-breakers between dawn and sunset. Among manners: hasten iftar, avoid harmful speech; travellers or sick people may be excused as the book explains, with make-up days when applicable.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 13,
+       "printed": 15
+      },
+      {
+       "s": "B",
+       "pdf": 78,
+       "printed": 78
+      },
+      {
+       "s": "B",
+       "pdf": 81,
+       "printed": 81
+      }
+     ]
+    },
+    {
+     "id": "fast-rules-mid-tf-17",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">الامتناع عن المفطرات في رمضان مستحب</span>",
+     "card": 0,
+     "answer": false,
+     "key": "book",
+     "why": "False. Conditions include Islam, maturity, sound reason, capacity and residence. The pillars are intention (in the heart) and abstention from fast-breakers between dawn and sunset. Among manners: hasten iftar, avoid harmful speech; travellers or sick people may be excused as the book explains, with make-up days when applicable.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 13,
+       "printed": 15
+      },
+      {
+       "s": "B",
+       "pdf": 78,
+       "printed": 78
+      },
+      {
+       "s": "B",
+       "pdf": 81,
+       "printed": 81
+      }
+     ]
+    },
+    {
+     "id": "fast-rules-mid-tf-18",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">الصيام ركن من أركان الإيمان</span>",
+     "card": 0,
+     "answer": false,
+     "key": "book",
+     "why": "False. Conditions include Islam, maturity, sound reason, capacity and residence. The pillars are intention (in the heart) and abstention from fast-breakers between dawn and sunset. Among manners: hasten iftar, avoid harmful speech; travellers or sick people may be excused as the book explains, with make-up days when applicable.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 13,
+       "printed": 15
+      },
+      {
+       "s": "B",
+       "pdf": 78,
+       "printed": 78
+      },
+      {
+       "s": "B",
+       "pdf": 81,
+       "printed": 81
+      }
+     ]
+    },
+    {
+     "id": "fast-rules-mid-tf-19",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">المسافر له رخصة الإفطار مع قضاء الأيام</span>",
+     "card": 0,
+     "answer": true,
+     "key": "book",
+     "why": "True. Conditions include Islam, maturity, sound reason, capacity and residence. The pillars are intention (in the heart) and abstention from fast-breakers between dawn and sunset. Among manners: hasten iftar, avoid harmful speech; travellers or sick people may be excused as the book explains, with make-up days when applicable.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 13,
+       "printed": 15
+      },
+      {
+       "s": "B",
+       "pdf": 78,
+       "printed": 78
+      },
+      {
+       "s": "B",
+       "pdf": 81,
+       "printed": 81
+      }
+     ]
+    },
+    {
+     "id": "fast-rules-mid-tf-20",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">المريض يرخص له الفطر في رمضان</span>",
+     "card": 0,
+     "answer": true,
+     "key": "book",
+     "why": "True. Conditions include Islam, maturity, sound reason, capacity and residence. The pillars are intention (in the heart) and abstention from fast-breakers between dawn and sunset. Among manners: hasten iftar, avoid harmful speech; travellers or sick people may be excused as the book explains, with make-up days when applicable.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 13,
+       "printed": 15
+      },
+      {
+       "s": "B",
+       "pdf": 78,
+       "printed": 78
+      },
+      {
+       "s": "B",
+       "pdf": 81,
+       "printed": 81
+      }
+     ]
+    },
+    {
+     "id": "fast-rules-mid-mc-10",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">من شروط وجوب الصيام ...</span>",
+     "card": 0,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">الصدق</span>",
+      "<span lang=\"ar\" dir=\"rtl\">الإسلام</span>",
+      "<span lang=\"ar\" dir=\"rtl\">التعاون</span>"
+     ],
+     "answer": 1,
+     "key": "book",
+     "why": "Conditions include Islam, maturity, sound reason, capacity and residence. The pillars are intention (in the heart) and abstention from fast-breakers between dawn and sunset. Among manners: hasten iftar, avoid harmful speech; travellers or sick people may be excused as the book explains, with make-up days when applicable.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 14,
+       "printed": 16
+      },
+      {
+       "s": "B",
+       "pdf": 78,
+       "printed": 78
+      },
+      {
+       "s": "B",
+       "pdf": 81,
+       "printed": 81
+      }
+     ]
+    },
+    {
+     "id": "fast-rules-mid-mc-11",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">يجب على الصائم الامتناع عن المفطرات من ...</span>",
+     "card": 0,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">منتصف الليل إلى الظهر</span>",
+      "<span lang=\"ar\" dir=\"rtl\">طلوع الفجر إلى غروب الشمس</span>",
+      "<span lang=\"ar\" dir=\"rtl\">شروق الشمس إلى العصر</span>"
+     ],
+     "answer": 1,
+     "key": "book",
+     "why": "Conditions include Islam, maturity, sound reason, capacity and residence. The pillars are intention (in the heart) and abstention from fast-breakers between dawn and sunset. Among manners: hasten iftar, avoid harmful speech; travellers or sick people may be excused as the book explains, with make-up days when applicable.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 14,
+       "printed": 16
+      },
+      {
+       "s": "B",
+       "pdf": 78,
+       "printed": 78
+      },
+      {
+       "s": "B",
+       "pdf": 81,
+       "printed": 81
+      }
+     ]
+    },
+    {
+     "id": "fast-rules-mid-mc-12",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">من آداب الصيام ...</span>",
+     "card": 0,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">إضاعة الوقت</span>",
+      "<span lang=\"ar\" dir=\"rtl\">كثرة النوم</span>",
+      "<span lang=\"ar\" dir=\"rtl\">تعجيل الفطر</span>"
+     ],
+     "answer": 2,
+     "key": "book",
+     "why": "Conditions include Islam, maturity, sound reason, capacity and residence. The pillars are intention (in the heart) and abstention from fast-breakers between dawn and sunset. Among manners: hasten iftar, avoid harmful speech; travellers or sick people may be excused as the book explains, with make-up days when applicable.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 14,
+       "printed": 16
+      },
+      {
+       "s": "B",
+       "pdf": 78,
+       "printed": 78
+      },
+      {
+       "s": "B",
+       "pdf": 81,
+       "printed": 81
+      }
+     ]
+    },
+    {
+     "id": "fast-rules-mid-mc-13",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">من أركان الصوم ...</span>",
+     "card": 0,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">النية</span>",
+      "<span lang=\"ar\" dir=\"rtl\">تلاوة القرآن</span>",
+      "<span lang=\"ar\" dir=\"rtl\">حفظ اللسان</span>"
+     ],
+     "answer": 0,
+     "key": "book",
+     "why": "Conditions include Islam, maturity, sound reason, capacity and residence. The pillars are intention (in the heart) and abstention from fast-breakers between dawn and sunset. Among manners: hasten iftar, avoid harmful speech; travellers or sick people may be excused as the book explains, with make-up days when applicable.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 14,
+       "printed": 16
+      },
+      {
+       "s": "B",
+       "pdf": 78,
+       "printed": 78
+      },
+      {
+       "s": "B",
+       "pdf": 81,
+       "printed": 81
+      }
+     ]
+    },
+    {
+     "id": "fast-rules-mid-mc-14",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">الأعذار المبيحة للفطر ...</span>",
+     "card": 0,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">النوم متأخر</span>",
+      "<span lang=\"ar\" dir=\"rtl\">المرض</span>",
+      "<span lang=\"ar\" dir=\"rtl\">عدم تناول السحور</span>"
+     ],
+     "answer": 1,
+     "key": "book",
+     "why": "Conditions include Islam, maturity, sound reason, capacity and residence. The pillars are intention (in the heart) and abstention from fast-breakers between dawn and sunset. Among manners: hasten iftar, avoid harmful speech; travellers or sick people may be excused as the book explains, with make-up days when applicable.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 14,
+       "printed": 16
+      },
+      {
+       "s": "B",
+       "pdf": 78,
+       "printed": 78
+      },
+      {
+       "s": "B",
+       "pdf": 81,
+       "printed": 81
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "khaybar",
+   "title": "Unit 3 · Khaybar historical event",
+   "learn": [
+    {
+     "h": "Understand the lesson",
+     "html": "<p>The textbook locates Khaybar 165 km north of Medina and describes eight forts. The battle took place in Muharram, 7 AH, following a particular historical conflict involving groups including Banu Nadir. The event increased Muslim security and standing. Do not generalise the behaviour of particular historical actors to any religion or ethnic group today.</p>",
+     "example": "<p>Distinguish the historical location, year and actors from claims about entire peoples.</p>",
+     "src": [
+      {
+       "s": "B",
+       "pdf": 82,
+       "printed": 82
+      },
+      {
+       "s": "B",
+       "pdf": 85,
+       "printed": 85
+      }
+     ]
+    },
+    {
+     "h": "Answer before opening the check",
+     "html": "<p>Say or write the answer yourself. Do not use read-aloud before trying.</p><ol><li><span lang=\"ar\" dir=\"rtl\">ما نتيجة غزوة خيبر التي تتعلق بأمن المدينة في سياق الحدث التاريخي؟</span><details><summary>Self-check (book-derived)</summary><span lang=\"ar\" dir=\"rtl\">تأمين المدينة من التهديد التاريخي المحدد، لا تعميم على أي دين أو قوم.</span></details></li></ol>",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 15,
+       "printed": 17
+      },
+      {
+       "s": "B",
+       "pdf": 82,
+       "printed": 82
+      },
+      {
+       "s": "B",
+       "pdf": 85,
+       "printed": 85
+      }
+     ]
+    },
+    {
+     "h": "Read history accurately (school p.13, question 27)",
+     "html": "<p>The printed sheet includes a sweeping claim about Jewish people. Do not memorise or endorse such a claim about an entire group. The textbook’s lesson concerns a particular seventh-century conflict with specific actors. Ask an adult or teacher how to address that item in class. It is not scored here.</p>",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 13,
+       "printed": 15
+      },
+      {
+       "s": "B",
+       "pdf": 82,
+       "printed": 82
+      },
+      {
+       "s": "B",
+       "pdf": 83,
+       "printed": 83
+      },
+      {
+       "s": "B",
+       "pdf": 84,
+       "printed": 84
+      },
+      {
+       "s": "B",
+       "pdf": 85,
+       "printed": 85
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "khaybar-mid-tf-21",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">كانت غزوة خيبر في شهر محرم من السنة السابعة للهجرة</span>",
+     "card": 0,
+     "answer": true,
+     "key": "book",
+     "why": "True. The textbook locates Khaybar 165 km north of Medina and describes eight forts. The battle took place in Muharram, 7 AH, following a particular historical conflict involving groups including Banu Nadir. The event increased Muslim security and standing. Do not generalise the behaviour of particular historical actors to any religion or ethnic group today.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 13,
+       "printed": 15
+      },
+      {
+       "s": "B",
+       "pdf": 82,
+       "printed": 82
+      },
+      {
+       "s": "B",
+       "pdf": 85,
+       "printed": 85
+      }
+     ]
+    },
+    {
+     "id": "khaybar-mid-tf-22",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">كانت خيبر عند لجوء بني النضير إليها مركز تهديد للمسلمين</span>",
+     "card": 0,
+     "answer": true,
+     "key": "book",
+     "why": "True. The textbook locates Khaybar 165 km north of Medina and describes eight forts. The battle took place in Muharram, 7 AH, following a particular historical conflict involving groups including Banu Nadir. The event increased Muslim security and standing. Do not generalise the behaviour of particular historical actors to any religion or ethnic group today.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 13,
+       "printed": 15
+      },
+      {
+       "s": "B",
+       "pdf": 82,
+       "printed": 82
+      },
+      {
+       "s": "B",
+       "pdf": 85,
+       "printed": 85
+      }
+     ]
+    },
+    {
+     "id": "khaybar-mid-tf-23",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">تحولت خيبر إلى مركز دعم للمسلمين بعد صلح الحديبية</span>",
+     "card": 0,
+     "answer": false,
+     "key": "book",
+     "why": "False. The textbook locates Khaybar 165 km north of Medina and describes eight forts. The battle took place in Muharram, 7 AH, following a particular historical conflict involving groups including Banu Nadir. The event increased Muslim security and standing. Do not generalise the behaviour of particular historical actors to any religion or ethnic group today.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 13,
+       "printed": 15
+      },
+      {
+       "s": "B",
+       "pdf": 82,
+       "printed": 82
+      },
+      {
+       "s": "B",
+       "pdf": 85,
+       "printed": 85
+      }
+     ]
+    },
+    {
+     "id": "khaybar-mid-tf-24",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">كان اليهود في خيبر يملكون خمسة حصون فقط</span>",
+     "card": 0,
+     "answer": false,
+     "key": "book",
+     "why": "False. The textbook locates Khaybar 165 km north of Medina and describes eight forts. The battle took place in Muharram, 7 AH, following a particular historical conflict involving groups including Banu Nadir. The event increased Muslim security and standing. Do not generalise the behaviour of particular historical actors to any religion or ethnic group today.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 13,
+       "printed": 15
+      },
+      {
+       "s": "B",
+       "pdf": 82,
+       "printed": 82
+      },
+      {
+       "s": "B",
+       "pdf": 85,
+       "printed": 85
+      }
+     ]
+    },
+    {
+     "id": "khaybar-mid-tf-25",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">انتصر المسلمون في غزوة خيبر رغم قوة تحصينات اليهود</span>",
+     "card": 0,
+     "answer": true,
+     "key": "book",
+     "why": "True. The textbook locates Khaybar 165 km north of Medina and describes eight forts. The battle took place in Muharram, 7 AH, following a particular historical conflict involving groups including Banu Nadir. The event increased Muslim security and standing. Do not generalise the behaviour of particular historical actors to any religion or ethnic group today.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 13,
+       "printed": 15
+      },
+      {
+       "s": "B",
+       "pdf": 82,
+       "printed": 82
+      },
+      {
+       "s": "B",
+       "pdf": 85,
+       "printed": 85
+      }
+     ]
+    },
+    {
+     "id": "khaybar-mid-tf-26",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">زادت غزوة خيبر من قوة المسلمين ومكانتهم في الجزيرة العربية</span>",
+     "card": 0,
+     "answer": true,
+     "key": "book",
+     "why": "True. The textbook locates Khaybar 165 km north of Medina and describes eight forts. The battle took place in Muharram, 7 AH, following a particular historical conflict involving groups including Banu Nadir. The event increased Muslim security and standing. Do not generalise the behaviour of particular historical actors to any religion or ethnic group today.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 13,
+       "printed": 15
+      },
+      {
+       "s": "B",
+       "pdf": 82,
+       "printed": 82
+      },
+      {
+       "s": "B",
+       "pdf": 85,
+       "printed": 85
+      }
+     ]
+    },
+    {
+     "id": "khaybar-mid-tf-28",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">تقع خيبر على بعد حوالي 150 كيلو مترًا شمال مكة</span>",
+     "card": 0,
+     "answer": false,
+     "key": "book",
+     "why": "False. The textbook locates Khaybar 165 km north of Medina and describes eight forts. The battle took place in Muharram, 7 AH, following a particular historical conflict involving groups including Banu Nadir. The event increased Muslim security and standing. Do not generalise the behaviour of particular historical actors to any religion or ethnic group today.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 13,
+       "printed": 15
+      },
+      {
+       "s": "B",
+       "pdf": 82,
+       "printed": 82
+      },
+      {
+       "s": "B",
+       "pdf": 85,
+       "printed": 85
+      }
+     ]
+    },
+    {
+     "id": "khaybar-mid-mc-19",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">وقعت غزوة خيبر في السنة ...</span>",
+     "card": 0,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">الخامسة من الهجرة</span>",
+      "<span lang=\"ar\" dir=\"rtl\">السابعة من الهجرة</span>",
+      "<span lang=\"ar\" dir=\"rtl\">التاسعة من الهجرة</span>"
+     ],
+     "answer": 1,
+     "key": "book",
+     "why": "The textbook locates Khaybar 165 km north of Medina and describes eight forts. The battle took place in Muharram, 7 AH, following a particular historical conflict involving groups including Banu Nadir. The event increased Muslim security and standing. Do not generalise the behaviour of particular historical actors to any religion or ethnic group today.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 15,
+       "printed": 17
+      },
+      {
+       "s": "B",
+       "pdf": 82,
+       "printed": 82
+      },
+      {
+       "s": "B",
+       "pdf": 85,
+       "printed": 85
+      }
+     ]
+    },
+    {
+     "id": "khaybar-mid-mc-20",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">كانت خيبر منطقة شديدة التحصن وتضم ...</span>",
+     "card": 0,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">ستة حصون</span>",
+      "<span lang=\"ar\" dir=\"rtl\">سبعة حصون</span>",
+      "<span lang=\"ar\" dir=\"rtl\">ثمانية حصون</span>"
+     ],
+     "answer": 2,
+     "key": "book",
+     "why": "The textbook locates Khaybar 165 km north of Medina and describes eight forts. The battle took place in Muharram, 7 AH, following a particular historical conflict involving groups including Banu Nadir. The event increased Muslim security and standing. Do not generalise the behaviour of particular historical actors to any religion or ethnic group today.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 15,
+       "printed": 17
+      },
+      {
+       "s": "B",
+       "pdf": 82,
+       "printed": 82
+      },
+      {
+       "s": "B",
+       "pdf": 85,
+       "printed": 85
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "saad",
+   "title": "Unit 3 · Sa'd ibn Abi Waqqas",
+   "learn": [
+    {
+     "h": "Understand the lesson",
+     "html": "<p>Born and raised in Mecca; accepted Islam at 17; first to shoot an arrow in defence of Islam; one of the ten promised Paradise. Led Al-Qadisiyyah, founded Kufa and died 55 AH, last of the emigrants to die.</p>",
+     "example": "<p>He founded Kufa, not Taif.</p>",
+     "src": [
+      {
+       "s": "B",
+       "pdf": 86,
+       "printed": 86
+      },
+      {
+       "s": "B",
+       "pdf": 88,
+       "printed": 88
+      }
+     ]
+    },
+    {
+     "h": "School p.12: identify the companion",
+     "html": "<p>Try the answer aloud or in writing before revealing the self-check. Do not use read-aloud before trying. For exact scripture, use the printed source.</p><ol><li><span lang=\"ar\" dir=\"rtl\">من أول من رمى بسهم في سبيل الله؟</span><details><summary>Self-check (book-derived)</summary><span lang=\"ar\" dir=\"rtl\">سعد بن أبي وقاص.</span></details></li></ol>",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 12,
+       "printed": 14
+      },
+      {
+       "s": "B",
+       "pdf": 86,
+       "printed": 86
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "saad-mid-tf-29",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">ولد سعد بن أبي وقاص ونشأ في مكة المكرمة</span>",
+     "card": 0,
+     "answer": true,
+     "key": "book",
+     "why": "True. Born and raised in Mecca; accepted Islam at 17; first to shoot an arrow in defence of Islam; one of the ten promised Paradise. Led Al-Qadisiyyah, founded Kufa and died 55 AH, last of the emigrants to die.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 13,
+       "printed": 15
+      },
+      {
+       "s": "B",
+       "pdf": 86,
+       "printed": 86
+      },
+      {
+       "s": "B",
+       "pdf": 88,
+       "printed": 88
+      }
+     ]
+    },
+    {
+     "id": "saad-mid-tf-30",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">كان سعد بن أبي وقاص أحد العشرة المبشرين بالجنة</span>",
+     "card": 0,
+     "answer": true,
+     "key": "book",
+     "why": "True. Born and raised in Mecca; accepted Islam at 17; first to shoot an arrow in defence of Islam; one of the ten promised Paradise. Led Al-Qadisiyyah, founded Kufa and died 55 AH, last of the emigrants to die.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 13,
+       "printed": 15
+      },
+      {
+       "s": "B",
+       "pdf": 86,
+       "printed": 86
+      },
+      {
+       "s": "B",
+       "pdf": 88,
+       "printed": 88
+      }
+     ]
+    },
+    {
+     "id": "saad-mid-tf-31",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">قاد سعد بن أبي وقاص المسلمين في معركة القادسية ضد الفرس وحققوا نصرًا عظيمًا</span>",
+     "card": 0,
+     "answer": true,
+     "key": "book",
+     "why": "True. Born and raised in Mecca; accepted Islam at 17; first to shoot an arrow in defence of Islam; one of the ten promised Paradise. Led Al-Qadisiyyah, founded Kufa and died 55 AH, last of the emigrants to die.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 13,
+       "printed": 15
+      },
+      {
+       "s": "B",
+       "pdf": 86,
+       "printed": 86
+      },
+      {
+       "s": "B",
+       "pdf": 88,
+       "printed": 88
+      }
+     ]
+    },
+    {
+     "id": "saad-mid-tf-32",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">قال النبي ﷺ لسعد بن أبي وقاص ارم فداك أبي وأمي</span>",
+     "card": 0,
+     "answer": true,
+     "key": "book",
+     "why": "True. Born and raised in Mecca; accepted Islam at 17; first to shoot an arrow in defence of Islam; one of the ten promised Paradise. Led Al-Qadisiyyah, founded Kufa and died 55 AH, last of the emigrants to die.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 13,
+       "printed": 15
+      },
+      {
+       "s": "B",
+       "pdf": 86,
+       "printed": 86
+      },
+      {
+       "s": "B",
+       "pdf": 88,
+       "printed": 88
+      }
+     ]
+    },
+    {
+     "id": "saad-mid-tf-33",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">توفي سعد بن أبي وقاص في السنة 55 من الهجرة وكان آخر المهاجرين وفاة</span>",
+     "card": 0,
+     "answer": true,
+     "key": "book",
+     "why": "True. Born and raised in Mecca; accepted Islam at 17; first to shoot an arrow in defence of Islam; one of the ten promised Paradise. Led Al-Qadisiyyah, founded Kufa and died 55 AH, last of the emigrants to die.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 13,
+       "printed": 15
+      },
+      {
+       "s": "B",
+       "pdf": 86,
+       "printed": 86
+      },
+      {
+       "s": "B",
+       "pdf": 88,
+       "printed": 88
+      }
+     ]
+    },
+    {
+     "id": "saad-mid-tf-34",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">أسس سعد بن أبي وقاص مدينة الطائف</span>",
+     "card": 0,
+     "answer": false,
+     "key": "book",
+     "why": "False. Born and raised in Mecca; accepted Islam at 17; first to shoot an arrow in defence of Islam; one of the ten promised Paradise. Led Al-Qadisiyyah, founded Kufa and died 55 AH, last of the emigrants to die.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 13,
+       "printed": 15
+      },
+      {
+       "s": "B",
+       "pdf": 86,
+       "printed": 86
+      },
+      {
+       "s": "B",
+       "pdf": 88,
+       "printed": 88
+      }
+     ]
+    },
+    {
+     "id": "saad-mid-tf-35",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">أسلم سعد بن أبي وقاص وهو ابن تسع عشرة سنة</span>",
+     "card": 0,
+     "answer": false,
+     "key": "book",
+     "why": "False. Born and raised in Mecca; accepted Islam at 17; first to shoot an arrow in defence of Islam; one of the ten promised Paradise. Led Al-Qadisiyyah, founded Kufa and died 55 AH, last of the emigrants to die.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 13,
+       "printed": 15
+      },
+      {
+       "s": "B",
+       "pdf": 86,
+       "printed": 86
+      },
+      {
+       "s": "B",
+       "pdf": 88,
+       "printed": 88
+      }
+     ]
+    },
+    {
+     "id": "saad-mid-mc-16",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">كان سعد بن أبي وقاص من ...</span>",
+     "card": 0,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">الأنصار</span>",
+      "<span lang=\"ar\" dir=\"rtl\">المهاجرين</span>",
+      "<span lang=\"ar\" dir=\"rtl\">الفرس</span>"
+     ],
+     "answer": 1,
+     "key": "book",
+     "why": "Born and raised in Mecca; accepted Islam at 17; first to shoot an arrow in defence of Islam; one of the ten promised Paradise. Led Al-Qadisiyyah, founded Kufa and died 55 AH, last of the emigrants to die.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 14,
+       "printed": 16
+      },
+      {
+       "s": "B",
+       "pdf": 86,
+       "printed": 86
+      },
+      {
+       "s": "B",
+       "pdf": 88,
+       "printed": 88
+      }
+     ]
+    },
+    {
+     "id": "saad-mid-mc-17",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">من أبرز المعارك التي قادها سعد بن أبي وقاص ...</span>",
+     "card": 0,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">معركة بدر</span>",
+      "<span lang=\"ar\" dir=\"rtl\">معركة القادسية</span>",
+      "<span lang=\"ar\" dir=\"rtl\">معركة أحد</span>"
+     ],
+     "answer": 1,
+     "key": "book",
+     "why": "Born and raised in Mecca; accepted Islam at 17; first to shoot an arrow in defence of Islam; one of the ten promised Paradise. Led Al-Qadisiyyah, founded Kufa and died 55 AH, last of the emigrants to die.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 15,
+       "printed": 17
+      },
+      {
+       "s": "B",
+       "pdf": 86,
+       "printed": 86
+      },
+      {
+       "s": "B",
+       "pdf": 88,
+       "printed": 88
+      }
+     ]
+    },
+    {
+     "id": "saad-mid-mc-18",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">توفي سعد بن أبي وقاص سنة ...</span>",
+     "card": 0,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">50 هـ</span>",
+      "<span lang=\"ar\" dir=\"rtl\">55 هـ</span>",
+      "<span lang=\"ar\" dir=\"rtl\">70 هـ</span>"
+     ],
+     "answer": 1,
+     "key": "book",
+     "why": "Born and raised in Mecca; accepted Islam at 17; first to shoot an arrow in defence of Islam; one of the ten promised Paradise. Led Al-Qadisiyyah, founded Kufa and died 55 AH, last of the emigrants to die.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 15,
+       "printed": 17
+      },
+      {
+       "s": "B",
+       "pdf": 86,
+       "printed": 86
+      },
+      {
+       "s": "B",
+       "pdf": 88,
+       "printed": 88
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "humility",
+   "title": "Unit 3 · Humility",
+   "learn": [
+    {
+     "h": "Understand the lesson",
+     "html": "<p>التواضع means treating all people kindly, without pride or injustice. The Prophet greeted and respected everyone. Umar ibn Al-Khattab carried food to people in need. Examples include helping others rather than boasting or raising one’s voice.</p>",
+     "example": "<p>Kindness is for all people, not just friends or relatives.</p>",
+     "src": [
+      {
+       "s": "B",
+       "pdf": 89,
+       "printed": 89
+      },
+      {
+       "s": "B",
+       "pdf": 92,
+       "printed": 92
+      }
+     ]
+    },
+    {
+     "h": "School p.12: hadith and identification",
+     "html": "<p>Try the answer aloud or in writing before revealing the self-check. Do not use read-aloud before trying. For exact scripture, use the printed source.</p><ol><li><span lang=\"ar\" dir=\"rtl\">أكمل حديث إن الله أوحى إلي أن تواضعوا ...</span><details><summary>Self-check (book-derived)</summary><span lang=\"ar\" dir=\"rtl\">حتى لا يفخر أحد على أحد، ولا يبغي أحد على أحد.</span></details></li><li><span lang=\"ar\" dir=\"rtl\">ما معنى يبغي؟</span><details><summary>Self-check (book-derived)</summary><span lang=\"ar\" dir=\"rtl\">يتعدى أو يظلم.</span></details></li><li><span lang=\"ar\" dir=\"rtl\">من كان يحمل الطعام على ظهره ليوزعه على الفقراء؟</span><details><summary>Self-check (book-derived)</summary><span lang=\"ar\" dir=\"rtl\">عمر بن الخطاب.</span></details></li></ol>",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 12,
+       "printed": 14
+      },
+      {
+       "s": "B",
+       "pdf": 89,
+       "printed": 89
+      },
+      {
+       "s": "B",
+       "pdf": 90,
+       "printed": 90
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "humility-mid-tf-36",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">التواضع يجعل الإنسان محبوبًا بين الناس</span>",
+     "card": 0,
+     "answer": true,
+     "key": "book",
+     "why": "True. التواضع means treating all people kindly, without pride or injustice. The Prophet greeted and respected everyone. Umar ibn Al-Khattab carried food to people in need. Examples include helping others rather than boasting or raising one’s voice.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 13,
+       "printed": 15
+      },
+      {
+       "s": "B",
+       "pdf": 89,
+       "printed": 89
+      },
+      {
+       "s": "B",
+       "pdf": 92,
+       "printed": 92
+      }
+     ]
+    },
+    {
+     "id": "humility-mid-tf-37",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">من علامات التواضع أن يرفض الشخص السلام على الآخرين</span>",
+     "card": 0,
+     "answer": false,
+     "key": "book",
+     "why": "False. التواضع means treating all people kindly, without pride or injustice. The Prophet greeted and respected everyone. Umar ibn Al-Khattab carried food to people in need. Examples include helping others rather than boasting or raising one’s voice.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 13,
+       "printed": 15
+      },
+      {
+       "s": "B",
+       "pdf": 89,
+       "printed": 89
+      },
+      {
+       "s": "B",
+       "pdf": 92,
+       "printed": 92
+      }
+     ]
+    },
+    {
+     "id": "humility-mid-tf-38",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">النبي ﷺ كان يعامل الجميع باحترام وتواضع</span>",
+     "card": 0,
+     "answer": true,
+     "key": "book",
+     "why": "True. التواضع means treating all people kindly, without pride or injustice. The Prophet greeted and respected everyone. Umar ibn Al-Khattab carried food to people in need. Examples include helping others rather than boasting or raising one’s voice.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 13,
+       "printed": 15
+      },
+      {
+       "s": "B",
+       "pdf": 89,
+       "printed": 89
+      },
+      {
+       "s": "B",
+       "pdf": 92,
+       "printed": 92
+      }
+     ]
+    },
+    {
+     "id": "humility-mid-mc-22",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">التواضع هو ...</span>",
+     "card": 0,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">الكبر والتعالي</span>",
+      "<span lang=\"ar\" dir=\"rtl\">التعامل مع الآخرين بلطف</span>",
+      "<span lang=\"ar\" dir=\"rtl\">عدم الانشغال بالناس</span>"
+     ],
+     "answer": 1,
+     "key": "book",
+     "why": "التواضع means treating all people kindly, without pride or injustice. The Prophet greeted and respected everyone. Umar ibn Al-Khattab carried food to people in need. Examples include helping others rather than boasting or raising one’s voice.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 15,
+       "printed": 17
+      },
+      {
+       "s": "B",
+       "pdf": 89,
+       "printed": 89
+      },
+      {
+       "s": "B",
+       "pdf": 92,
+       "printed": 92
+      }
+     ]
+    },
+    {
+     "id": "humility-mid-mc-23",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">أي من الصحابة كان يحمل الطعام على ظهره لتوزيعه على الفقراء؟</span>",
+     "card": 0,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">أبو بكر الصديق</span>",
+      "<span lang=\"ar\" dir=\"rtl\">عمر بن الخطاب</span>",
+      "<span lang=\"ar\" dir=\"rtl\">عثمان بن عفان</span>"
+     ],
+     "answer": 1,
+     "key": "book",
+     "why": "التواضع means treating all people kindly, without pride or injustice. The Prophet greeted and respected everyone. Umar ibn Al-Khattab carried food to people in need. Examples include helping others rather than boasting or raising one’s voice.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 15,
+       "printed": 17
+      },
+      {
+       "s": "B",
+       "pdf": 89,
+       "printed": 89
+      },
+      {
+       "s": "B",
+       "pdf": 92,
+       "printed": 92
+      }
+     ]
+    },
+    {
+     "id": "humility-mid-mc-24",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">من أمثلة التواضع ...</span>",
+     "card": 0,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">مساعدة المحتاجين</span>",
+      "<span lang=\"ar\" dir=\"rtl\">الأكل بمفردي</span>",
+      "<span lang=\"ar\" dir=\"rtl\">رفع صوتي عند مخاطبة الآخرين</span>"
+     ],
+     "answer": 0,
+     "key": "book",
+     "why": "التواضع means treating all people kindly, without pride or injustice. The Prophet greeted and respected everyone. Umar ibn Al-Khattab carried food to people in need. Examples include helping others rather than boasting or raising one’s voice.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 15,
+       "printed": 17
+      },
+      {
+       "s": "B",
+       "pdf": 89,
+       "printed": 89
+      },
+      {
+       "s": "B",
+       "pdf": 92,
+       "printed": 92
+      }
+     ]
+    },
+    {
+     "id": "humility-mid-mc-25",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">المتواضع يتعامل برفق مع ...</span>",
+     "card": 0,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">أهله فقط</span>",
+      "<span lang=\"ar\" dir=\"rtl\">أصحابه فقط</span>",
+      "<span lang=\"ar\" dir=\"rtl\">كل الناس</span>"
+     ],
+     "answer": 2,
+     "key": "book",
+     "why": "التواضع means treating all people kindly, without pride or injustice. The Prophet greeted and respected everyone. Umar ibn Al-Khattab carried food to people in need. Examples include helping others rather than boasting or raising one’s voice.",
+     "src": [
+      {
+       "s": "MID",
+       "pdf": 15,
+       "printed": 17
+      },
+      {
+       "s": "B",
+       "pdf": 89,
+       "printed": 89
+      },
+      {
+       "s": "B",
+       "pdf": 92,
+       "printed": 92
+      }
+     ]
+    }
+   ]
   }
  ],
- "parentNotes": "<p><b>How this page was made.</b> Every Arabic question is copied from the school's Unit 1 sheet; answers and the corrections of false statements come from the sheet's answer page (page 7), checked on the page image. The English is a helping explanation.</p><p><b>Two answers differ from the key.</b> True/false 20 (the number of ikhfa letters): the key's correction writes twenty-five, but there are fifteen ikhfa letters (textbook page 18); the statement is still false. True/false 27 (the Muslims set out meaning to fight at Hudaybiyyah): the key marks it true, but the textbook (page 24) says they set out for Umrah without meaning to fight, so it is false here.</p><p><b>Not yet covered.</b> The mid-year review sheet (15 pages) also asks about Surat Al-Qiyama, Surat Al-Muddaththir and the term's later lessons. No answers are posted for those pages, so they are not on this page.</p>",
+ "parentNotes": "<p>Unit 1 uses the school’s separate official keyed sheet. Additional midyear recall and Units 2–3 practice were checked against the printed school questions and Ministry pages; answers are book-derived, not school-issued. Some all-of-the-above items are intentionally asked as unscored productive recall; one unsupported generalisation in the printed history sheet is not a scored item. Short prompts sometimes paraphrase the school wording; exact text is in the linked PDF. For exact verse and hadith vowels and spelling use the physical textbook.</p>",
  "related": [
   {
    "href": "term-1-review.html",
-   "label": "Term 1 review practice pack (same 77 questions)"
+   "label": "Unit 1 review practice pack (the original 77 questions)"
+  },
+  {
+   "href": "../toddle/grade-5-religion-midyear-review_309469.pdf",
+   "label": "Original school midyear review; practise scripture and written items on PDF pages 2, 7 and 12"
   }
  ]
 }
