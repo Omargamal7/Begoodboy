@@ -1,0 +1,39 @@
+name: Inline reading regression
+on:
+  pull_request:
+    paths:
+      - 'tools/build/study-pack.mjs'
+      - 'tools/source/revision/grade-*-english-*.json'
+      - 'grade-*/english/packs/mid-year-*.html'
+      - 'tools/check/inline-reading.mjs'
+      - '.github/workflows/inline-reading.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'tools/build/study-pack.mjs'
+      - 'tools/source/revision/grade-*-english-*.json'
+      - 'grade-*/english/packs/mid-year-*.html'
+      - 'tools/check/inline-reading.mjs'
+      - '.github/workflows/inline-reading.yml'
+permissions:
+  contents: read
+jobs:
+  reading:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /tools/check/inline-reading.mjs
+            /grade-5/english/packs/mid-year-reading-vocabulary.html
+            /grade-6/english/packs/mid-year-nonfiction-reading.html
+            /.claude/skills/playwright-skill/package*.json
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci --prefix .claude/skills/playwright-skill --no-audit --no-fund
+      - run: node tools/check/inline-reading.mjs
+        env:
+          CHROMIUM: /usr/bin/google-chrome
+          NODE_PATH: ${{ github.workspace }}/.claude/skills/playwright-skill/node_modules
