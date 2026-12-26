@@ -1,0 +1,2095 @@
+{
+ "slug": "term-1-explained",
+ "outPath": "grade-5/religion/packs/term-1-explained.html",
+ "grade": 5,
+ "profile": "jimmy",
+ "lang": "en",
+ "title": "Religion Unit 1 explained (Primary 5)",
+ "date": "2026-12-26",
+ "exam": "Islamic Religious Education first-term exam: date not announced yet. This page covers Unit 1 from the school's Unit 1 practice sheet and its answer page. The mid-year review also covers Surat Al-Qiyama, Surat Al-Muddaththir and later lessons, which have no answer page yet.",
+ "intro": "<p>Seven lessons, one per tab. Each card tells the lesson's facts in English with the Arabic words you need. Then the practice: all 77 questions of the school's Unit 1 sheet, each with a short reason.</p>",
+ "sources": [
+  {
+   "id": "RS",
+   "path": "grade-5/religion/toddle/religion-unit1-revision-grade-5.pdf",
+   "label": "Unit 1 practice sheet with answer page (school)"
+  }
+ ],
+ "tabs": [
+  {
+   "id": "books",
+   "title": "Belief in the heavenly books",
+   "learn": [
+    {
+     "h": "Which book came to which prophet",
+     "html": "<p>Believing in all the heavenly books is one of the pillars of faith <span lang=\"ar\" dir=\"rtl\">أركان الإيمان</span>. We must believe in <span lang=\"ar\" dir=\"rtl\">جميع</span> (all) of them.</p><table><tr><th>Book</th><th>Prophet</th></tr><tr><td>The Torah <span lang=\"ar\" dir=\"rtl\">التوراة</span></td><td>Musa <span lang=\"ar\" dir=\"rtl\">موسى</span></td></tr><tr><td>The Zabur <span lang=\"ar\" dir=\"rtl\">الزبور</span></td><td>Dawud (David)</td></tr><tr><td>The Injil <span lang=\"ar\" dir=\"rtl\">الإنجيل</span></td><td>Isa <span lang=\"ar\" dir=\"rtl\">عيسى</span></td></tr><tr><td>The Quran <span lang=\"ar\" dir=\"rtl\">القرآن الكريم</span></td><td>Muhammad <span lang=\"ar\" dir=\"rtl\">محمد</span> ﷺ</td></tr></table><p>The Scrolls of Ibrahim were the <b>first</b> of the books (the school key: <span lang=\"ar\" dir=\"rtl\">أول الكتب</span>).</p>",
+     "example": "<p>Sheet: <span lang=\"ar\" dir=\"rtl\">أنزل الله تعالى التوراة على سيدنا محمد ﷺ.</span> → false. The key's correction: <span lang=\"ar\" dir=\"rtl\">سيدنا موسى</span> (the Torah came to Musa).</p>",
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 1,
+       "printed": 3
+      },
+      {
+       "s": "RS",
+       "pdf": 2,
+       "printed": 4
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ]
+    },
+    {
+     "h": "The Quran is special",
+     "html": "<ul><li>It is the only heavenly book revealed in Arabic (key: <span lang=\"ar\" dir=\"rtl\">القرآن فقط</span>).</li><li>Allah protects it from distortion and change until the Day of Judgment.</li></ul>",
+     "example": "<p>Sheet: <span lang=\"ar\" dir=\"rtl\">أنزل الله تعالى كل الكتب السماوية باللغة العربية.</span> → false: only the Quran came in Arabic.</p>",
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 1,
+       "printed": 3
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "bk-1",
+     "q": "<span lang=\"ar\" dir=\"rtl\">القرآن الكريم محفوظ من التحريف.</span>",
+     "card": 1,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 1,
+       "printed": 3
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "True: the Quran is protected from distortion.",
+     "type": "tf",
+     "answer": true
+    },
+    {
+     "id": "bk-2",
+     "q": "<span lang=\"ar\" dir=\"rtl\">أنزل الله تعالى التوراة على سيدنا محمد ﷺ.</span>",
+     "card": 0,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 1,
+       "printed": 3
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "False: the Torah was revealed to Musa (key: سيدنا موسى).",
+     "type": "tf",
+     "answer": false
+    },
+    {
+     "id": "bk-3",
+     "q": "<span lang=\"ar\" dir=\"rtl\">الزبور كتاب سماوي أنزل على نبي الله داود عليه السلام.</span>",
+     "card": 0,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 1,
+       "printed": 3
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "True: the Zabur came to Prophet Dawud.",
+     "type": "tf",
+     "answer": true
+    },
+    {
+     "id": "bk-4",
+     "q": "<span lang=\"ar\" dir=\"rtl\">الإيمان بالكتب السماوية ركن من أركان الإيمان.</span>",
+     "card": 0,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 1,
+       "printed": 3
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "True: belief in the heavenly books is a pillar of faith.",
+     "type": "tf",
+     "answer": true
+    },
+    {
+     "id": "bk-5",
+     "q": "<span lang=\"ar\" dir=\"rtl\">أنزل الله تعالى كل الكتب السماوية باللغة العربية.</span>",
+     "card": 1,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 1,
+       "printed": 3
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "False: only the Quran was revealed in Arabic.",
+     "type": "tf",
+     "answer": false
+    },
+    {
+     "id": "bk-6",
+     "q": "<span lang=\"ar\" dir=\"rtl\">حفظ الله القرآن الكريم من التحريف والتغيير إلى يوم القيامة.</span>",
+     "card": 1,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 1,
+       "printed": 3
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "True: Allah protects the Quran until the Day of Judgment.",
+     "type": "tf",
+     "answer": true
+    },
+    {
+     "id": "bk-7",
+     "q": "<span lang=\"ar\" dir=\"rtl\">صحف إبراهيم آخر الكتب السماوية.</span>",
+     "card": 0,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 1,
+       "printed": 3
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "False: the Scrolls of Ibrahim were the first books, not the last.",
+     "type": "tf",
+     "answer": false
+    },
+    {
+     "id": "bk-8",
+     "q": "<span lang=\"ar\" dir=\"rtl\">يجب علينا الإيمان بـ .... الكتب السماوية.</span>",
+     "card": 0,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 2,
+       "printed": 4
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "We believe in all of the heavenly books.",
+     "type": "mcq",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">بعض</span>",
+      "<span lang=\"ar\" dir=\"rtl\">معظم</span>",
+      "<span lang=\"ar\" dir=\"rtl\">جميع</span>"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "bk-9",
+     "q": "<span lang=\"ar\" dir=\"rtl\">أنزل الله تعالى الإنجيل على نبيه ....</span>",
+     "card": 0,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 2,
+       "printed": 4
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "The Injil was revealed to Isa.",
+     "type": "mcq",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">موسى</span>",
+      "<span lang=\"ar\" dir=\"rtl\">عيسى</span>",
+      "<span lang=\"ar\" dir=\"rtl\">محمد</span>"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "bk-10",
+     "q": "<span lang=\"ar\" dir=\"rtl\">الكتاب السماوي الذي أنزل باللغة العربية هو ....</span>",
+     "card": 1,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 2,
+       "printed": 4
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "The Quran is the book revealed in Arabic.",
+     "type": "mcq",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">التوراة</span>",
+      "<span lang=\"ar\" dir=\"rtl\">الإنجيل</span>",
+      "<span lang=\"ar\" dir=\"rtl\">القرآن الكريم</span>"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "bk-11",
+     "q": "<span lang=\"ar\" dir=\"rtl\">من أركان الإيمان ....</span>",
+     "card": 0,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 2,
+       "printed": 4
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "Belief in the books and messengers is a pillar of faith; Hajj and fasting are pillars of Islam.",
+     "type": "mcq",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">حج البيت</span>",
+      "<span lang=\"ar\" dir=\"rtl\">الكتب السماوية والرسل</span>",
+      "<span lang=\"ar\" dir=\"rtl\">صوم رمضان</span>"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "insan",
+   "title": "Surat Al-Insan",
+   "learn": [
+    {
+     "h": "About the surah",
+     "html": "<p>Surat Al-Insan <span lang=\"ar\" dir=\"rtl\">سورة الإنسان</span> is Madani <span lang=\"ar\" dir=\"rtl\">مدنية</span>: it was revealed in Madinah after the Prophet's Hijra. It has 31 verses and came after Surat Ar-Rahman.</p><p>Its messages from the sheet:</p><ul><li>Allah gave people their senses so they can freely choose between good and evil.</li><li>The Quran is the book of guidance; we follow its teachings and hold on to it.</li><li>Whoever does good wins Allah's pleasure in the Hereafter; the reward of doing good <span lang=\"ar\" dir=\"rtl\">الإحسان</span> is great.</li><li>The righteous <span lang=\"ar\" dir=\"rtl\">الأبرار</span> are kind to people <span lang=\"ar\" dir=\"rtl\">الإحسان إلى الناس</span>.</li><li>Allah told His Messenger to remember Him at the beginning and the end of the day <span lang=\"ar\" dir=\"rtl\">كلاهما صواب</span>.</li></ul>",
+     "example": "<p>Sheet: <span lang=\"ar\" dir=\"rtl\">سورة الإنسان مدنية لأنها نزلت بعد هجرة النبي ﷺ، وعدد آياتها (31) آية، ونزلت بعد سورة الرحمن.</span> → true.</p>",
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 1,
+       "printed": 3
+      },
+      {
+       "s": "RS",
+       "pdf": 2,
+       "printed": 4
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ]
+    },
+    {
+     "h": "Words to know",
+     "html": "<ul><li><span lang=\"ar\" dir=\"rtl\">سلسبيلا</span> (Salsabil): <span lang=\"ar\" dir=\"rtl\">عين ماء في الجنة</span>, a spring of water in Paradise.</li><li><span lang=\"ar\" dir=\"rtl\">يومًا ثقيلًا</span> (a heavy day): <span lang=\"ar\" dir=\"rtl\">القيامة</span>, the Day of Judgment.</li></ul><p>What the surah does <b>not</b> talk about (key: <span lang=\"ar\" dir=\"rtl\">لم تذكر</span>): the rules of fasting, and backbiting and gossip.</p>",
+     "example": "<p>Sheet: <span lang=\"ar\" dir=\"rtl\">تكلمت سورة الإنسان عن تحريم الغيبة والنميمة.</span> → false, the surah does not mention it.</p>",
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 1,
+       "printed": 3
+      },
+      {
+       "s": "RS",
+       "pdf": 2,
+       "printed": 4
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "in-1",
+     "q": "<span lang=\"ar\" dir=\"rtl\">خلق الله تعالى الإنسان في أحسن صورة.</span>",
+     "card": 0,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 1,
+       "printed": 3
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "True: Allah created people in the best form.",
+     "type": "tf",
+     "answer": true
+    },
+    {
+     "id": "in-2",
+     "q": "<span lang=\"ar\" dir=\"rtl\">يسر الإسلام أحكام الصيام، وجاء ذكرها في سورة الإنسان.</span>",
+     "card": 1,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 1,
+       "printed": 3
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "False: the rules of fasting are not mentioned in Surat Al-Insan (key: لم تذكر).",
+     "type": "tf",
+     "answer": false
+    },
+    {
+     "id": "in-3",
+     "q": "<span lang=\"ar\" dir=\"rtl\">جزاء الإحسان عند الله تعالى عظيم.</span>",
+     "card": 0,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 1,
+       "printed": 3
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "True: the reward of doing good is great.",
+     "type": "tf",
+     "answer": true
+    },
+    {
+     "id": "in-4",
+     "q": "<span lang=\"ar\" dir=\"rtl\">تكلمت سورة الإنسان عن تحريم الغيبة والنميمة.</span>",
+     "card": 1,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 1,
+       "printed": 3
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "False: backbiting and gossip are not mentioned in this surah.",
+     "type": "tf",
+     "answer": false
+    },
+    {
+     "id": "in-5",
+     "q": "<span lang=\"ar\" dir=\"rtl\">تكلمت سورة الإنسان أن القرآن الكريم هو كتاب الهداية وعلينا اتباع تعاليمه والتمسك به.</span>",
+     "card": 0,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 1,
+       "printed": 3
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "True: the Quran is the book of guidance.",
+     "type": "tf",
+     "answer": true
+    },
+    {
+     "id": "in-6",
+     "q": "<span lang=\"ar\" dir=\"rtl\">تكلمت سورة الإنسان على أن من أحسن العمل فاز برضوان الله في الآخرة.</span>",
+     "card": 0,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 1,
+       "printed": 3
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "True: whoever does good wins Allah's pleasure.",
+     "type": "tf",
+     "answer": true
+    },
+    {
+     "id": "in-7",
+     "q": "<span lang=\"ar\" dir=\"rtl\">سورة الإنسان مدنية لأنها نزلت بعد هجرة النبي ﷺ، وعدد آياتها (31) آية، ونزلت بعد سورة الرحمن.</span>",
+     "card": 0,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 1,
+       "printed": 3
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "True: Madani, 31 verses, after Surat Ar-Rahman.",
+     "type": "tf",
+     "answer": true
+    },
+    {
+     "id": "in-8",
+     "q": "<span lang=\"ar\" dir=\"rtl\">منح الله الإنسان سائر الحواس لحرية الاختيار بين الخير والشر.</span>",
+     "card": 0,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 1,
+       "printed": 3
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "True: the senses let people choose between good and evil.",
+     "type": "tf",
+     "answer": true
+    },
+    {
+     "id": "in-9",
+     "q": "<span lang=\"ar\" dir=\"rtl\">معنى كلمة (سلسبيلا): ....</span>",
+     "card": 1,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 2,
+       "printed": 4
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "Salsabil is a spring of water in Paradise.",
+     "type": "mcq",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">عين ماء في الجنة</span>",
+      "<span lang=\"ar\" dir=\"rtl\">شراب ممزوج بالزنجبيل</span>",
+      "<span lang=\"ar\" dir=\"rtl\">جنة واسعة</span>"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "in-10",
+     "q": "<span lang=\"ar\" dir=\"rtl\">سورة الإنسان نزلت في ....</span>",
+     "card": 0,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 2,
+       "printed": 4
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "It was revealed in Madinah, so it is Madani.",
+     "type": "mcq",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">مكة</span>",
+      "<span lang=\"ar\" dir=\"rtl\">المدينة</span>",
+      "<span lang=\"ar\" dir=\"rtl\">الطائف</span>"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "in-11",
+     "q": "<span lang=\"ar\" dir=\"rtl\">من صفات الأبرار في السورة ....</span>",
+     "card": 0,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 2,
+       "printed": 4
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "The righteous are kind to people.",
+     "type": "mcq",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">الإحسان إلى الناس</span>",
+      "<span lang=\"ar\" dir=\"rtl\">حب المال</span>",
+      "<span lang=\"ar\" dir=\"rtl\">التكبر على الآخرين</span>"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "in-12",
+     "q": "<span lang=\"ar\" dir=\"rtl\">أمر الله تعالى رسوله بذكره ....</span>",
+     "card": 0,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 2,
+       "printed": 4
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "Morning and evening: both answers are right.",
+     "type": "mcq",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">أول النهار</span>",
+      "<span lang=\"ar\" dir=\"rtl\">آخر النهار</span>",
+      "<span lang=\"ar\" dir=\"rtl\">كلاهما صواب</span>"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "in-13",
+     "q": "<span lang=\"ar\" dir=\"rtl\">المقصود بـ «يومًا ثقيلًا» هو ....</span>",
+     "card": 1,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 2,
+       "printed": 4
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "The heavy day is the Day of Judgment.",
+     "type": "mcq",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">الهجرة</span>",
+      "<span lang=\"ar\" dir=\"rtl\">الممات</span>",
+      "<span lang=\"ar\" dir=\"rtl\">القيامة</span>"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "tajweed",
+   "title": "Tajweed: noon sakinah and tanween",
+   "learn": [
+    {
+     "h": "What tajweed is",
+     "html": "<p><span lang=\"ar\" dir=\"rtl\">علم التجويد</span>: <span lang=\"ar\" dir=\"rtl\">علم يعرف به كيفية تلاوة القرآن الكريم تلاوة صحيحة</span>. It is the science of reciting the Quran correctly.</p><p>Noon sakinah and tanween have <b>four</b> rules <span lang=\"ar\" dir=\"rtl\">أربعة</span>.</p>",
+     "example": "<p>Sheet: <span lang=\"ar\" dir=\"rtl\">علم التجويد هو علم يعرف به كيفية تلاوة القرآن الكريم تلاوة صحيحة.</span> → true.</p>",
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 1,
+       "printed": 3
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ]
+    },
+    {
+     "h": "The four rules",
+     "html": "<table><tr><th>Rule</th><th>Letters / sign</th><th>How</th></tr><tr><td>Izhar <span lang=\"ar\" dir=\"rtl\">الإظهار الحلقي</span></td><td>ء هـ ع غ ح خ (throat letters)</td><td>said clearly, <b>without</b> ghunnah</td></tr><tr><td>Idgham <span lang=\"ar\" dir=\"rtl\">الإدغام</span></td><td>the letters of <span lang=\"ar\" dir=\"rtl\">يرملون</span></td><td>merged into the next letter</td></tr><tr><td>Iqlab <span lang=\"ar\" dir=\"rtl\">الإقلاب</span></td><td>one letter: ب; the mushaf shows a small (م)</td><td>the noon becomes a meem</td></tr><tr><td>Ikhfa <span lang=\"ar\" dir=\"rtl\">الإخفاء</span></td><td>the other 15 letters</td><td>hidden, with ghunnah</td></tr></table>",
+     "example": "<p>Example of ikhfa from the sheet: <span lang=\"ar\" dir=\"rtl\">منْ شهر</span> (noon sakinah before ش). Common trap: <span lang=\"ar\" dir=\"rtl\">يرملون</span> is the word for <b>idgham</b>, not izhar.</p>",
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 1,
+       "printed": 3
+      },
+      {
+       "s": "RS",
+       "pdf": 3,
+       "printed": 5
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "tj-1",
+     "q": "<span lang=\"ar\" dir=\"rtl\">علم التجويد هو علم يعرف به كيفية تلاوة القرآن الكريم تلاوة صحيحة.</span>",
+     "card": 0,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 1,
+       "printed": 3
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "True: that is the definition of tajweed.",
+     "type": "tf",
+     "answer": true
+    },
+    {
+     "id": "tj-2",
+     "q": "<span lang=\"ar\" dir=\"rtl\">حروف الإظهار الحلقي جمعت في كلمة «يرملون».</span>",
+     "card": 1,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 1,
+       "printed": 3
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "False: يرملون holds the idgham letters. The izhar letters are ء هـ ع غ ح خ (school key).",
+     "type": "tf",
+     "answer": false
+    },
+    {
+     "id": "tj-3",
+     "q": "<span lang=\"ar\" dir=\"rtl\">علامة الإقلاب بالمصحف (م) وحرفه هو الباء.</span>",
+     "card": 1,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 1,
+       "printed": 3
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "True: iqlab's sign is a small meem and its letter is ba.",
+     "type": "tf",
+     "answer": true
+    },
+    {
+     "id": "tj-4",
+     "q": "<span lang=\"ar\" dir=\"rtl\">تنطق النون الساكنة أو التنوين بدون غنة بعد حروف الإظهار الحلقي.</span>",
+     "card": 1,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 1,
+       "printed": 3
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "True: izhar is pronounced clearly, without ghunnah.",
+     "type": "tf",
+     "answer": true
+    },
+    {
+     "id": "tj-5",
+     "q": "<span lang=\"ar\" dir=\"rtl\">حروف الإخفاء سبعة عشر حرفًا.</span>",
+     "card": 1,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 1,
+       "printed": 3
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "False: there are 15 ikhfa letters, not seventeen. The school key writes twenty-five, which is a slip; the textbook gives fifteen.",
+     "type": "tf",
+     "answer": false
+    },
+    {
+     "id": "tj-6",
+     "q": "<span lang=\"ar\" dir=\"rtl\">أحكام النون الساكنة والتنوين .... أحكام.</span>",
+     "card": 0,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 2,
+       "printed": 4
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "Four rules: izhar, idgham, iqlab, ikhfa.",
+     "type": "mcq",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">ثلاثة</span>",
+      "<span lang=\"ar\" dir=\"rtl\">أربعة</span>",
+      "<span lang=\"ar\" dir=\"rtl\">خمسة</span>"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "tj-7",
+     "q": "<span lang=\"ar\" dir=\"rtl\">حروف الإدغام مجموعة في كلمة ....</span>",
+     "card": 1,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 3,
+       "printed": 5
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "The idgham letters are collected in يرملون.",
+     "type": "mcq",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">قطب</span>",
+      "<span lang=\"ar\" dir=\"rtl\">يرملون</span>",
+      "<span lang=\"ar\" dir=\"rtl\">أنبيت</span>"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "tj-8",
+     "q": "<span lang=\"ar\" dir=\"rtl\">الحكم الذي تقلب فيه النون الساكنة والتنوين إلى ميم هو ....</span>",
+     "card": 1,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 3,
+       "printed": 5
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "In iqlab the noon turns into a meem.",
+     "type": "mcq",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">الإدغام</span>",
+      "<span lang=\"ar\" dir=\"rtl\">الإخفاء</span>",
+      "<span lang=\"ar\" dir=\"rtl\">الإقلاب</span>"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "tj-9",
+     "q": "<span lang=\"ar\" dir=\"rtl\">أي مما يلي به حكم الإخفاء؟</span>",
+     "card": 1,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 3,
+       "printed": 5
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "In منْ شهر a noon sakinah comes before ش, an ikhfa letter.",
+     "type": "mcq",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">ولكن ليطمئن قلبي</span>",
+      "<span lang=\"ar\" dir=\"rtl\">منْ شهر</span>",
+      "<span lang=\"ar\" dir=\"rtl\">أنبئهم</span>"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "ramadan",
+   "title": "The month of Ramadan",
+   "learn": [
+    {
+     "h": "Facts about Ramadan",
+     "html": "<ul><li>Fasting <span lang=\"ar\" dir=\"rtl\">الصيام</span> is an obligation in Ramadan <span lang=\"ar\" dir=\"rtl\">رمضان</span> (not Shawwal).</li><li>Ramadan is the <b>ninth</b> month <span lang=\"ar\" dir=\"rtl\">التاسع</span> of the Hijri year.</li><li>The Quran was revealed in Ramadan.</li><li>In Ramadan the gates of Paradise open, the gates of Hell close, and the devils are chained <span lang=\"ar\" dir=\"rtl\">تقيد</span>.</li><li>Laylat al-Qadr is in the last ten nights <span lang=\"ar\" dir=\"rtl\">العشر الأواخر</span>, not the first night.</li><li>Ramadan spreads cooperation and brotherly ties <span lang=\"ar\" dir=\"rtl\">كلاهما صواب</span>.</li></ul>",
+     "example": "<p>Sheet: <span lang=\"ar\" dir=\"rtl\">ليلة القدر هي أول ليلة من ليالي رمضان.</span> → false; the key's correction: <span lang=\"ar\" dir=\"rtl\">العشر الأواخر</span>.</p>",
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 1,
+       "printed": 3
+      },
+      {
+       "s": "RS",
+       "pdf": 3,
+       "printed": 5
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "rm-1",
+     "q": "<span lang=\"ar\" dir=\"rtl\">الصوم فريضة في شهر شوال.</span>",
+     "card": 0,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 1,
+       "printed": 3
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "False: fasting is an obligation in Ramadan (key: رمضان).",
+     "type": "tf",
+     "answer": false
+    },
+    {
+     "id": "rm-2",
+     "q": "<span lang=\"ar\" dir=\"rtl\">في شهر رمضان تفتح أبواب الجنة وتغلق أبواب النار.</span>",
+     "card": 0,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 1,
+       "printed": 3
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "True.",
+     "type": "tf",
+     "answer": true
+    },
+    {
+     "id": "rm-3",
+     "q": "<span lang=\"ar\" dir=\"rtl\">ليلة القدر هي أول ليلة من ليالي رمضان.</span>",
+     "card": 0,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 1,
+       "printed": 3
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "False: Laylat al-Qadr is in the last ten nights.",
+     "type": "tf",
+     "answer": false
+    },
+    {
+     "id": "rm-4",
+     "q": "<span lang=\"ar\" dir=\"rtl\">شهر رمضان هو الشهر التاسع من شهور السنة الهجرية.</span>",
+     "card": 0,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 1,
+       "printed": 3
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "True: Ramadan is the ninth Hijri month.",
+     "type": "tf",
+     "answer": true
+    },
+    {
+     "id": "rm-5",
+     "q": "<span lang=\"ar\" dir=\"rtl\">من فضائل رمضان أنه نزل فيه القرآن.</span>",
+     "card": 0,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 1,
+       "printed": 3
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "True: the Quran was revealed in Ramadan.",
+     "type": "tf",
+     "answer": true
+    },
+    {
+     "id": "rm-6",
+     "q": "<span lang=\"ar\" dir=\"rtl\">من العبادات التي تميز شهر رمضان ....</span>",
+     "card": 0,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 3,
+       "printed": 5
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "Fasting is the worship that marks Ramadan.",
+     "type": "mcq",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">الحج</span>",
+      "<span lang=\"ar\" dir=\"rtl\">الصيام</span>",
+      "<span lang=\"ar\" dir=\"rtl\">الأضحية</span>"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "rm-7",
+     "q": "<span lang=\"ar\" dir=\"rtl\">في شهر رمضان .... الشياطين.</span>",
+     "card": 0,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 3,
+       "printed": 5
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "The devils are chained.",
+     "type": "mcq",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">تقيد</span>",
+      "<span lang=\"ar\" dir=\"rtl\">تتحرر</span>",
+      "<span lang=\"ar\" dir=\"rtl\">تسعد</span>"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rm-8",
+     "q": "<span lang=\"ar\" dir=\"rtl\">نزل القرآن الكريم في شهر ....</span>",
+     "card": 0,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 3,
+       "printed": 5
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "The Quran was revealed in Ramadan.",
+     "type": "mcq",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">محرم</span>",
+      "<span lang=\"ar\" dir=\"rtl\">ربيع الأول</span>",
+      "<span lang=\"ar\" dir=\"rtl\">رمضان</span>"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "rm-9",
+     "q": "<span lang=\"ar\" dir=\"rtl\">شهر رمضان هو الشهر .... من العام الهجري.</span>",
+     "card": 0,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 3,
+       "printed": 5
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "The ninth month.",
+     "type": "mcq",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">الأول</span>",
+      "<span lang=\"ar\" dir=\"rtl\">التاسع</span>",
+      "<span lang=\"ar\" dir=\"rtl\">الثاني عشر</span>"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "rm-10",
+     "q": "<span lang=\"ar\" dir=\"rtl\">شهر رمضان سبب في ....</span>",
+     "card": 0,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 3,
+       "printed": 5
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "Both: cooperation and brotherly ties.",
+     "type": "mcq",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">انتشار روح التعاون</span>",
+      "<span lang=\"ar\" dir=\"rtl\">زيادة الروابط الأخوية</span>",
+      "<span lang=\"ar\" dir=\"rtl\">كلاهما صواب</span>"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "hudaybiyyah",
+   "title": "The Treaty of Hudaybiyyah",
+   "learn": [
+    {
+     "h": "What happened",
+     "html": "<ul><li>In the <b>sixth</b> year after the Hijra <span lang=\"ar\" dir=\"rtl\">السادسة</span>, the Prophet ﷺ saw in a dream that he entered Makkah for Umrah.</li><li>He set out with about 1,400 men <span lang=\"ar\" dir=\"rtl\">١٤٠٠ رجل</span> to perform Umrah, not meaning to fight.</li><li>Quraysh stopped them, so the Muslims stopped at Al-Hudaybiyyah, a well <span lang=\"ar\" dir=\"rtl\">بئر</span> near Makkah.</li><li>The Prophet ﷺ sent Uthman ibn Affan <span lang=\"ar\" dir=\"rtl\">عثمان بن عفان</span> to negotiate. A rumour said Uthman had been killed, so the companions pledged loyalty under the tree: <span lang=\"ar\" dir=\"rtl\">بيعة الرضوان</span>.</li><li>Quraysh sent Suhayl ibn Amr <span lang=\"ar\" dir=\"rtl\">سهيل بن عمرو</span> to negotiate.</li><li>One term: no fighting between the Muslims and Quraysh for ten years. Afterwards more people entered Islam <span lang=\"ar\" dir=\"rtl\">دخولًا</span>.</li></ul>",
+     "example": "<p>Sheet: <span lang=\"ar\" dir=\"rtl\">عندما منعت قريش المسلمين من دخول مكة توقف المسلمون في مكة.</span> → false; the key's correction: <span lang=\"ar\" dir=\"rtl\">الحديبية</span> (they stopped at Al-Hudaybiyyah, not in Makkah).</p>",
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 1,
+       "printed": 3
+      },
+      {
+       "s": "RS",
+       "pdf": 3,
+       "printed": 5
+      },
+      {
+       "s": "RS",
+       "pdf": 4,
+       "printed": 6
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "hd-1",
+     "q": "<span lang=\"ar\" dir=\"rtl\">صلح الحديبية حدث في السنة الثامنة من الهجرة.</span>",
+     "card": 0,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 1,
+       "printed": 3
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "False: it was in the sixth year (key: السادسة).",
+     "type": "tf",
+     "answer": false
+    },
+    {
+     "id": "hd-2",
+     "q": "<span lang=\"ar\" dir=\"rtl\">كان المسلمون في صلح الحديبية ينوون القتال عند خروجهم من المدينة.</span>",
+     "card": 0,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 1,
+       "printed": 3
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "False: they set out for Umrah without meaning to fight (textbook page 24). The school key marks this one true, so this page follows the textbook.",
+     "type": "tf",
+     "answer": false
+    },
+    {
+     "id": "hd-3",
+     "q": "<span lang=\"ar\" dir=\"rtl\">كانت بيعة الرضوان بسبب إشاعة مقتل عثمان بن عفان.</span>",
+     "card": 0,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 1,
+       "printed": 3
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "True: the pledge came after the rumour that Uthman was killed.",
+     "type": "tf",
+     "answer": true
+    },
+    {
+     "id": "hd-4",
+     "q": "<span lang=\"ar\" dir=\"rtl\">رأى النبي ﷺ في المنام أنه يدخل مكة لأداء العمرة.</span>",
+     "card": 0,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 1,
+       "printed": 3
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "True: the dream of entering Makkah for Umrah.",
+     "type": "tf",
+     "answer": true
+    },
+    {
+     "id": "hd-5",
+     "q": "<span lang=\"ar\" dir=\"rtl\">عندما منعت قريش المسلمين من دخول مكة توقف المسلمون في مكة.</span>",
+     "card": 0,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 1,
+       "printed": 3
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "False: they stopped at Al-Hudaybiyyah.",
+     "type": "tf",
+     "answer": false
+    },
+    {
+     "id": "hd-6",
+     "q": "<span lang=\"ar\" dir=\"rtl\">أحد بنود الصلح كان وقف القتال بين المسلمين وقريش لمدة عشر سنوات.</span>",
+     "card": 0,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 1,
+       "printed": 3
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "True: ten years without fighting.",
+     "type": "tf",
+     "answer": true
+    },
+    {
+     "id": "hd-7",
+     "q": "<span lang=\"ar\" dir=\"rtl\">وقعت أحداث صلح الحديبية في السنة .... من الهجرة.</span>",
+     "card": 0,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 3,
+       "printed": 5
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "The sixth year.",
+     "type": "mcq",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">الرابعة</span>",
+      "<span lang=\"ar\" dir=\"rtl\">الخامسة</span>",
+      "<span lang=\"ar\" dir=\"rtl\">السادسة</span>"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "hd-8",
+     "q": "<span lang=\"ar\" dir=\"rtl\">الصحابي الذي أرسله النبي ﷺ للتفاوض مع قريش هو ....</span>",
+     "card": 0,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 3,
+       "printed": 5
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "Uthman ibn Affan was sent to negotiate.",
+     "type": "mcq",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">عمر بن الخطاب</span>",
+      "<span lang=\"ar\" dir=\"rtl\">عثمان بن عفان</span>",
+      "<span lang=\"ar\" dir=\"rtl\">علي بن أبي طالب</span>"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "hd-9",
+     "q": "<span lang=\"ar\" dir=\"rtl\">سميت البيعة التي بايع فيها الصحابة النبي ﷺ تحت الشجرة ....</span>",
+     "card": 0,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 3,
+       "printed": 5
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "Bay'at al-Ridwan, under the tree.",
+     "type": "mcq",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">بيعة الفتح</span>",
+      "<span lang=\"ar\" dir=\"rtl\">بيعة الصلح</span>",
+      "<span lang=\"ar\" dir=\"rtl\">بيعة الرضوان</span>"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "hd-10",
+     "q": "<span lang=\"ar\" dir=\"rtl\">انطلق النبي ﷺ مع أصحابه إلى مكة لأداء العمرة وكانوا حوالي .... رجل.</span>",
+     "card": 0,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 3,
+       "printed": 5
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "About 1,400 men.",
+     "type": "mcq",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">1300</span>",
+      "<span lang=\"ar\" dir=\"rtl\">1400</span>",
+      "<span lang=\"ar\" dir=\"rtl\">1500</span>"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "hd-11",
+     "q": "<span lang=\"ar\" dir=\"rtl\">أرسلت قريش .... للتفاوض مع الرسول ﷺ.</span>",
+     "card": 0,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 3,
+       "printed": 5
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "Suhayl ibn Amr negotiated for Quraysh.",
+     "type": "mcq",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">خالد بن الوليد</span>",
+      "<span lang=\"ar\" dir=\"rtl\">سهيل بن عمرو</span>",
+      "<span lang=\"ar\" dir=\"rtl\">عمرو بن العاص</span>"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "hd-12",
+     "q": "<span lang=\"ar\" dir=\"rtl\">الحديبية هو اسم .... قريبة من مكة.</span>",
+     "card": 0,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 4,
+       "printed": 6
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "Al-Hudaybiyyah is the name of a well.",
+     "type": "mcq",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">بئر</span>",
+      "<span lang=\"ar\" dir=\"rtl\">قرية</span>",
+      "<span lang=\"ar\" dir=\"rtl\">شجرة</span>"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "hd-13",
+     "q": "<span lang=\"ar\" dir=\"rtl\">بعد صلح الحديبية أصبح الناس أكثر .... للإسلام.</span>",
+     "card": 0,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 4,
+       "printed": 6
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "More people entered Islam after the treaty.",
+     "type": "mcq",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">حربًا</span>",
+      "<span lang=\"ar\" dir=\"rtl\">كرهًا</span>",
+      "<span lang=\"ar\" dir=\"rtl\">دخولًا</span>"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "abudharr",
+   "title": "The companion Abu Dharr al-Ghifari",
+   "learn": [
+    {
+     "h": "His story",
+     "html": "<ul><li>His name: <span lang=\"ar\" dir=\"rtl\">جُندب بن جُنادة</span> (Jundub ibn Junada), from the tribe of Ghifar <span lang=\"ar\" dir=\"rtl\">قبيلة غفار</span>.</li><li>Even before Islam he refused <span lang=\"ar\" dir=\"rtl\">رفض</span> to worship idols. He was the <b>fifth</b> <span lang=\"ar\" dir=\"rtl\">الخامس</span> to become Muslim.</li><li>He went to the Kaaba and announced his Islam at once; Quraysh did not welcome him, they beat him.</li><li>He cared about knowledge, not about collecting money. Ali ibn Abi Talib <span lang=\"ar\" dir=\"rtl\">علي بن أبي طالب</span> called him a vessel filled with knowledge.</li><li>He died at Al-Rabadhah <span lang=\"ar\" dir=\"rtl\">الربذة</span>, in the desert far from people.</li></ul>",
+     "example": "<p>Sheet: <span lang=\"ar\" dir=\"rtl\">كان أبو ذر الغفاري من الصحابة الذين جمعوا الأموال واهتموا بالتجارة.</span> → false; the key's correction: <span lang=\"ar\" dir=\"rtl\">اهتم بالعلم</span> (he cared about knowledge).</p>",
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 2,
+       "printed": 4
+      },
+      {
+       "s": "RS",
+       "pdf": 4,
+       "printed": 6
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "ad-1",
+     "q": "<span lang=\"ar\" dir=\"rtl\">أبو ذر الغفاري كان من قبيلة الأوس.</span>",
+     "card": 0,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 2,
+       "printed": 4
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "False: he was from the tribe of Ghifar (key: قبيلة غفار).",
+     "type": "tf",
+     "answer": false
+    },
+    {
+     "id": "ad-2",
+     "q": "<span lang=\"ar\" dir=\"rtl\">عندما أعلن أبو ذر الغفاري إسلامه أمام الكعبة رحبت به قريش.</span>",
+     "card": 0,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 2,
+       "printed": 4
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "False: Quraysh did not welcome him; they beat him.",
+     "type": "tf",
+     "answer": false
+    },
+    {
+     "id": "ad-3",
+     "q": "<span lang=\"ar\" dir=\"rtl\">كان أبو ذر الغفاري من الصحابة الذين جمعوا الأموال واهتموا بالتجارة.</span>",
+     "card": 0,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 2,
+       "printed": 4
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "False: he cared about knowledge, not money.",
+     "type": "tf",
+     "answer": false
+    },
+    {
+     "id": "ad-4",
+     "q": "<span lang=\"ar\" dir=\"rtl\">وصف علي بن أبي طالب أبا ذر الغفاري بأنه وعاء ملئ علمًا.</span>",
+     "card": 0,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 2,
+       "printed": 4
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "True: Ali described him this way.",
+     "type": "tf",
+     "answer": true
+    },
+    {
+     "id": "ad-5",
+     "q": "<span lang=\"ar\" dir=\"rtl\">توفي أبو ذر الغفاري في الربذة في الصحراء بعيدًا عن الناس.</span>",
+     "card": 0,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 2,
+       "printed": 4
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "True: he died at Al-Rabadhah.",
+     "type": "tf",
+     "answer": true
+    },
+    {
+     "id": "ad-6",
+     "q": "<span lang=\"ar\" dir=\"rtl\">اسم أبي ذر الغفاري ....</span>",
+     "card": 0,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 4,
+       "printed": 6
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "His name was Jundub ibn Junada.",
+     "type": "mcq",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">عبد الله بن مسعود</span>",
+      "<span lang=\"ar\" dir=\"rtl\">جُندب بن جُنادة</span>",
+      "<span lang=\"ar\" dir=\"rtl\">عمرو بن العاص</span>"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ad-7",
+     "q": "<span lang=\"ar\" dir=\"rtl\">عندما أسلم أبو ذر الغفاري خرج إلى الكعبة ....</span>",
+     "card": 0,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 4,
+       "printed": 6
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "He announced his Islam at once.",
+     "type": "mcq",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">وأعلن إسلامه فورًا</span>",
+      "<span lang=\"ar\" dir=\"rtl\">وكتم إسلامه</span>",
+      "<span lang=\"ar\" dir=\"rtl\">وجمع المال للصدقة</span>"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ad-8",
+     "q": "<span lang=\"ar\" dir=\"rtl\">توفي أبو ذر الغفاري في ....</span>",
+     "card": 0,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 4,
+       "printed": 6
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "He died at Al-Rabadhah.",
+     "type": "mcq",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">المدينة المنورة</span>",
+      "<span lang=\"ar\" dir=\"rtl\">مكة المكرمة</span>",
+      "<span lang=\"ar\" dir=\"rtl\">الربذة</span>"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ad-9",
+     "q": "<span lang=\"ar\" dir=\"rtl\">كان ترتيب أبي ذر الغفاري .... في دخول الإسلام.</span>",
+     "card": 0,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 4,
+       "printed": 6
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "He was the fifth to become Muslim.",
+     "type": "mcq",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">الرابع</span>",
+      "<span lang=\"ar\" dir=\"rtl\">الخامس</span>",
+      "<span lang=\"ar\" dir=\"rtl\">السادس</span>"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ad-10",
+     "q": "<span lang=\"ar\" dir=\"rtl\">أبو ذر الغفاري قبل إسلامه .... عبادة الأصنام.</span>",
+     "card": 0,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 4,
+       "printed": 6
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "He refused to worship idols.",
+     "type": "mcq",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">رفض</span>",
+      "<span lang=\"ar\" dir=\"rtl\">اهتم</span>",
+      "<span lang=\"ar\" dir=\"rtl\">استجاب</span>"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ad-11",
+     "q": "<span lang=\"ar\" dir=\"rtl\">وصف .... أبا ذر الغفاري بأنه وعاء ملئ علمًا.</span>",
+     "card": 0,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 4,
+       "printed": 6
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "Ali ibn Abi Talib described him as a vessel full of knowledge.",
+     "type": "mcq",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">أبو بكر الصديق</span>",
+      "<span lang=\"ar\" dir=\"rtl\">علي بن أبي طالب</span>",
+      "<span lang=\"ar\" dir=\"rtl\">عمر بن الخطاب</span>"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "neighbour",
+   "title": "Rights of the neighbour",
+   "learn": [
+    {
+     "h": "Being a good neighbour",
+     "html": "<ul><li>Being kind to the neighbour is linked to faith (key: <span lang=\"ar\" dir=\"rtl\">لها علاقة</span>).</li><li>Islam encourages cooperation and mercy between neighbours. Treating the neighbour well is a duty.</li><li>Rights: keep his secrets, never damage his things even after a disagreement (key: <span lang=\"ar\" dir=\"rtl\">لا يفسدها</span>), visit him when he is sick <span lang=\"ar\" dir=\"rtl\">زيارته عند المرض</span>.</li><li>The Prophet ﷺ warned against hurting the neighbour: <span lang=\"ar\" dir=\"rtl\">والله لا يؤمن، والله لا يؤمن، والله لا يؤمن</span>.</li></ul>",
+     "example": "<p>Results: love spreads <span lang=\"ar\" dir=\"rtl\">انتشار المحبة</span>, keeping secrets builds trust <span lang=\"ar\" dir=\"rtl\">الثقة</span>, and a strong society stands on mercy and working together <span lang=\"ar\" dir=\"rtl\">التراحم والتكامل</span>.</p>",
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 2,
+       "printed": 4
+      },
+      {
+       "s": "RS",
+       "pdf": 4,
+       "printed": 6
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "nb-1",
+     "q": "<span lang=\"ar\" dir=\"rtl\">سلوكيات الإحسان إلى الجار لا علاقة لها بالإيمان.</span>",
+     "card": 0,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 2,
+       "printed": 4
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "False: kindness to neighbours is linked to faith.",
+     "type": "tf",
+     "answer": false
+    },
+    {
+     "id": "nb-2",
+     "q": "<span lang=\"ar\" dir=\"rtl\">الإسلام يحث على التعاون والتراحم بين الجيران.</span>",
+     "card": 0,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 2,
+       "printed": 4
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "True.",
+     "type": "tf",
+     "answer": true
+    },
+    {
+     "id": "nb-3",
+     "q": "<span lang=\"ar\" dir=\"rtl\">من حق الجار أن يفسد ممتلكات جاره إذا اختلف معه.</span>",
+     "card": 0,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 2,
+       "printed": 4
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "False: a neighbour must not damage his neighbour's things.",
+     "type": "tf",
+     "answer": false
+    },
+    {
+     "id": "nb-4",
+     "q": "<span lang=\"ar\" dir=\"rtl\">حفظ أسرار الجار من حقوقه علينا.</span>",
+     "card": 0,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 2,
+       "printed": 4
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "True: keeping his secrets is his right.",
+     "type": "tf",
+     "answer": true
+    },
+    {
+     "id": "nb-5",
+     "q": "<span lang=\"ar\" dir=\"rtl\">حسن التعامل مع الجار واجب.</span>",
+     "card": 0,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 2,
+       "printed": 4
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "True: good treatment is a duty.",
+     "type": "tf",
+     "answer": true
+    },
+    {
+     "id": "nb-6",
+     "q": "<span lang=\"ar\" dir=\"rtl\">من حقوق الجار في الإسلام ....</span>",
+     "card": 0,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 4,
+       "printed": 6
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "Visiting him when he is sick.",
+     "type": "mcq",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">معرفة أسراره</span>",
+      "<span lang=\"ar\" dir=\"rtl\">الابتعاد عنه</span>",
+      "<span lang=\"ar\" dir=\"rtl\">زيارته عند المرض</span>"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "nb-7",
+     "q": "<span lang=\"ar\" dir=\"rtl\">حذر النبي ﷺ من أذى الجار فقال: ....</span>",
+     "card": 0,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 4,
+       "printed": 6
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "The hadith warning: by Allah, he does not believe (three times).",
+     "type": "mcq",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">والله لا يؤمن، والله لا يؤمن، والله لا يؤمن</span>",
+      "<span lang=\"ar\" dir=\"rtl\">إنما الأعمال بالنيات</span>",
+      "<span lang=\"ar\" dir=\"rtl\">خيركم من تعلم القرآن وعلمه</span>"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "nb-8",
+     "q": "<span lang=\"ar\" dir=\"rtl\">مراعاة حقوق الجار تؤدي إلى ....</span>",
+     "card": 0,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 4,
+       "printed": 6
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "Caring for neighbours spreads love.",
+     "type": "mcq",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">انتشار المحبة</span>",
+      "<span lang=\"ar\" dir=\"rtl\">إفشاء الأسرار</span>",
+      "<span lang=\"ar\" dir=\"rtl\">التدخل في شؤون الآخرين</span>"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "nb-9",
+     "q": "<span lang=\"ar\" dir=\"rtl\">يقوم المجتمع القوي على أساس ....</span>",
+     "card": 0,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 4,
+       "printed": 6
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "Mercy and working together.",
+     "type": "mcq",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">التحاسد والتباغض</span>",
+      "<span lang=\"ar\" dir=\"rtl\">التراحم والتكامل</span>",
+      "<span lang=\"ar\" dir=\"rtl\">التنافس والتسابق</span>"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "nb-10",
+     "q": "<span lang=\"ar\" dir=\"rtl\">من آثار حفظ أسرار الجار ....</span>",
+     "card": 0,
+     "src": [
+      {
+       "s": "RS",
+       "pdf": 4,
+       "printed": 6
+      },
+      {
+       "s": "RS",
+       "pdf": 5,
+       "printed": 7
+      }
+     ],
+     "key": "school",
+     "why": "Keeping secrets builds trust.",
+     "type": "mcq",
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">الثقة</span>",
+      "<span lang=\"ar\" dir=\"rtl\">الجفاء</span>",
+      "<span lang=\"ar\" dir=\"rtl\">العداوة</span>"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ],
+ "parentNotes": "<p><b>How this page was made.</b> Every Arabic question is copied from the school's Unit 1 sheet; answers and the corrections of false statements come from the sheet's answer page (page 7), checked on the page image. The English is a helping explanation.</p><p><b>Two answers differ from the key.</b> True/false 20 (the number of ikhfa letters): the key's correction writes twenty-five, but there are fifteen ikhfa letters (textbook page 18); the statement is still false. True/false 27 (the Muslims set out meaning to fight at Hudaybiyyah): the key marks it true, but the textbook (page 24) says they set out for Umrah without meaning to fight, so it is false here.</p><p><b>Not yet covered.</b> The mid-year review sheet (15 pages) also asks about Surat Al-Qiyama, Surat Al-Muddaththir and the term's later lessons. No answers are posted for those pages, so they are not on this page.</p>",
+ "related": [
+  {
+   "href": "term-1-review.html",
+   "label": "Term 1 review practice pack (same 77 questions)"
+  }
+ ]
+}
