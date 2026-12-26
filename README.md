@@ -12,7 +12,7 @@ Centralized, privacy-sanitized study hub for **Grade 6** and **Grade 5** combini
 ---
 
 <!-- AUTO:NOW -->
-## School updates for 2026-12-25
+## School updates for 2026-12-26
 
 - **grade-5** · 2026-12-29 · german.
 - **grade-6** · 2026-12-30 · english.
