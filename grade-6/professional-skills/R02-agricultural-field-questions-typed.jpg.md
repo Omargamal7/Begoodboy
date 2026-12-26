@@ -2,6 +2,8 @@
 
 Typed copy of the handwritten sheet R01 (marked ٦). Transcribed from the photo.
 
+## Section 1
+
 المجال الزراعي
 
 س ١ - اذكر طرق تكاثر النباتات المزهرة؟
