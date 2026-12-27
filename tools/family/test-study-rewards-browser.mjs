@@ -12,6 +12,8 @@ const profileId='child-'+grade,name=grade===5?'Jimmy':'Murad';
 const hubRoot=process.env.HUB_GRADE_TEST_SITE||process.env.HUB_G6_TEST_SITE, nileFile=process.env.NILE_GRADE_TEST_HTML||process.env.NILE_G6_TEST_HTML;
 assert(hubRoot&&nileFile,'Set HUB_GRADE_TEST_SITE and NILE_GRADE_TEST_HTML to isolated staged artifacts.');
 const {wrapper,sqlite}=testDb(),env=testEnv(wrapper),g6='g6f.pages.dev',g5='g5a.pages.dev',parent='begoodboy.pages.dev',host=grade===5?g5:g6;
+// Each synthetic browser run represents the verified post-activation phase.
+sqlite.exec(fs.readFileSync(new URL('./study-rewards-scale-activate.sql',import.meta.url),'utf8'));
 env.ASSETS={fetch:async url=>{assert.equal(url.hostname,host);assert.equal(url.pathname,'/app/family/reward-catalog.json');return new Response(fs.readFileSync(path.join(hubRoot,url.pathname.slice(1))));}};
 const derive=async (host,name,pw,cookie,grade)=>{
  const c=(await call(env,host,'challenge?'+(grade?'grade='+grade:'name='+encodeURIComponent(name)),undefined,cookie)).body;

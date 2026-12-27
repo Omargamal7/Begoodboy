@@ -67,7 +67,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: Omargamal7/nile-city
-          ref: f15329b6e054adb8d11481e6e0c6129c1573a714
+          ref: d773fb5c8c37b8f10fc8dbcbb822df7239fb338f
           path: _nile_reward_qa
           filter: blob:none
           sparse-checkout: |

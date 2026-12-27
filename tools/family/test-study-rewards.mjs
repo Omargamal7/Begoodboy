@@ -24,6 +24,8 @@ const migration=fs.readFileSync(new URL('./study-rewards-migration.sql',import.m
 await expect(503,sync(g5,'child-5',james.cookie,[score(p5,'first',1,false)]));
 assert.equal((await expect(200,hub(g5,'rewards?profile=child-5',undefined,james.cookie))).body.rewardPolicy,null);
 sqlite.exec(fs.readFileSync(new URL('./study-rewards-scale-migration.sql',import.meta.url),'utf8'));
+assert.deepEqual((await expect(200,hub(g5,'rewards?profile=child-5',undefined,james.cookie))).body.rewardPolicy,{firstAttempt:3,correctBonus:2});
+sqlite.exec(fs.readFileSync(new URL('./study-rewards-scale-activate.sql',import.meta.url),'utf8'));
 assert.equal((await expect(200,hub(g5,'state?profile=child-5',undefined,james.cookie))).body.scores.length,1);
 const batch=[score(p5,'old',1,true),score(p5,'first',1,false),score(p5,'wrong',1,true),score(p5,'import',1,true,false)];
 await expect(401,sync(g5,'child-5',undefined,batch));
