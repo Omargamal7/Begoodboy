@@ -89,6 +89,14 @@ export async function handleNile({req,url,route,site,db,t,ip,rate,salt,canonical
   if(method==='GET'&&action==='rewards'){
     own(p,url.searchParams.get('profile'));const receipt=await rewardReceipt(db,p,sign);return respond({available:!!receipt,receipt});
   }
+  if(method==='POST'&&action==='rewards/validate'){
+    const b=await jsonBody(req);own(p,b.profile);
+    if(!Object.hasOwn(b,'receipt'))error(400,'Missing study reward receipt.');
+    const total=await validateReceipt(db,p,b.receipt,sign,equal,error);
+    const existing=await db.first("SELECT COALESCE(json_extract(data,'$.all.house.studyCredits.total'),0) AS applied FROM family_nile_saves WHERE profile_id=?",p.id);
+    if(total<(existing?.applied??0))error(409,'This backup predates the cloud Study Hub coin history. Your current progress was kept.');
+    return respond({ok:true,total});
+  }
   if(method==='GET'&&action==='save'){
     own(p,url.searchParams.get('profile'));
     const v=await db.first('SELECT revision,data,updated_at FROM family_nile_saves WHERE profile_id=?',p.id);
