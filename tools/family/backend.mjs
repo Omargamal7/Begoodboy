@@ -1,4 +1,4 @@
-import {rewardReady,rewardCatalog,rewardValue,rewardReceipt} from './study-rewards.mjs';
+import {activeRewardMultiplier,studyRewardPolicy,rewardCatalog,rewardValue,rewardReceipt} from './study-rewards.mjs';
 import { NILE_ORIGIN,nileCors,handleNile,nileDashboard,nileRevoke } from './nile.mjs';
 const HOSTS = {'begoodboy.pages.dev':0,'g5a.pages.dev':5,'g6f.pages.dev':6};
 const cookieName = '__Host-bgb-family';
@@ -211,7 +211,7 @@ export async function handleFamily({request:req,env}){
       return response({scores,next:scores.length===500?offset+500:null});
     }
     if(req.method==='GET'&&route==='rewards'){
-      childSite();const p=await requireProfile();own(p,url.searchParams.get('profile'));const receipt=await rewardReceipt(db,p,sign);return response({available:!!receipt,total:receipt?.total??null});
+      childSite();const p=await requireProfile();own(p,url.searchParams.get('profile'));const receipt=await rewardReceipt(db,p,sign);return response({available:!!receipt,total:receipt?.total??null,rewardPolicy:await studyRewardPolicy(db)});
     }
     if(req.method==='POST'&&route==='sync'){
       childSite();const p=await requireProfile(),b=await jsonBody(req);own(p,b.profile);
@@ -228,9 +228,9 @@ export async function handleFamily({request:req,env}){
       if(wantsRewards){const keys=new Map();for(const [i,s] of b.scores.entries()){const k=s.path+'\n'+s.question,old=keys.get(k)??[];old.push(i);keys.set(k,old);}
         for(const indices of keys.values())if(indices.length>1&&indices.some(i=>marked(b.scores[i])))invalid.push(...indices);
         if(invalid.length)return invalidReply();}
-      let catalogue=null;
-      if(wantsRewards){if(!await rewardReady(db))error(503,'Study rewards are not ready. Your answers remain saved locally.');catalogue=await rewardCatalog(env,url,error);}
-      const values=b.scores.map(s=>marked(s)?rewardValue(catalogue,s):null);
+      let catalogue=null,multiplier=null;
+      if(wantsRewards){multiplier=await activeRewardMultiplier(db);if(!multiplier)error(503,'Study rewards are updating. Your answers remain saved locally.');catalogue=await rewardCatalog(env,url,error);}
+      const values=b.scores.map(s=>marked(s)?rewardValue(catalogue,s,multiplier):null);
       for(const [i,s] of b.scores.entries())if(marked(s)&&!values[i])invalid.push(i);
       // All marked records must pass. Never downgrade an invalid reward record to
       // a legacy score: it would occupy the permanent first-score key forever.
@@ -238,12 +238,15 @@ export async function handleFamily({request:req,env}){
       const statements=[],grants=[];const sessionHash=await digest(tokenFrom(req));
       for(const [i,s] of b.scores.entries()){
         const grant=values[i];
-        if(grant){grants.push(statements.length);statements.push(db.stmt('INSERT OR IGNORE INTO family_study_rewards(profile_id,path,question,choice,coins,earned_at) SELECT ?,?,?,?,?,? WHERE NOT EXISTS(SELECT 1 FROM family_scores WHERE profile_id=? AND path=? AND question=?) AND EXISTS(SELECT 1 FROM family_sessions WHERE digest=? AND profile_id=? AND site=? AND expires>?)',p.id,s.path,s.question,s.choice,grant.coins,t,p.id,s.path,s.question,sessionHash,p.id,site,t));}
+        if(grant){grants.push(statements.length);statements.push(db.stmt('INSERT OR IGNORE INTO family_study_rewards(profile_id,path,question,choice,coins,multiplier,earned_at) SELECT ?,?,?,?,?,?,? WHERE NOT EXISTS(SELECT 1 FROM family_scores WHERE profile_id=? AND path=? AND question=?) AND EXISTS(SELECT 1 FROM family_sessions WHERE digest=? AND profile_id=? AND site=? AND expires>?)',p.id,s.path,s.question,s.choice,grant.coins,grant.multiplier,t,p.id,s.path,s.question,sessionHash,p.id,site,t));}
         statements.push(db.stmt('INSERT OR IGNORE INTO family_scores(profile_id,path,question,choice,correct,topic,recorded_at) SELECT ?,?,?,?,?,?,? WHERE EXISTS(SELECT 1 FROM family_sessions WHERE digest=? AND profile_id=? AND site=? AND expires>?)',p.id,s.path,s.question,s.choice,(grant?grant.correct:s.correct)?1:0,safeTopic(s.topic),t,sessionHash,p.id,site,t));
       }
+      // If activation raced this request, the D1 insert trigger aborts the whole
+      // batch (including first scores). The generic 503 is retryable; never
+      // downgrade the marked attempt or mint at the previous rate.
       const results=statements.length?await db.batch(statements):[];
       if(!await db.first('SELECT digest FROM family_sessions WHERE digest=? AND profile_id=? AND site=? AND expires>?',sessionHash,p.id,site,t))error(401,'Sign in to continue.');
-      if(wantsRewards){const receipt=await rewardReceipt(db,p,sign);return response({ok:true,accepted:b.scores.length,studyRewardTotal:receipt?.total??null,newGrants:grants.reduce((n,i)=>n+(results[i]?.meta?.changes||0),0)});}
+      if(wantsRewards){const receipt=await rewardReceipt(db,p,sign);return response({ok:true,accepted:b.scores.length,studyRewardTotal:receipt?.total??null,rewardPolicy:await studyRewardPolicy(db),newGrants:grants.reduce((n,i)=>n+(results[i]?.meta?.changes||0),0)});}
       return response({ok:true,accepted:b.scores.length});
     }
     if(req.method==='GET'&&route==='tasks'){

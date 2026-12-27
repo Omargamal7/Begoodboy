@@ -8,8 +8,10 @@ const read=(s,f=null)=>{try{return JSON.parse(s)}catch(e){return f}}, raw=k=>{tr
 let familyLabel='Family profile';
 let cached=child&&!raw(logoutKey)?read(raw(activeKey)):null,profile=null,catalog=null,ui,auth,status,tasks,timer,busy=false,isolated=true;
 const sent=new Set(),rewardHeld=new Map();
-let rewardSummary=null,lastStudyRewardTotal=null;
-function showStudyRewards(total){if(!Number.isSafeInteger(total)||total<0)return;lastStudyRewardTotal=total;if(rewardSummary){rewardSummary.textContent=total+' Study Hub coins earned for Nile City (lifetime, including spent coins).';rewardSummary.hidden=false;}}
+let rewardSummary=null,lastStudyRewardTotal=null,lastStudyRewardPolicy=null;
+function showStudyRewards(total,policy){if(!Number.isSafeInteger(total)||total<0)return;lastStudyRewardTotal=total;
+ if(policy!==undefined)lastStudyRewardPolicy=policy&&Number.isSafeInteger(policy.firstAttempt)&&policy.firstAttempt>0&&Number.isSafeInteger(policy.correctBonus)&&policy.correctBonus>=0?{firstAttempt:policy.firstAttempt,correctBonus:policy.correctBonus}:null;
+ if(rewardSummary){const p=lastStudyRewardPolicy;rewardSummary.textContent=total+' Study Hub coins earned for Nile City (lifetime, including spent coins).'+(p?' New scored first attempts earn +'+p.firstAttempt+' coins, plus +'+p.correctBonus+' if correct.':'');rewardSummary.hidden=false;}}
 if(cached&&(!/^(?:child-[56]|[a-f0-9]{32})$/.test(cached.id)||cached.grade!==grade))cached=null;
 // The original guest keys are untouched. Install before lesson JS executes.
 if(cached){
@@ -80,7 +82,7 @@ async function upload(rows,id){
  let held=0;
  for(let i=0;i<rows.length;i+=40){let batch=rows.slice(i,i+40);
   while(batch.length){try{
-   const result=await api('sync',{profile:id,scores:batch});if(profile?.id===id)showStudyRewards(result.studyRewardTotal);batch.forEach(x=>{sent.add(key(x));rewardHeld.delete(key(x));});break;
+   const result=await api('sync',{profile:id,scores:batch});if(profile?.id===id)showStudyRewards(result.studyRewardTotal,result.rewardPolicy??null);batch.forEach(x=>{sent.add(key(x));rewardHeld.delete(key(x));});break;
   }catch(e){
    // Server rejected the ENTIRE batch before any writes. Retry only the valid
    // subset, preserving each rejected exact first-attempt record locally. Never
@@ -191,7 +193,7 @@ function mount(){
   if(!d.profile){if(cached){del(activeKey);location.reload();return;}childAuth();return;}
   if(!cached||d.profile.id!==cached.id){await begin(d.profile);return;}
   profile=d.profile;childAuth();
-  try{const c=await cat(),prior=records(c,pref(profile.id)),remote=await loadCloud(profile.id);hydrate(c,profile.id,remote);await pullProgress(profile.id);const unsent=prior.filter(eligibleUnsent);if(unsent.length)await upload(unsent,profile.id);if(atHome)taskView(await api('tasks?profile='+encodeURIComponent(profile.id)));try{const r=await api('rewards?profile='+encodeURIComponent(profile.id));if(r.available)showStudyRewards(r.total);}catch{}msg(rewardHeld.size?rewardHoldMessage:'Cloud profile ready.',!!rewardHeld.size);}catch(e){msg('Local study available; cloud sync will retry.',true);}schedule();
+  try{const c=await cat(),prior=records(c,pref(profile.id)),remote=await loadCloud(profile.id);hydrate(c,profile.id,remote);await pullProgress(profile.id);const unsent=prior.filter(eligibleUnsent);if(unsent.length)await upload(unsent,profile.id);if(atHome)taskView(await api('tasks?profile='+encodeURIComponent(profile.id)));try{const r=await api('rewards?profile='+encodeURIComponent(profile.id));if(r.available)showStudyRewards(r.total,r.rewardPolicy??null);}catch{}msg(rewardHeld.size?rewardHoldMessage:'Cloud profile ready.',!!rewardHeld.size);}catch(e){msg('Local study available; cloud sync will retry.',true);}schedule();
  }).catch(e=>{if(cached)auth.replaceChildren(h('p',cached.name+' · offline local profile'),btn('Guest / sign out',logout));msg(e.message,true);});
 }
 function activityPath(){const x=location.hash.slice(1);if(atHome&&new RegExp('^grade'+grade+'-[a-z0-9-]+$').test(x))return 'binder:'+x;if(allowed(path))return path;return '';};
