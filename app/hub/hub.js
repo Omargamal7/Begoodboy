@@ -6,8 +6,12 @@
   const all = (selector, root = document) => Array.from(root.querySelectorAll(selector));
   const hide = (el, value) => el.classList.toggle('hidden', Boolean(value));
   const label = grade => grade === 'all' ? 'Parent view' : 'Grade ' + grade.slice(-1);
-  const grades = ['grade-5', 'grade-6'];
-  const valid = grade => grades.includes(grade) || grade === 'all';
+  // The offline folder retains its switcher. Each published child document
+  // has its own routes and can never restore a sibling from browser history.
+  const site = document.documentElement.dataset.site;
+  const single = site && site !== 'all' ? site : '';
+  const grades = single ? [single] : ['grade-5', 'grade-6'];
+  const valid = grade => grades.includes(grade) || (!single && grade === 'all');
   const allowed = grade => active === grade || active === 'all';
   const hub = $('hub');
   const search = $('hub-search');
@@ -15,7 +19,8 @@
   const revision = hub.querySelector('.revision-card');
   const schedule = hub.querySelector('.schedule');
   const controls = document.querySelector('.seg');
-  const legacy = () => /^#grade[56](?:-|$)/.test(location.hash);
+  const legacy = () => /^#grade[56](?:-|$)/.test(location.hash) &&
+    (!single || location.hash.startsWith('#grade' + single.slice(-1) + '-'));
   const node = (tag, cls, text) => {
     const el = document.createElement(tag);
     if (cls) el.className = cls;
@@ -63,7 +68,7 @@
   theme(document.documentElement.dataset.theme === 'dark');
   $('theme-toggle').onclick = () => {
     theme(document.documentElement.dataset.theme !== 'dark');
-    write('theme', document.documentElement.dataset.theme);
+    write(single ? 'theme_' + single : 'theme', document.documentElement.dataset.theme);
   };
 
   // Only current, grade-specific routes can be restored from device storage.
@@ -75,6 +80,22 @@
   }
   const recent = {};
   const saved = new Set();
+  // On GitHub both pages still share one origin. Preserve sibling data even
+  // when the two documents were left open in different tabs.
+  function saveList() {
+    const stored = readJSON('bookmarks_v1');
+    const other = single && Array.isArray(stored)
+      ? stored.filter(v => typeof v === 'string' && !v.startsWith(single + '/')) : [];
+    write('bookmarks_v1', JSON.stringify([...other, ...saved]));
+  }
+  function saveRecent() {
+    const next = { ...readJSON('recent_v1') };
+    for (const grade of grades.filter(allowed)) {
+      if (recent[grade]) next[grade] = recent[grade];
+      else delete next[grade];
+    }
+    write('recent_v1', JSON.stringify(next));
+  }
   function loadLists() {
     const last = readJSON('recent_v1');
     for (const grade of grades) {
@@ -90,7 +111,8 @@
   }
   loadLists();
   const stored = read('grade');
-  let active = legacy() ? 'all' : valid(stored) ? stored : '';
+  const parent = new URLSearchParams(location.search).has('parent');
+  let active = single || (legacy() || (site && parent) ? 'all' : !site && valid(stored) ? stored : '');
   let view = 'subjects';
   let selected = '';
   const subjects = [];
@@ -165,8 +187,8 @@
       subjects.push({ key, grade, card, heading, pages, jump });
       jump.onclick = () => openSubject(key);
     }
-    document.querySelector('.grade-choose[data-grade="' + grade + '"] .choose-count').textContent =
-      count(grid.childElementCount, 'subject');
+    const badge = document.querySelector('.grade-choose[data-grade="' + grade + '"] .choose-count');
+    if (badge) badge.textContent = count(grid.childElementCount, 'subject');
   }
   for (const row of all('.rev-row', revision)) {
     const links = all('.rev-link', row);
@@ -258,7 +280,7 @@
       const wasSaved = saved.has(href);
       if (wasSaved) saved.delete(href);
       else saved.add(href);
-      write('bookmarks_v1', JSON.stringify([...saved]));
+      saveList();
       $('feedback').textContent = wasSaved ? 'Bookmark removed' : 'Page saved';
       if (view === 'saved' && !search.value.trim()) {
         const index = all('#saved-list .bookmark').indexOf(bookmark);
@@ -275,11 +297,11 @@
     const grade = href.split('/')[0];
     if (!allowed(grade) || !known.has(href)) return;
     recent[grade] = href;
-    write('recent_v1', JSON.stringify(recent));
+    saveRecent();
   });
   $('recent-clear').onclick = () => {
     for (const grade of grades.filter(allowed)) delete recent[grade];
-    write('recent_v1', JSON.stringify(recent));
+    saveRecent();
     renderRecent();
     search.focus();
   };
@@ -290,14 +312,14 @@
     const showSubjects = view === 'subjects' || searching;
     hub.dataset.grade = active;
     hub.classList.toggle('searching', searching);
-    hide($('welcome'), active);
+    if (!single) hide($('welcome'), active);
     hide($('profile-strip'), !active);
-    hide($('first-visit'), active);
+    if (!single) hide($('first-visit'), active);
     hide($('dashboard'), !active);
     hide($('year'), active);
     const slot = active ? $('grade-slot') : $('first-visit');
-    if (controls.parentElement !== slot) slot.append(controls);
-    $('profile-title').textContent = active ? label(active) : '';
+    if (controls && controls.parentElement !== slot) slot.append(controls);
+    if (!single) $('profile-title').textContent = active ? label(active) : '';
     for (const btn of all('.seg-btn')) btn.setAttribute('aria-pressed', String(btn.dataset.grade === active));
     for (const btn of all('.views button')) btn.setAttribute('aria-pressed', String(btn.dataset.view === view));
     hide(hub.querySelector('.views'), searching);
@@ -311,8 +333,8 @@
     const hasExams = exams.some(tile => allowed(tile.dataset.gradeItem));
     hide(schedule, !hasExams);
     $('dashboard').classList.toggle('no-exams', !hasExams);
-    hide(archive, active !== 'all');
-    hide($('archive-note'), !grades.includes(active));
+    hide(archive, !single && active !== 'all');
+    if (!single) hide($('archive-note'), !grades.includes(active));
     let total = 0;
     for (const subject of subjects) {
       const show = allowed(subject.grade) && (searching || selected === subject.key);
@@ -384,7 +406,12 @@
     $('profile-title').focus({preventScroll:true});
     window.scrollTo(0, 0);
   }
-  all('.seg-btn,.grade-choose').forEach(b => b.onclick = () => choose(b.dataset.grade));
+  all('button.seg-btn,button.grade-choose').forEach(b => b.onclick = () => {
+    if (!site) return choose(b.dataset.grade);
+    const grade = b.dataset.grade;
+    if (grade !== 'all') location.href = document.querySelector('.grade-choose[data-grade="' + grade + '"]').href;
+    else if (active !== 'all') location.href = '?parent';
+  });
   for (const btn of all('.views button')) btn.onclick = () => {
     view = btn.dataset.view;
     selected = '';
@@ -393,11 +420,12 @@
   };
   $('back-subjects').onclick = $('browse').onclick = allSubjects;
   $('home').onclick = () => {
+    if (site === 'all') { location.href = location.pathname; return; }
     if (legacy()) location.hash = '';
     if (active) choose(active, false);
     else window.scrollTo(0, 0);
   };
-  $('archive-open').onclick = () => {
+  if (!single) $('archive-open').onclick = () => {
     choose('all');
     const heading = archive.querySelector('h2');
     heading.tabIndex = -1;
@@ -429,7 +457,7 @@
   function revealLegacy() {
     hub.classList.toggle('binder', legacy() && Boolean(window.LESSONS?.[location.hash.slice(1)]));
     if (!legacy()) return;
-    if (active !== 'all') choose('all', false);
+    if (!single && active !== 'all') choose('all', false);
     $('app').closest('details').open = true;
     // The engine scrolls to the window top when starting a lesson, even when embedded.
     requestAnimationFrame(() => $('app').scrollIntoView({block:'start'}));
@@ -444,6 +472,12 @@
   });
   window.addEventListener('pageshow', event => {
     if (event.persisted) {
+      loadLists();
+      render();
+    }
+  });
+  window.addEventListener('storage', e => {
+    if (!e.key || ['bookmarks_v1', 'recent_v1'].some(k => e.key === prefix + k)) {
       loadLists();
       render();
     }
