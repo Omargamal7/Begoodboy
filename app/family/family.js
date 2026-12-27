@@ -7,7 +7,7 @@ const native=window.localStorage,activeKey='bgb-family:active-v1',logoutKey='bgb
 const read=(s,f=null)=>{try{return JSON.parse(s)}catch(e){return f}}, raw=k=>{try{return native.getItem(k)}catch(e){return null}}, put=(k,v)=>{try{native.setItem(k,v);return true}catch(e){return false}}, del=k=>{try{native.removeItem(k)}catch(e){}}, keys=()=>{try{return Array.from({length:native.length},(_,i)=>native.key(i)).filter(Boolean)}catch(e){return []}}, pref=id=>'bgb-family:profile:'+id+':';
 let familyLabel='Family profile';
 let cached=child&&!raw(logoutKey)?read(raw(activeKey)):null,profile=null,catalog=null,ui,auth,status,tasks,timer,busy=false,isolated=true;
-const sent=new Set();
+const sent=new Set(),rewardHeld=new Map();
 let rewardSummary=null,lastStudyRewardTotal=null;
 function showStudyRewards(total){if(!Number.isSafeInteger(total)||total<0)return;lastStudyRewardTotal=total;if(rewardSummary){rewardSummary.textContent=total+' Study Hub coins earned for Nile City (lifetime, including spent coins).';rewardSummary.hidden=false;}}
 if(cached&&(!/^(?:child-[56]|[a-f0-9]{32})$/.test(cached.id)||cached.grade!==grade))cached=null;
@@ -33,7 +33,7 @@ function btn(s,fn,cls){const b=h('button',s,cls);b.type='button';b.onclick=async
 function f(label,type='text',value=''){const w=h('label',label),i=h('input');i.type=type;i.value=value;i.required=true;if(type==='password')i.autocomplete='current-password';w.append(i);return {w,i};}
 function form(label,fn,...fields){const el=h('form'),b=h('button',label,'primary');b.type='submit';el.append(...fields,b);el.onsubmit=async e=>{e.preventDefault();b.disabled=true;try{await fn()}catch(err){msg(err.message||'Please try again.',true)}finally{b.disabled=false;}};return el;}
 function a(text,url){const n=h('a',text,'bgb-btn');n.href=url;return n;}
-async function api(route,body){const opt={method:body===undefined?'GET':'POST',credentials:'same-origin',cache:'no-store',headers:{Accept:'application/json'}};if(body!==undefined){opt.headers['Content-Type']='application/json';opt.body=JSON.stringify(body);}let r,j;try{r=await fetch('/api/family/'+route,opt);j=await r.json()}catch(e){throw Error('Cloud profiles are unavailable. Local study still works.');}if(!r.ok)throw Error(j.error||'Cloud request failed.');return j;}
+async function api(route,body){const opt={method:body===undefined?'GET':'POST',credentials:'same-origin',cache:'no-store',headers:{Accept:'application/json'}};if(body!==undefined){opt.headers['Content-Type']='application/json';opt.body=JSON.stringify(body);}let r,j;try{r=await fetch('/api/family/'+route,opt);j=await r.json()}catch(e){throw Error('Cloud profiles are unavailable. Local study still works.');}if(!r.ok)throw Object.assign(Error(j.error||'Cloud request failed.'),{status:r.status,code:j.code,invalidIndices:j.invalidIndices});return j;}
 function validate(p,c){if([...p].length<2||p.length>128)throw Error('Use 2–128 characters.');if(c!==undefined&&p!==c)throw Error('Passwords do not match.');}
 const passwordWarning=()=>h('small','Two-character passwords are accepted, but very easy to guess. A longer password is safer.');
 async function cred(p,name,target){
@@ -51,8 +51,13 @@ function records(c,ns='',g=grade){
   if(g&&!allowed(p,g))continue;
   const s=read(raw(ns+d.key),{});
   for(const [id,q] of Object.entries(d.questions)){
-   const x=d.type==='explained'?s?.first?.[id]:d.type==='basic'?s?.[q.index]:s?.answers?.[id],choice=d.type==='explained'?x?.c:d.type==='basic'?x?.choice??-1:x?.firstChoice??x?.choice,correct=d.type==='explained'?x?.ok:d.type==='basic'&&x?.prompt===q.prompt?x.right:x?.first;
-   if(Number.isInteger(choice)&&choice>=-1&&choice<=100&&typeof correct==='boolean')result.push({path:p,question:id,choice,correct,topic:q.topic,...(ns&&g===grade&&x?.rewardV===1&&choice>=0?{rewardVersion:1}:{})});
+   const x=d.type==='explained'?s?.first?.[id]:d.type==='basic'?s?.[q.index]:s?.answers?.[id];
+   // Retain an explicit marker exactly, even when damaged/unknown. Do not send a
+   // marked revision's last retry as its original first choice if missing.
+   const marked=!!(ns&&g===grade&&x&&Object.hasOwn(x,'rewardV'));
+   const choice=d.type==='explained'?x?.c:d.type==='basic'?x?.choice??-1:marked?x?.firstChoice:x?.firstChoice??x?.choice;
+   const correct=d.type==='explained'?x?.ok:d.type==='basic'&&x?.prompt===q.prompt?x.right:x?.first;
+   if(marked||Number.isInteger(choice)&&choice>=-1&&choice<=100&&typeof correct==='boolean')result.push({path:p,question:id,choice,correct,topic:q.topic,...(marked?{rewardVersion:x.rewardV}:{})});
   }
  }return result;
 }
@@ -69,7 +74,24 @@ function hydrate(c,id,rows){
  }
  for(const [k,s] of map)put(k,JSON.stringify(s));
 }
-async function upload(rows,id){for(let i=0;i<rows.length;i+=40){const batch=rows.slice(i,i+40);const result=await api('sync',{profile:id,scores:batch});if(profile?.id===id)showStudyRewards(result.studyRewardTotal);batch.forEach(x=>sent.add(key(x)));}}
+const eligibleUnsent=x=>!sent.has(key(x))&&rewardHeld.get(key(x))!==JSON.stringify(x);
+const rewardHoldMessage='Some practice answers remain saved on this device because the reward catalogue changed. Reload this page to retry. Other valid answers can sync.';
+async function upload(rows,id){
+ let held=0;
+ for(let i=0;i<rows.length;i+=40){let batch=rows.slice(i,i+40);
+  while(batch.length){try{
+   const result=await api('sync',{profile:id,scores:batch});if(profile?.id===id)showStudyRewards(result.studyRewardTotal);batch.forEach(x=>{sent.add(key(x));rewardHeld.delete(key(x));});break;
+  }catch(e){
+   // Server rejected the ENTIRE batch before any writes. Retry only the valid
+   // subset, preserving each rejected exact first-attempt record locally. Never
+   // remove its marker, reinterpret the choice, or mark it sent.
+   const indices=Array.isArray(e.invalidIndices)?new Set(e.invalidIndices):null;
+   if(e.status!==422||e.code!=='INVALID_STUDY_REWARD'||!indices?.size||[...indices].some(n=>!Number.isInteger(n)||n<0||n>=batch.length))throw e;
+   for(const n of indices){const x=batch[n];rewardHeld.set(key(x),JSON.stringify(x));held++;}
+   batch=batch.filter((_,n)=>!indices.has(n));
+  }}
+ }return held;
+}
 // Only sync structured progress fields. Private notes and other unverified game
 // data remain local inside the account namespace.
 const progressKey=k=>k==='begoodboy_hub_bookmarks_v1'||k==='begoodboy_hub_recent_v1'||grade===5&&/^science-en-2026:\d{1,2}-\d{1,2}:done$/.test(k)||new RegExp('^begoodboy:grade'+grade+'-[a-z0-9-]{2,100}$').test(k);
@@ -92,7 +114,7 @@ async function pullProgress(id){
  }
 }
 function schedule(){clearTimeout(timer);timer=setTimeout(sync,850);}
-async function sync(){if(!profile||!child||!cached||profile.id!==cached.id||!isolated||busy||!navigator.onLine)return;busy=true;try{const rows=records(await cat(),pref(profile.id)).filter(x=>!sent.has(key(x)));if(rows.length){await upload(rows,profile.id);msg('Saved to your cloud profile.');}await pushProgress(profile.id);}catch(e){msg('Saved locally. Cloud sync will retry when online.',true);}finally{busy=false;}}
+async function sync(){if(!profile||!child||!cached||profile.id!==cached.id||!isolated||busy||!navigator.onLine)return;busy=true;try{const rows=records(await cat(),pref(profile.id)).filter(eligibleUnsent);if(rows.length){const held=await upload(rows,profile.id);msg(held||rewardHeld.size?rewardHoldMessage:'Saved to your cloud profile.',!!(held||rewardHeld.size));}await pushProgress(profile.id);}catch(e){msg('Saved locally. Cloud sync will retry when online.',true);}finally{busy=false;}}
 async function begin(p){if(!p||p.grade!==grade||!put(activeKey,JSON.stringify(p)))throw Error('This browser cannot safely save profiles.');del(logoutKey);try{hydrate(await cat(),p.id,await loadCloud(p.id));await pullProgress(p.id);}catch(e){}location.reload();}
 async function logout(){if(child)await sync();put(logoutKey,'1');del(activeKey);profile=null;cached=null;try{await api('logout',{});del(logoutKey);}catch(e){}location.reload();}
 function exportScores(){return btn('Export local study scores',async()=>{const rows=records(await cat(),'',0),file=new Blob([JSON.stringify({format:'begoodboy-study-scores-v1',scores:rows})],{type:'application/json'}),el=h('a');el.href=URL.createObjectURL(file);el.download='begoodboy-study-scores.json';el.click();setTimeout(()=>URL.revokeObjectURL(el.href),3000);msg(rows.length+' supported scores exported; original data unchanged.');});}
@@ -169,7 +191,7 @@ function mount(){
   if(!d.profile){if(cached){del(activeKey);location.reload();return;}childAuth();return;}
   if(!cached||d.profile.id!==cached.id){await begin(d.profile);return;}
   profile=d.profile;childAuth();
-  try{const c=await cat(),prior=records(c,pref(profile.id)),remote=await loadCloud(profile.id);hydrate(c,profile.id,remote);await pullProgress(profile.id);const unsent=prior.filter(x=>!sent.has(key(x)));if(unsent.length)await upload(unsent,profile.id);if(atHome)taskView(await api('tasks?profile='+encodeURIComponent(profile.id)));try{const r=await api('rewards?profile='+encodeURIComponent(profile.id));if(r.available)showStudyRewards(r.total);}catch{}msg('Cloud profile ready.');}catch(e){msg('Local study available; cloud sync will retry.',true);}schedule();
+  try{const c=await cat(),prior=records(c,pref(profile.id)),remote=await loadCloud(profile.id);hydrate(c,profile.id,remote);await pullProgress(profile.id);const unsent=prior.filter(eligibleUnsent);if(unsent.length)await upload(unsent,profile.id);if(atHome)taskView(await api('tasks?profile='+encodeURIComponent(profile.id)));try{const r=await api('rewards?profile='+encodeURIComponent(profile.id));if(r.available)showStudyRewards(r.total);}catch{}msg(rewardHeld.size?rewardHoldMessage:'Cloud profile ready.',!!rewardHeld.size);}catch(e){msg('Local study available; cloud sync will retry.',true);}schedule();
  }).catch(e=>{if(cached)auth.replaceChildren(h('p',cached.name+' · offline local profile'),btn('Guest / sign out',logout));msg(e.message,true);});
 }
 function activityPath(){const x=location.hash.slice(1);if(atHome&&new RegExp('^grade'+grade+'-[a-z0-9-]+$').test(x))return 'binder:'+x;if(allowed(path))return path;return '';};
