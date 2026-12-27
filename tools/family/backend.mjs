@@ -1,3 +1,4 @@
+import {rewardReady,rewardCatalog,rewardValue,rewardReceipt} from './study-rewards.mjs';
 import { NILE_ORIGIN,nileCors,handleNile,nileDashboard,nileRevoke } from './nile.mjs';
 const HOSTS = {'begoodboy.pages.dev':0,'g5a.pages.dev':5,'g6f.pages.dev':6};
 const cookieName = '__Host-bgb-family';
@@ -68,6 +69,7 @@ export async function handleFamily({request:req,env}){
     if(!isNile&&req.method==='POST'&&req.headers.get('Origin')!==url.origin)error(403,'This request must come from this Study Hub.');
     if(!isNile&&req.headers.get('Sec-Fetch-Site')==='cross-site')error(403,'Cross-site request denied.');
     const db=dbFns(env.FAMILY_DB),pepper=env.FAMILY_AUTH_PEPPER,t=now();
+    const sign=s=>keyed(pepper,s);
     const ip=await keyed(pepper,'ip:'+String(req.headers.get('CF-Connecting-IP')||'local').slice(0,80));
     const rate=async(key,max,span=900)=>{
       const bucket=Math.floor(t/span), k=await keyed(pepper,'rate:'+key+':'+bucket);
@@ -113,7 +115,7 @@ export async function handleFamily({request:req,env}){
       if(ins.meta.changes!==1)error(409,'Choose a different name or sign in to your account.');
       return db.first('SELECT * FROM family_profiles WHERE id=?',id);
     };
-    if(isNile)return await handleNile({req,url,route,site,db,t,ip,rate,salt,canonical,authenticate,registerFriend,profilePublic,random,digest,jsonBody,respond,error,own,isoDay});
+    if(isNile)return await handleNile({req,url,route,site,db,t,ip,rate,salt,canonical,authenticate,registerFriend,profilePublic,random,digest,jsonBody,respond,error,own,isoDay,sign,equal});
     if(req.method==='GET'&&route==='challenge'){
       await rate('challenge:'+ip,90);
       let g=site,n=site===0?'parent':canonical(url.searchParams.get('name'));
@@ -183,7 +185,7 @@ export async function handleFamily({request:req,env}){
         ]);
         const reading=progress.filter(x=>x.key.startsWith('science-en-2026:')&&x.value==='true').length;
         const binder=progress.filter(x=>x.key.startsWith('begoodboy:grade')).reduce((n,x)=>n+Object.values(JSON.parse(x.value).done||{}).filter(Boolean).length,0);
-        children.push({grade,name:f.display_name,configured:true,score,topics,seconds:activity.seconds||0,assignments,target:target?.minutes||0,recent,reading,binder,nile:await nileDashboard(db,f.id,day)});
+        children.push({grade,name:f.display_name,configured:true,score,topics,seconds:activity.seconds||0,assignments,target:target?.minutes||0,recent,reading,binder,studyRewardTotal:(await rewardReceipt(db,{id:f.id,grade},sign))?.total??null,nile:await nileDashboard(db,f.id,day)});
       }
       return response({day,children});
     }
@@ -208,16 +210,26 @@ export async function handleFamily({request:req,env}){
       const scores=await db.all('SELECT path,question,choice,correct,topic FROM family_scores WHERE profile_id=? ORDER BY path,question LIMIT 500 OFFSET ?',p.id,offset);
       return response({scores,next:scores.length===500?offset+500:null});
     }
+    if(req.method==='GET'&&route==='rewards'){
+      childSite();const p=await requireProfile();own(p,url.searchParams.get('profile'));const receipt=await rewardReceipt(db,p,sign);return response({available:!!receipt,total:receipt?.total??null});
+    }
     if(req.method==='POST'&&route==='sync'){
       childSite();const p=await requireProfile(),b=await jsonBody(req);own(p,b.profile);
       if(!Array.isArray(b.scores)||b.scores.length>40)error(400,'Invalid score batch.');
-      const statements=[];
+      const wantsRewards=b.scores.some(s=>s?.rewardVersion===1);
+      let catalogue=null;
+      if(wantsRewards){if(!await rewardReady(db))error(503,'Study rewards are not ready. Your answers remain saved locally.');catalogue=await rewardCatalog(env,url,error);}
+      const statements=[],grants=[];const sessionHash=await digest(tokenFrom(req));
       for(const s of b.scores){
         if(!s||!safePath(s.path,p.grade)||typeof s.question!=='string'||!/^[-\w]{1,120}$/.test(s.question)||['__proto__','constructor','prototype'].includes(s.question)||!Number.isInteger(s.choice)||s.choice< -1||s.choice>100||typeof s.correct!=='boolean')error(400,'Invalid study record.');
-        statements.push(db.stmt('INSERT OR IGNORE INTO family_scores(profile_id,path,question,choice,correct,topic,recorded_at) VALUES(?,?,?,?,?,?,?)',p.id,s.path,s.question,s.choice,s.correct?1:0,safeTopic(s.topic),t));
+        const grant=s.rewardVersion===1&&catalogue?rewardValue(catalogue,s):null;
+        if(grant){grants.push(statements.length);statements.push(db.stmt('INSERT OR IGNORE INTO family_study_rewards(profile_id,path,question,choice,coins,earned_at) SELECT ?,?,?,?,?,? WHERE NOT EXISTS(SELECT 1 FROM family_scores WHERE profile_id=? AND path=? AND question=?) AND EXISTS(SELECT 1 FROM family_sessions WHERE digest=? AND profile_id=? AND site=? AND expires>?)',p.id,s.path,s.question,s.choice,grant.coins,t,p.id,s.path,s.question,sessionHash,p.id,site,t));}
+        statements.push(db.stmt('INSERT OR IGNORE INTO family_scores(profile_id,path,question,choice,correct,topic,recorded_at) SELECT ?,?,?,?,?,?,? WHERE EXISTS(SELECT 1 FROM family_sessions WHERE digest=? AND profile_id=? AND site=? AND expires>?)',p.id,s.path,s.question,s.choice,(grant?grant.correct:s.correct)?1:0,safeTopic(s.topic),t,sessionHash,p.id,site,t));
       }
-      if(statements.length)await db.batch(statements);
-      return response({ok:true,accepted:statements.length});
+      const results=statements.length?await db.batch(statements):[];
+      if(!await db.first('SELECT digest FROM family_sessions WHERE digest=? AND profile_id=? AND site=? AND expires>?',sessionHash,p.id,site,t))error(401,'Sign in to continue.');
+      if(wantsRewards){const receipt=await rewardReceipt(db,p,sign);return response({ok:true,accepted:b.scores.length,studyRewardTotal:receipt?.total??null,newGrants:grants.reduce((n,i)=>n+(results[i]?.meta?.changes||0),0)});}
+      return response({ok:true,accepted:b.scores.length});
     }
     if(req.method==='GET'&&route==='tasks'){
       childSite();const p=await requireProfile();own(p,url.searchParams.get('profile'));
