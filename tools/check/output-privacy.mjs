@@ -56,6 +56,7 @@ if (siteArg !== -1) {
 const outputFiles = tracked.filter(p => {
   if (/^(index|g5|g6|all)\.html$/.test(p) || p === 'tools/grammar-blocks/template.html') return true;
   if (/^app\/hub\/.*\.js$/.test(p)) return true;
+  if (/^app\/family\/.*\.(?:js|json|css)$/.test(p)) return true;
   if (/^grade-[56]\/.*\.html$/.test(p)) return true;
   if (/^grade-[56]\/[^/]+\/packs\/.*\.js$/.test(p)) return true;
   if (/^app\/(activities|lessons)\/.*\.(html|js|json)$/.test(p)) return true;

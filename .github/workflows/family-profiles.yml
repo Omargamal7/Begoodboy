@@ -1,0 +1,59 @@
+name: Family profiles and privacy checks
+on:
+  pull_request:
+    paths:
+      - 'functions/**'
+      - 'tools/family/**'
+      - 'tools/build/stage-pages.mjs'
+      - 'tools/check/output-privacy.mjs'
+      - 'app/family/**'
+      - 'index.html'
+      - 'app/hub/**'
+      - '.github/workflows/family-profiles.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: family-checks-${{ github.event.pull_request.number || github.run_id }}
+  cancel-in-progress: true
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            index.html
+            app/
+            grade-5/
+            grade-6/
+            !grade-5/*/sources/
+            !grade-6/*/sources/
+            !grade-[56]/*/[BMAWR][0-9][0-9]*-*
+            !grade-[56]/*/toddle/
+            tools/build/stage-pages.mjs
+            tools/check/study-homes.mjs
+            tools/check/output-privacy.mjs
+            tools/family/
+            functions/
+            .claude/skills/playwright-skill/
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: node tools/family/test-api.mjs
+      - name: Staged static family asset privacy check
+        env:
+          OUTPUT_PRIVACY_TERMS: ${{ secrets.OUTPUT_PRIVACY_TERMS }}
+        run: |
+          G5_URL=https://g5a.pages.dev/ G6_URL=https://g6f.pages.dev/ node tools/build/stage-pages.mjs --out _qa-family --site all
+          node tools/check/output-privacy.mjs --site-dir _qa-family
+          rm -rf _qa-family
+      - run: |
+          npm ci --prefix .claude/skills/playwright-skill --no-audit --no-fund
+          export NODE_PATH="$PWD/.claude/skills/playwright-skill/node_modules"
+          echo "NODE_PATH=$NODE_PATH" >> "$GITHUB_ENV"
+          .claude/skills/playwright-skill/node_modules/.bin/playwright install --with-deps chromium
+      - run: node tools/family/test-browser.mjs
+      - run: node tools/check/study-homes.mjs

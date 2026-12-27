@@ -5,6 +5,7 @@
 // Rewrites relative links pointing into sources/ to GitHub blob URLs in the staged copy only,
 // leaving all relative links intact in Git for 100% offline file:// use.
 import fs from 'node:fs';
+import { createHash } from 'node:crypto';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
@@ -25,6 +26,57 @@ if (!['github', 'all', 'g5', 'g6'].includes(site)) throw Error('Unknown study si
 const child = /^g[56]$/.test(site);
 const other = site === 'g5' ? '6' : '5';
 const practice = {};
+// The published account feature supports the two verified score-store formats.
+// Do not infer answers/accuracy from unscored activities or other page engines.
+const familyCatalog = { version: 1, routes: [], scored: {} };
+function familyRoute(rel) {
+  return /^grade-[56]\/[a-z0-9-]+\/(?:packs|assessments)\/[a-zA-Z0-9_./-]+\.html$/.test(rel);
+}
+function readScoreCatalog(rel, html) {
+  if (!familyRoute(rel)) return;
+  familyCatalog.routes.push(rel);
+  const explained = html.match(/var DATA=(.+);\r?\n/);
+  const revision = html.match(/<script[^>]*id="sheet-data"[^>]*>([\s\S]*?)<\/script>/);
+  const basic = html.match(/const items=(.+);\r?\nconst key=("(?:[^"\\]|\\.)+");/);
+  try {
+    if (explained) {
+      const d = JSON.parse(explained[1]), questions = {};
+      if (d.key !== 'begoodboy:explained:' + rel || !Array.isArray(d.tabs)) return;
+      for (const t of d.tabs) for (const q of t.quiz || []) {
+        if (['mcq','tf'].includes(q.type) && Number.isInteger(q.answer) && /^[-\w]{1,120}$/.test(q.id) &&
+            !['__proto__','constructor','prototype'].includes(q.id)) questions[q.id] = { topic: String(t.title || '').slice(0,90) };
+      }
+      if (Object.keys(questions).length) familyCatalog.scored[rel] = { type:'explained',key:d.key,questions };
+    } else if (revision) {
+      const d = JSON.parse(revision[1]), questions = {};
+      if (typeof d.meta?.storageKey !== 'string' || !Array.isArray(d.parts)) return;
+      for (const t of d.parts) for (const q of t.items || []) {
+        if (q.type !== 'think' && Number.isInteger(q.answer) && /^[-\w]{1,120}$/.test(q.id) &&
+            !['__proto__','constructor','prototype'].includes(q.id)) questions[q.id] = { topic: String(t.title || '').slice(0,90),answer:q.answer };
+      }
+      if (Object.keys(questions).length) familyCatalog.scored[rel] = { type:'revision',key:d.meta.storageKey,questions };
+    } else if (basic && html.includes("first[i]={prompt:q.prompt,right}")) {
+      const items=JSON.parse(basic[1]), key=JSON.parse(basic[2]), questions={};
+      if (!Array.isArray(items) || typeof key!=='string') return;
+      for (const [i,q] of items.entries()) {
+        if (!['mcq','tf'].includes(q.type) || !Number.isInteger(q.answer) || typeof q.prompt!=='string') continue;
+        const id=i+'-'+createHash('sha256').update(q.prompt).digest('hex').slice(0,16);
+        questions[id]={index:String(i),prompt:q.prompt,topic:String(q.topic || q.section || rel.split('/')[1]).slice(0,90)};
+      }
+      if (Object.keys(questions).length) familyCatalog.scored[rel]={type:'basic',key,questions};
+
+    }
+  } catch { /* an unrelated template is never treated as a scored pack */ }
+}
+function attachFamily(html, rel, profileMode) {
+  const base = path.posix.relative(path.posix.dirname(rel), 'app/family') || '.';
+  const tags='\n<link rel="stylesheet" href="'+base+'/family.css">\n<script src="'+base+'/family.js" data-family-mode="'+profileMode+'"></script>';
+  if (/<head(?:\s[^>]*)?>/i.test(html)) return html.replace(/<head(?:\s[^>]*)?>/i,h=>h+tags);
+  // Compact pages rely on an implied head; insert before their first script.
+  if (/<html(?:\s[^>]*)?>/i.test(html)) return html.replace(/<html(?:\s[^>]*)?>/i,h=>h+tags);
+  return tags+html;
+}
+
 
 const tracked = execFileSync('git', ['ls-files', '-co', '--exclude-standard', '-z'], {
   encoding: 'utf8',
@@ -180,10 +232,12 @@ for (const rel of tracked.filter(isWebFile)) {
   if (rel.endsWith('.html')) {
     const orig = fs.readFileSync(rel, 'utf8');
     let updated = rewriteSourcesHref(orig, rel);
+    if (hasHub) readScoreCatalog(rel, orig);
     if (hasHub && /^grade-[56]\//.test(rel)) {
       updated = enableRounds(updated, rel);
       if (site === 'github') updated = updated.replace(/(href=["'](?:\.\.\/)+)index\.html(?=["'#?])/gi, '$1g' + rel[6] + '.html');
     }
+    if (hasHub && (familyRoute(rel) || child)) updated = attachFamily(updated, rel, child ? site : 'all');
     if (updated !== orig) {
       const diffs = (updated.match(new RegExp(blobBase.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'g')) || []).length -
                     (orig.match(new RegExp(blobBase.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'g')) || []).length;
@@ -208,15 +262,22 @@ function writeHome(name, html) {
 if (site === 'github' && !hasHub) {
   writeHome('index.html', source);
 } else if (site === 'github') {
-  writeHome('index.html', familyHome(source));
-  for (const n of ['5', '6']) writeHome('g' + n + '.html', gradeHome(source, n));
-  writeHome('all.html', familyHome(source));
+  writeHome('index.html', attachFamily(familyHome(source), 'index.html', 'all'));
+  for (const n of ['5', '6']) writeHome('g' + n + '.html', attachFamily(gradeHome(source, n), 'g' + n + '.html', 'g' + n));
+  writeHome('all.html', attachFamily(familyHome(source), 'all.html', 'all'));
 } else {
-  writeHome('index.html', child ? gradeHome(source, site[1]) : familyHome(source));
+  writeHome('index.html', attachFamily(child ? gradeHome(source, site[1]) : familyHome(source), 'index.html', site));
   // A static Pages site without a top-level 404 defaults to SPA fallback.
   writeHome('404.html', '<!doctype html><html lang="en"><meta charset="utf-8"><title>Study Hub</title>' +
     '<meta name="viewport" content="width=device-width,initial-scale=1"><h1>Page unavailable</h1>' +
     '<p><a href="/">Return to your study hub</a></p></html>');
+}
+if (hasHub) {
+  // Catalogue is derived from the exact staged score IDs, no personal data.
+  fs.mkdirSync(path.join(outDir, 'app/family'), {recursive:true});
+  writeHome('app/family/catalog.json', JSON.stringify(familyCatalog));
+  // Only API requests invoke Functions; static lesson loads remain free.
+  if (site !== 'github') writeHome('_routes.json', JSON.stringify({version:1,include:['/api/family/*'],exclude:[]}));
 }
 fs.writeFileSync(path.join(outDir, '.nojekyll'), '');
 
