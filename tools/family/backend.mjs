@@ -1,3 +1,4 @@
+import { NILE_ORIGIN,nileCors,handleNile,nileDashboard,nileRevoke } from './nile.mjs';
 const HOSTS = {'begoodboy.pages.dev':0,'g5a.pages.dev':5,'g6f.pages.dev':6};
 const cookieName = '__Host-bgb-family';
 const DAY = 86400;
@@ -53,16 +54,20 @@ const safeTopic = x => typeof x==='string' ? x.replace(/[\u0000-\u001f\u007f]/g,
 const response = (data,status=200,extra={})=>new Response(JSON.stringify(data),{status,headers:{'Content-Type':'application/json; charset=utf-8','Cache-Control':'private, no-store','X-Content-Type-Options':'nosniff','Referrer-Policy':'no-referrer','Cross-Origin-Resource-Policy':'same-origin',...extra}});
 function cookie(token, max){return cookieName+'='+token+'; Path=/; Max-Age='+max+'; Secure; HttpOnly; SameSite=Strict';}
 function tokenFrom(req){const raw=req.headers.get('Cookie')||''; return raw.split(';').map(x=>x.trim()).find(x=>x.startsWith(cookieName+'='))?.slice(cookieName.length+1)||'';}
-async function jsonBody(req){const len=Number(req.headers.get('Content-Length')||0);if(len>32768)error(413,'Request too large.');if(!req.headers.get('Content-Type')?.startsWith('application/json'))error(415,'JSON required.');const reader=req.body?.getReader(); if(!reader)error(400,'Missing data.');let size=0;const chunks=[];while(true){const {value,done}=await reader.read();if(done)break;size+=value.byteLength;if(size>32768){await reader.cancel();error(413,'Request too large.');}chunks.push(value);}const b=new Uint8Array(size);let i=0;for(const v of chunks){b.set(v,i);i+=v.byteLength;}try{const j=JSON.parse(new TextDecoder().decode(b));if(!j||typeof j!=='object'||Array.isArray(j))error(400,'Invalid data.');return j;}catch(e){error(400,'Invalid data.');}}
+async function jsonBody(req,limit=32768){const len=Number(req.headers.get('Content-Length')||0);if(len>limit)error(413,'Request too large.');if(!req.headers.get('Content-Type')?.startsWith('application/json'))error(415,'JSON required.');const reader=req.body?.getReader(); if(!reader)error(400,'Missing data.');let size=0;const chunks=[];while(true){const {value,done}=await reader.read();if(done)break;size+=value.byteLength;if(size>limit){await reader.cancel();error(413,'Request too large.');}chunks.push(value);}const b=new Uint8Array(size);let i=0;for(const v of chunks){b.set(v,i);i+=v.byteLength;}try{const j=JSON.parse(new TextDecoder().decode(b));if(!j||typeof j!=='object'||Array.isArray(j))error(400,'Invalid data.');return j;}catch(e){error(400,'Invalid data.');}}
 function dbFns(db){const stmt=(sql,...a)=>db.prepare(sql).bind(...a);return{first:(sql,...a)=>stmt(sql,...a).first(),all:async(sql,...a)=>(await stmt(sql,...a).all()).results,run:(sql,...a)=>stmt(sql,...a).run(),stmt,batch:a=>db.batch(a)};}
 export async function handleFamily({request:req,env}){
+  const url=new URL(req.url),site=HOSTS[url.hostname],route=url.pathname.replace(/^\/api\/family\/?/,'').replace(/\/$/,'');
+  const isNile=route==='nile'||route.startsWith('nile/'),nileAllowed=isNile&&(site===5||site===6)&&req.headers.get('Origin')===NILE_ORIGIN;
+  const respond=(data,status=200,extra={})=>response(data,status,{...(nileAllowed?nileCors:{}),...extra});
   try{
-    const url=new URL(req.url),site=HOSTS[url.hostname];
-    if(site===undefined||!env.FAMILY_DB||typeof env.FAMILY_AUTH_PEPPER!=='string'||env.FAMILY_AUTH_PEPPER.length<32) return response({error:'Cloud study profiles are not available here. Guest study still works.'},503);
+    if(isNile&&!nileAllowed)error(403,'Nile City origin is not authorized.');
+    if(nileAllowed&&req.method==='OPTIONS')return new Response(null,{status:204,headers:{'Cache-Control':'private, no-store',...nileCors}});
+    if(site===undefined||!env.FAMILY_DB||typeof env.FAMILY_AUTH_PEPPER!=='string'||env.FAMILY_AUTH_PEPPER.length<32) return respond({error:'Cloud study profiles are not available here. Guest study still works.'},503);
     if(!['GET','POST'].includes(req.method))error(405,'Method not allowed.');
-    if(req.method==='POST'&&req.headers.get('Origin')!==url.origin)error(403,'This request must come from this Study Hub.');
-    if(req.headers.get('Sec-Fetch-Site')==='cross-site')error(403,'Cross-site request denied.');
-    const db=dbFns(env.FAMILY_DB),pepper=env.FAMILY_AUTH_PEPPER,t=now(),route=url.pathname.replace(/^\/api\/family\/?/,'').replace(/\/$/,'');
+    if(!isNile&&req.method==='POST'&&req.headers.get('Origin')!==url.origin)error(403,'This request must come from this Study Hub.');
+    if(!isNile&&req.headers.get('Sec-Fetch-Site')==='cross-site')error(403,'Cross-site request denied.');
+    const db=dbFns(env.FAMILY_DB),pepper=env.FAMILY_AUTH_PEPPER,t=now();
     const ip=await keyed(pepper,'ip:'+String(req.headers.get('CF-Connecting-IP')||'local').slice(0,80));
     const rate=async(key,max,span=900)=>{
       const bucket=Math.floor(t/span), k=await keyed(pepper,'rate:'+key+':'+bucket);
@@ -89,6 +94,26 @@ export async function handleFamily({request:req,env}){
     const childSite=()=>{if(site===0)error(404,'Not found.');};
     const own=(p,id)=>{if(p.id!==id)error(409,'The signed-in profile changed. Refresh before syncing.');};
     const childProfile=async g=>{if(g!==5&&g!==6)error(400,'Choose Grade 5 or Grade 6.');const p=await db.first('SELECT * FROM family_profiles WHERE id=? AND role=\'child\'',family(g).id);if(!p)error(409,'Set a password for this child first.');return p;};
+    const authenticate=async b=>{
+      const name=site===0?'parent':canonical(b.name);
+      await rate('login-ip:'+ip,50);await rate('login:'+site+':'+name+':'+ip,8);
+      if(!validCredential(b.credential))error(401,'Name or password is incorrect.');
+      const p=await db.first('SELECT * FROM family_profiles WHERE grade=? AND username=?',site,name),v=await verifier(site,name,b.credential),dummy=await keyed(pepper,'unknown-v1:'+site+':'+name);
+      const ok=equal(v,p?.verifier||dummy);
+      if(!p||!ok)error(401,'Name or password is incorrect.');
+      return p;
+    };
+    const registerFriend=async b=>{
+      childSite();await rate('register:'+site+':'+ip,5,3600);
+      const name=canonical(b.name);
+      if(isReserved(name))error(400,'Choose a different name. Family profiles are managed by the parent.');
+      if(!validCredential(b.credential))error(400,'Set a valid password.');
+      const id=random(16),display=String(b.name).normalize('NFKC').trim().replace(/\s+/g,' ');
+      const ins=await db.run('INSERT OR IGNORE INTO family_profiles(id,grade,username,display_name,role,verifier,created_at) VALUES(?,?,?,?,\'friend\',?,?)',id,site,name,display,await verifier(site,name,b.credential),t);
+      if(ins.meta.changes!==1)error(409,'Choose a different name or sign in to your account.');
+      return db.first('SELECT * FROM family_profiles WHERE id=?',id);
+    };
+    if(isNile)return await handleNile({req,url,route,site,db,t,ip,rate,salt,canonical,authenticate,registerFriend,profilePublic,random,digest,jsonBody,respond,error,own,isoDay});
     if(req.method==='GET'&&route==='challenge'){
       await rate('challenge:'+ip,90);
       let g=site,n=site===0?'parent':canonical(url.searchParams.get('name'));
@@ -108,30 +133,13 @@ export async function handleFamily({request:req,env}){
       if(ins.meta.changes!==1)error(409,'Parent has already been configured. Sign in.');
       return makeSession(await db.first('SELECT * FROM family_profiles WHERE id=\'parent\''));
     }
-    if(req.method==='POST'&&route==='login'){
-      const b=await jsonBody(req),name=site===0?'parent':canonical(b.name);
-      await rate('login-ip:'+ip,50);await rate('login:'+site+':'+name+':'+ip,8);
-      if(!validCredential(b.credential))error(401,'Name or password is incorrect.');
-      const p=await db.first('SELECT * FROM family_profiles WHERE grade=? AND username=?',site,name),v=await verifier(site,name,b.credential),dummy=await keyed(pepper,'unknown-v1:'+site+':'+name);
-      const ok=equal(v,p?.verifier||dummy);
-      if(!p||!ok)error(401,'Name or password is incorrect.');
-      return makeSession(p);
-    }
-    if(req.method==='POST'&&route==='register'){
-      childSite();const b=await jsonBody(req);await rate('register:'+site+':'+ip,5,3600);
-      const name=canonical(b.name);
-      if(isReserved(name))error(400,'Choose a different name. Family profiles are managed by the parent.');
-      if(!validCredential(b.credential))error(400,'Set a valid password.');
-      const id=random(16),display=String(b.name).normalize('NFKC').trim().replace(/\s+/g,' ');
-      const ins=await db.run('INSERT OR IGNORE INTO family_profiles(id,grade,username,display_name,role,verifier,created_at) VALUES(?,?,?,?,\'friend\',?,?)',id,site,name,display,await verifier(site,name,b.credential),t);
-      if(ins.meta.changes!==1)error(409,'Choose a different name or sign in to your account.');
-      return makeSession(await db.first('SELECT * FROM family_profiles WHERE id=?',id));
-    }
+    if(req.method==='POST'&&route==='login')return await makeSession(await authenticate(await jsonBody(req)));
+    if(req.method==='POST'&&route==='register')return await makeSession(await registerFriend(await jsonBody(req)));
     if(req.method==='POST'&&route==='password'){
       const p=await requireProfile(),b=await jsonBody(req);own(p,b.profile);
       await rate('password:'+p.id+':'+ip,5);
       if(!validCredential(b.current)||!validCredential(b.credential)||!equal(await verifier(site,p.username,b.current),p.verifier))error(401,'Current password is incorrect.');
-      await db.batch([db.stmt('UPDATE family_profiles SET verifier=? WHERE id=?',await verifier(site,p.username,b.credential),p.id),db.stmt('DELETE FROM family_sessions WHERE profile_id=?',p.id)]);
+      await db.batch([db.stmt('UPDATE family_profiles SET verifier=? WHERE id=?',await verifier(site,p.username,b.credential),p.id),db.stmt('DELETE FROM family_sessions WHERE profile_id=?',p.id),...await nileRevoke(db,p.id)]);
       return makeSession(p);
     }
     if(req.method==='POST'&&route==='logout'){
@@ -142,7 +150,7 @@ export async function handleFamily({request:req,env}){
     if(req.method==='POST'&&route==='parent/password'){
       await parent();const b=await jsonBody(req),g=Number(b.grade);if(g!==5&&g!==6||!validCredential(b.credential))error(400,'Choose a child and set a password.');
       const f=family(g);
-      await db.batch([db.stmt('INSERT INTO family_profiles(id,grade,username,display_name,role,verifier,created_at) VALUES(?,?,?,?,\'child\',?,?) ON CONFLICT(id) DO UPDATE SET verifier=excluded.verifier',f.id,g,f.username,f.display_name,await verifier(g,f.username,b.credential),t),db.stmt('DELETE FROM family_sessions WHERE profile_id=?',f.id)]);
+      await db.batch([db.stmt('INSERT INTO family_profiles(id,grade,username,display_name,role,verifier,created_at) VALUES(?,?,?,?,\'child\',?,?) ON CONFLICT(id) DO UPDATE SET verifier=excluded.verifier',f.id,g,f.username,f.display_name,await verifier(g,f.username,b.credential),t),db.stmt('DELETE FROM family_sessions WHERE profile_id=?',f.id),...await nileRevoke(db,f.id)]);
       return response({ok:true});
     }
     if(req.method==='POST'&&route==='parent/target'){
@@ -175,7 +183,7 @@ export async function handleFamily({request:req,env}){
         ]);
         const reading=progress.filter(x=>x.key.startsWith('science-en-2026:')&&x.value==='true').length;
         const binder=progress.filter(x=>x.key.startsWith('begoodboy:grade')).reduce((n,x)=>n+Object.values(JSON.parse(x.value).done||{}).filter(Boolean).length,0);
-        children.push({grade,name:f.display_name,configured:true,score,topics,seconds:activity.seconds||0,assignments,target:target?.minutes||0,recent,reading,binder});
+        children.push({grade,name:f.display_name,configured:true,score,topics,seconds:activity.seconds||0,assignments,target:target?.minutes||0,recent,reading,binder,nile:await nileDashboard(db,f.id,day)});
       }
       return response({day,children});
     }
@@ -232,8 +240,8 @@ export async function handleFamily({request:req,env}){
     }
     error(404,'Not found.');
   }catch(e){
-    if(e?.status)return response({error:e.message},e.status);
+    if(e?.status)return respond({error:e.message},e.status);
     // Never log credentials, names, tokens, score contents or database error payloads.
-    return response({error:'Study cloud is temporarily unavailable. Your local study can continue.'},503);
+    return respond({error:'Study cloud is temporarily unavailable. Your local study can continue.'},503);
   }
 }

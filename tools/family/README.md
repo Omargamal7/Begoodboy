@@ -34,3 +34,7 @@ NODE_PATH=/path/to/node_modules node tools/check/study-homes.mjs
 ```
 
 Node 24+ is required for the local SQLite simulator. Browser regression uses the actual staged hosts intercepted locally and the same API handler (no production data). Verify real Cloudflare Free CPU/authentication and bindings after provisioning before declaring live; local simulation cannot certify Cloudflare runtime limits.
+
+## Nile City integration
+
+See [Nile City API contract and additive deployment migration](nile-contract.md). The same grade-scoped accounts are reused without a second password store. Separate app-scoped bearer sessions and per-profile snapshots prevent Study Hub/Nile City/other users from mixing. Private parent reporting uses recorded Nile activity, not raw saves or friend data. Apply `nile-migration.sql` first; existing account and study rows are preserved.

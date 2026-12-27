@@ -113,6 +113,7 @@ function childAuth(){
 function taskView(d){tasks.replaceChildren();if(!d.tasks?.length&&!d.target)return;tasks.append(h('h3','Your study plan'));if(d.target)tasks.append(h('p',Math.floor(d.seconds/60)+' / '+d.target+' minutes today (estimated)'));for(const t of d.tasks){const line=h('div',undefined,'bgb-task'+(t.priority&&!t.done_at?' bgb-urgent':'')),link=h('a',t.title+' · due '+t.due);link.href=allowed(t.path)?'/'+t.path:'#';line.append(link,btn(t.done_at?'Reopen':'Mark done',async()=>{await api('task-done',{profile:profile.id,id:t.id,done:!t.done_at});taskView(await api('tasks?profile='+encodeURIComponent(profile.id)));}));tasks.append(line);}}
 const nicePath=p=>p.split('/').at(-1).replace(/\.html$/,'').replace(/[-_]/g,' ');
 const childUrl=p=>allowed(p,5)?'https://g5a.pages.dev/'+p:allowed(p,6)?'https://g6f.pages.dev/'+p:'#';
+const formatNileTime=sec=>new Intl.DateTimeFormat('en-GB',{timeZone:'Africa/Cairo',dateStyle:'medium',timeStyle:'short'}).format(new Date(sec*1000));
 async function dashboard(){
  const d=await api('parent/dashboard'),c=await cat();
  auth.replaceChildren(row(h('span','Private family dashboard · '+d.day),btn('Sign out',logout),a('Grade 5','https://g5a.pages.dev/'),a('Grade 6','https://g6f.pages.dev/')));
@@ -120,7 +121,21 @@ async function dashboard(){
  for(const v of d.children){
   const card=h('section',undefined,'bgb-card'),passwordForm=h('div');grid.append(card);card.append(h('h3',v.name+' · Grade '+v.grade),btn(v.configured?'Reset password':'Set '+v.name+'’s password',()=>{const p=f('New password (2+ characters)','password'),c2=f('Confirm password','password');p.i.autocomplete=c2.i.autocomplete='new-password';passwordForm.replaceChildren(form('Save password',async()=>{validate(p.i.value,c2.i.value);msg('Saving password…');await api('parent/password',{grade:v.grade,credential:await cred(p.i.value,v.name,v.grade)});p.i.value=c2.i.value='';msg('Password saved.');await dashboard();},p.w,c2.w,passwordWarning()));}),passwordForm);
   if(!v.configured){card.append(h('p','Set a password to activate this family profile.'));continue;}
-  card.append(h('p',v.score.total?v.score.correct+' / '+v.score.total+' first recorded answers correct':'No scored answers yet','bgb-stat'),h('p',Math.floor(v.seconds/60)+' minutes active study today (estimated)','bgb-stat'),h('small','Supported scored school packs only. Other game scores are not yet tracked. Time estimates use visible study and recent interaction.'),h('p',(v.reading||0)+' reading checkmarks · '+(v.binder||0)+' Binder sittings recorded'));
+  card.append(h('p',v.score.total?v.score.correct+' / '+v.score.total+' first recorded answers correct':'No scored answers yet','bgb-stat'),h('p',Math.floor(v.seconds/60)+' minutes active study today (estimated)','bgb-stat'),h('small','Supported Study Hub school-pack scores only. Nile City activity is reported separately. Time estimates use visible study and recent interaction.'),h('p',(v.reading||0)+' reading checkmarks · '+(v.binder||0)+' Binder sittings recorded'));
+  // Separate genuine, client-reported Nile City events from school-pack scores.
+  const nile=h('section',undefined,'bgb-nile');nile.append(h('h3','Nile City activity'),a('Open Nile City','https://nilecity.pages.dev/'));
+  if(!v.nile?.available)nile.append(h('p','Nile City cloud reporting is not yet available.'));
+  else if(!v.nile.save&&!v.nile.recent.length)nile.append(h('p','No signed-in Nile City activity yet.'));
+  else{
+    const labels={lesson:'Learning',game:'Games',clubhouse:'Clubhouse'};
+    const summary=h('div',undefined,'bgb-row');
+    for(const kind of ['lesson','game','clubhouse']){const box=h('div');box.append(h('strong',labels[kind]),h('p',String(v.nile.today[kind])+' today · '+v.nile.totals[kind]+' recorded'));summary.append(box);}
+    nile.append(summary);
+    if(v.nile.save)nile.append(h('small','Last saved: '+formatNileTime(v.nile.save.updatedAt)+' · revision '+v.nile.save.revision));
+    if(v.nile.recent.length){const ul=h('ul');for(const e of v.nile.recent){const li=h('li');li.append(h('strong',e.label),h('span',' · '+labels[e.kind]+' / '+e.action.replace(/-/g,' ')+(e.correct!==null&&e.total!==null?' · '+e.correct+'/'+e.total:'')+' · '+formatNileTime(e.recordedAt)));ul.append(li);}nile.append(h('h4','Recent Nile City activity'),ul);}
+    nile.append(h('small','Recorded game events and client-reported results, separate from the school-pack first-attempt scores.'));
+  }
+  card.append(nile);
   const target=f('Daily study target, minutes','number',String(v.target||0));target.i.min='0';target.i.max='240';target.i.step='1';
   card.append(form('Save daily target',async()=>{await api('parent/target',{grade:v.grade,minutes:Number(target.i.value)});msg('Daily target saved.');await dashboard();},target.w));
   card.append(h('h3','Topics needing another look'));if(!v.topics.length)card.append(h('p','No recorded first-attempt mistakes yet.'));
