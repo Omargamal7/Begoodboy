@@ -27,7 +27,7 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 - **english** — Gr. 6 Home Dictation 1- Slow Speed (audio/x-m4a)
 
 ### Course Plan Item Counts
-- **prim6 G Arabic**: 38 items
+- **prim6 G Arabic**: 41 items
 - **prim6 G Computer**: 22 items
 - **Prim6 G English AL**: 76 items
 - **prim6 G English OL**: 3 items
@@ -61,7 +61,7 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 - **english** — Gr. 5 Home Dictation 1- Regular Speed (audio/x-m4a)
 
 ### Course Plan Item Counts
-- **prim5 A Arabic**: 31 items
+- **prim5 A Arabic**: 33 items
 - **prim5 A Computer**: 21 items
 - **Prim5 A English AL**: 74 items
 - **prim5 A English OL**: 4 items
