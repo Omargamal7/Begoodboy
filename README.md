@@ -16,7 +16,7 @@ Shared generated revision and explanation pages use grade/subject labels rather 
 <!-- AUTO:NOW -->
 ## School updates for 2026-12-27
 
-- **grade-5** · 2026-12-29 · german.
+- **grade-5** · 2026-12-30 · english.
 - **grade-6** · 2026-12-30 · english.
 
 [Assessment evidence](docs/indexes/now.json) · [Lesson catalog](docs/indexes/catalog.json) · [School sources](docs/indexes/sources.json)

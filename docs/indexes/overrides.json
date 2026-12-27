@@ -118,12 +118,12 @@
       "endDate": "2026-12-10"
     },
     {
-      "date": "2026-12-29",
+      "date": "2027-01-05",
       "subject": "german",
       "examLabel": "German",
-      "time": "8:00 to 9:30",
+      "time": "8:30 to 10:00",
       "scheduleRef": "grade-5/updates.json",
-      "scopeSummary": "German exam, 8:00 to 9:30. Booklet pages 1 to 36 and 46 to 59.",
+      "scopeSummary": "German exam, 8:30 to 10:00. Booklet pages 1 to 36 and 46 to 59.",
       "needsVerification": false,
       "coverageStatus": "complete",
       "reviewedThrough": "2026-12-25",
@@ -132,16 +132,16 @@
         "grade-5/german/assessments/2026-12-01-german-revision.html"
       ],
       "noticeRef": "grade-5/updates.json",
-      "dateSource": "Primary 5 mid-year A Level exam schedule PDF (parent copy; schedules are not kept in this repo). The German course posts in grade-5/updates.json give no date."
+      "dateSource": "School-issued Primary 5 Final Mid-year Exams 2026–2027, timetable p. 1 and revision scope pp. 2–3 (parent copy; original timetable not archived in this repository)."
     },
     {
       "date": "2026-12-30",
       "subject": "english",
       "examLabel": "English A Level Paper 2",
-      "time": "8:00 to 10:30",
+      "time": "8:30 to 11:00",
       "noticeRef": "grade-5/updates.json",
       "noticeId": "463288304767375217",
-      "scopeSummary": "Paper 2: fiction reading, vocabulary, narrative writing. Paper 1 (nonfiction reading, grammar, Ministry poetry) date not announced yet.",
+      "scopeSummary": "Paper 2: fiction reading, vocabulary, narrative writing. Paper 1: Mon 4 Jan 8:30–10:30 (nonfiction, grammar, Ministry poetry).",
       "needsVerification": false,
       "coverageStatus": "complete",
       "reviewedThrough": "2026-12-25",
@@ -149,7 +149,55 @@
         "grade-5/english/packs/mid-year-explained.html"
       ],
       "scheduleRef": "grade-5/updates.json",
-      "dateSource": "School notice in grade-5/updates.json (id 463288304767375217)"
+      "dateSource": "School-issued Primary 5 Final Mid-year Exams 2026–2027, timetable p. 1 and revision scope pp. 2–3 (parent copy; original timetable not archived in this repository)."
+    },
+    {
+      "date": "2027-01-04",
+      "subject": "english",
+      "examLabel": "English A Level Paper 1",
+      "time": "8:30 to 10:30",
+      "noticeRef": "grade-5/updates.json",
+      "scheduleRef": "grade-5/updates.json",
+      "dateSource": "School-issued Primary 5 Final Mid-year Exams 2026–2027, timetable p. 1 and revision scope pp. 2–3 (parent copy; original timetable not archived in this repository).",
+      "scopeSummary": "Paper 1: nonfiction reading comprehension, grammar, Ministry poetry.",
+      "needsVerification": false,
+      "coverageStatus": "complete",
+      "pages": [
+        "grade-5/english/packs/mid-year-explained.html",
+        "grade-5/english/packs/mid-year-grammar-revision.html",
+        "grade-5/english/packs/mid-year-reading-vocabulary.html"
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "subject": "computer",
+      "examLabel": "ICT",
+      "time": "11:00 to 12:30",
+      "noticeRef": "grade-5/updates.json",
+      "scheduleRef": "grade-5/updates.json",
+      "dateSource": "School-issued Primary 5 Final Mid-year Exams 2026–2027, timetable p. 1 and revision scope pp. 2–3 (parent copy; original timetable not archived in this repository).",
+      "scopeSummary": "Theme 1 and Theme 2.",
+      "needsVerification": false,
+      "coverageStatus": "complete",
+      "pages": [
+        "grade-5/computer/packs/term-1-explained.html",
+        "grade-5/computer/packs/term-1-final-revision.html"
+      ]
+    },
+    {
+      "date": "2027-01-11",
+      "subject": "english",
+      "examLabel": "English O-Level",
+      "time": "8:30 to 10:00",
+      "noticeRef": "grade-5/updates.json",
+      "scheduleRef": "grade-5/updates.json",
+      "dateSource": "School-issued Primary 5 Final Mid-year Exams 2026–2027, timetable p. 1 and revision scope pp. 2–3 (parent copy; original timetable not archived in this repository).",
+      "scopeSummary": "Units 1–6, Main book and Assessment Book. Unit 6 in this pack is unscored; school assessment exercises still need review.",
+      "needsVerification": false,
+      "coverageStatus": "partial",
+      "pages": [
+        "grade-5/english/packs/ol-term-1-explained.html"
+      ]
     }
   ],
   "grade-6": [
@@ -263,10 +311,10 @@
       "date": "2026-12-30",
       "subject": "english",
       "examLabel": "English A Level Paper 1",
-      "time": "2.5 hours",
+      "time": "8:30 to 11:00",
       "noticeRef": "grade-6/updates.json",
       "noticeId": "463202897635612462",
-      "scopeSummary": "Paper 1: nonfiction reading, grammar, argumentative essay. Paper 2 (fiction reading, vocabulary, Ministry poetry) date not announced yet.",
+      "scopeSummary": "Paper 1: nonfiction reading, grammar, argumentative essay. Paper 2: Mon 4 Jan 8:30–10:30 (fiction, vocabulary for writing, Ministry poetry).",
       "needsVerification": false,
       "coverageStatus": "complete",
       "reviewedThrough": "2026-12-25",
@@ -277,7 +325,53 @@
         "grade-6/english/packs/mid-year-grammar-revision.html"
       ],
       "scheduleRef": "grade-6/updates.json",
-      "dateSource": "School notice in grade-6/updates.json (id 463202897635612462)"
+      "dateSource": "School-issued Primary 6 Final Mid-year Exams 2026–2027, timetable p. 1 and revision scope pp. 2–3 (parent copy; original timetable not archived in this repository)."
+    },
+    {
+      "date": "2027-01-04",
+      "subject": "english",
+      "examLabel": "English A Level Paper 2",
+      "time": "8:30 to 10:30",
+      "noticeRef": "grade-6/updates.json",
+      "scheduleRef": "grade-6/updates.json",
+      "dateSource": "School-issued Primary 6 Final Mid-year Exams 2026–2027, timetable p. 1 and revision scope pp. 2–3 (parent copy; original timetable not archived in this repository).",
+      "scopeSummary": "Paper 2: fiction reading comprehension, vocabulary for writing, Ministry poetry.",
+      "needsVerification": false,
+      "coverageStatus": "complete",
+      "pages": [
+        "grade-6/english/packs/mid-year-explained.html"
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "subject": "computer",
+      "examLabel": "ICT",
+      "time": "11:00 to 12:30",
+      "noticeRef": "grade-6/updates.json",
+      "scheduleRef": "grade-6/updates.json",
+      "dateSource": "School-issued Primary 6 Final Mid-year Exams 2026–2027, timetable p. 1 and revision scope pp. 2–3 (parent copy; original timetable not archived in this repository).",
+      "scopeSummary": "Theme 1 and Theme 2.",
+      "needsVerification": false,
+      "coverageStatus": "complete",
+      "pages": [
+        "grade-6/computer/packs/term-1-explained.html",
+        "grade-6/computer/packs/term-1-final-revision.html"
+      ]
+    },
+    {
+      "date": "2027-01-11",
+      "subject": "english",
+      "examLabel": "English O-Level",
+      "time": "8:30 to 10:00",
+      "noticeRef": "grade-6/updates.json",
+      "scheduleRef": "grade-6/updates.json",
+      "dateSource": "School-issued Primary 6 Final Mid-year Exams 2026–2027, timetable p. 1 and revision scope pp. 2–3 (parent copy; original timetable not archived in this repository).",
+      "scopeSummary": "Units 1–6, Main book and Assessment Book. Unit 6 in this pack is unscored; school assessment exercises still need review.",
+      "needsVerification": false,
+      "coverageStatus": "partial",
+      "pages": [
+        "grade-6/english/packs/ol-term-1-apply.html"
+      ]
     }
   ]
 }
