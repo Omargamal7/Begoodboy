@@ -451,3 +451,20 @@ body {
 /* Revision provenance is a label, not a grade or exam-completion claim. */
 #hub .rev-provenance { display:block; width:fit-content; max-width:100%; margin-top:.3rem; padding:.18rem .46rem; border:1px solid currentColor; border-radius:.55rem; font-size:.75rem; font-weight:700; line-height:1.35; color:var(--sub); overflow-wrap:anywhere; }
 #hub .rev-source-school { color:var(--fg); font-weight:800; border-width:2px; }
+
+/* Game links are independent of the subject page rows. Keep each full-width
+   touch target within its grade card, including the narrowest phone. */
+#nile-city-card {
+  margin-bottom: 16px; padding: 14px; min-width: 0;
+  background: var(--panel); border: 1px solid var(--rule); border-radius: 18px;
+}
+#nile-city-card .meta { color: var(--sub); font-size: .83rem; }
+#nile-city-card .link-list { display: grid; gap: 8px; margin-top: 10px; min-width: 0; }
+#nile-city-card .nile-city-entry { min-width: 0; }
+#hub #nile-city-card .nile-city-entry > a {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  box-sizing: border-box; min-width: 44px; min-height: 48px; width: 100%;
+  padding: 8px 12px; border: 1px solid var(--rule); border-radius: 12px;
+  background: var(--light); color: var(--ink); font-weight: 800;
+}
+#nile-city-card .nile-city-entry > a > span { min-width: 0; overflow-wrap: anywhere; }

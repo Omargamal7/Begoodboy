@@ -330,6 +330,7 @@
     hide(revision, searching || view !== 'revision');
     for (const block of all('.rev-grade')) hide(block, !allowed(block.dataset.gradeSection));
     for (const tile of exams) hide(tile, !allowed(tile.dataset.gradeItem));
+    for (const entry of all('.nile-city-entry')) hide(entry, !allowed(entry.dataset.gradeItem));
     const hasExams = exams.some(tile => allowed(tile.dataset.gradeItem));
     hide(schedule, !hasExams);
     $('dashboard').classList.toggle('no-exams', !hasExams);
