@@ -43,6 +43,7 @@ jobs:
         with:
           node-version: '24'
       - run: node tools/family/test-api.mjs
+      - run: node tools/family/test-nile-api.mjs
       - name: Staged static family asset privacy check
         env:
           OUTPUT_PRIVACY_TERMS: ${{ secrets.OUTPUT_PRIVACY_TERMS }}
@@ -56,4 +57,5 @@ jobs:
           echo "NODE_PATH=$NODE_PATH" >> "$GITHUB_ENV"
           .claude/skills/playwright-skill/node_modules/.bin/playwright install --with-deps chromium
       - run: node tools/family/test-browser.mjs
+      - run: node tools/family/test-nile-browser.mjs
       - run: node tools/check/study-homes.mjs
