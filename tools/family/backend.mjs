@@ -216,13 +216,28 @@ export async function handleFamily({request:req,env}){
     if(req.method==='POST'&&route==='sync'){
       childSite();const p=await requireProfile(),b=await jsonBody(req);own(p,b.profile);
       if(!Array.isArray(b.scores)||b.scores.length>40)error(400,'Invalid score batch.');
-      const wantsRewards=b.scores.some(s=>s?.rewardVersion===1);
+      const marked=s=>s!==null&&typeof s==='object'&&Object.hasOwn(s,'rewardVersion');
+      const wantsRewards=b.scores.some(marked),invalid=[];
+      const invalidReply=()=>respond({error:'Some study reward records do not match the current scored practice catalogue. They remain saved on your device.',code:'INVALID_STUDY_REWARD',invalidIndices:invalid},422);
+      for(const [i,s] of b.scores.entries()){
+        const good=s&&safePath(s.path,p.grade)&&typeof s.question==='string'&&/^[-\w]{1,120}$/.test(s.question)&&!['__proto__','constructor','prototype'].includes(s.question)&&Number.isInteger(s.choice)&&s.choice>=-1&&s.choice<=100&&typeof s.correct==='boolean';
+        if(marked(s)){if(!good||s.rewardVersion!==1)invalid.push(i);}
+        else if(!good)error(400,'Invalid study record.');
+      }
+      if(invalid.length)return invalidReply();
+      if(wantsRewards){const keys=new Map();for(const [i,s] of b.scores.entries()){const k=s.path+'\n'+s.question,old=keys.get(k)??[];old.push(i);keys.set(k,old);}
+        for(const indices of keys.values())if(indices.length>1&&indices.some(i=>marked(b.scores[i])))invalid.push(...indices);
+        if(invalid.length)return invalidReply();}
       let catalogue=null;
       if(wantsRewards){if(!await rewardReady(db))error(503,'Study rewards are not ready. Your answers remain saved locally.');catalogue=await rewardCatalog(env,url,error);}
+      const values=b.scores.map(s=>marked(s)?rewardValue(catalogue,s):null);
+      for(const [i,s] of b.scores.entries())if(marked(s)&&!values[i])invalid.push(i);
+      // All marked records must pass. Never downgrade an invalid reward record to
+      // a legacy score: it would occupy the permanent first-score key forever.
+      if(invalid.length)return invalidReply();
       const statements=[],grants=[];const sessionHash=await digest(tokenFrom(req));
-      for(const s of b.scores){
-        if(!s||!safePath(s.path,p.grade)||typeof s.question!=='string'||!/^[-\w]{1,120}$/.test(s.question)||['__proto__','constructor','prototype'].includes(s.question)||!Number.isInteger(s.choice)||s.choice< -1||s.choice>100||typeof s.correct!=='boolean')error(400,'Invalid study record.');
-        const grant=s.rewardVersion===1&&catalogue?rewardValue(catalogue,s):null;
+      for(const [i,s] of b.scores.entries()){
+        const grant=values[i];
         if(grant){grants.push(statements.length);statements.push(db.stmt('INSERT OR IGNORE INTO family_study_rewards(profile_id,path,question,choice,coins,earned_at) SELECT ?,?,?,?,?,? WHERE NOT EXISTS(SELECT 1 FROM family_scores WHERE profile_id=? AND path=? AND question=?) AND EXISTS(SELECT 1 FROM family_sessions WHERE digest=? AND profile_id=? AND site=? AND expires>?)',p.id,s.path,s.question,s.choice,grant.coins,t,p.id,s.path,s.question,sessionHash,p.id,site,t));}
         statements.push(db.stmt('INSERT OR IGNORE INTO family_scores(profile_id,path,question,choice,correct,topic,recorded_at) SELECT ?,?,?,?,?,?,? WHERE EXISTS(SELECT 1 FROM family_sessions WHERE digest=? AND profile_id=? AND site=? AND expires>?)',p.id,s.path,s.question,s.choice,(grant?grant.correct:s.correct)?1:0,safeTopic(s.topic),t,sessionHash,p.id,site,t));
       }
