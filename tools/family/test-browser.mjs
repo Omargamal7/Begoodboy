@@ -11,6 +11,7 @@ const temp=fs.mkdtempSync(path.join(os.tmpdir(),'family-web-test-')),hosts={'beg
 let browser;
 try{
  for(const site of Object.values(hosts))execFileSync(process.execPath,['tools/build/stage-pages.mjs','--out',path.join(temp,site),'--site',site],{env:{...process.env,G5_URL:'https://g5a.pages.dev/',G6_URL:'https://g6f.pages.dev/'}});
+ env.ASSETS={fetch:async url=>{const u=new URL(url),site=hosts[u.hostname];const f=path.join(temp,site||'missing',u.pathname.slice(1));return fs.existsSync(f)?new Response(fs.readFileSync(f)):new Response('Not found',{status:404});}};
  const errors=[];
  browser=await chromium.launch({executablePath:process.env.CHROMIUM||undefined,args:['--no-sandbox']});
  const ctx=await browser.newContext({viewport:{width:360,height:640},hasTouch:true,isMobile:true,acceptDownloads:true});
