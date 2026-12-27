@@ -44,6 +44,7 @@ jobs:
           node-version: '24'
       - run: node tools/family/test-api.mjs
       - run: node tools/family/test-nile-api.mjs
+      - run: node tools/family/test-study-rewards.mjs
       - name: Staged static family asset privacy check
         env:
           OUTPUT_PRIVACY_TERMS: ${{ secrets.OUTPUT_PRIVACY_TERMS }}
