@@ -33,7 +33,7 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 - **prim6 G English OL**: 3 items
 - **prim6 G Mathematics**: 52 items
 - **prim6 G Religion**: 4 items
-- **Prim6 G Science**: 26 items
+- **Prim6 G Science**: 28 items
 - **Prim6 G Social Studies**: 39 items
 
 ## GRADE-5
