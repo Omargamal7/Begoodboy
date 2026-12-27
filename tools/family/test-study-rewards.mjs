@@ -22,14 +22,24 @@ await expect(200,sync(g5,'child-5',james.cookie,[score(p5,'old',1,true,false)]))
 await expect(503,sync(g5,'child-5',james.cookie,[score(p5,'first',1,false)]));
 const migration=fs.readFileSync(new URL('./study-rewards-migration.sql',import.meta.url),'utf8');sqlite.exec(migration);sqlite.exec(migration);
 assert.equal((await expect(200,hub(g5,'state?profile=child-5',undefined,james.cookie))).body.scores.length,1);
-const batch=[score(p5,'old',1,true),score(p5,'first',1,false),score(p5,'wrong',1,true),score(p5,'fake',0,true),score(p5,'import',1,true,false)];
+const batch=[score(p5,'old',1,true),score(p5,'first',1,false),score(p5,'wrong',1,true),score(p5,'import',1,true,false)];
 await expect(401,sync(g5,'child-5',undefined,batch));
 await expect(409,sync(g5,'child-5',friend.cookie,batch));
-await expect(400,sync(g5,'child-5',james.cookie,[score(p6,'first',2,true)]));
+await expect(422,sync(g5,'child-5',james.cookie,[score(p6,'first',2,true)]));
+// Invalid marked records fail the whole transaction, including valid legacy and reward rows.
+for(const bad of [score(p5,'first',3,true),score(p5,'first',-1,true),score(p5,'fake',0,true),{...score(p5,'first',1,true),rewardVersion:2},{...score(p5,'first',1,true),rewardVersion:null}]){
+ const reject=await expect(422,sync(g5,'child-5',james.cookie,[score(p5,'import',1,true,false),score(p5,'wrong',1,true),bad]));
+ assert.equal(reject.body.code,'INVALID_STUDY_REWARD');assert.deepEqual(reject.body.invalidIndices,[2]);
+ assert.equal(sqlite.prepare('SELECT COUNT(*) n FROM family_study_rewards WHERE profile_id=?').get('child-5').n,0);
+ assert.equal(sqlite.prepare('SELECT COUNT(*) n FROM family_scores WHERE profile_id=?').get('child-5').n,1);
+}
+const duplicate=await expect(422,sync(g5,'child-5',james.cookie,[score(p5,'first',1,true,false),score(p5,'first',1,true)]));assert.deepEqual(duplicate.body.invalidIndices,[0,1]);assert.equal(sqlite.prepare('SELECT COUNT(*) n FROM family_scores WHERE profile_id=?').get('child-5').n,1);
+// Same IDs subsequently earn their exact first valid grants; no poisoning from failed attempts.
 let r=await expect(200,sync(g5,'child-5',james.cookie,batch));assert.equal(r.body.studyRewardTotal,8);assert.equal(r.body.newGrants,2);
 r=await expect(200,sync(g5,'child-5',james.cookie,batch));assert.equal(r.body.studyRewardTotal,8);assert.equal(r.body.newGrants,0);
 const stored=sqlite.prepare('SELECT question,correct FROM family_scores WHERE profile_id=?').all('child-5');assert.equal(stored.find(x=>x.question==='first').correct,1);assert.equal(stored.find(x=>x.question==='wrong').correct,0);
-await expect(200,sync(g5,'child-5',james.cookie,[score(p5,'wrong',0,true),score(p5,'import',1,true),score(p5,'fake',0,true)]));
+await expect(422,sync(g5,'child-5',james.cookie,[score(p5,'wrong',0,true),score(p5,'import',1,true),score(p5,'fake',0,true)]));
+await expect(200,sync(g5,'child-5',james.cookie,[score(p5,'wrong',0,true),score(p5,'import',1,true)]));
 assert.equal((await expect(200,hub(g5,'rewards?profile=child-5',undefined,james.cookie))).body.total,8);
 assert.equal((await expect(200,sync(g6,'child-6',mo.cookie,[score(p6,'first',2,false)]))).body.studyRewardTotal,5);
 assert.equal((await expect(200,sync(g5,friend.body.profile.id,friend.cookie,[score(p5,'first',1,true)]))).body.studyRewardTotal,5);
