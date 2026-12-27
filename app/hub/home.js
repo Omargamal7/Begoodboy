@@ -88,8 +88,10 @@
     if (url.endsWith('/english/packs/mid-year-explained.html')) {
       if (grade === 'grade-5') {
         add('English A Level Paper 2', ['fiction', 'vocabulary', 'writing']);
+        add('English A Level Paper 1', ['nonfiction', 'poetry', 'tenses', 'speech', 'sentences', 'revsheet']);
       } else {
         add('English A Level Paper 1', ['nonfiction', 'grammar-tenses', 'grammar-sentences', 'essay']);
+        add('English A Level Paper 2', ['fiction', 'vocabulary', 'poetry']);
       }
       add('English A Level · All parts', Object.keys(parts));
     } else add(subj === 'english' ? 'English O Level' : name || subj, Object.keys(parts));
@@ -129,7 +131,10 @@
   let selected = null;
   function show() {
     const options = packs.map(assess);
-    const nextExam = options.filter(p => p.exam).sort((a,b) => a.exam.date.localeCompare(b.exam.date))[0];
+    // Same-date papers are ordered by the canonical timetable, not by
+    // alphabetical subject/pack order (A-Level is before ICT on January 4).
+    const nextExam = options.filter(p => p.exam).sort((a,b) =>
+      a.exam.date.localeCompare(b.exam.date) || exams.indexOf(a.exam) - exams.indexOf(b.exam))[0];
     const p = options[selected] || options.find(o => o.resume) || nextExam ||
       options.find(o => o.missed) || options.find(o => o.answered < o.count) || options[0];
     pick.value = String(options.indexOf(p));

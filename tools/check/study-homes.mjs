@@ -40,6 +40,10 @@ try {
   p.setDefaultTimeout(6000);
   p.on('pageerror', e => errors.push(e.message));
   const text = css => p.locator(css).innerText();
+  const normalize = s => s.replace(/\s/g,' ');
+  const paperTitle = (n,first) => 'English A Level Paper ' + (first ? (n === 5 ? 2 : 1) : (n === 5 ? 1 : 2));
+  const paperTopics = {5:{1:['nonfiction','poetry','tenses','speech','sentences','revsheet'],2:['fiction','vocabulary','writing']},
+                       6:{1:['nonfiction','grammar-tenses','grammar-sentences','essay'],2:['fiction','vocabulary','poetry']}};
   const tap = css => p.locator(css).first().tap();
   const checkWidth = async () => assert(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), p.url());
   await p.clock.setFixedTime(new Date('2026-12-27T09:00:00Z'));
@@ -54,9 +58,41 @@ try {
       assert.equal(await p.locator('.seg,.grade-choose,.grade-shelf:not([data-grade-section="grade-' + n + '"])').count(),0);
       assert.equal(await p.locator('.subject-jump').count(), n === 5 ? 9 : 8);
       assert.equal(await p.evaluate(() => Object.keys(window.LESSONS).every(k => k.startsWith('grade'+document.documentElement.dataset.site.slice(-1)))), true);
-      assert.equal(await text('#quick-title').then(s => s.replace(/\s/g,' ')),n === 5 ? 'German' : 'English A Level Paper 1');
+      assert.equal(await text('#quick-title').then(normalize),paperTitle(n,true));
+      assert.match(await text('#quick-due'), /Wednesday 30 Dec/i);
       if (width <= 820) await tap('.schedule h2 button');
       assert(await p.isVisible('.exam-tile .first'));
+      const exams = await p.locator('.exam-tile').evaluateAll(tiles => tiles.map(t => [
+        t.querySelector('.exam-title').textContent, t.querySelector('.exam-tag span:last-child').textContent]));
+      assert.deepEqual(exams,[
+        [paperTitle(n,true),'Wednesday 30 Dec · 8:30 to 11:00'],
+        [paperTitle(n,false),'Monday 4 Jan · 8:30 to 10:30'],
+        ['ICT','Monday 4 Jan · 11:00 to 12:30'],
+        ...(n === 5 ? [['German','Tuesday 5 Jan · 8:30 to 10:00']] : []),
+        ['English O-Level','Monday 11 Jan · 8:30 to 10:00']
+      ]);
+      if(width === 360){
+        for (const date of ['2026-12-31','2027-01-04']) {
+          await p.clock.setFixedTime(new Date(date+'T09:00:00Z'));
+          await p.reload();
+          assert.equal(await text('#quick-title').then(normalize),paperTitle(n,false));
+          assert.match(await text('#quick-due'), /Monday 4 Jan/i);
+          const [file, ids] = (await p.locator('#quick-go').getAttribute('href')).split('?quick=');
+          assert.equal(file,'grade-'+n+'/english/packs/mid-year-explained.html');
+          const data=JSON.parse(fs.readFileSync(path.join(dir,'g'+n,file),'utf8').match(/var DATA=(.+);\r?\n/)[1]);
+          const allowed=paperTopics[n][n===5?1:2];
+          assert.equal(ids.split(',').length,5);
+          assert(ids.split(',').every(id=>data.tabs.some(t=>allowed.includes(t.id)&&t.quiz.some(q=>q.id===id))));
+        }
+        if(n===5){
+          await p.clock.setFixedTime(new Date('2027-01-05T09:00:00Z'));
+          await p.reload();
+          assert.equal(await text('#quick-title').then(normalize),'German');
+          assert.match(await text('#quick-due'), /Tuesday 5 Jan/i);
+        }
+        await p.clock.setFixedTime(new Date('2026-12-27T09:00:00Z'));
+        await p.reload();
+      }
       await tap('#theme-toggle');
       await tap('[data-view="revision"]');
       await checkWidth();
@@ -106,8 +142,8 @@ try {
       const data = JSON.parse(html.match(/var DATA=(.+);\r?\n/)[1]);
       const questions = ids.split(',').map(id => {
         const t = data.tabs.find(t => t.quiz.some(q => q.id===id));
-        if (choice.includes('Paper')) assert((n===5 ? ['fiction','vocabulary','writing'] :
-          ['nonfiction','grammar-tenses','grammar-sentences','essay']).includes(t.id));
+        const paper=normalize(choice).match(/Paper ([12])$/)?.[1];
+        if (paper) assert(paperTopics[n][paper].includes(t.id), 'Wrong paper question: '+id);
         return t.quiz.find(q => q.id===id);
       });
       assert.equal(questions.length,5);

@@ -347,13 +347,15 @@ try {
             await select.selectOption(String(d.findIndex(t=>t.id===(ol?'unit6':'map-A'))));
             if(ol){
               if(!await page.locator('#unit6').isVisible()||await page.locator('#unit6 figure[data-teaching-visual]').count()||
-                 !(await page.locator('#unit6').textContent()).includes('provisional')||
+                 !(await page.locator('#unit6').textContent()).includes('confirmed scope; no school model key')||
+                 !(await page.locator('#unit6').textContent()).includes('Story-specific answers are not guessed')||
+                 !(await page.locator('header').textContent()).includes('Monday 11 January 2027, 8:30–10:00 · Units 1–6, Main book + Assessment Book')||
                  !(await page.locator('header .note').textContent()).includes('confirmed Wednesday A-Level Paper 1')||
                  !await page.locator('#unit6 a').first().isVisible())
-                throw Error(file+' provisional Unit 6 or A-Level priority altered');
+                throw Error(file+' confirmed Unit 6 scope, unverified-answer caveat or A-Level priority altered');
             }else if(!await page.locator('#map-A').isVisible()||!await page.locator('#map-A a').first().isVisible())throw Error(file+' original map route missing');
             await page.evaluate(k=>localStorage.removeItem(k),key);await page.setViewportSize({width,height});await page.reload();
-            console.log(file+': all '+expectedTopics+' topic routes, '+expectedFigures+' source-matched optional visual recaps, 5 widths x 2 themes, '+(ol?'A-Level priority and provisional Unit 6':'original map links')+', '+expectedItems+' original items and written self-check persistence passed');
+            console.log(file+': all '+expectedTopics+' topic routes, '+expectedFigures+' source-matched optional visual recaps, 5 widths x 2 themes, '+(ol?'A-Level priority and confirmed but unkeyed Unit 6':'original map links')+', '+expectedItems+' original items and written self-check persistence passed');
           }
           // Shared explained-pack design: every actual part opens from the compact selector.
           // Exercise all canonical template outputs at five sizes and both themes without
@@ -494,7 +496,13 @@ try {
             if(relative==='grade-5/mathematics/packs/term-1-explained.html'||relative==='grade-6/mathematics/packs/term-1-explained.html'||relative==='grade-5/science/packs/term-1-explained.html'||relative==='grade-5/arabic/packs/term-1-grammar-explained.html'||relative==='grade-6/arabic/packs/term-1-revision-explained.html'||relative==='grade-5/social-studies/packs/term-1-explained.html'||relative==='grade-5/computer/packs/term-1-explained.html'||relative==='grade-6/computer/packs/term-1-explained.html'||relative==='grade-5/german/packs/term-1-explained.html'||relative==='grade-5/english/packs/ol-term-1-explained.html'){
               const science=relative==='grade-5/science/packs/term-1-explained.html',arabic=relative.includes('/arabic/'),social=relative.includes('/social-studies/'),ict=relative.includes('/computer/'),german=relative.includes('/german/'),ol=relative.includes('/ol-term-1-explained');
               const expected=german||ict?10:ol?8:science?16:social?12:arabic?(relative.startsWith('grade-5/')?9:12):relative.startsWith('grade-5/')?14:12;
-              if(ol&&data.tabs.find(t=>t.id==='unit-6')?.cards.some(c=>(c.html+c.example).includes('data-teaching-visual=')))throw Error(file+' provisional Unit 6 visual should stay open');
+              if(ol){
+                const unit6=data.tabs.find(t=>t.id==='unit-6');
+                if(!unit6||unit6.quiz.length!==0||!unit6.title.includes('unscored textbook practice')||
+                  unit6.cards.some(c=>(c.html+c.example).includes('data-teaching-visual='))||
+                  !(await page.locator('.exam').textContent()).includes('Monday 11 January 2027, 8:30–10:00. School-confirmed scope: Units 1–6'))
+                  throw Error(file+' confirmed Unit 6 must stay unscored with textbook-only practice');
+              }
               if(ict&&relative.startsWith('grade-5/')){
                 const card=data.tabs.find(t=>t.id==='accessories')?.cards[3];
                 if(!card?.html.includes('From byte to kilobyte and onward')||card.html.includes('Each step up is 1024 times the step below.')||!card.html.includes('Eight bits make one byte'))throw Error(file+' storage ladder contradiction');
@@ -556,6 +564,10 @@ try {
             // Test only these two packs, once per run, before the existing speech check.
             if(width===390){
               const gradeNo=relative.startsWith('grade-5/')?5:6;
+              const exam=await page.locator('.exam').textContent();
+              if(!exam.includes('Paper '+(gradeNo===5?2:1)+': Wednesday 30 December 2026, 8:30–11:00')||
+                !exam.includes('Paper '+(gradeNo===5?1:2)+': Monday 4 January 2027, 8:30–10:30'))
+                throw Error(file+' official A-Level exam times or paper order mismatch');
               const input=JSON.parse(fs.readFileSync('tools/source/explained/g'+gradeNo+'-english.json','utf8'));
               const dataMatch=fs.readFileSync(file,'utf8').match(/var DATA=(.*?);\n/);
               if(!dataMatch) throw Error(file+' missing generated study data');

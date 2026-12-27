@@ -32,11 +32,14 @@ def inline(text):
 
 BLOCK_BAD = re.compile(r'<\s*(script|iframe|object|embed|link|meta|style|img|a)\b', re.I)
 EVENT_ATTR = re.compile(r'\son[a-z]+\s*=', re.I)
+# The reviewed Grade 6 essay model links to its exact original school PDF
+# page. Permit this single literal link, not arbitrary anchors or attributes.
+APPROVED_ESSAY_SOURCE_LINK = '<a href="../B06-grade-6-writing-booklet-first-term-2026-2027.pdf#page=34">Original writing booklet · printed p. 32, PDF p. 34</a>'
 
 
 def block(text):
     s = str(text or '')
-    if BLOCK_BAD.search(s) or EVENT_ATTR.search(s):
+    if BLOCK_BAD.search(s.replace(APPROVED_ESSAY_SOURCE_LINK, '')) or EVENT_ATTR.search(s):
         raise SystemExit(f'disallowed markup in block html: {s[:120]!r}')
     return s
 
