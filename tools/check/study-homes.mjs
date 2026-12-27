@@ -1,0 +1,160 @@
+// Run with NODE_PATH pointing at Playwright, as for tools/check/pack.mjs.
+import { execFileSync } from 'node:child_process';
+import { createRequire } from 'node:module';
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import assert from 'node:assert/strict';
+const { chromium } = createRequire(import.meta.url)('playwright');
+const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'study-homes-'));
+const builds = ['github','all','g5','g6'];
+const base = name => 'https://' + name + '.pages.dev/';
+const errors = [];
+let browser;
+try {
+  for (const site of builds) {
+    const out = path.join(dir, site);
+    execFileSync(process.execPath, ['tools/build/stage-pages.mjs','--out',out,'--site',site],
+      {env:{ ...process.env, G5_URL:base('g5'), G6_URL:base('g6') }});
+    if (site === 'g5' || site === 'g6') {
+      const foreign = site === 'g5' ? '6' : '5';
+      assert.equal(fs.readdirSync(out, {recursive:true}).some(f =>
+        new RegExp('(^|/)grade-?' + foreign + '(/|$)').test(f)), false);
+      assert.equal(fs.readFileSync(path.join(out,'index.html'),'utf8'),
+        fs.readFileSync(path.join(dir,'github',site + '.html'),'utf8'));
+    }
+  }
+  browser = await chromium.launch({executablePath:process.env.CHROMIUM || undefined});
+  const ctx = await browser.newContext({hasTouch:true, isMobile:true, reducedMotion:'reduce'});
+  await ctx.route('**/*', async route => {
+    const url = new URL(route.request().url());
+    const host = builds.find(site => url.origin + '/' === base(site));
+    const local = host && path.join(dir, host, decodeURIComponent(url.pathname.slice(1)) || 'index.html');
+    if (!local || !fs.existsSync(local)) {
+      errors.push(url.href);
+      return route.abort();
+    }
+    await route.fulfill({path:local});
+  });
+  const p = await ctx.newPage();
+  p.setDefaultTimeout(6000);
+  p.on('pageerror', e => errors.push(e.message));
+  const text = css => p.locator(css).innerText();
+  const tap = css => p.locator(css).first().tap();
+  const checkWidth = async () => assert(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), p.url());
+  await p.clock.setFixedTime(new Date('2026-12-27T09:00:00Z'));
+  for (const [width,height] of [[320,620],[360,640],[412,915],[601,962],[962,601],[1366,768]]) {
+    await p.setViewportSize({width,height});
+    for (const n of [5,6]) {
+      await p.goto(base('all'));
+      await checkWidth();
+      await tap('.grade-choose.g' + n);
+      await p.waitForURL(base('g'+n));
+      await checkWidth();
+      assert.equal(await p.locator('.seg,.grade-choose,.grade-shelf:not([data-grade-section="grade-' + n + '"])').count(),0);
+      assert.equal(await p.locator('.subject-jump').count(), n === 5 ? 9 : 8);
+      assert.equal(await p.evaluate(() => Object.keys(window.LESSONS).every(k => k.startsWith('grade'+document.documentElement.dataset.site.slice(-1)))), true);
+      assert.equal(await text('#quick-title').then(s => s.replace(/\s/g,' ')),n === 5 ? 'German' : 'English A Level Paper 1');
+      if (width <= 820) await tap('.schedule h2 button');
+      assert(await p.isVisible('.exam-tile .first'));
+      await tap('#theme-toggle');
+      await tap('[data-view="revision"]');
+      await checkWidth();
+      assert(await p.isVisible('.rev-link'));
+      await p.fill('#hub-search','عربي');
+      assert(await p.isVisible('.subj-card .page-row:visible'));
+      await tap('#clear-search');
+      await tap('#home');
+      await tap('.subject-jump[data-subject="mathematics"]');
+      await checkWidth();
+      await tap('#back-subjects');
+    }
+  }
+  await p.setViewportSize({width:360,height:640});
+  await p.goto(base('github'));
+  await tap('.parent-view-btn');
+  await p.waitForURL(/parent/);
+  assert.equal(await p.locator('.grade-shelf:visible').count(),2);
+  await tap('#home');
+  await p.waitForURL(base('github'));
+  for (const n of [5,6]) {
+    await p.goto(base('github')+'g'+n+'.html');
+    await tap('#personalize');
+    await p.fill('#nickname','Reader ' + n);
+    await tap('dialog button[value=save]');
+    await tap('.subject-jump[data-subject=english]');
+    await tap('.subj-card:visible .bookmark');
+    await p.reload();
+    assert.equal(await text('#profile-title'),'Hello, Reader ' + n);
+    await tap('[data-view=saved]');
+    assert.equal(await p.locator('.saved-link').count(),1);
+    assert.match(await p.locator('.saved-link').getAttribute('href'),new RegExp('^grade-'+n+'/'));
+  }
+  for (const n of [5,6]) {
+    const url = base('github') + 'g' + n + '.html';
+    await p.goto(url);
+    await tap('[data-view=saved]');
+    assert.equal(await p.locator('.saved-link').count(),1);
+    await tap('#home');
+    const count = await p.locator('#quick-pick option').count();
+    for (let i=0; i<count; i++) {
+      await p.selectOption('#quick-pick', String(i));
+      const choice = await text('#quick-title');
+      const file = await p.locator('#quick-go').getAttribute('href');
+      const [rel, ids] = file.split('?quick=');
+      const html = fs.readFileSync(path.join(dir,'github',rel),'utf8');
+      const data = JSON.parse(html.match(/var DATA=(.+);\r?\n/)[1]);
+      const questions = ids.split(',').map(id => {
+        const t = data.tabs.find(t => t.quiz.some(q => q.id===id));
+        if (choice.includes('Paper')) assert((n===5 ? ['fiction','vocabulary','writing'] :
+          ['nonfiction','grammar-tenses','grammar-sentences','essay']).includes(t.id));
+        return t.quiz.find(q => q.id===id);
+      });
+      assert.equal(questions.length,5);
+      await tap('#quick-go');
+      await p.waitForSelector('.practice .qtext:visible');
+      await checkWidth();
+      const answer = async idx => {
+        await p.locator('.opts button').nth(idx).tap();
+        await tap('.practice button.primary');
+        assert(await p.isVisible('.feedback .why'));
+      };
+      const q = questions[0];
+      const wrong = (q.answer+1)%q.options.length;
+      await answer(wrong);
+      await tap('.tolesson');
+      assert(await p.isVisible('article .src'));
+      await checkWidth();
+      await tap('.qnav button:nth-child(2)');
+      await answer(q.answer);
+      assert(await p.isVisible('.feedback.ok'));
+      const first = await p.evaluate(({key,id}) => JSON.parse(localStorage.getItem(key)).first[id],{key:data.key,id:q.id});
+      if (!choice.includes('All parts')) assert.deepEqual(first,{c:wrong,ok:false});
+      await tap('.qnav button:nth-child(3)');
+      await tap('.pack-home');
+      await p.waitForURL(url);
+      await p.selectOption('#quick-pick',String(i));
+      assert.match(await text('#quick-go'), /Resume · 2 of 5/);
+      if (i===0 || choice.includes('Paper')) {
+        await tap('#quick-go');
+        for (const q of questions.slice(1)) {
+          await answer(q.answer);
+          await tap('.qnav button:nth-child(3)');
+        }
+        assert.equal(await text('#round-end'),'Practice complete');
+        await tap('.pack-home');
+        await p.waitForURL(url);
+      }
+    }
+    console.log('Grade ' + n + ' passed ' + count + ' practice choices.');
+  }
+  await p.goto(base('g6')+'#grade6-science-t1-l1');
+  await p.waitForSelector('#app #sit-1');
+  await p.goto(base('g5')+'#grade6-science-t1-l1');
+  assert(!await p.isVisible('#app #sit-1'));
+  assert.deepEqual(errors,[]);
+  console.log('Four builds, six viewports, site separation, practice, recovery and binder routes passed.');
+} finally {
+  await browser?.close();
+  fs.rmSync(dir,{recursive:true,force:true});
+}
