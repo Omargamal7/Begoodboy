@@ -8,6 +8,8 @@ const read=(s,f=null)=>{try{return JSON.parse(s)}catch(e){return f}}, raw=k=>{tr
 let familyLabel='Family profile';
 let cached=child&&!raw(logoutKey)?read(raw(activeKey)):null,profile=null,catalog=null,ui,auth,status,tasks,timer,busy=false,isolated=true;
 const sent=new Set();
+let rewardSummary=null,lastStudyRewardTotal=null;
+function showStudyRewards(total){if(!Number.isSafeInteger(total)||total<0)return;lastStudyRewardTotal=total;if(rewardSummary){rewardSummary.textContent=total+' Study Hub coins earned for Nile City (lifetime, including spent coins).';rewardSummary.hidden=false;}}
 if(cached&&(!/^(?:child-[56]|[a-f0-9]{32})$/.test(cached.id)||cached.grade!==grade))cached=null;
 // The original guest keys are untouched. Install before lesson JS executes.
 if(cached){
@@ -49,8 +51,8 @@ function records(c,ns='',g=grade){
   if(g&&!allowed(p,g))continue;
   const s=read(raw(ns+d.key),{});
   for(const [id,q] of Object.entries(d.questions)){
-   const x=d.type==='explained'?s?.first?.[id]:d.type==='basic'?s?.[q.index]:s?.answers?.[id],choice=d.type==='explained'?x?.c:d.type==='basic'?-1:x?.choice,correct=d.type==='explained'?x?.ok:d.type==='basic'&&x?.prompt===q.prompt?x.right:x?.first;
-   if(Number.isInteger(choice)&&choice>=-1&&choice<=100&&typeof correct==='boolean')result.push({path:p,question:id,choice,correct,topic:q.topic});
+   const x=d.type==='explained'?s?.first?.[id]:d.type==='basic'?s?.[q.index]:s?.answers?.[id],choice=d.type==='explained'?x?.c:d.type==='basic'?x?.choice??-1:x?.firstChoice??x?.choice,correct=d.type==='explained'?x?.ok:d.type==='basic'&&x?.prompt===q.prompt?x.right:x?.first;
+   if(Number.isInteger(choice)&&choice>=-1&&choice<=100&&typeof correct==='boolean')result.push({path:p,question:id,choice,correct,topic:q.topic,...(ns&&g===grade&&x?.rewardV===1&&choice>=0?{rewardVersion:1}:{})});
   }
  }return result;
 }
@@ -67,7 +69,7 @@ function hydrate(c,id,rows){
  }
  for(const [k,s] of map)put(k,JSON.stringify(s));
 }
-async function upload(rows,id){for(let i=0;i<rows.length;i+=40){const batch=rows.slice(i,i+40);await api('sync',{profile:id,scores:batch});batch.forEach(x=>sent.add(key(x)));}}
+async function upload(rows,id){for(let i=0;i<rows.length;i+=40){const batch=rows.slice(i,i+40);const result=await api('sync',{profile:id,scores:batch});if(profile?.id===id)showStudyRewards(result.studyRewardTotal);batch.forEach(x=>sent.add(key(x)));}}
 // Only sync structured progress fields. Private notes and other unverified game
 // data remain local inside the account namespace.
 const progressKey=k=>k==='begoodboy_hub_bookmarks_v1'||k==='begoodboy_hub_recent_v1'||grade===5&&/^science-en-2026:\d{1,2}-\d{1,2}:done$/.test(k)||new RegExp('^begoodboy:grade'+grade+'-[a-z0-9-]{2,100}$').test(k);
@@ -104,7 +106,7 @@ function passwordChange(){
 }
 function childAuth(){
  auth.replaceChildren();const name=familyLabel;
- if(profile){auth.append(h('p','Signed in as '+profile.name+'. Supported scores, bookmarks and verified reading/Binder completion sync privately. Personal notes and unsupported game progress stay on this device.'),btn('Guest / sign out',logout));if(atHome){auth.append(passwordChange(),imports());if(profile.role==='friend')auth.append(h('small','For permanent account removal or a forgotten password, ask the person who shared the hub to arrange a verified request with the site owner. No email or other recovery details are collected.'));}return;}
+ if(profile){rewardSummary=h('p',undefined,'bgb-stat');rewardSummary.hidden=true;if(lastStudyRewardTotal!==null)showStudyRewards(lastStudyRewardTotal);auth.append(h('p','Signed in as '+profile.name+'. Supported scores, bookmarks and verified reading/Binder completion sync privately. Personal notes and unsupported game progress stay on this device.'),rewardSummary,btn('Guest / sign out',logout));if(atHome){auth.append(passwordChange(),imports());if(profile.role==='friend')auth.append(h('small','For permanent account removal or a forgotten password, ask the person who shared the hub to arrange a verified request with the site owner. No email or other recovery details are collected.'));}return;}
  const entry=h('div');auth.append(h('p','Guest study works now. Create a password profile to save your supported scores across devices.'));
  function sign(fixed){const n=f('Name','text',fixed||''),p=f('Password','password');n.i.autocomplete='username';n.i.readOnly=!!fixed;entry.replaceChildren(form('Sign in',async()=>{msg('Signing in…');const d=await api('login',{name:n.i.value,credential:await cred(p.i.value,n.i.value)});p.i.value='';await begin(d.profile);},n.w,p.w));p.i.focus();}
  function register(){const n=f('Enter your name'),p=f('Choose password (2+ characters)','password'),c=f('Confirm password','password');n.i.autocomplete='username';p.i.autocomplete=c.i.autocomplete='new-password';entry.replaceChildren(h('p','Use a nickname, not a full legal name. Your progress is stored privately and is not visible in the family dashboard.'),form('Create user',async()=>{validate(p.i.value,c.i.value);msg('Creating profile…');const d=await api('register',{name:n.i.value,credential:await cred(p.i.value,n.i.value)});p.i.value=c.i.value='';await begin(d.profile);},n.w,p.w,c.w,passwordWarning()));n.i.focus();}
@@ -124,7 +126,7 @@ async function dashboard(){
   if(!v.configured){card.append(h('p','Set a password to activate this family profile.'));continue;}
   card.append(h('p',v.score.total?v.score.correct+' / '+v.score.total+' first recorded answers correct':'No scored answers yet','bgb-stat'),h('p',Math.floor(v.seconds/60)+' minutes active study today (estimated)','bgb-stat'),h('small','Supported Study Hub school-pack scores only. Nile City activity is reported separately. Time estimates use visible study and recent interaction.'),h('p',(v.reading||0)+' reading checkmarks · '+(v.binder||0)+' Binder sittings recorded'));
   // Separate genuine, client-reported Nile City events from school-pack scores.
-  const nile=h('section',undefined,'bgb-nile');nile.append(h('h3','Nile City activity'));const gameUrl=nileUrl(v.grade);if(gameUrl)nile.append(a('Open Nile City · Grade '+v.grade,gameUrl));
+  const nile=h('section',undefined,'bgb-nile');nile.append(h('h3','Nile City activity'));if(Number.isSafeInteger(v.studyRewardTotal))nile.append(h('p',v.studyRewardTotal+' coins earned from Study Hub practice (lifetime).')); const gameUrl=nileUrl(v.grade);if(gameUrl)nile.append(a('Open Nile City · Grade '+v.grade,gameUrl));
   if(!v.nile?.available)nile.append(h('p','Nile City cloud reporting is not yet available.'));
   else if(!v.nile.save&&!v.nile.recent.length)nile.append(h('p','No signed-in Nile City activity yet.'));
   else{
@@ -167,7 +169,7 @@ function mount(){
   if(!d.profile){if(cached){del(activeKey);location.reload();return;}childAuth();return;}
   if(!cached||d.profile.id!==cached.id){await begin(d.profile);return;}
   profile=d.profile;childAuth();
-  try{const c=await cat(),prior=records(c,pref(profile.id)),remote=await loadCloud(profile.id);hydrate(c,profile.id,remote);await pullProgress(profile.id);const unsent=prior.filter(x=>!sent.has(key(x)));if(unsent.length)await upload(unsent,profile.id);if(atHome)taskView(await api('tasks?profile='+encodeURIComponent(profile.id)));msg('Cloud profile ready.');}catch(e){msg('Local study available; cloud sync will retry.',true);}schedule();
+  try{const c=await cat(),prior=records(c,pref(profile.id)),remote=await loadCloud(profile.id);hydrate(c,profile.id,remote);await pullProgress(profile.id);const unsent=prior.filter(x=>!sent.has(key(x)));if(unsent.length)await upload(unsent,profile.id);if(atHome)taskView(await api('tasks?profile='+encodeURIComponent(profile.id)));try{const r=await api('rewards?profile='+encodeURIComponent(profile.id));if(r.available)showStudyRewards(r.total);}catch{}msg('Cloud profile ready.');}catch(e){msg('Local study available; cloud sync will retry.',true);}schedule();
  }).catch(e=>{if(cached)auth.replaceChildren(h('p',cached.name+' · offline local profile'),btn('Guest / sign out',logout));msg(e.message,true);});
 }
 function activityPath(){const x=location.hash.slice(1);if(atHome&&new RegExp('^grade'+grade+'-[a-z0-9-]+$').test(x))return 'binder:'+x;if(allowed(path))return path;return '';};
