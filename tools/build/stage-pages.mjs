@@ -35,11 +35,25 @@ function rewardItem(rel,q,n) {
   (rewardCatalog.scored[rel]??={})[q.id]=[n,q.answer];
 }
 function enableRewards(html,rel) {
-  const d=familyCatalog.scored[rel]; if (!d||!rewardCatalog.scored[rel]) return html;
-  if (d.type==='explained') return html.replace('store.first[q.id]={c:chosen,ok:right}', 'store.first[q.id]={c:chosen,ok:right,rewardV:1}');
-  if (d.type==='revision') return html.replace('st.answers[it.id]={choice:choice,correct:ok,first:first,retry:false};', 'st.answers[it.id]={choice:choice,correct:ok,first:first,retry:false,firstChoice:prev.first===undefined?choice:prev.firstChoice,rewardV:prev.first===undefined?1:prev.rewardV};');
-  if (d.type==='basic') return html.replace('first[i]={prompt:q.prompt,right}', 'first[i]={prompt:q.prompt,right,choice:Number(e.target.dataset.answer),rewardV:1}');
-  return html;
+  const d=familyCatalog.scored[rel],allowed=rewardCatalog.scored[rel];
+  if (!d||!allowed) return html;
+  // Only answer-key eligible question IDs can ever create a reward marker.
+  // A template change that loses its exact checked first-write hook fails the
+  // staged child build rather than silently omitting or mis-keying rewards.
+  const ids=Object.keys(allowed),keys=d.type==='basic'?ids.map(id=>d.questions[id].index):ids;
+  const encoded='/*BGB_REWARD_IDS_V1*/'+JSON.stringify(keys);
+  let before,after;
+  if(d.type==='explained'){
+    before='store.first[q.id]={c:chosen,ok:right}';after='store.first[q.id]={c:chosen,ok:right,rewardV:'+encoded+'.includes(q.id)?1:undefined}';
+  }else if(d.type==='revision'){
+    before='st.answers[it.id]={choice:choice,correct:ok,first:first,retry:false};';after='st.answers[it.id]={choice:choice,correct:ok,first:first,retry:false,firstChoice:prev.first===undefined?choice:prev.firstChoice,rewardV:prev.first===undefined?('+encoded+'.includes(it.id)?1:undefined):prev.rewardV};';
+  }else if(d.type==='basic'){
+    before='first[i]={prompt:q.prompt,right}';after='first[i]={prompt:q.prompt,right,choice:Number(e.target.dataset.answer),rewardV:'+encoded+'.includes(String(i))?1:undefined}';
+  }else throw Error('Unknown eligible reward renderer: '+rel);
+  if(html.split(before).length!==2)throw Error('Expected exactly one first-attempt reward hook: '+rel+' ('+d.type+')');
+  const result=html.replace(before,after);
+  if(result.split('/*BGB_REWARD_IDS_V1*/').length!==2)throw Error('Unexpected reward hook count: '+rel);
+  return result;
 }
 function familyRoute(rel) {
   return /^grade-[56]\/[a-z0-9-]+\/(?:packs|assessments)\/[a-zA-Z0-9_./-]+\.html$/.test(rel);
