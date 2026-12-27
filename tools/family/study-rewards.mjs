@@ -1,6 +1,11 @@
 // A deterministic grant is tied to the first accepted scored question for a profile.
 // The catalogue is served by the deployment's own trusted ASSETS binding, never a supplied URL.
 export const rewardReady=async db=>!!(await db.first("SELECT name FROM sqlite_master WHERE type='table' AND name='family_study_rewards'"));
+// Keep the base award and its explicit per-row multiplier separate. Old rows
+// have multiplier 1; all new accepted first attempts receive the current policy.
+export const NEW_REWARD_MULTIPLIER=20;
+export const scaledRewardReady=async db=>(await db.all('PRAGMA table_info("family_study_rewards")')).some(c=>c.name==='multiplier');
+export const studyRewardPolicy=async db=>await scaledRewardReady(db)?{firstAttempt:3*NEW_REWARD_MULTIPLIER,correctBonus:2*NEW_REWARD_MULTIPLIER}:null;
 export async function rewardCatalog(env,url,error){
  try{
   const r=await env.ASSETS.fetch(new URL('/app/family/reward-catalog.json',url.origin));
@@ -13,11 +18,15 @@ export function rewardValue(c,s){
  const section=Object.hasOwn(c,s.path)?c[s.path]:null;
  const q=section&&Object.hasOwn(section,s.question)?section[s.question]:null;
  if(!Array.isArray(q)||q.length!==2||!Number.isInteger(q[0])||q[0]<2||q[0]>100||!Number.isInteger(q[1])||q[1]<0||q[1]>=q[0]||s.choice<0||s.choice>=q[0])return null;
- return {coins:3+(s.choice===q[1]?2:0),correct:s.choice===q[1]};
+ return {coins:3+(s.choice===q[1]?2:0),multiplier:NEW_REWARD_MULTIPLIER,correct:s.choice===q[1]};
 }
 export async function rewardReceipt(db,p,sign){
  if(!await rewardReady(db))return null;
- const row=await db.first('SELECT COALESCE(SUM(coins),0) AS total FROM family_study_rewards WHERE profile_id=?',p.id);
+ // During a staged migration, old receipts remain readable and valid. Only
+ // new reward writes wait for the multiplier column. No existing earned coin
+ // or signed proof is changed by the migration.
+ const sum=await scaledRewardReady(db)?'coins*multiplier':'coins';
+ const row=await db.first('SELECT COALESCE(SUM('+sum+'),0) AS total FROM family_study_rewards WHERE profile_id=?',p.id);
  const total=row.total;
  return {profile:p.id,grade:p.grade,total,proof:await sign('study-reward-v1:'+p.id+':'+p.grade+':'+total)};
 }

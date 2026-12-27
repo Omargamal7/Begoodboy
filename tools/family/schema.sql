@@ -110,6 +110,7 @@ CREATE TABLE IF NOT EXISTS family_study_rewards (
  question TEXT NOT NULL,
  choice INTEGER NOT NULL CHECK(choice BETWEEN 0 AND 99),
  coins INTEGER NOT NULL CHECK(coins IN (3,5)),
+ multiplier INTEGER NOT NULL DEFAULT 1 CHECK(multiplier IN (1,20)),
  earned_at INTEGER NOT NULL,
  PRIMARY KEY(profile_id,path,question)
 );
