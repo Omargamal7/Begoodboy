@@ -1,8 +1,8 @@
 # Begoodboy — Study Hub & Live School Sync (2026–2027 · Term 1)
 
-Centralized, privacy-sanitized study hub for **Grade 6** and **Grade 5** combining interactive offline HTML study packs, archived Ministry/school books, and automated Toddle updates (`Announcements`, `Primary Notices`, and `Course Plans` + extracted PDF text).
+Shared, grade-based study hub for **Grade 6** and **Grade 5** combining interactive offline HTML study packs, archived Ministry/school books, and automated Toddle updates (`Announcements`, `Primary Notices`, and `Course Plans` + extracted PDF text).
 
-## Quick Access
+Shared generated revision and explanation pages use grade/subject labels rather than individual pupil dedications, so classmates can use the same material. School source records retain their source context; the authenticated family controls are separate.\n\n## Quick Access
 - **[Interactive Study Hub (`index.html`)](index.html)** — Launcher for all offline HTML lesson & revision packs
 - **[Live 48-Hour Digest (`latest-summary.md`)](latest-summary.md)** — Auto-synced announcements, recent PDFs & Notification Center
 - **[Grade 6 Live Feed (`grade-6/updates.json`)](grade-6/updates.json)**
