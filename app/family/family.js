@@ -113,7 +113,8 @@ function childAuth(){
 function taskView(d){tasks.replaceChildren();if(!d.tasks?.length&&!d.target)return;tasks.append(h('h3','Your study plan'));if(d.target)tasks.append(h('p',Math.floor(d.seconds/60)+' / '+d.target+' minutes today (estimated)'));for(const t of d.tasks){const line=h('div',undefined,'bgb-task'+(t.priority&&!t.done_at?' bgb-urgent':'')),link=h('a',t.title+' · due '+t.due);link.href=allowed(t.path)?'/'+t.path:'#';line.append(link,btn(t.done_at?'Reopen':'Mark done',async()=>{await api('task-done',{profile:profile.id,id:t.id,done:!t.done_at});taskView(await api('tasks?profile='+encodeURIComponent(profile.id)));}));tasks.append(line);}}
 const nicePath=p=>p.split('/').at(-1).replace(/\.html$/,'').replace(/[-_]/g,' ');
 const childUrl=p=>allowed(p,5)?'https://g5a.pages.dev/'+p:allowed(p,6)?'https://g6f.pages.dev/'+p:'#';
-const formatNileTime=sec=>new Intl.DateTimeFormat('en-GB',{timeZone:'Africa/Cairo',dateStyle:'medium',timeStyle:'short'}).format(new Date(sec*1000));
+const nileUrl=grade=>Number(grade)===5?'https://nilecity.pages.dev/':Number(grade)===6?'https://nilecity.pages.dev/g6t1/':null;
+ const formatNileTime=sec=>new Intl.DateTimeFormat('en-GB',{timeZone:'Africa/Cairo',dateStyle:'medium',timeStyle:'short'}).format(new Date(sec*1000));
 async function dashboard(){
  const d=await api('parent/dashboard'),c=await cat();
  auth.replaceChildren(row(h('span','Private family dashboard · '+d.day),btn('Sign out',logout),a('Grade 5','https://g5a.pages.dev/'),a('Grade 6','https://g6f.pages.dev/')));
@@ -123,7 +124,7 @@ async function dashboard(){
   if(!v.configured){card.append(h('p','Set a password to activate this family profile.'));continue;}
   card.append(h('p',v.score.total?v.score.correct+' / '+v.score.total+' first recorded answers correct':'No scored answers yet','bgb-stat'),h('p',Math.floor(v.seconds/60)+' minutes active study today (estimated)','bgb-stat'),h('small','Supported Study Hub school-pack scores only. Nile City activity is reported separately. Time estimates use visible study and recent interaction.'),h('p',(v.reading||0)+' reading checkmarks · '+(v.binder||0)+' Binder sittings recorded'));
   // Separate genuine, client-reported Nile City events from school-pack scores.
-  const nile=h('section',undefined,'bgb-nile');nile.append(h('h3','Nile City activity'),a('Open Nile City','https://nilecity.pages.dev/'));
+  const nile=h('section',undefined,'bgb-nile');nile.append(h('h3','Nile City activity'));const gameUrl=nileUrl(v.grade);if(gameUrl)nile.append(a('Open Nile City · Grade '+v.grade,gameUrl));
   if(!v.nile?.available)nile.append(h('p','Nile City cloud reporting is not yet available.'));
   else if(!v.nile.save&&!v.nile.recent.length)nile.append(h('p','No signed-in Nile City activity yet.'));
   else{
