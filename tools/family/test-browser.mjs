@@ -8,7 +8,7 @@ import { handleFamily } from './backend.mjs';
 import {testDb,testEnv} from './test-api.mjs';
 const {chromium}=createRequire(import.meta.url)('playwright');
 const temp=fs.mkdtempSync(path.join(os.tmpdir(),'family-web-test-')),hosts={'begoodboy.pages.dev':'all','g5a.pages.dev':'g5','g6f.pages.dev':'g6','omargamal7.github.io':'github'},env=testEnv(testDb().wrapper);
-let browser;
+let browser, delayTargetRefresh=false;
 try{
  for(const site of Object.values(hosts))execFileSync(process.execPath,['tools/build/stage-pages.mjs','--out',path.join(temp,site),'--site',site],{env:{...process.env,G5_URL:'https://g5a.pages.dev/',G6_URL:'https://g6f.pages.dev/'}});
  env.ASSETS={fetch:async url=>{const u=new URL(url),site=hosts[u.hostname];const f=path.join(temp,site||'missing',u.pathname.slice(1));return fs.existsSync(f)?new Response(fs.readFileSync(f)):new Response('Not found',{status:404});}};
@@ -21,6 +21,10 @@ try{
   if(url.pathname.startsWith('/api/family/')){
    const headers=await req.allHeaders();headers['CF-Connecting-IP']='192.0.2.55';
    const response=await handleFamily({request:new Request(req.url(),{method:req.method(),headers,body:req.postData()||undefined}),env});
+   // Exercise the real asynchronous dashboard rebuild rather than relying on
+   // instant mock network timing. The test waits for the new DOM, not this delay.
+   if(url.pathname==='/api/family/parent/target'&&req.method()==='POST'&&response.ok)delayTargetRefresh=true;
+   if(delayTargetRefresh&&url.pathname==='/api/family/parent/dashboard'){delayTargetRefresh=false;await new Promise(resolve=>setTimeout(resolve,500));}
    return r.fulfill({status:response.status,headers:Object.fromEntries(response.headers),body:await response.text()});
   }
   const rel=decodeURIComponent(url.pathname).replace(/^\/(?:Begoodboy\/)?/,'')||'index.html',f=path.join(temp,site,rel);
@@ -53,7 +57,15 @@ try{
  assert.equal((await p.evaluate(({key,id})=>JSON.parse(localStorage.getItem(key)).first[id],{key:def.key,id:q2.id})).ok,true);
  // Parent sees genuine scores, and controls daily target and assignment.
  await p.goto(parent);await waitText('1 / 2 first recorded answers correct');await waitText('1 reading checkmarks · 1 Binder sittings recorded');
- const card=box().locator('.bgb-card').first();await card.getByLabel('Daily study target, minutes').fill('35');await card.getByRole('button',{name:'Save daily target'}).click();await p.waitForFunction(()=>document.querySelector('#bgb-family [type=number]')?.value==='35');
+ const card=box().locator('.bgb-card').first(),target=card.getByLabel('Daily study target, minutes');
+ // The old value check was already true after fill(), before the POST and
+ // subsequent dashboard rebuild. Wait for the actual successful request and
+ // replaced input, then confirm the persisted value on the fresh dashboard.
+ const oldTarget=await target.elementHandle();assert(oldTarget);
+ await target.fill('35');
+ const targetSaved=p.waitForResponse(r=>new URL(r.url()).pathname==='/api/family/parent/target'&&r.request().method()==='POST');
+ await card.getByRole('button',{name:'Save daily target'}).click();assert.equal((await targetSaved).status(),200);
+ await p.waitForFunction(e=>!e.isConnected,oldTarget);await oldTarget.dispose();assert.equal(await target.inputValue(),'35');
  await card.getByLabel('Task name').fill('Read this lesson');await card.getByLabel('Lesson').selectOption(rel);await card.getByLabel('Due date').fill('2026-12-30');await card.getByLabel('Priority task').check();await card.getByRole('button',{name:'Assign',exact:true}).click();await waitText('Read this lesson · Open');
  await p.goto(g5);await waitText('Read this lesson');await waitText('/ 35 minutes today');await p.getByRole('button',{name:'Mark done'}).click();await p.getByRole('button',{name:'Reopen'}).waitFor();
  await p.goto(g6);await p.getByRole('button',{name:'Murad · sign in'}).click();await p.getByLabel('Password',{exact:true}).fill('testing-murad-password');await p.getByRole('button',{name:'Sign in',exact:true}).click();try{await waitText('Signed in as Murad');}catch(e){console.log('Grade 6 sign in state:',await box().innerText());throw e;}await waitText('Cloud profile ready.');assert.equal(await p.getByText('Read this lesson').count(),0);
