@@ -170,6 +170,8 @@ fs.mkdirSync(outDir, { recursive: true });
 let count = 0;
 let totalBytes = 0;
 let rewrittenLinks = 0;
+const source = rewriteSourcesHref(fs.readFileSync('index.html', 'utf8'), 'index.html');
+const hasHub = source.includes('src="app/hub/hub.js"');
 
 for (const rel of tracked.filter(isWebFile)) {
   if (rel === 'index.html') continue;
@@ -178,7 +180,7 @@ for (const rel of tracked.filter(isWebFile)) {
   if (rel.endsWith('.html')) {
     const orig = fs.readFileSync(rel, 'utf8');
     let updated = rewriteSourcesHref(orig, rel);
-    if (/^grade-[56]\//.test(rel)) {
+    if (hasHub && /^grade-[56]\//.test(rel)) {
       updated = enableRounds(updated, rel);
       if (site === 'github') updated = updated.replace(/(href=["'](?:\.\.\/)+)index\.html(?=["'#?])/gi, '$1g' + rel[6] + '.html');
     }
@@ -196,17 +198,21 @@ for (const rel of tracked.filter(isWebFile)) {
   count++;
 }
 
-const source = rewriteSourcesHref(fs.readFileSync('index.html', 'utf8'), 'index.html');
 function writeHome(name, html) {
   fs.writeFileSync(path.join(outDir, name), html);
   count++;
   totalBytes += Buffer.byteLength(html);
 }
-writeHome('index.html', child ? gradeHome(source, site[1]) : familyHome(source));
-if (site === 'github') {
+// The stager is also used for small standalone source archives with an
+// ordinary index and no Study Hub. Leave those indexes as supplied.
+if (site === 'github' && !hasHub) {
+  writeHome('index.html', source);
+} else if (site === 'github') {
+  writeHome('index.html', familyHome(source));
   for (const n of ['5', '6']) writeHome('g' + n + '.html', gradeHome(source, n));
   writeHome('all.html', familyHome(source));
 } else {
+  writeHome('index.html', child ? gradeHome(source, site[1]) : familyHome(source));
   // A static Pages site without a top-level 404 defaults to SPA fallback.
   writeHome('404.html', '<!doctype html><html lang="en"><meta charset="utf-8"><title>Study Hub</title>' +
     '<meta name="viewport" content="width=device-width,initial-scale=1"><h1>Page unavailable</h1>' +
