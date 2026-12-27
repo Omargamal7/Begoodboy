@@ -1,3 +1,4 @@
+import {rewardReceipt,validateReceipt} from './study-rewards.mjs';
 // Canonical Nile City origin ONLY. No cookie, parent session, or third-party
 // origin can authenticate here. The existing family profile verifier is shared.
 export const NILE_ORIGIN='https://nilecity.pages.dev';
@@ -47,7 +48,7 @@ export async function nileRevoke(db,id){
   const ready=await db.first("SELECT name FROM sqlite_master WHERE type='table' AND name='family_nile_sessions'");
   return ready?[db.stmt('DELETE FROM family_nile_sessions WHERE profile_id=?',id)]:[];
 }
-export async function handleNile({req,url,route,site,db,t,ip,rate,salt,canonical,authenticate,registerFriend,profilePublic,random,digest,jsonBody,respond,error,own,isoDay}) {
+export async function handleNile({req,url,route,site,db,t,ip,rate,salt,canonical,authenticate,registerFriend,profilePublic,random,digest,jsonBody,respond,error,own,isoDay,sign,equal}) {
   const method=req.method,action=route.slice('nile/'.length);
   if(method==='GET'&&action==='challenge'){
     await rate('challenge:'+ip,90);const n=canonical(url.searchParams.get('name'));
@@ -85,6 +86,17 @@ export async function handleNile({req,url,route,site,db,t,ip,rate,salt,canonical
     await db.run('DELETE FROM family_nile_sessions WHERE digest=? AND profile_id=? AND site=?',hash,p.id,site);
     return respond({ok:true});
   }
+  if(method==='GET'&&action==='rewards'){
+    own(p,url.searchParams.get('profile'));const receipt=await rewardReceipt(db,p,sign);return respond({available:!!receipt,receipt});
+  }
+  if(method==='POST'&&action==='rewards/validate'){
+    const b=await jsonBody(req);own(p,b.profile);
+    if(!Object.hasOwn(b,'receipt'))error(400,'Missing study reward receipt.');
+    const total=await validateReceipt(db,p,b.receipt,sign,equal,error);
+    const existing=await db.first("SELECT COALESCE(json_extract(data,'$.all.house.studyCredits.total'),0) AS applied FROM family_nile_saves WHERE profile_id=?",p.id);
+    if(total<(existing?.applied??0))error(409,'This backup predates the cloud Study Hub coin history. Your current progress was kept.');
+    return respond({ok:true,total});
+  }
   if(method==='GET'&&action==='save'){
     own(p,url.searchParams.get('profile'));
     const v=await db.first('SELECT revision,data,updated_at FROM family_nile_saves WHERE profile_id=?',p.id);
@@ -97,6 +109,7 @@ export async function handleNile({req,url,route,site,db,t,ip,rate,salt,canonical
        typeof b.mutationId!=='string'||!idRx.test(b.mutationId)||!plain(data)||data.version!==1||
        !Object.hasOwn(data,'core')||(data.core!==null&&!plain(data.core))||!plain(data.all)||
        Object.keys(data).length!==3)error(400,'Invalid Nile City save.');
+    const applied=await validateReceipt(db,p,data.all?.house?.studyCredits,sign,equal,error);
     const encoded=JSON.stringify(data);
     if(new TextEncoder().encode(encoded).byteLength>NILE_MAX_BYTES)error(413,'Nile City save exceeds 512 KiB. Keep or export your local save.');
     await rate('nile-save:'+p.id,120,60);
@@ -108,7 +121,7 @@ export async function handleNile({req,url,route,site,db,t,ip,rate,salt,canonical
     const next=b.baseRevision+1;
     const result=b.baseRevision===0
       ? await db.run('INSERT OR IGNORE INTO family_nile_saves(profile_id,revision,data,mutation_id,updated_at) SELECT ?,1,?,?,? WHERE '+live,p.id,encoded,b.mutationId,t,...guard)
-      : await db.run('UPDATE family_nile_saves SET revision=?,data=?,mutation_id=?,updated_at=? WHERE profile_id=? AND revision=? AND mutation_id<>? AND '+live,next,encoded,b.mutationId,t,p.id,b.baseRevision,b.mutationId,...guard);
+      : await db.run("UPDATE family_nile_saves SET revision=?,data=?,mutation_id=?,updated_at=? WHERE profile_id=? AND revision=? AND mutation_id<>? AND COALESCE(json_extract(data,'$.all.house.studyCredits.total'),0)<=? AND "+live,next,encoded,b.mutationId,t,p.id,b.baseRevision,b.mutationId,applied,...guard);
     if(result.meta.changes===1)return respond({ok:true,revision:next,updatedAt:t});
     const active=await db.first('SELECT digest FROM family_nile_sessions WHERE digest=? AND profile_id=? AND site=? AND expires>?',...guard);
     if(!active)error(401,'Sign in to continue.');

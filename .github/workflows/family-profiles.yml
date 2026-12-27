@@ -44,6 +44,8 @@ jobs:
           node-version: '24'
       - run: node tools/family/test-api.mjs
       - run: node tools/family/test-nile-api.mjs
+      - run: node tools/family/test-study-rewards.mjs
+      - run: node tools/family/test-reward-catalog.mjs
       - name: Staged static family asset privacy check
         env:
           OUTPUT_PRIVACY_TERMS: ${{ secrets.OUTPUT_PRIVACY_TERMS }}
@@ -59,3 +61,33 @@ jobs:
       - run: node tools/family/test-browser.mjs
       - run: node tools/family/test-nile-browser.mjs
       - run: node tools/check/study-homes.mjs
+
+      - name: Fetch exact Nile City reward candidate for isolated integration
+        uses: actions/checkout@v4
+        with:
+          repository: Omargamal7/nile-city
+          ref: f15329b6e054adb8d11481e6e0c6129c1573a714
+          path: _nile_reward_qa
+          filter: blob:none
+          sparse-checkout: |
+            nile/
+            comparison/
+            midterm/
+            !midterm/audio/
+            !midterm/build/
+            !midterm/site/
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+      - name: Build exact source-derived account fixtures
+        working-directory: _nile_reward_qa
+        run: |
+          # Keep every pack audio file needed by the original lite builder.
+          # Do not edit any build assertions or voice/lesson source files.
+          PACK=g5t1 python3 midterm/pilot_small.py
+          PACK=g6t1 python3 midterm/pilot_small.py
+      - name: Both grade real-browser cross-project reward integration
+        run: |
+          node tools/build/stage-pages.mjs --site g5 --out _qa-g5
+          node tools/build/stage-pages.mjs --site g6 --out _qa-g6
+          STUDY_TEST_GRADE=5 HUB_GRADE_TEST_SITE="$PWD/_qa-g5" NILE_GRADE_TEST_HTML="$PWD/_nile_reward_qa/Nile-City-Two-Lessons.html" node tools/family/test-study-rewards-browser.mjs
+          STUDY_TEST_GRADE=6 HUB_GRADE_TEST_SITE="$PWD/_qa-g6" NILE_GRADE_TEST_HTML="$PWD/_nile_reward_qa/midterm/build/g6t1/Nile-City-Two-Lessons.html" node tools/family/test-study-rewards-browser.mjs

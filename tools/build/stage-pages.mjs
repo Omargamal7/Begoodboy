@@ -29,6 +29,32 @@ const practice = {};
 // The published account feature supports the two verified score-store formats.
 // Do not infer answers/accuracy from unscored activities or other page engines.
 const familyCatalog = { version: 1, routes: [], scored: {} };
+const rewardCatalog = { version: 1, scored: {} };
+function rewardItem(rel,q,n) {
+  if (!Number.isInteger(q.answer)||q.answer<0||q.answer>=n||!Number.isInteger(n)||n<2||n>100) return;
+  (rewardCatalog.scored[rel]??={})[q.id]=[n,q.answer];
+}
+function enableRewards(html,rel) {
+  const d=familyCatalog.scored[rel],allowed=rewardCatalog.scored[rel];
+  if (!d||!allowed) return html;
+  // Only answer-key eligible question IDs can ever create a reward marker.
+  // A template change that loses its exact checked first-write hook fails the
+  // staged child build rather than silently omitting or mis-keying rewards.
+  const ids=Object.keys(allowed),keys=d.type==='basic'?ids.map(id=>d.questions[id].index):ids;
+  const encoded='/*BGB_REWARD_IDS_V1*/'+JSON.stringify(keys);
+  let before,after;
+  if(d.type==='explained'){
+    before='store.first[q.id]={c:chosen,ok:right}';after='store.first[q.id]={c:chosen,ok:right,rewardV:'+encoded+'.includes(q.id)?1:undefined}';
+  }else if(d.type==='revision'){
+    before='st.answers[it.id]={choice:choice,correct:ok,first:first,retry:false};';after='st.answers[it.id]={choice:choice,correct:ok,first:first,retry:false,firstChoice:prev.first===undefined?choice:prev.firstChoice,rewardV:prev.first===undefined?('+encoded+'.includes(it.id)?1:undefined):prev.rewardV};';
+  }else if(d.type==='basic'){
+    before='first[i]={prompt:q.prompt,right}';after='first[i]={prompt:q.prompt,right,choice:Number(e.target.dataset.answer),rewardV:'+encoded+'.includes(String(i))?1:undefined}';
+  }else throw Error('Unknown eligible reward renderer: '+rel);
+  if(html.split(before).length!==2)throw Error('Expected exactly one first-attempt reward hook: '+rel+' ('+d.type+')');
+  const result=html.replace(before,after);
+  if(result.split('/*BGB_REWARD_IDS_V1*/').length!==2)throw Error('Unexpected reward hook count: '+rel);
+  return result;
+}
 function familyRoute(rel) {
   return /^grade-[56]\/[a-z0-9-]+\/(?:packs|assessments)\/[a-zA-Z0-9_./-]+\.html$/.test(rel);
 }
@@ -44,7 +70,7 @@ function readScoreCatalog(rel, html) {
       if (d.key !== 'begoodboy:explained:' + rel || !Array.isArray(d.tabs)) return;
       for (const t of d.tabs) for (const q of t.quiz || []) {
         if (['mcq','tf'].includes(q.type) && Number.isInteger(q.answer) && /^[-\w]{1,120}$/.test(q.id) &&
-            !['__proto__','constructor','prototype'].includes(q.id)) questions[q.id] = { topic: String(t.title || '').slice(0,90) };
+            !['__proto__','constructor','prototype'].includes(q.id)) {questions[q.id] = { topic: String(t.title || '').slice(0,90) }; rewardItem(rel,q,q.options?.length);}
       }
       if (Object.keys(questions).length) familyCatalog.scored[rel] = { type:'explained',key:d.key,questions };
     } else if (revision) {
@@ -52,7 +78,7 @@ function readScoreCatalog(rel, html) {
       if (typeof d.meta?.storageKey !== 'string' || !Array.isArray(d.parts)) return;
       for (const t of d.parts) for (const q of t.items || []) {
         if (q.type !== 'think' && Number.isInteger(q.answer) && /^[-\w]{1,120}$/.test(q.id) &&
-            !['__proto__','constructor','prototype'].includes(q.id)) questions[q.id] = { topic: String(t.title || '').slice(0,90),answer:q.answer };
+            !['__proto__','constructor','prototype'].includes(q.id)) {questions[q.id] = { topic: String(t.title || '').slice(0,90),answer:q.answer }; if(['mcq','tf'].includes(q.type)) rewardItem(rel,q,q.type==='tf'?2:q.options?.length);}
       }
       if (Object.keys(questions).length) familyCatalog.scored[rel] = { type:'revision',key:d.meta.storageKey,questions };
     } else if (basic && html.includes("first[i]={prompt:q.prompt,right}")) {
@@ -61,7 +87,7 @@ function readScoreCatalog(rel, html) {
       for (const [i,q] of items.entries()) {
         if (!['mcq','tf'].includes(q.type) || !Number.isInteger(q.answer) || typeof q.prompt!=='string') continue;
         const id=i+'-'+createHash('sha256').update(q.prompt).digest('hex').slice(0,16);
-        questions[id]={index:String(i),prompt:q.prompt,topic:String(q.topic || q.section || rel.split('/')[1]).slice(0,90)};
+        questions[id]={index:String(i),prompt:q.prompt,topic:String(q.topic || q.section || rel.split('/')[1]).slice(0,90)}; rewardItem(rel,{...q,id},q.type==='tf'?2:q.options?.length);
       }
       if (Object.keys(questions).length) familyCatalog.scored[rel]={type:'basic',key,questions};
 
@@ -232,7 +258,7 @@ for (const rel of tracked.filter(isWebFile)) {
   if (rel.endsWith('.html')) {
     const orig = fs.readFileSync(rel, 'utf8');
     let updated = rewriteSourcesHref(orig, rel);
-    if (hasHub) readScoreCatalog(rel, orig);
+    if (hasHub) {readScoreCatalog(rel, orig); if(child) updated=enableRewards(updated,rel);}
     if (hasHub && /^grade-[56]\//.test(rel)) {
       updated = enableRounds(updated, rel);
       if (site === 'github') updated = updated.replace(/(href=["'](?:\.\.\/)+)index\.html(?=["'#?])/gi, '$1g' + rel[6] + '.html');
@@ -276,6 +302,7 @@ if (hasHub) {
   // Catalogue is derived from the exact staged score IDs, no personal data.
   fs.mkdirSync(path.join(outDir, 'app/family'), {recursive:true});
   writeHome('app/family/catalog.json', JSON.stringify(familyCatalog));
+  if(child) writeHome('app/family/reward-catalog.json', JSON.stringify(rewardCatalog));
   // Only API requests invoke Functions; static lesson loads remain free.
   if (site !== 'github') writeHome('_routes.json', JSON.stringify({version:1,include:['/api/family/*'],exclude:[]}));
 }
