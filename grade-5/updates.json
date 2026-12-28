@@ -3,6 +3,24 @@
   "academicYear": "2026-2027",
   "announcements": [
     {
+      "id": "464380779015740017",
+      "course": "Prim5 A English AL",
+      "subject": "english",
+      "title": "Extra Vocabulary Revision",
+      "description": "Extra Vocabulary Revision",
+      "publishedAt": "2026-12-28T17:55:48.680Z",
+      "updatedAt": "2026-12-28T17:55:48.680Z",
+      "attachments": [
+        {
+          "id": "464381457184374471",
+          "name": "Grade 5 Vocabulary Revision Sheet (1)",
+          "mimeType": "application/pdf",
+          "pdfStatus": "archived",
+          "sourcePath": "grade-5/english/toddle/worksheets/Grade 5 Vocabulary Revision Sheet (1)_374471.pdf"
+        }
+      ]
+    },
+    {
       "id": "463288304767375217",
       "course": "Prim5 A English AL",
       "subject": "english",
@@ -1304,6 +1322,24 @@
       "title": "Prim5 A English AL",
       "classAnnouncements": [
         {
+          "id": "464380779015740017",
+          "course": "Prim5 A English AL",
+          "subject": "english",
+          "title": "Extra Vocabulary Revision",
+          "description": "Extra Vocabulary Revision",
+          "publishedAt": "2026-12-28T17:55:48.680Z",
+          "updatedAt": "2026-12-28T17:55:48.680Z",
+          "attachments": [
+            {
+              "id": "464381457184374471",
+              "name": "Grade 5 Vocabulary Revision Sheet (1)",
+              "mimeType": "application/pdf",
+              "pdfStatus": "archived",
+              "sourcePath": "grade-5/english/toddle/worksheets/Grade 5 Vocabulary Revision Sheet (1)_374471.pdf"
+            }
+          ]
+        },
+        {
           "id": "463288304767375217",
           "course": "Prim5 A English AL",
           "subject": "english",
@@ -1507,6 +1543,30 @@
           "depth": 1,
           "parentId": null,
           "title": "Wonders"
+        },
+        {
+          "id": "464384596843208079",
+          "type": "FILE",
+          "depth": 2,
+          "parentId": "428776553590069089",
+          "title": "Grade 5 Vocabulary Revision Sheet (1)- Model Answers",
+          "mimeType": "application/pdf",
+          "fileName": "Grade 5 Vocabulary Revision Sheet (1)- Model Answers",
+          "attachmentId": "464384596125990762",
+          "pdfStatus": "archived",
+          "sourcePath": "grade-5/english/toddle/model-answers/Grade 5 Vocabulary Revision Sheet (1)- Model Answers_990762.pdf"
+        },
+        {
+          "id": "464384596847402384",
+          "type": "FILE",
+          "depth": 2,
+          "parentId": "428776553590069089",
+          "title": "Grade 5 Vocabulary Revision Sheet (1)",
+          "mimeType": "application/pdf",
+          "fileName": "Grade 5 Vocabulary Revision Sheet (1)",
+          "attachmentId": "464384596125990761",
+          "pdfStatus": "existing",
+          "sourcePath": "grade-5/english/toddle/worksheets/Grade 5 Vocabulary Revision Sheet (1)_374471.pdf"
         },
         {
           "id": "429048910250550292",
@@ -3080,5 +3140,5 @@
       ]
     }
   ],
-  "syncedAt": "2026-12-27T10:13:55Z"
+  "syncedAt": "2026-12-28T18:13:55Z"
 }

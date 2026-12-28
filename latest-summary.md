@@ -38,6 +38,7 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 
 ## GRADE-5
 ### Recent Class Announcements
+- **2026-12-28 · english** — Extra Vocabulary Revision ([PDF](grade-5/english/toddle/worksheets/Grade 5 Vocabulary Revision Sheet (1)_374471.pdf))
 - **2026-12-25 · english** — Re: Upcoming A Level Mid Year Exams ([PDF](grade-5/english/toddle/announcements/2026-12/Grade 5 Mid Year Revision Sheet_773339.pdf))
 - **2026-12-24 · science** — Weekly Material Covered
 - **2026-12-24 · social-studies** — دراسات اجتماعية
@@ -49,7 +50,6 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 - **2026-12-16 · arabic** — تم تحميل مراجعات الفصل الدراسي الأول لمادة اللغة العربية والدين
 - **2026-12-15 · social-studies** — دراسات اجتماعية
 - **2026-12-15 · social-studies** — دراسات اجتماعية
-- **2026-12-13 · mathematics** — Weekly quiz 14 December
 
 ### Attachments Not Saved (file type not archived)
 - **english** — Unit 1 Week 1 Finding a Way (audio/mpeg)
@@ -63,7 +63,7 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 ### Course Plan Item Counts
 - **prim5 A Arabic**: 33 items
 - **prim5 A Computer**: 21 items
-- **Prim5 A English AL**: 74 items
+- **Prim5 A English AL**: 76 items
 - **prim5 A English OL**: 4 items
 - **prim5 A German**: 19 items
 - **prim5 A Mathematics**: 0 items
