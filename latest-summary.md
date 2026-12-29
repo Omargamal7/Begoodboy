@@ -4,6 +4,7 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 
 ## GRADE-6
 ### Recent Class Announcements
+- **2026-12-29 · science** — Reading parts
 - **2026-12-25 · english** — Re: Upcoming A Level Exams
 - **2026-12-24 · social-studies** — الاسبوع الخامس عشر / الصف السادس / دراسات اجتماعية
 - **2026-12-24 · science** — Weekly material covered
@@ -15,7 +16,6 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 - **2026-12-15 · english** — English HW for Tomorrow
 - **2026-12-14 · mathematics** — Homework Binder Check – Class 6G
 - **2026-12-12 · mathematics** — Weekly quiz 14 December
-- **2026-12-10 · science** — Weekly material covered
 
 ### Attachments Not Saved (file type not archived)
 - **english** — Crossing the Creek (video/mp4)
