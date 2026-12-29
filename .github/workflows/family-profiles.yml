@@ -51,6 +51,7 @@ jobs:
       - run: node tools/family/test-exam-history.mjs
       - run: node tools/family/test-exam-enrollment.mjs
       - run: node tools/family/test-exam-writing-gate.mjs
+      - run: node tools/family/test-writing-submission.mjs
       - run: node tools/family/test-exam-manifest.mjs
       - name: Staged static family asset privacy check
         env:
@@ -67,6 +68,7 @@ jobs:
       - run: node tools/family/test-browser.mjs
       - run: node tools/family/test-exam-release-browser.mjs
       - run: node tools/family/test-exam-history-browser.mjs
+      - run: node tools/family/test-writing-submission-browser.mjs
       - run: node tools/family/test-nile-browser.mjs
       - run: node tools/check/study-homes.mjs
 

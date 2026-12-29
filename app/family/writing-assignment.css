@@ -1,0 +1,38 @@
+/* Isolated, high-contrast private assignment; no global theme overrides. */
+.private-writing-page{margin:0;background:#10192b;color:#f0f5ff;font:1.05rem/1.65 system-ui,sans-serif;color-scheme:dark}
+#private-writing-main{max-width:48rem;margin:auto;padding:1rem}
+#private-writing-main h1{font-size:clamp(1.7rem,5vw,2.25rem);line-height:1.2;margin:.7rem 0}
+#private-writing-main a,.writing-assignment a{color:#9dbdff}
+.writing-assignment,#writing-submission{box-sizing:border-box;background:#192740;color:#f0f5ff;border:2px solid #ffc553;border-radius:1rem;padding:1rem;margin:1rem 0;overflow-wrap:anywhere}
+.writing-assignment{position:relative;width:calc(100% - 1.4rem);max-width:48rem;margin:.7rem auto}
+.writing-assignment h2,#writing-submission h2{font-size:1.3rem;line-height:1.3;color:#f0f5ff;margin:.3rem 0 .6rem}
+.writing-assignment p,#writing-submission p{margin:.5rem 0;color:#f0f5ff}
+.writing-assignment .writing-urgent{font-size:.85rem;letter-spacing:.06em;font-weight:800;color:#ffc553}
+.writing-assignment[data-status=pending]{border-color:#9dbdff}
+.writing-assignment[data-status=reviewed]{border-color:#91edc5}
+.writing-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem}
+.writing-action,.writing-assignment a.writing-action{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;min-height:46px;min-width:44px;padding:.55rem .8rem;border:1px solid #b4c5df;border-radius:.65rem;background:#243b65;color:#f0f5ff;font:inherit;font-weight:700;text-decoration:none;cursor:pointer;overflow-wrap:anywhere}
+.writing-action.primary,.writing-assignment a.writing-action.primary{background:#ffc553;color:#10192b;border-color:#ffc553}
+.writing-action:disabled{opacity:.68;cursor:not-allowed}
+.writing-assignment a:focus-visible,#writing-submission button:focus-visible,#writing-submission input:focus-visible,#writing-submission a:focus-visible,.private-writing-nav a:focus-visible{outline:3px solid #ffc553;outline-offset:3px}
+#writing-submission[hidden]{display:none!important}
+.writing-instructions,.writing-feedback,.writing-status-box{background:#243b65;border:1px solid #b4c5df;border-radius:.7rem;padding:.8rem;margin:.9rem 0}
+.writing-feedback{white-space:pre-wrap;color:#f0f5ff;overflow-wrap:anywhere}
+.writing-status-note{color:#b4c5df!important}
+.writing-error{color:#ffd3a0!important;font-weight:650}
+.writing-good{color:#91edc5!important;font-weight:700}
+.writing-page-list{display:grid;gap:1rem}
+.writing-photo{border:1px solid #b4c5df;border-radius:.75rem;background:#10192b;padding:.7rem;min-width:0}
+.writing-photo img{display:block;max-width:100%;height:auto;max-height:45vh;object-fit:contain;margin:.5rem auto;background:white;border-radius:.4rem}
+.writing-photo .writing-actions{margin-top:.6rem}
+.writing-photo .writing-actions button{font-size:.9rem}
+.writing-file-label{display:inline-flex;align-items:center;min-height:46px}
+.writing-file-input{position:absolute;clip:rect(0,0,0,0);clip-path:inset(50%);width:1px;height:1px;overflow:hidden;white-space:nowrap}
+.writing-file-input:focus-visible+.writing-action{outline:3px solid #ffc553;outline-offset:3px}
+.writing-check{display:flex;align-items:flex-start;gap:.6rem;min-height:46px;margin:.8rem 0}
+.writing-check input{width:22px;height:22px;flex:0 0 22px;margin-top:.25rem;accent-color:#ffc553}
+.writing-photo-status{color:#b4c5df;font-size:.95rem}
+.writing-submit-feedback{min-height:1.6rem}
+@media(max-width:400px){#private-writing-main{padding:.7rem}.writing-assignment,#writing-submission{padding:.75rem}.writing-actions{gap:.45rem}.writing-action{font-size:.95rem;padding:.45rem .65rem}}
+
+.writing-file-input:disabled+.writing-action{opacity:.65;cursor:not-allowed}

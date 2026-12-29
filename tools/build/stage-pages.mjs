@@ -131,7 +131,12 @@ function readScoreCatalog(rel, html) {
 }
 function attachFamily(html, rel, profileMode) {
   const base = path.posix.relative(path.posix.dirname(rel), 'app/family') || '.';
-  const tags='\n<link rel="stylesheet" href="'+base+'/family.css">\n<script src="'+base+'/family.js" data-family-mode="'+profileMode+'"'+(examVersion&&profileMode!=='github'?' data-exam-version="'+examVersion+'"':'')+'></script>';
+  let tags='\n<link rel="stylesheet" href="'+base+'/family.css">\n<script src="'+base+'/family.js" data-family-mode="'+profileMode+'"'+(examVersion&&profileMode!=='github'?' data-exam-version="'+examVersion+'"':'')+'></script>';
+  // Private writing assignment only on the canonical Grade 5 child deployment.
+  // The UI verifies the fixed child's authenticated API profile before display.
+  if(site==='g5' && profileMode==='g5' && /^(?:index\.html|grade-5\/english\/packs\/(?:exam-eve-paper-2|narrative-repair-studio)\.html|app\/family\/writing-submission\.html)$/.test(rel))
+    tags+='\n<link rel="stylesheet" href="'+base+'/writing-assignment.css">\n<script defer src="'+base+'/writing-assignment.js"></script>';
+
   if (/<head(?:\s[^>]*)?>/i.test(html)) return html.replace(/<head(?:\s[^>]*)?>/i,h=>h+tags);
   // Compact pages rely on an implied head; insert before their first script.
   if (/<html(?:\s[^>]*)?>/i.test(html)) return html.replace(/<html(?:\s[^>]*)?>/i,h=>h+tags);
@@ -149,6 +154,7 @@ const tracked = execFileSync('git', ['ls-files', '-co', '--exclude-standard', '-
 function isWebFile(rel) {
   if (child && (new RegExp('(^|/)grade-?' + other + '(/|$)').test(rel) || rel === 'app/hub/world-' + other + '.webp')) return false;
   if (rel === 'index.html' || rel === '.nojekyll') return true;
+  if (/^app\/family\/writing-(?:assignment\.(?:css|js)|submission\.html)$/.test(rel)) return site==='g5';
   if (rel.startsWith('app/')) {
     return !/\.(pdf|zip|docx?|pptx?|mp4|m4a|mp3)$/i.test(rel);
   }
