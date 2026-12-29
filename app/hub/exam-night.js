@@ -1,7 +1,7 @@
 // Exam routes opt in explicitly. This never changes a pack's saved theme or the hub preference.
 (() => {
   const params = new URLSearchParams(location.search);
-  const isChecklist = /\/exam-eve-paper-[12]\.html$/.test(location.pathname);
+  const isChecklist = /\/exam-eve-paper-[12](?:\.html)?\/?$/.test(location.pathname);
   if (!isChecklist && !['dark','light'].includes(params.get('theme'))) return;
   const root = document.documentElement;
   let mode = params.get('theme') === 'light' ? 'light' : 'dark';
@@ -23,7 +23,7 @@
     document.addEventListener('click', e => {
       const target = e.target.closest('a[href]'); if (!target) return;
       const url = new URL(target.href, location.href);
-      if (url.origin !== location.origin || !/\/(?:mid-year-explained|mid-year-reading-vocabulary|mid-year-nonfiction-reading|mid-year-grammar-revision|paper-1-apply|exam-eve-paper-[12])\.html$/.test(url.pathname)) return;
+      if (url.origin !== location.origin || !/\/(?:mid-year-explained|mid-year-reading-vocabulary|mid-year-nonfiction-reading|mid-year-grammar-revision|paper-1-apply|exam-eve-paper-[12])(?:\.html)?\/?$/.test(url.pathname)) return;
       url.searchParams.set('theme', mode); target.href = url.href;
     }, true);
   });

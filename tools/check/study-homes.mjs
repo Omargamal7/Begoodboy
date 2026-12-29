@@ -26,10 +26,14 @@ try {
   }
   browser = await chromium.launch({executablePath:process.env.CHROMIUM || undefined});
   const ctx = await browser.newContext({hasTouch:true, isMobile:true, reducedMotion:'reduce'});
+  let cleanExamRoutes = false;
   await ctx.route('**/*', async route => {
     const url = new URL(route.request().url());
     const host = builds.find(site => url.origin + '/' === base(site));
-    const local = host && path.join(dir, host, decodeURIComponent(url.pathname.slice(1)) || 'index.html');
+    let local = host && path.join(dir, host, decodeURIComponent(url.pathname.slice(1)) || 'index.html');
+    // Cloudflare Pages canonicalizes these .html paths to clean URLs; serve
+    // the exact staged artifact when the browser requests that canonical URL.
+    if (cleanExamRoutes && host && /\/grade-[56]\/english\/packs\/(?:exam-eve-paper-[12]|mid-year-explained|mid-year-reading-vocabulary|mid-year-nonfiction-reading|mid-year-grammar-revision|paper-1-apply)$/.test(url.pathname)) local += '.html';
     if (!local || !fs.existsSync(local)) {
       errors.push(url.href);
       return route.abort();
@@ -191,6 +195,28 @@ try {
   await p.waitForSelector('#app #sit-1');
   await p.goto(base('g5')+'#grade6-science-t1-l1');
   assert(!await p.isVisible('#app #sit-1'));
+  // The deployed child Pages redirect .html to extensionless paths.
+  cleanExamRoutes = true;
+  for (const n of [5,6]) {
+    const checklist = base('g'+n)+'grade-'+n+'/english/packs/exam-eve-paper-'+(n===5?2:1);
+    await p.goto(checklist);
+    await p.waitForURL(checklist);
+    assert.equal(await p.evaluate(()=>document.documentElement.dataset.examTheme),'dark');
+    assert.equal(await p.evaluate(()=>getComputedStyle(document.body).backgroundColor),'rgb(16, 25, 43)');
+    await tap('#exam-theme-toggle');
+    assert.equal(await p.evaluate(()=>document.documentElement.dataset.examTheme),'light');
+    const routeName = n===5?'mid-year-reading-vocabulary':'mid-year-nonfiction-reading';
+    const link=p.locator('.task a[href*="'+routeName+'"]').first();
+    await link.evaluate(a=>{const u=new URL(a.href);u.pathname=u.pathname.replace(/\.html$/,'');a.href=u.href;});
+    const [opened] = await Promise.all([p.waitForEvent('popup'),link.tap()]);
+    await opened.waitForURL(u=>u.pathname.endsWith('/'+routeName));
+    assert.equal(new URL(opened.url()).searchParams.get('theme'),'light');
+    assert.equal(await opened.evaluate(()=>document.documentElement.dataset.examTheme),'light');
+    await opened.close();
+    await p.goto(checklist+'?theme=dark');
+    assert.equal(await p.evaluate(()=>document.documentElement.dataset.examTheme),'dark');
+  }
+  console.log('Both Cloudflare clean exam URLs default dark; light choice survives clean-link navigation.');
   assert.deepEqual(errors,[]);
   console.log('Four builds, six viewports, site separation, practice, recovery and binder routes passed.');
 } finally {
