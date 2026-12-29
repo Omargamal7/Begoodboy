@@ -60,6 +60,7 @@ try {
       assert.equal(await p.evaluate(() => Object.keys(window.LESSONS).every(k => k.startsWith('grade'+document.documentElement.dataset.site.slice(-1)))), true);
       assert.equal(await text('#quick-title').then(normalize),paperTitle(n,true));
       assert.match(await text('#quick-due'), /Wednesday 30 Dec/i);
+      assert.equal(new URL(await p.locator('#quick-go').getAttribute('href'), base('g'+n)).searchParams.get('theme'),'dark');
       if (width <= 820) await tap('.schedule h2 button');
       assert(await p.isVisible('.exam-tile .first'));
       const exams = await p.locator('.exam-tile').evaluateAll(tiles => tiles.map(t => [
@@ -77,7 +78,8 @@ try {
           await p.reload();
           assert.equal(await text('#quick-title').then(normalize),paperTitle(n,false));
           assert.match(await text('#quick-due'), /Monday 4 Jan/i);
-          const [file, ids] = (await p.locator('#quick-go').getAttribute('href')).split('?quick=');
+          const quick = new URL(await p.locator('#quick-go').getAttribute('href'), base('g'+n));
+          const file=quick.pathname.slice(1), ids=quick.searchParams.get('quick');
           assert.equal(file,'grade-'+n+'/english/packs/mid-year-explained.html');
           const data=JSON.parse(fs.readFileSync(path.join(dir,'g'+n,file),'utf8').match(/var DATA=(.+);\r?\n/)[1]);
           const allowed=paperTopics[n][n===5?1:2];
@@ -137,7 +139,8 @@ try {
       await p.selectOption('#quick-pick', String(i));
       const choice = await text('#quick-title');
       const file = await p.locator('#quick-go').getAttribute('href');
-      const [rel, ids] = file.split('?quick=');
+      const quick = new URL(file, base('github'));
+      const rel=quick.pathname.slice(1), ids=quick.searchParams.get('quick');
       const html = fs.readFileSync(path.join(dir,'github',rel),'utf8');
       const data = JSON.parse(html.match(/var DATA=(.+);\r?\n/)[1]);
       const questions = ids.split(',').map(id => {

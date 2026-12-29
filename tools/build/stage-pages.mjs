@@ -261,6 +261,29 @@ for (const rel of tracked.filter(isWebFile)) {
     if (hasHub) {readScoreCatalog(rel, orig); if(child) updated=enableRewards(updated,rel);}
     if (hasHub && /^grade-[56]\//.test(rel)) {
       updated = enableRounds(updated, rel);
+      // Per-question accessibility for the exam practice renderers; canonical
+      // question data, first-choice hooks and reward catalogue remain untouched.
+      if (/^grade-[56]\/english\/packs\/(?:mid-year-explained|mid-year-reading-vocabulary|mid-year-nonfiction-reading|mid-year-grammar-revision|paper-1-apply|paper-1-nonfiction-selection-2|vocabulary-final-revision)\.html$/.test(rel)) {
+        const readAssets='<link rel="stylesheet" href="../../../app/hub/exam-read.css"><script defer src="../../../app/hub/exam-read.js"></script>';
+        updated=/<\/head>/i.test(updated)?updated.replace(/<\/head>/i,readAssets+'</head>'):updated.replace(/<\/style>/i,'</style>'+readAssets);
+        if (rel.endsWith('/mid-year-explained.html')) {
+          const readHook='nav.appendChild(readq);';
+          if (updated.split(readHook).length!==2) throw Error('Missing English read-aloud hook: '+rel);
+          updated=updated.replace(readHook,'readq.className="exam-read-question";box.insertBefore(readq,opts);');
+        }
+
+      }
+      // Only exam-linked English routes opt in to the common night palette.
+      if (/^grade-[56]\/english\/packs\/(?:mid-year-explained|mid-year-reading-vocabulary|mid-year-nonfiction-reading|mid-year-grammar-revision|paper-1-apply)\.html$/.test(rel)) {
+        const assets='<link rel="stylesheet" href="../../../app/hub/exam-night.css"><script src="../../../app/hub/exam-night.js"></script>';
+        updated=/<\/head>/i.test(updated)?updated.replace(/<\/head>/i,assets+'</head>'):updated.replace(/<\/style>/i,'</style>'+assets);
+        if(rel.endsWith('/mid-year-explained.html')) {
+          const old='function applyTheme(){document.body.classList.toggle("dark",store.theme==="dark");themeBtn.textContent=store.theme==="dark"?"Switch to light colours":"Switch to dark colours";}';
+          const handler='themeBtn.addEventListener("click",function(){store.theme=store.theme==="dark"?"light":"dark";save();applyTheme();});';
+          if(!updated.includes(old)||!updated.includes(handler))throw Error('Exam theme hook missing: '+rel);
+          updated=updated.replace(old,'function applyTheme(){var dark=(window.ExamNight?window.ExamNight.mode:store.theme)==="dark";document.body.classList.toggle("dark",dark);themeBtn.textContent=dark?"Switch to light colours":"Switch to dark colours";}').replace(handler,'themeBtn.addEventListener("click",function(){if(window.ExamNight){window.ExamNight.toggle();}else{store.theme=store.theme==="dark"?"light":"dark";save();}applyTheme();});');
+        }
+      }
       if (/^grade-[56]\/english\/packs\/mid-year-explained\.html$/.test(rel)) {
         const hook='show(Math.min(store.tab||0,total-1),false);';
         if (!updated.includes(hook)) throw Error('Missing paper-tab hook: '+rel);

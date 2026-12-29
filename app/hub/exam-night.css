@@ -1,0 +1,18 @@
+/* Exact Study Hub dark palette, scoped only to an exam route opting in. */
+html[data-exam-theme="dark"]{color-scheme:dark;--exam-bg:#10192b;--exam-card:#192740;--exam-ink:#f0f5ff;--exam-muted:#b4c5df;--exam-line:#334667;--exam-link:#9dbdff;--exam-soft:#243b65;--exam-focus:#ffc553;--bg:var(--exam-bg);--card:var(--exam-card);--ink:var(--exam-ink);--accent:var(--exam-link);--line:var(--exam-line);--soft:var(--exam-soft)}
+html[data-exam-theme="dark"] body{--bg:var(--exam-bg);--card:var(--exam-card);--ink:var(--exam-ink);--muted:var(--exam-muted);--line:var(--exam-line);--accent:var(--exam-link);--accent-ink:#10192b;--ex:var(--exam-soft);--focus:var(--exam-focus);background:var(--exam-bg);color:var(--exam-ink)}
+html[data-exam-theme="dark"] body :where(section,details,fieldset,article,.card,.task,.progress){background-color:var(--exam-card);border-color:var(--exam-line);color:var(--exam-ink)}
+html[data-exam-theme="dark"] body :where(a,.task a,.nav){color:var(--exam-link)}
+html[data-exam-theme="dark"] body :where(button,textarea,input:not([type="checkbox"]):not([type="radio"]),select){background-color:var(--exam-card);color:var(--exam-ink);border-color:var(--exam-line)}
+html[data-exam-theme="dark"] body :where(.note,.kw,.task.done){background-color:var(--exam-soft);border-color:var(--exam-line);color:var(--exam-ink)}
+html[data-exam-theme="dark"] body :where(.hero){background:var(--exam-card);color:var(--exam-ink);border:1px solid var(--exam-line)}
+html[data-exam-theme="dark"] body :where(.detail,.muted,footer,#check-status,.reading-source-note){color:var(--exam-muted)}
+html[data-exam-theme="dark"] body :where(.date){color:#72ebd3}
+html[data-exam-theme="dark"] body :where(button.primary,button[aria-selected="true"], [role="tab"][aria-selected="true"]){background:var(--exam-link);color:var(--exam-bg)}
+html[data-exam-theme="dark"] body :where(.task a){background:var(--exam-soft);border-color:var(--exam-line)}
+html[data-exam-theme="dark"] body :where(progress,input[type="checkbox"]){accent-color:var(--exam-link)}
+html[data-exam-theme="dark"] body :where(a,button,input,summary,textarea,select):focus-visible{outline:3px solid var(--exam-focus);outline-offset:3px}
+html[data-exam-theme="light"]{color-scheme:light;--bg:#edf3f6;--card:#fff;--ink:#182b3a;--accent:#08746d;--line:#d3e0e8;--soft:#e9f7f4}
+html[data-exam-theme] #exam-theme-toggle{font:inherit;font-weight:700;cursor:pointer;min-height:44px;padding:.45rem .8rem;border:1px solid currentColor;border-radius:.65rem;margin:.4rem 0}
+html[data-exam-theme="dark"]{background:var(--exam-bg)}
+html[data-exam-theme="dark"] #bgb-family{background:var(--exam-card);color:var(--exam-ink);border-color:var(--exam-line)}

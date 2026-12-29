@@ -158,7 +158,7 @@
     const go = $('quick-go');
     go.textContent = p.resume ? 'Resume · ' + (p.at + 1) + ' of ' + p.ids.length :
       (p.missed ? 'Retry first · ' : 'Start ') + p.ids.length + (p.ids.length === 1 ? ' question' : ' questions');
-    go.href = p.url + '?quick=' + p.ids.join(',');
+    go.href = p.url + '?quick=' + p.ids.join(',') + (p.exam?.date==='2026-12-30' ? '&theme=dark' : '');
     go.setAttribute('aria-label', go.textContent + ' · ' + p.title);
   }
   pick.onchange = () => { selected = Number(pick.value); show(); };
