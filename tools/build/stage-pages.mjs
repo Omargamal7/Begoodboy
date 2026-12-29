@@ -131,7 +131,7 @@ function readScoreCatalog(rel, html) {
 }
 function attachFamily(html, rel, profileMode) {
   const base = path.posix.relative(path.posix.dirname(rel), 'app/family') || '.';
-  const tags='\n<link rel="stylesheet" href="'+base+'/family.css">\n<script src="'+base+'/family.js" data-family-mode="'+profileMode+'"'+(profileMode==='github'?'':' data-exam-version="'+examVersion+'"')+'></script>';
+  const tags='\n<link rel="stylesheet" href="'+base+'/family.css">\n<script src="'+base+'/family.js" data-family-mode="'+profileMode+'"'+(examVersion&&profileMode!=='github'?' data-exam-version="'+examVersion+'"':'')+'></script>';
   if (/<head(?:\s[^>]*)?>/i.test(html)) return html.replace(/<head(?:\s[^>]*)?>/i,h=>h+tags);
   // Compact pages rely on an implied head; insert before their first script.
   if (/<html(?:\s[^>]*)?>/i.test(html)) return html.replace(/<html(?:\s[^>]*)?>/i,h=>h+tags);
