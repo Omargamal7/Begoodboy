@@ -114,6 +114,9 @@
     '<div class="quick-actions"><a id="quick-go"></a>' +
     '<label>Change <span aria-hidden="true">⌄</span><select id="quick-pick" aria-label="Change practice subject"></select></label></div>';
   $('profile-strip').append(focus);
+  // Move the imminent paper checklist into the prominent quick-practice area.
+  const checklist = exams.find(e => e.date >= day() && e.tile.querySelector('.exam-checklist-link'))?.tile.querySelector('.exam-checklist-link');
+  if (checklist) { checklist.classList.add('quick-checklist'); focus.before(checklist); }
   const pick = $('quick-pick');
   packs.forEach((p, i) => pick.add(new Option(p.title, String(i))));
 
