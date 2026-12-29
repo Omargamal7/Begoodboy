@@ -339,7 +339,16 @@ function mount(){
   try{const c=await cat(),prior=records(c,pref(profile.id)),remote=await loadCloud(profile.id);hydrate(c,profile.id,remote);await pullProgress(profile.id);const unsent=prior.filter(eligibleUnsent);if(unsent.length)await upload(unsent,profile.id);if(atHome)taskView(await api('tasks?profile='+encodeURIComponent(profile.id)));try{const r=await api('rewards?profile='+encodeURIComponent(profile.id));if(r.available)showStudyRewards(r.total,r.rewardPolicy??null);}catch{}msg(rewardHeld.size?rewardHoldMessage:'Cloud profile ready.',!!rewardHeld.size);}catch(e){msg('Local study available; cloud sync will retry.',true);}schedule();
  }).catch(e=>{if(cached)auth.replaceChildren(h('p',cached.name+' · offline local profile'),btn('Guest / sign out',logout));msg(e.message,true);});
 }
-function activityPath(){const x=location.hash.slice(1);if(atHome&&new RegExp('^grade'+grade+'-[a-z0-9-]+$').test(x))return 'binder:'+x;if(allowed(path))return path;return '';};
+function activityPath(){
+ const x=location.hash.slice(1);
+ if(atHome&&new RegExp('^grade'+grade+'-[a-z0-9-]+$').test(x))return 'binder:'+x;
+ if(allowed(path))return path;
+ // Cloudflare Pages serves the study document under its extensionless URL.
+ // Normalize only a known same-grade catalog route; keep the API and scores
+ // on their existing canonical .html paths.
+ const clean=path+'.html';
+ return allowed(clean)&&catalog?.routes?.includes(clean)?clean:'';
+}
 let inputAt=0,lastActivity=0;
 for(const name of ['pointerdown','keydown','touchstart','scroll'])addEventListener(name,()=>inputAt=Date.now(),{passive:true});
 setInterval(async()=>{if(!profile||!child||profile.role!=='child'||!activityPath()||document.hidden||!navigator.onLine||Date.now()-inputAt>60000||Date.now()-lastActivity<27000)return;lastActivity=Date.now();try{await api('activity',{profile:profile.id,path:activityPath()});}catch(e){}},30000);
