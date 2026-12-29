@@ -45,6 +45,7 @@ jobs:
       - run: node tools/family/test-api.mjs
       - run: node tools/family/test-dashboard-api.mjs
       - run: node tools/family/test-nile-api.mjs
+      - run: node tools/family/test-nile-garden.mjs
       - run: node tools/family/test-study-rewards.mjs
       - run: node tools/family/test-study-rewards-scale.mjs
       - run: node tools/family/test-reward-catalog.mjs
