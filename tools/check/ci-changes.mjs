@@ -82,6 +82,7 @@ const REVISION = new Map(Object.entries({
   'grade-6-computer-2026-12-06-monthly-review': 'grade-6/computer/assessments/2026-12-06-monthly-review.html',
   'grade-6-english-mid-year-grammar-revision': 'grade-6/english/packs/mid-year-grammar-revision.html',
   'grade-6-english-mid-year-nonfiction-reading': 'grade-6/english/packs/mid-year-nonfiction-reading.html',
+  'grade-6-english-mid-year-fiction-reading': 'grade-6/english/packs/mid-year-fiction-reading.html',
   'grade-6-computer-term-1-final-revision': 'grade-6/computer/packs/term-1-final-revision.html',
   'grade-6-science-2026-12-02-monthly-review': 'grade-6/science/assessments/2026-12-02-monthly-review.html',
   'grade-6-science-term-1-review': 'grade-6/science/packs/term-1-review.html',
