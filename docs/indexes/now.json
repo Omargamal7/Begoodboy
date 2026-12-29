@@ -3,37 +3,45 @@
   "weekStart": "2026-12-27",
   "grades": {
     "grade-5": {
-      "lastFeedChange": "2026-12-28T18:13:55Z",
+      "lastFeedChange": "2026-12-29T08:13:51Z",
       "staleWarning": false,
       "newestNote": {
-        "title": "Extra Vocabulary Revision",
-        "date": "2026-12-28T17:55:48.680Z",
+        "title": "Reading Parts",
+        "date": "2026-12-29T07:43:20.554Z",
         "dateSource": "publishedAt",
-        "subject": "english",
-        "fullText": "Extra Vocabulary Revision",
+        "subject": "science",
+        "fullText": "Students are required to study the Science Binder thoroughly for the Mid-Year Examination. Please note that the following pages are for reading only and are not included in the examination: pages 12,13,18,19,31,49 & 54 Thank you The Science Department",
         "docTextPath": "grade-5/updates.json",
         "docTextLine": 10
       },
       "selectionRule": "Newest subject-specific dated academic announcement, otherwise newest observed course batch. Tied course items are listed together. Literal newest feed announcement is in newestDatedAnnouncement.",
       "newestDatedAnnouncement": {
-        "title": "Extra Vocabulary Revision",
-        "date": "2026-12-28T17:55:48.680Z",
+        "title": "Reading Parts",
+        "date": "2026-12-29T07:43:20.554Z",
         "dateSource": "publishedAt",
-        "subject": "english",
-        "fullText": "Extra Vocabulary Revision",
+        "subject": "science",
+        "fullText": "Students are required to study the Science Binder thoroughly for the Mid-Year Examination. Please note that the following pages are for reading only and are not included in the examination: pages 12,13,18,19,31,49 & 54 Thank you The Science Department",
         "docTextPath": "grade-5/updates.json",
         "docTextLine": 10
       },
       "newestDatedAcademicAnnouncement": {
-        "title": "Extra Vocabulary Revision",
-        "date": "2026-12-28T17:55:48.680Z",
+        "title": "Reading Parts",
+        "date": "2026-12-29T07:43:20.554Z",
         "dateSource": "publishedAt",
-        "subject": "english",
-        "fullText": "Extra Vocabulary Revision",
+        "subject": "science",
+        "fullText": "Students are required to study the Science Binder thoroughly for the Mid-Year Examination. Please note that the following pages are for reading only and are not included in the examination: pages 12,13,18,19,31,49 & 54 Thank you The Science Department",
         "docTextPath": "grade-5/updates.json",
         "docTextLine": 10
       },
-      "pendingAssessmentNotices": [],
+      "pendingAssessmentNotices": [
+        {
+          "noticeRef": "grade-5/updates.json",
+          "noticeId": "464589042961390267",
+          "title": "Reading Parts",
+          "scopeSummary": "Students are required to study the Science Binder thoroughly for the Mid-Year Examination. Please note that the following pages are for reading only and are not included in the examination: pages 12,13,18,19,31,49 & 54 Thank you The Science Department",
+          "needsVerification": true
+        }
+      ],
       "skippedLargeAttachments": [],
       "datingLimitation": "Legacy course items lack publication times. Digest order does not establish publication order.",
       "upcomingAssessments": [
@@ -324,7 +332,7 @@
       ]
     },
     "grade-6": {
-      "lastFeedChange": "2026-12-29T07:14:05Z",
+      "lastFeedChange": "2026-12-29T08:13:57Z",
       "staleWarning": false,
       "newestNote": {
         "title": "Reading parts",
@@ -481,19 +489,49 @@
       ],
       "newestObservedCourseNotes": [
         {
-          "title": "اجابة المراجعات الصف السادس",
-          "subject": "Prim6 G Social Studies",
-          "date": "2026-12-28T15:15:53.000Z",
+          "title": "November exam",
+          "subject": "prim6 G Computer",
+          "date": "2026-12-29T08:14:22.000Z",
           "dateSource": "first observed in Git",
-          "sourcePath": "grade-6/social-studies/toddle/model-answers/اجابة المراجعات الصف السادس_370214.pdf",
-          "docTextPath": "grade-6/social-studies/toddle/model-answers/اجابة المراجعات الصف السادس_370214.pdf.md",
-          "docTextLine": 1,
+          "docTextPath": "grade-6/updates.json",
+          "docTextLine": 1459,
           "needsManualSourceUpload": false,
-          "needsVerification": false,
-          "hasExtraction": true
+          "needsVerification": true,
+          "hasExtraction": false
+        },
+        {
+          "title": "H.W &C.W Copybook",
+          "subject": "prim6 G Computer",
+          "date": "2026-12-29T08:14:22.000Z",
+          "dateSource": "first observed in Git",
+          "docTextPath": "grade-6/updates.json",
+          "docTextLine": 1466,
+          "needsManualSourceUpload": false,
+          "needsVerification": true,
+          "hasExtraction": false
         }
       ],
       "recentCourseNotes": [
+        {
+          "title": "November exam",
+          "course": "prim6 G Computer",
+          "date": "2026-12-29T08:14:22.000Z",
+          "docTextPath": "grade-6/updates.json",
+          "docTextLine": 1459,
+          "hasExtraction": false,
+          "needsManualSourceUpload": false,
+          "needsVerification": true
+        },
+        {
+          "title": "H.W &C.W Copybook",
+          "course": "prim6 G Computer",
+          "date": "2026-12-29T08:14:22.000Z",
+          "docTextPath": "grade-6/updates.json",
+          "docTextLine": 1466,
+          "hasExtraction": false,
+          "needsManualSourceUpload": false,
+          "needsVerification": true
+        },
         {
           "title": "اجابة المراجعات الصف السادس",
           "course": "Prim6 G Social Studies",
@@ -577,28 +615,6 @@
           "date": "2026-12-26T13:57:23.000Z",
           "sourcePath": "grade-6/social-studies/toddle/week-12/الثروة الحيوانية و السمكية في الوطن العربي_220129.pdf",
           "docTextPath": "grade-6/social-studies/toddle/week-12/الثروة الحيوانية و السمكية في الوطن العربي_220129.pdf.md",
-          "docTextLine": 1,
-          "hasExtraction": true,
-          "needsManualSourceUpload": false,
-          "needsVerification": true
-        },
-        {
-          "title": "الثروة المعدنية و مصادر الطاقة",
-          "course": "Prim6 G Social Studies",
-          "date": "2026-12-26T13:57:23.000Z",
-          "sourcePath": "grade-6/social-studies/toddle/week-13/الثروة المعدنية و مصادر الطاقة_549744.pdf",
-          "docTextPath": "grade-6/social-studies/toddle/week-13/الثروة المعدنية و مصادر الطاقة_549744.pdf.md",
-          "docTextLine": 1,
-          "hasExtraction": true,
-          "needsManualSourceUpload": false,
-          "needsVerification": true
-        },
-        {
-          "title": "السياحة في الوطن العربي",
-          "course": "Prim6 G Social Studies",
-          "date": "2026-12-26T13:57:23.000Z",
-          "sourcePath": "grade-6/social-studies/toddle/week-14/السياحة في الوطن العربي_499159.pdf",
-          "docTextPath": "grade-6/social-studies/toddle/week-14/السياحة في الوطن العربي_499159.pdf.md",
           "docTextLine": 1,
           "hasExtraction": true,
           "needsManualSourceUpload": false,

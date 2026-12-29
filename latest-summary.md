@@ -28,7 +28,7 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 
 ### Course Plan Item Counts
 - **prim6 G Arabic**: 41 items
-- **prim6 G Computer**: 22 items
+- **prim6 G Computer**: 24 items
 - **Prim6 G English AL**: 77 items
 - **prim6 G English OL**: 3 items
 - **prim6 G Mathematics**: 52 items
@@ -38,6 +38,7 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 
 ## GRADE-5
 ### Recent Class Announcements
+- **2026-12-29 · science** — Reading Parts
 - **2026-12-28 · english** — Extra Vocabulary Revision ([PDF](grade-5/english/toddle/worksheets/Grade 5 Vocabulary Revision Sheet (1)_374471.pdf))
 - **2026-12-25 · english** — Re: Upcoming A Level Mid Year Exams ([PDF](grade-5/english/toddle/announcements/2026-12/Grade 5 Mid Year Revision Sheet_773339.pdf))
 - **2026-12-24 · science** — Weekly Material Covered
@@ -48,7 +49,6 @@ Auto-synced from Toddle (Class Announcements and Course Plans only; school-wide 
 - **2026-12-17 · social-studies** — دراسات اجتماعية
 - **2026-12-17 · english** — Spelling Bee Competition
 - **2026-12-16 · arabic** — تم تحميل مراجعات الفصل الدراسي الأول لمادة اللغة العربية والدين
-- **2026-12-15 · social-studies** — دراسات اجتماعية
 - **2026-12-15 · social-studies** — دراسات اجتماعية
 
 ### Attachments Not Saved (file type not archived)
