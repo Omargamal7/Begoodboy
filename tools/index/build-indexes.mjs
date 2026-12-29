@@ -337,7 +337,9 @@ if(fs.existsSync(indexPath)){
             [school('grade-6/english/B06-grade-6-writing-booklet-first-term-2026-2027.pdf'),'School writing booklet · argumentative essay','School PDF']
           ];
           const resourceLinks=resources.map(([href,title,badge])=>`          <a class="exam-link" href="${escHtml(href)}"><span dir="auto">${escHtml(title)}</span><small>${escHtml(badge)}</small></a>`).join('\n');
-          links=`        <strong class="exam-sub">Study for this paper on 30 December</strong>\n        <span class="exam-links">\n${resourceLinks}\n        </span>\n`+links;
+          const checklist=pack+'exam-eve-paper-'+(grade==='grade-5'?'2':'1')+'.html';
+          if(!pathExists(checklist))throw Error('Missing dated exam checklist '+checklist);
+          links=`        <a class="exam-link exam-checklist-link" href="${escHtml(checklist)}"><span dir="auto">Open complete English exam checklist</span><small>Check off every study task</small></a>\n        <strong class="exam-sub">Study for this paper on 30 December</strong>\n        <span class="exam-links">\n${resourceLinks}\n        </span>\n`+links;
         }
         activeTiles.push(
           `      <div class="exam-tile ${cls}" data-grade-item="${grade}" data-search="${escHtml(search)}">\n`+
