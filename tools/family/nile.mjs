@@ -1,3 +1,4 @@
+import {examAction,examEnrollment} from './exam-bonus.mjs';
 import {rewardReceipt,validateReceipt} from './study-rewards.mjs';
 // Canonical Nile City origin ONLY. No cookie, parent session, or third-party
 // origin can authenticate here. The existing family profile verifier is shared.
@@ -48,7 +49,7 @@ export async function nileRevoke(db,id){
   const ready=await db.first("SELECT name FROM sqlite_master WHERE type='table' AND name='family_nile_sessions'");
   return ready?[db.stmt('DELETE FROM family_nile_sessions WHERE profile_id=?',id)]:[];
 }
-export async function handleNile({req,url,route,site,db,t,ip,rate,salt,canonical,authenticate,registerFriend,profilePublic,random,digest,jsonBody,respond,error,own,isoDay,sign,equal}) {
+export async function handleNile({req,url,route,site,db,t,ip,env,rate,salt,canonical,authenticate,registerFriend,profilePublic,random,digest,jsonBody,respond,error,own,isoDay,sign,equal}) {
   const method=req.method,action=route.slice('nile/'.length);
   if(method==='GET'&&action==='challenge'){
     await rate('challenge:'+ip,90);const n=canonical(url.searchParams.get('name'));
@@ -80,6 +81,8 @@ export async function handleNile({req,url,route,site,db,t,ip,rate,salt,canonical
   const hash=await digest(token);
   const p=await db.first('SELECT p.*,s.expires AS session_expires FROM family_nile_sessions s JOIN family_profiles p ON p.id=s.profile_id WHERE s.digest=? AND s.site=? AND s.expires>? AND p.grade=? AND p.role IN (\'child\',\'friend\')',hash,site,t,site);
   if(!p)error(401,'Sign in to continue.');
+  if(method==='GET'&&action==='exam/enrollment')return respond(await examEnrollment({db,env,p,site,profile:url.searchParams.get('profile'),error,t}));
+  if(method==='POST'&&['exam/answer','exam/claim','exam/status'].includes(action))return respond(await examAction({db,env,p,b:await jsonBody(req),action:action.split('/').at(-1),channel:'nile',sessionHash:hash,site,t,error,sign,rate,receipt:rewardReceipt}));
   if(method==='GET'&&action==='me')return respond({profile:profilePublic(p),expires:p.session_expires});
   if(method==='POST'&&action==='logout'){
     const b=await jsonBody(req);own(p,b.profile);

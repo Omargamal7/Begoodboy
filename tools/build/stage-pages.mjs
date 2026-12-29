@@ -30,6 +30,41 @@ const practice = {};
 // Do not infer answers/accuracy from unscored activities or other page engines.
 const familyCatalog = { version: 1, routes: [], scored: {} };
 const rewardCatalog = { version: 1, scored: {} };
+// Exact question IDs and semantic hashes are pinned to the exam manifest.
+// Hooks collect choices under an immutable version; cloud policy stays disabled
+// separately until compatible deployments are verified.
+// GitHub fallback sparse checkout has no proof modules by design.
+const examSource=site==='github'?null:await import('../family/exam-manifest-source.mjs');
+const examManifest=examSource?JSON.parse(fs.readFileSync('tools/family/exam-manifest.json','utf8')):null;
+const examVersion=examSource?examSource.examManifestVersion(examManifest):null;
+const examGrade=child?examManifest.grades[Number(site[1])]:null;
+const examRows=new Map();
+if(examGrade)for(const t of examGrade.tasks.filter(t=>t.kind==='study')){
+ if(!examRows.has(t.source))examRows.set(t.source,[]);
+ examRows.get(t.source).push(t);
+}
+const examined=new Set();
+function enableExamProof(html,rel,original){
+ const tasks=examRows.get(rel);if(!tasks)return html;
+ const {type,rows}=examSource.examStudyRows(rel,original),ids={};
+ for(const task of tasks){
+  const id=task.task.slice(('study:'+rel+':').length),q=rows[id],award=rewardCatalog.scored[rel]?.[id];
+  if(!q||!award||award[0]!==task.choices||award[1]!==task.answer||
+    examSource.studyQuestionFingerprint(q)!==task.questionSha256)throw Error('Exact exam question changed: '+task.task);
+  const key=type==='basic'?id.split('-')[0]:id;
+  if(Object.hasOwn(ids,key))throw Error('Duplicate exam renderer question: '+task.task);
+  ids[key]=task.task;
+ }
+ let hook,choice,key,decl;
+ if(type==='explained'){hook='var right=chosen===q.answer;';choice='chosen';key='q.id';decl='var';}
+ else if(type==='revision'){hook='var choice=parseInt(sel.value,10),ok=choice===it.answer;';choice='choice';key='it.id';decl='var';}
+ else if(type==='basic'){hook='const right=Number(e.target.dataset.answer)===q.answer;';choice='Number(e.target.dataset.answer)';key='i';decl='const';}
+ else throw Error('Unsupported exam proof renderer '+rel);
+ if(html.split(hook).length!==2)throw Error('Missing exact exam choice hook: '+rel);
+ examined.add(rel);
+ return html.replace(hook,hook+'\n'+decl+' examTask='+JSON.stringify(ids)+'['+key+'];if(examTask)window.bgbExamChoice?.('+JSON.stringify(examGrade.exam)+','+JSON.stringify(examVersion)+',examTask,'+choice+');');
+}
+
 function rewardItem(rel,q,n) {
   if (!Number.isInteger(q.answer)||q.answer<0||q.answer>=n||!Number.isInteger(n)||n<2||n>100) return;
   (rewardCatalog.scored[rel]??={})[q.id]=[n,q.answer];
@@ -96,7 +131,7 @@ function readScoreCatalog(rel, html) {
 }
 function attachFamily(html, rel, profileMode) {
   const base = path.posix.relative(path.posix.dirname(rel), 'app/family') || '.';
-  const tags='\n<link rel="stylesheet" href="'+base+'/family.css">\n<script src="'+base+'/family.js" data-family-mode="'+profileMode+'"></script>';
+  const tags='\n<link rel="stylesheet" href="'+base+'/family.css">\n<script src="'+base+'/family.js" data-family-mode="'+profileMode+'"'+(examVersion&&profileMode!=='github'?' data-exam-version="'+examVersion+'"':'')+'></script>';
   if (/<head(?:\s[^>]*)?>/i.test(html)) return html.replace(/<head(?:\s[^>]*)?>/i,h=>h+tags);
   // Compact pages rely on an implied head; insert before their first script.
   if (/<html(?:\s[^>]*)?>/i.test(html)) return html.replace(/<html(?:\s[^>]*)?>/i,h=>h+tags);
@@ -258,7 +293,7 @@ for (const rel of tracked.filter(isWebFile)) {
   if (rel.endsWith('.html')) {
     const orig = fs.readFileSync(rel, 'utf8');
     let updated = rewriteSourcesHref(orig, rel);
-    if (hasHub) {readScoreCatalog(rel, orig); if(child) updated=enableRewards(updated,rel);}
+    if (hasHub) {readScoreCatalog(rel, orig); if(child){updated=enableRewards(updated,rel);updated=enableExamProof(updated,rel,orig);}}
     if (hasHub && /^grade-[56]\//.test(rel)) {
       updated = enableRounds(updated, rel);
       // Per-question accessibility for the exam practice renderers; canonical
@@ -344,7 +379,7 @@ if (hasHub) {
   // Catalogue is derived from the exact staged score IDs, no personal data.
   fs.mkdirSync(path.join(outDir, 'app/family'), {recursive:true});
   writeHome('app/family/catalog.json', JSON.stringify(familyCatalog));
-  if(child) writeHome('app/family/reward-catalog.json', JSON.stringify(rewardCatalog));
+  if(child){if(examined.size!==examRows.size)throw Error('Missing scoped exam proof route');writeHome('app/family/reward-catalog.json', JSON.stringify(rewardCatalog));}
   // Only API requests invoke Functions; static lesson loads remain free.
   if (site !== 'github') writeHome('_routes.json', JSON.stringify({version:1,include:['/api/family/*'],exclude:[]}));
 }

@@ -47,6 +47,10 @@ jobs:
       - run: node tools/family/test-study-rewards.mjs
       - run: node tools/family/test-study-rewards-scale.mjs
       - run: node tools/family/test-reward-catalog.mjs
+      - run: node tools/family/test-exam-bonus.mjs
+      - run: node tools/family/test-exam-history.mjs
+      - run: node tools/family/test-exam-enrollment.mjs
+      - run: node tools/family/test-exam-manifest.mjs
       - name: Staged static family asset privacy check
         env:
           OUTPUT_PRIVACY_TERMS: ${{ secrets.OUTPUT_PRIVACY_TERMS }}
@@ -60,6 +64,8 @@ jobs:
           echo "NODE_PATH=$NODE_PATH" >> "$GITHUB_ENV"
           .claude/skills/playwright-skill/node_modules/.bin/playwright install --with-deps chromium
       - run: node tools/family/test-browser.mjs
+      - run: node tools/family/test-exam-release-browser.mjs
+      - run: node tools/family/test-exam-history-browser.mjs
       - run: node tools/family/test-nile-browser.mjs
       - run: node tools/check/study-homes.mjs
 

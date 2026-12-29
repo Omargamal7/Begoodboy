@@ -5,6 +5,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import assert from 'node:assert/strict';
+import {examManifestVersion} from '../family/exam-manifest-source.mjs';
 const { chromium } = createRequire(import.meta.url)('playwright');
 const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'study-homes-'));
 const builds = ['github','all','g5','g6'];
@@ -20,8 +21,15 @@ try {
       const foreign = site === 'g5' ? '6' : '5';
       assert.equal(fs.readdirSync(out, {recursive:true}).some(f =>
         new RegExp('(^|/)grade-?' + foreign + '(/|$)').test(f)), false);
-      assert.equal(fs.readFileSync(path.join(out,'index.html'),'utf8'),
-        fs.readFileSync(path.join(dir,'github',site + '.html'),'utf8'));
+      const version=examManifestVersion(JSON.parse(fs.readFileSync(new URL('../family/exam-manifest.json',import.meta.url),'utf8')));
+      const marker=' data-exam-version="'+version+'"';
+      const canonical=fs.readFileSync(path.join(out,'index.html'),'utf8');
+      const fallback=fs.readFileSync(path.join(dir,'github',site+'.html'),'utf8');
+      // The canonical Cloudflare build alone receives the sealed proof digest.
+      // Every other byte of the duplicate grade home must remain identical.
+      assert.equal(canonical.split(marker).length,2);
+      assert(!fallback.includes('data-exam-version='));
+      assert.equal(canonical.replace(marker,''),fallback);
     }
   }
   browser = await chromium.launch({executablePath:process.env.CHROMIUM || undefined});
