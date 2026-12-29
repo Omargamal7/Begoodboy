@@ -1,3 +1,4 @@
+import {examAction,examEnrollment} from './exam-bonus.mjs';
 import {activeRewardMultiplier,studyRewardPolicy,rewardCatalog,rewardValue,rewardReceipt} from './study-rewards.mjs';
 import { NILE_ORIGIN,nileCors,handleNile,nileDashboard,nileRevoke } from './nile.mjs';
 const HOSTS = {'begoodboy.pages.dev':0,'g5a.pages.dev':5,'g6f.pages.dev':6};
@@ -17,7 +18,7 @@ function equal(a,b) {
   if (typeof a!=='string'||typeof b!=='string'||a.length!==b.length) return false;
   let n=0; for(let i=0;i<a.length;i++) n|=a.charCodeAt(i)^b.charCodeAt(i); return n===0;
 }
-function error(status,message){throw {status,message};}
+function error(status,message,code){throw {status,message,code};}
 const validCredential = x => typeof x==='string'&&/^[a-f0-9]{64}$/.test(x);
 const norm = name => typeof name==='string' ? name.normalize('NFKC').trim().replace(/\s+/g,' ').toLocaleLowerCase('en-US') : '';
 const reserved = new Set(['jimmy','gamal','jimmygamal','gamalgamal','murad','morad','mourad','muradgamal','moradgamal','mouradgamal','parent','omar','omargamal','guest','admin','administrator','جيمي','جمال','مراد','عمر','وليالامر']);
@@ -115,7 +116,15 @@ export async function handleFamily({request:req,env}){
       if(ins.meta.changes!==1)error(409,'Choose a different name or sign in to your account.');
       return db.first('SELECT * FROM family_profiles WHERE id=?',id);
     };
-    if(isNile)return await handleNile({req,url,route,site,db,t,ip,rate,salt,canonical,authenticate,registerFriend,profilePublic,random,digest,jsonBody,respond,error,own,isoDay,sign,equal});
+    if(isNile)return await handleNile({req,url,route,site,db,t,ip,env,rate,salt,canonical,authenticate,registerFriend,profilePublic,random,digest,jsonBody,respond,error,own,isoDay,sign,equal});
+    if(req.method==='GET'&&route==='exam/enrollment'){
+      childSite();const p=await requireProfile();
+      return response(await examEnrollment({db,env,p,site,profile:url.searchParams.get('profile'),error,t}));
+    }
+    if(req.method==='POST'&&['exam/answer','exam/claim','exam/status','parent/exam/observe','parent/exam/status','parent/exam/attest-history'].includes(route)){
+      const isParent=route.startsWith('parent/'),p=isParent?await parent():(childSite(),await requireProfile());
+      return response(await examAction({db,env,p,b:await jsonBody(req),action:route.split('/').at(-1),channel:isParent?'parent':'study',sessionHash:await digest(tokenFrom(req)),site,t,error,sign,rate,receipt:rewardReceipt}));
+    }
     if(req.method==='GET'&&route==='challenge'){
       await rate('challenge:'+ip,90);
       let g=site,n=site===0?'parent':canonical(url.searchParams.get('name'));
@@ -270,7 +279,7 @@ export async function handleFamily({request:req,env}){
     }
     error(404,'Not found.');
   }catch(e){
-    if(e?.status)return respond({error:e.message},e.status);
+    if(e?.status)return respond({error:e.message,...(e.code?{code:e.code}:{})},e.status);
     // Never log credentials, names, tokens, score contents or database error payloads.
     return respond({error:'Study cloud is temporarily unavailable. Your local study can continue.'},503);
   }

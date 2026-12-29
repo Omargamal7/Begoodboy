@@ -1,3 +1,4 @@
+import {bonusReady} from './exam-bonus.mjs';
 // A deterministic grant is tied to the first accepted scored question for a profile.
 // The catalogue is served by the deployment's own trusted ASSETS binding, never a supplied URL.
 export const rewardReady=async db=>!!(await db.first("SELECT name FROM sqlite_master WHERE type='table' AND name='family_study_rewards'"));
@@ -33,7 +34,8 @@ export async function rewardReceipt(db,p,sign){
  // or signed proof is changed by the migration.
  const sum=await scaledRewardReady(db)?'coins*multiplier':'coins';
  const row=await db.first('SELECT COALESCE(SUM('+sum+'),0) AS total FROM family_study_rewards WHERE profile_id=?',p.id);
- const total=row.total;
+ const bonus=await bonusReady(db)?await db.first('SELECT COALESCE(SUM(coins),0) AS total FROM family_exam_bonuses WHERE profile_id=?',p.id):{total:0};
+ const total=row.total+bonus.total;
  return {profile:p.id,grade:p.grade,total,proof:await sign('study-reward-v1:'+p.id+':'+p.grade+':'+total)};
 }
 export async function validateReceipt(db,p,marker,sign,equal,error){

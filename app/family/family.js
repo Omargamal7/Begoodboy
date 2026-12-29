@@ -36,6 +36,116 @@ function f(label,type='text',value=''){const w=h('label',label),i=h('input');i.t
 function form(label,fn,...fields){const el=h('form'),b=h('button',label,'primary');b.type='submit';el.append(...fields,b);el.onsubmit=async e=>{e.preventDefault();b.disabled=true;try{await fn()}catch(err){msg(err.message||'Please try again.',true)}finally{b.disabled=false;}};return el;}
 function a(text,url){const n=h('a',text,'bgb-btn');n.href=url;return n;}
 async function api(route,body){const opt={method:body===undefined?'GET':'POST',credentials:'same-origin',cache:'no-store',headers:{Accept:'application/json'}};if(body!==undefined){opt.headers['Content-Type']='application/json';opt.body=JSON.stringify(body);}let r,j;try{r=await fetch('/api/family/'+route,opt);j=await r.json()}catch(e){throw Error('Cloud profiles are unavailable. Local study still works.');}if(!r.ok)throw Object.assign(Error(j.error||'Cloud request failed.'),{status:r.status,code:j.code,invalidIndices:j.invalidIndices});return j;}
+// Grade-scoped proof queue; server policy is disabled until exact deployment verified.
+// Uses native storage, not guest or original score storage.
+// Individual immutable entries avoid cross-tab read/modify/write clobber.
+let examFlushing=false,examRetryAt=0,examRetryTimer=null,examEnrollment=null;
+function examQueuePrefix(id){return 'bgb-family:exam-attempt:'+id+':';}
+function queueExamChoice(exam,version,task,choice){
+ if(!examVersion||version!==examVersion||!examEnrollment||examEnrollment.profile!==cached?.id||examEnrollment.exam!==exam||!examEnrollment.captureAllowed||Math.floor(Date.now()/1000)>examEnrollment.captureUntil||!child||!isolated||!cached||cached.grade!==grade||cached.role!=='child'||raw(logoutKey)||!Number.isInteger(choice))return;
+ const p=cached,attemptId=crypto.randomUUID();
+ const record={profile:p.id,exam,version,task,attemptId,choice};
+ const k=examQueuePrefix(p.id)+attemptId;
+ // Only send proof that was durably journalled. Normal learning/score saves are
+ // independent even when local storage is full or this feature is unavailable.
+ if(put(k,JSON.stringify(record))){flushExamChoices();schedule();}
+}
+window.bgbExamChoice=queueExamChoice;
+async function refreshExamEnrollment(){
+ if(!examVersion||!child||!profile||!cached||profile.id!==cached.id||profile.role!=='child'||raw(logoutKey)||!isolated)return false;
+ const id=profile.id;
+ try{
+  const r=await api('exam/enrollment?profile='+encodeURIComponent(id));
+  if(profile?.id!==id||cached?.id!==id||raw(logoutKey))return false;
+  examEnrollment=r?.available&&r.profile===id&&r.grade===grade&&r.exam===examFor(grade)&&r.version===examVersion&&Number.isSafeInteger(r.captureUntil)&&Number.isSafeInteger(r.acceptUntil)&&typeof r.captureAllowed==='boolean'?r:null;
+ }catch(e){if(e.status)examEnrollment=null;}
+ if(examEnrollment)flushExamChoices();
+ return !!examEnrollment;
+}
+
+async function flushExamChoices(){
+ if(!examVersion||!examEnrollment||examEnrollment.profile!==profile?.id||Math.floor(Date.now()/1000)>examEnrollment.acceptUntil||examFlushing||Date.now()<examRetryAt||!profile||!cached||profile.id!==cached.id||profile.role!=='child'||raw(logoutKey)||!isolated||!navigator.onLine)return;
+ examFlushing=true;const id=profile.id,queue=examQueuePrefix(id);let acknowledged=0,blocked=false;
+ try{
+  for(const k of keys().filter(k=>k.startsWith(queue)).slice(0,150)){
+   if(profile?.id!==id||cached?.id!==id||read(raw(activeKey))?.id!==id||raw(logoutKey)||!navigator.onLine)break;
+   const entry=raw(k),b=read(entry);
+   if(!b||b.profile!==id||b.version!==examVersion||k!==queue+b.attemptId)continue;
+   try{
+    const r=await api('exam/answer',b);
+    if(r?.ok===true&&typeof r.solved==='boolean'&&raw(k)===entry){del(k);acknowledged++;}
+   }catch(e){
+    // Preserve unacknowledged events. Do not convert guest/imported records,
+    // retry stale credential/profile errors against another account, or send
+    // guessed choices. Server-disabled version returns 503, so pause.
+    if(e.code==='EXAM_PREREQUISITE')continue;
+    if(e.status===429){
+     examRetryAt=Date.now()+65000;clearTimeout(examRetryTimer);
+     examRetryTimer=setTimeout(()=>{if(profile?.id===id&&cached?.id===id&&!raw(logoutKey))flushExamChoices();},66000);
+    }
+    blocked=true;break;
+   }
+  }
+ }finally{examFlushing=false;if(!blocked&&acknowledged&&keys().some(k=>k.startsWith(queue)&&read(raw(k))?.version===examVersion))setTimeout(flushExamChoices,1000);}
+}
+// Version is injected only by the canonical grade/family staging build.
+const examVersion=script.dataset.examVersion||null;
+const examFor=g=>g===5?'en-2026-12-30-g5-p2':'en-2026-12-30-g6-p1';
+const proofLabels={study:'Study Hub scored questions',lesson:'Nile City marked lesson choices',game:'Nile City game questions',parent:'Parent-confirmed reading, recall or writing'};
+function examParams(g,id){return {exam:examFor(g),version:examVersion,profile:id};}
+function examCounts(data){
+ const box=h('div',undefined,'bgb-row');
+ for(const [kind,c] of Object.entries(data.counts||{}))box.append(h('p',proofLabels[kind]+': '+c.done+' / '+c.total+(c.priorVerified?' · '+c.priorVerified+' earlier verified':'')+(c.priorAttested?' · '+c.priorAttested+' earlier parent-attested':'')));
+ return box;
+}
+function childExamPanel(container){
+ const checklist='grade-'+grade+'/english/packs/exam-eve-paper-'+(grade===5?2:1);
+ if(!examVersion||!profile||profile.role!=='child'||(path!==checklist&&path!==checklist+'.html'))return;
+ const panel=h('section',undefined,'bgb-card');panel.id='bgb-exam-proof';container.append(panel);
+ const update=async()=>{
+  panel.replaceChildren(h('h3','Verified completion · +2,000 coins'),h('p','Checklist ticks are planning only. Answer questions correctly in the study and game pages; a parent confirms unscored tasks.'));
+  try{
+   await refreshExamEnrollment();await flushExamChoices();
+   const b=examParams(grade,profile.id),data=await api('exam/status',b);
+   panel.append(examCounts(data),h('p',data.awarded?'Bonus already earned.':data.remaining?data.remaining+' verified steps remaining.':'All verified steps complete.'));
+   if(!data.awarded&&!data.remaining&&examEnrollment&&Math.floor(Date.now()/1000)<=examEnrollment.acceptUntil)panel.append(btn('Claim one-time +2,000 coins',async()=>{const r=await api('exam/claim',b);if(r.remaining)msg('Some required tasks are still missing.');else showStudyRewards(r.receipt?.total);await update();},'primary'));
+  }catch(e){panel.append(h('p','Verification unavailable or updating. Your normal learning and local answers are unchanged.'));}
+  if(examEnrollment&&!examEnrollment.captureAllowed)panel.append(h('small','New exam bonus evidence is closed; already queued answers can sync until the replay deadline.'));
+   const pending=keys().filter(k=>k.startsWith(examQueuePrefix(profile?.id||''))&&read(raw(k))?.version===examVersion).length;
+   if(pending)panel.append(h('small',pending+' answer attempts waiting for cloud sync. Your ordinary study progress is saved separately.'));
+   panel.append(btn('Refresh verified completion',update));
+ };
+ update();
+}
+function parentExamPanel(container,v){
+ if(!examVersion)return;
+ const panel=h('section',undefined,'bgb-card');panel.id='bgb-exam-proof-'+v.grade;container.append(panel);
+ const update=async()=>{
+  panel.replaceChildren(h('h3','Exam completion proof · Grade '+v.grade),h('p','Only personally observed unscored tasks can be confirmed here. Scored questions and digital lesson choices must be completed by the child.'));
+  const b=examParams(v.grade,'child-'+v.grade);
+  try{
+   const data=await api('parent/exam/status',b);panel.append(examCounts(data),h('p',data.awarded?'One-time bonus earned.':data.remaining+' proof steps remaining.'));
+   if(data.historical?.length){
+    const details=h('details');details.append(h('summary',data.historical.length+' prior recorded tasks awaiting parent confirmation'),h('p','Only confirm exact work you personally observed before the cutoff. These earlier records are not server-verified correct choices. Cutoff: '+new Intl.DateTimeFormat('en-GB',{timeZone:'Africa/Cairo',dateStyle:'medium',timeStyle:'short'}).format(new Date(data.historyCutoff*1000))+'.'));
+    for(const x of data.historical){
+     const label=x.label||x.task,line=h('div',undefined,'bgb-task');
+     line.append(h('span',label+' · '+x.evidence.replace(/-/g,' ')),btn('Confirm actual prior work',async()=>{
+      if(!confirm('Did you personally observe correct completion of this exact task before the historical cutoff? '+label))return;
+      await api('parent/exam/attest-history',{...b,task:x.task});await update();
+     }));
+     details.append(line);
+    }panel.append(details);
+   }
+   for(const x of data.parentOnly||[]){
+    const task=x.label||x.task.slice('parent:'.length).replace(/-/g,' ');
+    const line=h('div',undefined,'bgb-task');line.append(h('span',task+(x.done?' · confirmed':'')));
+    if(!x.done)line.append(btn('Confirm observed task',async()=>{if(!confirm('Confirm you personally observed: '+task+'?'))return;await api('parent/exam/observe',{...b,task:x.task});await update();}));panel.append(line);
+   }
+  }catch(e){panel.append(h('p','Exam verification is not available yet.'));}
+  panel.append(btn('Refresh exam proof',update));
+ };update();
+}
+
 function validate(p,c){if([...p].length<2||p.length>128)throw Error('Use 2–128 characters.');if(c!==undefined&&p!==c)throw Error('Passwords do not match.');}
 const passwordWarning=()=>h('small','Two-character passwords are accepted, but very easy to guess. A longer password is safer.');
 async function cred(p,name,target){
@@ -115,10 +225,10 @@ async function pullProgress(id){
   if(cached?.id===id)dispatchEvent(new StorageEvent('storage',{key:x.key}));
  }
 }
-function schedule(){clearTimeout(timer);timer=setTimeout(sync,850);}
+function schedule(){clearTimeout(timer);timer=setTimeout(()=>{sync();flushExamChoices()},850);}
 async function sync(){if(!profile||!child||!cached||profile.id!==cached.id||!isolated||busy||!navigator.onLine)return;busy=true;try{const rows=records(await cat(),pref(profile.id)).filter(eligibleUnsent);if(rows.length){const held=await upload(rows,profile.id);msg(held||rewardHeld.size?rewardHoldMessage:'Saved to your cloud profile.',!!(held||rewardHeld.size));}await pushProgress(profile.id);}catch(e){msg('Saved locally. Cloud sync will retry when online.',true);}finally{busy=false;}}
 async function begin(p){if(!p||p.grade!==grade||!put(activeKey,JSON.stringify(p)))throw Error('This browser cannot safely save profiles.');del(logoutKey);try{hydrate(await cat(),p.id,await loadCloud(p.id));await pullProgress(p.id);}catch(e){}location.reload();}
-async function logout(){if(child)await sync();put(logoutKey,'1');del(activeKey);profile=null;cached=null;try{await api('logout',{});del(logoutKey);}catch(e){}location.reload();}
+async function logout(){if(child)await sync();examEnrollment=null;put(logoutKey,'1');del(activeKey);profile=null;cached=null;try{await api('logout',{});del(logoutKey);}catch(e){}location.reload();}
 function exportScores(){return btn('Export local study scores',async()=>{const rows=records(await cat(),'',0),file=new Blob([JSON.stringify({format:'begoodboy-study-scores-v1',scores:rows})],{type:'application/json'}),el=h('a');el.href=URL.createObjectURL(file);el.download='begoodboy-study-scores.json';el.click();setTimeout(()=>URL.revokeObjectURL(el.href),3000);msg(rows.length+' supported scores exported; original data unchanged.');});}
 function imports(){
  const area=h('div'),file=h('input'),preview=h('div');file.type='file';file.accept='.json,application/json';file.setAttribute('aria-label','Choose a study score export');
@@ -162,7 +272,7 @@ async function dashboard(){
     if(v.nile.recent.length){const ul=h('ul');for(const e of v.nile.recent){const li=h('li');li.append(h('strong',e.label),h('span',' · '+labels[e.kind]+' / '+e.action.replace(/-/g,' ')+(e.correct!==null&&e.total!==null?' · '+e.correct+'/'+e.total:'')+' · '+formatNileTime(e.recordedAt)));ul.append(li);}nile.append(h('h4','Recent Nile City activity'),ul);}
     nile.append(h('small','Recorded game events and client-reported results, separate from the school-pack first-attempt scores.'));
   }
-  card.append(nile);
+  card.append(nile);parentExamPanel(card,v);
   const target=f('Daily study target, minutes','number',String(v.target||0));target.i.min='0';target.i.max='240';target.i.step='1';
   card.append(form('Save daily target',async()=>{await api('parent/target',{grade:v.grade,minutes:Number(target.i.value)});msg('Daily target saved.');await dashboard();},target.w));
   card.append(h('h3','Topics needing another look'));if(!v.topics.length)card.append(h('p','No recorded first-attempt mistakes yet.'));
@@ -192,7 +302,7 @@ function mount(){
   if(typeof label.name==='string')familyLabel=label.name;
   if(!d.profile){if(cached){del(activeKey);location.reload();return;}childAuth();return;}
   if(!cached||d.profile.id!==cached.id){await begin(d.profile);return;}
-  profile=d.profile;childAuth();
+  profile=d.profile;childAuth();await refreshExamEnrollment();childExamPanel(auth);
   try{const c=await cat(),prior=records(c,pref(profile.id)),remote=await loadCloud(profile.id);hydrate(c,profile.id,remote);await pullProgress(profile.id);const unsent=prior.filter(eligibleUnsent);if(unsent.length)await upload(unsent,profile.id);if(atHome)taskView(await api('tasks?profile='+encodeURIComponent(profile.id)));try{const r=await api('rewards?profile='+encodeURIComponent(profile.id));if(r.available)showStudyRewards(r.total,r.rewardPolicy??null);}catch{}msg(rewardHeld.size?rewardHoldMessage:'Cloud profile ready.',!!rewardHeld.size);}catch(e){msg('Local study available; cloud sync will retry.',true);}schedule();
  }).catch(e=>{if(cached)auth.replaceChildren(h('p',cached.name+' · offline local profile'),btn('Guest / sign out',logout));msg(e.message,true);});
 }
@@ -200,7 +310,8 @@ function activityPath(){const x=location.hash.slice(1);if(atHome&&new RegExp('^g
 let inputAt=0,lastActivity=0;
 for(const name of ['pointerdown','keydown','touchstart','scroll'])addEventListener(name,()=>inputAt=Date.now(),{passive:true});
 setInterval(async()=>{if(!profile||!child||profile.role!=='child'||!activityPath()||document.hidden||!navigator.onLine||Date.now()-inputAt>60000||Date.now()-lastActivity<27000)return;lastActivity=Date.now();try{await api('activity',{profile:profile.id,path:activityPath()});}catch(e){}},30000);
-addEventListener('online',()=>{if(raw(logoutKey))api('logout',{}).then(()=>del(logoutKey)).catch(()=>{});if(cached&&!profile)location.reload();else schedule();});
+addEventListener('online',()=>{if(raw(logoutKey))api('logout',{}).then(()=>del(logoutKey)).catch(()=>{});if(cached&&!profile)location.reload();else {schedule();refreshExamEnrollment();}});
+addEventListener('focus',()=>{if(child&&navigator.onLine)refreshExamEnrollment();});
 addEventListener('storage',e=>{if(child&&(e.key===activeKey||e.key===logoutKey))location.reload();});
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount);else mount();
 })();

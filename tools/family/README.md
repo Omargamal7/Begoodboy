@@ -38,3 +38,6 @@ Node 24+ is required for the local SQLite simulator. Browser regression uses the
 ## Nile City integration
 
 See [Nile City API contract and additive deployment migration](nile-contract.md). The same grade-scoped accounts are reused without a second password store. Separate app-scoped bearer sessions and per-profile snapshots prevent Study Hub/Nile City/other users from mixing. Private parent reporting uses recorded Nile activity, not raw saves or friend data. Apply `nile-migration.sql` first; existing account and study rows are preserved.
+
+## English exam completion reward (default disabled)
+See [exact exam manifest, historical completion recognition and separately authorized activation](exam-bonus-contract.md). The additive migration and source hooks do not enable any grant on their own. Never roll back to a receipt reader that does not include the separate exam bonus ledger after any award.
