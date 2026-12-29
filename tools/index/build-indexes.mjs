@@ -322,6 +322,7 @@ if(fs.existsSync(indexPath)){
             [pack+'mid-year-explained.html?tab=writing','3 · Narrative writing','Explained'],
             [pack+'mid-year-reading-vocabulary.html?paper=2','Fiction and vocabulary practice','Paper 2 only'],
             [pack+'vocabulary-final-revision.html','Vocabulary final revision','60 questions'],
+            [pack+'narrative-repair-studio.html','Narrative Repair Studio','8 correction stages'],
             [school(source5+'worksheets/Grade 5 Vocabulary Revision Sheet (1)_374471.pdf'),'School vocabulary revision sheet','School PDF'],
             [school(source5+'model-answers/Grade 5 Vocabulary Revision Sheet (1)- Model Answers_990762.pdf'),'Vocabulary revision model answers','School PDF'],
             [school(source5+'model-answers/Gr. 5 Wonders Fiction Booklet 2026-2027 First Term Model Answer_893079.pdf'),'Fiction booklet model answers','School PDF'],
