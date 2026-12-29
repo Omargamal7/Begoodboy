@@ -13,6 +13,7 @@ const root=fileURLToPath(new URL('../../',import.meta.url)),draft=JSON.parse(fs.
 for(const grade of [5,6])execFileSync(process.execPath,['tools/build/stage-pages.mjs','--site','g'+grade,'--out',path.join(staged,'g'+grade)],{cwd:root,stdio:'ignore'});
 const {wrapper,sqlite}=testDb(),env=testEnv(wrapper),parent='begoodboy.pages.dev',credential='e'.repeat(64);
 sqlite.exec(fs.readFileSync(new URL('./exam-bonus-migration.sql',import.meta.url),'utf8'));
+sqlite.exec(fs.readFileSync(new URL('./exam-writing-gate-migration.sql',import.meta.url),'utf8'));
 env.FAMILY_EXAM_RELEASE=version;
 env.ASSETS={fetch:async url=>new Response(fs.readFileSync(path.join(staged,'g'+(url.hostname==='g5a.pages.dev'?5:6),url.pathname.slice(1))))};
 const owner=await call(env,parent,'setup',{credential,setup:env.FAMILY_SETUP_SECRET});assert.equal(owner.status,200);
