@@ -69,7 +69,16 @@
     }
     btn.onclick = () => expand(list.hidden);
     narrow.onchange = () => expand(!narrow.matches);
-    expand(!narrow.matches);
+    // Keep imminent exam routes visible on phone/tablet without hiding resume.
+    const today = day();
+    const tomorrow = new Date(today+"T12:00:00Z");
+    tomorrow.setUTCDate(tomorrow.getUTCDate()+1);
+    const imminent = exams.filter(e => e.date >= today && e.date <= tomorrow.toISOString().slice(0,10));
+    expand(!narrow.matches || imminent.length > 0);
+    for (const exam of imminent) {
+      const topics = exam.tile.querySelector(".exam-more");
+      if (topics) topics.open = true;
+    }
   }
 
   const packs = [];
