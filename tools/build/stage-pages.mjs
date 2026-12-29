@@ -261,6 +261,25 @@ for (const rel of tracked.filter(isWebFile)) {
     if (hasHub) {readScoreCatalog(rel, orig); if(child) updated=enableRewards(updated,rel);}
     if (hasHub && /^grade-[56]\//.test(rel)) {
       updated = enableRounds(updated, rel);
+      if (/^grade-[56]\/english\/packs\/mid-year-explained\.html$/.test(rel)) {
+        const hook='show(Math.min(store.tab||0,total-1),false);';
+        if (!updated.includes(hook)) throw Error('Missing paper-tab hook: '+rel);
+        updated=updated.replace(hook,hook+'\nvar paperParams=new URLSearchParams(location.search);var paperTab=ids.indexOf(paperParams.get("tab"));if(!paperParams.has("quick")&&paperTab>=0)show(paperTab,false);');
+      }
+      if (rel==='grade-5/english/packs/mid-year-reading-vocabulary.html') {
+        // Existing item IDs, scoring and reward hooks stay untouched; only visibility changes.
+        // Read-aloud must never speak hidden material; the original mixed pack is unchanged.
+        updated=updated.replace("Array.from(document.querySelectorAll('h1, summary, legend')).map","Array.from(document.querySelectorAll('h1, summary, legend')).filter(e=>!e.closest('[hidden]')).map");
+        const script=`<script>(function(){if(new URLSearchParams(location.search).get('paper')!=='2')return;
+        var heading=document.querySelector('main h1');heading.textContent='English A Level Paper 2 · Fiction and vocabulary practice';
+        var intro=heading.nextElementSibling;intro.textContent='Paper 2 practice only: fiction and vocabulary. For narrative writing, use the explained pack. All saved scores remain unchanged.';
+        document.querySelectorAll('fieldset[data-item]').forEach(function(node){if(items[Number(node.dataset.item)]?.sourceKey!=='f')node.hidden=true;});
+        document.querySelectorAll('main details').forEach(function(node){var sources=Array.from(node.querySelectorAll('a[href]')).map(function(a){return a.getAttribute('href');});if(sources.some(function(h){return h.includes('B06-nonfiction-booklet.pdf');}))node.hidden=true;});
+        var score=document.querySelector('#score');if(score){var note=document.createElement('p');note.textContent='Score summary includes all saved attempts in the original mixed pack.';score.before(note);}
+        var back=document.createElement('a');back.href='mid-year-reading-vocabulary.html';back.textContent='Show both papers';intro.after(back);
+        })();</script>`;
+        updated=updated.replace('</html>',script+'</html>');
+      }
       if (site === 'github') updated = updated.replace(/(href=["'](?:\.\.\/)+)index\.html(?=["'#?])/gi, '$1g' + rel[6] + '.html');
     }
     if (hasHub && (familyRoute(rel) || child)) updated = attachFamily(updated, rel, child ? site : 'all');

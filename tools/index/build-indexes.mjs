@@ -302,13 +302,43 @@ if(fs.existsSync(indexPath)){
         const targetPages=[...new Set([...listed,...u.existingAssessmentPages])];
         const label=u.examLabel||sm.en;
         const search=[gLabel,u.subject,sm.kw,u.date,label,u.scopeSummary||'',...targetPages.map(h=>readPageInfo(h).title)].join(' ').toLowerCase();
-        const links=targetPages.length
+        let links=targetPages.length
           ? `        <span class="exam-links">\n`+targetPages.map((href,i)=>{
               const info=readPageInfo(href);
               const qBadge=info.itemCount?` · ${info.itemCount} questions`:'';
               return `          <a class="exam-link${i===0?' first':''}" href="${escHtml(href)}"><span dir="auto">${escHtml(info.title)}</span><small>${escHtml(qBadge.replace(/^ · /,''))}</small></a>`;
             }).join('\n')+`\n        </span>\n`
           : `        <span class="exam-sub"><b>Revision page not made yet.</b></span>\n`;
+        // A dated, paper-specific route supplement. The normal pack links remain
+        // intact for resume/quick practice; this disappears with the assessment.
+        if(u.date==='2026-12-30' && u.subject==='english' && ((grade==='grade-5' && label==='English A Level Paper 2') || (grade==='grade-6' && label==='English A Level Paper 1'))){
+          const pack=grade+'/english/packs/';
+          const school=(file,page='')=>'https://github.com/Omargamal7/Begoodboy/blob/main/'+file.split('/').map(encodeURIComponent).join('/')+page;
+          const source5='grade-5/english/toddle/';
+          const source6='grade-6/english/toddle/model-answers/Annotated Gr. 6 Wonders Nonfiction Booklet 2026-2027 First Term_554649.pdf';
+          const resources=grade==='grade-5' ? [
+            [pack+'mid-year-explained.html?tab=fiction','Start here · 1. Fiction reading','Explained'],
+            [pack+'mid-year-explained.html?tab=vocabulary','2 · Vocabulary','Explained'],
+            [pack+'mid-year-explained.html?tab=writing','3 · Narrative writing','Explained'],
+            [pack+'mid-year-reading-vocabulary.html?paper=2','Fiction and vocabulary practice','Paper 2 only'],
+            [school(source5+'worksheets/Grade 5 Vocabulary Revision Sheet (1)_374471.pdf'),'School vocabulary revision sheet','School PDF'],
+            [school(source5+'model-answers/Grade 5 Vocabulary Revision Sheet (1)- Model Answers_990762.pdf'),'Vocabulary revision model answers','School PDF'],
+            [school(source5+'model-answers/Gr. 5 Wonders Fiction Booklet 2026-2027 First Term Model Answer_893079.pdf'),'Fiction booklet model answers','School PDF'],
+            [school('grade-5/english/B04-grade-5-writing-booklet-2026-2027-first-term.pdf'),'School writing booklet · narrative writing','School PDF']
+          ] : [
+            [pack+'mid-year-explained.html?tab=nonfiction','Start here · 1. Nonfiction reading','Explained'],
+            [pack+'mid-year-explained.html?tab=grammar-tenses','2 · Grammar: tenses','Explained'],
+            [pack+'mid-year-explained.html?tab=grammar-sentences','Grammar: sentences','Explained'],
+            [pack+'mid-year-explained.html?tab=essay','3 · Argumentative writing','Explained'],
+            [school(source6),'Full annotated nonfiction booklet','School PDF · 52 pages'],
+            [school(source6,'#page=48'),'Model exam · PDF pages 48–52','School PDF'],
+            [school('grade-6/english/toddle/grammar/Gr. 6 Grammar Revision- Extra Mid Year Revision_057932.pdf'),'School mid-year grammar revision','School PDF'],
+            [school('grade-6/english/toddle/grammar/Gr. 6 Grammar Revision- Extra Mid Year Revision- Model Answers_167444.pdf'),'Grammar revision model answers','School PDF'],
+            [school('grade-6/english/B06-grade-6-writing-booklet-first-term-2026-2027.pdf'),'School writing booklet · argumentative essay','School PDF']
+          ];
+          const resourceLinks=resources.map(([href,title,badge])=>`          <a class="exam-link" href="${escHtml(href)}"><span dir="auto">${escHtml(title)}</span><small>${escHtml(badge)}</small></a>`).join('\n');
+          links=`        <strong class="exam-sub">Study for this paper on 30 December</strong>\n        <span class="exam-links">\n${resourceLinks}\n        </span>\n`+links;
+        }
         activeTiles.push(
           `      <div class="exam-tile ${cls}" data-grade-item="${grade}" data-search="${escHtml(search)}">\n`+
           `        <span class="exam-tag">${escHtml(gLabel)} · ${escHtml(dayName?dayName+' ':'')}${escHtml(dateLabel)}${u.time?' · '+escHtml(u.time):''}</span>\n`+
