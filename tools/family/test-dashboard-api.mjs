@@ -1,0 +1,26 @@
+// Synthetic-only parent dashboard scope/freshness/period regression.
+import assert from 'node:assert/strict';
+import {testDb,testEnv,call} from './test-api.mjs';
+const {sqlite,wrapper}=testDb(),env=testEnv(wrapper),parent='begoodboy.pages.dev',g5='g5a.pages.dev',g6='g6f.pages.dev',credential='a'.repeat(64),now=Math.floor(Date.now()/1000);
+const owner=await call(env,parent,'setup',{credential,setup:env.FAMILY_SETUP_SECRET});
+for(const grade of [5,6])assert.equal((await call(env,parent,'parent/password',{grade,credential},owner.cookie)).status,200);
+const jim=await call(env,g5,'login',{name:'Jimmy',credential}),mur=await call(env,g6,'login',{name:'Murad',credential}),friend=await call(env,g5,'register',{name:'Synthetic Friend',credential});
+const p='grade-5/english/packs/mid-year-explained.html',p6=p.replace('grade-5','grade-6');
+const s=sqlite.prepare('INSERT INTO family_scores(profile_id,path,question,choice,correct,topic,recorded_at) VALUES(?,?,?,?,?,?,?)');
+s.run('child-5',p,'today',0,1,'Topic today',now);
+s.run('child-5',p,'old',0,0,'Old topic',now-8*86400);
+s.run('child-5',p,'recent',0,0,'Recent topic',now-3600*48);
+s.run('child-6',p6,'other',0,0,'Grade6 only',now);
+s.run(friend.body.profile.id,p,'friend',0,0,'Friend private',now);
+const day=new Intl.DateTimeFormat('en-CA',{timeZone:'Africa/Cairo',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date(now*1000));
+sqlite.prepare('INSERT INTO family_activity(profile_id,bucket,path,day) VALUES(?,?,?,?)').run('child-6',Math.floor(now/30),p6,day);
+sqlite.prepare('INSERT INTO family_assignments(id,profile_id,title,path,due,priority,created_at) VALUES(?,?,?,?,?,?,?)').run('a'.repeat(32),'child-5','Synthetic urgent',p,'2020-01-01',1,now);
+const get=async period=>{const r=await call(env,parent,'parent/dashboard?period='+period,undefined,owner.cookie);assert.equal(r.status,200,JSON.stringify(r));return r.body;};
+let d=await get('all');assert.equal(d.period,'all');assert.equal(d.day,day);assert.equal(d.children.length,2);assert.equal(d.children[0].score.total,3);assert.equal(d.children[1].score.total,1);assert.equal(d.children[0].mistakes.length,2);assert.equal(d.children[0].seconds,0);assert.equal(d.children[1].seconds,30);assert.equal(d.children[0].freshness.lastScoreAt,now);assert.equal(d.children[0].freshness.lastActivityAt,null);assert.equal(d.children[1].freshness.lastActivityAt,Math.floor(now/30)*30);assert.deepEqual(d.children[0].assignmentCounts,{total:1,open:1,urgent:1,overdue:1});
+assert(!JSON.stringify(d).includes('Friend private'));assert(!JSON.stringify(d.children[0]).includes('Grade6 only'));assert(!JSON.stringify(d.children[1]).includes('Old topic'));
+d=await get('today');assert.equal(d.children[0].score.total,1);assert.equal(d.children[0].mistakes.length,0);assert.equal(d.children[1].score.total,1);
+d=await get('week');assert.equal(d.children[0].score.total,2);assert.equal(d.children[0].mistakes.length,1);assert.equal(d.children[0].mistakes[0].question,'recent');
+assert.equal((await call(env,parent,'parent/dashboard?period=bad',undefined,owner.cookie)).status,400);
+for(const c of [undefined,jim.cookie,mur.cookie,friend.cookie])assert.equal((await call(env,parent,'parent/dashboard?period=today',undefined,c)).status,401);
+assert.equal((await call(env,g5,'parent/dashboard?period=today',undefined,jim.cookie)).status,404);
+console.log('PASS dashboard: Cairo today/seven-day/lifetime scores, wrong question selection, last record, zero activity, assignment totals, friend/grade/auth isolation.');

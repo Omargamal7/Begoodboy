@@ -87,7 +87,17 @@ export async function examAction({db,env,p,b,action,channel,sessionHash,site,t,e
    for(const row of rows){counts[row.kind]??={done:0,total:0,priorVerified:0,priorAttested:0};counts[row.kind].total++;counts[row.kind].done+=row.done;counts[row.kind].priorVerified+=Number(row.proof==='prior-verified');counts[row.kind].priorAttested+=Number(row.proof==='prior-attested');}
    const awarded=!!await db.first('SELECT 1 FROM family_exam_bonuses WHERE profile_id=? AND exam=?',target.id,m.exam);
    const historical=isParent?await db.all("SELECT c.task,c.evidence,c.recorded_at,q.label FROM family_exam_history_candidates c JOIN family_exam_tasks q ON q.exam=c.exam AND q.task=c.task WHERE c.profile_id=? AND c.exam=? AND c.evidence<>'study-verified' AND NOT EXISTS(SELECT 1 FROM "+completed+" p WHERE p.profile_id=c.profile_id AND p.exam=c.exam AND p.task=c.task) ORDER BY c.task",target.id,m.exam):[];
-   return {counts,remaining:rows.filter(r=>!r.done).length,awarded,parentOnly:isParent?rows.filter(r=>r.kind==='parent').map(r=>({task:r.task,label:r.label,done:!!r.done})):[],historical,historyCutoff:m.history_cutoff||null};
+   // Parent presentation only. A route counts complete only when every required
+   // marked task for that route is complete; never count starts/events as lessons.
+   const routeCompletion={};
+   if(isParent){
+    for(const kind of ['lesson','game']){
+     const groups=new Map();
+     for(const r of rows.filter(x=>x.kind===kind)){const id=r.task.split(':')[1],g=groups.get(id)||{total:0,done:0};g.total++;g.done+=r.done;groups.set(id,g);}
+     routeCompletion[kind]={total:groups.size,done:[...groups.values()].filter(g=>g.total&&g.done===g.total).length};
+    }
+   }
+   return {counts,remaining:rows.filter(r=>!r.done).length,awarded,parentOnly:isParent?rows.filter(r=>r.kind==='parent').map(r=>({task:r.task,label:r.label,done:!!r.done})):[],historical,historyCutoff:m.history_cutoff||null,...(isParent?{routeCompletion}:{})};
  }
  if(action==='claim'){
    if(isParent||!keys(b,['exam','version','profile']))error(400,'Invalid claim.');

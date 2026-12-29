@@ -43,6 +43,7 @@ jobs:
         with:
           node-version: '24'
       - run: node tools/family/test-api.mjs
+      - run: node tools/family/test-dashboard-api.mjs
       - run: node tools/family/test-nile-api.mjs
       - run: node tools/family/test-study-rewards.mjs
       - run: node tools/family/test-study-rewards-scale.mjs
@@ -66,6 +67,7 @@ jobs:
           echo "NODE_PATH=$NODE_PATH" >> "$GITHUB_ENV"
           .claude/skills/playwright-skill/node_modules/.bin/playwright install --with-deps chromium
       - run: node tools/family/test-browser.mjs
+      - run: node tools/family/test-dashboard-audit.mjs
       - run: node tools/family/test-activity-browser.mjs
       - run: node tools/family/test-exam-release-browser.mjs
       - run: node tools/family/test-exam-history-browser.mjs

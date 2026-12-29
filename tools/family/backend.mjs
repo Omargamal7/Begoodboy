@@ -31,7 +31,11 @@ const canonical = name => {
 const isReserved = n => reserved.has(n.replace(/[^\p{L}\p{N}]/gu,''));
 const family = grade=>grade===5?{id:'child-5',username:'jimmy',display_name:'Jimmy'}:{id:'child-6',username:'murad',display_name:'Murad'};
 const profilePublic = p => p&&({id:p.id,grade:p.grade,name:p.display_name,role:p.role});
-const isoDay = sec=>new Intl.DateTimeFormat('en-CA',{timeZone:'Africa/Cairo',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date(sec*1000));
+const cairoDayFormatter=new Intl.DateTimeFormat('en-CA',{timeZone:'Africa/Cairo',year:'numeric',month:'2-digit',day:'2-digit'});
+const isoDay=sec=>cairoDayFormatter.format(new Date(sec*1000));
+// Find the first instant of the Cairo calendar day, including DST transitions.
+const cairoStart=day=>{const utc=Date.parse(day+'T00:00:00Z')/1000;let lo=utc-86400,hi=utc+86400;while(lo<hi){const mid=Math.floor((lo+hi)/2);if(isoDay(mid)<day)lo=mid+1;else hi=mid;}return lo;};
+const dashboardPeriod=(period,t)=>{const day=isoDay(t);if(period==='all')return 0;if(period==='today')return cairoStart(day);if(period==='week'){const start=new Date(Date.parse(day+'T00:00:00Z')-6*DAY*1000).toISOString().slice(0,10);return cairoStart(start);}error(400,'Invalid dashboard score period.');};
 const safePath = (path,grade) => typeof path==='string'&&path.length<=220&&new RegExp('^grade-'+grade+'/[a-z0-9-]+/(?:packs|assessments)/[a-zA-Z0-9_./-]+\\.html$').test(path)&&!path.split('/').some(x=>x==='..'||x==='.'||x==='');
 function cleanProgress(k,v,g){
   const route=x=>typeof x==='string'&&safePath(x.split('#')[0],g)&&x.length<=240&&(!x.includes('#')||/^[\w-]+$/.test(x.split('#')[1]||''));
@@ -184,24 +188,27 @@ export async function handleFamily({request:req,env}){
       await db.run('DELETE FROM family_assignments WHERE id=? AND profile_id IN (\'child-5\',\'child-6\')',b.id);return response({ok:true});
     }
     if(req.method==='GET'&&route==='parent/dashboard'){
-      await parent();const day=isoDay(t), children=[];
+      await parent();const day=isoDay(t),period=url.searchParams.get('period')||'all',since=dashboardPeriod(period,t),children=[];
       for(const grade of [5,6]){
         const f=family(grade),p=await db.first('SELECT id FROM family_profiles WHERE id=?',f.id);
         if(!p){children.push({grade,name:f.display_name,configured:false});continue;}
-        const [score,topics,activity,assignments,target,recent,progress]=await Promise.all([
-          db.first('SELECT COUNT(*) AS total, COALESCE(SUM(correct),0) AS correct FROM family_scores WHERE profile_id=?',f.id),
-          db.all('SELECT path,topic,COUNT(*) AS total,SUM(1-correct) AS mistakes FROM family_scores WHERE profile_id=? GROUP BY path,topic HAVING SUM(1-correct)>0 ORDER BY mistakes DESC,total DESC LIMIT 12',f.id),
+        const [score,topics,activity,assignments,target,recent,progress,mistakes,freshness,assignmentCounts]=await Promise.all([
+          db.first('SELECT COUNT(*) AS total, COALESCE(SUM(correct),0) AS correct FROM family_scores WHERE profile_id=? AND recorded_at>=?',f.id,since),
+          db.all('SELECT path,topic,COUNT(*) AS total,SUM(1-correct) AS mistakes FROM family_scores WHERE profile_id=? AND recorded_at>=? GROUP BY path,topic HAVING SUM(1-correct)>0 ORDER BY mistakes DESC,total DESC LIMIT 12',f.id,since),
           db.first('SELECT COUNT(*)*30 AS seconds FROM family_activity WHERE profile_id=? AND day=?',f.id,day),
           db.all('SELECT id,title,path,due,priority,done_at FROM family_assignments WHERE profile_id=? ORDER BY done_at IS NOT NULL,priority DESC,due,created_at DESC LIMIT 100',f.id),
           db.first('SELECT minutes FROM family_targets WHERE profile_id=?',f.id),
-          db.all('SELECT path,COUNT(*) AS answered,SUM(correct) AS correct,MAX(recorded_at) AS last_recorded FROM family_scores WHERE profile_id=? GROUP BY path ORDER BY last_recorded DESC LIMIT 8',f.id),
-          db.all("SELECT key,value FROM family_progress WHERE profile_id=? AND (key LIKE 'science-en-2026:%:done' OR key LIKE 'begoodboy:grade%') LIMIT 300",f.id)
+          db.all('SELECT path,COUNT(*) AS answered,SUM(correct) AS correct,MAX(recorded_at) AS last_recorded FROM family_scores WHERE profile_id=? AND recorded_at>=? GROUP BY path ORDER BY last_recorded DESC LIMIT 8',f.id,since),
+          db.all("SELECT key,value FROM family_progress WHERE profile_id=? AND (key LIKE 'science-en-2026:%:done' OR key LIKE 'begoodboy:grade%') LIMIT 300",f.id),
+          db.all('SELECT path,question,topic,recorded_at FROM family_scores WHERE profile_id=? AND recorded_at>=? AND correct=0 ORDER BY recorded_at DESC,path,question LIMIT 30',f.id,since),
+          db.first('SELECT (SELECT MAX(recorded_at) FROM family_scores WHERE profile_id=?) AS lastScoreAt,(SELECT MAX(bucket)*30 FROM family_activity WHERE profile_id=?) AS lastActivityAt,(SELECT MAX(updated_at) FROM family_progress WHERE profile_id=?) AS lastProgressAt',f.id,f.id,f.id),
+          db.first('SELECT COUNT(*) AS total,COALESCE(SUM(done_at IS NULL),0) AS open,COALESCE(SUM(done_at IS NULL AND priority=1),0) AS urgent,COALESCE(SUM(done_at IS NULL AND due<?),0) AS overdue FROM family_assignments WHERE profile_id=?',day,f.id)
         ]);
         const reading=progress.filter(x=>x.key.startsWith('science-en-2026:')&&x.value==='true').length;
         const binder=progress.filter(x=>x.key.startsWith('begoodboy:grade')).reduce((n,x)=>n+Object.values(JSON.parse(x.value).done||{}).filter(Boolean).length,0);
-        children.push({grade,name:f.display_name,configured:true,score,topics,seconds:activity.seconds||0,assignments,target:target?.minutes||0,recent,reading,binder,studyRewardTotal:(await rewardReceipt(db,{id:f.id,grade},sign))?.total??null,nile:await nileDashboard(db,f.id,day)});
+        children.push({grade,name:f.display_name,configured:true,score,topics,seconds:activity.seconds||0,assignments,assignmentCounts,target:target?.minutes||0,recent,mistakes,freshness,reading,binder,studyRewardTotal:(await rewardReceipt(db,{id:f.id,grade},sign))?.total??null,nile:await nileDashboard(db,f.id,day)});
       }
-      return response({day,children});
+      return response({day,period,asOf:t,children});
     }
     if(req.method==='GET'&&route==='progress'){
       childSite();const p=await requireProfile();own(p,url.searchParams.get('profile'));

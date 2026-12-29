@@ -31,7 +31,7 @@ try{
  const p=await ctx.newPage();p.on('pageerror',e=>errors.push(e.message));await p.goto(parent);
  await p.getByLabel('Private one-time setup code').fill(env.FAMILY_SETUP_SECRET);await p.getByLabel('Choose parent password (2+ characters)').fill('p1');await p.getByLabel('Confirm password').fill('p1');await p.getByRole('button',{name:'Set up private dashboard'}).click();
  for(const [n,pw] of [['Jimmy','j1'],['Murad','m1']]){
-  await p.getByRole('button',{name:'Set '+n+'’s password'}).click();await p.getByLabel('New password (2+ characters)').fill(pw);await p.getByLabel('Confirm password').fill(pw);await p.getByRole('button',{name:'Save password'}).click();await p.locator('#bgb-family .bgb-card').filter({hasText:n+' · Grade'}).getByRole('button',{name:'Reset password'}).waitFor();
+  await p.getByRole('button',{name:'Set '+n+'’s password'}).click();await p.getByLabel('New password (2+ characters)').fill(pw);await p.getByLabel('Confirm password').fill(pw);await p.getByRole('button',{name:'Save password'}).click();await p.locator('#bgb-family .bgb-card').filter({hasText:n+' · Grade'}).getByRole('button',{name:'Reset password',includeHidden:true}).waitFor({state:'attached'});
  }
  // Real browser origin, actual WebCrypto and CORS (no cookies); not a production account.
  const n=await ctx.newPage();await n.goto(nile);
@@ -60,7 +60,7 @@ try{
    return {logins:[j.status,m.status,f.status],save:save.status,conflict:conflict.status,swapped:swapped.status,events:e.body,friend:fe.body,token:tok};
  },{g5,g6});
  assert.deepEqual(result.logins,[200,200,200]);assert.equal(result.save,200);assert.equal(result.conflict,409);assert.equal(result.swapped,409);assert.equal(result.events.tracked,true);assert.equal(result.friend.tracked,false);
- await p.reload();await p.getByText('Prime factors',{exact:true}).waitFor();await p.getByText('Team Doctor',{exact:true}).waitFor();await p.getByText('Locker bench',{exact:true}).waitFor();
+ await p.reload();await p.locator('#bgb-child-5').getByText('Nile City activity & study coins',{exact:true}).click();await p.getByText('Prime factors',{exact:true}).waitFor();await p.getByText('Team Doctor',{exact:true}).waitFor();await p.getByText('Locker bench',{exact:true}).waitFor();
  const cards=p.locator('#bgb-family .bgb-card');const j=cards.filter({hasText:'Jimmy · Grade 5'}),m=cards.filter({hasText:'Murad · Grade 6'});
  assert.equal(await j.getByText('1 today · 1 recorded').count(),3);assert.equal(await m.getByText('No signed-in Nile City activity yet.').count(),1);
  assert.equal(await p.getByText('Friend event').count(),0);assert(await j.getByText('3/4',{exact:false}).first().isVisible());
@@ -69,7 +69,7 @@ try{
  const rejected=await attacker.evaluate(async({url,token})=>{try{const r=await fetch(url+'api/family/nile/me',{credentials:'omit',headers:{Authorization:'Bearer '+token}});const body=await r.json();return r.status===403&&!body.profile;}catch{return true;}},{url:g5,token:result.token});
  assert.equal(rejected,true);
  // Reset through actual parent UI: old Nile bearer ceases to work.
- await j.getByRole('button',{name:'Reset password'}).click();await p.getByLabel('New password (2+ characters)').fill('j2');await p.getByLabel('Confirm password').fill('j2');await p.getByRole('button',{name:'Save password'}).click();await p.getByText('Password saved.').waitFor();
+ await j.getByText('Account controls',{exact:true}).click();await j.getByRole('button',{name:'Reset password'}).click();await p.getByLabel('New password (2+ characters)').fill('j2');await p.getByLabel('Confirm password').fill('j2');await p.getByRole('button',{name:'Save password'}).click();await p.getByText('Password saved.').waitFor();
  const revoked=await n.evaluate(async({url,token})=>(await fetch(url+'api/family/nile/me',{credentials:'omit',headers:{Authorization:'Bearer '+token}})).status,{url:g5,token:result.token});
  assert.equal(revoked,401);assert.deepEqual(errors,[]);
  console.log('PASS: real Chromium canonical cross-origin WebCrypto auth, grade and friend isolation, save conflict, family-only events, actual private parent dashboard (six widths), blocked GitHub origin and password-reset bearer revocation.');

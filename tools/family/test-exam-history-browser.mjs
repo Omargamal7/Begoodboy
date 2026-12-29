@@ -40,7 +40,7 @@ try{
  await panel.getByText('1 prior recorded tasks awaiting parent confirmation').click();
  assert(await panel.getByText(candidate.label,{exact:false}).count());
  page.once('dialog',dialog=>dialog.accept());await panel.getByRole('button',{name:'Confirm actual prior work'}).click();
- await panel.getByText('323 proof steps remaining.').waitFor();assert.equal(await panel.getByRole('button',{name:'Confirm observed task'}).count(),8);
+ await panel.getByText('323 proof steps remaining.').waitFor();await panel.getByText('Parent observations · 9 remaining',{exact:true}).click();assert.equal(await panel.getByRole('button',{name:'Confirm observed task'}).count(),8);
  page.once('dialog',dialog=>dialog.accept());await panel.getByRole('button',{name:'Confirm observed task'}).first().click();await panel.getByText('322 proof steps remaining.').waitFor();
  assert.equal(sqlite.prepare('SELECT COUNT(*) n FROM family_exam_observed').get().n,1);
  const writing=page.locator('#bgb-writing-rubric');assert.equal(await writing.getByRole('checkbox').count(),8);
@@ -55,7 +55,7 @@ try{
  assert.equal(await child.getByRole('button',{name:'Claim one-time +2,000 coins'}).count(),0);
  assert.equal(sqlite.prepare('SELECT COUNT(*) n FROM family_exam_bonuses').get().n,0);
  assert.equal(sqlite.prepare('SELECT COUNT(*) n FROM family_exam_writing_attestations').get().n,0);
- await page.goto('https://'+parent+'/');const rubric=page.locator('#bgb-writing-rubric');await rubric.waitFor();
+ await page.goto('https://'+parent+'/');await page.locator('#bgb-exam-proof-5').getByText('Parent observations · 8 remaining',{exact:true}).click();const rubric=page.locator('#bgb-writing-rubric');await rubric.waitFor();
  for(const box of await rubric.getByRole('checkbox').all())await box.check();
  assert(await rubric.getByRole('button',{name:'Confirm observed writing correction'}).isEnabled());
  page.once('dialog',dialog=>dialog.accept());await rubric.getByRole('button',{name:'Confirm observed writing correction'}).click();
