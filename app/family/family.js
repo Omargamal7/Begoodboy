@@ -131,7 +131,7 @@ const writingCriteria=[
 ];
 function parentWritingRubric(b,x,update){
  const field=h('fieldset');field.id='bgb-writing-rubric';field.append(h('legend','Required narrative writing correction'));
- field.append(h('p','Confirm only after personally observing the child actually complete the correction training and independently revise the narrative. A checklist tick, opened page or model answer does not count. No writing is uploaded.'));
+ field.append(h('p','Confirm only after personally observing the child actually complete the correction training and independently revise the narrative. A checklist tick, opened page, model answer or photo feedback does not count as parent approval.'));
  const studio=a('Open Narrative Repair Studio','https://g5a.pages.dev/grade-5/english/packs/narrative-repair-studio.html?theme=dark');studio.target='_blank';studio.rel='noopener';field.append(studio);
  const checks=writingCriteria.map(([key,label])=>{
   const line=h('label',undefined,'bgb-task'),input=h('input');input.type='checkbox';input.style.width='24px';input.style.minHeight='24px';line.style.minHeight='44px';line.style.cursor='pointer';
@@ -148,11 +148,15 @@ function parentWritingRubric(b,x,update){
 function parentExamPanel(container,v){
  if(!examVersion)return;
  const panel=h('section',undefined,'bgb-card');panel.id='bgb-exam-proof-'+v.grade;container.append(panel);
+ let controlsOpen=false;
  const update=async()=>{
-  panel.replaceChildren(h('h3','Exam completion proof · Grade '+v.grade),h('p','Only personally observed unscored tasks can be confirmed here. Scored questions and digital lesson choices must be completed by the child.'));
+  panel.replaceChildren(h('h3','Exam completion proof · Grade '+v.grade),h('p','Only personally observed unscored tasks can be confirmed here. Scored questions and digital lesson choices must be completed by the child. Local checklist ticks are not cloud proof.'));
   const b=examParams(v.grade,'child-'+v.grade);
   try{
-   const data=await api('parent/exam/status',b);panel.append(examCounts(data),h('p',data.awarded?'One-time bonus earned.':data.remaining+' proof steps remaining.'));
+   const data=await api('parent/exam/status',b);const total=Object.values(data.counts||{}).reduce((n,x)=>n+x.total,0),done=total-data.remaining;
+   if(total){const progress=h('progress');progress.max=total;progress.value=done;progress.setAttribute('aria-label','Exam required proof steps completed');panel.append(h('p',done+' / '+total+' required proof steps','bgb-stat'),progress);}
+   if(data.routeCompletion){const r=data.routeCompletion;panel.append(h('p',r.lesson.done+' / '+r.lesson.total+' exam lesson routes · '+r.game.done+' / '+r.game.total+' exam game routes fully recorded'),h('small','A route counts only when all required marked tasks or eligible parent-confirmed earlier evidence are complete.'));}
+   panel.append(examCounts(data),h('p',data.awarded?'One-time bonus earned.':data.remaining+' proof steps remaining.'));
    if(data.historical?.length){
     const details=h('details');details.append(h('summary',data.historical.length+' prior recorded tasks awaiting parent confirmation'),h('p','Only confirm exact work you personally observed before the cutoff. These earlier records are not server-verified correct choices. Cutoff: '+new Intl.DateTimeFormat('en-GB',{timeZone:'Africa/Cairo',dateStyle:'medium',timeStyle:'short'}).format(new Date(data.historyCutoff*1000))+'.'));
     for(const x of data.historical){
@@ -164,15 +168,20 @@ function parentExamPanel(container,v){
      details.append(line);
     }panel.append(details);
    }
-   for(const x of data.parentOnly||[]){
+   const observations=h('details',undefined,'bgb-dashboard-section');observations.open=controlsOpen;
+   observations.addEventListener('toggle',()=>controlsOpen=observations.open);
+   const parentTasks=data.parentOnly||[],unconfirmed=parentTasks.filter(x=>!x.done).length;
+   observations.append(h('summary','Parent observations · '+unconfirmed+' remaining'));
+   panel.append(observations);
+   for(const x of parentTasks){
     if(v.grade===5&&x.task==='parent:final-paper'){
-     if(x.done)panel.append(h('p','Narrative writing correction · full parent rubric confirmed'));
-     else panel.append(parentWritingRubric(b,x,update));
+     if(x.done)observations.append(h('p','Narrative writing correction · full parent rubric confirmed'));
+     else observations.append(parentWritingRubric(b,x,update));
      continue;
     }
     const task=x.label||x.task.slice('parent:'.length).replace(/-/g,' ');
     const line=h('div',undefined,'bgb-task');line.append(h('span',task+(x.done?' · confirmed':'')));
-    if(!x.done)line.append(btn('Confirm observed task',async()=>{if(!confirm('Confirm you personally observed: '+task+'?'))return;await api('parent/exam/observe',{...b,task:x.task});await update();}));panel.append(line);
+    if(!x.done)line.append(btn('Confirm observed task',async()=>{if(!confirm('Confirm you personally observed: '+task+'?'))return;await api('parent/exam/observe',{...b,task:x.task});await update();}));observations.append(line);
    }
   }catch(e){panel.append(h('p','Exam verification is not available yet.'));}
   panel.append(btn('Refresh exam proof',update));
@@ -284,39 +293,109 @@ const nicePath=p=>p.split('/').at(-1).replace(/\.html$/,'').replace(/[-_]/g,' ')
 const childUrl=p=>allowed(p,5)?'https://g5a.pages.dev/'+p:allowed(p,6)?'https://g6f.pages.dev/'+p:'#';
 const nileUrl=grade=>Number(grade)===5?'https://nilecity.pages.dev/':Number(grade)===6?'https://nilecity.pages.dev/g6t1/':null;
  const formatNileTime=sec=>new Intl.DateTimeFormat('en-GB',{timeZone:'Africa/Cairo',dateStyle:'medium',timeStyle:'short'}).format(new Date(sec*1000));
+// Private dashboard presentation. No child save or reward state is changed.
+let dashboardGrade=0,dashboardPeriod='all',dashboardRun=0;
+const dashboardSections=new Map();
+function dashboardSection(grade,key,title,defaultOpen=false){
+ const d=h('details',undefined,'bgb-dashboard-section'),id=grade+':'+key;
+ d.open=dashboardSections.has(id)?dashboardSections.get(id):defaultOpen;
+ d.append(h('summary',title));
+ d.addEventListener('toggle',()=>dashboardSections.set(id,d.open));
+ return d;
+}
+function parentWritingPanel(card){
+ const panel=h('section',undefined,'bgb-dashboard-panel');panel.id='bgb-writing-review';card.append(panel);
+ let run=0;
+ const update=async()=>{
+  const n=++run;panel.replaceChildren(h('h3','Private narrative writing'),h('p','Checking submission status…'));
+  try{
+   const d=await api('parent/writing/status');if(n!==run||!panel.isConnected||profile?.role!=='parent')return;
+   panel.replaceChildren(h('h3','Private narrative writing'));
+   const w=d.submission;
+   if(!w)panel.append(h('p','No submitted writing photo yet.'));
+   else{
+    panel.append(h('p',w.status==='pending'?'Submitted · waiting for writing feedback':'Writing feedback ready','bgb-stat'),h('small',w.pageCount+' page'+(w.pageCount===1?'':'s')+' · submitted '+formatNileTime(w.submittedAt)));
+    if(w.status==='reviewed')panel.append(h('h4','Writing feedback (not parent approval)'),h('p',w.feedback,'bgb-feedback'));
+    const photos=h('div',undefined,'bgb-writing-photos');
+    panel.append(btn('View submitted photos',async()=>{
+     if(photos.childNodes.length){photos.replaceChildren();return;}
+     for(let page=1;page<=w.pageCount;page++){const img=h('img');img.alt='Private submitted writing, page '+page;img.referrerPolicy='no-referrer';img.loading='lazy';img.src='/api/family/parent/writing/photo?id='+encodeURIComponent(w.id)+'&page='+page;img.addEventListener('error',()=>{img.replaceWith(h('p','Photo unavailable. Refresh status before viewing again.'));});photos.append(img);}
+    }),photos);
+   }
+   panel.append(h('small','Writing feedback does not earn coins or confirm the parent rubric.'),btn('Refresh writing status',update));
+  }catch(e){if(n!==run||!panel.isConnected)return;panel.replaceChildren(h('h3','Private narrative writing'),h('p','Writing status unavailable. Refresh to check again.'),btn('Refresh writing status',update));}
+ };
+ update();
+}
 async function dashboard(){
- const d=await api('parent/dashboard'),c=await cat();
- auth.replaceChildren(row(h('span','Private family dashboard · '+d.day),btn('Sign out',logout),a('Grade 5','https://g5a.pages.dev/'),a('Grade 6','https://g6f.pages.dev/')));
- const grid=h('div',undefined,'bgb-grid');auth.append(passwordChange(),grid);
+ const n=++dashboardRun,selected=dashboardPeriod;
+ const d=await api('parent/dashboard?period='+encodeURIComponent(selected)),c=await cat();
+ if(n!==dashboardRun||profile?.role!=='parent')return;
+ auth.replaceChildren(row(h('span','Private family dashboard · '+d.day),btn('Refresh dashboard',dashboard,'primary'),btn('Sign out',logout)));
+ auth.append(h('small','Cloud checked '+formatNileTime(d.asOf||Math.floor(Date.now()/1000))+'. Offline, guest and unsupported work are not shown.','bgb-dashboard-note'));
+ const nav=h('nav',undefined,'bgb-dashboard-nav');nav.setAttribute('aria-label','Child and score period filters');
+ const grid=h('div',undefined,'bgb-grid');
+ const showGrade=g=>{dashboardGrade=g;for(const card of grid.children)card.hidden=!!g&&Number(card.dataset.childGrade)!==g;for(const b of nav.querySelectorAll('[data-child-filter]'))b.setAttribute('aria-pressed',String(Number(b.dataset.childFilter)===g));grid.classList.toggle('bgb-single-child',!!g);};
+ for(const [g,label] of [[0,'Both children'],[5,'Grade 5 only'],[6,'Grade 6 only']]){const b=btn(label,()=>showGrade(g));b.dataset.childFilter=String(g);nav.append(b);}
+ const periodLabel=h('label','First-attempt score period'),period=h('select');period.dataset.dashboardPeriod='true';
+ for(const [key,label] of [['all','All recorded time'],['today','Today (Cairo)'],['week','Last 7 Cairo days']]){const opt=h('option',label);opt.value=key;period.append(opt);}period.value=selected;
+ period.addEventListener('change',async()=>{const old=dashboardPeriod;dashboardPeriod=period.value;period.disabled=true;try{await dashboard();}catch(e){dashboardPeriod=old;period.value=old;msg(e.message,true);}finally{period.disabled=false;}});
+ periodLabel.append(period);nav.append(periodLabel);auth.append(nav,grid);const parentAccount=dashboardSection(0,'account','Parent account controls');parentAccount.append(passwordChange());auth.append(parentAccount);
+ const periodText=selected==='today'?'Today (Cairo)':selected==='week'?'Last 7 Cairo days':'All recorded time';
  for(const v of d.children){
-  const card=h('section',undefined,'bgb-card'),passwordForm=h('div');grid.append(card);card.append(h('h3',v.name+' · Grade '+v.grade),btn(v.configured?'Reset password':'Set '+v.name+'’s password',()=>{const p=f('New password (2+ characters)','password'),c2=f('Confirm password','password');p.i.autocomplete=c2.i.autocomplete='new-password';passwordForm.replaceChildren(form('Save password',async()=>{validate(p.i.value,c2.i.value);msg('Saving password…');await api('parent/password',{grade:v.grade,credential:await cred(p.i.value,v.name,v.grade)});p.i.value=c2.i.value='';msg('Password saved.');await dashboard();},p.w,c2.w,passwordWarning()));}),passwordForm);
-  if(!v.configured){card.append(h('p','Set a password to activate this family profile.'));continue;}
-  card.append(h('p',v.score.total?v.score.correct+' / '+v.score.total+' first recorded answers correct':'No scored answers yet','bgb-stat'),h('p',Math.floor(v.seconds/60)+' minutes active study today (estimated)','bgb-stat'),h('small','Supported Study Hub school-pack scores only. Nile City activity is reported separately. Time estimates use visible study and recent interaction.'),h('p',(v.reading||0)+' reading checkmarks · '+(v.binder||0)+' Binder sittings recorded'));
-  // Separate genuine, client-reported Nile City events from school-pack scores.
-  const nile=h('section',undefined,'bgb-nile');nile.append(h('h3','Nile City activity'));if(Number.isSafeInteger(v.studyRewardTotal))nile.append(h('p',v.studyRewardTotal+' coins earned from Study Hub practice (lifetime).')); const gameUrl=nileUrl(v.grade);if(gameUrl)nile.append(a('Open Nile City · Grade '+v.grade,gameUrl));
+  const card=h('section',undefined,'bgb-card bgb-child-dashboard'),passwordForm=h('div');card.id='bgb-child-'+v.grade;card.dataset.childGrade=String(v.grade);grid.append(card);
+  card.append(h('h3',v.name+' · Grade '+v.grade),a('Open Grade '+v.grade+' Study Hub',v.grade===5?'https://g5a.pages.dev/':'https://g6f.pages.dev/'));
+  if(!v.configured){card.append(btn('Set '+v.name+'’s password',()=>passwordEditor()),passwordForm,h('p','Set a password to activate this family profile.'));continue;}
+  function passwordEditor(){const p=f('New password (2+ characters)','password'),c2=f('Confirm password','password');p.i.autocomplete=c2.i.autocomplete='new-password';passwordForm.replaceChildren(form('Save password',async()=>{validate(p.i.value,c2.i.value);msg('Saving password…');await api('parent/password',{grade:v.grade,credential:await cred(p.i.value,v.name,v.grade)});p.i.value=c2.i.value='';msg('Password saved.');await dashboard();},p.w,c2.w,passwordWarning()));}
+  const overview=h('div',undefined,'bgb-dashboard-overview');card.append(overview);
+  overview.append(h('small',periodText+' · supported Study Hub first attempts'));
+  const accuracy=v.score.total?Math.round(100*v.score.correct/v.score.total):null;
+  overview.append(h('p',v.score.total?v.score.correct+' / '+v.score.total+' first recorded answers correct':'No scored answers recorded in this period','bgb-stat'));
+  if(accuracy!==null)overview.append(h('p',v.score.total+' first recorded answers · '+accuracy+'% first-attempt accuracy'));
+  const minutes=Math.floor(v.seconds/60),targetMinutes=v.target||0;
+  overview.append(h('p',v.seconds?minutes+' minutes active study today (estimated)'+(targetMinutes?' / '+targetMinutes+' target':''):'No active time recorded today'+(targetMinutes?' · '+targetMinutes+' minute target':''),'bgb-stat'));
+  if(targetMinutes&&v.seconds){const progress=h('progress');progress.max=targetMinutes*60;progress.value=Math.min(v.seconds,progress.max);progress.setAttribute('aria-label','Estimated active time toward daily target');overview.append(progress);}
+  const fresh=v.freshness||{},last=Math.max(fresh.lastScoreAt||0,fresh.lastActivityAt||0,fresh.lastProgressAt||0);
+  if(!v.seconds)overview.append(h('small','Zero recorded time does not mean no study occurred.'));
+  overview.append(h('small',last?'Latest Study Hub cloud record: '+formatNileTime(last):'No Study Hub cloud record yet. This does not measure offline activity.'),h('p',(v.reading||0)+' reading checkmarks · '+(v.binder||0)+' Binder sittings recorded'));
+  overview.append(h('small','Reading and Binder counts are lifetime recorded checkmarks, not verified exam proof.'));
+  const counts=v.assignmentCounts||{open:v.assignments.filter(x=>!x.done_at).length,urgent:v.assignments.filter(x=>!x.done_at&&x.priority).length,overdue:0,total:v.assignments.length};
+  overview.append(h('p',counts.open+' open assignments · '+counts.urgent+' priority · '+counts.overdue+' overdue'));
+  if(v.grade===5)parentWritingPanel(card);
+  parentExamPanel(card,v);
+  const mistakes=dashboardSection(v.grade,'mistakes','Mistakes & recent questions · '+(v.score.total-v.score.correct)+' missed');
+  mistakes.append(h('h3','Topics needing another look'));
+  if(!v.topics.length)mistakes.append(h('p','No recorded first-attempt mistakes in this period. Missing records are not a perfect score.'));
+  else{const ul=h('ul');for(const t of v.topics){const li=h('li'),link=h('a',t.topic||nicePath(t.path));link.href=childUrl(t.path);li.append(link,h('span',' · '+t.mistakes+' of '+t.total+' missed'));ul.append(li);}mistakes.append(ul);}
+  if(v.mistakes?.length){const list=h('ol');for(const m of v.mistakes){const li=h('li'),q=c.scored?.[m.path]?.questions?.[m.question],link=h('a',nicePath(m.path));link.href=childUrl(m.path);li.append(h('p',q?.prompt||'Question '+m.question),link,h('small',' · '+formatNileTime(m.recorded_at)));list.append(li);}mistakes.append(h('h4','Latest missed first attempts (up to 30)'),list);}
+  if(v.recent.length){const ul=h('ul');for(const r of v.recent){const li=h('li'),link=h('a',nicePath(r.path));link.href=childUrl(r.path);li.append(link,h('span',' · '+r.correct+'/'+r.answered));ul.append(li);}mistakes.append(h('h3','Recent scored study'),ul);}
+  mistakes.append(h('small','First-attempt correctness is recorded by supported Study Hub packs; exact exam proof is shown separately.'));card.append(mistakes);
+  const nile=dashboardSection(v.grade,'nile','Nile City activity & study coins');if(Number.isSafeInteger(v.studyRewardTotal))nile.append(h('p',v.studyRewardTotal+' Study Hub and exam reward coins issued (lifetime, including spent coins). This is not the clubhouse balance.'));
+  const gameUrl=nileUrl(v.grade);if(gameUrl)nile.append(a('Open Nile City · Grade '+v.grade,gameUrl));
   if(!v.nile?.available)nile.append(h('p','Nile City cloud reporting is not yet available.'));
   else if(!v.nile.save&&!v.nile.recent.length)nile.append(h('p','No signed-in Nile City activity yet.'));
   else{
-    const labels={lesson:'Learning',game:'Games',clubhouse:'Clubhouse'};
-    const summary=h('div',undefined,'bgb-row');
-    for(const kind of ['lesson','game','clubhouse']){const box=h('div');box.append(h('strong',labels[kind]),h('p',String(v.nile.today[kind])+' today · '+v.nile.totals[kind]+' recorded'));summary.append(box);}
-    nile.append(summary);
-    if(v.nile.save)nile.append(h('small','Last saved: '+formatNileTime(v.nile.save.updatedAt)+' · revision '+v.nile.save.revision));
-    if(v.nile.recent.length){const ul=h('ul');for(const e of v.nile.recent){const li=h('li');li.append(h('strong',e.label),h('span',' · '+labels[e.kind]+' / '+e.action.replace(/-/g,' ')+(e.correct!==null&&e.total!==null?' · '+e.correct+'/'+e.total:'')+' · '+formatNileTime(e.recordedAt)));ul.append(li);}nile.append(h('h4','Recent Nile City activity'),ul);}
-    nile.append(h('small','Recorded game events and client-reported results, separate from the school-pack first-attempt scores.'));
-  }
-  card.append(nile);parentExamPanel(card,v);
+   const labels={lesson:'Learning events',game:'Game events',clubhouse:'Clubhouse events'},summary=h('div',undefined,'bgb-row');
+   for(const kind of ['lesson','game','clubhouse']){const box=h('div');box.append(h('strong',labels[kind]),h('p',String(v.nile.today[kind])+' today · '+v.nile.totals[kind]+' recorded'));summary.append(box);}
+   nile.append(summary);
+   if(v.nile.save)nile.append(h('small','Last saved: '+formatNileTime(v.nile.save.updatedAt)+' · revision '+v.nile.save.revision));
+   if(v.nile.recent.length){const ul=h('ul');for(const e of v.nile.recent){const li=h('li');li.append(h('strong',e.label),h('span',' · '+labels[e.kind]+' / '+e.action.replace(/-/g,' ')+(e.correct!==null&&e.total!==null?' · '+e.correct+'/'+e.total:'')+' · '+formatNileTime(e.recordedAt)));ul.append(li);}nile.append(h('h4','Recent Nile City activity'),ul);}
+   nile.append(h('small','These are recorded actions, not distinct completed lessons or games. Verified exam tasks are shown separately above.'));
+  }card.append(nile);
+  const plan=dashboardSection(v.grade,'plan','Study plan · '+counts.open+' open tasks',false);
   const target=f('Daily study target, minutes','number',String(v.target||0));target.i.min='0';target.i.max='240';target.i.step='1';
-  card.append(form('Save daily target',async()=>{await api('parent/target',{grade:v.grade,minutes:Number(target.i.value)});msg('Daily target saved.');await dashboard();},target.w));
-  card.append(h('h3','Topics needing another look'));if(!v.topics.length)card.append(h('p','No recorded first-attempt mistakes yet.'));
-  else{const ul=h('ul');for(const t of v.topics)ul.append(h('li',(t.topic||nicePath(t.path))+' · '+t.mistakes+' of '+t.total+' missed'));card.append(ul);}
-  if(v.recent.length){const ul=h('ul');for(const r of v.recent){const li=h('li'),link=h('a',nicePath(r.path));link.href=childUrl(r.path);li.append(link,h('span',' · '+r.correct+'/'+r.answered));ul.append(li);}card.append(h('h3','Recent scored study'),ul);}
+  plan.append(form('Save daily target',async()=>{await api('parent/target',{grade:v.grade,minutes:Number(target.i.value)});msg('Daily target saved.');await dashboard();},target.w));
   const title=f('Task name'),due=f('Due date','date',d.day),pick=h('label','Lesson'),sel=h('select'),prio=h('label','Priority task'),chk=h('input');chk.type='checkbox';chk.style.width='auto';chk.style.minHeight='24px';prio.append(chk);pick.append(sel);
   for(const p of c.routes.filter(x=>allowed(x,v.grade))){const o=h('option',p.replace(/^grade-\d\//,'').replace(/\.html$/,''));o.value=p;sel.append(o);}
-  card.append(h('h3','Assign revision'),form('Assign',async()=>{await api('parent/assign',{grade:v.grade,title:title.i.value,path:sel.value,due:due.i.value,priority:chk.checked});msg('Task assigned.');await dashboard();},title.w,pick,due.w,prio));
-  for(const t of v.assignments){const line=h('div',undefined,'bgb-task'+(t.priority&&!t.done_at?' bgb-urgent':''));line.append(h('span',t.title+' · '+(t.done_at?'Done':'Open')+' · '+t.due),btn('Remove',async()=>{await api('parent/remove-assignment',{id:t.id});msg('Task removed.');await dashboard();}));card.append(line);}
+  plan.append(h('h3','Assign revision'),form('Assign',async()=>{await api('parent/assign',{grade:v.grade,title:title.i.value,path:sel.value,due:due.i.value,priority:chk.checked});msg('Task assigned.');await dashboard();},title.w,pick,due.w,prio));
+  const assigned=h('div');for(const t of v.assignments){const line=h('div',undefined,'bgb-task'+(t.priority&&!t.done_at?' bgb-urgent':'')),link=h('a',t.title+' · '+(t.done_at?'Done':'Open')+' · '+t.due);link.href=childUrl(t.path);line.append(link,btn('Remove',async()=>{if(!confirm('Remove this assignment?'))return;await api('parent/remove-assignment',{id:t.id});msg('Task removed.');await dashboard();}));assigned.append(line);}
+  plan.append(assigned);if(counts.total>v.assignments.length)plan.append(h('small','Showing '+v.assignments.length+' of '+counts.total+' assignments.'));
+  card.append(plan);
+  const account=dashboardSection(v.grade,'account','Account controls');account.append(btn('Reset password',passwordEditor),passwordForm);card.append(account);
  }
+ showGrade(dashboardGrade);
 }
+
 async function parentAuth(){
  auth.replaceChildren(h('p','Sign in to monitor and assign study privately. Friends and guests are not included.'));
  const cfg=await api('setup-status'),pass=f(cfg.configured?'Parent password':'Choose parent password (2+ characters)','password');let code,confirm;
