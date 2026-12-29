@@ -287,13 +287,22 @@ const clientItems = d.items.map(q => ({
   source: resolveEntrySource(q).rel,
 }));
 
+// Optional exam-eve night palette and short section navigation. Default output is unchanged.
+const sections = d.sections || [];
+if (!Array.isArray(sections) || sections.some((s,i)=>!Number.isInteger(s.index)||s.index<0||s.index>=d.items.length||!text(s.title)||(i&&s.index<=sections[i-1].index))) throw Error('Invalid practice sections');
+const sectionByIndex = new Map(sections.map(s=>[s.index,s]));
+const sectionNav = sections.length ? '<nav class="exam-sections" aria-label="Practice sections"><h2>Choose a practice section</h2>'+sections.map(s=>'<a href="#practice-'+s.index+'">'+esc(s.title)+'</a>').join('')+'</nav>' : '';
+const sectionHeading = i => sectionByIndex.has(i) ? '<h2 id="practice-'+i+'">'+esc(sectionByIndex.get(i).title)+'</h2>' : '';
+const nightStyle = d.nightDefault ? 'html{color-scheme:dark}body{background:#10192b;color:#f0f5ff}h1{font-size:clamp(1.45rem,5vw,2rem);line-height:1.25;margin:.7rem 0}h2{font-size:1.2rem;line-height:1.35}section,details,fieldset{background:#192740;border-color:#334667}a{color:#9dbdff}button{color:#f0f5ff;background:#243b65;border:1px solid #b4c5df;border-radius:.5rem;min-height:44px;text-align:start}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #ffc553}textarea{background:#10192b;color:#f0f5ff;border:1px solid #b4c5df}.kw{background:#243b65;color:#f0f5ff;border-color:#b4c5df}body.light{background:#f6f9f9;color:#153344}body.light section,body.light details,body.light fieldset{background:white;border-color:#a6b9bd}body.light a{color:#075b66}body.light button{color:#153344;background:#e6f4f1;border-color:#71938d}body.light textarea{background:white;color:#153344}body.light .kw{background:#e6f4f1;color:#153344}.exam-sections a{display:block;padding:.55rem 0;min-height:44px;box-sizing:border-box}.exam-sections{border:1px solid #334667;padding:1rem;border-radius:.6rem}.exam-sections h2{margin-top:0}.reading-text{overflow-wrap:anywhere}.exam-sections+section{margin-top:1rem}' : '';
+const nightToggle = d.nightDefault ? '<button type="button" id="pack-theme">Switch to light colours</button>' : '';
+const nightScript = d.nightDefault ? `const themeKey='revision:theme:'+key; let light=false;try{light=localStorage.getItem(themeKey)==='light'}catch{};const setTheme=()=>{document.body.classList.toggle('light',light);document.documentElement.style.colorScheme=light?'light':'dark';document.querySelector('#pack-theme').textContent=light?'Switch to night colours':'Switch to light colours';};setTheme();document.querySelector('#pack-theme').onclick=()=>{light=!light;try{localStorage.setItem(themeKey,light?'light':'dark')}catch{}setTheme();};` : '';
 const html = `<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="pack-meta" content="${esc(JSON.stringify(packMeta))}">
-<title>${esc(d.title)}</title><style>body{font:1.12rem/1.6 system-ui;color:#153344;background:#f6f9f9;max-width:44rem;margin:auto;padding:1rem}section,details,fieldset{background:white;border:1px solid #a6b9bd;border-radius:.6rem;margin:1rem 0;padding:1rem}summary,button{cursor:pointer}button{font:inherit;padding:.6rem;margin:.2rem}small{display:block;overflow-wrap:anywhere}textarea{width:96%;height:7rem}.bi-en,.bi-ar{display:inline-block}.bi-ar{margin-inline-start:.35rem}.kw-row{display:flex;flex-wrap:wrap;gap:.35rem;margin:.4rem 0}.kw{font-size:.86rem;background:#e6f4f1;border:1px solid #9fd0c7;border-radius:999px;padding:.1rem .55rem}${readingStyle}</style>
-<a href="../../../index.html">Study hub</a><main><h1 dir="auto">${esc(d.title)}</h1><p dir="auto">${esc(d.scope)}</p>
+<title>${esc(d.title)}</title><style>body{font:1.12rem/1.6 system-ui;color:#153344;background:#f6f9f9;max-width:44rem;margin:auto;padding:1rem}section,details,fieldset{background:white;border:1px solid #a6b9bd;border-radius:.6rem;margin:1rem 0;padding:1rem}summary,button{cursor:pointer}button{font:inherit;padding:.6rem;margin:.2rem}small{display:block;overflow-wrap:anywhere}textarea{width:96%;height:7rem}.bi-en,.bi-ar{display:inline-block}.bi-ar{margin-inline-start:.35rem}.kw-row{display:flex;flex-wrap:wrap;gap:.35rem;margin:.4rem 0}.kw{font-size:.86rem;background:#e6f4f1;border:1px solid #9fd0c7;border-radius:999px;padding:.1rem .55rem}${readingStyle}${nightStyle}</style>
+<a href="../../../index.html">Study hub</a><main><h1 dir="auto">${esc(d.title)}</h1><p dir="auto">${esc(d.scope)}</p>${nightToggle}${sectionNav}
 ${d.warmup?.length ? '<h2>Remember earlier lessons</h2>' + d.warmup.map(card).join('') : ''}
 <h2>Study with a parent</h2><section dir="auto" lang="${esc(d.lang)}">${d.cards.map(card).join('')}</section>
-${readingSection}${readings.length ? '<h2 id="reading-practice">Try it yourself</h2>' : '<h2>Try it yourself</h2>'}${d.items.map((q, i) => q.type === 'recall' ? '<p>Spoken practice · unscored</p><div dir="auto">' + card(q) + '</div>' : '<fieldset data-item="' + i + '"><legend dir="auto">' + renderBilingualText(q, 'prompt') + '</legend>' + renderKeywords(q) + q.options.map((o, k) => '<button data-answer="' + k + '">' + esc(o) + '</button>').join('') + '<p aria-live="polite"></p>' + cite(q) + '</fieldset>').join('')}
+${readingSection}${readings.length ? '<h2 id="reading-practice">Try it yourself</h2>' : '<h2>Try it yourself</h2>'}${d.items.map((q, i) => sectionHeading(i) + (q.type === 'recall' ? '<p>Spoken practice · unscored</p><div dir="auto">' + card(q) + '</div>' : '<fieldset data-item="' + i + '"><legend dir="auto">' + renderBilingualText(q, 'prompt') + '</legend>' + renderKeywords(q) + q.options.map((o, k) => '<button data-answer="' + k + '">' + esc(o) + '</button>').join('') + '<p aria-live="polite"></p>' + cite(q) + '</fieldset>')).join('')}
 <p id="score" role="status"></p><p><button id="read">Read the lesson aloud</button><button id="stop">Stop reading</button></p><p role="status" id="speech"></p><details><summary>Missed items</summary><textarea readonly aria-label="Copy missed items"></textarea></details></main>
 <script>
 const items=${JSON.stringify(clientItems).replaceAll('<', '\\u003c')};
@@ -322,7 +331,7 @@ document.querySelector('#read').onclick=()=>{
  message.lang=lang;message.voice=voice;synth.speak(message);
 };
 document.querySelector('#stop').onclick=()=>window.speechSynthesis?.cancel();
-refresh();${readings.length ? `\nfor (const link of document.querySelectorAll('.reading-cite')) link.addEventListener('click',()=>{const panel=document.getElementById(link.hash.slice(1));if(panel)panel.open=true;});` : ''}
+refresh();${nightScript}${readings.length ? `\nfor (const link of document.querySelectorAll('.reading-cite')) link.addEventListener('click',()=>{const panel=document.getElementById(link.hash.slice(1));if(panel)panel.open=true;});` : ''}
 </script></html>\n`;
 
 if (!isAudit) writeOutput(out, html);

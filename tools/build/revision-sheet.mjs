@@ -43,10 +43,20 @@ const packMeta = {
   keywords: [],
 };
 const escAttr = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-const html = template
+let html = template
   .split('__SHEET_TITLE__').join(titleText)
   .split('__PACK_META__').join(escAttr(JSON.stringify(packMeta)))
   .split('__SHEET_JSON__').join(json);
+// An opt-in default for exam-night practice only. Existing packs keep their
+// original byte-for-byte template output and saved user choice.
+if (data.meta.defaultTheme === 'dark') {
+  html = html.replace('<html lang="en">', '<html lang="en" data-theme="dark">')
+    .replace("var st={screen:0,answers:{},theme:'light'};", "var st={screen:0,answers:{},theme:'dark'};")
+    .replace("st.theme=saved.theme||'light';", "st.theme=saved.theme==='light'?'light':'dark';")
+    .replace('Use dark colour theme</button>', 'Use light colour theme</button>')
+    .replace('--bg:#16191c;--fg:#eef1f3;--muted:#c3cbd0;--card:#1f2428;--line:#56616a;--accent:#9fd3c1;--accent-fg:#10201a;--ok:#b8e6c9;--note:#f3e3b0;--focus:#8ec5ff;--soft:#243029',
+      '--bg:#10192b;--fg:#f0f5ff;--muted:#b4c5df;--card:#192740;--line:#334667;--accent:#9dbdff;--accent-fg:#10192b;--ok:#b8e6c9;--note:#f3e3b0;--focus:#ffc553;--soft:#243b65');
+}
 fs.mkdirSync(path.dirname(path.resolve(root, outFile)), { recursive: true });
 fs.writeFileSync(path.resolve(root, outFile), html);
 console.log(`wrote ${outFile} (${Buffer.byteLength(html)} bytes)`);
