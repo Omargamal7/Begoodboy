@@ -2,6 +2,8 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {testDb,testEnv,call} from './test-api.mjs';
 import {handleFamily} from './backend.mjs';
+import {G5_WRITING_RUBRIC} from './exam-writing-gate.mjs';
+const fullWritingRubric=Object.fromEntries(G5_WRITING_RUBRIC.map(k=>[k,true]));
 import {freezeExamHistory} from './exam-history-freeze.mjs';
 const {sqlite,wrapper}=testDb(),env=testEnv(wrapper),parent='begoodboy.pages.dev',host='g5a.pages.dev',other='g6f.pages.dev',credential='a'.repeat(64),profile='child-5',exam='en-2026-12-30-g5-p2',version='synthetic-history',cutoff=Math.floor(Date.now()/1000)-5;
 const expect=async(n,p)=>{const r=await p;assert.equal(r.status,n,JSON.stringify(r.body));return r.body;};
@@ -11,8 +13,9 @@ const login=await call(env,host,'login',{name:'Jimmy',credential});
 const friend=await call(env,host,'register',{name:'Friendname',credential});
 const otherLogin=await call(env,other,'login',{name:'Murad',credential});
 sqlite.exec(fs.readFileSync(new URL('./exam-bonus-migration.sql',import.meta.url),'utf8'));
+sqlite.exec(fs.readFileSync(new URL('./exam-writing-gate-migration.sql',import.meta.url),'utf8'));
 env.FAMILY_EXAM_RELEASE=version;
-const task=(q)=>'study:grade-5/english/packs/exam.html:'+q,lessonUse='lesson:E501:use',lessonFresh='lesson:E501:fresh',game='game:E501:english-evidence:item',obs='parent:paper';
+const task=(q)=>'study:grade-5/english/packs/exam.html:'+q,lessonUse='lesson:E501:use',lessonFresh='lesson:E501:fresh',game='game:E501:english-evidence:item',obs='parent:final-paper';
 const path='grade-5/english/packs/exam.html';
 const defs=[
  [task('verified'),'study',3,1,path,'verified',cutoff-1000,null],
@@ -63,7 +66,7 @@ await expect(404,call(env,host,'parent/exam/attest-history',{...params,task:task
 await expect(403,call(env,other,'exam/status',{...params,profile:'child-6'},otherLogin.cookie));
 for(const row of ps.historical)await expect(200,attest(row.task));
 st=await expect(200,status());assert.equal(st.remaining,2);assert.equal(st.counts.study.priorAttested,4);assert.equal(st.counts.lesson.priorAttested,2);assert.equal(st.counts.game.priorAttested,1);
-await expect(200,call(env,parent,'parent/exam/observe',{...params,task:obs},admin.cookie));
+await expect(200,call(env,parent,'parent/exam/observe',{...params,task:obs,rubric:fullWritingRubric},admin.cookie));
 assert.equal((await expect(200,claim())).remaining,1);
 await expect(200,call(env,host,'exam/answer',{...params,task:task('future'),choice:1,attemptId:'future-solved'},login.cookie));
 assert.equal((await expect(200,claim())).awarded,2000);assert.equal((await expect(200,claim())).awarded,0);

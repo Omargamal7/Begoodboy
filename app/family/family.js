@@ -117,6 +117,34 @@ function childExamPanel(container){
  };
  update();
 }
+// The real narrative is written and corrected privately; only the parent's
+// explicit observed criteria are sent, never text, images or personal details.
+const writingCriteria=[
+ ['independentFourParagraphs','Personally observed an independently written, complete four-paragraph narrative (not a copied model).'],
+ ['tense','Checked consistent and correct narrative tense.'],
+ ['punctuationCapitals','Checked sentence boundaries, punctuation and capital letters.'],
+ ['sentenceVariety','Checked varied, well-formed sentences and linking words.'],
+ ['pacingDetail','Checked story sequence, pacing, sensory detail and meaningful development.'],
+ ['dialogueChecked','Checked dialogue punctuation and clarity where dialogue was used (or confirmed it was not needed).'],
+ ['proofreadRevised','Personally observed proofreading and a genuine corrected/revised draft.'],
+ ['correctionPractice8Stages','Personally observed all eight Narrative Repair Studio correction stages completed, including the independent writing and revision.']
+];
+function parentWritingRubric(b,x,update){
+ const field=h('fieldset');field.id='bgb-writing-rubric';field.append(h('legend','Required narrative writing correction'));
+ field.append(h('p','Confirm only after personally observing the child actually complete the correction training and independently revise the narrative. A checklist tick, opened page or model answer does not count. No writing is uploaded.'));
+ const studio=a('Open Narrative Repair Studio','https://g5a.pages.dev/grade-5/english/packs/narrative-repair-studio.html?theme=dark');studio.target='_blank';studio.rel='noopener';field.append(studio);
+ const checks=writingCriteria.map(([key,label])=>{
+  const line=h('label',undefined,'bgb-task'),input=h('input');input.type='checkbox';input.style.width='24px';input.style.minHeight='24px';line.style.minHeight='44px';line.style.cursor='pointer';
+  line.append(input,h('span',label));field.append(line);return [key,input];
+ });
+ const submit=btn('Confirm observed writing correction',async()=>{
+  if(!checks.every(([,i])=>i.checked))throw Error('Confirm every actual observed criterion.');
+  if(!confirm('Confirm you personally observed the independent narrative, all eight correction stages and the corrected draft?'))return;
+  await api('parent/exam/observe',{...b,task:x.task,rubric:Object.fromEntries(checks.map(([k,i])=>[k,i.checked]))});await update();
+ },'primary');
+ submit.disabled=true;for(const [,i] of checks)i.addEventListener('change',()=>submit.disabled=!checks.every(([,x])=>x.checked));
+ field.append(submit);return field;
+}
 function parentExamPanel(container,v){
  if(!examVersion)return;
  const panel=h('section',undefined,'bgb-card');panel.id='bgb-exam-proof-'+v.grade;container.append(panel);
@@ -137,6 +165,11 @@ function parentExamPanel(container,v){
     }panel.append(details);
    }
    for(const x of data.parentOnly||[]){
+    if(v.grade===5&&x.task==='parent:final-paper'){
+     if(x.done)panel.append(h('p','Narrative writing correction · full parent rubric confirmed'));
+     else panel.append(parentWritingRubric(b,x,update));
+     continue;
+    }
     const task=x.label||x.task.slice('parent:'.length).replace(/-/g,' ');
     const line=h('div',undefined,'bgb-task');line.append(h('span',task+(x.done?' · confirmed':'')));
     if(!x.done)line.append(btn('Confirm observed task',async()=>{if(!confirm('Confirm you personally observed: '+task+'?'))return;await api('parent/exam/observe',{...b,task:x.task});await update();}));panel.append(line);

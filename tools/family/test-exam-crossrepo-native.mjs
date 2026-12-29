@@ -4,6 +4,8 @@ import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {createRequire} from 'node:module';
 import {handleFamily} from './backend.mjs';
+import {G5_WRITING_RUBRIC} from './exam-writing-gate.mjs';
+const fullWritingRubric=Object.fromEntries(G5_WRITING_RUBRIC.map(k=>[k,true]));
 import {examManifestVersion} from './exam-manifest-source.mjs';
 import {testDb,testEnv,call} from './test-api.mjs';
 const root=fileURLToPath(new URL('../../',import.meta.url)),draft=JSON.parse(fs.readFileSync(new URL('./exam-manifest.json',import.meta.url))),version=examManifestVersion(draft);
@@ -11,7 +13,8 @@ const {wrapper,sqlite}=testDb(),env=testEnv(wrapper),parent='begoodboy.pages.dev
 const {exam,tasks,counts}=draft.grades[grade],profile='child-'+grade,name=grade===5?'Jimmy':'Murad',host=grade===5?'g5a.pages.dev':'g6f.pages.dev',hubOrigin='https://'+host,url=origin+'/'+(grade===5?'':'g6t1/'),lessonId='E'+(grade*100+1);
 const taskMap=new Map(tasks.map(t=>[t.task,t]));
 const fixture=process.env.HUB_GRADE_TEST_SITE,nileFile=process.env.NILE_GRADE_TEST_HTML;assert(fixture&&nileFile,'Set exact isolated grade artifacts.');
-sqlite.exec(fs.readFileSync(new URL('./exam-bonus-migration.sql',import.meta.url),'utf8'));env.FAMILY_EXAM_RELEASE=version;
+sqlite.exec(fs.readFileSync(new URL('./exam-bonus-migration.sql',import.meta.url),'utf8'));
+sqlite.exec(fs.readFileSync(new URL('./exam-writing-gate-migration.sql',import.meta.url),'utf8'));env.FAMILY_EXAM_RELEASE=version;
 env.ASSETS={fetch:async u=>new Response(fs.readFileSync(path.join(fixture,u.pathname.slice(1))))};
 const expect=async(n,p)=>{const r=await p;assert.equal(r.status,n,JSON.stringify(r.body));return r.body;};
 const owner=await call(env,parent,'setup',{credential,setup:env.FAMILY_SETUP_SECRET});assert.equal(owner.status,200);
@@ -115,7 +118,7 @@ try{
  let idx=0;
  async function proof(t){
   idx++;if(idx%40===0)delta+=61000;
-  if(t.kind==='parent')return expect(200,call(env,parent,'parent/exam/observe',{exam,version,profile,task:t.task},owner.cookie));
+  if(t.kind==='parent')return expect(200,call(env,parent,'parent/exam/observe',{exam,version,profile,task:t.task,...(grade===5&&t.task==='parent:final-paper'?{rubric:fullWritingRubric}:{})},owner.cookie));
   const b={exam,version,profile,task:t.task,attemptId:'fill-real-'+String(idx).padStart(5,'0'),choice:t.answer};
   const res=await expect(200,t.kind==='study'?call(env,host,'exam/answer',b,login.cookie):nile('exam/answer',b,token));
   assert.equal(res.solved,true);

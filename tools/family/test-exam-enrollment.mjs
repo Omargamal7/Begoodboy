@@ -9,6 +9,7 @@ const owner=await call(env,parent,'setup',{credential,setup:env.FAMILY_SETUP_SEC
 for(const grade of [5,6])await expect(200,call(env,parent,'parent/password',{grade,credential},owner.cookie));
 const grade5=await call(env,'g5a.pages.dev','login',{name:'Jimmy',credential}),grade6=await call(env,'g6f.pages.dev','login',{name:'Murad',credential}),friend=await call(env,'g5a.pages.dev','register',{name:'Test Friend',credential});
 sqlite.exec(fs.readFileSync(new URL('./exam-bonus-migration.sql',import.meta.url),'utf8'));
+sqlite.exec(fs.readFileSync(new URL('./exam-writing-gate-migration.sql',import.meta.url),'utf8'));
 for(const [g,p] of [[5,2],[6,1]]){
  const exam='en-2026-12-30-g'+g+'-p'+p;
  sqlite.prepare('INSERT INTO family_exam_manifests(exam,grade,version,expected_study,expected_lesson,expected_game,expected_parent,capture_until,accept_until) VALUES(?,?,?,?,?,?,?,?,?)').run(exam,g,version,1,1,1,1,capture,accept);

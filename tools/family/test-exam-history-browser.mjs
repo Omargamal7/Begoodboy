@@ -12,6 +12,7 @@ const root=fileURLToPath(new URL('../../',import.meta.url)),draft=JSON.parse(fs.
 for(const site of ['g5','all'])execFileSync(process.execPath,['tools/build/stage-pages.mjs','--site',site,'--out',path.join(staged,site)],{cwd:root,stdio:'ignore',env:{...process.env,G5_URL:'https://g5a.pages.dev/',G6_URL:'https://g6f.pages.dev/'}});
 const {wrapper,sqlite}=testDb(),env=testEnv(wrapper),parent='begoodboy.pages.dev',host='g5a.pages.dev',credential='e'.repeat(64);
 sqlite.exec(fs.readFileSync(new URL('./exam-bonus-migration.sql',import.meta.url),'utf8'));
+sqlite.exec(fs.readFileSync(new URL('./exam-writing-gate-migration.sql',import.meta.url),'utf8'));
 const owner=await call(env,parent,'setup',{credential,setup:env.FAMILY_SETUP_SECRET});assert.equal(owner.status,200);
 const {exam,tasks,counts}=draft.grades[5];assert.equal((await call(env,parent,'parent/password',{grade:5,credential},owner.cookie)).status,200);
 const login=await call(env,host,'login',{name:'Jimmy',credential});
@@ -39,14 +40,28 @@ try{
  await panel.getByText('1 prior recorded tasks awaiting parent confirmation').click();
  assert(await panel.getByText(candidate.label,{exact:false}).count());
  page.once('dialog',dialog=>dialog.accept());await panel.getByRole('button',{name:'Confirm actual prior work'}).click();
- await panel.getByText('323 proof steps remaining.').waitFor();assert.equal(await panel.getByRole('button',{name:'Confirm observed task'}).count(),9);
+ await panel.getByText('323 proof steps remaining.').waitFor();assert.equal(await panel.getByRole('button',{name:'Confirm observed task'}).count(),8);
  page.once('dialog',dialog=>dialog.accept());await panel.getByRole('button',{name:'Confirm observed task'}).first().click();await panel.getByText('322 proof steps remaining.').waitFor();
  assert.equal(sqlite.prepare('SELECT COUNT(*) n FROM family_exam_observed').get().n,1);
+ const writing=page.locator('#bgb-writing-rubric');assert.equal(await writing.getByRole('checkbox').count(),8);
+ assert(await writing.getByRole('button',{name:'Confirm observed writing correction'}).isDisabled());
+ for(const box of (await writing.getByRole('checkbox').all()).slice(0,7))await box.check();
+ assert(await writing.getByRole('button',{name:'Confirm observed writing correction'}).isDisabled());
+ assert.equal(sqlite.prepare('SELECT COUNT(*) n FROM family_exam_writing_attestations').get().n,0);
  await page.goto('https://'+host+'/grade-5/english/packs/exam-eve-paper-2');const child=page.locator('#bgb-exam-proof');
  await child.getByText('322 verified steps remaining.').waitFor();assert.equal(await child.getByRole('button',{name:'Claim one-time +2,000 coins'}).count(),0);
  for(const box of await page.locator('[data-task] input[type=checkbox]').all())await box.check();
  await child.getByRole('button',{name:'Refresh verified completion'}).click();await child.getByText('322 verified steps remaining.').waitFor();
  assert.equal(await child.getByRole('button',{name:'Claim one-time +2,000 coins'}).count(),0);
  assert.equal(sqlite.prepare('SELECT COUNT(*) n FROM family_exam_bonuses').get().n,0);
- assert.deepEqual(errors,[]);console.log('PASS actual parent confirms unscored only, checklist all ticks gives no proof/coins, private status updates.');
+ assert.equal(sqlite.prepare('SELECT COUNT(*) n FROM family_exam_writing_attestations').get().n,0);
+ await page.goto('https://'+parent+'/');const rubric=page.locator('#bgb-writing-rubric');await rubric.waitFor();
+ for(const box of await rubric.getByRole('checkbox').all())await box.check();
+ assert(await rubric.getByRole('button',{name:'Confirm observed writing correction'}).isEnabled());
+ page.once('dialog',dialog=>dialog.accept());await rubric.getByRole('button',{name:'Confirm observed writing correction'}).click();
+ await page.getByText('Narrative writing correction · full parent rubric confirmed').waitFor();
+ await page.getByText('321 proof steps remaining.').waitFor();
+ assert.equal(sqlite.prepare('SELECT COUNT(*) n FROM family_exam_writing_attestations').get().n,1);
+ assert.equal(sqlite.prepare('SELECT COUNT(*) n FROM family_exam_bonuses').get().n,0);
+ assert.deepEqual(errors,[]);console.log('PASS actual parent historical/unscored and special eight-criterion writing rubric, child all ticks gives no proof/coins, incomplete rubric disabled, exact parent confirmation updates private status only.');
 }finally{await browser.close();fs.rmSync(staged,{recursive:true,force:true})}

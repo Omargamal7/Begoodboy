@@ -5,11 +5,14 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {testDb,testEnv,call} from './test-api.mjs';
 import {handleFamily} from './backend.mjs';
+import {G5_WRITING_RUBRIC} from './exam-writing-gate.mjs';
+const fullWritingRubric=Object.fromEntries(G5_WRITING_RUBRIC.map(k=>[k,true]));
 import {examManifestVersion} from './exam-manifest-source.mjs';
 const draft=JSON.parse(fs.readFileSync(new URL('./exam-manifest.json',import.meta.url)));
 assert.equal(draft.status,'REVIEWED_CANDIDATE_DEFAULT_DISABLED');
 const {sqlite,wrapper}=testDb(),env=testEnv(wrapper),credential='f'.repeat(64),parent='begoodboy.pages.dev',version=examManifestVersion(draft);
 sqlite.exec(fs.readFileSync(new URL('./exam-bonus-migration.sql',import.meta.url),'utf8'));
+sqlite.exec(fs.readFileSync(new URL('./exam-writing-gate-migration.sql',import.meta.url),'utf8'));
 const expect=async(n,p)=>{const r=await p;assert.equal(r.status,n,JSON.stringify(r.body));return r.body;};
 const a=await call(env,parent,'setup',{credential,setup:env.FAMILY_SETUP_SECRET});assert.equal(a.status,200);
 env.FAMILY_EXAM_RELEASE=version;
@@ -34,7 +37,7 @@ for(const grade of [5,6]){
  const claim=()=>call(env,host,'exam/claim',{exam,version,profile},login.cookie);
  async function proof(t){
   idx++;if(idx%50===0)delta+=61000;
-  if(t.kind==='parent')return expect(200,call(env,parent,'parent/exam/observe',{exam,version,profile,task:t.task},a.cookie));
+  if(t.kind==='parent')return expect(200,call(env,parent,'parent/exam/observe',{exam,version,profile,task:t.task,...(grade===5&&t.task==='parent:final-paper'?{rubric:fullWritingRubric}:{})},a.cookie));
   const b={exam,version,profile,task:t.task,choice:t.answer,attemptId:'baseline-'+String(idx).padStart(5,'0')};
   const r=await expect(200,t.kind==='study'?call(env,host,'exam/answer',b,login.cookie):nile('exam/answer',b,token));assert.equal(r.solved,true);
  }
