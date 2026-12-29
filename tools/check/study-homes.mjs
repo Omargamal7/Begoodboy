@@ -25,11 +25,16 @@ try {
       const marker=' data-exam-version="'+version+'"';
       const canonical=fs.readFileSync(path.join(out,'index.html'),'utf8');
       const fallback=fs.readFileSync(path.join(dir,'github',site+'.html'),'utf8');
-      // The canonical Cloudflare build alone receives the sealed proof digest.
-      // Every other byte of the duplicate grade home must remain identical.
+      // Only canonical Cloudflare receives the proof digest; private writing
+      // assets are intentionally exclusive to G5 canonical. All other grade
+      // home bytes must remain identical to the public fallback.
       assert.equal(canonical.split(marker).length,2);
       assert(!fallback.includes('data-exam-version='));
-      assert.equal(canonical.replace(marker,''),fallback);
+      const writingTags='\n<link rel="stylesheet" href="app/family/writing-assignment.css">\n<script defer src="app/family/writing-assignment.js"></script>';
+      assert(!fallback.includes(writingTags));
+      if(site==='g5')assert.equal(canonical.split(writingTags).length,2);
+      else assert(!canonical.includes(writingTags));
+      assert.equal(canonical.replace(marker,'').replace(writingTags,''),fallback);
     }
   }
   browser = await chromium.launch({executablePath:process.env.CHROMIUM || undefined});

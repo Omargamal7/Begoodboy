@@ -1,3 +1,4 @@
+import {writingAction} from './writing-submission.mjs';
 import {examAction,examEnrollment} from './exam-bonus.mjs';
 import {activeRewardMultiplier,studyRewardPolicy,rewardCatalog,rewardValue,rewardReceipt} from './study-rewards.mjs';
 import { NILE_ORIGIN,nileCors,handleNile,nileDashboard,nileRevoke } from './nile.mjs';
@@ -117,6 +118,10 @@ export async function handleFamily({request:req,env}){
       return db.first('SELECT * FROM family_profiles WHERE id=?',id);
     };
     if(isNile)return await handleNile({req,url,route,site,db,t,ip,env,rate,salt,canonical,authenticate,registerFriend,profilePublic,random,digest,jsonBody,respond,error,own,isoDay,sign,equal});
+    if(route.startsWith('writing/')||route.startsWith('parent/writing/')){
+      const isParent=route.startsWith('parent/'),p=isParent?await parent():(childSite(),await requireProfile());
+      return await writingAction({req,url,route,p,site,db,t,rate,ip,error,jsonBody,response,sessionHash:await digest(tokenFrom(req))});
+    }
     if(req.method==='GET'&&route==='exam/enrollment'){
       childSite();const p=await requireProfile();
       return response(await examEnrollment({db,env,p,site,profile:url.searchParams.get('profile'),error,t}));
