@@ -66,6 +66,7 @@ jobs:
           echo "NODE_PATH=$NODE_PATH" >> "$GITHUB_ENV"
           .claude/skills/playwright-skill/node_modules/.bin/playwright install --with-deps chromium
       - run: node tools/family/test-browser.mjs
+      - run: node tools/family/test-activity-browser.mjs
       - run: node tools/family/test-exam-release-browser.mjs
       - run: node tools/family/test-exam-history-browser.mjs
       - run: node tools/family/test-writing-submission-browser.mjs
