@@ -1,3 +1,4 @@
+import {readGardenSave,checkGardenSave,gardenExpand} from './nile-garden.mjs';
 import {examAction,examEnrollment} from './exam-bonus.mjs';
 import {rewardReceipt,validateReceipt} from './study-rewards.mjs';
 // Canonical Nile City origin ONLY. No cookie, parent session, or third-party
@@ -102,8 +103,11 @@ export async function handleNile({req,url,route,site,db,t,ip,env,rate,salt,canon
   }
   if(method==='GET'&&action==='save'){
     own(p,url.searchParams.get('profile'));
-    const v=await db.first('SELECT revision,data,updated_at FROM family_nile_saves WHERE profile_id=?',p.id);
-    return respond(v?{revision:v.revision,data:JSON.parse(v.data),updatedAt:v.updated_at}:{revision:0,data:null,updatedAt:null});
+    return respond(await readGardenSave({db,p,site,hash,t,error}));
+  }
+  if(method==='POST'&&action==='garden-expand'){
+    const b=await jsonBody(req);own(p,b.profile);
+    return await gardenExpand({db,p,b,site,hash,t,rate,sign,equal,validateReceipt,error,respond});
   }
   if(method==='POST'&&action==='save'){
     const b=await jsonBody(req,NILE_BODY_BYTES);own(p,b.profile);
@@ -112,6 +116,7 @@ export async function handleNile({req,url,route,site,db,t,ip,env,rate,salt,canon
        typeof b.mutationId!=='string'||!idRx.test(b.mutationId)||!plain(data)||data.version!==1||
        !Object.hasOwn(data,'core')||(data.core!==null&&!plain(data.core))||!plain(data.all)||
        Object.keys(data).length!==3)error(400,'Invalid Nile City save.');
+    const gardenConflict=await checkGardenSave({db,p,b,respond,error});if(gardenConflict)return gardenConflict;
     const applied=await validateReceipt(db,p,data.all?.house?.studyCredits,sign,equal,error);
     const encoded=JSON.stringify(data);
     if(new TextEncoder().encode(encoded).byteLength>NILE_MAX_BYTES)error(413,'Nile City save exceeds 512 KiB. Keep or export your local save.');
@@ -122,9 +127,12 @@ export async function handleNile({req,url,route,site,db,t,ip,env,rate,salt,canon
     const live="EXISTS (SELECT 1 FROM family_nile_sessions WHERE digest=? AND profile_id=? AND site=? AND expires>?)";
     const guard=[hash,p.id,site,t];
     const next=b.baseRevision+1;
-    const result=b.baseRevision===0
+    let result;
+    try{result=b.baseRevision===0
       ? await db.run('INSERT OR IGNORE INTO family_nile_saves(profile_id,revision,data,mutation_id,updated_at) SELECT ?,1,?,?,? WHERE '+live,p.id,encoded,b.mutationId,t,...guard)
-      : await db.run("UPDATE family_nile_saves SET revision=?,data=?,mutation_id=?,updated_at=? WHERE profile_id=? AND revision=? AND mutation_id<>? AND COALESCE(json_extract(data,'$.all.house.studyCredits.total'),0)<=? AND "+live,next,encoded,b.mutationId,t,p.id,b.baseRevision,b.mutationId,applied,...guard);
+      : await db.run("UPDATE family_nile_saves SET revision=?,data=?,mutation_id=?,updated_at=? WHERE profile_id=? AND revision=? AND mutation_id<>? AND COALESCE(json_extract(data,'$.all.house.studyCredits.total'),0)<=? AND "+live,next,encoded,b.mutationId,t,p.id,b.baseRevision,b.mutationId,applied,...guard);;}catch(e){
+      const conflict=await checkGardenSave({db,p,b,respond,error});if(conflict)return conflict;throw e;
+    }
     if(result.meta.changes===1)return respond({ok:true,revision:next,updatedAt:t});
     const active=await db.first('SELECT digest FROM family_nile_sessions WHERE digest=? AND profile_id=? AND site=? AND expires>?',...guard);
     if(!active)error(401,'Sign in to continue.');
