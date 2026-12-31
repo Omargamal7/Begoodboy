@@ -1,10 +1,10 @@
 {
-  "asOf": "2026-12-30",
+  "asOf": "2026-12-31",
   "weekStart": "2026-12-27",
   "grades": {
     "grade-5": {
       "lastFeedChange": "2026-12-29T08:13:51Z",
-      "staleWarning": false,
+      "staleWarning": true,
       "newestNote": {
         "title": "Reading Parts",
         "date": "2026-12-29T07:43:20.554Z",
@@ -45,34 +45,6 @@
       "skippedLargeAttachments": [],
       "datingLimitation": "Legacy course items lack publication times. Digest order does not establish publication order.",
       "upcomingAssessments": [
-        {
-          "date": "2026-12-30",
-          "subject": "english",
-          "examLabel": "English A Level Paper 2",
-          "time": "8:30 to 11:00",
-          "noticeRef": "grade-5/updates.json",
-          "noticeId": "463288304767375217",
-          "scopeSummary": "Paper 2: fiction reading, vocabulary, narrative writing. Paper 1: Mon 4 Jan 8:30–10:30 (nonfiction, grammar, Ministry poetry).",
-          "needsVerification": false,
-          "coverageStatus": "complete",
-          "reviewedThrough": "2026-12-25",
-          "pages": [
-            "grade-5/english/packs/mid-year-explained.html"
-          ],
-          "scheduleRef": "grade-5/updates.json",
-          "dateSource": "School-issued Primary 5 Final Mid-year Exams 2026–2027, timetable p. 1 and revision scope pp. 2–3 (parent copy; original timetable not archived in this repository).",
-          "assessmentId": "2026-12-30-english",
-          "relatedPageCount": 14,
-          "relatedPages": "See docs/indexes/catalog.json",
-          "sourceCatalog": "docs/indexes/sources.json",
-          "existingAssessmentPages": [],
-          "missingDeliverables": [],
-          "recommendedRecipe": "docs/authoring/pipeline.md",
-          "recommendedInitCmd": "node tools/build/study-pack.mjs --init grade-5 english 2026-12-30 monthly-review",
-          "recommendedBuilderCmd": "node tools/build/study-pack.mjs tools/source/revision/grade-5-english-2026-12-30-monthly-review.json",
-          "recommendedCheckCmd": "node tools/check/pack.mjs grade-5/english/assessments/2026-12-30-monthly-review.html",
-          "recommendedTemplate": "scope-revision"
-        },
         {
           "date": "2027-01-04",
           "subject": "english",
@@ -374,37 +346,6 @@
       "skippedLargeAttachments": [],
       "datingLimitation": "Legacy course items lack publication times. Digest order does not establish publication order.",
       "upcomingAssessments": [
-        {
-          "date": "2026-12-30",
-          "subject": "english",
-          "examLabel": "English A Level Paper 1",
-          "time": "8:30 to 11:00",
-          "noticeRef": "grade-6/updates.json",
-          "noticeId": "463202897635612462",
-          "scopeSummary": "Paper 1: nonfiction reading, grammar, argumentative essay. Paper 2: Mon 4 Jan 8:30–10:30 (fiction, vocabulary for writing, Ministry poetry).",
-          "needsVerification": false,
-          "coverageStatus": "complete",
-          "reviewedThrough": "2026-12-25",
-          "pages": [
-            "grade-6/english/packs/mid-year-explained.html",
-            "grade-6/english/packs/paper-1-apply.html",
-            "grade-6/english/packs/mid-year-nonfiction-reading.html",
-            "grade-6/english/packs/mid-year-grammar-revision.html"
-          ],
-          "scheduleRef": "grade-6/updates.json",
-          "dateSource": "School-issued Primary 6 Final Mid-year Exams 2026–2027, timetable p. 1 and revision scope pp. 2–3 (parent copy; original timetable not archived in this repository).",
-          "assessmentId": "2026-12-30-english",
-          "relatedPageCount": 14,
-          "relatedPages": "See docs/indexes/catalog.json",
-          "sourceCatalog": "docs/indexes/sources.json",
-          "existingAssessmentPages": [],
-          "missingDeliverables": [],
-          "recommendedRecipe": "docs/authoring/pipeline.md",
-          "recommendedInitCmd": "node tools/build/study-pack.mjs --init grade-6 english 2026-12-30 monthly-review",
-          "recommendedBuilderCmd": "node tools/build/study-pack.mjs tools/source/revision/grade-6-english-2026-12-30-monthly-review.json",
-          "recommendedCheckCmd": "node tools/check/pack.mjs grade-6/english/assessments/2026-12-30-monthly-review.html",
-          "recommendedTemplate": "scope-revision"
-        },
         {
           "date": "2027-01-04",
           "subject": "english",
