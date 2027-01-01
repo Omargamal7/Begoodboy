@@ -1,4 +1,6 @@
 import {readGardenSave,checkGardenSave,gardenExpand} from './nile-garden.mjs';
+import {readRearSave,checkRearSave,rearExpand} from './nile-rear.mjs';
+import {readLeftSave,checkLeftSave,leftExpand} from './nile-left.mjs';
 import {examAction,examEnrollment} from './exam-bonus.mjs';
 import {rewardReceipt,validateReceipt} from './study-rewards.mjs';
 // Canonical Nile City origin ONLY. No cookie, parent session, or third-party
@@ -103,11 +105,40 @@ export async function handleNile({req,url,route,site,db,t,ip,env,rate,salt,canon
   }
   if(method==='GET'&&action==='save'){
     own(p,url.searchParams.get('profile'));
-    return respond(await readGardenSave({db,p,site,hash,t,error}));
+    await readGardenSave({db,p,site,hash,t,error});
+    await readRearSave({db,p,site,hash,t,error});
+    return respond(await readLeftSave({db,p,site,hash,t,error}));
   }
-  if(method==='POST'&&action==='garden-expand'){
+  if(method==='POST'&&['garden-expand','rear-expand','left-expand'].includes(action)){
     const b=await jsonBody(req);own(p,b.profile);
-    return await gardenExpand({db,p,b,site,hash,t,rate,sign,equal,validateReceipt,error,respond});
+    const area=action.split('-')[0];
+    // Each independently owned room still shares the same accepted cloud save.
+    // Reject reusing an earlier mutation ID across entitlement types.
+    const crossArea={sql:'',params:[]};
+    for(const other of ['garden','rear','left'].filter(v=>v!==area)){
+      // The names are derived only from this fixed allowlist, never the request.
+      const table='family_nile_'+other+'_entitlements';
+      if(await db.first("SELECT name FROM sqlite_master WHERE type='table' AND name=?",table)){
+        const prior=await db.first("SELECT mutation_id FROM "+table+" WHERE profile_id=?",p.id);
+        if(prior?.mutation_id===b.mutationId)error(409,'This expansion mutation identifier is already in use.',area.toUpperCase()+'_SAVE_CONFLICT');
+        // Repeat the guard inside the conditional INSERT, not merely before
+        // other awaits. A competing purchase and later ordinary save could
+        // otherwise reuse this ID while advancing to the requested revision.
+        crossArea.sql+=" AND NOT EXISTS(SELECT 1 FROM "+table+" WHERE profile_id=? AND mutation_id=?)";
+        crossArea.params.push(p.id,b.mutationId);
+      }else{
+        // The garden-only schema is supported. Referencing an absent table
+        // would fail SQL preparation; instead refuse the write if an additive
+        // migration creates that table before this statement runs.
+        crossArea.sql+=" AND NOT EXISTS(SELECT 1 FROM sqlite_master WHERE type='table' AND name=?)";
+        crossArea.params.push(table);
+      }
+    }
+    await readGardenSave({db,p,site,hash,t,error});
+    await readRearSave({db,p,site,hash,t,error});
+    await readLeftSave({db,p,site,hash,t,error});
+    const handlers={garden:gardenExpand,rear:rearExpand,left:leftExpand};
+    return await handlers[area]({db,p,b,site,hash,t,rate,sign,equal,validateReceipt,error,respond,crossArea});
   }
   if(method==='POST'&&action==='save'){
     const b=await jsonBody(req,NILE_BODY_BYTES);own(p,b.profile);
@@ -117,6 +148,8 @@ export async function handleNile({req,url,route,site,db,t,ip,env,rate,salt,canon
        !Object.hasOwn(data,'core')||(data.core!==null&&!plain(data.core))||!plain(data.all)||
        Object.keys(data).length!==3)error(400,'Invalid Nile City save.');
     const gardenConflict=await checkGardenSave({db,p,b,respond,error});if(gardenConflict)return gardenConflict;
+    const rearConflict=await checkRearSave({db,p,b,respond,error});if(rearConflict)return rearConflict;
+    const leftConflict=await checkLeftSave({db,p,b,respond,error});if(leftConflict)return leftConflict;
     const applied=await validateReceipt(db,p,data.all?.house?.studyCredits,sign,equal,error);
     const encoded=JSON.stringify(data);
     if(new TextEncoder().encode(encoded).byteLength>NILE_MAX_BYTES)error(413,'Nile City save exceeds 512 KiB. Keep or export your local save.');
@@ -131,7 +164,9 @@ export async function handleNile({req,url,route,site,db,t,ip,env,rate,salt,canon
     try{result=b.baseRevision===0
       ? await db.run('INSERT OR IGNORE INTO family_nile_saves(profile_id,revision,data,mutation_id,updated_at) SELECT ?,1,?,?,? WHERE '+live,p.id,encoded,b.mutationId,t,...guard)
       : await db.run("UPDATE family_nile_saves SET revision=?,data=?,mutation_id=?,updated_at=? WHERE profile_id=? AND revision=? AND mutation_id<>? AND COALESCE(json_extract(data,'$.all.house.studyCredits.total'),0)<=? AND "+live,next,encoded,b.mutationId,t,p.id,b.baseRevision,b.mutationId,applied,...guard);;}catch(e){
-      const conflict=await checkGardenSave({db,p,b,respond,error});if(conflict)return conflict;throw e;
+      const conflict=await checkGardenSave({db,p,b,respond,error});if(conflict)return conflict;
+      const rearConflict=await checkRearSave({db,p,b,respond,error});if(rearConflict)return rearConflict;
+      const leftConflict=await checkLeftSave({db,p,b,respond,error});if(leftConflict)return leftConflict;throw e;
     }
     if(result.meta.changes===1)return respond({ok:true,revision:next,updatedAt:t});
     const active=await db.first('SELECT digest FROM family_nile_sessions WHERE digest=? AND profile_id=? AND site=? AND expires>?',...guard);
