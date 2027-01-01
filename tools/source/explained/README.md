@@ -10,3 +10,7 @@ Format: `slug`, `outPath`, `grade`, `profile` (`murad` = larger text), `lang`, `
 q, options, answer, why, card, src, key school|book}]}], `parentNotes` (HTML), `related` [{href, label}].
 Every learn card and quiz item cites `src` [{s: source id, pdf, printed}]. Quiz items are single-answer MCQ or
 True/False only. The checker rejects unknown sources, missing paths, bad answer keys and "all/none of the above".
+
+Optional `"quran": true` embeds the Amiri Quran font (SIL OFL, `tools/build/fonts/`) in the page. Put every verse in
+`<span class="quran" lang="ar" dir="rtl">…</span>`; read-aloud skips those spans. Copy verses from a published Quran
+text, never from OCR or from memory, and compare them with the textbook page image.

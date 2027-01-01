@@ -121,7 +121,7 @@ article.card[data-learn-number]::before{content:"LEARN · " attr(data-learn-numb
 @media(max-width:440px){.pack-mark{height:42px;flex-basis:42px;border-radius:11px}.pack-mark svg{width:30px;height:30px}.pack-heading{gap:.55rem}.part-jump{gap:.35rem;padding-inline:.65rem}.part-jump label{font-size:.75rem}.part-meter{display:none}.part-jump select{font-size:.85rem}.qnav button{flex:1 1 auto;min-height:44px}.tools button{font-size:.84rem}.card table{max-width:100%}}
 @media(prefers-reduced-motion:reduce){button{transition:none}}
 @media print{.part-nav,.pack-home,.tools,.cardtools,.practice{display:none!important}header,.card{box-shadow:none}section[role=tabpanel]{display:block}}
-
+%%EXTRASTYLE%%
 </style>
 </head>
 <body class="%%BODYCLASS%%">
@@ -178,7 +178,7 @@ var speaking=null;
 function stopRead(){try{window.speechSynthesis.cancel();}catch(e){}if(speaking){speaking.classList.remove("hl");speaking=null;}}
 var LANGS={ar:"ar-EG",de:"de-DE",en:"en-GB"};
 // Only the first direct summary remains visible inside closed details. Walk all ancestors so nested disclosures cannot leak their answers.
-function speechTextVisible(t){var e=t.parentElement;if(!e||e.closest("button,.cardtools,.src,[hidden]"))return false;for(var child=null,host=e;host;child=host,host=host.parentElement){if(host.tagName==="DETAILS"&&!host.open){var summary=host.firstElementChild;while(summary&&summary.tagName!=="SUMMARY")summary=summary.nextElementSibling;if(!summary||child!==summary)return false;}}return true;}
+function speechTextVisible(t){var e=t.parentElement;if(!e||e.closest("button,.cardtools,.src,[hidden]%%SPEECHSKIP%%"))return false;for(var child=null,host=e;host;child=host,host=host.parentElement){if(host.tagName==="DETAILS"&&!host.open){var summary=host.firstElementChild;while(summary&&summary.tagName!=="SUMMARY")summary=summary.nextElementSibling;if(!summary||child!==summary)return false;}}return true;}
 function segments(node){var out=[];var w=document.createTreeWalker(node,NodeFilter.SHOW_TEXT,null);var t;while((t=w.nextNode())){if(!speechTextVisible(t))continue;var txt=t.nodeValue.replace(/\s+/g," ");if(!txt.trim())continue;var host=t.parentElement.closest("[lang]");var l=host&&host!==document.documentElement?(LANGS[host.getAttribute("lang").slice(0,2)]||DATA.lang):DATA.lang;if(out.length&&out[out.length-1].lang===l)out[out.length-1].text+=txt;else out.push({lang:l,text:txt});}return out;}
 function speakSegs(segs,done){var list=segs.filter(function(s){return s.text.trim();});list.forEach(function(s,i){var u=new SpeechSynthesisUtterance(s.text.trim());u.lang=s.lang;u.rate=0.9;if(i===list.length-1&&done)u.onend=done;window.speechSynthesis.speak(u);});}
 function readNode(node){stopRead();if(!("speechSynthesis" in window))return;node.classList.add("hl");speaking=node;speakSegs(segments(node),function(){node.classList.remove("hl");if(speaking===node)speaking=null;});}

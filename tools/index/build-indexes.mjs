@@ -344,6 +344,13 @@ if(fs.existsSync(indexPath)){
           if(!pathExists(checklist))throw Error('Missing dated exam checklist '+checklist);
           links=`        <a class="exam-link exam-checklist-link" href="${escHtml(checklist)}"><span dir="auto">Open complete English exam checklist</span><small>Check off every study task</small></a>\n        <strong class="exam-sub">Study for this paper on 30 December</strong>\n        <span class="exam-links">\n${resourceLinks}\n        </span>\n`+links;
         }
+        // One dated notice link for this exam (overrides.json "notice"). It reuses the
+        // checklist link, which the grade home lifts to the front of the page, and it
+        // disappears with the exam.
+        if(u.notice){
+          if(!pages.includes(u.notice.href))throw Error('Exam notice links a missing page '+u.notice.href);
+          links=`        <a class="exam-link exam-checklist-link" href="${escHtml(u.notice.href)}"><span dir="auto">${escHtml(u.notice.title)}</span><small>${escHtml(u.notice.label||'')}</small></a>\n`+links;
+        }
         activeTiles.push(
           `      <div class="exam-tile ${cls}" data-grade-item="${grade}" data-search="${escHtml(search)}">\n`+
           `        <span class="exam-tag">${escHtml(gLabel)} · ${escHtml(dayName?dayName+' ':'')}${escHtml(dateLabel)}${u.time?' · '+escHtml(u.time):''}</span>\n`+

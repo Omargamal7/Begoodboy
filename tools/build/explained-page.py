@@ -8,6 +8,7 @@ The page is one self-contained HTML file: tabs (one per section), learn cards
 with user-started read-aloud, and one-question-at-a-time MCQ / True-False
 practice that records the first attempt. No network, no external files.
 """
+import base64
 import html
 import json
 import re
@@ -17,7 +18,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 
 ALLOWED_INLINE = re.compile(
-    r'&lt;(/?)(b|i|q|small|span)((?: (?:lang|dir)=&quot;[a-zA-Z-]+&quot;)*)&gt;')
+    r'&lt;(/?)(b|i|q|small|span)((?: (?:(?:lang|dir)=&quot;[a-zA-Z-]+&quot;|class=&quot;quran&quot;))*)&gt;')
 
 
 def inline(text):
@@ -42,6 +43,27 @@ def block(text):
     if BLOCK_BAD.search(s.replace(APPROVED_ESSAY_SOURCE_LINK, '')) or EVENT_ATTR.search(s):
         raise SystemExit(f'disallowed markup in block html: {s[:120]!r}')
     return s
+
+
+QURAN_FONT = ROOT / 'tools/build/fonts/amiri-quran-arabic.woff2'
+QURAN_CSS = (
+    '@font-face{font-family:"Amiri Quran";src:url(data:font/woff2;base64,%s) format("woff2");font-display:block}\n'
+    '.quran[lang=ar]{font-family:"Amiri Quran","Noto Naskh Arabic",serif;font-size:1.7rem;line-height:2.15;font-weight:400;direction:rtl;unicode-bidi:isolate}\n'
+    '.verses{list-style:none;margin:0;padding:0!important}\n'
+    '.verses li{display:grid;grid-template-columns:2.3rem minmax(0,1fr);gap:.1rem .7rem;padding:.55rem 0;border-top:1px solid var(--line)}\n'
+    '.verses li:first-child{border-top:0}\n'
+    '.verses li>b{grid-row:1/3;align-self:center;display:grid;place-items:center;width:2.3rem;height:2.3rem;border-radius:50%%;background:var(--ex);color:var(--accent)}\n'
+    '.verses .quran{text-align:right}\n'
+    '.verses li>span:last-child{line-height:1.5}\n'
+    '.qtext small,.opts small,.feedback .why small{display:block;font-weight:400;color:var(--muted);font-size:.92em;margin-top:.2rem}\n'
+    '.qtext>.quran,.feedback .why .quran{display:block;text-align:right}\n'
+    '.opts .quran{display:inline-block;line-height:1.9}.opts button:has(.quran){direction:rtl}\n'
+    '.feedback>b .quran{font-size:1.5rem}\n')
+
+
+def quran_style():
+    """Styles and the embedded Quran font, only for pages with "quran": true."""
+    return QURAN_CSS % base64.b64encode(QURAN_FONT.read_bytes()).decode()
 
 
 FORBIDDEN_OPTION = re.compile(r'\b(all|none) of the (above|previous)\b', re.I)
@@ -182,6 +204,8 @@ def build(data):
            .replace('%%NOTES%%', block(data.get('parentNotes', '')))
            .replace('%%SOURCES%%', sources_list)
            .replace('%%RELATED%%', related)
+           .replace('%%EXTRASTYLE%%', quran_style() if data.get('quran') else '')
+           .replace('%%SPEECHSKIP%%', ',.quran' if data.get('quran') else '')
            .replace('%%DATA%%', json.dumps(page, ensure_ascii=False).replace('</', '<\\/')))
     return out
 
