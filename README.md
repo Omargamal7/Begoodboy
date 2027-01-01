@@ -14,7 +14,7 @@ Shared generated revision and explanation pages use grade/subject labels rather 
 ---
 
 <!-- AUTO:NOW -->
-## School updates for 2026-12-31
+## School updates for 2027-01-01
 
 - **grade-5** · 2027-01-04 · english, computer.
 - **grade-6** · 2027-01-04 · english, computer.
