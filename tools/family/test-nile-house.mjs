@@ -19,7 +19,7 @@ const j=(await expect(200,nile(g5,'login',{name:'Jimmy',credential}))).token,m=(
 const friend=await expect(200,nile(g5,'register',{name:'Synthetic Garden Friend',credential})),f=friend.token,fid=friend.profile.id;
 const otherFriend=await expect(200,nile(g6,'register',{name:'Other Synthetic Friend',credential})),of=otherFriend.token,ofid=otherFriend.profile.id;
 const save=(host,token,profile,baseRevision,mutationId,data)=>nile(host,'save',{profile,baseRevision,mutationId,data},token);
-const buy=(host,token,profile,baseRevision,mutationId,area,expectedPrice=area==='rear'?50000:30000)=>nile(host,area+'-expand',{profile,baseRevision,mutationId,...(area==='garden'?(GARDEN_PRICE===12000?{}:{expectedPrice:GARDEN_PRICE}):{expectedPrice})},token);
+const buy=(host,token,profile,baseRevision,mutationId,area,expectedPrice=area==='rear'?50000:20000)=>nile(host,area+'-expand',{profile,baseRevision,mutationId,...(area==='garden'?(GARDEN_PRICE===12000?{}:{expectedPrice:GARDEN_PRICE}):{expectedPrice})},token);
 const get=(host,token,profile)=>expect(200,nile(host,'save?profile='+profile,undefined,token));
 const envelope=(coins,extras={})=>({version:1,core:{v:2,coins:37,legacy:'keep'},all:{house:{coins,items:{sofa:1},legacy:'unchanged',...extras},packs:{science:{done:true}},other:[1,2,3]}});
 
@@ -60,6 +60,7 @@ await expect(409,buy(g5,f,'child-5',1,'rear-wrong-profile','rear'));
 await expect(409,buy(g5,j,'child-5',1,'rear-wrong-price','rear',1),'REAR_PRICE_CHANGED');
 await expect(409,buy(g5,j,'child-5',1,'rear-stale-old-price','rear',150000),'REAR_PRICE_CHANGED');
 await expect(409,buy(g5,j,'child-5',1,'left-stale-old-price','left',75000),'LEFT_PRICE_CHANGED');
+await expect(409,buy(g5,j,'child-5',1,'left-stale-recent-price','left',30000),'LEFT_PRICE_CHANGED');
 assert.deepEqual(await get(g5,j,'child-5'),prior);
 await expect(409,save(g5,j,'child-5',1,'forged-left',envelope(350000,{homeLeftExpansion:true})),'LEFT_ENTITLEMENT_CONFLICT');
 const r=await expect(200,buy(g5,j,'child-5',1,'rear-buy-once','rear'));
@@ -67,10 +68,10 @@ assert.equal(r.charged,50000);assert.equal(r.data.all.house.coins,300000);assert
 assert.equal((await expect(200,buy(g5,j,'child-5',1,'rear-buy-once','rear'))).charged,0);
 await expect(409,buy(g5,j,'child-5',2,'rear-buy-once','left'),'LEFT_SAVE_CONFLICT');
 const l=await expect(200,buy(g5,j,'child-5',2,'left-buy-once','left'));
-assert.equal(l.charged,30000);assert.equal(l.data.all.house.coins,270000);assert.equal(l.data.all.house.homeRearExpansion,true);assert.equal(l.data.all.house.homeLeftExpansion,true);
+assert.equal(l.charged,20000);assert.equal(l.data.all.house.coins,280000);assert.equal(l.data.all.house.homeRearExpansion,true);assert.equal(l.data.all.house.homeLeftExpansion,true);
 assert.equal((await expect(200,buy(g5,j,'child-5',3,'left-already-owned','left'))).charged,0);
 const g=await expect(200,buy(g5,j,'child-5',3,'garden-buy-after','garden'));assert.equal(g.charged,GARDEN_PRICE);
-assert.equal(g.data.all.house.coins,270000-GARDEN_PRICE);assert.equal(g.data.all.house.homeGardenExpansion,true);
+assert.equal(g.data.all.house.coins,280000-GARDEN_PRICE);assert.equal(g.data.all.house.homeGardenExpansion,true);
 assert.deepEqual(g.data.all.house.studyCredits,receipt);
 assert.deepEqual(sqlite.prepare('SELECT * FROM family_study_rewards').all(),ledger);
 const drop=structuredClone(g.data);delete drop.all.house.homeRearExpansion;
@@ -81,10 +82,10 @@ assert.deepEqual((await get(g5,j,'child-5')).data,g.data);
 assert.throws(()=>sqlite.prepare("UPDATE family_nile_saves SET data=? WHERE profile_id=?").run(JSON.stringify(drop),'child-5'));
 assert.throws(()=>sqlite.prepare("DELETE FROM family_nile_rear_entitlements WHERE profile_id=?").run('child-5'));
 assert.throws(()=>sqlite.prepare("DELETE FROM family_nile_left_entitlements WHERE profile_id=?").run('child-5'));
-await expect(200,save(g6,m,'child-6',0,'initial-child6',envelope(29999)));
+await expect(200,save(g6,m,'child-6',0,'initial-child6',envelope(19999)));
 await expect(409,buy(g6,m,'child-6',1,'left-too-poor','left'),'LEFT_INSUFFICIENT_FUNDS');
-assert.equal((await get(g6,m,'child-6')).data.all.house.coins,29999);
-await expect(200,save(g6,m,'child-6',1,'child6-ready',envelope(80000)));
+assert.equal((await get(g6,m,'child-6')).data.all.house.coins,19999);
+await expect(200,save(g6,m,'child-6',1,'child6-ready',envelope(70000)));
 const m2=(await expect(200,nile(g6,'login',{name:'Murad',credential}))).token;
 const race=await Promise.all([buy(g6,m,'child-6',2,'rear-race-one','rear'),buy(g6,m2,'child-6',2,'left-race-two','left')]);
 assert.deepEqual(race.map(x=>x.status).sort(),[200,409]);
@@ -137,7 +138,7 @@ for(const [target,source] of [['garden','rear'],['rear','left'],['left','rear']]
 }
 // Former proposed (never deployed) price triggers must fail readiness rather
 // than be silently accepted with the new client/server quote.
-for(const [area,currentPrice,oldPrice] of [['rear','50000','150000'],['left','30000','75000']]){
+for(const [area,currentPrice,oldPrice] of [['rear','50000','150000'],['left','20000','75000'],['left','20000','30000']]){
  const current=await get(g5,j,'child-5');
  sqlite.exec('DROP TRIGGER family_nile_'+area+'_purchase_guard; DROP TRIGGER family_nile_'+area+'_purchase_debit;');
  sqlite.exec(migrationFor(area).replaceAll(currentPrice,oldPrice));
