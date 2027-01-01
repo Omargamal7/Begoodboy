@@ -14,7 +14,7 @@ Shared generated revision and explanation pages use grade/subject labels rather 
 ---
 
 <!-- AUTO:NOW -->
-## School updates for 2027-01-01
+## School updates for 2027-01-02
 
 - **grade-5** · 2027-01-03 · religion.
 - **grade-6** · 2027-01-03 · religion.
