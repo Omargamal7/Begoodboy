@@ -1,3 +1,4 @@
+import {readBlockGardenSave,checkBlockGardenSave,blockGardenExpand} from './nile-blockgarden.mjs';
 import {readGardenSave,checkGardenSave,gardenExpand} from './nile-garden.mjs';
 import {readRearSave,checkRearSave,rearExpand} from './nile-rear.mjs';
 import {readLeftSave,checkLeftSave,leftExpand} from './nile-left.mjs';
@@ -107,19 +108,20 @@ export async function handleNile({req,url,route,site,db,t,ip,env,rate,salt,canon
     own(p,url.searchParams.get('profile'));
     await readGardenSave({db,p,site,hash,t,error});
     await readRearSave({db,p,site,hash,t,error});
-    return respond(await readLeftSave({db,p,site,hash,t,error}));
+    await readLeftSave({db,p,site,hash,t,error});
+    return respond(await readBlockGardenSave({db,p,site,hash,t,error}));
   }
-  if(method==='POST'&&['garden-expand','rear-expand','left-expand'].includes(action)){
+  if(method==='POST'&&['garden-expand','rear-expand','left-expand','blockgarden-expand'].includes(action)){
     const b=await jsonBody(req);own(p,b.profile);
     const area=action.split('-')[0];
     // Each independently owned room still shares the same accepted cloud save.
     // Reject reusing an earlier mutation ID across entitlement types.
     const crossArea={sql:'',params:[]};
-    for(const other of ['garden','rear','left'].filter(v=>v!==area)){
+    for(const other of ['garden','rear','left','blockgarden'].filter(v=>v!==area)){
       // The names are derived only from this fixed allowlist, never the request.
       const table='family_nile_'+other+'_entitlements';
       if(await db.first("SELECT name FROM sqlite_master WHERE type='table' AND name=?",table)){
-        const prior=await db.first("SELECT mutation_id FROM "+table+" WHERE profile_id=?",p.id);
+        const prior=other==='blockgarden'?await db.first("SELECT mutation_id FROM "+table+" WHERE profile_id=? AND mutation_id=?",p.id,b.mutationId):await db.first("SELECT mutation_id FROM "+table+" WHERE profile_id=?",p.id);
         if(prior?.mutation_id===b.mutationId)error(409,'This expansion mutation identifier is already in use.',area.toUpperCase()+'_SAVE_CONFLICT');
         // Repeat the guard inside the conditional INSERT, not merely before
         // other awaits. A competing purchase and later ordinary save could
@@ -137,7 +139,8 @@ export async function handleNile({req,url,route,site,db,t,ip,env,rate,salt,canon
     await readGardenSave({db,p,site,hash,t,error});
     await readRearSave({db,p,site,hash,t,error});
     await readLeftSave({db,p,site,hash,t,error});
-    const handlers={garden:gardenExpand,rear:rearExpand,left:leftExpand};
+    await readBlockGardenSave({db,p,site,hash,t,error});
+    const handlers={garden:gardenExpand,rear:rearExpand,left:leftExpand,blockgarden:blockGardenExpand};
     return await handlers[area]({db,p,b,site,hash,t,rate,sign,equal,validateReceipt,error,respond,crossArea});
   }
   if(method==='POST'&&action==='save'){
@@ -150,6 +153,7 @@ export async function handleNile({req,url,route,site,db,t,ip,env,rate,salt,canon
     const gardenConflict=await checkGardenSave({db,p,b,respond,error});if(gardenConflict)return gardenConflict;
     const rearConflict=await checkRearSave({db,p,b,respond,error});if(rearConflict)return rearConflict;
     const leftConflict=await checkLeftSave({db,p,b,respond,error});if(leftConflict)return leftConflict;
+    const blockConflict=await checkBlockGardenSave({db,p,b,respond,error});if(blockConflict)return blockConflict;
     const applied=await validateReceipt(db,p,data.all?.house?.studyCredits,sign,equal,error);
     const encoded=JSON.stringify(data);
     if(new TextEncoder().encode(encoded).byteLength>NILE_MAX_BYTES)error(413,'Nile City save exceeds 512 KiB. Keep or export your local save.');
@@ -166,7 +170,8 @@ export async function handleNile({req,url,route,site,db,t,ip,env,rate,salt,canon
       : await db.run("UPDATE family_nile_saves SET revision=?,data=?,mutation_id=?,updated_at=? WHERE profile_id=? AND revision=? AND mutation_id<>? AND COALESCE(json_extract(data,'$.all.house.studyCredits.total'),0)<=? AND "+live,next,encoded,b.mutationId,t,p.id,b.baseRevision,b.mutationId,applied,...guard);;}catch(e){
       const conflict=await checkGardenSave({db,p,b,respond,error});if(conflict)return conflict;
       const rearConflict=await checkRearSave({db,p,b,respond,error});if(rearConflict)return rearConflict;
-      const leftConflict=await checkLeftSave({db,p,b,respond,error});if(leftConflict)return leftConflict;throw e;
+      const leftConflict=await checkLeftSave({db,p,b,respond,error});if(leftConflict)return leftConflict;
+      const blockConflict=await checkBlockGardenSave({db,p,b,respond,error});if(blockConflict)return blockConflict;throw e;
     }
     if(result.meta.changes===1)return respond({ok:true,revision:next,updatedAt:t});
     const active=await db.first('SELECT digest FROM family_nile_sessions WHERE digest=? AND profile_id=? AND site=? AND expires>?',...guard);
