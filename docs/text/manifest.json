@@ -31246,43 +31246,56 @@
     "sha256": "1e0aa6d542f5aad672e76747e4422cc53aaa6276cac20195a144143d8f914c0d",
     "version": 2,
     "textPath": "grade-5/religion/R01-grade-5-religion-al-adwaa-october-tests.pdf.md",
-    "quality": "failed",
+    "quality": "ok",
     "pages": [
       {
         "page": 1,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "engine": "claude-agent",
+        "ocrStatus": "verified",
+        "verifiedBy": "image",
+        "transcribedOn": "2027-01-02"
       },
       {
         "page": 2,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "engine": "claude-agent",
+        "ocrStatus": "verified",
+        "verifiedBy": "image",
+        "transcribedOn": "2027-01-02"
       },
       {
         "page": 3,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "engine": "claude-agent",
+        "ocrStatus": "verified",
+        "verifiedBy": "image",
+        "transcribedOn": "2027-01-02"
       },
       {
         "page": 4,
-        "quality": "failed",
-        "method": "native",
-        "reasons": [
-          "sparse"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "engine": "claude-agent",
+        "ocrStatus": "verified",
+        "verifiedBy": "image",
+        "transcribedOn": "2027-01-02"
       }
     ],
     "pageMap": null,
-    "ocrPages": [],
+    "ocrPages": [
+      1,
+      2,
+      3,
+      4
+    ],
     "sourceBlob": "3995b2a97d44f7f8181be35b047fd106bb30a850"
   },
   "grade-5/religion/toddle/grade-5-religion-midyear-review_309469.pdf": {
@@ -31445,75 +31458,100 @@
     "sha256": "d4808eab8c165af765da3f595dfe5865f8420a7c37ec7125b73d7b2023f893cc",
     "version": 2,
     "textPath": "grade-5/religion/toddle/religion-november-revision-grade-5.pdf.md",
-    "quality": "check",
+    "quality": "ok",
     "pages": [
       {
         "page": 1,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "engine": "claude-agent",
+        "ocrStatus": "verified",
+        "verifiedBy": "image",
+        "transcribedOn": "2027-01-02"
       },
       {
         "page": 2,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "engine": "claude-agent",
+        "ocrStatus": "verified",
+        "verifiedBy": "image",
+        "transcribedOn": "2027-01-02"
       },
       {
         "page": 3,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "engine": "claude-agent",
+        "ocrStatus": "verified",
+        "verifiedBy": "image",
+        "transcribedOn": "2027-01-02"
       },
       {
         "page": 4,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "engine": "claude-agent",
+        "ocrStatus": "verified",
+        "verifiedBy": "image",
+        "transcribedOn": "2027-01-02"
       },
       {
         "page": 5,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "engine": "claude-agent",
+        "ocrStatus": "verified",
+        "verifiedBy": "image",
+        "transcribedOn": "2027-01-02"
       },
       {
         "page": 6,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "engine": "claude-agent",
+        "ocrStatus": "verified",
+        "verifiedBy": "image",
+        "transcribedOn": "2027-01-02"
       },
       {
         "page": 7,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "engine": "claude-agent",
+        "ocrStatus": "verified",
+        "verifiedBy": "image",
+        "transcribedOn": "2027-01-02"
       },
       {
         "page": 8,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "unexpected-script"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "engine": "claude-agent",
+        "ocrStatus": "verified",
+        "verifiedBy": "image",
+        "transcribedOn": "2027-01-02"
       }
     ],
     "pageMap": null,
-    "ocrPages": [],
+    "ocrPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
     "sourceBlob": "83ec71c299367e78ad61f38929a35cc61e6a1163"
   },
   "grade-5/religion/toddle/religion-unit1-revision-grade-5.pdf": {
