@@ -1,0 +1,2240 @@
+{
+ "slug": "surat-al-haqqah-practice",
+ "outPath": "grade-6/religion/packs/surat-al-haqqah-practice.html",
+ "grade": 6,
+ "lang": "en",
+ "quran": true,
+ "title": "Surat Al-Haqqah practice (Primary 6)",
+ "date": "2027-01-01",
+ "exam": "Islamic Religious Education first-term exam: Sunday 3 January 2027, 8:30 to 10:00. This page covers one lesson, Surat Al-Haqqah (Unit 2, textbook pages 44 to 49).",
+ "intro": "<p>Read the verses with their meanings, answer the school’s questions, then fill in the missing words.</p><h3>Which verses do the school’s sheets ask for?</h3><ul><li><b>Practice test:</b> blanks in verses 1 to 17.</li><li><b>November revision:</b> blanks in verses 1 to 46.</li><li><b>November essay sheet:</b> write verses 25 to 29, 33 to 38 and 35 to 40.</li></ul><p>So learn <b>verses 1 to 18</b> first, because two sheets leave blanks there. Then learn verses 19 to 46. None of these sheets leaves a blank in verses 47 to 52, but they are part of the surah in the textbook.</p><p>The read-aloud button skips the verses. Listen to them from a real reciter.</p>",
+ "sources": [
+  {
+   "id": "B",
+   "path": "grade-6/religion/B01-islamic-education-grade-6-t1.pdf",
+   "label": "Ministry Islamic Education Grade 6 term 1"
+  },
+  {
+   "id": "SH",
+   "path": "grade-6/religion/R04-grade-6-religion-term-1-review-071799.pdf",
+   "label": "School term 1 revision sheet"
+  },
+  {
+   "id": "KEY",
+   "path": "grade-6/religion/toddle/model-answers/إجابة دين الصف السادس_071798.pdf",
+   "label": "School answers to the term 1 revision sheet"
+  },
+  {
+   "id": "T",
+   "path": "grade-6/religion/R03-grade-6-religion-practice-test-686900.pdf",
+   "label": "School November practice test, with its answer page"
+  },
+  {
+   "id": "N",
+   "path": "grade-6/religion/R01-2026-11-grade-6-religion-november-revision-al-motafawek-2027.pdf",
+   "label": "School November revision"
+  },
+  {
+   "id": "W",
+   "path": "grade-6/religion/R02-2026-11-grade-6-religion-november-revision-essay-questions.pdf",
+   "label": "School November essay questions, with answers"
+  },
+  {
+   "id": "QE",
+   "path": "tools/source/explained/g6-religion-haqqah.json",
+   "label": "English: Rowwad Translation Center, V1.0.22, QuranEnc.com"
+  }
+ ],
+ "parentNotes": "<p><b>Please read the verses over yourself before your child uses this page.</b></p><p><b>The Arabic verses</b> come from two published Quran texts, Quran.com and QuranEnc.com. They were compared with each other by computer and with the pictures of textbook pages 44 and 45 by eye. Nobody has recited them from this page yet.</p><p><b>The English meanings</b> are the English Translation of the Rowwad Translation Center, version 1.0.22, from QuranEnc.com, copied without changes, with its notes under each part. “What the textbook says” is a short English version of textbook pages 46 and 47.</p><p><b>The questions</b> are the 16 on Surat Al-Haqqah in the school’s term 1 revision sheet (7 true or false, 9 choose), plus 1 from the November revision. The English under each one was added here. The answers follow the school’s own answer sheets.</p><p><b>The 47 blanks</b> are the school’s. The practice test prints its answers. The November revision does not, so those answers come from the textbook’s verses. The wrong choices were added here and are other words from the same surah.</p><p><b>Two slips in the school’s sheets:</b> the practice test’s answer page lists <span lang=\"ar\" dir=\"rtl\">أعجاز</span> as a missing word, but the test already prints it in verse 7. Statement 15 of the revision sheet leaves out the word <span lang=\"ar\" dir=\"rtl\">قول</span> before <span lang=\"ar\" dir=\"rtl\">رسول كريم</span>. The verses here follow the textbook.</p>",
+ "related": [
+  {
+   "href": "term-1-school-sheet.html",
+   "label": "The whole school revision sheet, with the school’s answers"
+  },
+  {
+   "href": "term-1-explained.html",
+   "label": "Religion term 1 explained (all lessons)"
+  },
+  {
+   "href": "../R01-2026-11-grade-6-religion-november-revision-al-motafawek-2027.pdf#page=2",
+   "label": "Original November revision, Surat Al-Haqqah page"
+  }
+ ],
+ "tabs": [
+  {
+   "id": "v1",
+   "title": "Verses 1 to 18",
+   "learn": [
+    {
+     "h": "Verses 1 to 3: the day that is certain",
+     "html": "<ol class=\"verses\"><li><b>1</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">ٱلۡحَآقَّةُ</span><span>The Inevitable Hour!</span></li><li><b>2</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">مَا ٱلۡحَآقَّةُ</span><span>What is the Inevitable Hour?</span></li><li><b>3</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">وَمَآ أَدۡرَىٰكَ مَا ٱلۡحَآقَّةُ</span><span>How do you know what the Inevitable Hour is?</span></li></ol><p><b>What the textbook says:</b> Al-Haqqah is a name of the Day of Judgement. On that day Allah’s promise and His warning come true.</p>",
+     "src": [
+      {
+       "s": "B",
+       "pdf": 45,
+       "printed": 44
+      },
+      {
+       "s": "B",
+       "pdf": 47,
+       "printed": 46
+      },
+      {
+       "s": "B",
+       "pdf": 48,
+       "printed": 47
+      },
+      {
+       "s": "QE"
+      }
+     ]
+    },
+    {
+     "h": "Verses 4 to 10: nations that denied",
+     "html": "<ol class=\"verses\"><li><b>4</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">كَذَّبَتۡ ثَمُودُ وَعَادُۢ بِٱلۡقَارِعَةِ</span><span>Thamūd and ‘Ād denied the Striking Calamity [of the Hour][1].</span></li><li><b>5</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">فَأَمَّا ثَمُودُ فَأُهۡلِكُوا۟ بِٱلطَّاغِيَةِ</span><span>As for Thamūd, they were destroyed by a dreadful blast.</span></li><li><b>6</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">وَأَمَّا عَادࣱ فَأُهۡلِكُوا۟ بِرِيحࣲ صَرۡصَرٍ عَاتِيَةࣲ</span><span>And as for ‘Ād, they were destroyed by a furious windstorm[1]</span></li><li><b>7</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">سَخَّرَهَا عَلَيۡهِمۡ سَبۡعَ لَيَالࣲ وَثَمَـٰنِيَةَ أَيَّامٍ حُسُومࣰا فَتَرَى ٱلۡقَوۡمَ فِيهَا صَرۡعَىٰ كَأَنَّهُمۡ أَعۡجَازُ نَخۡلٍ خَاوِيَةࣲ</span><span>which He unleashed against them for seven successive nights and eight days, so you would see the people lying dead as if they were hollow trunks of palm trees.</span></li><li><b>8</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">فَهَلۡ تَرَىٰ لَهُم مِّنۢ بَاقِيَةࣲ</span><span>Do you see any trace of them now?</span></li><li><b>9</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">وَجَآءَ فِرۡعَوۡنُ وَمَن قَبۡلَهُۥ وَٱلۡمُؤۡتَفِكَـٰتُ بِٱلۡخَاطِئَةِ</span><span>Also, Pharaoh and those who came before him, and the overturned cities [of Lot] committed the grave sin,</span></li><li><b>10</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">فَعَصَوۡا۟ رَسُولَ رَبِّهِمۡ فَأَخَذَهُمۡ أَخۡذَةࣰ رَّابِيَةً</span><span>each disobeying the messenger of their Lord, so He seized them with a severe punishment.</span></li></ol><details><summary>The translator’s notes</summary><p><b>Verse 4:</b> [1] The Striking Calamity is one of the names of the Day of Judgment.</p><p><b>Verse 6:</b> [1] Or by a cold windstorm.</p></details><p><b>What the textbook says:</b> Nations that denied their messengers, like ‘Ad, Thamud and Pharaoh, were destroyed because of their stubbornness. A blast destroyed Thamud. The overturned cities are the towns of the people of Lut.</p>",
+     "src": [
+      {
+       "s": "B",
+       "pdf": 45,
+       "printed": 44
+      },
+      {
+       "s": "B",
+       "pdf": 47,
+       "printed": 46
+      },
+      {
+       "s": "B",
+       "pdf": 48,
+       "printed": 47
+      },
+      {
+       "s": "QE"
+      }
+     ]
+    },
+    {
+     "h": "Verses 11 to 12: the ship",
+     "html": "<ol class=\"verses\"><li><b>11</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">إِنَّا لَمَّا طَغَا ٱلۡمَآءُ حَمَلۡنَـٰكُمۡ فِى ٱلۡجَارِيَةِ</span><span>Indeed, when the floodwater overflowed, We carried you [O humans] in the sailing Ark[1],</span></li><li><b>12</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">لِنَجۡعَلَهَا لَكُمۡ تَذۡكِرَةࣰ وَتَعِيَهَآ أُذُنࣱ وَٰعِيَةࣱ</span><span>so that We might make it a reminder for you, and that attentive ears may take heed.</span></li></ol><details><summary>The translator’s notes</summary><p><b>Verse 11:</b> [1] Which was made by Noah with Allah’s command.</p></details><p><b>What the school’s practice test says:</b> <span lang=\"ar\" dir=\"rtl\">الجارية</span> (the sailing Ark) is the ship of Nuh.</p>",
+     "src": [
+      {
+       "s": "B",
+       "pdf": 46,
+       "printed": 45
+      },
+      {
+       "s": "T",
+       "pdf": 9,
+       "printed": 11
+      },
+      {
+       "s": "QE"
+      }
+     ]
+    },
+    {
+     "h": "Verses 13 to 18: the Trumpet, and the sky splits",
+     "html": "<ol class=\"verses\"><li><b>13</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">فَإِذَا نُفِخَ فِى ٱلصُّورِ نَفۡخَةࣱ وَٰحِدَةࣱ</span><span>Then when the Trumpet is blown with a single blast,</span></li><li><b>14</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">وَحُمِلَتِ ٱلۡأَرۡضُ وَٱلۡجِبَالُ فَدُكَّتَا دَكَّةࣰ وَٰحِدَةࣰ</span><span>and the earth and mountains are lifted up and crushed with a single blow,</span></li><li><b>15</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">فَيَوۡمَئِذࣲ وَقَعَتِ ٱلۡوَاقِعَةُ</span><span>on that Day the Inevitable Event will occur.</span></li><li><b>16</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">وَٱنشَقَّتِ ٱلسَّمَآءُ فَهِىَ يَوۡمَئِذࣲ وَاهِيَةࣱ</span><span>And the sky will split asunder and will be frail[1] on that Day,</span></li><li><b>17</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">وَٱلۡمَلَكُ عَلَىٰٓ أَرۡجَآئِهَاۚ وَيَحۡمِلُ عَرۡشَ رَبِّكَ فَوۡقَهُمۡ يَوۡمَئِذࣲ ثَمَـٰنِيَةࣱ</span><span>with the angels on all its sides, and on that Day, eight [mighty angels] will bear the Throne of your Lord above them.</span></li><li><b>18</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">يَوۡمَئِذࣲ تُعۡرَضُونَ لَا تَخۡفَىٰ مِنكُمۡ خَافِيَةࣱ</span><span>On that Day, you will be brought forth [before Allah], and none of your secrets will remain hidden.</span></li></ol><details><summary>The translator’s notes</summary><p><b>Verse 16:</b> [1] i.e., weak and unstable.</p></details><p><b>What the textbook says:</b> The Trumpet is blown, the mountains are crushed, the sky splits, and people’s deeds are shown.</p>",
+     "src": [
+      {
+       "s": "B",
+       "pdf": 46,
+       "printed": 45
+      },
+      {
+       "s": "B",
+       "pdf": 48,
+       "printed": 47
+      },
+      {
+       "s": "QE"
+      }
+     ]
+    }
+   ],
+   "quiz": []
+  },
+  {
+   "id": "v19",
+   "title": "Verses 19 to 46",
+   "learn": [
+    {
+     "h": "Verses 19 to 24: the book in the right hand",
+     "html": "<ol class=\"verses\"><li><b>19</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">فَأَمَّا مَنۡ أُوتِىَ كِتَـٰبَهُۥ بِيَمِينِهِۦ فَيَقُولُ هَآؤُمُ ٱقۡرَءُوا۟ كِتَـٰبِيَهۡ</span><span>As for the one who is given his Record in his right hand, he will say, “Here is my Record, read it!</span></li><li><b>20</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">إِنِّى ظَنَنتُ أَنِّى مُلَـٰقٍ حِسَابِيَهۡ</span><span>I was sure that I would meet my reckoning.”</span></li><li><b>21</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">فَهُوَ فِى عِيشَةࣲ رَّاضِيَةࣲ</span><span>So he will be in a pleasant life,</span></li><li><b>22</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">فِى جَنَّةٍ عَالِيَةࣲ</span><span>in a lofty garden,</span></li><li><b>23</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">قُطُوفُهَا دَانِيَةࣱ</span><span>with clustered fruit within his reach.</span></li><li><b>24</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">كُلُوا۟ وَٱشۡرَبُوا۟ هَنِيٓـَٔۢا بِمَآ أَسۡلَفۡتُمۡ فِى ٱلۡأَيَّامِ ٱلۡخَالِيَةِ</span><span>[They will be told,] “Eat and drink joyfully for what you did[1] in the days gone by.”</span></li></ol><details><summary>The translator’s notes</summary><p><b>Verse 24:</b> [1] Lit., \"advanced\" anticipating the reward in the Hereafter.</p></details><p><b>What the textbook says:</b> People are divided into the people of the right and the people of the left. The believers are honoured with Paradise.</p>",
+     "src": [
+      {
+       "s": "B",
+       "pdf": 46,
+       "printed": 45
+      },
+      {
+       "s": "B",
+       "pdf": 48,
+       "printed": 47
+      },
+      {
+       "s": "QE"
+      }
+     ]
+    },
+    {
+     "h": "Verses 25 to 37: the book in the left hand",
+     "html": "<ol class=\"verses\"><li><b>25</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">وَأَمَّا مَنۡ أُوتِىَ كِتَـٰبَهُۥ بِشِمَالِهِۦ فَيَقُولُ يَـٰلَيۡتَنِى لَمۡ أُوتَ كِتَـٰبِيَهۡ</span><span>As for the one who is given his Record in his left hand, he will say, “Would that I had not been given my Record,</span></li><li><b>26</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">وَلَمۡ أَدۡرِ مَا حِسَابِيَهۡ</span><span>nor had I known anything of my reckoning!</span></li><li><b>27</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">يَـٰلَيۡتَهَا كَانَتِ ٱلۡقَاضِيَةَ</span><span>Would that it [i.e., death] had been the end of me[1]!</span></li><li><b>28</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">مَآ أَغۡنَىٰ عَنِّى مَالِيَهۡۜ</span><span>My wealth has been of no avail to me.</span></li><li><b>29</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">هَلَكَ عَنِّى سُلۡطَـٰنِيَهۡ</span><span>My authority has vanished[1].”</span></li><li><b>30</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">خُذُوهُ فَغُلُّوهُ</span><span>[It will be said,] “Seize him and shackle him,</span></li><li><b>31</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">ثُمَّ ٱلۡجَحِيمَ صَلُّوهُ</span><span>then make him burn in the Blazing Fire,</span></li><li><b>32</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">ثُمَّ فِى سِلۡسِلَةࣲ ذَرۡعُهَا سَبۡعُونَ ذِرَاعࣰا فَٱسۡلُكُوهُ</span><span>then tie him up with a chain seventy cubits long.</span></li><li><b>33</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">إِنَّهُۥ كَانَ لَا يُؤۡمِنُ بِٱللَّهِ ٱلۡعَظِيمِ</span><span>For he did not believe in Allah, the Most Great,</span></li><li><b>34</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">وَلَا يَحُضُّ عَلَىٰ طَعَامِ ٱلۡمِسۡكِينِ</span><span>nor did he encourage feeding the needy.</span></li><li><b>35</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">فَلَيۡسَ لَهُ ٱلۡيَوۡمَ هَـٰهُنَا حَمِيمࣱ</span><span>So Today he will have no close friend here,</span></li><li><b>36</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">وَلَا طَعَامٌ إِلَّا مِنۡ غِسۡلِينࣲ</span><span>nor any food except the discharge of wounds,</span></li><li><b>37</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">لَّا يَأۡكُلُهُۥٓ إِلَّا ٱلۡخَـٰطِـُٔونَ</span><span>none will eat it except the sinners.”</span></li></ol><details><summary>The translator’s notes</summary><p><b>Verse 27:</b> [1] Rather than a gateway to eternal life.</p><p><b>Verse 29:</b> [1] i.e., I have no valid argument or authority today.</p></details><p><b>What the textbook says:</b> The disbelievers are punished in the Fire.</p>",
+     "src": [
+      {
+       "s": "B",
+       "pdf": 46,
+       "printed": 45
+      },
+      {
+       "s": "B",
+       "pdf": 48,
+       "printed": 47
+      },
+      {
+       "s": "QE"
+      }
+     ]
+    },
+    {
+     "h": "Verses 38 to 46: the Quran is true",
+     "html": "<ol class=\"verses\"><li><b>38</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">فَلَآ أُقۡسِمُ بِمَا تُبۡصِرُونَ</span><span>I swear by what you can see</span></li><li><b>39</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">وَمَا لَا تُبۡصِرُونَ</span><span>and what you cannot see!</span></li><li><b>40</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">إِنَّهُۥ لَقَوۡلُ رَسُولࣲ كَرِيمࣲ</span><span>Indeed, this is the word of a noble Messenger[1],</span></li><li><b>41</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">وَمَا هُوَ بِقَوۡلِ شَاعِرࣲۚ قَلِيلࣰا مَّا تُؤۡمِنُونَ</span><span>and it is not the word of a poet; little do you believe!</span></li><li><b>42</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">وَلَا بِقَوۡلِ كَاهِنࣲۚ قَلِيلࣰا مَّا تَذَكَّرُونَ</span><span>Nor is it the word of a soothsayer; little do you take heed!</span></li><li><b>43</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">تَنزِيلࣱ مِّن رَّبِّ ٱلۡعَـٰلَمِينَ</span><span>It is a revelation from the Lord of the worlds.</span></li><li><b>44</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">وَلَوۡ تَقَوَّلَ عَلَيۡنَا بَعۡضَ ٱلۡأَقَاوِيلِ</span><span>If he had falsely attributed something to Us,</span></li><li><b>45</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">لَأَخَذۡنَا مِنۡهُ بِٱلۡيَمِينِ</span><span>We would have surely seized him by the right hand[1],</span></li><li><b>46</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">ثُمَّ لَقَطَعۡنَا مِنۡهُ ٱلۡوَتِينَ</span><span>then severed his aorta[1],</span></li></ol><details><summary>The translator’s notes</summary><p><b>Verse 40:</b> [1] i.e., recited by Prophet Muhammad (ﷺ).</p><p><b>Verse 45:</b> [1] Or \"by [Our] Right Hand,\" i.e., Allah would have surely exacted revenge with might and power.</p><p><b>Verse 46:</b> [1] i.e., his life artery of the heart; causing immediate death.</p></details><p><b>What the textbook says:</b> The Quran is true and comes from Allah. It is not the words of poets or fortune tellers, as the disbelievers claimed.</p>",
+     "src": [
+      {
+       "s": "B",
+       "pdf": 46,
+       "printed": 45
+      },
+      {
+       "s": "B",
+       "pdf": 48,
+       "printed": 47
+      },
+      {
+       "s": "QE"
+      }
+     ]
+    }
+   ],
+   "quiz": []
+  },
+  {
+   "id": "questions",
+   "title": "The school’s questions",
+   "learn": [
+    {
+     "h": "Words to know",
+     "html": "<p>The November revision asks for <span lang=\"ar\" dir=\"rtl\">غسلين</span>, <span lang=\"ar\" dir=\"rtl\">الوتين</span>, <span lang=\"ar\" dir=\"rtl\">صرصر</span> and <span lang=\"ar\" dir=\"rtl\">الخاطئون</span>. The practice test asks for <span lang=\"ar\" dir=\"rtl\">الحاقة</span> and <span lang=\"ar\" dir=\"rtl\">حسومًا</span>.</p><table><tr><th>Word</th><th>The textbook’s meaning</th><th>In English</th></tr><tr><td><span lang=\"ar\" dir=\"rtl\"><b>الحاقة</b></span></td><td><span lang=\"ar\" dir=\"rtl\">من أسماء يوم القيامة، سميت بهذا الاسم لأن فيها يتحقق وعد الله ووعيده</span></td><td>a name of the Day of Judgement, because on it Allah’s promise and warning come true</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\"><b>القارعة</b></span></td><td><span lang=\"ar\" dir=\"rtl\">من أسماء يوم القيامة، وتعني الشيء الذي يقرع بشدة، ويقرع القلوب ويزجرها</span></td><td>a name of the Day of Judgement: something that strikes hard, and strikes the hearts</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\"><b>الطاغية</b></span></td><td><span lang=\"ar\" dir=\"rtl\">الصاعقة أو الصيحة التي دمرت قوم ثمود</span></td><td>the thunderbolt or blast that destroyed the people of Thamud</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\"><b>صرصر</b></span></td><td><span lang=\"ar\" dir=\"rtl\">باردة شديدة الصوت</span></td><td>cold and very loud</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\"><b>عاتية</b></span></td><td><span lang=\"ar\" dir=\"rtl\">شديدة مدمرة</span></td><td>strong and destroying</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\"><b>سخرها</b></span></td><td><span lang=\"ar\" dir=\"rtl\">أرسلها عليهم</span></td><td>He sent it on them</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\"><b>حسومًا</b></span></td><td><span lang=\"ar\" dir=\"rtl\">متوالية متتابعة</span></td><td>one after another, without a break</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\"><b>المؤتفكات</b></span></td><td><span lang=\"ar\" dir=\"rtl\">قرى قوم لوط (أهلها)</span></td><td>the towns of the people of Lut (the people in them)</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\"><b>رابية</b></span></td><td><span lang=\"ar\" dir=\"rtl\">زائدة في الشدة</span></td><td>extra severe</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\"><b>واهية</b></span></td><td><span lang=\"ar\" dir=\"rtl\">ضعيفة</span></td><td>weak</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\"><b>صلوه</b></span></td><td><span lang=\"ar\" dir=\"rtl\">أدخلوه، وأحرقوه فيها</span></td><td>put him in it and burn him in it</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\"><b>حميم</b></span></td><td><span lang=\"ar\" dir=\"rtl\">قريب مشفق يحميه من العذاب</span></td><td>a caring relative who protects him from the punishment</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\"><b>غسلين</b></span></td><td><span lang=\"ar\" dir=\"rtl\">صديد أهل النار</span></td><td>the pus of the people of the Fire</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\"><b>الخاطئون</b></span></td><td><span lang=\"ar\" dir=\"rtl\">الكافرون</span></td><td>the disbelievers</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\"><b>الوتين</b></span></td><td><span lang=\"ar\" dir=\"rtl\">عرق متصل بالقلب إذا قطع مات الإنسان</span></td><td>a vein joined to the heart; if it is cut, the person dies</td></tr></table>",
+     "src": [
+      {
+       "s": "B",
+       "pdf": 47,
+       "printed": 46
+      },
+      {
+       "s": "N",
+       "pdf": 2,
+       "printed": 2
+      },
+      {
+       "s": "T",
+       "pdf": 1,
+       "printed": 2
+      },
+      {
+       "s": "T",
+       "pdf": 3,
+       "printed": 4
+      }
+     ]
+    },
+    {
+     "h": "Written questions",
+     "html": "<p>Say or write the answer first, then open it to check. These are not scored.</p><h3>From the revision sheet</h3><details><summary><span lang=\"ar\" dir=\"rtl\">أين نزلت سورة الحاقة؟ وكم عدد آياتها؟ ولماذا سميت بسورة الحاقة؟</span><br>Where was Surat Al-Haqqah revealed, how many verses does it have, and why this name?</summary><p><span lang=\"ar\" dir=\"rtl\">نزلت في مكة، وعدد آياتها (52) آية. سميت بالحاقة لأن الله (تعالى) ذكر فيها كلمة الحاقة، ولأنه اليوم الذي يتحقق فيه وعد الله (تعالى) للمؤمنين بالجنة، ووعيد الله (تعالى) للكافرين بالنار.</span><br>In Makkah, 52 verses. Allah mentions the word al-Haqqah in it, and it is the day when Allah's promise of Paradise to believers and His warning of the Fire to disbelievers come true.</p></details><details><summary><span lang=\"ar\" dir=\"rtl\">كيف وصف الله عذاب قوم عاد وقوم ثمود في السورة؟</span><br>How does the surah describe the punishment of 'Ad and Thamud?</summary><p><span lang=\"ar\" dir=\"rtl\">قوم ثمود: أهلكهم الله بالصيحة.</span><br><span lang=\"ar\" dir=\"rtl\">قوم عاد: أهلكهم الله بالريح الشديدة المدمرة.</span><br>Thamud: Allah destroyed them with the blast. 'Ad: Allah destroyed them with a strong, destroying wind.</p></details><details><summary><span lang=\"ar\" dir=\"rtl\">عرضت سورة الحاقة بعض مشاهد يوم القيامة وضح؟</span><br>The surah shows scenes of the Day of Judgement. Explain.</summary><p><span lang=\"ar\" dir=\"rtl\">النفخ في الصور</span><br><span lang=\"ar\" dir=\"rtl\">دك الأرض والجبال</span><br><span lang=\"ar\" dir=\"rtl\">انشقاق السماء</span><br><span lang=\"ar\" dir=\"rtl\">العرض على الله.</span><br>The Trumpet is blown, the earth and mountains are crushed, the sky splits, and people are brought before Allah.</p></details><details><summary><span lang=\"ar\" dir=\"rtl\">ما مصير أصحاب اليمين وأصحاب الشمال كما ورد في السورة؟</span><br>What happens to the people of the right and the people of the left in the surah?</summary><p><span lang=\"ar\" dir=\"rtl\">أصحاب اليمين: يأخذ كتابه بيمينه مسرورًا سعيدًا بأعماله الطيبة، فقد آمن بالله واليوم الآخر، ثم يجزيه بالجنة يتنعم فيها من نعيمها من الثمار وغيره.</span><br><span lang=\"ar\" dir=\"rtl\">أصحاب الشمال: هو الكافر الذي يأخذ كتابه بشماله، ويعلن ندمه وحزنه ويتمنى أنه لم يأخذ كتابه ولم يبعث للحساب، ويعترف أن ماله وسلطانه وقوته لم تنفعه في هذا اليوم.</span><br>People of the right: they take their book in the right hand, happy with their good deeds, and enjoy Paradise and its fruits. People of the left: the disbeliever takes the book in the left hand, is sorry and sad, wishes he had never been raised, and admits that his money and power did not help him.</p></details><details><summary><span lang=\"ar\" dir=\"rtl\">ما العبرة التي نستفيدها من قصة الأمم السابقة في السورة؟</span><br>What lesson do we learn from the story of earlier nations in the surah?</summary><p><span lang=\"ar\" dir=\"rtl\">اتباع الرسل مصدر سعادة البشرية في الدنيا والآخرة.</span><br><span lang=\"ar\" dir=\"rtl\">الكفر بالله وتكذيب الرسل له عاقبة شديدة في الدنيا والآخرة.</span><br>Following the messengers brings happiness in this life and the next. Disbelief and denying the messengers has a severe end in both.</p></details><details><summary><span lang=\"ar\" dir=\"rtl\">كيف دافعت سورة الحاقة عن النبي ﷺ؟</span><br>How did Surat Al-Haqqah defend the Prophet ﷺ?</summary><p><span lang=\"ar\" dir=\"rtl\">نفت عنه اتهامات الكفار بأنه شاعر أو كاهن، وأقسم الله (تعالى) على صدق نبوته.</span><br>It rejected the claims that he was a poet or a fortune teller, and Allah swore that he is truly a prophet.</p></details><h3>From the practice test</h3><details><summary><span lang=\"ar\" dir=\"rtl\">من الأمم السابقة التي كذبت بالرسل ...... و......</span><br>Two earlier nations that denied the messengers are ...... and ......</summary><p><span lang=\"ar\" dir=\"rtl\">ثمود، عاد</span><br>Thamud and ‘Ad</p></details><details><summary><span lang=\"ar\" dir=\"rtl\">ما عاقبة قوم ثمود؟</span><br>What happened to the people of Thamud?</summary><p><span lang=\"ar\" dir=\"rtl\">أهلكهم الله بالصيحة.</span><br>Allah destroyed them with the blast.</p></details><details><summary><span lang=\"ar\" dir=\"rtl\">من المقصودون في الآية الأولى من الآيات السابقة؟ (الآية 7)</span><br>Who does verse 7 speak about?</summary><p><span lang=\"ar\" dir=\"rtl\">قوم عاد</span><br>the people of ‘Ad</p></details><details><summary><span lang=\"ar\" dir=\"rtl\">الأمم التي كذبت بالرسل تعرضت لعذاب شديد بسبب ......</span><br>The nations that denied the messengers were punished severely because of ......</summary><p><span lang=\"ar\" dir=\"rtl\">تكذيبها</span><br>their denial</p></details><details><summary><span lang=\"ar\" dir=\"rtl\">المقصود بـ (الجارية) ......</span><br>What does “al-jariyah” (verse 11) mean?</summary><p><span lang=\"ar\" dir=\"rtl\">سفينة نوح عليه السلام</span><br>the ship of Nuh, peace be upon him</p></details><details><summary><span lang=\"ar\" dir=\"rtl\">تصور الآيات مشاهد مهيبة من يوم ......</span><br>The verses show awesome scenes from the Day of ......</summary><p><span lang=\"ar\" dir=\"rtl\">القيامة</span><br>Judgement</p></details><details><summary><span lang=\"ar\" dir=\"rtl\">حكم الميم الساكنة في قوله تعالى: (لهم من) هو ......</span><br>What is the rule of the meem sakinah in “lahum min” (verse 8)?</summary><p><span lang=\"ar\" dir=\"rtl\">الإدغام الشفوي</span><br>idgham shafawi: the two meems merge</p></details>",
+     "src": [
+      {
+       "s": "SH",
+       "pdf": 9
+      },
+      {
+       "s": "KEY",
+       "pdf": 6
+      },
+      {
+       "s": "T",
+       "pdf": 1,
+       "printed": 2
+      },
+      {
+       "s": "T",
+       "pdf": 3,
+       "printed": 4
+      },
+      {
+       "s": "T",
+       "pdf": 4,
+       "printed": 5
+      },
+      {
+       "s": "T",
+       "pdf": 6,
+       "printed": 7
+      },
+      {
+       "s": "T",
+       "pdf": 9,
+       "printed": 11
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "haqqah-p-tf-9",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">سورة الحاقة سورة مدنية وعدد آياتها 52 آية.</span> <small>Surat Al-Haqqah was revealed in Madinah and has 52 verses.</small>",
+     "card": 1,
+     "answer": false,
+     "key": "school",
+     "why": "False. The surah was revealed in Makkah. The 52 verses are right.",
+     "src": [
+      {
+       "s": "SH",
+       "pdf": 13
+      },
+      {
+       "s": "KEY",
+       "pdf": 10
+      },
+      {
+       "s": "B",
+       "pdf": 45,
+       "printed": 44
+      }
+     ]
+    },
+    {
+     "id": "haqqah-p-tf-10",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">سميت سورة الحاقة بهذا الاسم لأنها تتحدث عن أهوال يوم القيامة.</span> <small>Surat Al-Haqqah has this name because it speaks of the terrors of the Day of Judgement.</small>",
+     "card": 0,
+     "answer": true,
+     "key": "school",
+     "why": "True. It is named after the day when Allah’s promise and warning come true.",
+     "src": [
+      {
+       "s": "SH",
+       "pdf": 13
+      },
+      {
+       "s": "KEY",
+       "pdf": 10
+      },
+      {
+       "s": "B",
+       "pdf": 47,
+       "printed": 46
+      }
+     ]
+    },
+    {
+     "id": "haqqah-p-tf-11",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">من الأمم التي أهلكها الله بسبب تكذيبهم قوم عاد وقوم ثمود.</span> <small>'Ad and Thamud are nations that Allah destroyed because they denied the truth.</small>",
+     "card": 1,
+     "answer": true,
+     "key": "school",
+     "why": "True. Both nations denied their messengers.",
+     "src": [
+      {
+       "s": "SH",
+       "pdf": 13
+      },
+      {
+       "s": "KEY",
+       "pdf": 10
+      },
+      {
+       "s": "B",
+       "pdf": 45,
+       "printed": 44
+      },
+      {
+       "s": "B",
+       "pdf": 48,
+       "printed": 47
+      }
+     ]
+    },
+    {
+     "id": "haqqah-p-tf-12",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">أهلك الله قوم عاد بريح صرصر عاتية وأهلك الله قوم ثمود بالصيحة.</span> <small>Allah destroyed 'Ad with a fierce cold wind, and Thamud with the blast (as-sayhah).</small>",
+     "card": 0,
+     "answer": true,
+     "key": "school",
+     "why": "True. ‘Ad had the cold, destroying wind and Thamud had the blast (verses 5 and 6).",
+     "src": [
+      {
+       "s": "SH",
+       "pdf": 13
+      },
+      {
+       "s": "KEY",
+       "pdf": 10
+      },
+      {
+       "s": "B",
+       "pdf": 45,
+       "printed": 44
+      },
+      {
+       "s": "B",
+       "pdf": 47,
+       "printed": 46
+      }
+     ]
+    },
+    {
+     "id": "haqqah-p-tf-13",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">من أسماء يوم القيامة الحاقة.</span> <small>Al-Haqqah is one of the names of the Day of Judgement.</small>",
+     "card": 0,
+     "answer": true,
+     "key": "school",
+     "why": "True. So is <span lang=\"ar\" dir=\"rtl\">القارعة</span>.",
+     "src": [
+      {
+       "s": "SH",
+       "pdf": 13
+      },
+      {
+       "s": "KEY",
+       "pdf": 10
+      },
+      {
+       "s": "B",
+       "pdf": 47,
+       "printed": 46
+      }
+     ]
+    },
+    {
+     "id": "haqqah-p-tf-14",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">يكافأ المؤمنون يوم القيامة بدخولهم الجنة بينما يعاقب الكافرون في النار.</span> <small>Believers are rewarded with Paradise, and disbelievers are punished in the Fire.</small>",
+     "card": 1,
+     "answer": true,
+     "key": "school",
+     "why": "True. The book in the right hand leads to Paradise, and the book in the left hand leads to the Fire.",
+     "src": [
+      {
+       "s": "SH",
+       "pdf": 13
+      },
+      {
+       "s": "KEY",
+       "pdf": 10
+      },
+      {
+       "s": "B",
+       "pdf": 48,
+       "printed": 47
+      }
+     ]
+    },
+    {
+     "id": "haqqah-p-tf-15",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">وصفت السورة القرآن بأنه رسول كريم وليس قول شاعر أو قول كاهن.</span> <small>The surah says the Qur'an is (the word of) a noble messenger, not the word of a poet or a fortune teller.</small>",
+     "card": 1,
+     "answer": true,
+     "key": "school",
+     "why": "True. The sheet leaves out a word here: verse 40 says <span lang=\"ar\" dir=\"rtl\">قول رسول كريم</span>, the word of a noble messenger.",
+     "src": [
+      {
+       "s": "SH",
+       "pdf": 13
+      },
+      {
+       "s": "KEY",
+       "pdf": 10
+      },
+      {
+       "s": "B",
+       "pdf": 46,
+       "printed": 45
+      },
+      {
+       "s": "B",
+       "pdf": 48,
+       "printed": 47
+      }
+     ]
+    },
+    {
+     "id": "haqqah-p-mc-5",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">نزلت سورة الحاقة في ...</span> <small>Surat Al-Haqqah was revealed in … (Makkah – Madinah – Ta'if)</small>",
+     "card": 1,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">مكة</span>",
+      "<span lang=\"ar\" dir=\"rtl\">المدينة</span>",
+      "<span lang=\"ar\" dir=\"rtl\">الطائف</span>"
+     ],
+     "answer": 0,
+     "key": "school",
+     "why": "It was revealed in Makkah.",
+     "src": [
+      {
+       "s": "SH",
+       "pdf": 14
+      },
+      {
+       "s": "KEY",
+       "pdf": 10
+      },
+      {
+       "s": "B",
+       "pdf": 45,
+       "printed": 44
+      }
+     ]
+    },
+    {
+     "id": "haqqah-p-mc-6",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">معنى كلمة الحاقة في السورة ...</span> <small>Al-Haqqah means … (severe punishment – the certain thing with no doubt – strong winds)</small>",
+     "card": 0,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">العذاب الشديد</span>",
+      "<span lang=\"ar\" dir=\"rtl\">الأمر الثابت الذي لا شك فيه</span>",
+      "<span lang=\"ar\" dir=\"rtl\">الرياح القوية</span>"
+     ],
+     "answer": 1,
+     "key": "school",
+     "why": "The day is certain. Nobody can doubt it.",
+     "src": [
+      {
+       "s": "SH",
+       "pdf": 14
+      },
+      {
+       "s": "KEY",
+       "pdf": 10
+      },
+      {
+       "s": "B",
+       "pdf": 48,
+       "printed": 47
+      }
+     ]
+    },
+    {
+     "id": "haqqah-p-mc-7",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">عذب الله تعالى قوم عاد بـ ... جزاء لكفرهم</span> <small>Allah punished 'Ad with … for their disbelief (the destroying wind – the flood – the destroying blast)</small>",
+     "card": 0,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">الريح المدمرة</span>",
+      "<span lang=\"ar\" dir=\"rtl\">الطوفان</span>",
+      "<span lang=\"ar\" dir=\"rtl\">الصيحة المدمرة</span>"
+     ],
+     "answer": 0,
+     "key": "school",
+     "why": "The destroying wind blew for seven nights and eight days (verses 6 and 7). The blast destroyed Thamud.",
+     "src": [
+      {
+       "s": "SH",
+       "pdf": 15
+      },
+      {
+       "s": "KEY",
+       "pdf": 10
+      },
+      {
+       "s": "B",
+       "pdf": 45,
+       "printed": 44
+      }
+     ]
+    },
+    {
+     "id": "haqqah-p-mc-8",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">الذي يعطى كتابه بيمينه يوم القيامة هو ...</span> <small>Who is given their book in the right hand? (the disbeliever – the believer – the hypocrite)</small>",
+     "card": 1,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">الكافر</span>",
+      "<span lang=\"ar\" dir=\"rtl\">المؤمن</span>",
+      "<span lang=\"ar\" dir=\"rtl\">المنافق</span>"
+     ],
+     "answer": 1,
+     "key": "school",
+     "why": "The believer takes the book in the right hand and is happy (verse 19).",
+     "src": [
+      {
+       "s": "SH",
+       "pdf": 15
+      },
+      {
+       "s": "KEY",
+       "pdf": 10
+      },
+      {
+       "s": "B",
+       "pdf": 46,
+       "printed": 45
+      }
+     ]
+    },
+    {
+     "id": "haqqah-p-mc-9",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">المقصود بالمؤتفكات قرى قوم ...</span> <small>Al-mu'tafikat are the towns of the people of … (Nuh – Hud – Lut)</small>",
+     "card": 0,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">نوح</span>",
+      "<span lang=\"ar\" dir=\"rtl\">هود</span>",
+      "<span lang=\"ar\" dir=\"rtl\">لوط</span>"
+     ],
+     "answer": 2,
+     "key": "school",
+     "why": "They are the towns of the people of Lut.",
+     "src": [
+      {
+       "s": "SH",
+       "pdf": 15
+      },
+      {
+       "s": "KEY",
+       "pdf": 10
+      },
+      {
+       "s": "B",
+       "pdf": 47,
+       "printed": 46
+      }
+     ]
+    },
+    {
+     "id": "haqqah-p-mc-10",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">القارعة اسم من أسماء يوم ...</span> <small>Al-Qari'ah is a name of the Day of … (Eid – Friday – Judgement)</small>",
+     "card": 0,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">العيد</span>",
+      "<span lang=\"ar\" dir=\"rtl\">الجمعة</span>",
+      "<span lang=\"ar\" dir=\"rtl\">القيامة</span>"
+     ],
+     "answer": 2,
+     "key": "school",
+     "why": "It strikes the hearts.",
+     "src": [
+      {
+       "s": "SH",
+       "pdf": 15
+      },
+      {
+       "s": "KEY",
+       "pdf": 10
+      },
+      {
+       "s": "B",
+       "pdf": 47,
+       "printed": 46
+      }
+     ]
+    },
+    {
+     "id": "haqqah-p-mc-11",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">ذكرت السورة عذاب أقوام كذبوا بالرسل منهم ...</span> <small>The surah mentions the punishment of nations that denied the messengers, such as … (Ad and Thamud – the people of the cave – only the people of Nuh)</small>",
+     "card": 1,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">قوم عاد وثمود</span>",
+      "<span lang=\"ar\" dir=\"rtl\">أصحاب الكهف</span>",
+      "<span lang=\"ar\" dir=\"rtl\">قوم نوح فقط</span>"
+     ],
+     "answer": 0,
+     "key": "school",
+     "why": "Verse 4 names both nations.",
+     "src": [
+      {
+       "s": "SH",
+       "pdf": 15
+      },
+      {
+       "s": "KEY",
+       "pdf": 10
+      },
+      {
+       "s": "B",
+       "pdf": 45,
+       "printed": 44
+      },
+      {
+       "s": "B",
+       "pdf": 48,
+       "printed": 47
+      }
+     ]
+    },
+    {
+     "id": "haqqah-p-mc-12",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">وصف الله تعالى يوم القيامة في السورة بأنه ...</span> <small>In the surah Allah describes the Day of Judgement as … (a normal day – the day of truth and reward – a day that does not exist)</small>",
+     "card": 1,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">يوم عادي</span>",
+      "<span lang=\"ar\" dir=\"rtl\">يوم الحق والجزاء</span>",
+      "<span lang=\"ar\" dir=\"rtl\">يوم لا وجود له</span>"
+     ],
+     "answer": 1,
+     "key": "school",
+     "why": "On that day every person is rewarded for what they did.",
+     "src": [
+      {
+       "s": "SH",
+       "pdf": 15
+      },
+      {
+       "s": "KEY",
+       "pdf": 10
+      },
+      {
+       "s": "B",
+       "pdf": 48,
+       "printed": 47
+      }
+     ]
+    },
+    {
+     "id": "haqqah-p-mc-13",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">معنى كلمة الصرصر في السورة ...</span> <small>«صرصر» means … (the strong wind – hard mountains – heavy rain)</small>",
+     "card": 0,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">الريح القوية</span>",
+      "<span lang=\"ar\" dir=\"rtl\">الجبال الصلبة</span>",
+      "<span lang=\"ar\" dir=\"rtl\">المطر الغزير</span>"
+     ],
+     "answer": 0,
+     "key": "school",
+     "why": "The textbook adds that this wind is cold and very loud.",
+     "src": [
+      {
+       "s": "SH",
+       "pdf": 15
+      },
+      {
+       "s": "KEY",
+       "pdf": 10
+      },
+      {
+       "s": "B",
+       "pdf": 47,
+       "printed": 46
+      }
+     ]
+    },
+    {
+     "id": "haqqah-p-mc-nov",
+     "type": "mcq",
+     "q": "<span lang=\"ar\" dir=\"rtl\">يصاحب الإدغام الشفوي ......</span> <small>Idgham shafawi comes with … (qalqalah – a long vowel – ghunnah)</small>",
+     "card": 1,
+     "options": [
+      "<span lang=\"ar\" dir=\"rtl\">قلقلة</span>",
+      "<span lang=\"ar\" dir=\"rtl\">مد</span>",
+      "<span lang=\"ar\" dir=\"rtl\">غنة</span>"
+     ],
+     "answer": 2,
+     "key": "school",
+     "why": "Ghunnah, the sound from the nose. The school’s answer on meem sakinah says so.",
+     "src": [
+      {
+       "s": "N",
+       "pdf": 2,
+       "printed": 2
+      },
+      {
+       "s": "KEY",
+       "pdf": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fill1",
+   "title": "Fill in verses 1 to 10",
+   "learn": [
+    {
+     "h": "16 blanks in verses 1 to 10",
+     "html": "<p>1. Recite the verse from memory first.</p><p>2. Choose the missing words.</p><p>3. Then write them on paper and compare the spelling with your textbook, because on the sheet you write the words yourself.</p><p>Watch these two: <span lang=\"ar\" dir=\"rtl\">الطاغية</span> is the blast that destroyed Thamud. <span lang=\"ar\" dir=\"rtl\">صرصر عاتية</span> is the wind that destroyed ‘Ad.</p>",
+     "src": [
+      {
+       "s": "T",
+       "pdf": 1,
+       "printed": 2
+      },
+      {
+       "s": "T",
+       "pdf": 3,
+       "printed": 4
+      },
+      {
+       "s": "T",
+       "pdf": 9,
+       "printed": 11
+      },
+      {
+       "s": "N",
+       "pdf": 2,
+       "printed": 2
+      },
+      {
+       "s": "B",
+       "pdf": 45,
+       "printed": 44
+      },
+      {
+       "s": "B",
+       "pdf": 47,
+       "printed": 46
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "haqqah-p-fill-2",
+     "type": "mcq",
+     "q": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">مَا <b>..........</b></span> <small>Verse 2: What is the Inevitable Hour?</small>",
+     "card": 0,
+     "options": [
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">ٱلۡوَاقِعَةُ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">ٱلۡحَآقَّةُ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">ٱلۡقَاضِيَةَ</span>"
+     ],
+     "answer": 1,
+     "key": "school",
+     "why": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">مَا ٱلۡحَآقَّةُ</span>",
+     "src": [
+      {
+       "s": "T",
+       "pdf": 1,
+       "printed": 2
+      },
+      {
+       "s": "T",
+       "pdf": 9,
+       "printed": 11
+      },
+      {
+       "s": "N",
+       "pdf": 2,
+       "printed": 2
+      },
+      {
+       "s": "B",
+       "pdf": 45,
+       "printed": 44
+      }
+     ]
+    },
+    {
+     "id": "haqqah-p-fill-4",
+     "type": "mcq",
+     "q": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">كَذَّبَتۡ <b>..........</b> وَعَادُۢ بِٱلۡقَارِعَةِ</span> <small>Verse 4: Thamūd and ‘Ād denied the Striking Calamity [of the Hour].</small>",
+     "card": 0,
+     "options": [
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">فِرۡعَوۡنُ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">ٱلۡقَوۡمَ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">ثَمُودُ</span>"
+     ],
+     "answer": 2,
+     "key": "school",
+     "why": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">كَذَّبَتۡ ثَمُودُ وَعَادُۢ بِٱلۡقَارِعَةِ</span>",
+     "src": [
+      {
+       "s": "T",
+       "pdf": 1,
+       "printed": 2
+      },
+      {
+       "s": "T",
+       "pdf": 9,
+       "printed": 11
+      },
+      {
+       "s": "B",
+       "pdf": 45,
+       "printed": 44
+      }
+     ]
+    },
+    {
+     "id": "haqqah-p-fill-4b",
+     "type": "mcq",
+     "q": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">كَذَّبَتۡ ثَمُودُ وَعَادُۢ <b>..........</b></span> <small>Verse 4: Thamūd and ‘Ād denied the Striking Calamity [of the Hour].</small>",
+     "card": 0,
+     "options": [
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">بِٱلطَّاغِيَةِ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">بِٱلۡقَارِعَةِ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">بِٱلۡخَاطِئَةِ</span>"
+     ],
+     "answer": 1,
+     "key": "book",
+     "why": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">كَذَّبَتۡ ثَمُودُ وَعَادُۢ بِٱلۡقَارِعَةِ</span>",
+     "src": [
+      {
+       "s": "N",
+       "pdf": 2,
+       "printed": 2
+      },
+      {
+       "s": "B",
+       "pdf": 45,
+       "printed": 44
+      }
+     ]
+    },
+    {
+     "id": "haqqah-p-fill-5",
+     "type": "mcq",
+     "q": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">فَأَمَّا ثَمُودُ فَأُهۡلِكُوا۟ <b>..........</b></span> <small>Verse 5: As for Thamūd, they were destroyed by a dreadful blast.</small>",
+     "card": 0,
+     "options": [
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">بِٱلطَّاغِيَةِ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">بِٱلۡخَاطِئَةِ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">بِٱلۡقَارِعَةِ</span>"
+     ],
+     "answer": 0,
+     "key": "school",
+     "why": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">فَأَمَّا ثَمُودُ فَأُهۡلِكُوا۟ بِٱلطَّاغِيَةِ</span>",
+     "src": [
+      {
+       "s": "T",
+       "pdf": 1,
+       "printed": 2
+      },
+      {
+       "s": "T",
+       "pdf": 9,
+       "printed": 11
+      },
+      {
+       "s": "N",
+       "pdf": 2,
+       "printed": 2
+      },
+      {
+       "s": "B",
+       "pdf": 45,
+       "printed": 44
+      }
+     ]
+    },
+    {
+     "id": "haqqah-p-fill-6",
+     "type": "mcq",
+     "q": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">وَأَمَّا <b>..........</b> فَأُهۡلِكُوا۟ بِرِيحࣲ صَرۡصَرٍ عَاتِيَةࣲ</span> <small>Verse 6: And as for ‘Ād, they were destroyed by a furious windstorm</small>",
+     "card": 0,
+     "options": [
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">عَادࣱ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">ثَمُودُ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">فِرۡعَوۡنُ</span>"
+     ],
+     "answer": 0,
+     "key": "school",
+     "why": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">وَأَمَّا عَادࣱ فَأُهۡلِكُوا۟ بِرِيحࣲ صَرۡصَرٍ عَاتِيَةࣲ</span>",
+     "src": [
+      {
+       "s": "T",
+       "pdf": 1,
+       "printed": 2
+      },
+      {
+       "s": "T",
+       "pdf": 9,
+       "printed": 11
+      },
+      {
+       "s": "B",
+       "pdf": 45,
+       "printed": 44
+      }
+     ]
+    },
+    {
+     "id": "haqqah-p-fill-6b",
+     "type": "mcq",
+     "q": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">وَأَمَّا عَادࣱ فَأُهۡلِكُوا۟ بِرِيحࣲ <b>..........</b> عَاتِيَةࣲ</span> <small>Verse 6: And as for ‘Ād, they were destroyed by a furious windstorm</small>",
+     "card": 0,
+     "options": [
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">دَانِيَةࣱ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">صَرۡصَرٍ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">بَاقِيَةࣲ</span>"
+     ],
+     "answer": 1,
+     "key": "school",
+     "why": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">وَأَمَّا عَادࣱ فَأُهۡلِكُوا۟ بِرِيحࣲ صَرۡصَرٍ عَاتِيَةࣲ</span>",
+     "src": [
+      {
+       "s": "T",
+       "pdf": 1,
+       "printed": 2
+      },
+      {
+       "s": "T",
+       "pdf": 9,
+       "printed": 11
+      },
+      {
+       "s": "B",
+       "pdf": 45,
+       "printed": 44
+      }
+     ]
+    },
+    {
+     "id": "haqqah-p-fill-6c",
+     "type": "mcq",
+     "q": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">وَأَمَّا عَادࣱ فَأُهۡلِكُوا۟ بِرِيحࣲ <b>..........</b></span> <small>Verse 6: And as for ‘Ād, they were destroyed by a furious windstorm</small>",
+     "card": 0,
+     "options": [
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">صَرۡصَرٍ عَاتِيَةࣲ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">جَنَّةٍ عَالِيَةࣲ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">نَخۡلٍ خَاوِيَةࣲ</span>"
+     ],
+     "answer": 0,
+     "key": "book",
+     "why": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">وَأَمَّا عَادࣱ فَأُهۡلِكُوا۟ بِرِيحࣲ صَرۡصَرٍ عَاتِيَةࣲ</span>",
+     "src": [
+      {
+       "s": "N",
+       "pdf": 2,
+       "printed": 2
+      },
+      {
+       "s": "B",
+       "pdf": 45,
+       "printed": 44
+      }
+     ]
+    },
+    {
+     "id": "haqqah-p-fill-7",
+     "type": "mcq",
+     "q": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">سَخَّرَهَا عَلَيۡهِمۡ <b>..........</b> لَيَالࣲ وَثَمَـٰنِيَةَ أَيَّامٍ حُسُومࣰا فَتَرَى ٱلۡقَوۡمَ فِيهَا صَرۡعَىٰ كَأَنَّهُمۡ أَعۡجَازُ نَخۡلٍ خَاوِيَةࣲ</span> <small>Verse 7: which He unleashed against them for seven successive nights and eight days, so you would see the people lying dead as if they were hollow trunks of palm trees.</small>",
+     "card": 0,
+     "options": [
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">سَبۡعُونَ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">ثَمَـٰنِيَةࣱ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">سَبۡعَ</span>"
+     ],
+     "answer": 2,
+     "key": "school",
+     "why": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">سَخَّرَهَا عَلَيۡهِمۡ سَبۡعَ لَيَالࣲ وَثَمَـٰنِيَةَ أَيَّامٍ حُسُومࣰا فَتَرَى ٱلۡقَوۡمَ فِيهَا صَرۡعَىٰ كَأَنَّهُمۡ أَعۡجَازُ نَخۡلٍ خَاوِيَةࣲ</span>",
+     "src": [
+      {
+       "s": "T",
+       "pdf": 3,
+       "printed": 4
+      },
+      {
+       "s": "T",
+       "pdf": 9,
+       "printed": 11
+      },
+      {
+       "s": "B",
+       "pdf": 45,
+       "printed": 44
+      }
+     ]
+    },
+    {
+     "id": "haqqah-p-fill-7b",
+     "type": "mcq",
+     "q": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">سَخَّرَهَا عَلَيۡهِمۡ <b>..........</b> وَثَمَـٰنِيَةَ أَيَّامٍ حُسُومࣰا فَتَرَى ٱلۡقَوۡمَ فِيهَا صَرۡعَىٰ كَأَنَّهُمۡ أَعۡجَازُ نَخۡلٍ خَاوِيَةࣲ</span> <small>Verse 7: which He unleashed against them for seven successive nights and eight days, so you would see the people lying dead as if they were hollow trunks of palm trees.</small>",
+     "card": 0,
+     "options": [
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">نَخۡلٍ خَاوِيَةࣲ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">نَفۡخَةࣱ وَٰحِدَةࣱ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">سَبۡعَ لَيَالࣲ</span>"
+     ],
+     "answer": 2,
+     "key": "book",
+     "why": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">سَخَّرَهَا عَلَيۡهِمۡ سَبۡعَ لَيَالࣲ وَثَمَـٰنِيَةَ أَيَّامٍ حُسُومࣰا فَتَرَى ٱلۡقَوۡمَ فِيهَا صَرۡعَىٰ كَأَنَّهُمۡ أَعۡجَازُ نَخۡلٍ خَاوِيَةࣲ</span>",
+     "src": [
+      {
+       "s": "N",
+       "pdf": 2,
+       "printed": 2
+      },
+      {
+       "s": "B",
+       "pdf": 45,
+       "printed": 44
+      }
+     ]
+    },
+    {
+     "id": "haqqah-p-fill-7c",
+     "type": "mcq",
+     "q": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">سَخَّرَهَا عَلَيۡهِمۡ سَبۡعَ لَيَالࣲ وَثَمَـٰنِيَةَ <b>..........</b> حُسُومࣰا فَتَرَى ٱلۡقَوۡمَ فِيهَا صَرۡعَىٰ كَأَنَّهُمۡ أَعۡجَازُ نَخۡلٍ خَاوِيَةࣲ</span> <small>Verse 7: which He unleashed against them for seven successive nights and eight days, so you would see the people lying dead as if they were hollow trunks of palm trees.</small>",
+     "card": 0,
+     "options": [
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">لَيَالࣲ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">أَيَّامٍ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">نَخۡلٍ</span>"
+     ],
+     "answer": 1,
+     "key": "school",
+     "why": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">سَخَّرَهَا عَلَيۡهِمۡ سَبۡعَ لَيَالࣲ وَثَمَـٰنِيَةَ أَيَّامٍ حُسُومࣰا فَتَرَى ٱلۡقَوۡمَ فِيهَا صَرۡعَىٰ كَأَنَّهُمۡ أَعۡجَازُ نَخۡلٍ خَاوِيَةࣲ</span>",
+     "src": [
+      {
+       "s": "T",
+       "pdf": 3,
+       "printed": 4
+      },
+      {
+       "s": "T",
+       "pdf": 9,
+       "printed": 11
+      },
+      {
+       "s": "B",
+       "pdf": 45,
+       "printed": 44
+      }
+     ]
+    },
+    {
+     "id": "haqqah-p-fill-7d",
+     "type": "mcq",
+     "q": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">سَخَّرَهَا عَلَيۡهِمۡ سَبۡعَ لَيَالࣲ وَثَمَـٰنِيَةَ أَيَّامٍ <b>..........</b> فَتَرَى ٱلۡقَوۡمَ فِيهَا صَرۡعَىٰ كَأَنَّهُمۡ أَعۡجَازُ نَخۡلٍ خَاوِيَةࣲ</span> <small>Verse 7: which He unleashed against them for seven successive nights and eight days, so you would see the people lying dead as if they were hollow trunks of palm trees.</small>",
+     "card": 0,
+     "options": [
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">صَرۡعَىٰ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">ذِرَاعࣰا</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">حُسُومࣰا</span>"
+     ],
+     "answer": 2,
+     "key": "book",
+     "why": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">سَخَّرَهَا عَلَيۡهِمۡ سَبۡعَ لَيَالࣲ وَثَمَـٰنِيَةَ أَيَّامٍ حُسُومࣰا فَتَرَى ٱلۡقَوۡمَ فِيهَا صَرۡعَىٰ كَأَنَّهُمۡ أَعۡجَازُ نَخۡلٍ خَاوِيَةࣲ</span>",
+     "src": [
+      {
+       "s": "N",
+       "pdf": 2,
+       "printed": 2
+      },
+      {
+       "s": "B",
+       "pdf": 45,
+       "printed": 44
+      }
+     ]
+    },
+    {
+     "id": "haqqah-p-fill-7e",
+     "type": "mcq",
+     "q": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">سَخَّرَهَا عَلَيۡهِمۡ سَبۡعَ لَيَالࣲ وَثَمَـٰنِيَةَ أَيَّامٍ حُسُومࣰا فَتَرَى ٱلۡقَوۡمَ فِيهَا صَرۡعَىٰ كَأَنَّهُمۡ أَعۡجَازُ <b>..........</b></span> <small>Verse 7: which He unleashed against them for seven successive nights and eight days, so you would see the people lying dead as if they were hollow trunks of palm trees.</small>",
+     "card": 0,
+     "options": [
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">جَنَّةٍ عَالِيَةࣲ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">نَخۡلٍ خَاوِيَةࣲ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">صَرۡصَرٍ عَاتِيَةࣲ</span>"
+     ],
+     "answer": 1,
+     "key": "book",
+     "why": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">سَخَّرَهَا عَلَيۡهِمۡ سَبۡعَ لَيَالࣲ وَثَمَـٰنِيَةَ أَيَّامٍ حُسُومࣰا فَتَرَى ٱلۡقَوۡمَ فِيهَا صَرۡعَىٰ كَأَنَّهُمۡ أَعۡجَازُ نَخۡلٍ خَاوِيَةࣲ</span>",
+     "src": [
+      {
+       "s": "N",
+       "pdf": 2,
+       "printed": 2
+      },
+      {
+       "s": "B",
+       "pdf": 45,
+       "printed": 44
+      }
+     ]
+    },
+    {
+     "id": "haqqah-p-fill-9",
+     "type": "mcq",
+     "q": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">وَجَآءَ <b>..........</b> وَمَن قَبۡلَهُۥ وَٱلۡمُؤۡتَفِكَـٰتُ بِٱلۡخَاطِئَةِ</span> <small>Verse 9: Also, Pharaoh and those who came before him, and the overturned cities [of Lot] committed the grave sin,</small>",
+     "card": 0,
+     "options": [
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">فِرۡعَوۡنُ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">عَادࣱ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">ثَمُودُ</span>"
+     ],
+     "answer": 0,
+     "key": "school",
+     "why": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">وَجَآءَ فِرۡعَوۡنُ وَمَن قَبۡلَهُۥ وَٱلۡمُؤۡتَفِكَـٰتُ بِٱلۡخَاطِئَةِ</span>",
+     "src": [
+      {
+       "s": "T",
+       "pdf": 3,
+       "printed": 4
+      },
+      {
+       "s": "T",
+       "pdf": 9,
+       "printed": 11
+      },
+      {
+       "s": "N",
+       "pdf": 2,
+       "printed": 2
+      },
+      {
+       "s": "B",
+       "pdf": 45,
+       "printed": 44
+      }
+     ]
+    },
+    {
+     "id": "haqqah-p-fill-9b",
+     "type": "mcq",
+     "q": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">وَجَآءَ فِرۡعَوۡنُ وَمَن قَبۡلَهُۥ وَٱلۡمُؤۡتَفِكَـٰتُ <b>..........</b></span> <small>Verse 9: Also, Pharaoh and those who came before him, and the overturned cities [of Lot] committed the grave sin,</small>",
+     "card": 0,
+     "options": [
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">بِٱلۡقَارِعَةِ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">بِٱلطَّاغِيَةِ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">بِٱلۡخَاطِئَةِ</span>"
+     ],
+     "answer": 2,
+     "key": "book",
+     "why": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">وَجَآءَ فِرۡعَوۡنُ وَمَن قَبۡلَهُۥ وَٱلۡمُؤۡتَفِكَـٰتُ بِٱلۡخَاطِئَةِ</span>",
+     "src": [
+      {
+       "s": "N",
+       "pdf": 2,
+       "printed": 2
+      },
+      {
+       "s": "B",
+       "pdf": 45,
+       "printed": 44
+      }
+     ]
+    },
+    {
+     "id": "haqqah-p-fill-10",
+     "type": "mcq",
+     "q": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">فَعَصَوۡا۟ رَسُولَ رَبِّهِمۡ <b>..........</b> أَخۡذَةࣰ رَّابِيَةً</span> <small>Verse 10: each disobeying the messenger of their Lord, so He seized them with a severe punishment.</small>",
+     "card": 0,
+     "options": [
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">سَخَّرَهَا</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">فَدُكَّتَا</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">فَأَخَذَهُمۡ</span>"
+     ],
+     "answer": 2,
+     "key": "book",
+     "why": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">فَعَصَوۡا۟ رَسُولَ رَبِّهِمۡ فَأَخَذَهُمۡ أَخۡذَةࣰ رَّابِيَةً</span>",
+     "src": [
+      {
+       "s": "N",
+       "pdf": 2,
+       "printed": 2
+      },
+      {
+       "s": "B",
+       "pdf": 45,
+       "printed": 44
+      }
+     ]
+    },
+    {
+     "id": "haqqah-p-fill-10b",
+     "type": "mcq",
+     "q": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">فَعَصَوۡا۟ رَسُولَ رَبِّهِمۡ فَأَخَذَهُمۡ أَخۡذَةࣰ <b>..........</b></span> <small>Verse 10: each disobeying the messenger of their Lord, so He seized them with a severe punishment.</small>",
+     "card": 0,
+     "options": [
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">رَّابِيَةً</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">رَّاضِيَةࣲ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">وَاهِيَةࣱ</span>"
+     ],
+     "answer": 0,
+     "key": "school",
+     "why": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">فَعَصَوۡا۟ رَسُولَ رَبِّهِمۡ فَأَخَذَهُمۡ أَخۡذَةࣰ رَّابِيَةً</span>",
+     "src": [
+      {
+       "s": "T",
+       "pdf": 3,
+       "printed": 4
+      },
+      {
+       "s": "T",
+       "pdf": 9,
+       "printed": 11
+      },
+      {
+       "s": "B",
+       "pdf": 45,
+       "printed": 44
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fill2",
+   "title": "Fill in verses 11 to 18",
+   "learn": [
+    {
+     "h": "12 blanks in verses 11 to 18",
+     "html": "<p>1. Recite the verse from memory first.</p><p>2. Choose the missing words.</p><p>3. Then write them on paper and compare the spelling with your textbook, because on the sheet you write the words yourself.</p><p>Keep the order in mind: the Trumpet, then the earth and mountains, then the sky, then the eight angels who carry the Throne.</p>",
+     "src": [
+      {
+       "s": "T",
+       "pdf": 6,
+       "printed": 7
+      },
+      {
+       "s": "T",
+       "pdf": 9,
+       "printed": 11
+      },
+      {
+       "s": "N",
+       "pdf": 2,
+       "printed": 2
+      },
+      {
+       "s": "B",
+       "pdf": 46,
+       "printed": 45
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "haqqah-p-fill-11",
+     "type": "mcq",
+     "q": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">إِنَّا لَمَّا طَغَا <b>..........</b> حَمَلۡنَـٰكُمۡ فِى ٱلۡجَارِيَةِ</span> <small>Verse 11: Indeed, when the floodwater overflowed, We carried you [O humans] in the sailing Ark,</small>",
+     "card": 0,
+     "options": [
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">ٱلۡمَآءُ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">ٱلسَّمَآءُ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">ٱلۡأَرۡضُ</span>"
+     ],
+     "answer": 0,
+     "key": "school",
+     "why": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">إِنَّا لَمَّا طَغَا ٱلۡمَآءُ حَمَلۡنَـٰكُمۡ فِى ٱلۡجَارِيَةِ</span>",
+     "src": [
+      {
+       "s": "T",
+       "pdf": 6,
+       "printed": 7
+      },
+      {
+       "s": "T",
+       "pdf": 9,
+       "printed": 11
+      },
+      {
+       "s": "B",
+       "pdf": 46,
+       "printed": 45
+      }
+     ]
+    },
+    {
+     "id": "haqqah-p-fill-11b",
+     "type": "mcq",
+     "q": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">إِنَّا لَمَّا طَغَا ٱلۡمَآءُ حَمَلۡنَـٰكُمۡ فِى <b>..........</b></span> <small>Verse 11: Indeed, when the floodwater overflowed, We carried you [O humans] in the sailing Ark,</small>",
+     "card": 0,
+     "options": [
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">ٱلۡخَالِيَةِ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">ٱلۡوَاقِعَةُ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">ٱلۡجَارِيَةِ</span>"
+     ],
+     "answer": 2,
+     "key": "book",
+     "why": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">إِنَّا لَمَّا طَغَا ٱلۡمَآءُ حَمَلۡنَـٰكُمۡ فِى ٱلۡجَارِيَةِ</span>",
+     "src": [
+      {
+       "s": "N",
+       "pdf": 2,
+       "printed": 2
+      },
+      {
+       "s": "B",
+       "pdf": 46,
+       "printed": 45
+      }
+     ]
+    },
+    {
+     "id": "haqqah-p-fill-12",
+     "type": "mcq",
+     "q": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">لِنَجۡعَلَهَا لَكُمۡ <b>..........</b> وَتَعِيَهَآ أُذُنࣱ وَٰعِيَةࣱ</span> <small>Verse 12: so that We might make it a reminder for you, and that attentive ears may take heed.</small>",
+     "card": 0,
+     "options": [
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">تَذۡكِرَةࣰ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">دَكَّةࣰ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">أَخۡذَةࣰ</span>"
+     ],
+     "answer": 0,
+     "key": "school",
+     "why": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">لِنَجۡعَلَهَا لَكُمۡ تَذۡكِرَةࣰ وَتَعِيَهَآ أُذُنࣱ وَٰعِيَةࣱ</span>",
+     "src": [
+      {
+       "s": "T",
+       "pdf": 6,
+       "printed": 7
+      },
+      {
+       "s": "T",
+       "pdf": 9,
+       "printed": 11
+      },
+      {
+       "s": "B",
+       "pdf": 46,
+       "printed": 45
+      }
+     ]
+    },
+    {
+     "id": "haqqah-p-fill-12b",
+     "type": "mcq",
+     "q": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">لِنَجۡعَلَهَا لَكُمۡ تَذۡكِرَةࣰ وَتَعِيَهَآ <b>..........</b></span> <small>Verse 12: so that We might make it a reminder for you, and that attentive ears may take heed.</small>",
+     "card": 0,
+     "options": [
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">أُذُنࣱ وَٰعِيَةࣱ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">نَفۡخَةࣱ وَٰحِدَةࣱ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">دَكَّةࣰ وَٰحِدَةࣰ</span>"
+     ],
+     "answer": 0,
+     "key": "book",
+     "why": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">لِنَجۡعَلَهَا لَكُمۡ تَذۡكِرَةࣰ وَتَعِيَهَآ أُذُنࣱ وَٰعِيَةࣱ</span>",
+     "src": [
+      {
+       "s": "N",
+       "pdf": 2,
+       "printed": 2
+      },
+      {
+       "s": "B",
+       "pdf": 46,
+       "printed": 45
+      }
+     ]
+    },
+    {
+     "id": "haqqah-p-fill-13",
+     "type": "mcq",
+     "q": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">فَإِذَا نُفِخَ فِى <b>..........</b> نَفۡخَةࣱ وَٰحِدَةࣱ</span> <small>Verse 13: Then when the Trumpet is blown with a single blast,</small>",
+     "card": 0,
+     "options": [
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">ٱلصُّورِ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">ٱلۡأَيَّامِ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">ٱلۡجَارِيَةِ</span>"
+     ],
+     "answer": 0,
+     "key": "school",
+     "why": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">فَإِذَا نُفِخَ فِى ٱلصُّورِ نَفۡخَةࣱ وَٰحِدَةࣱ</span>",
+     "src": [
+      {
+       "s": "T",
+       "pdf": 6,
+       "printed": 7
+      },
+      {
+       "s": "T",
+       "pdf": 9,
+       "printed": 11
+      },
+      {
+       "s": "B",
+       "pdf": 46,
+       "printed": 45
+      }
+     ]
+    },
+    {
+     "id": "haqqah-p-fill-13b",
+     "type": "mcq",
+     "q": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">فَإِذَا نُفِخَ فِى ٱلصُّورِ <b>..........</b> وَٰحِدَةࣱ</span> <small>Verse 13: Then when the Trumpet is blown with a single blast,</small>",
+     "card": 0,
+     "options": [
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">دَكَّةࣰ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">نَفۡخَةࣱ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">أَخۡذَةࣰ</span>"
+     ],
+     "answer": 1,
+     "key": "book",
+     "why": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">فَإِذَا نُفِخَ فِى ٱلصُّورِ نَفۡخَةࣱ وَٰحِدَةࣱ</span>",
+     "src": [
+      {
+       "s": "N",
+       "pdf": 2,
+       "printed": 2
+      },
+      {
+       "s": "B",
+       "pdf": 46,
+       "printed": 45
+      }
+     ]
+    },
+    {
+     "id": "haqqah-p-fill-14",
+     "type": "mcq",
+     "q": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">وَحُمِلَتِ <b>..........</b> وَٱلۡجِبَالُ فَدُكَّتَا دَكَّةࣰ وَٰحِدَةࣰ</span> <small>Verse 14: and the earth and mountains are lifted up and crushed with a single blow,</small>",
+     "card": 0,
+     "options": [
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">ٱلۡأَرۡضُ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">ٱلسَّمَآءُ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">ٱلۡوَاقِعَةُ</span>"
+     ],
+     "answer": 0,
+     "key": "book",
+     "why": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">وَحُمِلَتِ ٱلۡأَرۡضُ وَٱلۡجِبَالُ فَدُكَّتَا دَكَّةࣰ وَٰحِدَةࣰ</span>",
+     "src": [
+      {
+       "s": "N",
+       "pdf": 2,
+       "printed": 2
+      },
+      {
+       "s": "B",
+       "pdf": 46,
+       "printed": 45
+      }
+     ]
+    },
+    {
+     "id": "haqqah-p-fill-14b",
+     "type": "mcq",
+     "q": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">وَحُمِلَتِ ٱلۡأَرۡضُ وَ<b>..........</b> فَدُكَّتَا دَكَّةࣰ وَٰحِدَةࣰ</span> <small>Verse 14: and the earth and mountains are lifted up and crushed with a single blow,</small>",
+     "card": 0,
+     "options": [
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">ٱلۡمَلَكُ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">ٱلۡمَآءُ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">ٱلۡجِبَالُ</span>"
+     ],
+     "answer": 2,
+     "key": "book",
+     "why": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">وَحُمِلَتِ ٱلۡأَرۡضُ وَٱلۡجِبَالُ فَدُكَّتَا دَكَّةࣰ وَٰحِدَةࣰ</span>",
+     "src": [
+      {
+       "s": "N",
+       "pdf": 2,
+       "printed": 2
+      },
+      {
+       "s": "B",
+       "pdf": 46,
+       "printed": 45
+      }
+     ]
+    },
+    {
+     "id": "haqqah-p-fill-15",
+     "type": "mcq",
+     "q": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">فَيَوۡمَئِذࣲ وَقَعَتِ <b>..........</b></span> <small>Verse 15: on that Day the Inevitable Event will occur.</small>",
+     "card": 0,
+     "options": [
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">ٱلۡوَاقِعَةُ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">ٱلۡجَارِيَةِ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">ٱلۡقَاضِيَةَ</span>"
+     ],
+     "answer": 0,
+     "key": "book",
+     "why": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">فَيَوۡمَئِذࣲ وَقَعَتِ ٱلۡوَاقِعَةُ</span>",
+     "src": [
+      {
+       "s": "N",
+       "pdf": 2,
+       "printed": 2
+      },
+      {
+       "s": "B",
+       "pdf": 46,
+       "printed": 45
+      }
+     ]
+    },
+    {
+     "id": "haqqah-p-fill-16",
+     "type": "mcq",
+     "q": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">وَٱنشَقَّتِ <b>..........</b> فَهِىَ يَوۡمَئِذࣲ وَاهِيَةࣱ</span> <small>Verse 16: And the sky will split asunder and will be frail on that Day,</small>",
+     "card": 0,
+     "options": [
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">ٱلۡأَرۡضُ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">ٱلۡجِبَالُ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">ٱلسَّمَآءُ</span>"
+     ],
+     "answer": 2,
+     "key": "book",
+     "why": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">وَٱنشَقَّتِ ٱلسَّمَآءُ فَهِىَ يَوۡمَئِذࣲ وَاهِيَةࣱ</span>",
+     "src": [
+      {
+       "s": "N",
+       "pdf": 2,
+       "printed": 2
+      },
+      {
+       "s": "B",
+       "pdf": 46,
+       "printed": 45
+      }
+     ]
+    },
+    {
+     "id": "haqqah-p-fill-16b",
+     "type": "mcq",
+     "q": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">وَٱنشَقَّتِ ٱلسَّمَآءُ فَهِىَ يَوۡمَئِذࣲ <b>..........</b></span> <small>Verse 16: And the sky will split asunder and will be frail on that Day,</small>",
+     "card": 0,
+     "options": [
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">وَاهِيَةࣱ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">دَانِيَةࣱ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">خَافِيَةࣱ</span>"
+     ],
+     "answer": 0,
+     "key": "school",
+     "why": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">وَٱنشَقَّتِ ٱلسَّمَآءُ فَهِىَ يَوۡمَئِذࣲ وَاهِيَةࣱ</span>",
+     "src": [
+      {
+       "s": "T",
+       "pdf": 6,
+       "printed": 7
+      },
+      {
+       "s": "T",
+       "pdf": 9,
+       "printed": 11
+      },
+      {
+       "s": "N",
+       "pdf": 2,
+       "printed": 2
+      },
+      {
+       "s": "B",
+       "pdf": 46,
+       "printed": 45
+      }
+     ]
+    },
+    {
+     "id": "haqqah-p-fill-17",
+     "type": "mcq",
+     "q": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">وَٱلۡمَلَكُ عَلَىٰٓ أَرۡجَآئِهَاۚ وَيَحۡمِلُ عَرۡشَ رَبِّكَ فَوۡقَهُمۡ يَوۡمَئِذࣲ <b>..........</b></span> <small>Verse 17: with the angels on all its sides, and on that Day, eight [mighty angels] will bear the Throne of your Lord above them.</small>",
+     "card": 0,
+     "options": [
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">سَبۡعُونَ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">خَافِيَةࣱ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">ثَمَـٰنِيَةࣱ</span>"
+     ],
+     "answer": 2,
+     "key": "school",
+     "why": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">وَٱلۡمَلَكُ عَلَىٰٓ أَرۡجَآئِهَاۚ وَيَحۡمِلُ عَرۡشَ رَبِّكَ فَوۡقَهُمۡ يَوۡمَئِذࣲ ثَمَـٰنِيَةࣱ</span>",
+     "src": [
+      {
+       "s": "T",
+       "pdf": 6,
+       "printed": 7
+      },
+      {
+       "s": "T",
+       "pdf": 9,
+       "printed": 11
+      },
+      {
+       "s": "N",
+       "pdf": 2,
+       "printed": 2
+      },
+      {
+       "s": "B",
+       "pdf": 46,
+       "printed": 45
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fill3",
+   "title": "Fill in verses 19 to 46",
+   "learn": [
+    {
+     "h": "19 blanks in verses 19 to 46",
+     "html": "<p>1. Recite the verse from memory first.</p><p>2. Choose the missing words.</p><p>3. Then write them on paper and compare the spelling with your textbook, because on the sheet you write the words yourself.</p><p>Right hand first: <span lang=\"ar\" dir=\"rtl\">بيمينه</span> (verse 19). Left hand next: <span lang=\"ar\" dir=\"rtl\">بشماله</span> (verse 25).</p><p>A poet is <span lang=\"ar\" dir=\"rtl\">شاعر</span> (verse 41). A fortune teller is <span lang=\"ar\" dir=\"rtl\">كاهن</span> (verse 42).</p>",
+     "src": [
+      {
+       "s": "N",
+       "pdf": 2,
+       "printed": 2
+      },
+      {
+       "s": "B",
+       "pdf": 46,
+       "printed": 45
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "haqqah-p-fill-19",
+     "type": "mcq",
+     "q": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">فَأَمَّا مَنۡ <b>..........</b> بِيَمِينِهِۦ فَيَقُولُ هَآؤُمُ ٱقۡرَءُوا۟ كِتَـٰبِيَهۡ</span> <small>Verse 19: As for the one who is given his Record in his right hand, he will say, “Here is my Record, read it!</small>",
+     "card": 0,
+     "options": [
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">أُوتِىَ كِتَـٰبَهُۥ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">مُلَـٰقٍ حِسَابِيَهۡ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">أُوتَ كِتَـٰبِيَهۡ</span>"
+     ],
+     "answer": 0,
+     "key": "book",
+     "why": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">فَأَمَّا مَنۡ أُوتِىَ كِتَـٰبَهُۥ بِيَمِينِهِۦ فَيَقُولُ هَآؤُمُ ٱقۡرَءُوا۟ كِتَـٰبِيَهۡ</span>",
+     "src": [
+      {
+       "s": "N",
+       "pdf": 2,
+       "printed": 2
+      },
+      {
+       "s": "B",
+       "pdf": 46,
+       "printed": 45
+      }
+     ]
+    },
+    {
+     "id": "haqqah-p-fill-19b",
+     "type": "mcq",
+     "q": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">فَأَمَّا مَنۡ أُوتِىَ كِتَـٰبَهُۥ بِيَمِينِهِۦ فَيَقُولُ <b>..........</b> ٱقۡرَءُوا۟ كِتَـٰبِيَهۡ</span> <small>Verse 19: As for the one who is given his Record in his right hand, he will say, “Here is my Record, read it!</small>",
+     "card": 0,
+     "options": [
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">كُلُوا۟</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">خُذُوهُ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">هَآؤُمُ</span>"
+     ],
+     "answer": 2,
+     "key": "book",
+     "why": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">فَأَمَّا مَنۡ أُوتِىَ كِتَـٰبَهُۥ بِيَمِينِهِۦ فَيَقُولُ هَآؤُمُ ٱقۡرَءُوا۟ كِتَـٰبِيَهۡ</span>",
+     "src": [
+      {
+       "s": "N",
+       "pdf": 2,
+       "printed": 2
+      },
+      {
+       "s": "B",
+       "pdf": 46,
+       "printed": 45
+      }
+     ]
+    },
+    {
+     "id": "haqqah-p-fill-20",
+     "type": "mcq",
+     "q": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">إِنِّى ظَنَنتُ أَنِّى <b>..........</b></span> <small>Verse 20: I was sure that I would meet my reckoning.”</small>",
+     "card": 0,
+     "options": [
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">مُلَـٰقٍ حِسَابِيَهۡ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">أُوتَ كِتَـٰبِيَهۡ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">عَنِّى سُلۡطَـٰنِيَهۡ</span>"
+     ],
+     "answer": 0,
+     "key": "book",
+     "why": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">إِنِّى ظَنَنتُ أَنِّى مُلَـٰقٍ حِسَابِيَهۡ</span>",
+     "src": [
+      {
+       "s": "N",
+       "pdf": 2,
+       "printed": 2
+      },
+      {
+       "s": "B",
+       "pdf": 46,
+       "printed": 45
+      }
+     ]
+    },
+    {
+     "id": "haqqah-p-fill-21",
+     "type": "mcq",
+     "q": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">فَهُوَ فِى عِيشَةࣲ <b>..........</b></span> <small>Verse 21: So he will be in a pleasant life,</small>",
+     "card": 0,
+     "options": [
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">خَاوِيَةࣲ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">رَّاضِيَةࣲ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">رَّابِيَةً</span>"
+     ],
+     "answer": 1,
+     "key": "book",
+     "why": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">فَهُوَ فِى عِيشَةࣲ رَّاضِيَةࣲ</span>",
+     "src": [
+      {
+       "s": "N",
+       "pdf": 2,
+       "printed": 2
+      },
+      {
+       "s": "B",
+       "pdf": 46,
+       "printed": 45
+      }
+     ]
+    },
+    {
+     "id": "haqqah-p-fill-22",
+     "type": "mcq",
+     "q": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">فِى جَنَّةٍ <b>..........</b></span> <small>Verse 22: in a lofty garden,</small>",
+     "card": 0,
+     "options": [
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">خَاوِيَةࣲ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">عَاتِيَةࣲ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">عَالِيَةࣲ</span>"
+     ],
+     "answer": 2,
+     "key": "book",
+     "why": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">فِى جَنَّةٍ عَالِيَةࣲ</span>",
+     "src": [
+      {
+       "s": "N",
+       "pdf": 2,
+       "printed": 2
+      },
+      {
+       "s": "B",
+       "pdf": 46,
+       "printed": 45
+      }
+     ]
+    },
+    {
+     "id": "haqqah-p-fill-24",
+     "type": "mcq",
+     "q": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">كُلُوا۟ وَٱشۡرَبُوا۟ هَنِيٓـَٔۢا بِمَآ <b>..........</b> فِى ٱلۡأَيَّامِ ٱلۡخَالِيَةِ</span> <small>Verse 24: [They will be told,] “Eat and drink joyfully for what you did in the days gone by.”</small>",
+     "card": 0,
+     "options": [
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">تُؤۡمِنُونَ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">أَسۡلَفۡتُمۡ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">تُبۡصِرُونَ</span>"
+     ],
+     "answer": 1,
+     "key": "book",
+     "why": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">كُلُوا۟ وَٱشۡرَبُوا۟ هَنِيٓـَٔۢا بِمَآ أَسۡلَفۡتُمۡ فِى ٱلۡأَيَّامِ ٱلۡخَالِيَةِ</span>",
+     "src": [
+      {
+       "s": "N",
+       "pdf": 2,
+       "printed": 2
+      },
+      {
+       "s": "B",
+       "pdf": 46,
+       "printed": 45
+      }
+     ]
+    },
+    {
+     "id": "haqqah-p-fill-25",
+     "type": "mcq",
+     "q": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">وَأَمَّا مَنۡ أُوتِىَ كِتَـٰبَهُۥ <b>..........</b> فَيَقُولُ يَـٰلَيۡتَنِى لَمۡ أُوتَ كِتَـٰبِيَهۡ</span> <small>Verse 25: As for the one who is given his Record in his left hand, he will say, “Would that I had not been given my Record,</small>",
+     "card": 0,
+     "options": [
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">بِشِمَالِهِۦ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">بِيَمِينِهِۦ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">بِٱلۡيَمِينِ</span>"
+     ],
+     "answer": 0,
+     "key": "book",
+     "why": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">وَأَمَّا مَنۡ أُوتِىَ كِتَـٰبَهُۥ بِشِمَالِهِۦ فَيَقُولُ يَـٰلَيۡتَنِى لَمۡ أُوتَ كِتَـٰبِيَهۡ</span>",
+     "src": [
+      {
+       "s": "N",
+       "pdf": 2,
+       "printed": 2
+      },
+      {
+       "s": "B",
+       "pdf": 46,
+       "printed": 45
+      }
+     ]
+    },
+    {
+     "id": "haqqah-p-fill-25b",
+     "type": "mcq",
+     "q": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">وَأَمَّا مَنۡ أُوتِىَ كِتَـٰبَهُۥ بِشِمَالِهِۦ فَيَقُولُ يَـٰلَيۡتَنِى لَمۡ <b>..........</b></span> <small>Verse 25: As for the one who is given his Record in his left hand, he will say, “Would that I had not been given my Record,</small>",
+     "card": 0,
+     "options": [
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">ٱقۡرَءُوا۟ كِتَـٰبِيَهۡ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">أُوتَ كِتَـٰبِيَهۡ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">مُلَـٰقٍ حِسَابِيَهۡ</span>"
+     ],
+     "answer": 1,
+     "key": "book",
+     "why": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">وَأَمَّا مَنۡ أُوتِىَ كِتَـٰبَهُۥ بِشِمَالِهِۦ فَيَقُولُ يَـٰلَيۡتَنِى لَمۡ أُوتَ كِتَـٰبِيَهۡ</span>",
+     "src": [
+      {
+       "s": "N",
+       "pdf": 2,
+       "printed": 2
+      },
+      {
+       "s": "B",
+       "pdf": 46,
+       "printed": 45
+      }
+     ]
+    },
+    {
+     "id": "haqqah-p-fill-26",
+     "type": "mcq",
+     "q": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">وَلَمۡ <b>..........</b> مَا حِسَابِيَهۡ</span> <small>Verse 26: nor had I known anything of my reckoning!</small>",
+     "card": 0,
+     "options": [
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">يُؤۡمِنُ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">أُوتَ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">أَدۡرِ</span>"
+     ],
+     "answer": 2,
+     "key": "book",
+     "why": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">وَلَمۡ أَدۡرِ مَا حِسَابِيَهۡ</span>",
+     "src": [
+      {
+       "s": "N",
+       "pdf": 2,
+       "printed": 2
+      },
+      {
+       "s": "B",
+       "pdf": 46,
+       "printed": 45
+      }
+     ]
+    },
+    {
+     "id": "haqqah-p-fill-27",
+     "type": "mcq",
+     "q": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">يَـٰلَيۡتَهَا كَانَتِ <b>..........</b></span> <small>Verse 27: Would that it [i.e., death] had been the end of me!</small>",
+     "card": 0,
+     "options": [
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">ٱلۡقَاضِيَةَ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">ٱلۡخَالِيَةِ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">ٱلۡوَاقِعَةُ</span>"
+     ],
+     "answer": 0,
+     "key": "book",
+     "why": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">يَـٰلَيۡتَهَا كَانَتِ ٱلۡقَاضِيَةَ</span>",
+     "src": [
+      {
+       "s": "N",
+       "pdf": 2,
+       "printed": 2
+      },
+      {
+       "s": "B",
+       "pdf": 46,
+       "printed": 45
+      }
+     ]
+    },
+    {
+     "id": "haqqah-p-fill-28",
+     "type": "mcq",
+     "q": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">مَآ أَغۡنَىٰ عَنِّى <b>..........</b></span> <small>Verse 28: My wealth has been of no avail to me.</small>",
+     "card": 0,
+     "options": [
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">مَالِيَهۡ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">كِتَـٰبِيَهۡ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">حِسَابِيَهۡ</span>"
+     ],
+     "answer": 0,
+     "key": "book",
+     "why": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">مَآ أَغۡنَىٰ عَنِّى مَالِيَهۡۜ</span>",
+     "src": [
+      {
+       "s": "N",
+       "pdf": 2,
+       "printed": 2
+      },
+      {
+       "s": "B",
+       "pdf": 46,
+       "printed": 45
+      }
+     ]
+    },
+    {
+     "id": "haqqah-p-fill-31",
+     "type": "mcq",
+     "q": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">ثُمَّ ٱلۡجَحِيمَ <b>..........</b></span> <small>Verse 31: then make him burn in the Blazing Fire,</small>",
+     "card": 0,
+     "options": [
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">فَغُلُّوهُ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">صَلُّوهُ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">فَٱسۡلُكُوهُ</span>"
+     ],
+     "answer": 1,
+     "key": "book",
+     "why": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">ثُمَّ ٱلۡجَحِيمَ صَلُّوهُ</span>",
+     "src": [
+      {
+       "s": "N",
+       "pdf": 2,
+       "printed": 2
+      },
+      {
+       "s": "B",
+       "pdf": 46,
+       "printed": 45
+      }
+     ]
+    },
+    {
+     "id": "haqqah-p-fill-32",
+     "type": "mcq",
+     "q": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">ثُمَّ فِى سِلۡسِلَةࣲ ذَرۡعُهَا <b>..........</b> ذِرَاعࣰا فَٱسۡلُكُوهُ</span> <small>Verse 32: then tie him up with a chain seventy cubits long.</small>",
+     "card": 0,
+     "options": [
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">ثَمَـٰنِيَةࣱ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">سَبۡعُونَ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">سَبۡعَ</span>"
+     ],
+     "answer": 1,
+     "key": "book",
+     "why": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">ثُمَّ فِى سِلۡسِلَةࣲ ذَرۡعُهَا سَبۡعُونَ ذِرَاعࣰا فَٱسۡلُكُوهُ</span>",
+     "src": [
+      {
+       "s": "N",
+       "pdf": 2,
+       "printed": 2
+      },
+      {
+       "s": "B",
+       "pdf": 46,
+       "printed": 45
+      }
+     ]
+    },
+    {
+     "id": "haqqah-p-fill-34",
+     "type": "mcq",
+     "q": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">وَلَا يَحُضُّ عَلَىٰ طَعَامِ <b>..........</b></span> <small>Verse 34: nor did he encourage feeding the needy.</small>",
+     "card": 0,
+     "options": [
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">ٱلۡمِسۡكِينِ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">ٱلۡعَـٰلَمِينَ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">ٱلۡيَقِينِ</span>"
+     ],
+     "answer": 0,
+     "key": "book",
+     "why": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">وَلَا يَحُضُّ عَلَىٰ طَعَامِ ٱلۡمِسۡكِينِ</span>",
+     "src": [
+      {
+       "s": "N",
+       "pdf": 2,
+       "printed": 2
+      },
+      {
+       "s": "B",
+       "pdf": 46,
+       "printed": 45
+      }
+     ]
+    },
+    {
+     "id": "haqqah-p-fill-35",
+     "type": "mcq",
+     "q": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">فَلَيۡسَ لَهُ ٱلۡيَوۡمَ هَـٰهُنَا <b>..........</b></span> <small>Verse 35: So Today he will have no close friend here,</small>",
+     "card": 0,
+     "options": [
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">حَمِيمࣱ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">كَرِيمࣲ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">غِسۡلِينࣲ</span>"
+     ],
+     "answer": 0,
+     "key": "book",
+     "why": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">فَلَيۡسَ لَهُ ٱلۡيَوۡمَ هَـٰهُنَا حَمِيمࣱ</span>",
+     "src": [
+      {
+       "s": "N",
+       "pdf": 2,
+       "printed": 2
+      },
+      {
+       "s": "B",
+       "pdf": 46,
+       "printed": 45
+      }
+     ]
+    },
+    {
+     "id": "haqqah-p-fill-40",
+     "type": "mcq",
+     "q": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">إِنَّهُۥ لَقَوۡلُ <b>..........</b></span> <small>Verse 40: Indeed, this is the word of a noble Messenger,</small>",
+     "card": 0,
+     "options": [
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">بَعۡضَ ٱلۡأَقَاوِيلِ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">رَبِّكَ ٱلۡعَظِيمِ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">رَسُولࣲ كَرِيمࣲ</span>"
+     ],
+     "answer": 2,
+     "key": "book",
+     "why": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">إِنَّهُۥ لَقَوۡلُ رَسُولࣲ كَرِيمࣲ</span>",
+     "src": [
+      {
+       "s": "N",
+       "pdf": 2,
+       "printed": 2
+      },
+      {
+       "s": "B",
+       "pdf": 46,
+       "printed": 45
+      }
+     ]
+    },
+    {
+     "id": "haqqah-p-fill-41",
+     "type": "mcq",
+     "q": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">وَمَا هُوَ بِقَوۡلِ <b>..........</b> قَلِيلࣰا مَّا تُؤۡمِنُونَ</span> <small>Verse 41: and it is not the word of a poet; little do you believe!</small>",
+     "card": 0,
+     "options": [
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">رَسُولࣲ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">كَاهِنࣲ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">شَاعِرࣲ</span>"
+     ],
+     "answer": 2,
+     "key": "book",
+     "why": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">وَمَا هُوَ بِقَوۡلِ شَاعِرࣲۚ قَلِيلࣰا مَّا تُؤۡمِنُونَ</span>",
+     "src": [
+      {
+       "s": "N",
+       "pdf": 2,
+       "printed": 2
+      },
+      {
+       "s": "B",
+       "pdf": 46,
+       "printed": 45
+      }
+     ]
+    },
+    {
+     "id": "haqqah-p-fill-42",
+     "type": "mcq",
+     "q": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">وَلَا بِقَوۡلِ <b>..........</b> قَلِيلࣰا مَّا تَذَكَّرُونَ</span> <small>Verse 42: Nor is it the word of a soothsayer; little do you take heed!</small>",
+     "card": 0,
+     "options": [
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">كَاهِنࣲ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">رَسُولࣲ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">شَاعِرࣲ</span>"
+     ],
+     "answer": 0,
+     "key": "book",
+     "why": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">وَلَا بِقَوۡلِ كَاهِنࣲۚ قَلِيلࣰا مَّا تَذَكَّرُونَ</span>",
+     "src": [
+      {
+       "s": "N",
+       "pdf": 2,
+       "printed": 2
+      },
+      {
+       "s": "B",
+       "pdf": 46,
+       "printed": 45
+      }
+     ]
+    },
+    {
+     "id": "haqqah-p-fill-44",
+     "type": "mcq",
+     "q": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">وَلَوۡ تَقَوَّلَ عَلَيۡنَا بَعۡضَ <b>..........</b></span> <small>Verse 44: If he had falsely attributed something to Us,</small>",
+     "card": 0,
+     "options": [
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">ٱلۡعَـٰلَمِينَ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">ٱلۡأَيَّامِ</span>",
+      "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">ٱلۡأَقَاوِيلِ</span>"
+     ],
+     "answer": 2,
+     "key": "book",
+     "why": "<span class=\"quran\" lang=\"ar\" dir=\"rtl\">وَلَوۡ تَقَوَّلَ عَلَيۡنَا بَعۡضَ ٱلۡأَقَاوِيلِ</span>",
+     "src": [
+      {
+       "s": "N",
+       "pdf": 2,
+       "printed": 2
+      },
+      {
+       "s": "B",
+       "pdf": 46,
+       "printed": 45
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "write",
+   "title": "Write the verses",
+   "learn": [
+    {
+     "h": "Three writing tasks from the November essay sheet",
+     "html": "<p>1. Write the verses on paper from memory.</p><p>2. Open the answer and check every word.</p><p>3. Write again only the words you missed.</p><p>These are not scored.</p><details><summary><span lang=\"ar\" dir=\"rtl\">1. من سورة (الحاقة)، اكتب من قوله تعالى: (وأما من أوتي كتابه) إلى قوله تعالى: (عني سلطانيه)</span><br>Write verses 25 to 29.</summary><ol class=\"verses\"><li><b>25</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">وَأَمَّا مَنۡ أُوتِىَ كِتَـٰبَهُۥ بِشِمَالِهِۦ فَيَقُولُ يَـٰلَيۡتَنِى لَمۡ أُوتَ كِتَـٰبِيَهۡ</span><span>As for the one who is given his Record in his left hand, he will say, “Would that I had not been given my Record,</span></li><li><b>26</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">وَلَمۡ أَدۡرِ مَا حِسَابِيَهۡ</span><span>nor had I known anything of my reckoning!</span></li><li><b>27</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">يَـٰلَيۡتَهَا كَانَتِ ٱلۡقَاضِيَةَ</span><span>Would that it [i.e., death] had been the end of me[1]!</span></li><li><b>28</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">مَآ أَغۡنَىٰ عَنِّى مَالِيَهۡۜ</span><span>My wealth has been of no avail to me.</span></li><li><b>29</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">هَلَكَ عَنِّى سُلۡطَـٰنِيَهۡ</span><span>My authority has vanished[1].”</span></li></ol></details><details><summary><span lang=\"ar\" dir=\"rtl\">2. من سورة (الحاقة)، اكتب من قوله تعالى: (فليس له اليوم هاهنا حميم) إلى قوله تعالى: (إنه لقول رسول كريم)</span><br>Write verses 35 to 40.</summary><ol class=\"verses\"><li><b>35</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">فَلَيۡسَ لَهُ ٱلۡيَوۡمَ هَـٰهُنَا حَمِيمࣱ</span><span>So Today he will have no close friend here,</span></li><li><b>36</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">وَلَا طَعَامٌ إِلَّا مِنۡ غِسۡلِينࣲ</span><span>nor any food except the discharge of wounds,</span></li><li><b>37</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">لَّا يَأۡكُلُهُۥٓ إِلَّا ٱلۡخَـٰطِـُٔونَ</span><span>none will eat it except the sinners.”</span></li><li><b>38</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">فَلَآ أُقۡسِمُ بِمَا تُبۡصِرُونَ</span><span>I swear by what you can see</span></li><li><b>39</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">وَمَا لَا تُبۡصِرُونَ</span><span>and what you cannot see!</span></li><li><b>40</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">إِنَّهُۥ لَقَوۡلُ رَسُولࣲ كَرِيمࣲ</span><span>Indeed, this is the word of a noble Messenger[1],</span></li></ol></details><details><summary><span lang=\"ar\" dir=\"rtl\">3. من سورة (الحاقة)، اكتب من قوله تعالى: (إنه كان لا يؤمن بالله العظيم) إلى قوله تعالى: (فلا أقسم بما تبصرون)</span><br>Write verses 33 to 38.</summary><ol class=\"verses\"><li><b>33</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">إِنَّهُۥ كَانَ لَا يُؤۡمِنُ بِٱللَّهِ ٱلۡعَظِيمِ</span><span>For he did not believe in Allah, the Most Great,</span></li><li><b>34</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">وَلَا يَحُضُّ عَلَىٰ طَعَامِ ٱلۡمِسۡكِينِ</span><span>nor did he encourage feeding the needy.</span></li><li><b>35</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">فَلَيۡسَ لَهُ ٱلۡيَوۡمَ هَـٰهُنَا حَمِيمࣱ</span><span>So Today he will have no close friend here,</span></li><li><b>36</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">وَلَا طَعَامٌ إِلَّا مِنۡ غِسۡلِينࣲ</span><span>nor any food except the discharge of wounds,</span></li><li><b>37</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">لَّا يَأۡكُلُهُۥٓ إِلَّا ٱلۡخَـٰطِـُٔونَ</span><span>none will eat it except the sinners.”</span></li><li><b>38</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">فَلَآ أُقۡسِمُ بِمَا تُبۡصِرُونَ</span><span>I swear by what you can see</span></li></ol></details>",
+     "src": [
+      {
+       "s": "W",
+       "pdf": 4,
+       "printed": 4
+      },
+      {
+       "s": "B",
+       "pdf": 46,
+       "printed": 45
+      },
+      {
+       "s": "QE"
+      }
+     ]
+    }
+   ],
+   "quiz": []
+  },
+  {
+   "id": "v47",
+   "title": "Verses 47 to 52",
+   "learn": [
+    {
+     "h": "Verses 47 to 52: the last verses",
+     "html": "<ol class=\"verses\"><li><b>47</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">فَمَا مِنكُم مِّنۡ أَحَدٍ عَنۡهُ حَـٰجِزِينَ</span><span>and none of you could have rescued him.</span></li><li><b>48</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">وَإِنَّهُۥ لَتَذۡكِرَةࣱ لِّلۡمُتَّقِينَ</span><span>This [Qur’an] is indeed a reminder for those who are righteous.</span></li><li><b>49</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">وَإِنَّا لَنَعۡلَمُ أَنَّ مِنكُم مُّكَذِّبِينَ</span><span>And We surely know that some of you are deniers,</span></li><li><b>50</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">وَإِنَّهُۥ لَحَسۡرَةٌ عَلَى ٱلۡكَـٰفِرِينَ</span><span>and it[1] will certainly be a source of regret for the disbelievers.</span></li><li><b>51</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">وَإِنَّهُۥ لَحَقُّ ٱلۡيَقِينِ</span><span>And this[1] is indeed the absolute truth.</span></li><li><b>52</b><span class=\"quran\" lang=\"ar\" dir=\"rtl\">فَسَبِّحۡ بِٱسۡمِ رَبِّكَ ٱلۡعَظِيمِ</span><span>So glorify the name of your Lord, the Most Great.</span></li></ol><details><summary>The translator’s notes</summary><p><b>Verse 50:</b> [1] i.e., denying this Qur’an.</p><p><b>Verse 51:</b> [1] i.e., this Qur’an.</p></details><p><b>What the textbook says:</b> The Day of Judgement is certain, so we believe in it and get ready for it with good deeds.</p>",
+     "src": [
+      {
+       "s": "B",
+       "pdf": 46,
+       "printed": 45
+      },
+      {
+       "s": "B",
+       "pdf": 48,
+       "printed": 47
+      },
+      {
+       "s": "QE"
+      }
+     ]
+    }
+   ],
+   "quiz": []
+  }
+ ]
+}
