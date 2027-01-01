@@ -50,6 +50,7 @@ jobs:
       - run: node tools/family/test-nile-garden.mjs
       - run: node tools/family/test-nile-house.mjs
       - run: node tools/family/test-nile-blockgarden.mjs
+      - run: node tools/family/test-nile-zoo.mjs
       - run: node tools/family/test-study-rewards.mjs
       - run: node tools/family/test-study-rewards-scale.mjs
       - run: node tools/family/test-reward-catalog.mjs
