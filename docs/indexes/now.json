@@ -46,6 +46,38 @@
       "datingLimitation": "Legacy course items lack publication times. Digest order does not establish publication order.",
       "upcomingAssessments": [
         {
+          "date": "2027-01-03",
+          "subject": "religion",
+          "examLabel": "Religion",
+          "time": "8:30 to 10:00",
+          "noticeRef": "grade-5/updates.json",
+          "scheduleRef": "grade-5/updates.json",
+          "dateSource": "School-issued Primary 5 Final Mid-year Exams 2026–2027, timetable p. 1 and revision scope pp. 2–3 (parent copy; original timetable not archived in this repository).",
+          "scopeSummary": "Islamic education: Term 1 textbook, all three units. Use the existing explanation and revision packs.",
+          "needsVerification": false,
+          "coverageStatus": "partial",
+          "pages": [
+            "grade-5/religion/packs/term-1-explained.html",
+            "grade-5/religion/packs/term-1-review.html"
+          ],
+          "assessmentId": "2027-01-03-religion",
+          "relatedPageCount": 2,
+          "relatedPages": [
+            "grade-5/religion/packs/term-1-explained.html",
+            "grade-5/religion/packs/term-1-review.html"
+          ],
+          "sourceCatalog": "docs/indexes/sources.json",
+          "existingAssessmentPages": [],
+          "missingDeliverables": [
+            "Complete scope revision after original notice verification"
+          ],
+          "recommendedRecipe": "docs/authoring/pipeline.md",
+          "recommendedInitCmd": "node tools/build/study-pack.mjs --init grade-5 religion 2027-01-03 monthly-review",
+          "recommendedBuilderCmd": "node tools/build/study-pack.mjs tools/source/revision/grade-5-religion-2027-01-03-monthly-review.json",
+          "recommendedCheckCmd": "node tools/check/pack.mjs grade-5/religion/assessments/2027-01-03-monthly-review.html",
+          "recommendedTemplate": "scope-revision"
+        },
+        {
           "date": "2027-01-04",
           "subject": "english",
           "examLabel": "English A Level Paper 1",
@@ -346,6 +378,40 @@
       "skippedLargeAttachments": [],
       "datingLimitation": "Legacy course items lack publication times. Digest order does not establish publication order.",
       "upcomingAssessments": [
+        {
+          "date": "2027-01-03",
+          "subject": "religion",
+          "examLabel": "Religion",
+          "time": "8:30 to 10:00",
+          "noticeRef": "grade-6/updates.json",
+          "scheduleRef": "grade-6/updates.json",
+          "dateSource": "School-issued Primary 6 Final Mid-year Exams 2026–2027, timetable p. 1 and revision scope pp. 2–3 (parent copy; original timetable not archived in this repository).",
+          "scopeSummary": "Islamic education: Term 1 revision. General Grade 6 timetable; follow school-confirmed individual exam arrangements.",
+          "needsVerification": false,
+          "coverageStatus": "partial",
+          "pages": [
+            "grade-6/religion/packs/term-1-explained.html",
+            "grade-6/religion/packs/term-1-review.html",
+            "grade-6/religion/packs/term-1-school-sheet.html"
+          ],
+          "assessmentId": "2027-01-03-religion",
+          "relatedPageCount": 3,
+          "relatedPages": [
+            "grade-6/religion/packs/term-1-explained.html",
+            "grade-6/religion/packs/term-1-review.html",
+            "grade-6/religion/packs/term-1-school-sheet.html"
+          ],
+          "sourceCatalog": "docs/indexes/sources.json",
+          "existingAssessmentPages": [],
+          "missingDeliverables": [
+            "Complete scope revision after original notice verification"
+          ],
+          "recommendedRecipe": "docs/authoring/pipeline.md",
+          "recommendedInitCmd": "node tools/build/study-pack.mjs --init grade-6 religion 2027-01-03 monthly-review",
+          "recommendedBuilderCmd": "node tools/build/study-pack.mjs tools/source/revision/grade-6-religion-2027-01-03-monthly-review.json",
+          "recommendedCheckCmd": "node tools/check/pack.mjs grade-6/religion/assessments/2027-01-03-monthly-review.html",
+          "recommendedTemplate": "scope-revision"
+        },
         {
           "date": "2027-01-04",
           "subject": "english",

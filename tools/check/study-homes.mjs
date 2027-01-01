@@ -63,7 +63,24 @@ try {
                        6:{1:['nonfiction','grammar-tenses','grammar-sentences','essay'],2:['fiction','vocabulary','poetry']}};
   const tap = css => p.locator(css).first().tap();
   const checkWidth = async () => assert(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), p.url());
-  await p.clock.setFixedTime(new Date('2026-12-27T09:00:00Z'));
+  // The generated index deliberately drops elapsed exams. Test against the
+  // current dated index and reconcile each active manual timetable entry,
+  // rather than freezing the browser at a date the artifact no longer contains.
+  const schedule = JSON.parse(fs.readFileSync('docs/indexes/now.json','utf8'));
+  const overrides = JSON.parse(fs.readFileSync('docs/indexes/overrides.json','utf8'));
+  const asOf = schedule.asOf;
+  const clockAt = date => p.clock.setFixedTime(new Date(date+'T09:00:00Z'));
+  const dayLabel = date => new Intl.DateTimeFormat('en-GB',{weekday:'long',day:'numeric',month:'short',timeZone:'UTC'}).format(new Date(date+'T12:00:00Z')).replace(',','');
+  const examLabel = a => a.examLabel || ({religion:'Religion',computer:'ICT & Computer',english:'English',german:'German',mathematics:'Mathematics',science:'Science',arabic:'Arabic','social-studies':'Social Studies','professional-skills':'Professional Skills'}[a.subject] || a.subject);
+  const expected = n => {
+    const grade = 'grade-'+n;
+    const actual = schedule.grades[grade].upcomingAssessments;
+    for (const a of overrides[grade].filter(a => (a.endDate||a.date)>=asOf)) {
+      assert(actual.some(b=>b.date===a.date&&b.subject===a.subject&&b.examLabel===a.examLabel&&b.time===a.time), 'Active timetable entry absent: '+grade+' '+a.date+' '+a.subject);
+    }
+    return actual;
+  };
+  await clockAt(asOf);
   for (const [width,height] of [[320,620],[360,640],[412,915],[601,962],[962,601],[1366,768]]) {
     await p.setViewportSize({width,height});
     for (const n of [5,6]) {
@@ -75,23 +92,36 @@ try {
       assert.equal(await p.locator('.seg,.grade-choose,.grade-shelf:not([data-grade-section="grade-' + n + '"])').count(),0);
       assert.equal(await p.locator('.subject-jump').count(), n === 5 ? 9 : 8);
       assert.equal(await p.evaluate(() => Object.keys(window.LESSONS).every(k => k.startsWith('grade'+document.documentElement.dataset.site.slice(-1)))), true);
-      assert.equal(await text('#quick-title').then(normalize),paperTitle(n,true));
-      assert.match(await text('#quick-due'), /Wednesday 30 Dec/i);
-      assert.equal(new URL(await p.locator('#quick-go').getAttribute('href'), base('g'+n)).searchParams.get('theme'),'dark');
-      if (width <= 820) await tap('.schedule h2 button');
-      assert(await p.isVisible('.exam-tile .first'));
+      const timetable=expected(n);
+      const practice=JSON.parse(await p.locator('#practice-data').textContent());
+      const first=timetable.find(a => a.pages?.[0] && Object.hasOwn(practice,a.pages[0]));
+      const url=new URL(await p.locator('#quick-go').getAttribute('href'),base('g'+n));
+      if(first){
+        assert.equal(await text('#quick-title').then(normalize).then(v=>v.replace('O-Level','O Level')),examLabel(first).replace('O-Level','O Level'));
+        assert((await text('#quick-due')).toLowerCase().includes(dayLabel(first.date).toLowerCase()), JSON.stringify({actual:await text('#quick-due'),expected:dayLabel(first.date),grade:n}));
+        assert.equal(url.searchParams.get('theme'),first.date==='2026-12-30'?'dark':null);
+        if (first.subject==='religion') assert.equal(url.pathname,'/grade-'+n+'/religion/packs/term-1-explained.html');
+      }else{
+        assert.match(await text('#quick-due'),/quick practice/i);
+      }
+      if(timetable.length && width <= 820 && (await p.locator('.schedule h2 button').getAttribute('aria-expanded'))==='false') await tap('.schedule h2 button');
+      if(timetable.some(a=>a.pages?.length)) assert(await p.isVisible('.exam-tile .first'));
       const exams = await p.locator('.exam-tile').evaluateAll(tiles => tiles.map(t => [
         t.querySelector('.exam-title').textContent, t.querySelector('.exam-tag span:last-child').textContent]));
-      assert.deepEqual(exams,[
-        [paperTitle(n,true),'Wednesday 30 Dec · 8:30 to 11:00'],
-        [paperTitle(n,false),'Monday 4 Jan · 8:30 to 10:30'],
-        ['ICT','Monday 4 Jan · 11:00 to 12:30'],
-        ...(n === 5 ? [['German','Tuesday 5 Jan · 8:30 to 10:00']] : []),
-        ['English O-Level','Monday 11 Jan · 8:30 to 10:00']
-      ]);
+      assert.deepEqual(exams,timetable.map(a=>[examLabel(a),(a.endDate&&a.endDate!==a.date?'Week of '+new Intl.DateTimeFormat('en-GB',{day:'numeric',month:'short',timeZone:'UTC'}).format(new Date(a.date+'T12:00:00Z')):dayLabel(a.date))+(a.time?' · '+a.time:'')]));
       if(width === 360){
-        for (const date of ['2026-12-31','2027-01-04']) {
-          await p.clock.setFixedTime(new Date(date+'T09:00:00Z'));
+        // Verify Religion's retirement from quick-start and correct English
+        // paper selection at Jan 4; keep the original five-question filter check.
+        if (timetable.some(a=>a.date==='2027-01-03'&&a.subject==='religion')) {
+          await clockAt('2027-01-03'); await p.reload();
+          assert.equal(await text('#quick-title').then(normalize),'Religion');
+          assert.match(await text('#quick-due'), /Sunday 3 Jan/i);
+          const links=await p.locator('.exam-tile').filter({has:p.locator('.exam-title',{hasText:/^Religion$/})}).locator('a.exam-link').evaluateAll(ls=>ls.map(a=>a.getAttribute('href')));
+          assert.equal(links.length,n===5?2:3);
+          assert(links.every(l=>l.startsWith('grade-'+n+'/religion/packs/')));
+        }
+        if (timetable.some(a=>a.date==='2027-01-04'&&a.subject==='english')) {
+          await clockAt('2027-01-04');
           await p.reload();
           assert.equal(await text('#quick-title').then(normalize),paperTitle(n,false));
           assert.match(await text('#quick-due'), /Monday 4 Jan/i);
@@ -103,13 +133,13 @@ try {
           assert.equal(ids.split(',').length,5);
           assert(ids.split(',').every(id=>data.tabs.some(t=>allowed.includes(t.id)&&t.quiz.some(q=>q.id===id))));
         }
-        if(n===5){
-          await p.clock.setFixedTime(new Date('2027-01-05T09:00:00Z'));
+        if(n===5&&timetable.some(a=>a.date==='2027-01-05'&&a.subject==='german')){
+          await clockAt('2027-01-05');
           await p.reload();
           assert.equal(await text('#quick-title').then(normalize),'German');
           assert.match(await text('#quick-due'), /Tuesday 5 Jan/i);
         }
-        await p.clock.setFixedTime(new Date('2026-12-27T09:00:00Z'));
+        await clockAt(asOf);
         await p.reload();
       }
       await tap('#theme-toggle');

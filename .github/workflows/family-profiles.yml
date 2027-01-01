@@ -34,6 +34,8 @@ jobs:
             !grade-[56]/*/toddle/
             tools/build/stage-pages.mjs
             tools/check/study-homes.mjs
+            docs/indexes/now.json
+            docs/indexes/overrides.json
             tools/check/output-privacy.mjs
             tools/family/
             functions/
