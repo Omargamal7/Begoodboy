@@ -43,7 +43,7 @@ export async function checkGardenSave({db,p,b,respond,error}){
  }
  return null;
 }
-export async function gardenExpand({db,p,b,site,hash,t,rate,sign,equal,validateReceipt,error,respond}){
+export async function gardenExpand({db,p,b,site,hash,t,rate,sign,equal,validateReceipt,error,respond,crossArea}){
  if(![3,4].includes(Object.keys(b).length)||Object.keys(b).some(k=>!['profile','baseRevision','mutationId','expectedPrice'].includes(k))||!Object.hasOwn(b,'profile')||!Object.hasOwn(b,'baseRevision')||!Object.hasOwn(b,'mutationId')||
     !Number.isSafeInteger(b.baseRevision)||b.baseRevision<0||b.baseRevision>=Number.MAX_SAFE_INTEGER||typeof b.mutationId!=='string'||!idRx.test(b.mutationId))error(400,'Invalid garden purchase.');
  if(!await schemaHasPrice(db,GARDEN_PRICE))error(503,'Garden expansion is not available yet. Your existing home is unchanged.','GARDEN_UNAVAILABLE');
@@ -87,7 +87,7 @@ export async function gardenExpand({db,p,b,site,hash,t,rate,sign,equal,validateR
  if(size.n>524288)error(413,'The new garden would exceed the 512 KiB cloud save limit. Keep your local copy and make room before buying.','GARDEN_SAVE_TOO_LARGE');
  // One statement: conditional entitlement insert + SQL trigger debit and CAS.
  // A stale save, revoked bearer or simultaneous purchase selects no row.
- const result=await db.run("INSERT OR IGNORE INTO family_nile_garden_entitlements(profile_id,mutation_id,base_revision,purchase_revision,purchased_at) SELECT ?,?,?,?,? WHERE "+live+" AND NOT EXISTS(SELECT 1 FROM family_nile_garden_entitlements WHERE profile_id=?) AND EXISTS(SELECT 1 FROM family_nile_saves WHERE profile_id=? AND revision=? AND mutation_id<>? AND json_type(data,'$.all.house.coins')='integer' AND json_extract(data,'$.all.house.coins') BETWEEN ? AND 9007199254740991 AND COALESCE(json_type(data,'$.all.house.homeGardenExpansion'),'missing') IN ('missing','false') AND length(CAST(json_set(data,'$.all.house.coins',json_extract(data,'$.all.house.coins')-120000,'$.all.house.homeGardenExpansion',json('true')) AS BLOB))<=524288)",p.id,b.mutationId,b.baseRevision,next,t,...guard,p.id,p.id,b.baseRevision,b.mutationId,GARDEN_PRICE);
+ const result=await db.run("INSERT OR IGNORE INTO family_nile_garden_entitlements(profile_id,mutation_id,base_revision,purchase_revision,purchased_at) SELECT ?,?,?,?,? WHERE "+live+" AND NOT EXISTS(SELECT 1 FROM family_nile_garden_entitlements WHERE profile_id=?) AND EXISTS(SELECT 1 FROM family_nile_saves WHERE profile_id=? AND revision=? AND mutation_id<>? AND json_type(data,'$.all.house.coins')='integer' AND json_extract(data,'$.all.house.coins') BETWEEN ? AND 9007199254740991 AND COALESCE(json_type(data,'$.all.house.homeGardenExpansion'),'missing') IN ('missing','false') AND length(CAST(json_set(data,'$.all.house.coins',json_extract(data,'$.all.house.coins')-120000,'$.all.house.homeGardenExpansion',json('true')) AS BLOB))<=524288)"+crossArea.sql,p.id,b.mutationId,b.baseRevision,next,t,...guard,p.id,p.id,b.baseRevision,b.mutationId,GARDEN_PRICE,...crossArea.params);
  ({v,e}=await readState());
  if(e&&v&&(e.mutation_id===b.mutationId||v.revision===b.baseRevision))return owned(v,e,result.meta.changes>0&&e.mutation_id===b.mutationId?GARDEN_PRICE:0);
  if(e||v?.revision!==b.baseRevision)return stale(v);
