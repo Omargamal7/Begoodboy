@@ -15,9 +15,9 @@ WHEN NOT EXISTS(
  WHERE s.profile_id=NEW.profile_id AND p.grade IN (5,6) AND p.role IN ('child','friend')
  AND s.revision=NEW.base_revision AND s.mutation_id<>NEW.mutation_id
  AND json_type(s.data,'$.all.house.coins')='integer'
- AND json_extract(s.data,'$.all.house.coins') BETWEEN 75000 AND 9007199254740991
+ AND json_extract(s.data,'$.all.house.coins') BETWEEN 30000 AND 9007199254740991
  AND COALESCE(json_type(s.data,'$.all.house.homeLeftExpansion'),'missing') IN ('missing','false')
- AND length(CAST(json_set(s.data,'$.all.house.coins',json_extract(s.data,'$.all.house.coins')-75000,'$.all.house.homeLeftExpansion',json('true')) AS BLOB))<=524288
+ AND length(CAST(json_set(s.data,'$.all.house.coins',json_extract(s.data,'$.all.house.coins')-30000,'$.all.house.homeLeftExpansion',json('true')) AS BLOB))<=524288
 )
 BEGIN SELECT RAISE(ABORT,'left purchase precondition changed'); END;
 CREATE TRIGGER IF NOT EXISTS family_nile_left_purchase_debit
@@ -25,7 +25,7 @@ AFTER INSERT ON family_nile_left_entitlements
 BEGIN
  UPDATE family_nile_saves
  SET revision=NEW.purchase_revision,
- data=json_set(data,'$.all.house.coins',json_extract(data,'$.all.house.coins')-75000,'$.all.house.homeLeftExpansion',json('true')),
+ data=json_set(data,'$.all.house.coins',json_extract(data,'$.all.house.coins')-30000,'$.all.house.homeLeftExpansion',json('true')),
  mutation_id=NEW.mutation_id,updated_at=NEW.purchased_at
  WHERE profile_id=NEW.profile_id AND revision=NEW.base_revision;
  SELECT CASE WHEN NOT EXISTS(

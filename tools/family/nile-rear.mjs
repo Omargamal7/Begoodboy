@@ -1,10 +1,10 @@
 // Fixed-price virtual expansion. Existing earned coin balances are client-
 // managed; this endpoint authenticates a transaction, not the earning model.
-export const REAR_PRICE=150000;
+export const REAR_PRICE=50000;
 const idRx=/^[A-Za-z0-9_-]{8,96}$/;
 const plain=x=>x!==null&&typeof x==='object'&&!Array.isArray(x);
 const marker=d=>plain(d?.all?.house)&&Object.hasOwn(d.all.house,'homeRearExpansion')?d.all.house.homeRearExpansion:undefined;
-export const rearReady=async db=>(await db.first("SELECT COUNT(*) AS n FROM sqlite_master WHERE (type='table' AND name='family_nile_rear_entitlements') OR (type='trigger' AND ((name='family_nile_rear_purchase_guard' AND instr(sql,'BETWEEN 150000 AND 9007199254740991')>0 AND instr(sql,')-150000,')>0) OR (name='family_nile_rear_purchase_debit' AND instr(sql,')-150000,')>0) OR name IN ('family_nile_rear_entitlement_immutable','family_nile_rear_entitlement_no_delete','family_nile_rear_save_insert_guard','family_nile_rear_save_update_guard')))"))?.n===7;
+export const rearReady=async db=>(await db.first("SELECT COUNT(*) AS n FROM sqlite_master WHERE (type='table' AND name='family_nile_rear_entitlements') OR (type='trigger' AND ((name='family_nile_rear_purchase_guard' AND instr(sql,'BETWEEN 50000 AND 9007199254740991')>0 AND instr(sql,')-50000,')>0) OR (name='family_nile_rear_purchase_debit' AND instr(sql,')-50000,')>0) OR name IN ('family_nile_rear_entitlement_immutable','family_nile_rear_entitlement_no_delete','family_nile_rear_save_insert_guard','family_nile_rear_save_update_guard')))"))?.n===7;
 const getEntitlement=(db,id)=>db.first('SELECT mutation_id,base_revision,purchase_revision,purchased_at FROM family_nile_rear_entitlements WHERE profile_id=?',id);
 export function rearSaveConflict(respond,v){
  return respond({error:'This save conflicts with the permanent rear expansion. Keep your local copy and load the cloud save before resolving.',code:'REAR_ENTITLEMENT_CONFLICT',revision:v?.revision||0,updatedAt:v?.updated_at??null},409);
@@ -73,7 +73,7 @@ export async function rearExpand({db,p,b,site,hash,t,rate,sign,equal,validateRec
  const data=JSON.parse(v.data),coins=data?.all?.house?.coins;
  if(marker(data)!==undefined&&marker(data)!==false)return rearSaveConflict(respond,v);
  if(!Number.isSafeInteger(coins)||coins<0)error(409,'The cloud coin balance is unavailable. Save your current home progress first.','REAR_SYNC_REQUIRED');
- if(coins<REAR_PRICE)error(409,'You need 150,000 coins for this rear expansion.','REAR_INSUFFICIENT_FUNDS');
+ if(coins<REAR_PRICE)error(409,'You need 50,000 coins for this rear expansion.','REAR_INSUFFICIENT_FUNDS');
  // Preserve and verify existing signed Study Hub receipt, never reissue or
  // rewrite it; absent legacy receipt remains valid as before.
  await validateReceipt(db,p,data?.all?.house?.studyCredits,sign,equal,error);
@@ -81,12 +81,12 @@ export async function rearExpand({db,p,b,site,hash,t,rate,sign,equal,validateRec
  // A purchase may add a few bytes to a maximal 512KiB envelope. Check the
  // actual SQLite JSON transform before charging; the same predicate is in
  // the atomic statement and immutable table guard.
- const size=await db.first("SELECT length(CAST(json_set(data,'$.all.house.coins',json_extract(data,'$.all.house.coins')-150000,'$.all.house.homeRearExpansion',json('true')) AS BLOB)) AS n FROM family_nile_saves WHERE profile_id=? AND revision=?",p.id,b.baseRevision);
+ const size=await db.first("SELECT length(CAST(json_set(data,'$.all.house.coins',json_extract(data,'$.all.house.coins')-50000,'$.all.house.homeRearExpansion',json('true')) AS BLOB)) AS n FROM family_nile_saves WHERE profile_id=? AND revision=?",p.id,b.baseRevision);
  if(!size){const current=await readState();if(current.e?.mutation_id===b.mutationId&&current.v)return owned(current.v,current.e,0);return stale(current.v);}
  if(size.n>524288)error(413,'The new rear would exceed the 512 KiB cloud save limit. Keep your local copy and make room before buying.','REAR_SAVE_TOO_LARGE');
  // One statement: conditional entitlement insert + SQL trigger debit and CAS.
  // A stale save, revoked bearer or simultaneous purchase selects no row.
- const result=await db.run("INSERT OR IGNORE INTO family_nile_rear_entitlements(profile_id,mutation_id,base_revision,purchase_revision,purchased_at) SELECT ?,?,?,?,? WHERE "+live+" AND NOT EXISTS(SELECT 1 FROM family_nile_rear_entitlements WHERE profile_id=?) AND EXISTS(SELECT 1 FROM family_nile_saves WHERE profile_id=? AND revision=? AND mutation_id<>? AND json_type(data,'$.all.house.coins')='integer' AND json_extract(data,'$.all.house.coins') BETWEEN ? AND 9007199254740991 AND COALESCE(json_type(data,'$.all.house.homeRearExpansion'),'missing') IN ('missing','false') AND length(CAST(json_set(data,'$.all.house.coins',json_extract(data,'$.all.house.coins')-150000,'$.all.house.homeRearExpansion',json('true')) AS BLOB))<=524288)"+crossArea.sql,p.id,b.mutationId,b.baseRevision,next,t,...guard,p.id,p.id,b.baseRevision,b.mutationId,REAR_PRICE,...crossArea.params);
+ const result=await db.run("INSERT OR IGNORE INTO family_nile_rear_entitlements(profile_id,mutation_id,base_revision,purchase_revision,purchased_at) SELECT ?,?,?,?,? WHERE "+live+" AND NOT EXISTS(SELECT 1 FROM family_nile_rear_entitlements WHERE profile_id=?) AND EXISTS(SELECT 1 FROM family_nile_saves WHERE profile_id=? AND revision=? AND mutation_id<>? AND json_type(data,'$.all.house.coins')='integer' AND json_extract(data,'$.all.house.coins') BETWEEN ? AND 9007199254740991 AND COALESCE(json_type(data,'$.all.house.homeRearExpansion'),'missing') IN ('missing','false') AND length(CAST(json_set(data,'$.all.house.coins',json_extract(data,'$.all.house.coins')-50000,'$.all.house.homeRearExpansion',json('true')) AS BLOB))<=524288)"+crossArea.sql,p.id,b.mutationId,b.baseRevision,next,t,...guard,p.id,p.id,b.baseRevision,b.mutationId,REAR_PRICE,...crossArea.params);
  ({v,e}=await readState());
  if(e&&v&&(e.mutation_id===b.mutationId||v.revision===b.baseRevision))return owned(v,e,result.meta.changes>0&&e.mutation_id===b.mutationId?REAR_PRICE:0);
  if(e||v?.revision!==b.baseRevision)return stale(v);
