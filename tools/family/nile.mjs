@@ -1,3 +1,4 @@
+import {readZooSave,checkZooSave,zooAction,reservedZooMutation} from './nile-zoo.mjs';
 import {readBlockGardenSave,checkBlockGardenSave,blockGardenExpand} from './nile-blockgarden.mjs';
 import {readGardenSave,checkGardenSave,gardenExpand} from './nile-garden.mjs';
 import {readRearSave,checkRearSave,rearExpand} from './nile-rear.mjs';
@@ -109,10 +110,19 @@ export async function handleNile({req,url,route,site,db,t,ip,env,rate,salt,canon
     await readGardenSave({db,p,site,hash,t,error});
     await readRearSave({db,p,site,hash,t,error});
     await readLeftSave({db,p,site,hash,t,error});
-    return respond(await readBlockGardenSave({db,p,site,hash,t,error}));
+    await readBlockGardenSave({db,p,site,hash,t,error});
+    return respond(await readZooSave({db,p,site,hash,t,error}));
+  }
+  if((method==='GET'&&action==='zoo/status')||(method==='POST'&&['zoo/start','zoo/open','zoo/collect'].includes(action))){
+    const b=method==='GET'?{profile:url.searchParams.get('profile')}:await jsonBody(req);own(p,b.profile);
+    if(action==='zoo/collect'||action==='zoo/open'){
+      await readGardenSave({db,p,site,hash,t,error});await readRearSave({db,p,site,hash,t,error});await readLeftSave({db,p,site,hash,t,error});await readBlockGardenSave({db,p,site,hash,t,error});
+    }
+    return await zooAction({db,p,b,action:action.split('/')[1],site,hash,t,isoDay,rate,random,error,respond,sign,equal,validateReceipt});
   }
   if(method==='POST'&&['garden-expand','rear-expand','left-expand','blockgarden-expand'].includes(action)){
     const b=await jsonBody(req);own(p,b.profile);
+    if(reservedZooMutation(b.mutationId))error(400,'Reserved Zoo reward mutation identifier.');
     const area=action.split('-')[0];
     // Each independently owned room still shares the same accepted cloud save.
     // Reject reusing an earlier mutation ID across entitlement types.
@@ -140,6 +150,7 @@ export async function handleNile({req,url,route,site,db,t,ip,env,rate,salt,canon
     await readRearSave({db,p,site,hash,t,error});
     await readLeftSave({db,p,site,hash,t,error});
     await readBlockGardenSave({db,p,site,hash,t,error});
+    await readZooSave({db,p,site,hash,t,error});
     const handlers={garden:gardenExpand,rear:rearExpand,left:leftExpand,blockgarden:blockGardenExpand};
     return await handlers[area]({db,p,b,site,hash,t,rate,sign,equal,validateReceipt,error,respond,crossArea});
   }
@@ -147,13 +158,14 @@ export async function handleNile({req,url,route,site,db,t,ip,env,rate,salt,canon
     const b=await jsonBody(req,NILE_BODY_BYTES);own(p,b.profile);
     const data=b.data;
     if(!Number.isSafeInteger(b.baseRevision)||b.baseRevision<0||b.baseRevision>=Number.MAX_SAFE_INTEGER||
-       typeof b.mutationId!=='string'||!idRx.test(b.mutationId)||!plain(data)||data.version!==1||
+       typeof b.mutationId!=='string'||!idRx.test(b.mutationId)||reservedZooMutation(b.mutationId)||!plain(data)||data.version!==1||
        !Object.hasOwn(data,'core')||(data.core!==null&&!plain(data.core))||!plain(data.all)||
        Object.keys(data).length!==3)error(400,'Invalid Nile City save.');
     const gardenConflict=await checkGardenSave({db,p,b,respond,error});if(gardenConflict)return gardenConflict;
     const rearConflict=await checkRearSave({db,p,b,respond,error});if(rearConflict)return rearConflict;
     const leftConflict=await checkLeftSave({db,p,b,respond,error});if(leftConflict)return leftConflict;
     const blockConflict=await checkBlockGardenSave({db,p,b,respond,error});if(blockConflict)return blockConflict;
+    const zooConflict=await checkZooSave({db,p,b,respond,error});if(zooConflict)return zooConflict;
     const applied=await validateReceipt(db,p,data.all?.house?.studyCredits,sign,equal,error);
     const encoded=JSON.stringify(data);
     if(new TextEncoder().encode(encoded).byteLength>NILE_MAX_BYTES)error(413,'Nile City save exceeds 512 KiB. Keep or export your local save.');
@@ -171,7 +183,8 @@ export async function handleNile({req,url,route,site,db,t,ip,env,rate,salt,canon
       const conflict=await checkGardenSave({db,p,b,respond,error});if(conflict)return conflict;
       const rearConflict=await checkRearSave({db,p,b,respond,error});if(rearConflict)return rearConflict;
       const leftConflict=await checkLeftSave({db,p,b,respond,error});if(leftConflict)return leftConflict;
-      const blockConflict=await checkBlockGardenSave({db,p,b,respond,error});if(blockConflict)return blockConflict;throw e;
+      const blockConflict=await checkBlockGardenSave({db,p,b,respond,error});if(blockConflict)return blockConflict;
+      const zooConflict=await checkZooSave({db,p,b,respond,error});if(zooConflict)return zooConflict;throw e;
     }
     if(result.meta.changes===1)return respond({ok:true,revision:next,updatedAt:t});
     const active=await db.first('SELECT digest FROM family_nile_sessions WHERE digest=? AND profile_id=? AND site=? AND expires>?',...guard);
