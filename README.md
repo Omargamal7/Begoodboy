@@ -16,8 +16,8 @@ Shared generated revision and explanation pages use grade/subject labels rather 
 <!-- AUTO:NOW -->
 ## School updates for 2027-01-01
 
-- **grade-5** · 2027-01-04 · english, computer.
-- **grade-6** · 2027-01-04 · english, computer.
+- **grade-5** · 2027-01-03 · religion.
+- **grade-6** · 2027-01-03 · religion.
 
 [Assessment evidence](docs/indexes/now.json) · [Lesson catalog](docs/indexes/catalog.json) · [School sources](docs/indexes/sources.json)
 <!-- END AUTO:NOW -->
