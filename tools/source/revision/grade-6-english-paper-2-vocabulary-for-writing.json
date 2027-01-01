@@ -7,7 +7,7 @@
   "title": "A-Level English Paper 2 · Vocabulary for writing, Prompts 1 to 3 (Primary 6)",
   "lang": "en",
   "nightDefault": true,
-  "scope": "Paper 2: Monday 4 January 2027, 8:30–10:30. This page covers the word lists for Prompts 1 to 3 and the exercises on Wonders Fiction Booklet pages 38–39, 41–42 and 53–59. The Prompt 1 exercises on pages 34–36 are on the fiction reading page. Booklet page numbers follow the school’s exam list; the source links open the school’s answer key, where the same page is numbered 3 or 4 lower. Choose-the-answer and true/false items are scored. Where a key answer looks wrong, the card says so and is not scored.",
+  "scope": "Paper 2: Monday 4 January 2027, 8:30–10:30. This page covers the word lists for Prompts 1 to 3 and the exercises on Wonders Fiction Booklet pages 38–39, 41–42 and 53–59. The Prompt 1 exercises on pages 34–36 are on the fiction reading page. Booklet page numbers follow the school’s exam list; the source links open the school’s answer key, where the same page is numbered 3 or 4 lower. Choose-the-answer and true/false items are scored. For true/false items 4 to 6 on page 57, the school’s printed key differs from the booklet’s own word meanings; this page follows the meanings.",
   "source": "grade-6/english/toddle/model-answers/Annotated Gr. 6 Wonders Fiction Booklet 2026-2027 First Term_554648.pdf",
   "cards": [
     {
@@ -1700,25 +1700,40 @@
       "verifiedBy": "image"
     },
     {
-      "type": "recall",
-      "prompt": "True or false? Say why: Giving gifts to friends always costs an arm and a leg.",
-      "answer": "False. “Always” makes it wrong, because a gift can be cheap or handmade. (The school key prints T here. Ask the teacher which answer counts.)",
+      "type": "tf",
+      "prompt": "True or false: Giving gifts to friends always costs an arm and a leg.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "why": "It is false. The idiom means “to be very expensive”, and a gift can be cheap or handmade. (The school’s printed key differs here.)",
       "pdf": 56,
       "printed": 53,
       "verifiedBy": "image"
     },
     {
-      "type": "recall",
-      "prompt": "True or false? Say why: Social media may cause feelings of exclusion when friends post pictures of events you weren’t invited to.",
-      "answer": "True. Exclusion is feeling left out when others are included. (The school key prints F here. Ask the teacher which answer counts.)",
+      "type": "tf",
+      "prompt": "True or false: Social media may cause feelings of exclusion when friends post pictures of events you weren’t invited to.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "It is true. Exclusion means feeling left out when others are included. (The school’s printed key differs here.)",
       "pdf": 56,
       "printed": 53,
       "verifiedBy": "image"
     },
     {
-      "type": "recall",
-      "prompt": "True or false? Say why: Cleaning a messy garage can’t be a pain in the neck.",
-      "answer": "False. It can be very annoying, and that is what the idiom means. (The school key prints T here. Ask the teacher which answer counts.)",
+      "type": "tf",
+      "prompt": "True or false: Cleaning a messy garage can’t be a pain in the neck.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "why": "It is false. A pain in the neck is something very annoying, and cleaning a messy garage can be that. (The school’s printed key differs here.)",
       "pdf": 56,
       "printed": 53,
       "verifiedBy": "image"

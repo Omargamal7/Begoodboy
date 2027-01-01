@@ -120,6 +120,7 @@ for (const card of [...d.cards, ...(d.warmup || [])]) {
 }
 if (!text(d.title) || !text(d.scope) || !text(d.lang)) throw Error('Missing title, scope or language');
 
+// Optional `why` on a scored item: a short reason shown after the learner answers.
 for (const q of d.items) {
   if (q.type === 'recall' && hasAnswer(q)) continue;
   if (!['mcq', 'tf'].includes(q.type) || !Array.isArray(q.options) || q.options.length < 2 ||
@@ -319,7 +320,7 @@ for(const group of document.querySelectorAll('fieldset')){
  if(!e.target.matches('button'))return;
  const right=Number(e.target.dataset.answer)===q.answer;
  if(first[i]?.prompt!==q.prompt){first[i]={prompt:q.prompt,right};try{localStorage.setItem(key,JSON.stringify(first));}catch{}}
- group.querySelector('p').textContent=right?'Correct.':'Check the source page and try again.';
+ group.querySelector('p').textContent=${d.items.some(q => q.type !== 'recall' && text(q.why)) ? "q.why?(right?'Correct. ':'Not quite. ')+q.why:(right?'Correct.':'Check the source page and try again.')" : "right?'Correct.':'Check the source page and try again.'"};
  refresh();
  };
 }
