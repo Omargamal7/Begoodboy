@@ -304,7 +304,7 @@ for (const rel of tracked.filter(isWebFile)) {
       updated = enableRounds(updated, rel);
       // Per-question accessibility for the exam practice renderers; canonical
       // question data, first-choice hooks and reward catalogue remain untouched.
-      if (/^grade-[56]\/english\/packs\/(?:mid-year-explained|mid-year-reading-vocabulary|mid-year-nonfiction-reading|mid-year-grammar-revision|paper-1-apply|paper-1-nonfiction-selection-2|vocabulary-final-revision)\.html$/.test(rel)) {
+      if (/^grade-[56]\/english\/packs\/(?:mid-year-explained|mid-year-reading-vocabulary|mid-year-nonfiction-reading|mid-year-grammar-revision|paper-1-apply|paper-1-nonfiction-selection-2|mid-year-fiction-reading|paper-2-model-exam-stories-poem|paper-2-vocabulary-for-writing|vocabulary-final-revision)\.html$/.test(rel)) {
         const readAssets='<link rel="stylesheet" href="../../../app/hub/exam-read.css"><script defer src="../../../app/hub/exam-read.js"></script>';
         updated=/<\/head>/i.test(updated)?updated.replace(/<\/head>/i,readAssets+'</head>'):updated.replace(/<\/style>/i,'</style>'+readAssets);
         if (rel.endsWith('/mid-year-explained.html')) {

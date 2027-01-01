@@ -110,7 +110,8 @@ function resolveEntrySource(entry) {
 for (const c of [...d.cards, ...d.items, ...(d.warmup || [])]) {
   const srcInfo = resolveEntrySource(c);
   if (!hasPrompt(c) || !Number.isInteger(c.pdf) || c.pdf < 1 || c.pdf > srcInfo.pages ||
-      !Number.isInteger(c.printed) || c.printed < 1 || c.verifiedBy !== 'image') {
+      // printed: null means the source page carries no printed number (for example a slide).
+      !(c.printed === null || (Number.isInteger(c.printed) && c.printed >= 1)) || c.verifiedBy !== 'image') {
     throw Error('Missing question text or verified page citation');
   }
 }
@@ -266,7 +267,7 @@ const readingLink = c => {
 const cite = c => {
   const srcInfo = resolveEntrySource(c);
   const relHref = path.relative(path.dirname(out), srcInfo.abs).split(path.sep).map(encodeURIComponent).join('/');
-  return `<small>${readingLink(c)}<a href="${relHref}#page=${c.pdf}">${esc(sanitizeSourceLabel(srcInfo.rel))} · PDF ${c.pdf} · printed ${c.printed}</a></small>`;
+  return `<small>${readingLink(c)}<a href="${relHref}#page=${c.pdf}">${esc(sanitizeSourceLabel(srcInfo.rel))} · PDF ${c.pdf}${c.printed === null ? '' : ` · printed ${c.printed}`}</a></small>`;
 };
 const card = c => `<details><summary>${renderBilingualText(c, 'prompt')}</summary><p>${renderBilingualText(c, 'answer')}</p>${renderKeywords(c)}${cite(c)}</details>`;
 
