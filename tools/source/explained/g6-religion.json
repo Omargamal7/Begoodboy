@@ -6,13 +6,23 @@
  "lang": "en",
  "title": "Religion Term 1 explained (Primary 6)",
  "date": "2026-12-26",
- "exam": "Islamic Religious Education first-term exam: date not announced yet. Built from the teacher's slides with model answers posted on Toddle, covering all three units.",
+ "exam": "Islamic Religious Education first-term exam: Sunday 3 January 2027, 8:30 to 10:00. Covers all three units.",
  "intro": "<p>The term's lessons in seven groups. Each card shows the teacher's questions and answers in Arabic with their meaning in English, so you know what each answer says. Then practise with choose-the-answer and true/false questions.</p>",
  "sources": [
   {
    "id": "SL",
    "path": "grade-6/religion/toddle/model-answers/دين الصف السادس تيرم أول_852807.pptx",
    "label": "Teacher's Religion slides with model answers (school), slide numbers"
+  },
+  {
+   "id": "KEY",
+   "path": "grade-6/religion/toddle/model-answers/إجابة دين الصف السادس_071798.pdf",
+   "label": "The school's answers to its Term 1 revision sheet, PDF pages"
+  },
+  {
+   "id": "BK",
+   "path": "grade-6/religion/B01-islamic-education-grade-6-t1.pdf",
+   "label": "Ministry Islamic Education textbook, Grade 6 Term 1"
   }
  ],
  "tabs": [
@@ -445,17 +455,39 @@
   },
   {
    "id": "tajweed",
-   "title": "Tajweed: meem sakinah",
+   "title": "Tajweed",
    "learn": [
     {
      "h": "Meem sakinah: three rules",
      "html": "<p>Look at the letter after a meem with sukun:</p><ul><li><b>Ikhfa shafawi</b> (lip hiding): the next letter is ب.</li><li><b>Idgham shafawi</b> (lip merging): the next letter is a voweled م; say one meem with shadda and ghunnah.</li><li><b>Izhar shafawi</b>: any other letter; say the meem clearly.</li></ul><table><tr><th>Question (slides)</th><th>Teacher's answer</th><th>In English</th></tr><tr><td><span lang=\"ar\" dir=\"rtl\">اكتب حكم الميم الساكنة وسببه في قوله تعالى: ﴿ترميهم بحجارة من سجيل﴾ [الفيل: 4].</span></td><td><span lang=\"ar\" dir=\"rtl\">إخفاء شفوي؛ ميم ساكنة بعدها باء</span></td><td>Ikhfa shafawi: meem sakinah followed by ba.</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\">اكتب حكم الميم الساكنة وسببه في قوله تعالى: ﴿كم من فئة قليلة غلبت فئة كثيرة﴾ [البقرة: 249].</span></td><td><span lang=\"ar\" dir=\"rtl\">إدغام شفوي؛ إدخال الميم الساكنة في الميم المتحركة</span></td><td>Idgham shafawi: meem sakinah merged into a voweled meem.</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\">اكتب حكم الميم الساكنة وسببه في قوله تعالى: ﴿ولما يأتكم مثل الذين خلوا من قبلكم﴾ [البقرة: 214].</span></td><td><span lang=\"ar\" dir=\"rtl\">إدغام شفوي؛ ميم ساكنة بعدها ميم متحركة</span></td><td>Idgham shafawi: meem sakinah followed by a voweled meem.</td></tr></table>",
-     "example": "<p>Quick check: in '+A('ترميهم بحجارة')+' the meem of the first word comes before ب, so it is ikhfa shafawi.</p>",
+     "example": "<p>Quick check: in <span lang=\"ar\" dir=\"rtl\">ترميهم بحجارة</span> the meem of the first word comes before ب, so it is ikhfa shafawi.</p>",
      "src": [
       {
        "s": "SL",
        "pdf": 115,
        "printed": 115
+      }
+     ]
+    },
+    {
+     "h": "Isti'adhah and basmalah",
+     "html": "<p>Two short phrases we say before reading the Qur'an. Keep the two rulings apart:</p><ul><li><b>Isti'adhah</b> is <b>recommended</b> (<span lang=\"ar\" dir=\"rtl\">مستحبة</span>).</li><li><b>Basmalah</b> at the start of a surah is <b>required</b> (<span lang=\"ar\" dir=\"rtl\">واجبة</span>), except in Surat At-Tawbah.</li></ul><table><tr><th>Question (school sheet)</th><th>School's answer</th><th>In English</th></tr><tr><td><span lang=\"ar\" dir=\"rtl\">ما معنى الاستعاذة؟ وما حكمها؟</span></td><td><span lang=\"ar\" dir=\"rtl\">اختصار لـ (أعوذ بالله من الشيطان الرجيم)، ومعناها طلب العون من الله للحماية والتحصين من الشيطان. وهي مستحبة في بداية التلاوة، سواء من أول السورة أو من منتصفها.</span></td><td>Short for \"I seek refuge in Allah from the cursed Shaytan\". It asks Allah for help and protection. It is recommended when you start reading, from the start or the middle of a surah.</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\">ما معنى البسملة؟ وما حكمها؟</span></td><td><span lang=\"ar\" dir=\"rtl\">اختصار لـ (بسم الله الرحمن الرحيم)، تقرأ في كل سورة ما عدا سورة التوبة، وهي واجبة في حالة بدء التلاوة.</span></td><td>Short for \"In the name of Allah, the Most Merciful, the Most Kind\". It is read in every surah except At-Tawbah, and it is required when you start a surah.</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\">ما أوجه البسملة بين السورتين؟</span></td><td><span lang=\"ar\" dir=\"rtl\">فصل الجميع، أو وصل الجميع.</span></td><td>Stop between all of them, or join all of them.</td></tr><tr><td><span lang=\"ar\" dir=\"rtl\">ما أوجه الاستعاذة مع البسملة مع أول السورة؟</span></td><td><span lang=\"ar\" dir=\"rtl\">وصل الجميع؛ فصل الجميع؛ وصل الاستعاذة بالبسملة وفصل البسملة عن أول السورة؛ فصل الاستعاذة عن البسملة ووصل البسملة مع أول السورة.</span></td><td>Four ways: join all three; stop between all three; join the first two, then stop; stop after the first, then join the last two.</td></tr></table>",
+     "example": "<p>Quick check: you open the Qur'an in the middle of a surah. Say the isti'adhah (recommended). You finish one surah and start the next: no need to say the isti'adhah again.</p>",
+     "src": [
+      {
+       "s": "KEY",
+       "pdf": 2,
+       "printed": 2
+      },
+      {
+       "s": "BK",
+       "pdf": 18,
+       "printed": 17
+      },
+      {
+       "s": "BK",
+       "pdf": 19,
+       "printed": 18
       }
      ]
     }
@@ -499,6 +531,90 @@
        "s": "SL",
        "pdf": 115,
        "printed": 115
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "tj-3",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">في حالة قراءة السورة من منتصفها يستحب للقارئ الاستعاذة.</span>",
+     "answer": true,
+     "why": "True: the isti'adhah is recommended when you start reading, even from the middle of a surah.",
+     "card": 1,
+     "src": [
+      {
+       "s": "KEY",
+       "pdf": 5,
+       "printed": 5
+      },
+      {
+       "s": "BK",
+       "pdf": 19,
+       "printed": 18
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "tj-4",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">يستحب لمن قرأ سورة من بدايتها أن يبدأ القراءة بالبسملة.</span>",
+     "answer": false,
+     "why": "False: it is not just recommended, it is required (<span lang=\"ar\" dir=\"rtl\">واجبة</span>). Watch this one: the word <span lang=\"ar\" dir=\"rtl\">يستحب</span> is the trick.",
+     "card": 1,
+     "src": [
+      {
+       "s": "KEY",
+       "pdf": 5,
+       "printed": 5
+      },
+      {
+       "s": "BK",
+       "pdf": 19,
+       "printed": 18
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "tj-5",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">نبدأ التلاوة في سورة التوبة بقراءة البسملة.</span>",
+     "answer": false,
+     "why": "False: Surat At-Tawbah has no basmalah.",
+     "card": 1,
+     "src": [
+      {
+       "s": "KEY",
+       "pdf": 5,
+       "printed": 5
+      },
+      {
+       "s": "BK",
+       "pdf": 19,
+       "printed": 18
+      }
+     ],
+     "key": "school"
+    },
+    {
+     "id": "tj-6",
+     "type": "tf",
+     "q": "<span lang=\"ar\" dir=\"rtl\">قراءة الاستعاذة مع البسملة مع أول السورة لها أربعة أوجه.</span>",
+     "answer": true,
+     "why": "True: there are four ways to read them together.",
+     "card": 1,
+     "src": [
+      {
+       "s": "KEY",
+       "pdf": 5,
+       "printed": 5
+      },
+      {
+       "s": "BK",
+       "pdf": 19,
+       "printed": 18
       }
      ],
      "key": "school"
@@ -1104,8 +1220,8 @@
      "id": "pe-4",
      "type": "tf",
      "q": "<span lang=\"ar\" dir=\"rtl\">دعا النبي ﷺ لأبي هريرة بأن لا ينسى الحديث.</span>",
-     "answer": false,
-     "why": "False: the Prophet ﷺ prayed that his memory be blessed.",
+     "answer": true,
+     "why": "True: the Prophet ﷺ prayed for his memory, and after that he forgot nothing he heard (textbook, printed page 29).",
      "card": 0,
      "src": [
       {
@@ -1374,11 +1490,11 @@
    ]
   }
  ],
- "parentNotes": "<p><b>How this page was made.</b> Every Arabic question and answer is copied from the teacher's slides as already checked for the practice pack (the slide pictures show the textbook activity and the teacher's answer). The English is a helping translation. Citations give the slide number.</p><p><b>Converted questions.</b> The slides' fill-in questions are turned into choices here. The right option is always the teacher's answer; the wrong options are mostly other answers from the slides, and a few are names or numbers from elsewhere in the lessons (Madinah, Kufa, Tabuk, Hawazin, Thaqif, Hunayn, 44, 52, money, izhar shafawi), chosen so that they are clearly wrong for that question.</p><p><b>Left out.</b> One slide names Malik ibn Awf as the Thaqif leader who came to accept Islam; another slide calls him the leader of Hawazin, so that answer is not used. One isti'adha true/false item (slide 31) is also left out: its marked answer could not be checked against the textbook. The school's own term review sheet (23 pages, no answers posted) is not built here yet.</p>",
+ "parentNotes": "<p><b>How this page was made.</b> Every Arabic question and answer is copied from the teacher's slides as already checked for the practice pack (the slide pictures show the textbook activity and the teacher's answer). The English is a helping translation. Citations give the slide number.</p><p><b>Converted questions.</b> The slides' fill-in questions are turned into choices here. The right option is always the teacher's answer; the wrong options are mostly other answers from the slides, and a few are names or numbers from elsewhere in the lessons (Madinah, Kufa, Tabuk, Hawazin, Thaqif, Hunayn, 44, 52, money, izhar shafawi), chosen so that they are clearly wrong for that question.</p><p><b>Left out.</b> One slide names Malik ibn Awf as the Thaqif leader who came to accept Islam; another slide calls him the leader of Hawazin, so that answer is not used. The school's own 23-page term review, with the school's answers, is on its own page, linked below.</p><p><b>Isti'adhah and basmalah.</b> This card and its four questions come from the school's revision sheet and its answers, checked against the textbook.</p>",
  "related": [
   {
    "href": "term-1-school-sheet.html",
-   "label": "Complete R04 school term revision (347 prompts)"
+   "label": "The whole school revision sheet, with the school's answers (347 questions)"
   },
   {
    "href": "term-1-review.html",
