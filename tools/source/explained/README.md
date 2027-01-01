@@ -14,3 +14,6 @@ True/False only. The checker rejects unknown sources, missing paths, bad answer 
 Optional `"quran": true` embeds the Amiri Quran font (SIL OFL, `tools/build/fonts/`) in the page. Put every verse in
 `<span class="quran" lang="ar" dir="rtl">…</span>`; read-aloud skips those spans. Copy verses from a published Quran
 text, never from OCR or from memory, and compare them with the textbook page image.
+
+A page may leave every `quiz` empty (see `g5-religion-easy-marks.json`): questions then sit in the learn cards with the
+answer inside `<details>`, nothing is scored or saved, and the page leaves out the practice and saved-answer text.

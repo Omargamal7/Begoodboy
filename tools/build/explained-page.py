@@ -141,6 +141,12 @@ def src_text(srcs, sources):
     return '; '.join(parts)
 
 
+QUIZ_INTRO = ('<p>There are %d practice questions in all. Every question is choose-the-answer or true/false. '
+              'Your first answer to each question is saved on this device, so you can stop and come back.</p>')
+SAVED = ('<h3>Saved answers</h3>\n<p><button type="button" id="resetall"%s>'
+         'Clear all saved answers on this page</button></p>')
+
+
 def build(data):
     sources = data['sources']
     tabs = []
@@ -177,6 +183,7 @@ def build(data):
     total_q = sum(len(t['quiz']) for t in tabs)
     parts_list = ''.join(
         f'<li><b>{t["title"]}</b>: {len(t["cards"])} explanation cards, {len(t["quiz"])} practice questions</li>'
+        if total_q else f'<li><b>{t["title"]}</b></li>'
         for t in tabs)
     sources_list = ''.join(
         f'<li><b>{html.escape(s["label"])}</b>: <code>{html.escape(s["path"])}</code></li>' for s in sources)
@@ -200,7 +207,9 @@ def build(data):
            .replace('%%EXAM%%', inline(data['exam']))
            .replace('%%INTRO%%', block(data['intro']))
            .replace('%%PARTS%%', parts_list)
-           .replace('%%TOTALQ%%', str(total_q))
+           .replace('%%QUIZINTRO%%', QUIZ_INTRO % total_q if total_q else '')
+           # A page with no scored practice has no saved answers; the script still needs the button.
+           .replace('%%SAVED%%', SAVED % '' if total_q else (SAVED % ' hidden').split('\n')[1])
            .replace('%%NOTES%%', block(data.get('parentNotes', '')))
            .replace('%%SOURCES%%', sources_list)
            .replace('%%RELATED%%', related)

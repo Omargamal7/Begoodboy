@@ -115,8 +115,12 @@
     '<label>Change <span aria-hidden="true">⌄</span><select id="quick-pick" aria-label="Change practice subject"></select></label></div>';
   $('profile-strip').append(focus);
   // Move the imminent paper checklist into the prominent quick-practice area.
-  const checklist = exams.find(e => e.date >= day() && e.tile.querySelector('.exam-checklist-link'))?.tile.querySelector('.exam-checklist-link');
-  if (checklist) { checklist.classList.add('quick-checklist'); focus.before(checklist); }
+  // An exam can have more than one notice; they keep their order.
+  const noticed = exams.find(e => e.date >= day() && e.tile.querySelector('.exam-checklist-link'));
+  for (const link of noticed?.tile.querySelectorAll('.exam-checklist-link') || []) {
+    link.classList.add('quick-checklist');
+    focus.before(link);
+  }
   const pick = $('quick-pick');
   packs.forEach((p, i) => pick.add(new Option(p.title, String(i))));
 

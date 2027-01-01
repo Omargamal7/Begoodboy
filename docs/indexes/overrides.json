@@ -162,11 +162,18 @@
       "scopeSummary": "Islamic education: Term 1 textbook, all three units. Use the existing explanation and revision packs.",
       "needsVerification": false,
       "coverageStatus": "partial",
-      "notice": {
-        "href": "grade-5/religion/packs/surat-al-qiyama-practice.html",
-        "title": "New: Surat Al-Qiyama practice",
-        "label": "Every verse in English"
-      },
+      "notice": [
+        {
+          "href": "grade-5/religion/packs/easy-marks-first.html",
+          "title": "Start here: easy marks first",
+          "label": "30 questions, no writing"
+        },
+        {
+          "href": "grade-5/religion/packs/surat-al-qiyama-practice.html",
+          "title": "New: Surat Al-Qiyama practice",
+          "label": "Every verse in English"
+        }
+      ],
       "pages": [
         "grade-5/religion/packs/term-1-explained.html",
         "grade-5/religion/packs/term-1-review.html"
