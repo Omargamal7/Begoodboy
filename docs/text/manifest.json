@@ -62190,35 +62190,43 @@
       },
       {
         "page": 45,
-        "quality": "check",
-        "method": "ocr",
-        "reasons": [
-          "verify-ocr"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "engine": "claude-agent",
+        "ocrStatus": "verified",
+        "verifiedBy": "image",
+        "transcribedOn": "2027-01-01"
       },
       {
         "page": 46,
-        "quality": "check",
-        "method": "native",
-        "reasons": [
-          "hybrid-image"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "engine": "claude-agent",
+        "ocrStatus": "verified",
+        "verifiedBy": "image",
+        "transcribedOn": "2027-01-01"
       },
       {
         "page": 47,
-        "quality": "check",
-        "method": "ocr",
-        "reasons": [
-          "verify-ocr"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "engine": "claude-agent",
+        "ocrStatus": "verified",
+        "verifiedBy": "image",
+        "transcribedOn": "2027-01-01"
       },
       {
         "page": 48,
-        "quality": "check",
-        "method": "ocr",
-        "reasons": [
-          "verify-ocr"
-        ]
+        "quality": "ok",
+        "method": "vision-llm",
+        "reasons": [],
+        "engine": "claude-agent",
+        "ocrStatus": "verified",
+        "verifiedBy": "image",
+        "transcribedOn": "2027-01-01"
       },
       {
         "page": 49,
